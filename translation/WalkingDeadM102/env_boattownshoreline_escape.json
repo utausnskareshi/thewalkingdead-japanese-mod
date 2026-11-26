@@ -1,0 +1,277 @@
+{
+  "schema": 1,
+  "set": "WalkingDeadM102",
+  "landb": "env_boattownshoreline_escape_english.landb",
+  "entries": [
+    {
+      "id": 373407817,
+      "src": "f6fd142cb3e7",
+      "ja": "ミショーン？",
+      "status": "Machine"
+    },
+    {
+      "id": 373407818,
+      "src": "907da1efdd57",
+      "ja": "ピート。",
+      "status": "Machine"
+    },
+    {
+      "id": 373407820,
+      "src": "7a9ab8686657",
+      "ja": "どうする？",
+      "status": "Machine"
+    },
+    {
+      "id": 373407831,
+      "src": "e26b42dd784e",
+      "ja": "嘘でしょ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373407839,
+      "src": "f6fd142cb3e7",
+      "ja": "ミショーン？",
+      "status": "Machine"
+    },
+    {
+      "id": 373407844,
+      "src": "30088fb6b21c",
+      "ja": "あれだけの人が……",
+      "status": "Machine"
+    },
+    {
+      "id": 373407846,
+      "src": "1419685399e3",
+      "ja": "こんなことにならずに済んだはずなのに。",
+      "status": "Machine"
+    },
+    {
+      "id": 373407859,
+      "src": "ad10eddc9305",
+      "ja": "なんで今まで言わなかったの？",
+      "status": "Machine"
+    },
+    {
+      "id": 373407861,
+      "src": "3b22261757d2",
+      "ja": "ここ以外ならどこでもいい。",
+      "status": "Machine"
+    },
+    {
+      "id": 373407863,
+      "src": "efb8ff8edbe9",
+      "ja": "お父さんが本当に私を助けてくれるの？",
+      "status": "Machine"
+    },
+    {
+      "id": 373407864,
+      "src": "719a96850ed2",
+      "ja": "お父さんが本当に私たちを助けてくれるの？",
+      "status": "Machine"
+    },
+    {
+      "id": 373407867,
+      "src": "157c62a1253b",
+      "ja": "落ち着くまで、うちに隠れてればいいよ。父さんが力になってくれる。",
+      "status": "Machine"
+    },
+    {
+      "id": 373407868,
+      "src": "bbbdff2f5997",
+      "ja": "{DoubtA}本当に私を助けられるの？",
+      "status": "Machine"
+    },
+    {
+      "id": 373407869,
+      "src": "254b5012b9fc",
+      "ja": "{DoubtA}本当に私たちを助けられるの？",
+      "status": "Machine"
+    },
+    {
+      "id": 373407870,
+      "src": "3747108da871",
+      "ja": "{HappyB}父さんは私の知ってる中で一番頭がいいんだ。{FearA}短気だけど、{AngryA}あんたのことは私が保証する。",
+      "status": "Machine"
+    },
+    {
+      "id": 373407871,
+      "src": "f562d7df79e2",
+      "ja": "{SternB}もうくたくただよ。{SadD}家なら大歓迎。",
+      "status": "Machine"
+    },
+    {
+      "id": 373407872,
+      "src": "8d347b438003",
+      "ja": "{SurpriseA}好きなだけいていいよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373407874,
+      "src": "e9002f84e095",
+      "ja": "{AngryB}ノーマに父さんのことを{SadB}嗅ぎ回られたくないんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373407875,
+      "src": "a4be7bb88788",
+      "ja": "{FearB}お父さん？\u3000{AngryB}なんで今まで言わなかったの？",
+      "status": "Machine"
+    },
+    {
+      "id": 373407876,
+      "src": "986b4644c52d",
+      "ja": "{ThinkingA}詳しいことは途中で話すよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373407883,
+      "src": "aeacd655d3c4",
+      "ja": "私はもうピートの船には戻れない。",
+      "status": "Machine"
+    },
+    {
+      "id": 373407884,
+      "src": "22d763c623d3",
+      "ja": "朝までには着くよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373407885,
+      "src": "207273574752",
+      "ja": "遠くないから。",
+      "status": "Machine"
+    },
+    {
+      "id": 373407888,
+      "src": "e273bbfe9664",
+      "ja": "本当に力になってくれるの？",
+      "status": "Machine"
+    },
+    {
+      "id": 373407892,
+      "src": "207273574752",
+      "ja": "遠くないから。",
+      "status": "Machine"
+    },
+    {
+      "id": 373407893,
+      "src": "22d763c623d3",
+      "ja": "朝までには着くよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373407897,
+      "src": "dbebb9366043",
+      "ja": "置いていけなかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 373407900,
+      "src": "eaf4c14a3542",
+      "ja": "聞く耳を持つわけない。",
+      "status": "Machine"
+    },
+    {
+      "id": 373407902,
+      "src": "9cde7b3a30ac",
+      "ja": "ちゃんと抜け出せたでしょ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373407904,
+      "src": "3832aabc615d",
+      "ja": "{AngryB}いつも{AngryC}それでうまくいくとは限らないからだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373407905,
+      "src": "61eb6989708b",
+      "ja": "{AngryB}マチェーテは{AngryA}背中に{AngryB}しまっておくことを覚えろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373407906,
+      "src": "8f0cc6c71fc0",
+      "ja": "{AngryB}何でも{AngryCX}斬って切り抜けようと{AngryB}するんじゃなくてな。",
+      "status": "Machine"
+    },
+    {
+      "id": 373407908,
+      "src": "d9fede568f95",
+      "ja": "{WorryA}あんたを{SternB}置いていくわけには{WorryA}いかなかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 373407910,
+      "src": "147750a66f8a",
+      "ja": "{SurpriseA}たまには、{SadB}俺にも考えがあるって{SadA}信じてくれよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373407913,
+      "src": "a7314cba97c7",
+      "ja": "{AngryB}ノーマが話を聞くと思ってるなら、{AngryE}どうかしてる。",
+      "status": "Machine"
+    },
+    {
+      "id": 373407914,
+      "src": "c53081d3b7d9",
+      "ja": "{AngryB}ノーマは{SurpriseA}町の連中を守りたいだけだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373407917,
+      "src": "81dee3998299",
+      "ja": "{AngryB}あの騒ぎから{AngryA}無事に抜け出せた。{DoubtA}そうでしょ？",
+      "status": "Machine"
+    },
+    {
+      "id": 373407918,
+      "src": "6b6fd8116873",
+      "ja": "{AngryC}あれを{DisgustB}「無事」とは言わないな。",
+      "status": "Machine"
+    },
+    {
+      "id": 373407919,
+      "src": "11ce6b49a7d1",
+      "ja": "{AngryB}要するに、{ThinkingA}次はまず俺のやり方で{AngryC}やらせろってことだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373407921,
+      "src": "2c4351c34543",
+      "ja": "{AngryB}それでだめなら、{AngryC}そのマチェーテに{ThinkingB}物を言わせりゃいい。",
+      "status": "Machine"
+    },
+    {
+      "id": 373407924,
+      "src": "157c62a1253b",
+      "ja": "落ち着くまで、うちに隠れてればいいよ。父さんが力になってくれる。",
+      "status": "Machine"
+    },
+    {
+      "id": 373407925,
+      "src": "cd4ef07d594b",
+      "ja": "私たちの船にはもう戻れない。",
+      "status": "Machine"
+    },
+    {
+      "id": 373407926,
+      "src": "8fc04ae9a785",
+      "ja": "私たちはもうピートの船には戻れない。",
+      "status": "Machine"
+    },
+    {
+      "id": 373407927,
+      "src": "8d347b438003",
+      "ja": "{SurpriseA}好きなだけいていいよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373407928,
+      "src": "9789598b6bc7",
+      "ja": "ノーマだって、ああなるのは何としても避けたかったはずだ。",
+      "status": "Machine"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "schema": 1,
+  "set": "MenuSeasonM",
+  "landb": "chapters_english.landb",
+  "entries": [
+    {
+      "id": 374079489,
+      "src": "88766fe13030",
+      "ja": "デイヴ、キャンプへ行く",
+      "status": "Machine"
+    },
+    {
+      "id": 374079490,
+      "src": "ef32984ce945",
+      "ja": "仲間",
+      "status": "Machine"
+    },
+    {
+      "id": 374079491,
+      "src": "fd5499463cc6",
+      "ja": "立ち往生",
+      "status": "Machine"
+    },
+    {
+      "id": 374079492,
+      "src": "4bcf465f6263",
+      "ja": "盗品",
+      "status": "Machine"
+    },
+    {
+      "id": 374079493,
+      "src": "bb501d7877eb",
+      "ja": "共同体",
+      "status": "Machine"
+    },
+    {
+      "id": 374079494,
+      "src": "467447950331",
+      "ja": "嘘",
+      "status": "Machine"
+    }
+  ]
+}

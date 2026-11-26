@@ -1,0 +1,301 @@
+{
+  "schema": 1,
+  "set": "WalkingDeadM101",
+  "landb": "env_flagshipexterior_english.landb",
+  "entries": [
+    {
+      "id": 373395467,
+      "src": "d58962ba1434",
+      "ja": "{SurpriseA}{body-A}ノーマ、{SadA}私――",
+      "status": "Machine"
+    },
+    {
+      "id": 373395469,
+      "src": "6118a6e8af9b",
+      "ja": "{SternA}そこの女は……",
+      "status": "Machine"
+    },
+    {
+      "id": 373395471,
+      "src": "bdc94ba65831",
+      "ja": "{body-A}{SlyA}ミショーンだとよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373395476,
+      "src": "cdf3c31478e0",
+      "ja": "必要なときは、そうなる。",
+      "status": "Machine"
+    },
+    {
+      "id": 373395537,
+      "src": "195594e0ffe7",
+      "ja": "{NeutralA}あんたたちに{SternA}恨みはない。",
+      "status": "Machine"
+    },
+    {
+      "id": 373395553,
+      "src": "368538d7cabd",
+      "ja": "{NormalA}{body-A}大した{ThinkingA}顔ぶれだろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373395554,
+      "src": "ed0ef3141898",
+      "ja": "{NormalA}{body-A}フェリーで{SmugA}{body-handsUp}見つけたんだ。{NormalA}{body-A}{SlyA}これと一緒にな。",
+      "status": "Machine"
+    },
+    {
+      "id": 373395559,
+      "src": "fad92bca6f3f",
+      "ja": "{LookAt-Randall}{ThinkingB}結局、あんたの言うとおりだった{ThinkingA}のかもしれないね。",
+      "status": "Machine"
+    },
+    {
+      "id": 373395630,
+      "src": "c6f5d178c6ae",
+      "ja": "{Normal}{body-A}ランダル、{body-handOnHip}{AngryA}これは一体何事だい？",
+      "status": "Machine"
+    },
+    {
+      "id": 373395652,
+      "src": "86beb7ff2257",
+      "ja": "{body-forward}{AngryA}一言もしゃべるんじゃないよ。{AngryC}{body-chestOut}あんたの口からはね。",
+      "status": "Machine"
+    },
+    {
+      "id": 373395684,
+      "src": "02d03b8c4123",
+      "ja": "{Normal}まあ、{LookAt-Michonne}危険なのも{body-A}今どき悪くないけどね。{HappyA}危険なら生き延びられる。",
+      "status": "Machine"
+    },
+    {
+      "id": 373395713,
+      "src": "3e8316d3c6d9",
+      "ja": "{NeutralA}必要な{SternA}ときは、{AngryB}危険になる。",
+      "status": "Machine"
+    },
+    {
+      "id": 373395714,
+      "src": "c28dfcb09617",
+      "ja": "危険なのは、そっちのほうだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373395715,
+      "src": "1ef4b5860d3f",
+      "ja": "{Normal}{body-X}{LookAt-Michonne}うちの{body-A}{LookAt-Randall}弟が{DisgustA}失礼な真似をしたなら、{LookAt-Michonne}{SadA}心からお詫びするよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373395716,
+      "src": "ed9b295fe35f",
+      "ja": "{NeutralA}{body-A}あんたが{SternA}{body-LeanFwd}私を{ShockA}危険人物{AngryA}呼ばわり？",
+      "status": "Machine"
+    },
+    {
+      "id": 373395717,
+      "src": "a571b54db705",
+      "ja": "{body-X}{ThinkingB}誰だってそうさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373395757,
+      "src": "2b7b65356613",
+      "ja": "{ThinkingA}あんたには{AngryA}二度と会いたくなかったよ、{DisgustA}サマンサ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373395760,
+      "src": "84100bb466d2",
+      "ja": "{ThinkingB}{LookAt-Michonne}それは{body-X}本当かい？",
+      "status": "Machine"
+    },
+    {
+      "id": 373395782,
+      "src": "4ce021a61ccf",
+      "ja": "あんた、{ThinkingA}危険な人かい？",
+      "status": "Machine"
+    },
+    {
+      "id": 373395784,
+      "src": "b4acc33ca170",
+      "ja": "{body-A}{NormalA}大丈夫だよ、{HappyA}ジョナス{ThinkingA}。{HappyB}大丈夫。",
+      "status": "Machine"
+    },
+    {
+      "id": 373395786,
+      "src": "9f12ed31d6e1",
+      "ja": "{Normal}{body-A}{SurpriseA}ザカリー。{HappyA}ああ、よかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 373395787,
+      "src": "bac45effb596",
+      "ja": "{Normal}{FearA}ケガは？",
+      "status": "Machine"
+    },
+    {
+      "id": 373395798,
+      "src": "5e99ab3786df",
+      "ja": "{SlyA}気をつけなきゃならねえのは、{SternB}こいつだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373395813,
+      "src": "1977a92b1e1f",
+      "ja": "{body-A}{SternA}ほらよ。{ThinkingA}お前んとこから{AngryA}なくなってた{SternB}薬だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373395814,
+      "src": "07d72630005b",
+      "ja": "{body-A}{SurpriseA}どうも。{ThinkingA}じゃあ、その……{FearA}医務室に{Normal}戻しとくよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373395816,
+      "src": "faa747280a2f",
+      "ja": "{ThinkingA}おい、{SternA}お前の仕事は{AngryA}まだ終わってねえぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373395817,
+      "src": "df13fc8da903",
+      "ja": "{body-A}{ThinkingA}ほら、来な。",
+      "status": "Machine"
+    },
+    {
+      "id": 373395820,
+      "src": "d07446f10da0",
+      "ja": "{AngryB}{body-A}脅してきたのは{body-HipL}{SternB}どっち？\u3000{InquireA}{body-X}縛り上げたのは？",
+      "status": "Machine"
+    },
+    {
+      "id": 373395821,
+      "src": "36f63b50026f",
+      "ja": "こういうことで{AngryB}外したことはねえんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373395822,
+      "src": "8d427dbb514a",
+      "ja": "{FearA}俺を信じねえのか？",
+      "status": "Machine"
+    },
+    {
+      "id": 373395823,
+      "src": "d4e52f6bfb3e",
+      "ja": "本人の口から{AngryB}聞きたいんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373395824,
+      "src": "6059e0a302c9",
+      "ja": "{body-X}{ThinkingA}{LookAt-Michonne}この人なら、{AngryA}自分のことくらい自分で{ThinkingB}話せるだろうよ、ランダル。",
+      "status": "Machine"
+    },
+    {
+      "id": 373395825,
+      "src": "9cf64cf7d293",
+      "ja": "{body-X}{ThinkingB}結構。",
+      "status": "Machine"
+    },
+    {
+      "id": 373395838,
+      "src": "ceda9feb464d",
+      "ja": "{Normal}それなら{body-A}話が早い。",
+      "status": "Machine"
+    },
+    {
+      "id": 373395839,
+      "src": "7d37b521389c",
+      "ja": "そういうのは{HappyA}嫌いじゃないよ……",
+      "status": "Machine"
+    },
+    {
+      "id": 373395840,
+      "src": "02d03b8c4123",
+      "ja": "{Normal}まあ、{LookAt-Michonne}危険なのも{body-A}今どき悪くないけどね。{HappyA}危険なら生き延びられる。",
+      "status": "Machine"
+    },
+    {
+      "id": 373395842,
+      "src": "7d37b521389c",
+      "ja": "そういうのは{HappyA}嫌いじゃないよ……",
+      "status": "Machine"
+    },
+    {
+      "id": 373395852,
+      "src": "db9fb2884500",
+      "ja": "あんたたちに恨みはない。",
+      "status": "Machine"
+    },
+    {
+      "id": 373395871,
+      "src": "422eb29ce22c",
+      "ja": "{LookAt-Zachary}残りの二人は、{ThinkingB}どこか居心地のいい場所に入れときな。",
+      "status": "Machine"
+    },
+    {
+      "id": 373395873,
+      "src": "241af7f6d935",
+      "ja": "{LookAt-Randall}{Normal}ランダル、{ThinkingA}{LookAt-Michonne}このお嬢さんたちを倉庫へお連れしな。",
+      "status": "Machine"
+    },
+    {
+      "id": 373395875,
+      "src": "9d97893e5bff",
+      "ja": "{SternC}{LookAt-Michonne}来い。",
+      "status": "Machine"
+    },
+    {
+      "id": 373395883,
+      "src": "c84da7aa47fb",
+      "ja": "{LookAt-Randall}{ThinkingB}あんたに{AngryA}任せて大丈夫なんだろうね？",
+      "status": "Machine"
+    },
+    {
+      "id": 373395892,
+      "src": "a62c2d662ea1",
+      "ja": "{FearC}{LookAt-Greg}グレッグ、{FearA}大丈夫だから。",
+      "status": "Machine"
+    },
+    {
+      "id": 373395893,
+      "src": "ec480e495a40",
+      "ja": "{FearB}{LookAt-Samantha}サム！",
+      "status": "Machine"
+    },
+    {
+      "id": 373395894,
+      "src": "db1a54104c8e",
+      "ja": "{LookAt-Samantha}{AngryB}さっさと歩け。",
+      "status": "Machine"
+    },
+    {
+      "id": 373395897,
+      "src": "6436e0ddc4b5",
+      "ja": "ちくしょう……",
+      "status": "Machine"
+    },
+    {
+      "id": 373395899,
+      "src": "9a619628be11",
+      "ja": "{body-A}{AngryC}は？\u3000{FearC}その子は私の弟だよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 373395900,
+      "src": "f6db203ffd9b",
+      "ja": "クルーのみんな、無事だと思う？",
+      "status": "Machine"
+    },
+    {
+      "id": 373395901,
+      "src": "246d35c6878a",
+      "ja": "オークたち、無事だと思う？",
+      "status": "Machine"
+    }
+  ]
+}

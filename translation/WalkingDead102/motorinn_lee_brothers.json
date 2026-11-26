@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "set": "WalkingDead102",
+  "landb": "motorinn_lee_brothers_english.landb",
+  "entries": [
+    {
+      "id": 310472705,
+      "src": "00559b489227",
+      "ja": "{normalC}見たとこ、あんたらには必要そうだしな。",
+      "status": "Machine"
+    },
+    {
+      "id": 310472707,
+      "src": "5a24e0dc836d",
+      "ja": "{normalC}分けてやれる食べ物ならあるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310472709,
+      "src": "ab27a4d0ac39",
+      "ja": "{happyB}セント・ジョン酪農場から来たんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310472710,
+      "src": "2d3f5f73edf2",
+      "ja": "{thinkingB}あんたたちはどこから来たんだ？",
+      "status": "Machine"
+    }
+  ]
+}

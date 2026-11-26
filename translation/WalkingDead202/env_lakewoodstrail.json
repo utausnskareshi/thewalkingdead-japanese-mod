@@ -1,0 +1,781 @@
+{
+  "schema": 1,
+  "set": "WalkingDead202",
+  "landb": "env_lakewoodstrail_english.landb",
+  "entries": [
+    {
+      "id": 358797381,
+      "src": "c4802c4d35b7",
+      "ja": "{SurpriseA}クレム？",
+      "status": "Machine"
+    },
+    {
+      "id": 358797382,
+      "src": "d5d14e80f98c",
+      "ja": "{HappyA}アルヴィンとあたし、まだ{HappyB}娘の名前が決まらなくてさ。{SadA}もしかしたら息子かもね。{FearA}あの人の望みがかなったら……{SadA}ああ、神様。{HappyB}何かいい案ある？",
+      "status": "Machine"
+    },
+    {
+      "id": 358797383,
+      "src": "c300b323c8ad",
+      "ja": "{SadA}もうすぐ母親になるってのにさ。{SadB}少しは{HappyA}気長にならなきゃね。",
+      "status": "Machine"
+    },
+    {
+      "id": 358797391,
+      "src": "067cffe8f08c",
+      "ja": "{ThinkingB}カーヴァーはなんで{SadA}追ってくるの？",
+      "status": "Machine"
+    },
+    {
+      "id": 358797393,
+      "src": "3bb6c8cfbb84",
+      "ja": "{FearC}あたしを追ってるって？",
+      "status": "Machine"
+    },
+    {
+      "id": 358797395,
+      "src": "9b7e91e4f473",
+      "ja": "でも、あんたが追い詰められてたのはわかってる。",
+      "status": "Machine"
+    },
+    {
+      "id": 358797396,
+      "src": "ea052086df56",
+      "ja": "あんたのしたことは、今でも気に入らないよ。あたしたちの周りをこそこそ嗅ぎ回って、うちの旦那につけ込んでさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358797397,
+      "src": "df52bde535d1",
+      "ja": "あんたもアルヴィンも、身をもって知ってるだろうけどさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358797398,
+      "src": "4f279d22fc61",
+      "ja": "今はちょっと大変な時期なんだよ。お腹の子のこととかでさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358797400,
+      "src": "5b5295046dea",
+      "ja": "{SadA}大丈夫だよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358797401,
+      "src": "d1d3ae1e1c40",
+      "ja": "{DisgustB}平気だよ。{ThinkingB}小さい子どもじゃないんだから。",
+      "status": "Machine"
+    },
+    {
+      "id": 358797402,
+      "src": "719801294a7f",
+      "ja": "{HappyB}あたしも{HappyB}あんたくらいのころは、同じこと思ってたよ。{SadA}親父にはいつも{Normal}どやされてさ、{SadA}親父なんか{AngryA}何一つわかっちゃいないって、ずっと思ってた。",
+      "status": "Machine"
+    },
+    {
+      "id": 358797403,
+      "src": "0131b73d3b59",
+      "ja": "{SadA}最近じゃ、あんたに怒鳴ってなきゃ、{SadB}アルヴィンに怒鳴ってる。{HappyA}そっちのほうが、よっぽどまずいんだけどさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358797437,
+      "src": "165d054819d1",
+      "ja": "{FearA}あそこ。あそこに{FearB}いたの……",
+      "status": "Machine"
+    },
+    {
+      "id": 358797438,
+      "src": "92185595ac82",
+      "ja": "おい、手を貸してくれ！",
+      "status": "Machine"
+    },
+    {
+      "id": 358797440,
+      "src": "4c47b27968e5",
+      "ja": "{AngryCX}ピートが死んじまった。",
+      "status": "Machine"
+    },
+    {
+      "id": 358797441,
+      "src": "f853d1083603",
+      "ja": "{SadA}ああ、わかってる。わかってるよ。{ThinkingB}けど、もう行かなきゃならねえんだ、な？\u3000{AngryA}カーヴァーの一味が現れたんだ。{FearA}歩けるか？",
+      "status": "Machine"
+    },
+    {
+      "id": 358797442,
+      "src": "62d1e1563ce7",
+      "ja": "{ThinkingB}ニック、{HappyB}この野郎。",
+      "status": "Machine"
+    },
+    {
+      "id": 358797443,
+      "src": "6745b8c3644a",
+      "ja": "{HappyB}よう……{SadB}アスピリン持ってねえか？",
+      "status": "Machine"
+    },
+    {
+      "id": 358797444,
+      "src": "764bbc13919d",
+      "ja": "{FearB}ニック！？",
+      "status": "Machine"
+    },
+    {
+      "id": 358797445,
+      "src": "eddbe50f861b",
+      "ja": "{FearA}なんてこった。",
+      "status": "Machine"
+    },
+    {
+      "id": 358797454,
+      "src": "f853964b0416",
+      "ja": "{SadC}ああ……{AngryA}わかったよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358797457,
+      "src": "a10c89e792d0",
+      "ja": "{SadA}なあ、クレム……言っときたいんだけどさ……{HappyA}俺を見捨てないでくれて、{HappyB}ありがとな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358797458,
+      "src": "702f1b0bc402",
+      "ja": "{SadA}なあ、クレム……言っときたいんだけどさ……{SadB}お前の言うとおりだった。{SadA}悪かったな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358797459,
+      "src": "8690e3de644e",
+      "ja": "{SurpriseB}ここにはいねえ！",
+      "status": "Machine"
+    },
+    {
+      "id": 358797460,
+      "src": "619e7a05ec07",
+      "ja": "{FearB}何があった？\u3000{FearC}一体何があったんだよ？",
+      "status": "Machine"
+    },
+    {
+      "id": 358797461,
+      "src": "c179920acc45",
+      "ja": "{SadB}こんな死に方を{SadA}していい人じゃなかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 358797466,
+      "src": "e8a7ae4fc286",
+      "ja": "{SadA}もう行かねえと。{SadB}ほら、行こうぜ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358797467,
+      "src": "6a42d10488c5",
+      "ja": "{FearB}教えろ。{AngryC}どうしてこうなったのか、教えろよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358797469,
+      "src": "f6c80381a6e7",
+      "ja": "{AngryC}怖がってた？\u3000{AngryCX}俺のおじさんが？",
+      "status": "Machine"
+    },
+    {
+      "id": 358797470,
+      "src": "7141654835cb",
+      "ja": "{SadB}怖がってて、それで――",
+      "status": "Machine"
+    },
+    {
+      "id": 358797471,
+      "src": "8f50b49d3351",
+      "ja": "{AngryC}ふざけんな。{SadA}ありえねえ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358797472,
+      "src": "c0582fe9d3b1",
+      "ja": "{AngryD}うるせえ、失せろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358797473,
+      "src": "1adb21d848f3",
+      "ja": "{ThinkingB}ニック、{SadB}よせって……",
+      "status": "Machine"
+    },
+    {
+      "id": 358797474,
+      "src": "44214e6be981",
+      "ja": "{FearC}噛まれたの。{FearB}あの……あの小川で。",
+      "status": "Machine"
+    },
+    {
+      "id": 358797475,
+      "src": "8a74ed2621a4",
+      "ja": "{FearA}わたしの命を救ってくれたの。",
+      "status": "Machine"
+    },
+    {
+      "id": 358797476,
+      "src": "face8ad4efe4",
+      "ja": "{ThinkingA}あの地下室で、何があったんだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 358797477,
+      "src": "ff61cf893693",
+      "ja": "{SadA}ごめん{SadB}なさい。",
+      "status": "Machine"
+    },
+    {
+      "id": 358797478,
+      "src": "0cc6ff01c54f",
+      "ja": "{SadB}まあ、それが……それがピートって人だったよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358797480,
+      "src": "2515025ec80e",
+      "ja": "{SadCX}クソッ……",
+      "status": "Machine"
+    },
+    {
+      "id": 358797481,
+      "src": "51e4914d0b6d",
+      "ja": "{SadB}最後に言ってたの。{SadC}ニックに{SadB}お別れが言いたいって。",
+      "status": "Machine"
+    },
+    {
+      "id": 358797482,
+      "src": "3b653a1dfb18",
+      "ja": "{DisgustB}次は、わたしの話をちゃんと聞いて。",
+      "status": "Machine"
+    },
+    {
+      "id": 358797483,
+      "src": "ca6e02501319",
+      "ja": "{SadB}ピートのこと、{SadA}残念だったね。",
+      "status": "Machine"
+    },
+    {
+      "id": 358797484,
+      "src": "06f700cc4e8c",
+      "ja": "{ThinkingA}気にしないで。",
+      "status": "Machine"
+    },
+    {
+      "id": 358797485,
+      "src": "d2aa4a7fca08",
+      "ja": "{ThinkingB}で、すぐ{ThinkingA}この先だって言ったよな？",
+      "status": "Machine"
+    },
+    {
+      "id": 358797486,
+      "src": "1755cdd56446",
+      "ja": "{SadA}うん。{FearA}もうちょっと先。",
+      "status": "Machine"
+    },
+    {
+      "id": 358797488,
+      "src": "907e55493612",
+      "ja": "{FearA}ねえ、クレム……{SadB}さっきは{SadC}ボロクソに言って悪かったね。{SadA}ちょっと気が立ってるんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358797503,
+      "src": "e65ed0e41d02",
+      "ja": "{SadA}あいつが心配なんだ。{ThinkingA}俺の代わりに、見ててやってくれるか？",
+      "status": "Machine"
+    },
+    {
+      "id": 358797504,
+      "src": "9c40eb88438b",
+      "ja": "{Normal}よし。{AngryA}行こう。",
+      "status": "Machine"
+    },
+    {
+      "id": 358797505,
+      "src": "bc376511832c",
+      "ja": "{DisgustA}ああ。{AngryA}ありがとな……",
+      "status": "Machine"
+    },
+    {
+      "id": 358797506,
+      "src": "88456ddb120c",
+      "ja": "{DisgustA}忘れねえよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358797507,
+      "src": "2c0c374599df",
+      "ja": "{SadA}悪かった。",
+      "status": "Machine"
+    },
+    {
+      "id": 358797508,
+      "src": "a2d72cef53ef",
+      "ja": "{ThinkingB}あの山までは、{Normal}たぶん四、五日ってとこだな。{AngryA}奴らが追ってきてても、{DisgustA}山に入っちまえば{ThinkingA}まけるはずだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358797509,
+      "src": "17aa27e3407e",
+      "ja": "{SadB}お前……本当に、まだ俺たちと{HappyA}一緒に来る気か？",
+      "status": "Machine"
+    },
+    {
+      "id": 358797510,
+      "src": "3fc06f3baf1d",
+      "ja": "{FearB}クリスタを探さなきゃ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358797512,
+      "src": "0ecccb21206a",
+      "ja": "{SadA}うん。",
+      "status": "Machine"
+    },
+    {
+      "id": 358797513,
+      "src": "f8880748d381",
+      "ja": "{ThinkingB}クリスタは北へ向かってたんだよな？",
+      "status": "Machine"
+    },
+    {
+      "id": 358797514,
+      "src": "10dfacacac5c",
+      "ja": "{HappyB}俺たちもだ。{ThinkingA}なあ、一人で探すより、{DisgustA}俺たちと一緒のほうが、{ThinkingA}見つかる見込みは高いぜ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358797515,
+      "src": "eba386a536e1",
+      "ja": "{SadA}なあ、俺たち、{SadB}出だしは最悪だったよな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358797516,
+      "src": "eeacbe17576b",
+      "ja": "{ThinkingB}それに、この先もっときつくならないとは、約束できねえ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358797518,
+      "src": "74c5be11f518",
+      "ja": "{SadA}俺たちは完璧じゃないかもしれねえ。でも、{HappyA}互いに助け合ってる。",
+      "status": "Machine"
+    },
+    {
+      "id": 358797519,
+      "src": "2579ab7106c0",
+      "ja": "でも、今はもう{HappyA}みんな、お前のことを知ってる。",
+      "status": "Machine"
+    },
+    {
+      "id": 358797520,
+      "src": "d239cb6b43de",
+      "ja": "{ThinkingB}ほかに{DisgustA}行くところもないし。",
+      "status": "Machine"
+    },
+    {
+      "id": 358797521,
+      "src": "f54f213c7c78",
+      "ja": "{ThinkingA}うん、{HappyA}みんなと一緒に行く。",
+      "status": "Machine"
+    },
+    {
+      "id": 358797524,
+      "src": "f2b360c381a2",
+      "ja": "あんたのこと、少しは大目に見るようにするよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358797525,
+      "src": "144a623843b4",
+      "ja": "{Normal}話せば{SadA}長くなるんだけどさ。{FearA}あの人は……{SadB}何かを手放すってことが、なかなかできないんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358797526,
+      "src": "0131b73d3b59",
+      "ja": "{SadA}最近じゃ、あんたに怒鳴ってなきゃ、{SadB}アルヴィンに怒鳴ってる。{HappyA}そっちのほうが、よっぽどまずいんだけどさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358797527,
+      "src": "2a48137c3b3c",
+      "ja": "{Normal}だったら、{HappyA}ようこそ、俺たちの仲間へ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358797528,
+      "src": "e57704aca819",
+      "ja": "{DisgustB}はいはい、どうも。",
+      "status": "Machine"
+    },
+    {
+      "id": 358797529,
+      "src": "6b5844457db2",
+      "ja": "{SurpriseA}俺たちは、{SurpriseB}その……{ThinkingA}見た目よりは{HappyA}頭が切れるんだぜ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358797530,
+      "src": "ee2b14b16acc",
+      "ja": "{HappyB}それに、お前が来てくれて{HappyC}うれしいんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358797531,
+      "src": "2792ea91353c",
+      "ja": "{FearA}みんながそうとは限らないでしょ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358797532,
+      "src": "baded167d7ea",
+      "ja": "{ThinkingA}まあ……{HappyA}そのうち、そうなるさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358797541,
+      "src": "0faa3c258465",
+      "ja": "{ThinkingA}酔っ払ってた。{SadA}怖かったよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358797542,
+      "src": "a784debecc39",
+      "ja": "{AngryA}ちくしょう、{ThinkingB}ニックの奴。",
+      "status": "Machine"
+    },
+    {
+      "id": 358797543,
+      "src": "24e4c1245ed0",
+      "ja": "{ThinkingB}まあ、あいつがああなるのは初めてじゃねえけど……{AngryA}ピートは、あいつの最後の心の支えだったからな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358797544,
+      "src": "51a3ee380a17",
+      "ja": "{SadA}ニックは、{SadB}死にたがってた。",
+      "status": "Machine"
+    },
+    {
+      "id": 358797545,
+      "src": "5ed0f918c2df",
+      "ja": "{SadA}つまり、ひどいもんだったってわけか？",
+      "status": "Machine"
+    },
+    {
+      "id": 358797546,
+      "src": "e0629835c703",
+      "ja": "{DisgustA}あいつ、何か{ThinkingA}ばかな真似でもしたのか？",
+      "status": "Machine"
+    },
+    {
+      "id": 358797547,
+      "src": "fe062d101e09",
+      "ja": "{ThinkingB}あいつのことが心配なだけなんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358797548,
+      "src": "f412b2bedcc1",
+      "ja": "{HappyA}なあ、俺には話していいんだぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358797553,
+      "src": "a784debecc39",
+      "ja": "{AngryA}ちくしょう、{ThinkingB}ニックの奴。",
+      "status": "Machine"
+    },
+    {
+      "id": 358797554,
+      "src": "0faa3c258465",
+      "ja": "{ThinkingA}酔っ払ってた。{SadA}怖かったよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358797555,
+      "src": "24e4c1245ed0",
+      "ja": "{ThinkingB}まあ、あいつがああなるのは初めてじゃねえけど……{AngryA}ピートは、あいつの最後の心の支えだったからな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358797556,
+      "src": "51a3ee380a17",
+      "ja": "{SadA}ニックは、{SadB}死にたがってた。",
+      "status": "Machine"
+    },
+    {
+      "id": 358797557,
+      "src": "5ed0f918c2df",
+      "ja": "{SadA}つまり、ひどいもんだったってわけか？",
+      "status": "Machine"
+    },
+    {
+      "id": 358797558,
+      "src": "8c84f0ac3590",
+      "ja": "{SadA}置いてきちゃった。",
+      "status": "Machine"
+    },
+    {
+      "id": 358797559,
+      "src": "eff50dc2ff81",
+      "ja": "{SadA}うん……{ThinkingB}ちょっとね。",
+      "status": "Machine"
+    },
+    {
+      "id": 358797560,
+      "src": "6209569dfc96",
+      "ja": "{SadA}ニックが{SadB}命を救ってくれたの。",
+      "status": "Machine"
+    },
+    {
+      "id": 358797561,
+      "src": "f8808978fbf5",
+      "ja": "{SurpriseA}本当か？",
+      "status": "Machine"
+    },
+    {
+      "id": 358797562,
+      "src": "202f3d282ec4",
+      "ja": "{SadA}ニックは……{ThinkingB}落ち込んでた。{ThinkingA}ルークたちが見つけてくれるなんて、思ってなかったみたい。",
+      "status": "Machine"
+    },
+    {
+      "id": 358797563,
+      "src": "8e3537137120",
+      "ja": "{ThinkingB}待てよ……{ThinkingA}なんでだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 358797565,
+      "src": "d2439b3adf66",
+      "ja": "{AngryB}ドアを開けてくれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358797567,
+      "src": "f033ebb4651b",
+      "ja": "{SadA}もう死んだんだよ、{SadB}ニック。ピートは……もういねえんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358797568,
+      "src": "d22dad262be8",
+      "ja": "{FearC}なんて{FearCX}こった。",
+      "status": "Machine"
+    },
+    {
+      "id": 358797569,
+      "src": "d6cc6fc949dc",
+      "ja": "{AngryC}どうしてこうなったのか、{AngryCX}教えろ！",
+      "status": "Machine"
+    },
+    {
+      "id": 358797570,
+      "src": "bfecd48af828",
+      "ja": "{ThinkingB}ニック……よせって。",
+      "status": "Machine"
+    },
+    {
+      "id": 358797571,
+      "src": "c0582fe9d3b1",
+      "ja": "{AngryD}うるせえ、失せろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358797572,
+      "src": "7d37de090f8f",
+      "ja": "最後にピートを見たのは、ここだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358797574,
+      "src": "3ebc95563a08",
+      "ja": "撃たれている。",
+      "status": "Machine"
+    },
+    {
+      "id": 358797575,
+      "src": "427661b157f6",
+      "ja": "もう行かなければ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358797576,
+      "src": "8cf14d5f6c49",
+      "ja": "ピートは銃を持ってなかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 358797577,
+      "src": "31549cb5c2f8",
+      "ja": "周りによく気をつけなさい。それから、目の届くところにいるように。",
+      "status": "Machine"
+    },
+    {
+      "id": 358797578,
+      "src": "c5d6cd2223e4",
+      "ja": "この辺のどこかにいるかもしれねえな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358797584,
+      "src": "039fb48409fb",
+      "ja": "わたしの命を救ってくれたの。",
+      "status": "Machine"
+    },
+    {
+      "id": 358797585,
+      "src": "0380de9ea22c",
+      "ja": "噛まれたし、怖がってた。",
+      "status": "Machine"
+    },
+    {
+      "id": 358797586,
+      "src": "cb2f8d304ff4",
+      "ja": "ニックに会いたがってた。",
+      "status": "Machine"
+    },
+    {
+      "id": 358797593,
+      "src": "d0e279785aa0",
+      "ja": "酔っ払ってた。",
+      "status": "Machine"
+    },
+    {
+      "id": 358797598,
+      "src": "d0e279785aa0",
+      "ja": "酔っ払ってた。",
+      "status": "Machine"
+    },
+    {
+      "id": 358797603,
+      "src": "399d4ba6bcc9",
+      "ja": "誰がこんなことを？",
+      "status": "Machine"
+    },
+    {
+      "id": 358797604,
+      "src": "4bd437a11d67",
+      "ja": "クソったれ……",
+      "status": "Machine"
+    },
+    {
+      "id": 358797605,
+      "src": "719801294a7f",
+      "ja": "{HappyB}あたしも{HappyB}あんたくらいのころは、同じこと思ってたよ。{SadA}親父にはいつも{Normal}どやされてさ、{SadA}親父なんか{AngryA}何一つわかっちゃいないって、ずっと思ってた。",
+      "status": "Machine"
+    },
+    {
+      "id": 358797606,
+      "src": "d1d3ae1e1c40",
+      "ja": "{DisgustB}平気だよ。{ThinkingB}小さい子どもじゃないんだから。",
+      "status": "Machine"
+    },
+    {
+      "id": 358797607,
+      "src": "5ac7d60f605b",
+      "ja": "わたしに指図するのは、もうやめて。",
+      "status": "Machine"
+    },
+    {
+      "id": 358797610,
+      "src": "35f1679b0c5f",
+      "ja": "あたしだって、楽じゃないんだよ。でも、これでも努力してるんだ、クレム。",
+      "status": "Machine"
+    },
+    {
+      "id": 358797612,
+      "src": "a39c5e059517",
+      "ja": "五日も？",
+      "status": "Machine"
+    },
+    {
+      "id": 358797613,
+      "src": "8997f0b728aa",
+      "ja": "大丈夫だって、ベック。",
+      "status": "Machine"
+    },
+    {
+      "id": 358797614,
+      "src": "dccc6f8e53b2",
+      "ja": "今は、進み続けるしかない。ほかに道はないんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358797615,
+      "src": "562c1900a852",
+      "ja": "ピート！",
+      "status": "Machine"
+    },
+    {
+      "id": 358797616,
+      "src": "12f2c5645af4",
+      "ja": "ピートおじさん！",
+      "status": "Machine"
+    },
+    {
+      "id": 358797617,
+      "src": "fb9ee36d5a83",
+      "ja": "誰か見なかったか！？",
+      "status": "Machine"
+    },
+    {
+      "id": 358797618,
+      "src": "034bc20ab5fc",
+      "ja": "あの場で、あんたが精一杯やったのはわかってるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358797620,
+      "src": "32e3e2d07226",
+      "ja": "自分がどれだけみんなに頼りきってるか思い知らされると、きついときがあってさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358797621,
+      "src": "19ed5bfa3dad",
+      "ja": "そういうのに慣れてないんだよ。どうにも落ち着かなくてさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358797622,
+      "src": "56ad53943ff3",
+      "ja": "まあ、誰だって一人じゃ生き延びられないんだけどね。",
+      "status": "Machine"
+    },
+    {
+      "id": 358797631,
+      "src": "49a24cb1caa5",
+      "ja": "平気だよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358797632,
+      "src": "6d04b8b4ee0b",
+      "ja": "{HappyB}ああ、{HappyA}あたしたちをってことね。",
+      "status": "Machine"
+    },
+    {
+      "id": 358797633,
+      "src": "ae46f992f674",
+      "ja": "指図しないで。",
+      "status": "Machine"
+    },
+    {
+      "id": 358797634,
+      "src": "258249f088ad",
+      "ja": "次は、わたしの話をちゃんと聞いて。",
+      "status": "Machine"
+    }
+  ]
+}

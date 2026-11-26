@@ -1,0 +1,781 @@
+{
+  "schema": 1,
+  "set": "WalkingDead302",
+  "landb": "env_virginiaforestbus_english.landb",
+  "entries": [
+    {
+      "id": 371345719,
+      "src": "9c555eea724e",
+      "ja": "{WorryA}ここに隠れよう。",
+      "status": "Machine"
+    },
+    {
+      "id": 371345763,
+      "src": "882da563f9db",
+      "ja": "クソったれが！",
+      "status": "Machine"
+    },
+    {
+      "id": 371345768,
+      "src": "0034aaf187fa",
+      "ja": "{ShockA}うわ、クソッ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371345782,
+      "src": "837c50456eee",
+      "ja": "それ以上近づくな。",
+      "status": "Machine"
+    },
+    {
+      "id": 371345783,
+      "src": "1c1a5ca9c539",
+      "ja": "{AngryA}そこから動くな。",
+      "status": "Machine"
+    },
+    {
+      "id": 371345784,
+      "src": "d1074234feb3",
+      "ja": "{SmugA}心配するな。{WorryB}どこにも行きゃしないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371345786,
+      "src": "948a48edf7ad",
+      "ja": "{SternA}{FaceAccent}出てって。ここにはいさせない。",
+      "status": "Machine"
+    },
+    {
+      "id": 371345788,
+      "src": "a0d4ac21cc4d",
+      "ja": "{SmugA}悪いね。{SmugB}しばらく私と一緒にいてもらうしかなさそうだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371345789,
+      "src": "a826ae126e30",
+      "ja": "黙って聞いて。",
+      "status": "Machine"
+    },
+    {
+      "id": 371345796,
+      "src": "6a24b3afa0c9",
+      "ja": "{HappyA}かわいい子だね。",
+      "status": "Machine"
+    },
+    {
+      "id": 371345797,
+      "src": "bb994032ae37",
+      "ja": "{ThinkA}母親にしちゃ、ちょっと若く見えるね。",
+      "status": "Machine"
+    },
+    {
+      "id": 371345799,
+      "src": "12b645820a81",
+      "ja": "{WorryA}ケガしてる？\u3000{FaceAccent}噛まれてない？",
+      "status": "Machine"
+    },
+    {
+      "id": 371345800,
+      "src": "34a6cc3fd1a0",
+      "ja": "{ThinkA}いや。噛まれてない。",
+      "status": "Machine"
+    },
+    {
+      "id": 371345805,
+      "src": "d66881806609",
+      "ja": "{ThinkB}あんた、いくつだ？\u300013歳？",
+      "status": "Machine"
+    },
+    {
+      "id": 371345806,
+      "src": "d68ba3ca83e0",
+      "ja": "{SternA}なんてこった。あんた自身がまだ子どもじゃないか。",
+      "status": "Machine"
+    },
+    {
+      "id": 371345808,
+      "src": "d494e14761bc",
+      "ja": "{ThinkA}この子の本当の親は……{FaceAccent}もういない。",
+      "status": "Machine"
+    },
+    {
+      "id": 371345809,
+      "src": "3cccdaa501f0",
+      "ja": "{SadB}この子には、わたししかいない。",
+      "status": "Machine"
+    },
+    {
+      "id": 371345810,
+      "src": "7bf0d775f94a",
+      "ja": "{HappyA}なら、かわいくて{FaceAccent}運もいい子だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371345811,
+      "src": "2a0a64f4f38f",
+      "ja": "{SadB}面倒を見てくれる人がいるんだから。{SadA}今どき、そういうのは少ないからね。",
+      "status": "Machine"
+    },
+    {
+      "id": 371345812,
+      "src": "10e35221d3f1",
+      "ja": "十分大人だよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371345813,
+      "src": "3fa38d6b51b4",
+      "ja": "{SternB}あんたに{FaceAccent}弾をぶち込めるくらいには大人だよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371345814,
+      "src": "6752fb9c8d26",
+      "ja": "{ShockA}おっと、{BodyAccent}落ち着きな。{ThinkA}敵を作る気はないんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371345815,
+      "src": "a94c29551261",
+      "ja": "あんたに関係ある？",
+      "status": "Machine"
+    },
+    {
+      "id": 371345816,
+      "src": "6b0de199022d",
+      "ja": "{SternB}あんたには関係ない。{FaceAccent}わかった？",
+      "status": "Machine"
+    },
+    {
+      "id": 371345818,
+      "src": "295c78705934",
+      "ja": "{WorryA}わかった、わかった。{HappyA}落ち着いて。",
+      "status": "Machine"
+    },
+    {
+      "id": 371345819,
+      "src": "8c1c6915bdfa",
+      "ja": "{ThinkA}詮索するつもりはなかったんだ……",
+      "status": "Machine"
+    },
+    {
+      "id": 371345822,
+      "src": "031fd3426b96",
+      "ja": "{WorryB}何が来ても大丈夫だと思ってた。",
+      "status": "Machine"
+    },
+    {
+      "id": 371345823,
+      "src": "3fdb96597822",
+      "ja": "{SadB}でも、気づいたときには{SadA}奴らに囲まれてた。",
+      "status": "Machine"
+    },
+    {
+      "id": 371345825,
+      "src": "baa75adcbc5c",
+      "ja": "{SadA}気の毒だったね……{SadB}仲間のこと……",
+      "status": "Machine"
+    },
+    {
+      "id": 371345836,
+      "src": "d780ef355613",
+      "ja": "{SternA}どうも。",
+      "status": "Machine"
+    },
+    {
+      "id": 371345842,
+      "src": "7bf39a0896dc",
+      "ja": "{ThinkA}群れがいなくなったら、仲間が見つけてくれる。",
+      "status": "Machine"
+    },
+    {
+      "id": 371345933,
+      "src": "cc2273662856",
+      "ja": "{AngryC}{FaceAccent}クソッ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371345934,
+      "src": "2df5d5ee5f4c",
+      "ja": "{WorryA}心配しないで。{HappyA}{FaceAccent}大丈夫だからね。",
+      "status": "Machine"
+    },
+    {
+      "id": 371345938,
+      "src": "0e3f1fec9f97",
+      "ja": "［中に入れる］",
+      "status": "Machine"
+    },
+    {
+      "id": 371345939,
+      "src": "e92aef668d5e",
+      "ja": "［ドアをふさぐ］",
+      "status": "Machine"
+    },
+    {
+      "id": 371345940,
+      "src": "14611e5787ea",
+      "ja": "［AJを守る］",
+      "status": "Machine"
+    },
+    {
+      "id": 371345941,
+      "src": "2e13a12824ea",
+      "ja": "頼む、外に置き去りにしないで。",
+      "status": "Machine"
+    },
+    {
+      "id": 371346113,
+      "src": "6801d53f2b6a",
+      "ja": "出てって。",
+      "status": "Machine"
+    },
+    {
+      "id": 371346114,
+      "src": "596dc041b121",
+      "ja": "噛まれた？",
+      "status": "Machine"
+    },
+    {
+      "id": 371346117,
+      "src": "61edb0c3522f",
+      "ja": "おい！\u3000中にいるんだろ、聞こえてるぞ！\u3000入れてくれ！\u3000頼む！",
+      "status": "Machine"
+    },
+    {
+      "id": 371346118,
+      "src": "0e89d007b705",
+      "ja": "ああ、なんてこと……すごい数だ……",
+      "status": "Machine"
+    },
+    {
+      "id": 371346119,
+      "src": "3f640a88728d",
+      "ja": "{AngryB}動くな。",
+      "status": "Machine"
+    },
+    {
+      "id": 371346122,
+      "src": "af88dedeb68b",
+      "ja": "{AngryA}それで{BodyAccent}安心できるなら、{AngryB}こっちに向けたままでいいよ……",
+      "status": "Machine"
+    },
+    {
+      "id": 371346125,
+      "src": "880194f693b1",
+      "ja": "{ThinkA}でも、いずれ……過ぎ去るさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371346126,
+      "src": "b2f71c85ad70",
+      "ja": "{SternB}黙って言うとおりにすれば、{AngryA}{FaceAccent}生き延びられるかもね。",
+      "status": "Machine"
+    },
+    {
+      "id": 371346127,
+      "src": "01939abac64e",
+      "ja": "{WorryA}はい、お嬢様。",
+      "status": "Machine"
+    },
+    {
+      "id": 371346130,
+      "src": "1d9f1e175569",
+      "ja": "{WorryB}しーっ。AJ、大丈夫だよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371346139,
+      "src": "057ad3686658",
+      "ja": "期待しないほうがいい。",
+      "status": "Machine"
+    },
+    {
+      "id": 371346143,
+      "src": "dd0fff168f74",
+      "ja": "何を探してたの？",
+      "status": "Machine"
+    },
+    {
+      "id": 371346144,
+      "src": "c1c6c509aa20",
+      "ja": "{SternB}偵察って、{FaceAccent}何を探してたの？",
+      "status": "Machine"
+    },
+    {
+      "id": 371346148,
+      "src": "912c2bbfe97d",
+      "ja": "{AngryB}{FaceAccent}クソッ……",
+      "status": "Machine"
+    },
+    {
+      "id": 371346150,
+      "src": "078c9937eba2",
+      "ja": "{SternB}ちくしょう――",
+      "status": "Machine"
+    },
+    {
+      "id": 371346171,
+      "src": "c2871b2cab4f",
+      "ja": "{HappyA}ところで、私はエイヴァ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371346172,
+      "src": "ae3f7470edee",
+      "ja": "{ThinkA}私の仲間は……",
+      "status": "Machine"
+    },
+    {
+      "id": 371346173,
+      "src": "a967824e1034",
+      "ja": "{HappyB}……{BodyAccent}ニュー・フロンティアって名乗ってる。",
+      "status": "Machine"
+    },
+    {
+      "id": 371346174,
+      "src": "adeccc635787",
+      "ja": "{HappyA}さて。私たち、{FaceAccent}なかなかいいチームだと思うよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371346175,
+      "src": "34ebe142dbbc",
+      "ja": "{HappyA}二人で……",
+      "status": "Machine"
+    },
+    {
+      "id": 371346176,
+      "src": "533a6ce7fe00",
+      "ja": "{ThinkA}いや、三人か。",
+      "status": "Machine"
+    },
+    {
+      "id": 371346177,
+      "src": "788ce9367835",
+      "ja": "ありがとう、と言っとくよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371346179,
+      "src": "d811d60bb1d8",
+      "ja": "{HappyA}どういたしまして。{WorryA}でっかいドアストッパーが要るときは、{HappyA}いつでも呼んでくれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371346180,
+      "src": "3b80182a492b",
+      "ja": "うん、そうだね。",
+      "status": "Machine"
+    },
+    {
+      "id": 371346181,
+      "src": "5938f3604569",
+      "ja": "{SternA}あんたがいなくても、わたしたちは生き延びられた。",
+      "status": "Machine"
+    },
+    {
+      "id": 371346182,
+      "src": "541ac72cf2e6",
+      "ja": "{HappyA}まあね。でも、{FaceAccent}私はあんたがいなきゃ生き延びられなかった……",
+      "status": "Machine"
+    },
+    {
+      "id": 371346183,
+      "src": "0d2ea0df5f12",
+      "ja": "{HappyB}それを認められないほど、プライドは高くないんでね。",
+      "status": "Machine"
+    },
+    {
+      "id": 371346186,
+      "src": "e148b8b0f90a",
+      "ja": "{HappyA}あんたがいなきゃ、生き延びられなかった……",
+      "status": "Machine"
+    },
+    {
+      "id": 371346187,
+      "src": "acc131f9deb5",
+      "ja": "{SternA}わたしとあんたは{FaceAccent}チームじゃない。",
+      "status": "Machine"
+    },
+    {
+      "id": 371346188,
+      "src": "58dd629991b2",
+      "ja": "{SternB}わたしのチームは、この子。",
+      "status": "Machine"
+    },
+    {
+      "id": 371346198,
+      "src": "026ff4f67c4f",
+      "ja": "{SadA}（ぐずる）",
+      "status": "Machine"
+    },
+    {
+      "id": 371346200,
+      "src": "e6b6bf26c4b6",
+      "ja": "{ThinkB}ガソリン、水……見つかる物資なら、何でもね。",
+      "status": "Machine"
+    },
+    {
+      "id": 371346201,
+      "src": "76a4514f6567",
+      "ja": "{SternB}まったく、{FaceAccent}割に合わなかったよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371346207,
+      "src": "c6a7eeb3fd44",
+      "ja": "{AngryA}もう、勘弁してよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371346208,
+      "src": "42d3ae27103d",
+      "ja": "{AngryA}ドアをふさぐ物を探さなきゃ、AJ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371346211,
+      "src": "6f2a4c35a4b2",
+      "ja": "{HappyA}やあ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371346219,
+      "src": "78a11c18202c",
+      "ja": "しーっ……",
+      "status": "Machine"
+    },
+    {
+      "id": 371346222,
+      "src": "14291945ac8f",
+      "ja": "AJ！\u3000静かに！\u3000今すぐ！",
+      "status": "Machine"
+    },
+    {
+      "id": 371346225,
+      "src": "09b8cf27b6f9",
+      "ja": "あいつらがいなくなるまで待って、それから晩ごはんを探しに行こうね。",
+      "status": "Machine"
+    },
+    {
+      "id": 371346226,
+      "src": "a7a6484176b4",
+      "ja": "わたしたちの晩ごはんも、見つかるといいけど。",
+      "status": "Machine"
+    },
+    {
+      "id": 371346229,
+      "src": "07481b42fbaa",
+      "ja": "外にはかなりの数がいるな。",
+      "status": "Machine"
+    },
+    {
+      "id": 371346235,
+      "src": "d30a3f6e83b8",
+      "ja": "この子、おなかがすいてて……",
+      "status": "Machine"
+    },
+    {
+      "id": 371346238,
+      "src": "5b862e9a7d20",
+      "ja": "ほら、晩飯は私がおごるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371346239,
+      "src": "0809a3826c1c",
+      "ja": "よさそうだね。",
+      "status": "Machine"
+    },
+    {
+      "id": 371346240,
+      "src": "f17b6ba2922e",
+      "ja": "正直、すごくいい話だね。",
+      "status": "Machine"
+    },
+    {
+      "id": 371346243,
+      "src": "a4f1d1e5fb79",
+      "ja": "この子にも聞いてみなよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371346245,
+      "src": "710ec7e0ea6a",
+      "ja": "じゃあ、また今度だな。また会えたら、の話だけど。",
+      "status": "Machine"
+    },
+    {
+      "id": 371346256,
+      "src": "6d6139859dc9",
+      "ja": "おなか、すいたよね。",
+      "status": "Machine"
+    },
+    {
+      "id": 371346260,
+      "src": "9008babb1493",
+      "ja": "［ハミングする］",
+      "status": "Machine"
+    },
+    {
+      "id": 371346262,
+      "src": "71d7ea23dfbd",
+      "ja": "借りができたな。",
+      "status": "Machine"
+    },
+    {
+      "id": 371346264,
+      "src": "781a433b65d1",
+      "ja": "わかった、しゃべらなくていい。でも、撃つのもなしだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371346265,
+      "src": "ace786e8d2ec",
+      "ja": "あんたたち、ここで暮らしてるのか？",
+      "status": "Machine"
+    },
+    {
+      "id": 371346267,
+      "src": "1b754faceb9b",
+      "ja": "まったく、一体どれだけいるんだ！？",
+      "status": "Machine"
+    },
+    {
+      "id": 371346268,
+      "src": "bab879cf9a1f",
+      "ja": "外で偵察してたんだ……いつもどおりだった。そしたら――",
+      "status": "Machine"
+    },
+    {
+      "id": 371346269,
+      "src": "b6d792d9354a",
+      "ja": "……いつもどおりで、そしたら――大混乱になって――クソッ、一分もかからなかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 371346270,
+      "src": "8b089aac58d8",
+      "ja": "どうせ、助かってないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371346272,
+      "src": "21dbc6f9d496",
+      "ja": "あんたは私の仲間を知らないだろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371346274,
+      "src": "5683f9ab57ec",
+      "ja": "ありがとう……と言っとくよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371346275,
+      "src": "b009676b83dd",
+      "ja": "ずいぶん小さなチームだね……",
+      "status": "Machine"
+    },
+    {
+      "id": 371346276,
+      "src": "a8a13e952608",
+      "ja": "うん……そうみたいだね。",
+      "status": "Machine"
+    },
+    {
+      "id": 371346277,
+      "src": "0e06ca7d994f",
+      "ja": "だろ？",
+      "status": "Machine"
+    },
+    {
+      "id": 371346279,
+      "src": "854f09603f67",
+      "ja": "仲間は今ごろ、合流地点に着いてるはずだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371346280,
+      "src": "6177285d6736",
+      "ja": "少なくとも、生き残った連中は……",
+      "status": "Machine"
+    },
+    {
+      "id": 371346287,
+      "src": "4bd9d55e9862",
+      "ja": "この子の親は死んだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371346288,
+      "src": "4bd9d55e9862",
+      "ja": "この子の親は死んだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371346291,
+      "src": "e6267ebf0f8a",
+      "ja": "この子の親とは知り合いだった……でも、もういない。",
+      "status": "Machine"
+    },
+    {
+      "id": 371346294,
+      "src": "bd0be98b01e4",
+      "ja": "厳しい世の中だから。",
+      "status": "Machine"
+    },
+    {
+      "id": 371346295,
+      "src": "b5694a562f53",
+      "ja": "気の毒に。",
+      "status": "Machine"
+    },
+    {
+      "id": 371346296,
+      "src": "25d1aeac53ef",
+      "ja": "死んだなら、それまでだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371346297,
+      "src": "5ba400d9791a",
+      "ja": "外がどれだけ危ないか、みんなわかってる。",
+      "status": "Machine"
+    },
+    {
+      "id": 371346298,
+      "src": "3797ad0b3f78",
+      "ja": "お優しいことで……",
+      "status": "Machine"
+    },
+    {
+      "id": 371346299,
+      "src": "9fbdaa8a6bed",
+      "ja": "集団って、性に合わないんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371346300,
+      "src": "917dfa4f9f42",
+      "ja": "「女は孤島にあらず」……",
+      "status": "Machine"
+    },
+    {
+      "id": 371346301,
+      "src": "5c90203c868e",
+      "ja": "好きにしな。でも、今回は恩に着るよ。次に会ったときも、このことは忘れない。",
+      "status": "Machine"
+    },
+    {
+      "id": 371346302,
+      "src": "016424b8ca51",
+      "ja": "さあ、どうかな。",
+      "status": "Machine"
+    },
+    {
+      "id": 371346311,
+      "src": "18ec7a81d659",
+      "ja": "［口をふさぐ］",
+      "status": "Machine"
+    },
+    {
+      "id": 371346312,
+      "src": "f8a74be826ac",
+      "ja": "しーっ……",
+      "status": "Machine"
+    },
+    {
+      "id": 371346316,
+      "src": "8058dfa67418",
+      "ja": "［抱きしめる］",
+      "status": "Machine"
+    },
+    {
+      "id": 371346317,
+      "src": "72097b9194a6",
+      "ja": "そう、その調子……",
+      "status": "Machine"
+    },
+    {
+      "id": 371346320,
+      "src": "638cc54e9cd1",
+      "ja": "でも、私を撃ったら、外の奴ら全部を相手にすることになるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371346321,
+      "src": "3dbbb27cc6f5",
+      "ja": "あのクソどもはのろいけど、ちくしょう、あれだけ数がそろうと……",
+      "status": "Machine"
+    },
+    {
+      "id": 371346322,
+      "src": "8d0ecccddaaf",
+      "ja": "仲間とはぐれたんだ。頼むから、みんな無事でいてくれよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371346323,
+      "src": "9345f2e1e848",
+      "ja": "おいおい、下駄を履く前から勝負を決めつけるなって。",
+      "status": "Machine"
+    },
+    {
+      "id": 371346324,
+      "src": "d245d3e4c7ec",
+      "ja": "これよりヤバい修羅場だって、くぐってきたんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371346326,
+      "src": "bfc01ff4dcdd",
+      "ja": "なあ……一緒に来て、仲間に会ってみないか？",
+      "status": "Machine"
+    },
+    {
+      "id": 371346327,
+      "src": "fc1f47c5ffc2",
+      "ja": "食べ物もある……毛布も……ボトル入りの水も……",
+      "status": "Machine"
+    },
+    {
+      "id": 371346328,
+      "src": "70e456a7e081",
+      "ja": "世の中ってのは、不思議とうまく回るもんだね。",
+      "status": "Machine"
+    },
+    {
+      "id": 371346329,
+      "src": "137836cb9f32",
+      "ja": "まあ、また会う気がするけどね。",
+      "status": "Machine"
+    },
+    {
+      "id": 371346331,
+      "src": "c0485fe3f27d",
+      "ja": "次なんてない。",
+      "status": "Machine"
+    },
+    {
+      "id": 371346333,
+      "src": "79613f73b163",
+      "ja": "それはないね。",
+      "status": "Machine"
+    },
+    {
+      "id": 371346334,
+      "src": "b91d613f300c",
+      "ja": "ううん、やめとく。",
+      "status": "Machine"
+    },
+    {
+      "id": 371346335,
+      "src": "64dc814e3a6f",
+      "ja": "いい話だね。",
+      "status": "Machine"
+    }
+  ]
+}

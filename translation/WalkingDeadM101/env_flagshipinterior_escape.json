@@ -1,0 +1,1549 @@
+{
+  "schema": 1,
+  "set": "WalkingDeadM101",
+  "landb": "env_flagshipinterior_escape_english.landb",
+  "entries": [
+    {
+      "id": 373510329,
+      "src": "50ae74805c7e",
+      "ja": "{SternB}話を聞くべきだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373510331,
+      "src": "ac8fa77e4525",
+      "ja": "{AngryC}頼む……{FearB}下ろして……お願いだから、銃を下ろして！",
+      "status": "Machine"
+    },
+    {
+      "id": 373510440,
+      "src": "c70ae0b0d5b1",
+      "ja": "{FearC}頼むよ……",
+      "status": "Machine"
+    },
+    {
+      "id": 373510441,
+      "src": "3cf1aedd829a",
+      "ja": "{FearB}全部説明するから！",
+      "status": "Machine"
+    },
+    {
+      "id": 373510446,
+      "src": "36f52822ad2d",
+      "ja": "こいつは死ななきゃだめなんだって、わかってるでしょ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373510447,
+      "src": "5e0de6451735",
+      "ja": "{AngryB}このクソ野郎が弟を殺したんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373510448,
+      "src": "ab4e4544ff75",
+      "ja": "{AngryA}本気だよ、ミショーン。",
+      "status": "Machine"
+    },
+    {
+      "id": 373510543,
+      "src": "9f380a819ac7",
+      "ja": "本当に知らない。",
+      "status": "Machine"
+    },
+    {
+      "id": 373510544,
+      "src": "bce7a876e525",
+      "ja": "話し合おう。",
+      "status": "Machine"
+    },
+    {
+      "id": 373510560,
+      "src": "4d500e745996",
+      "ja": "もうグレッグじゃない！",
+      "status": "Machine"
+    },
+    {
+      "id": 373510561,
+      "src": "f899308bcfb4",
+      "ja": "殺すしかない……",
+      "status": "Machine"
+    },
+    {
+      "id": 373510562,
+      "src": "6567999a8594",
+      "ja": "［サムを引き離す］",
+      "status": "Machine"
+    },
+    {
+      "id": 373510613,
+      "src": "6fa73179389d",
+      "ja": "{FearA}残りの物資はどこにあるの？\u3000{DisgustA}弾の入ったかばんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373510614,
+      "src": "e360d3809953",
+      "ja": "{AngryA}{InquireA}ねえ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373510625,
+      "src": "a7d46a04ce27",
+      "ja": "{SternA}深呼吸して、いい？\u3000話を聞かせて。",
+      "status": "Machine"
+    },
+    {
+      "id": 373510630,
+      "src": "574f6d8635a1",
+      "ja": "{FearA}止まって！\u3000止まって！\u3000{AngryA}動くなって！",
+      "status": "Machine"
+    },
+    {
+      "id": 373510646,
+      "src": "86fd50bd7b65",
+      "ja": "{FearA}サム……？",
+      "status": "Machine"
+    },
+    {
+      "id": 373510647,
+      "src": "f1e6ed933511",
+      "ja": "{FearB}サム？",
+      "status": "Machine"
+    },
+    {
+      "id": 373510648,
+      "src": "a090b36c0929",
+      "ja": "{FearB}嘘、嘘、嘘。グレッグ！",
+      "status": "Machine"
+    },
+    {
+      "id": 373510678,
+      "src": "7ff3084bc189",
+      "ja": "{AngryA}下がって！",
+      "status": "Machine"
+    },
+    {
+      "id": 373510689,
+      "src": "023033868e61",
+      "ja": "{FearB}嫌！\u3000グレッグ、お願い……",
+      "status": "Machine"
+    },
+    {
+      "id": 373510705,
+      "src": "d49a75d1baa0",
+      "ja": "{AngryB}でたらめ言うな。",
+      "status": "Machine"
+    },
+    {
+      "id": 373510706,
+      "src": "cf927a9ddee7",
+      "ja": "{FearB}一度だけチャンスをくれ、お願いだ！",
+      "status": "Machine"
+    },
+    {
+      "id": 373510731,
+      "src": "8ce6ca4ebd1c",
+      "ja": "{SternA}サム、銃を下ろして。",
+      "status": "Machine"
+    },
+    {
+      "id": 373510754,
+      "src": "82a06cd57ae5",
+      "ja": "{InquireA}寝かせないと。",
+      "status": "Machine"
+    },
+    {
+      "id": 373510755,
+      "src": "c16052ee3e39",
+      "ja": "{FearA}大丈夫だからね、グレッグ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373510757,
+      "src": "5526c843fb28",
+      "ja": "{DisgustB}そんなこと言わないで！",
+      "status": "Machine"
+    },
+    {
+      "id": 373510758,
+      "src": "4803930ae2f9",
+      "ja": "{InquireA}血を止める物を探す。",
+      "status": "Machine"
+    },
+    {
+      "id": 373510770,
+      "src": "b4cb69b811cf",
+      "ja": "{SchemeA}よく切れそう。",
+      "status": "Machine"
+    },
+    {
+      "id": 373510777,
+      "src": "33d149c07ee3",
+      "ja": "{AngryA}外へ出ろ。今すぐだ！",
+      "status": "Machine"
+    },
+    {
+      "id": 373511016,
+      "src": "effddb113ff0",
+      "ja": "結束バンドを切る",
+      "status": "Machine"
+    },
+    {
+      "id": 373511032,
+      "src": "8bcfd5206283",
+      "ja": "{AngryB}一体何なんだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 373511034,
+      "src": "857650251258",
+      "ja": "{AngryB}お前のクソみてえな役立たずぶりも今日までだ。食わせてもらってる分は働け。",
+      "status": "Machine"
+    },
+    {
+      "id": 373511035,
+      "src": "65c3334e13c8",
+      "ja": "{AngryA}お前は何をやってんだ、ザカリー？\u3000ジョナスとヤる以外によ？",
+      "status": "Machine"
+    },
+    {
+      "id": 373511036,
+      "src": "536e79a8031a",
+      "ja": "{DisgustB}わかった、わかったよ。ランダル、とにかく――",
+      "status": "Machine"
+    },
+    {
+      "id": 373511037,
+      "src": "67e9b7ead459",
+      "ja": "{AngryB}そうだ。何もしてねえ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373511038,
+      "src": "9b3cb13e6c6e",
+      "ja": "{AngryB}ふざけるな。勝手に押し入ってくるんじゃない。",
+      "status": "Machine"
+    },
+    {
+      "id": 373511039,
+      "src": "4204e57b62f8",
+      "ja": "{ThinkingA}ジョナス。",
+      "status": "Machine"
+    },
+    {
+      "id": 373511040,
+      "src": "7bf487a44366",
+      "ja": "{SmugA}ほらな、ここじゃみんながボロ部屋暮らしってわけじゃねえ！\u3000{SlyA}ジョナスとザカリーは、この船で一番いい部屋をもらってる。{ThinkingA}先生にはそれだけの価値があるからな。いやあ、ほんとに働き者だからよ……",
+      "status": "Machine"
+    },
+    {
+      "id": 373511041,
+      "src": "946f1e8c87e8",
+      "ja": "{SmugA}ジョナス！",
+      "status": "Machine"
+    },
+    {
+      "id": 373511042,
+      "src": "24ef9415f343",
+      "ja": "仲間にずいぶんな扱いだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373511043,
+      "src": "2863cef7d531",
+      "ja": "さっさと済ませて。",
+      "status": "Machine"
+    },
+    {
+      "id": 373511044,
+      "src": "baf545a205f0",
+      "ja": "言われっぱなしでいいの、ザカリー？",
+      "status": "Machine"
+    },
+    {
+      "id": 373511045,
+      "src": "0fb2aaba18ee",
+      "ja": "{SmugA}そうされて当然のときだけさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373511046,
+      "src": "8bb57b16809c",
+      "ja": "{SternB}自分の仲間をこんなふうに扱うの？",
+      "status": "Machine"
+    },
+    {
+      "id": 373511047,
+      "src": "f866a133dbf9",
+      "ja": "{SternC}さっさと済ませてくれない？",
+      "status": "Machine"
+    },
+    {
+      "id": 373511049,
+      "src": "c52811d9d0a0",
+      "ja": "{DisgustA}あなたは口を出さないで。",
+      "status": "Machine"
+    },
+    {
+      "id": 373511050,
+      "src": "0622bd44d228",
+      "ja": "{InquireA}言われっぱなしでいいの、ザカリー？",
+      "status": "Machine"
+    },
+    {
+      "id": 373511051,
+      "src": "dd333a372b17",
+      "ja": "{SmugA}おやおや、ちったあ骨のあるとこを見せるじゃねえか。",
+      "status": "Machine"
+    },
+    {
+      "id": 373511052,
+      "src": "035865212585",
+      "ja": "{AngryB}なあ、何もかも俺一人でやるのは、もううんざりなんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373511053,
+      "src": "11cf19e2e737",
+      "ja": "{AngryA}お前はびくびくして泣き言ばかりだ。{AngryC}ここでやらなきゃならねえことをやる肝っ玉がねえからな。",
+      "status": "Machine"
+    },
+    {
+      "id": 373511054,
+      "src": "6b8acbba95d9",
+      "ja": "{AngryC}ほら、やれよ。こいつらに口を割らせろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373511057,
+      "src": "01dde448c9e4",
+      "ja": "{DisgustB}クソッ、銃の持ち方にまで口出しするなよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373511058,
+      "src": "7694d545b78a",
+      "ja": "{SternA}引き金に指をかけたままにしないほうがいい。",
+      "status": "Machine"
+    },
+    {
+      "id": 373511059,
+      "src": "e4630b06f5fc",
+      "ja": "{AngryA}だったら、話してよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373511060,
+      "src": "710c7fccb09b",
+      "ja": "{SternB}あんたを助けようとしてるだけ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373511061,
+      "src": "3e9e57d56123",
+      "ja": "{AngryA}誰かをケガさせることになる。",
+      "status": "Machine"
+    },
+    {
+      "id": 373511064,
+      "src": "69f98338986e",
+      "ja": "{SternB}ランダルがクソ野郎だからって、あんたまでそうなることはない。",
+      "status": "Machine"
+    },
+    {
+      "id": 373511065,
+      "src": "1ff287503f74",
+      "ja": "{FearA}お願い――みんな落ち着こうよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373511066,
+      "src": "3825e58b75d4",
+      "ja": "{AngryA}おい。言われっぱなしでいいのか、ザカリー？",
+      "status": "Machine"
+    },
+    {
+      "id": 373511067,
+      "src": "3f68116567ab",
+      "ja": "{SmugA}その女、お前のことをなめてるみてえだぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373511076,
+      "src": "5f28effbf2ac",
+      "ja": "{SternB}その銃をどけろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373511084,
+      "src": "a62ae01ef96b",
+      "ja": "{AngryB}おい、ここを仕切ってんのは誰だ？\u3000お前か、その女か？",
+      "status": "Machine"
+    },
+    {
+      "id": 373511086,
+      "src": "2c3fa76798a1",
+      "ja": "{DisgustA}答えが欲しいの？\u3000{AngryA}だったら私と話して！",
+      "status": "Machine"
+    },
+    {
+      "id": 373511092,
+      "src": "dadd13ed95f1",
+      "ja": "{SternA}敵同士になる必要はない。{AngryA}こんなこと、しなくていい！",
+      "status": "Machine"
+    },
+    {
+      "id": 373511100,
+      "src": "dcef6db5e8c7",
+      "ja": "{AngryA}その子に構うな！\u3000{SternA}誰かを脅したいなら、私を脅せ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373511103,
+      "src": "29838eb84622",
+      "ja": "{AngryA}これでいいと思ってんのか？",
+      "status": "Machine"
+    },
+    {
+      "id": 373511104,
+      "src": "b61a123a8958",
+      "ja": "{FearA}サム！",
+      "status": "Machine"
+    },
+    {
+      "id": 373511105,
+      "src": "6797c233b3bc",
+      "ja": "{DisgustB}グレッグ、だめ。大丈夫だから。",
+      "status": "Machine"
+    },
+    {
+      "id": 373511108,
+      "src": "89125c1d21f5",
+      "ja": "{AngryB}さっさと何とかしろ、クソが！",
+      "status": "Machine"
+    },
+    {
+      "id": 373511126,
+      "src": "f90dea48861e",
+      "ja": "{SadA}だめ――これ、ほどかなきゃ！",
+      "status": "Machine"
+    },
+    {
+      "id": 373511127,
+      "src": "83feb6c675c3",
+      "ja": "{FearA}助けなきゃ！",
+      "status": "Machine"
+    },
+    {
+      "id": 373511128,
+      "src": "1ec9cf37b857",
+      "ja": "{InquireA}頑張って、グレッグ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373511129,
+      "src": "decaa98a4aa9",
+      "ja": "{SternB}ひどくなってる。",
+      "status": "Machine"
+    },
+    {
+      "id": 373511130,
+      "src": "a1dba4a49e4d",
+      "ja": "{SternB}だめ……手が届かない――",
+      "status": "Machine"
+    },
+    {
+      "id": 373511131,
+      "src": "9b813a27d0a3",
+      "ja": "{FearB}そうは思えないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373511138,
+      "src": "caf82815cbdb",
+      "ja": "{DisgustA}このままじゃ……",
+      "status": "Machine"
+    },
+    {
+      "id": 373511139,
+      "src": "355d72f475f1",
+      "ja": "{SadA}あいつらになっちゃう。",
+      "status": "Machine"
+    },
+    {
+      "id": 373511142,
+      "src": "9f4ea96c6743",
+      "ja": "{SadA}本当にごめん、サム。",
+      "status": "Machine"
+    },
+    {
+      "id": 373511143,
+      "src": "f0823f8afa7c",
+      "ja": "{SternB}すぐにそうなる。時間はあまりない。",
+      "status": "Machine"
+    },
+    {
+      "id": 373511144,
+      "src": "1d3b1c13f4b0",
+      "ja": "{FearB}そんな……",
+      "status": "Machine"
+    },
+    {
+      "id": 373511145,
+      "src": "506315cde95e",
+      "ja": "{SternC}誰でもウォーカーになる。必ず。",
+      "status": "Machine"
+    },
+    {
+      "id": 373511146,
+      "src": "3bde98c4a361",
+      "ja": "{SternA}覚悟して。",
+      "status": "Machine"
+    },
+    {
+      "id": 373511150,
+      "src": "1d3b1c13f4b0",
+      "ja": "{FearB}そんな……",
+      "status": "Machine"
+    },
+    {
+      "id": 373511152,
+      "src": "efc942eda2bf",
+      "ja": "{SadB}無理……無理だよ……もうちょっとだけ……お願い。",
+      "status": "Machine"
+    },
+    {
+      "id": 373511156,
+      "src": "77e4b3a68fe3",
+      "ja": "{SadA}もう少しだけ時間をちょうだい。",
+      "status": "Machine"
+    },
+    {
+      "id": 373511157,
+      "src": "649794662c59",
+      "ja": "{SadA}弟に見えるのはわかる。{SternA}でも、あれはグレッグじゃない。もう違うんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373511158,
+      "src": "2c1f5b6c3bee",
+      "ja": "{SadA}でも、なんでそんなに……？",
+      "status": "Machine"
+    },
+    {
+      "id": 373511159,
+      "src": "e01894ce8eea",
+      "ja": "{SternB}片をつけなきゃ。終わらせるんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373511160,
+      "src": "77e4b3a68fe3",
+      "ja": "{SadA}もう少しだけ時間をちょうだい。",
+      "status": "Machine"
+    },
+    {
+      "id": 373511163,
+      "src": "77e4b3a68fe3",
+      "ja": "{SadA}もう少しだけ時間をちょうだい。",
+      "status": "Machine"
+    },
+    {
+      "id": 373511164,
+      "src": "893cd141e56d",
+      "ja": "{AngryB}放して！\u3000私はただ――",
+      "status": "Machine"
+    },
+    {
+      "id": 373511165,
+      "src": "77e4b3a68fe3",
+      "ja": "{SadA}もう少しだけ時間をちょうだい。",
+      "status": "Machine"
+    },
+    {
+      "id": 373511168,
+      "src": "7b493aa0efe4",
+      "ja": "{AngryC}押さえて！",
+      "status": "Machine"
+    },
+    {
+      "id": 373511169,
+      "src": "07a5a7a8b800",
+      "ja": "{SadC}ごめんね、グレッグ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373511173,
+      "src": "40b7d8e52bec",
+      "ja": "{FearC}何なんだよ、これ？",
+      "status": "Machine"
+    },
+    {
+      "id": 373511174,
+      "src": "5ee6725e56bb",
+      "ja": "{ThinkingB}あんたが殺した！",
+      "status": "Machine"
+    },
+    {
+      "id": 373511176,
+      "src": "d6b7294d8370",
+      "ja": "{AngryD}そんなの関係あると思ってんの？",
+      "status": "Machine"
+    },
+    {
+      "id": 373511177,
+      "src": "635f625a2558",
+      "ja": "{AngryB}{body-rHandUp}あんたが撃ったんだよ、このクソ野郎！",
+      "status": "Machine"
+    },
+    {
+      "id": 373511180,
+      "src": "57a80da66042",
+      "ja": "{ThinkingA}その子に何があったの？",
+      "status": "Machine"
+    },
+    {
+      "id": 373511181,
+      "src": "92bab21fd669",
+      "ja": "{DisgustA}わざとじゃなかったんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373511182,
+      "src": "6f5fd1938b41",
+      "ja": "{FearB}お願いだ……",
+      "status": "Machine"
+    },
+    {
+      "id": 373511183,
+      "src": "cbf9aeaebdce",
+      "ja": "{SternA}落ち着いて、サム。",
+      "status": "Machine"
+    },
+    {
+      "id": 373511184,
+      "src": "d66eea49cce1",
+      "ja": "{AngryB}なんで？\u3000こいつは人殺しだよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 373511186,
+      "src": "e6dcc3c6989f",
+      "ja": "{FearA}事故だったんだ、{SadA}誓うよ――本当に誓う！",
+      "status": "Machine"
+    },
+    {
+      "id": 373511196,
+      "src": "cb9f8e1678d9",
+      "ja": "{SadB}お願いだ……お願いだから、やめて、やめて、やめてくれ。お願いだ……",
+      "status": "Machine"
+    },
+    {
+      "id": 373511202,
+      "src": "2367389ff30e",
+      "ja": "{SternA}お前を待ってる患者がいるんじゃねえのか？",
+      "status": "Machine"
+    },
+    {
+      "id": 373511205,
+      "src": "cea476c02f31",
+      "ja": "{AngryB}場所を教えて。今すぐ！",
+      "status": "Machine"
+    },
+    {
+      "id": 373511212,
+      "src": "525c74f6515f",
+      "ja": "{HappyA}アレックスのことを考えて！\u3000あんたはあの子のヒーローなんだから！\u3000{SadA}あんたがいなくなったら、あの子どうするの？",
+      "status": "Machine"
+    },
+    {
+      "id": 373511213,
+      "src": "ee102bdcd551",
+      "ja": "{SadA}ううん、ヒーローだよ……ヒーローだってば、グレッグ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373511214,
+      "src": "93aec1f99fce",
+      "ja": "{SadB}がんばって、グレッグ！\u3000{SadC}ねえ、死なないで。お願いだから、死なないで。",
+      "status": "Machine"
+    },
+    {
+      "id": 373511215,
+      "src": "6b0d2da929ab",
+      "ja": "{FearB}大した……ヒーローじゃないな。",
+      "status": "Machine"
+    },
+    {
+      "id": 373511216,
+      "src": "39758165c9b2",
+      "ja": "{SternB}これで出血を抑えられるかも……",
+      "status": "Machine"
+    },
+    {
+      "id": 373511219,
+      "src": "3b01821b8bba",
+      "ja": "{ThinkingA}うまくいってねえみたいだな、え？",
+      "status": "Machine"
+    },
+    {
+      "id": 373511220,
+      "src": "6bb2c2d61d7f",
+      "ja": "その銃をどけろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373511223,
+      "src": "5f1e25897b7d",
+      "ja": "{AngryA}さあ、やれ！",
+      "status": "Machine"
+    },
+    {
+      "id": 373511224,
+      "src": "f9f5ea0e3a79",
+      "ja": "{AngryA}ああ？",
+      "status": "Machine"
+    },
+    {
+      "id": 373511225,
+      "src": "4102ff70e157",
+      "ja": "最後のチャンスだぞ、ザカリー！",
+      "status": "Machine"
+    },
+    {
+      "id": 373511226,
+      "src": "634ca301eb29",
+      "ja": "{AngryC}しっかりしやがれ、ザカリー！",
+      "status": "Machine"
+    },
+    {
+      "id": 373511227,
+      "src": "f1ac6316e993",
+      "ja": "{SternB}何をぐずぐずしてやがる？",
+      "status": "Machine"
+    },
+    {
+      "id": 373511228,
+      "src": "4de6c5fa3624",
+      "ja": "{AngryA}やめろ！",
+      "status": "Machine"
+    },
+    {
+      "id": 373511229,
+      "src": "4102ff70e157",
+      "ja": "最後のチャンスだぞ、ザカリー！",
+      "status": "Machine"
+    },
+    {
+      "id": 373511230,
+      "src": "4102ff70e157",
+      "ja": "最後のチャンスだぞ、ザカリー！",
+      "status": "Machine"
+    },
+    {
+      "id": 373511231,
+      "src": "4102ff70e157",
+      "ja": "最後のチャンスだぞ、ザカリー！",
+      "status": "Machine"
+    },
+    {
+      "id": 373511232,
+      "src": "742a8af06c34",
+      "ja": "{FearB}お願い！\u3000みんなを放して。",
+      "status": "Machine"
+    },
+    {
+      "id": 373511241,
+      "src": "df8685971967",
+      "ja": "{SadB}お願い、がんばって。",
+      "status": "Machine"
+    },
+    {
+      "id": 373511244,
+      "src": "9c93f37e737d",
+      "ja": "{SadCX}まだだめ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373511246,
+      "src": "146f2d4a1b25",
+      "ja": "{SadA}まだ行かせられないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373511247,
+      "src": "b01d81087dda",
+      "ja": "{SadC}グレッグ……",
+      "status": "Machine"
+    },
+    {
+      "id": 373511248,
+      "src": "6aaf094af1e2",
+      "ja": "{FearA}無理だよ……",
+      "status": "Machine"
+    },
+    {
+      "id": 373511253,
+      "src": "5a57d01bd457",
+      "ja": "{SternB}お前だったら、こんなクソみてえなざまは我慢しねえよな、絶対。",
+      "status": "Machine"
+    },
+    {
+      "id": 373511254,
+      "src": "1989c8a8f33e",
+      "ja": "{SmugA}クソ野郎だって言われたことない？",
+      "status": "Machine"
+    },
+    {
+      "id": 373511256,
+      "src": "239a87f33a2e",
+      "ja": "{AngryB}そりゃ、俺がやるべきクソ仕事をやってるからさ。{ThinkingA}だがな、もうやめだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373511257,
+      "src": "e281f3ab7c52",
+      "ja": "{AngryB}ザカリー、今度はお前の番だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373511258,
+      "src": "5a845dd3c7c7",
+      "ja": "{SternB}放っておいてやれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373511259,
+      "src": "3a7203a5b254",
+      "ja": "{SmugA}そいつは願ったりかなったりだろうよ――なあ、ザカリー？\u3000{AngryA}一日中ジョナスの部屋に座って、ユニコーンだか何だかの絵でも描いてりゃいいんだからな。",
+      "status": "Machine"
+    },
+    {
+      "id": 373511260,
+      "src": "42159e8509cd",
+      "ja": "{AngryB}だが、そうはいかねえ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373511261,
+      "src": "45c61c200901",
+      "ja": "{SternB}話せることは全部話した。",
+      "status": "Machine"
+    },
+    {
+      "id": 373511262,
+      "src": "27b9e0da0539",
+      "ja": "{SternB}そうかい？\u3000じゃあ、ザカリーなら違う話を聞き出せるか、試してみようじゃねえか。",
+      "status": "Machine"
+    },
+    {
+      "id": 373511263,
+      "src": "cabeffa35bb1",
+      "ja": "{AngryB}こんなの無意味だ、ランダル！",
+      "status": "Machine"
+    },
+    {
+      "id": 373511264,
+      "src": "69ef2243befa",
+      "ja": "{SternA}お前には甘くしすぎたな、ザカリー。今度はお前の番だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373511268,
+      "src": "34f9972560e2",
+      "ja": "{SmugA}気をつけろよ。その女にあんまり近づくんじゃねえぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373511270,
+      "src": "6d7ee07e5068",
+      "ja": "{FearA}あなたが落ち着くなら、僕も落ち着く。",
+      "status": "Machine"
+    },
+    {
+      "id": 373511273,
+      "src": "008dfafc8594",
+      "ja": "{DisgustA}わかってる、でも――",
+      "status": "Machine"
+    },
+    {
+      "id": 373511275,
+      "src": "7a98cc6f0dd0",
+      "ja": "{SternA}ランダルを追い出して！\u3000{InquireA}そうしたら、いくらでも話す。いい？",
+      "status": "Machine"
+    },
+    {
+      "id": 373511276,
+      "src": "2c9034a0dc9c",
+      "ja": "{DisgustB}何をしてるかくらい、わかってるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373511279,
+      "src": "fb263ee23849",
+      "ja": "{InquireA}これなら使えそう。",
+      "status": "Machine"
+    },
+    {
+      "id": 373511280,
+      "src": "503f4463db5c",
+      "ja": "{AngryA}誰かのシャツだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373511281,
+      "src": "cee1acf5e273",
+      "ja": "{InquireA}手を貸して。",
+      "status": "Machine"
+    },
+    {
+      "id": 373511282,
+      "src": "89d06844134e",
+      "ja": "{AngryB}この部屋からは出さないよ、このクソ野郎！",
+      "status": "Machine"
+    },
+    {
+      "id": 373511286,
+      "src": "5199a38c08df",
+      "ja": "あんたはクソ野郎だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373511287,
+      "src": "ed9b025cc0b5",
+      "ja": "放っておいてやれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373511288,
+      "src": "a644de231e09",
+      "ja": "こんなの全部無意味だ！",
+      "status": "Machine"
+    },
+    {
+      "id": 373511289,
+      "src": "e345ce7e5c9d",
+      "ja": "あんたを助けたいだけ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373511290,
+      "src": "cc8dff887f01",
+      "ja": "誰かをケガさせることになる！",
+      "status": "Machine"
+    },
+    {
+      "id": 373511291,
+      "src": "fbfc8918930b",
+      "ja": "ランダルの真似はしないで。",
+      "status": "Machine"
+    },
+    {
+      "id": 373511292,
+      "src": "4255cebc6367",
+      "ja": "こんなこと、しなくていい。",
+      "status": "Machine"
+    },
+    {
+      "id": 373511293,
+      "src": "9e70dcc1264c",
+      "ja": "ランダルを追い出して！",
+      "status": "Machine"
+    },
+    {
+      "id": 373511294,
+      "src": "a90f10fa6d2e",
+      "ja": "サムに構うな！",
+      "status": "Machine"
+    },
+    {
+      "id": 373511298,
+      "src": "057bfcb9a682",
+      "ja": "寝かせる",
+      "status": "Machine"
+    },
+    {
+      "id": 373511299,
+      "src": "25ebaa644885",
+      "ja": "シャツを使う",
+      "status": "Machine"
+    },
+    {
+      "id": 373511300,
+      "src": "e2e046944cce",
+      "ja": "ごめん。",
+      "status": "Machine"
+    },
+    {
+      "id": 373511301,
+      "src": "5dba0389f517",
+      "ja": "すぐにそうなる。",
+      "status": "Machine"
+    },
+    {
+      "id": 373511302,
+      "src": "209b08f5d2c9",
+      "ja": "みんなウォーカーになる。",
+      "status": "Machine"
+    },
+    {
+      "id": 373511303,
+      "src": "552b42d34960",
+      "ja": "{SternB}ちょうどいい場所があるぜ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373511306,
+      "src": "996c9c4b6e0b",
+      "ja": "{SmugA}俺がどんな連中を相手にしてるか、わかるだろ？",
+      "status": "Machine"
+    },
+    {
+      "id": 373511307,
+      "src": "7df3f578eea8",
+      "ja": "{AngryB}いいや！\u3000俺は何もしねえ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373511308,
+      "src": "e3e684ee7bf9",
+      "ja": "{DisgustA}ねえ、何をする気か知らないけど、ランダル――",
+      "status": "Machine"
+    },
+    {
+      "id": 373511310,
+      "src": "dc32d1666c98",
+      "ja": "{AngryA}黙れよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 373511311,
+      "src": "8d2aced5a280",
+      "ja": "{SternA}なら、証明して。",
+      "status": "Machine"
+    },
+    {
+      "id": 373511312,
+      "src": "10c9a282bb43",
+      "ja": "{FearA}僕はあいつとは違う。",
+      "status": "Machine"
+    },
+    {
+      "id": 373511314,
+      "src": "64a207e7ca72",
+      "ja": "{SternA}なら、引き金から指を離して。",
+      "status": "Machine"
+    },
+    {
+      "id": 373511315,
+      "src": "30e3eb4381af",
+      "ja": "{SternB}なら、銃を下ろして。",
+      "status": "Machine"
+    },
+    {
+      "id": 373511316,
+      "src": "af34a92a8ecf",
+      "ja": "{HappyA}そうだ、それでいい。",
+      "status": "Machine"
+    },
+    {
+      "id": 373511317,
+      "src": "945f5def1e96",
+      "ja": "{FearA}わかった。わかったよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373511321,
+      "src": "5e4cccc1f059",
+      "ja": "{AngryC}グルルル……",
+      "status": "Machine"
+    },
+    {
+      "id": 373511323,
+      "src": "348a5c119a4a",
+      "ja": "{FearA}頼むよ……",
+      "status": "Machine"
+    },
+    {
+      "id": 373511324,
+      "src": "aa841f4ae9cc",
+      "ja": "{SadB}お願いだ、やめてくれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373511325,
+      "src": "349b306476f1",
+      "ja": "{FearC}もう……やめて。",
+      "status": "Machine"
+    },
+    {
+      "id": 373511326,
+      "src": "5acd34b9b20a",
+      "ja": "{FearB}あ、あの、僕は――",
+      "status": "Machine"
+    },
+    {
+      "id": 373511328,
+      "src": "e9bfe3b70d9b",
+      "ja": "{FearA}お願い、誰もケガなんかしなくていいでしょ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373511333,
+      "src": "4e84b8359bea",
+      "ja": "シャツ",
+      "status": "Machine"
+    },
+    {
+      "id": 373511334,
+      "src": "bf80c548d5d7",
+      "ja": "割れた鏡",
+      "status": "Machine"
+    },
+    {
+      "id": 373511336,
+      "src": "3e21b6da3302",
+      "ja": "ドライバー",
+      "status": "Machine"
+    },
+    {
+      "id": 373511337,
+      "src": "cf65c040e3f0",
+      "ja": "ザカリー",
+      "status": "Machine"
+    },
+    {
+      "id": 373511343,
+      "src": "f8329b194b68",
+      "ja": "{AngryB}ちくしょう、ザカリー！\u3000これでやりすぎなのはどっちだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 373511345,
+      "src": "f09958e6d61b",
+      "ja": "何だ、こんなクズに同情してんのか？",
+      "status": "Machine"
+    },
+    {
+      "id": 373511346,
+      "src": "e9d058458276",
+      "ja": "そうだぜ、ザカリー、言われっぱなしでいいのか？",
+      "status": "Machine"
+    },
+    {
+      "id": 373511347,
+      "src": "cb5975af6fec",
+      "ja": "さあな、ザカリー。その女のほうが、お前よりわかってるのかもしれねえぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373511348,
+      "src": "285dcac78cc5",
+      "ja": "いや、こいつは本当にわかってねえ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373511349,
+      "src": "d6fdb975ba90",
+      "ja": "そうだよなあ、ザカリー。",
+      "status": "Machine"
+    },
+    {
+      "id": 373511351,
+      "src": "ce82ca2c9fb4",
+      "ja": "{AngryB}この部屋からは出さないよ、このクズ野郎！",
+      "status": "Machine"
+    },
+    {
+      "id": 373511352,
+      "src": "25bb435d88cd",
+      "ja": "{SternB}弾のありかを知ってたら、とっくに話してる。",
+      "status": "Machine"
+    },
+    {
+      "id": 373511355,
+      "src": "6cc0b2568e13",
+      "ja": "もう逝ったよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373511359,
+      "src": "9db0da90670c",
+      "ja": "グレッグ",
+      "status": "Machine"
+    },
+    {
+      "id": 373511361,
+      "src": "80d3cf327e42",
+      "ja": "うわっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 373511362,
+      "src": "e113bb454506",
+      "ja": "そんなつもりじゃ――そんなつもりじゃ……",
+      "status": "Machine"
+    },
+    {
+      "id": 373511364,
+      "src": "f78dc865dd33",
+      "ja": "緩んだパイプ",
+      "status": "Machine"
+    },
+    {
+      "id": 373511365,
+      "src": "ab78b61aa1b7",
+      "ja": "壁から外す",
+      "status": "Machine"
+    },
+    {
+      "id": 373511398,
+      "src": "1cc5a80818fc",
+      "ja": "私がほどくあいだ、血を止めてて……だめ……",
+      "status": "Machine"
+    },
+    {
+      "id": 373511399,
+      "src": "2af8d1790cdb",
+      "ja": "お前がノーマにどんなでたらめを吹き込んだかなんて、知ったこっちゃねえんだよ。答えを聞き出せって言ってんだ！\u3000今すぐだ！",
+      "status": "Machine"
+    },
+    {
+      "id": 373511400,
+      "src": "e5bd45b5673c",
+      "ja": "二度言わせるな。",
+      "status": "Machine"
+    },
+    {
+      "id": 373511402,
+      "src": "78bf68f2be24",
+      "ja": "ノーマはここにいねえんだよ、クソが！\u3000答えを聞き出せって言っただろ！",
+      "status": "Machine"
+    },
+    {
+      "id": 373511403,
+      "src": "4835c10a0eef",
+      "ja": "でも、ノーマが――",
+      "status": "Machine"
+    },
+    {
+      "id": 373511412,
+      "src": "185d66515d5a",
+      "ja": "{FearC}{body-A}嘘でしょ、{SadD}グレッグ……",
+      "status": "Machine"
+    },
+    {
+      "id": 373511413,
+      "src": "9be7c3c0ef24",
+      "ja": "{body-A}{SadA}グレッグ！\u3000{FearB}ああ、クソッ……{SadC}ミショーン！",
+      "status": "Machine"
+    },
+    {
+      "id": 373511414,
+      "src": "86fd50bd7b65",
+      "ja": "{FearA}サム……？",
+      "status": "Machine"
+    },
+    {
+      "id": 373511415,
+      "src": "17d94525ac9f",
+      "ja": "{SadB}{body-A}お願い、{FearB}助けて！",
+      "status": "Machine"
+    },
+    {
+      "id": 373511417,
+      "src": "e69bd68803eb",
+      "ja": "{SadD}お願い……",
+      "status": "Machine"
+    },
+    {
+      "id": 373511418,
+      "src": "7280a05376bb",
+      "ja": "こんなに怖かったことなんて、なかった……",
+      "status": "Machine"
+    },
+    {
+      "id": 373511420,
+      "src": "06fca7dbd1db",
+      "ja": "{body-A}{SadA}助けて、{FearA}お願い！",
+      "status": "Machine"
+    },
+    {
+      "id": 373511422,
+      "src": "33e171f8e5e6",
+      "ja": "血を止めなきゃ！",
+      "status": "Machine"
+    },
+    {
+      "id": 373511423,
+      "src": "76ca5760ff2a",
+      "ja": "動かないで――動いちゃだめ！",
+      "status": "Machine"
+    },
+    {
+      "id": 373511424,
+      "src": "381ada34861d",
+      "ja": "絶対に助けるから！",
+      "status": "Machine"
+    },
+    {
+      "id": 373511425,
+      "src": "86439f224125",
+      "ja": "ねえ、しっかりして！",
+      "status": "Machine"
+    },
+    {
+      "id": 373511426,
+      "src": "9fda30241d54",
+      "ja": "愛してる。",
+      "status": "Machine"
+    },
+    {
+      "id": 373511427,
+      "src": "7136f313f832",
+      "ja": "嫌！\u3000嘘、嫌だ！",
+      "status": "Machine"
+    },
+    {
+      "id": 373511428,
+      "src": "659cdec8ad58",
+      "ja": "危ない！",
+      "status": "Machine"
+    },
+    {
+      "id": 373511429,
+      "src": "849778210134",
+      "ja": "負けないで、グレッグ！",
+      "status": "Machine"
+    },
+    {
+      "id": 373511430,
+      "src": "41548300e8ad",
+      "ja": "こんなの嘘だよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 373511431,
+      "src": "d6393bd91ed8",
+      "ja": "こんなのありえないでしょ、クソッ！",
+      "status": "Machine"
+    },
+    {
+      "id": 373511434,
+      "src": "80d3cf327e42",
+      "ja": "うわっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 373511437,
+      "src": "f8329b194b68",
+      "ja": "{AngryB}ちくしょう、ザカリー！\u3000これでやりすぎなのはどっちだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 373511439,
+      "src": "33d149c07ee3",
+      "ja": "{AngryA}外へ出ろ。今すぐだ！",
+      "status": "Machine"
+    },
+    {
+      "id": 373511441,
+      "src": "4de6c5fa3624",
+      "ja": "{AngryA}やめろ！",
+      "status": "Machine"
+    },
+    {
+      "id": 373511442,
+      "src": "86fd50bd7b65",
+      "ja": "{FearA}サム……？",
+      "status": "Machine"
+    },
+    {
+      "id": 373511443,
+      "src": "a090b36c0929",
+      "ja": "{FearB}嘘、嘘、嘘。グレッグ！",
+      "status": "Machine"
+    },
+    {
+      "id": 373511444,
+      "src": "83feb6c675c3",
+      "ja": "{FearA}助けなきゃ！",
+      "status": "Machine"
+    },
+    {
+      "id": 373511466,
+      "src": "e6dcc3c6989f",
+      "ja": "{FearA}事故だったんだ、{SadA}誓うよ――本当に誓う！",
+      "status": "Machine"
+    },
+    {
+      "id": 373511472,
+      "src": "ce82ca2c9fb4",
+      "ja": "{AngryB}この部屋からは出さないよ、このクズ野郎！",
+      "status": "Machine"
+    },
+    {
+      "id": 373511474,
+      "src": "5e0de6451735",
+      "ja": "{AngryB}このクソ野郎が弟を殺したんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373511475,
+      "src": "36f52822ad2d",
+      "ja": "こいつは死ななきゃだめなんだって、わかってるでしょ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373511477,
+      "src": "ab4e4544ff75",
+      "ja": "{AngryA}本気だよ、ミショーン。",
+      "status": "Machine"
+    },
+    {
+      "id": 373511478,
+      "src": "cb9f8e1678d9",
+      "ja": "{SadB}お願いだ……お願いだから、やめて、やめて、やめてくれ。お願いだ……",
+      "status": "Machine"
+    },
+    {
+      "id": 373511488,
+      "src": "987803bf9c44",
+      "ja": "［サムに殺させる］",
+      "status": "Machine"
+    },
+    {
+      "id": 373511489,
+      "src": "0d4e7af52eb4",
+      "ja": "［止める］",
+      "status": "Machine"
+    },
+    {
+      "id": 373511490,
+      "src": "b59c9eb14392",
+      "ja": "お願いだから、やめて、やめて、やめてくれ。お願いだ……",
+      "status": "Machine"
+    },
+    {
+      "id": 373511499,
+      "src": "df53126f9b22",
+      "ja": "銃を下ろして。",
+      "status": "Machine"
+    },
+    {
+      "id": 373511500,
+      "src": "85e1ac652367",
+      "ja": "話を聞こう。",
+      "status": "Machine"
+    },
+    {
+      "id": 373511501,
+      "src": "f946db0c6c93",
+      "ja": "事故なんかじゃない。",
+      "status": "Machine"
+    },
+    {
+      "id": 373511503,
+      "src": "c70ae0b0d5b1",
+      "ja": "{FearC}頼むよ……",
+      "status": "Machine"
+    },
+    {
+      "id": 373511504,
+      "src": "50ae74805c7e",
+      "ja": "{SternB}話を聞くべきだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373511508,
+      "src": "8ce6ca4ebd1c",
+      "ja": "{SternA}サム、銃を下ろして。",
+      "status": "Machine"
+    },
+    {
+      "id": 373511512,
+      "src": "d66eea49cce1",
+      "ja": "{AngryB}なんで？\u3000こいつは人殺しだよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 373511513,
+      "src": "c70ae0b0d5b1",
+      "ja": "{FearC}頼むよ……",
+      "status": "Machine"
+    },
+    {
+      "id": 373511514,
+      "src": "c70ae0b0d5b1",
+      "ja": "{FearC}頼むよ……",
+      "status": "Machine"
+    },
+    {
+      "id": 373511515,
+      "src": "e4b188146266",
+      "ja": "外に誰かいる。",
+      "status": "Machine"
+    },
+    {
+      "id": 373511516,
+      "src": "c27e6057fe4a",
+      "ja": "行こう。",
+      "status": "Machine"
+    },
+    {
+      "id": 373511517,
+      "src": "289a9c9cffb7",
+      "ja": "刺す",
+      "status": "Machine"
+    },
+    {
+      "id": 373511518,
+      "src": "d554963b42a9",
+      "ja": "ウォーカーになるんだよ、サム。",
+      "status": "Machine"
+    },
+    {
+      "id": 373511519,
+      "src": "2e4381422a1f",
+      "ja": "まだ終わってない。",
+      "status": "Machine"
+    },
+    {
+      "id": 373511520,
+      "src": "b4a1b9500136",
+      "ja": "来るよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373511521,
+      "src": "3daed7583078",
+      "ja": "奴らが来る。",
+      "status": "Machine"
+    },
+    {
+      "id": 373511522,
+      "src": "d1e9567da9a8",
+      "ja": "殴る",
+      "status": "Machine"
+    },
+    {
+      "id": 373511523,
+      "src": "659cdec8ad58",
+      "ja": "危ない！",
+      "status": "Machine"
+    },
+    {
+      "id": 373511524,
+      "src": "849778210134",
+      "ja": "負けないで、グレッグ！",
+      "status": "Machine"
+    },
+    {
+      "id": 373511525,
+      "src": "b59c9eb14392",
+      "ja": "お願いだから、やめて、やめて、やめてくれ。お願いだ……",
+      "status": "Machine"
+    }
+  ]
+}

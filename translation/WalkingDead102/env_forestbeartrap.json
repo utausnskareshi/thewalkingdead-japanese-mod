@@ -1,0 +1,1651 @@
+{
+  "schema": 1,
+  "set": "WalkingDead102",
+  "landb": "env_forestbeartrap_english.landb",
+  "entries": [
+    {
+      "id": 310390801,
+      "src": "68693cfade42",
+      "ja": "リー、正気か！？\u3000ふざけてんじゃねえ、ほかの手を試せ！！",
+      "status": "Machine"
+    },
+    {
+      "id": 310390805,
+      "src": "aa531443153c",
+      "ja": "{surprisedA}噛まれた？\u3000違うよ！\u3000本当だって！",
+      "status": "Machine"
+    },
+    {
+      "id": 310390809,
+      "src": "cfa760553894",
+      "ja": "{disgustA}一体どうやったら、こんなに血が出るんだ？\u3000{fearB}噛まれたのか？",
+      "status": "Machine"
+    },
+    {
+      "id": 310390810,
+      "src": "1e9ed0e13710",
+      "ja": "{fearA}あれだけ血が出て、わめき声まで上げてりゃ……{fearB}すぐに囲まれちまうぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310390813,
+      "src": "a67978535c02",
+      "ja": "{fearB}ああ、どうしよう、どうしよう……",
+      "status": "Machine"
+    },
+    {
+      "id": 310390814,
+      "src": "558d8b468502",
+      "ja": "{fearB}こんなこと、あるわけない！",
+      "status": "Machine"
+    },
+    {
+      "id": 310390815,
+      "src": "7f7bd1deede6",
+      "ja": "{fearB}ねえ、何とかしてよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310390816,
+      "src": "b0cfb3e06526",
+      "ja": "{fearB}なんでこんなことをする奴がいるんだよ！？",
+      "status": "Machine"
+    },
+    {
+      "id": 310390817,
+      "src": "30cdd65cfa3b",
+      "ja": "{fearB}ああ、神様……死なせちゃだめだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310390821,
+      "src": "80178e5d752e",
+      "ja": "{sadC}わ……わかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 310390822,
+      "src": "e2f8527fb27c",
+      "ja": "{sadA}落ち着くんだ。俺たちが何とか助け出す。",
+      "status": "Machine"
+    },
+    {
+      "id": 310390823,
+      "src": "1b918358fef3",
+      "ja": "{sadC}ああ、クソ。わかったよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310390824,
+      "src": "379cca8034a4",
+      "ja": "{angryA}おい、君はゾンビを見張っててくれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310390825,
+      "src": "4ee9f19c9856",
+      "ja": "{angryC}黙れ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310390826,
+      "src": "69ee2a990d8e",
+      "ja": "{fearD}ふざけんなよ！\u3000いいから先生を助けてよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310390852,
+      "src": "604fdcde8469",
+      "ja": "ぐあああああああっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310390853,
+      "src": "2f3a4c6b5f22",
+      "ja": "ああ、なんてこった。",
+      "status": "Machine"
+    },
+    {
+      "id": 310390856,
+      "src": "960ecb77897a",
+      "ja": "ちくしょおおおおっ！！！",
+      "status": "Machine"
+    },
+    {
+      "id": 310390858,
+      "src": "8d77f5c98adb",
+      "ja": "{fearC}もう一発だ、リー。",
+      "status": "Machine"
+    },
+    {
+      "id": 310390874,
+      "src": "42f286c1a4ba",
+      "ja": "外してくれ！！\u3000外せ、ちくしょう、早く外してくれ！！",
+      "status": "Machine"
+    },
+    {
+      "id": 310390876,
+      "src": "cd2db033d230",
+      "ja": "早く……頼む、早く……",
+      "status": "Machine"
+    },
+    {
+      "id": 310390877,
+      "src": "235b010cb9e9",
+      "ja": "ぐうううっ……",
+      "status": "Machine"
+    },
+    {
+      "id": 310390879,
+      "src": "7f034421be44",
+      "ja": "んぐぐぐぐっ！！",
+      "status": "Machine"
+    },
+    {
+      "id": 310390881,
+      "src": "c4145508cd9d",
+      "ja": "このまま置いていかないでくれ。頼む、外してくれ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310390884,
+      "src": "43e8bc238ba3",
+      "ja": "ううううっ……",
+      "status": "Machine"
+    },
+    {
+      "id": 310390887,
+      "src": "8b29f46158e9",
+      "ja": "{disgustB}クソッ、こいつはまずい。本当にまずいぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310390888,
+      "src": "d9971c18dff6",
+      "ja": "ああ、神様！\u3000神様！！",
+      "status": "Machine"
+    },
+    {
+      "id": 310390889,
+      "src": "fdbcbbb68ddf",
+      "ja": "頼む！！！\u3000さっさとやってくれ！！",
+      "status": "Machine"
+    },
+    {
+      "id": 310390890,
+      "src": "d664f375b308",
+      "ja": "んぐうううううっ！！！！",
+      "status": "Machine"
+    },
+    {
+      "id": 310390891,
+      "src": "188a3b0e728a",
+      "ja": "リー！\u3000頼む！！！",
+      "status": "Machine"
+    },
+    {
+      "id": 310390893,
+      "src": "bdf160a170e4",
+      "ja": "ああっ！\u3000俺の脚が……",
+      "status": "Machine"
+    },
+    {
+      "id": 310390894,
+      "src": "b551f2204e88",
+      "ja": "ぐうううううっ！！！",
+      "status": "Machine"
+    },
+    {
+      "id": 310390895,
+      "src": "9da7baf35b42",
+      "ja": "嘘だ、こんなの……",
+      "status": "Machine"
+    },
+    {
+      "id": 310390962,
+      "src": "f2c5c4ead8ac",
+      "ja": "{fearB}なんてこった……",
+      "status": "Machine"
+    },
+    {
+      "id": 310390967,
+      "src": "1db3a95c1cca",
+      "ja": "もうやめてくれ！\u3000頼む！！！\u3000……もうやめてくれ！\u3000頼む！！！",
+      "status": "Machine"
+    },
+    {
+      "id": 310390968,
+      "src": "459f087093e9",
+      "ja": "やめろ！\u3000頼むからやめてくれ！！",
+      "status": "Machine"
+    },
+    {
+      "id": 310390969,
+      "src": "0d66ec5db2b7",
+      "ja": "嫌だ！\u3000やめろ！！\u3000もう耐えられない！！",
+      "status": "Machine"
+    },
+    {
+      "id": 310390979,
+      "src": "dae0896cbc2c",
+      "ja": "鎖",
+      "status": "Machine"
+    },
+    {
+      "id": 310390981,
+      "src": "6ac8c6ca8b30",
+      "ja": "叩き切る",
+      "status": "Machine"
+    },
+    {
+      "id": 310390982,
+      "src": "7c94ee113e1b",
+      "ja": "脚",
+      "status": "Machine"
+    },
+    {
+      "id": 310390983,
+      "src": "e52817818a06",
+      "ja": "トラばさみ",
+      "status": "Machine"
+    },
+    {
+      "id": 310390984,
+      "src": "b85f5fabf97d",
+      "ja": "木",
+      "status": "Machine"
+    },
+    {
+      "id": 310390988,
+      "src": "c36d819e7bc6",
+      "ja": "使う",
+      "status": "Machine"
+    },
+    {
+      "id": 310391007,
+      "src": "2e3bfcaada01",
+      "ja": "{painA}クソッ。{thinkingA}今度は何を食われた？",
+      "status": "Machine"
+    },
+    {
+      "id": 310391008,
+      "src": "7ccfac4d6299",
+      "ja": "{sadA}やれやれ、これでまた一食分がパーだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310391010,
+      "src": "8d460f5bd84a",
+      "ja": "{thinkingB}ウサギみたいだな。",
+      "status": "Machine"
+    },
+    {
+      "id": 310391011,
+      "src": "3916f217e733",
+      "ja": "{disgustA}ウサギ一匹じゃ大した食事にもならないがな、マーク……それでも欲しかった。みんな腹をすかせてるんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310391013,
+      "src": "463fd761caef",
+      "ja": "{thinkingA}まったくだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310391014,
+      "src": "2c7ff7361d7b",
+      "ja": "{disgustA}ゆうべなんか、あんたの友達のダグがベッドに寝転がって、パイの種類をひたすら並べ立ててたよ。こっちは頭がおかしくなりそうだった。あいつ、おかしくなりかけてるんじゃないか。",
+      "status": "Machine"
+    },
+    {
+      "id": 310391016,
+      "src": "c482bb611616",
+      "ja": "{thinkingA}参ってるのはあいつだけじゃないさ。大目に見てやってくれないか。",
+      "status": "Machine"
+    },
+    {
+      "id": 310391018,
+      "src": "1aab9b107124",
+      "ja": "{thinkingA}みんな気が立ってるんだ。大目に見てやってくれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310391020,
+      "src": "afdcb2db29bd",
+      "ja": "{disgustA}この前の晩、うっかりカーリーの配給に手を伸ばしたら、手をもぎ取られるかと思ったよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310391023,
+      "src": "056317ff4bab",
+      "ja": "{normalB}ああ、そうだな。{disgustB}食料があとどれだけ残ってるのか、はっきりわかればいいんだが。",
+      "status": "Machine"
+    },
+    {
+      "id": 310391026,
+      "src": "b2a6221498f9",
+      "ja": "{disgustA}{body-crouchAxe}リリーに聞いてくれ。配給を仕切ってるのはリリーだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310391027,
+      "src": "9898964a051e",
+      "ja": "{sadA}{body-crouchAxe}足りない。リリーの話じゃ、蓄えもほとんど底をついたらしい。{thinkingA}今夜は食事抜きになる者も出るかもしれない。",
+      "status": "Machine"
+    },
+    {
+      "id": 310391028,
+      "src": "e30918b289c3",
+      "ja": "{thinkingA}{body-crouchAxe}何とかなるさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310391029,
+      "src": "24fd0239da58",
+      "ja": "何とかなるさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310391030,
+      "src": "cf3eb4786f68",
+      "ja": "足りない。",
+      "status": "Machine"
+    },
+    {
+      "id": 310391032,
+      "src": "503a0fedef68",
+      "ja": "{disgustA}{body-crouchRifle}ケニーに言わせりゃ、仕切り方がなってない、ってとこだな。",
+      "status": "Machine"
+    },
+    {
+      "id": 310391033,
+      "src": "8d39d446f4e4",
+      "ja": "{sadA}息子がちゃんと食えてるか心配なだけさ。俺だってクレメンタインのことが心配だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310391034,
+      "src": "01cfc76fdd1c",
+      "ja": "{disgustB}食事抜きになる確率は全員平等であるべきだ、ってのがリリーの考えなんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310391035,
+      "src": "55326ab71f1d",
+      "ja": "{disgustB}{body-crouchRifle}また「リリーのくじ引き」か。{disgustA}ケニーがキレるぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310391036,
+      "src": "37513f0ef332",
+      "ja": "リリーに聞いてくれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310391037,
+      "src": "00f1158137e4",
+      "ja": "{disgustA}{body-crouchRifle}かもな。リリーの配給の仕切り方を快く思ってない連中もいるんだぜ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310391038,
+      "src": "57f0ed29d967",
+      "ja": "{thinkingB}大人に食わせて動けるようにしておくのが大事だって、リリーはわかってるんだ。{disgustA}そのためには、誰かが食事を抜かなきゃならないこともある。",
+      "status": "Machine"
+    },
+    {
+      "id": 310391039,
+      "src": "aaebb3483ac6",
+      "ja": "{disgustA}{body-crouchRifle}……そこまでか。{sadA}ケニーは知ってるのか？",
+      "status": "Machine"
+    },
+    {
+      "id": 310391040,
+      "src": "52c1e4f4a442",
+      "ja": "{disgustA}{body-crouchAxe}わからない。",
+      "status": "Machine"
+    },
+    {
+      "id": 310391041,
+      "src": "996f2b5eb239",
+      "ja": "{angryA}ああ、食い物は足りないし、ケニーとリリーはしょっちゅうやり合ってるしで、{sadA}モーテルの空気はかなりピリピリしてきてる。",
+      "status": "Machine"
+    },
+    {
+      "id": 310391043,
+      "src": "f5bfc134bdba",
+      "ja": "{thinkingA}知ってるか？\u3000ケニーの奴、あのキャンピングカーが動くようになったら出ていくって言ってるんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310391044,
+      "src": "5115c95e4f95",
+      "ja": "{normalD}{body-crouchAxe}そう願いたいね。",
+      "status": "Machine"
+    },
+    {
+      "id": 310391045,
+      "src": "73d2e1e4df33",
+      "ja": "{normalA}{body-crouchRifle}ケニーのほうは、俺たちより運に恵まれてると思うか？",
+      "status": "Machine"
+    },
+    {
+      "id": 310391046,
+      "src": "817307647e0f",
+      "ja": "{sadA}{body-crouchRifle}まあ、無理もないけどな――{disgustA}ゆうべラリーがあいつに食ってかかってたの、聞いたか？\u3000{thinkingB}あのじいさん、一体何なんだ？\u3000{normalB}特にあんたを目の敵にしてるみたいだが。",
+      "status": "Machine"
+    },
+    {
+      "id": 310391047,
+      "src": "97a3d3b39021",
+      "ja": "俺を危険だと思ってる。",
+      "status": "Machine"
+    },
+    {
+      "id": 310391050,
+      "src": "ee0a4a692a46",
+      "ja": "人種差別主義者のクソじじいだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310391053,
+      "src": "8fc4e96b61e8",
+      "ja": "娘を守ろうとしてるだけだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310391056,
+      "src": "38a38df04a69",
+      "ja": "さっぱりわからない。",
+      "status": "Machine"
+    },
+    {
+      "id": 310391061,
+      "src": "e79b99cf800b",
+      "ja": "{disgustA}{body-crouchAxe}あいつは、俺がみんなにとって危険だと思ってる。{thinkingB}クレメンタインにとってもな。",
+      "status": "Machine"
+    },
+    {
+      "id": 310391062,
+      "src": "abaca521df79",
+      "ja": "{thinkingB}{body-crouchRifle}俺たちを危険にさらしてるのは、むしろあいつのほうだと思うがな。{angryA}リリーのあの心配ぶりじゃ、親父さんのために配給をくすねてたとしても驚かないね。",
+      "status": "Machine"
+    },
+    {
+      "id": 310391064,
+      "src": "8bd7db5837f7",
+      "ja": "{angryA}{body-crouchAxe}ただの人種差別主義者のクソじじいさ。それだけのことだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310391065,
+      "src": "cc9c876177fe",
+      "ja": "{angryA}{body-crouchRifle}なら、そんな偏見はさっさと捨てて、自分の役目を果たす方法を考えてもらわないとな。{thinkingA}心臓が悪かろうが何だろうが、みんなで外に出て食料を探すべきなんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310391066,
+      "src": "83d0fab53328",
+      "ja": "{thinkingA}{body-crouchRifle}なあ、俺はリリーをよく知ってる。{angryA}自分の身は自分で守れる女だ。{thinkingA}ラリーはその元気を、食料探しに回すべきなんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310391067,
+      "src": "4e69b854b243",
+      "ja": "{thinkingA}{body-crouchAxe}ラリーは{normalD}娘を守ろうとしてるだけだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310391068,
+      "src": "9719cb438b42",
+      "ja": "{angryA}{body-crouchAxe}ラリーの考えてることなんて、さっぱりわからないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310391069,
+      "src": "410233ab436a",
+      "ja": "{thinkingA}{body-crouchRifle}ああいう性分なのかもしれないが、{angryA}もう少し頭を冷やしてもらわないとな。",
+      "status": "Machine"
+    },
+    {
+      "id": 310391084,
+      "src": "d28bbe910504",
+      "ja": "{normalC}{body-crouchAxe}ドアを開けなきゃよかったのかもな。",
+      "status": "Machine"
+    },
+    {
+      "id": 310391085,
+      "src": "0e5e762bdf45",
+      "ja": "{thinkingB}{body-crouchRifle}任せとけ。当てられないと思ったら撃たないさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310391086,
+      "src": "a3af21db32cb",
+      "ja": "{sadA}{body-crouchRifle}あれだけあった基地の売店の食料を、三か月で食いつくしちまったなんて、今でも信じられないよ！\u3000{painA}あのときは山ほどあるように見えたのにな。",
+      "status": "Machine"
+    },
+    {
+      "id": 310391087,
+      "src": "7ea2b23e2934",
+      "ja": "{fearB}クソッ！\u3000今のはケニーか！？",
+      "status": "Machine"
+    },
+    {
+      "id": 310391088,
+      "src": "ce61d5a11169",
+      "ja": "{thinkingB}ああ、でもそしたら今ごろ俺のほうが食い物になってたさ。{disgustA}ほんとに、後悔なんてしてないよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310391089,
+      "src": "eeb6a0e6d785",
+      "ja": "{disgustA}{body-crouchAxe}当たる見込みは薄い。弾を無駄にしたくないな。",
+      "status": "Machine"
+    },
+    {
+      "id": 310391090,
+      "src": "5b20e9bbcc84",
+      "ja": "うわああああああっ！！！！",
+      "status": "Machine"
+    },
+    {
+      "id": 310391091,
+      "src": "c0327fe64a20",
+      "ja": "{surpriseA}わからない！\u3000行くぞ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310391095,
+      "src": "f2c5c4ead8ac",
+      "ja": "{fearB}なんてこった……",
+      "status": "Machine"
+    },
+    {
+      "id": 310391103,
+      "src": "42f286c1a4ba",
+      "ja": "外してくれ！！\u3000外せ、ちくしょう、早く外してくれ！！",
+      "status": "Machine"
+    },
+    {
+      "id": 310391105,
+      "src": "331e4d8ac8b9",
+      "ja": "{fearC}やべえ！！\u3000やめて。やめてくれ……頼む、殺さないで！\u3000{fearD}先生を助けたいだけなんだ！！\u3000すぐ出ていくから、本当だよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310391106,
+      "src": "7737cdbb1438",
+      "ja": "{surprisedA}こいつら、俺たちのキャンプを襲った連中かもしれないだろ……{fearB}あのときだって、やっとのことで逃げてきたのに！",
+      "status": "Machine"
+    },
+    {
+      "id": 310391107,
+      "src": "cb8a14c324ba",
+      "ja": "{fearD}トラヴィス、この人たちなら助けてくれるかも！",
+      "status": "Machine"
+    },
+    {
+      "id": 310391109,
+      "src": "cdf0ece9aa10",
+      "ja": "{disgustA}連中って誰だ？",
+      "status": "Machine"
+    },
+    {
+      "id": 310391110,
+      "src": "b5d6bbbce3e0",
+      "ja": "{disgustA}クソッ、なんでこんなところにトラばさみがあんだよ！？",
+      "status": "Machine"
+    },
+    {
+      "id": 310391112,
+      "src": "70f52a09a321",
+      "ja": "{fearB}大丈夫だ。傷つけたりしない。",
+      "status": "Machine"
+    },
+    {
+      "id": 310391122,
+      "src": "80f7c1566b74",
+      "ja": "{thinkingB}ベン、黙ってろ！\u3000{fearB}俺の親父は特殊部隊にいたんだ、どうすりゃいいかくらいわかってる！",
+      "status": "Machine"
+    },
+    {
+      "id": 310391123,
+      "src": "1769fdcced13",
+      "ja": "{fearD}お願いだよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310391124,
+      "src": "a04e01d5033c",
+      "ja": "{fearC}先生を助け出せるかどうか、見てくれるだけでいいから！\u3000{surprisedA}そのあとは僕らを置いていくなり何なり、{fearD}好きにしていいから！\u3000お願い！",
+      "status": "Machine"
+    },
+    {
+      "id": 310391141,
+      "src": "1015a3d01e08",
+      "ja": "うおおっ！！",
+      "status": "Machine"
+    },
+    {
+      "id": 310391142,
+      "src": "a13686f00c61",
+      "ja": "{fearA}やめとけ！\u3000空軍基地じゃ、ああいう鎖で爆弾を吊り上げてたんだ。{disgustA}そんなもの、切れるわけがない！",
+      "status": "Machine"
+    },
+    {
+      "id": 310391150,
+      "src": "023544634b23",
+      "ja": "仕方ねえだろ！\u3000もう時間がねえ！\u3000行くぞ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310391151,
+      "src": "d1109f189e57",
+      "ja": "そんな時間はねえ！\u3000悪いが、今すぐ行かなきゃならねえんだ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310391152,
+      "src": "a89e47ac3bd2",
+      "ja": "今さら置いていけるか！\u3000化け物どもが来てるってのに！",
+      "status": "Machine"
+    },
+    {
+      "id": 310391156,
+      "src": "02bedb5ddc63",
+      "ja": "{fearC}クソッ！\u3000ウォーカーだ！\u3000{angryA}やるなら今しかねえぞ、リー。",
+      "status": "Machine"
+    },
+    {
+      "id": 310391157,
+      "src": "77e46e8407e7",
+      "ja": "{fearD}……そんな。",
+      "status": "Machine"
+    },
+    {
+      "id": 310391160,
+      "src": "1792e3b61898",
+      "ja": "リー、やるなら今だ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310391161,
+      "src": "9ed736697b12",
+      "ja": "{fearB}ああ、神様！\u3000お願い、先生を助けて！！",
+      "status": "Machine"
+    },
+    {
+      "id": 310391163,
+      "src": "af1d1ee56610",
+      "ja": "早く、早く！！",
+      "status": "Machine"
+    },
+    {
+      "id": 310391164,
+      "src": "00255d10c244",
+      "ja": "{fearC}マーク、子どもたちを下がらせろ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310391169,
+      "src": "3bd8c4127ae3",
+      "ja": "{angryA}ケニー、ウォーカーを近づけるな！",
+      "status": "Machine"
+    },
+    {
+      "id": 310391178,
+      "src": "77f1a640613f",
+      "ja": "{fearC}おい！\u3000もう行くしかねえ！\u3000{surprisedA}今すぐだ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310391179,
+      "src": "8b53e3016bc0",
+      "ja": "嫌だ、嫌だ、置いていかないでくれ！！",
+      "status": "Machine"
+    },
+    {
+      "id": 310391180,
+      "src": "39883acbf87d",
+      "ja": "{angryC}クソッ、リー！！",
+      "status": "Machine"
+    },
+    {
+      "id": 310391181,
+      "src": "d169cb7ae1af",
+      "ja": "{sadC}すまない！",
+      "status": "Machine"
+    },
+    {
+      "id": 310391182,
+      "src": "abcd85831a59",
+      "ja": "よこせ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310391183,
+      "src": "66260af1487b",
+      "ja": "{disgustA}クソッ！\u3000{fearC}何があった！？",
+      "status": "Machine"
+    },
+    {
+      "id": 310391184,
+      "src": "ab3d5877c895",
+      "ja": "{surpriseB}放せ！！",
+      "status": "Machine"
+    },
+    {
+      "id": 310391185,
+      "src": "31d093ce42e8",
+      "ja": "{fearC}だめだ！\u3000パーカー先生をあのままにしておけない！",
+      "status": "Machine"
+    },
+    {
+      "id": 310391186,
+      "src": "1b5d0fbe1571",
+      "ja": "{angryA}銃をよこせ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310391187,
+      "src": "27aaa10a021f",
+      "ja": "{fearD}……嘘だろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310391188,
+      "src": "000e446ea4c3",
+      "ja": "{fearC}事故だったんだ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310391189,
+      "src": "bdfa31d9b6c8",
+      "ja": "{fearC}トラヴィス！？",
+      "status": "Machine"
+    },
+    {
+      "id": 310391190,
+      "src": "a13c6f5dc00a",
+      "ja": "{angryC}クソったれ、放せ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310391191,
+      "src": "8744de29d727",
+      "ja": "{fearC}わからない！",
+      "status": "Machine"
+    },
+    {
+      "id": 310391192,
+      "src": "ddb7b2f7ed87",
+      "ja": "{fearC}あいつが銃を奪おうとしたんだ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310391193,
+      "src": "a2ae552c39b6",
+      "ja": "{surprisedA}坊主を連れて、足を止めるな！",
+      "status": "Machine"
+    },
+    {
+      "id": 310391194,
+      "src": "8a411ad0874e",
+      "ja": "事故だったんだ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310391195,
+      "src": "e05725c22f09",
+      "ja": "わからない！",
+      "status": "Machine"
+    },
+    {
+      "id": 310391196,
+      "src": "abae3bd1bcee",
+      "ja": "あいつが銃を奪おうとしたんだ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310391197,
+      "src": "1bd2af8dc195",
+      "ja": "{sadD}ああ、そんな！！",
+      "status": "Machine"
+    },
+    {
+      "id": 310391198,
+      "src": "a5e8ac66c017",
+      "ja": "{fearC}ほら！\u3000急げ！！",
+      "status": "Machine"
+    },
+    {
+      "id": 310391199,
+      "src": "489024edd58d",
+      "ja": "{fearB}うわ、嘘だろ！\u3000おえっ……うえっ……",
+      "status": "Machine"
+    },
+    {
+      "id": 310391200,
+      "src": "adfa7091a8d5",
+      "ja": "{surprisedA}生きてるなら、担いでさっさと行くぞ！！",
+      "status": "Machine"
+    },
+    {
+      "id": 310391201,
+      "src": "8b9f1e532441",
+      "ja": "トラヴィス！！",
+      "status": "Machine"
+    },
+    {
+      "id": 310391202,
+      "src": "866960713987",
+      "ja": "{fearC}おい、止まれ！！",
+      "status": "Machine"
+    },
+    {
+      "id": 310391203,
+      "src": "d46629a87145",
+      "ja": "{fearB}ああ……嘘だ……",
+      "status": "Machine"
+    },
+    {
+      "id": 310391204,
+      "src": "385a2306a6eb",
+      "ja": "{fearD}やめろおおお！！！！",
+      "status": "Machine"
+    },
+    {
+      "id": 310391205,
+      "src": "ca725ddaa8f8",
+      "ja": "{fearA}クソッ。まさか……？",
+      "status": "Machine"
+    },
+    {
+      "id": 310391206,
+      "src": "21a9d1a31a08",
+      "ja": "{sadB}気を失っただけだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310391207,
+      "src": "ebe2cb47dd0f",
+      "ja": "{surpriseB}動くな！！",
+      "status": "Machine"
+    },
+    {
+      "id": 310391208,
+      "src": "bd84f6e23211",
+      "ja": "{fearC}後ろだ！！",
+      "status": "Machine"
+    },
+    {
+      "id": 310391209,
+      "src": "390690cacb1c",
+      "ja": "{fearB}ほら、早く！\u3000急ぐぞ！！",
+      "status": "Machine"
+    },
+    {
+      "id": 310391213,
+      "src": "880c92aff14b",
+      "ja": "傷つけたりしない。",
+      "status": "Machine"
+    },
+    {
+      "id": 310391214,
+      "src": "fd16f61925f8",
+      "ja": "キャンプを襲ったのは誰だ？",
+      "status": "Machine"
+    },
+    {
+      "id": 310391215,
+      "src": "686c17393e97",
+      "ja": "どうした！？",
+      "status": "Machine"
+    },
+    {
+      "id": 310391219,
+      "src": "099807e7b41f",
+      "ja": "ケニーは俺たちを見捨てない。",
+      "status": "Machine"
+    },
+    {
+      "id": 310391220,
+      "src": "e0f8ffea5967",
+      "ja": "{thinkingA}{body-crouchRifle}まあ、そのうちわかるさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310391222,
+      "src": "bcc06684b26e",
+      "ja": "あいつには守る家族がいる。",
+      "status": "Machine"
+    },
+    {
+      "id": 310391224,
+      "src": "4a2b7e2331c1",
+      "ja": "{thinkingB}{body-crouchRifle}だからこそ、大人数でいるのが一番安全なんだ。{sadA}自分たちだけで出ていけば、一家全員死ぬことになる。",
+      "status": "Machine"
+    },
+    {
+      "id": 310391225,
+      "src": "4126550fd2aa",
+      "ja": "離れたほうがあいつのためだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310391226,
+      "src": "f90b29bf0e64",
+      "ja": "{sadA}{body-crouchRifle}それに、銃を扱える奴も一人減る。{thinkingA}どっちにしろ、まずい状況だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310391228,
+      "src": "da55d87743b2",
+      "ja": "{thinkingA}{body-crouchRifle}俺は、まとまってたほうが強いと思う。{sadA}バラバラになり始めたら、どうなるかわからない。",
+      "status": "Machine"
+    },
+    {
+      "id": 310391229,
+      "src": "682135d55119",
+      "ja": "{normalD}{body-crouchAxe}ケニーは俺たちを見捨てない。{normalD}いい奴だからな。",
+      "status": "Machine"
+    },
+    {
+      "id": 310391230,
+      "src": "04df5156089b",
+      "ja": "{sadA}{body-crouchAxe}あいつには、守らなきゃならない妻と息子がいる。",
+      "status": "Machine"
+    },
+    {
+      "id": 310391231,
+      "src": "040e39b57a33",
+      "ja": "{thinkingA}{body-crouchAxe}俺たちと離れたほうが、あいつのためかもしれない。{disgustA}それに、食わせる口が三つ減る。",
+      "status": "Machine"
+    },
+    {
+      "id": 310391232,
+      "src": "de17a536727a",
+      "ja": "{thinkingA}{body-crouchAxe}撃て！\u3000{disgustA}今は何だろうと手に入れないと。",
+      "status": "Machine"
+    },
+    {
+      "id": 310391233,
+      "src": "5b20e9bbcc84",
+      "ja": "うわああああああっ！！！！",
+      "status": "Machine"
+    },
+    {
+      "id": 310391234,
+      "src": "5b20e9bbcc84",
+      "ja": "うわああああああっ！！！！",
+      "status": "Machine"
+    },
+    {
+      "id": 310391235,
+      "src": "2d11fab43144",
+      "ja": "{painA}{body-crouchRifle}ああ、わかってる……ただ……とにかく腹ぺこでさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310391236,
+      "src": "20b8ff796b9d",
+      "ja": "{angryA}{body-crouchAxe}よせ。銃声でウォーカーが寄ってくる。{thinkingA}鳥一羽のために危険は冒せない。",
+      "status": "Machine"
+    },
+    {
+      "id": 310391237,
+      "src": "5b20e9bbcc84",
+      "ja": "うわああああああっ！！！！",
+      "status": "Machine"
+    },
+    {
+      "id": 310391238,
+      "src": "5b20e9bbcc84",
+      "ja": "うわああああああっ！！！！",
+      "status": "Machine"
+    },
+    {
+      "id": 310391239,
+      "src": "29c8a835bf59",
+      "ja": "{thinkingA}{body-crouchAxe}一発でのされたよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310391240,
+      "src": "15438256d5fa",
+      "ja": "{thinkingA}あいつと同じ部屋に閉じ込められるのだけはごめんだね！",
+      "status": "Machine"
+    },
+    {
+      "id": 310391242,
+      "src": "f89a6388674e",
+      "ja": "{thinkingB}{body-crouchRifle}リリーは親父さんが弱ってきてると思ってるみたいだが、{disgustA}あの男は筋肉の塊だぜ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310391243,
+      "src": "8fec4eabdae3",
+      "ja": "リー！\u3000大丈夫か？",
+      "status": "Machine"
+    },
+    {
+      "id": 310391244,
+      "src": "323bdd55efaa",
+      "ja": "{fearD}わかんないよ……",
+      "status": "Machine"
+    },
+    {
+      "id": 310391245,
+      "src": "32a7f55ddd9e",
+      "ja": "{fearB}キャンプを襲ったのは誰だ！？",
+      "status": "Machine"
+    },
+    {
+      "id": 310391246,
+      "src": "dc4c6288034f",
+      "ja": "{fearC}一体何があったんだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 310391247,
+      "src": "042d64dc5bb5",
+      "ja": "{angryA}おい坊主、落ち着け！\u3000{fearB}助けてはやる、{disgustA}だからとっとと黙りやがれ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310391248,
+      "src": "752bc51996c8",
+      "ja": "{thinkingA}そいつらの言うことなんか聞くな、ベン！\u3000{fearC}頼むから見逃してくれ！\u3000あんたたちに何かする気はないんだ！！",
+      "status": "Machine"
+    },
+    {
+      "id": 310391249,
+      "src": "20abd6127289",
+      "ja": "{fearC}頼むよ！\u3000邪魔はしないから、本当だ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310391250,
+      "src": "6262678ff7b8",
+      "ja": "{fearC}わ、わからない！\u3000{fearD}銃を持った連中だよ！！",
+      "status": "Machine"
+    },
+    {
+      "id": 310391251,
+      "src": "a1e40762ed23",
+      "ja": "{fearC}パーカー先生が、道は避けたほうがいいって！\u3000{surprisedA}僕たち、気をつけてたんだけど――",
+      "status": "Machine"
+    },
+    {
+      "id": 310391252,
+      "src": "7760b727da2d",
+      "ja": "ぐうううううっ！！",
+      "status": "Machine"
+    },
+    {
+      "id": 310391254,
+      "src": "a8d9dac7cea4",
+      "ja": "{fearA}リー、このトラばさみは改造されてる。開けるには専用の道具が要るみたいだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310391255,
+      "src": "db5820a07453",
+      "ja": "{fearA}リー、このトラばさみは改造されてる。完全に閉じきるまで開かない仕組みだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310391256,
+      "src": "92d94b0d6f82",
+      "ja": "{disgustB}リー、こいつはクソひでえ。助けてやらないと。",
+      "status": "Machine"
+    },
+    {
+      "id": 310391257,
+      "src": "99a48fa372d7",
+      "ja": "{fearA}リー、このトラばさみは改造されてる。解除用の留め金がない。",
+      "status": "Machine"
+    },
+    {
+      "id": 310391259,
+      "src": "f133531b7250",
+      "ja": "{fearB}俺たちには関係ない。行こう。",
+      "status": "Machine"
+    },
+    {
+      "id": 310391260,
+      "src": "0f5d089ed04c",
+      "ja": "{fearB}何とか外してやらないと。",
+      "status": "Machine"
+    },
+    {
+      "id": 310391261,
+      "src": "be0b474b4366",
+      "ja": "{disgustA}噛まれた？\u3000{fearB}違うよ！\u3000本当だって！",
+      "status": "Machine"
+    },
+    {
+      "id": 310391262,
+      "src": "eb3a0c9aa431",
+      "ja": "{fearA}噛まれたのか？",
+      "status": "Machine"
+    },
+    {
+      "id": 310391263,
+      "src": "aaff16786b07",
+      "ja": "{fearD}待って、お願い！\u3000せめてトラばさみを見るだけでも！\u3000{sadD}見てくれれば、外し方を教えてもらえるかもしれないし！",
+      "status": "Machine"
+    },
+    {
+      "id": 310391264,
+      "src": "2401b5eb3d9a",
+      "ja": "頼む、助けてくれ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310391265,
+      "src": "d96abbec4b4c",
+      "ja": "ああ、ありがとう！",
+      "status": "Machine"
+    },
+    {
+      "id": 310391266,
+      "src": "4cf654082810",
+      "ja": "{disgustA}わかったよ。{fearB}だが急げよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310391267,
+      "src": "b2e380aa6020",
+      "ja": "{fearB}リー、おい……何を迷うことがある？\u3000{angryA}やるしかないだろ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310391268,
+      "src": "221825f2e3b2",
+      "ja": "{disgustB}ほら……こっちだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310391269,
+      "src": "74b5d43bf477",
+      "ja": "ぐああああああっ！！！！！\u3000やめろ！\u3000やめろ！！\u3000やめてくれ！！！",
+      "status": "Machine"
+    },
+    {
+      "id": 310391270,
+      "src": "7661ce9f01de",
+      "ja": "ああああっ！！！\u3000だめだ、だめだ、だめだ！！！\u3000やめろ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310391271,
+      "src": "7b59ebb41c52",
+      "ja": "{fearB}クソッ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310391272,
+      "src": "6d6f4ac5eada",
+      "ja": "クソッ、リー！\u3000いいから脚をぶった切っちまえ！！",
+      "status": "Machine"
+    },
+    {
+      "id": 310391274,
+      "src": "e59c09053971",
+      "ja": "置いていけない！\u3000そんなのだめだ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310391275,
+      "src": "f9c20fdad818",
+      "ja": "クソッ、これじゃ弾の無駄遣いだ！\u3000行くしかねえ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310391276,
+      "src": "a5c43697fc08",
+      "ja": "リー、いつまでも食い止めちゃいられねえぞ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310391277,
+      "src": "2d4f484eed62",
+      "ja": "リー、何とかしろ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310391278,
+      "src": "872a68c84e90",
+      "ja": "鎖を切ってみろよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310391279,
+      "src": "21c2f14b60a0",
+      "ja": "うわ、嘘だろ！\u3000あんなにいる！",
+      "status": "Machine"
+    },
+    {
+      "id": 310391283,
+      "src": "47cb21b3d354",
+      "ja": "とにかく外してくれ！\u3000頼む！！",
+      "status": "Machine"
+    },
+    {
+      "id": 310391284,
+      "src": "2a20057026d5",
+      "ja": "{fearB}切り落とすしかない！！",
+      "status": "Machine"
+    },
+    {
+      "id": 310391285,
+      "src": "b091f28a05c3",
+      "ja": "{painC}嫌だ、嫌だ、嫌だ！！！\u3000もう一回トラばさみを試してくれ！！\u3000何でもいいから、頼む！！",
+      "status": "Machine"
+    },
+    {
+      "id": 310391288,
+      "src": "494101440d0e",
+      "ja": "{painA}頼む……これを外してくれ！！",
+      "status": "Machine"
+    },
+    {
+      "id": 310391289,
+      "src": "bcaeac3ff31f",
+      "ja": "{painA}早く！！\u3000ぐあああっ！！",
+      "status": "Machine"
+    },
+    {
+      "id": 310391290,
+      "src": "2ed9c0bc4de2",
+      "ja": "{painA}早く！！\u3000何か試してくれ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310391291,
+      "src": "e21821d45cc4",
+      "ja": "{painA}ほかに方法があるはずだ……",
+      "status": "Machine"
+    },
+    {
+      "id": 310391292,
+      "src": "852bdcca5618",
+      "ja": "{painA}脚をなくしたくない、なくしたくない！！",
+      "status": "Machine"
+    },
+    {
+      "id": 310391293,
+      "src": "f125c40fc539",
+      "ja": "{painA}頼む、歩けなくなっちまう！！！",
+      "status": "Machine"
+    },
+    {
+      "id": 310391294,
+      "src": "8cc4662e1db3",
+      "ja": "{painA}頼む、頼む、頼む……",
+      "status": "Machine"
+    },
+    {
+      "id": 310391295,
+      "src": "bd56da0f8a58",
+      "ja": "{painA}早く、外してくれ！！！",
+      "status": "Machine"
+    },
+    {
+      "id": 310391296,
+      "src": "53dda1e6b678",
+      "ja": "{sadC}すまない、ほかに手はないんだ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310391302,
+      "src": "b1e1e46dcd70",
+      "ja": "{thinkingB}それに、あんた一度あいつに顔を殴られたんじゃなかったか？",
+      "status": "Machine"
+    },
+    {
+      "id": 310391303,
+      "src": "799b522ba434",
+      "ja": "{disgustA}あのパンチは杭打ち機並みだぜ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310391305,
+      "src": "6c7c5119c03f",
+      "ja": "音を立てるのは危険だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310391306,
+      "src": "bb68810caeb5",
+      "ja": "当てられるか？",
+      "status": "Machine"
+    },
+    {
+      "id": 310391307,
+      "src": "501303d0af28",
+      "ja": "撃て！",
+      "status": "Machine"
+    },
+    {
+      "id": 310391308,
+      "src": "170b5bb2ee3d",
+      "ja": "噛まれたのか？",
+      "status": "Machine"
+    },
+    {
+      "id": 310391309,
+      "src": "ffad380be390",
+      "ja": "やってみよう！",
+      "status": "Machine"
+    },
+    {
+      "id": 310391310,
+      "src": "6fa26522d70e",
+      "ja": "俺たちには関係ない。",
+      "status": "Machine"
+    },
+    {
+      "id": 310391311,
+      "src": "0e71303b4bba",
+      "ja": "見る",
+      "status": "Machine"
+    },
+    {
+      "id": 310391312,
+      "src": "6ac8c6ca8b30",
+      "ja": "叩き切る",
+      "status": "Machine"
+    },
+    {
+      "id": 310391313,
+      "src": "6ac8c6ca8b30",
+      "ja": "叩き切る",
+      "status": "Machine"
+    },
+    {
+      "id": 310391314,
+      "src": "0e71303b4bba",
+      "ja": "見る",
+      "status": "Machine"
+    },
+    {
+      "id": 310391316,
+      "src": "c36d819e7bc6",
+      "ja": "使う",
+      "status": "Machine"
+    },
+    {
+      "id": 310391319,
+      "src": "203e0ae2d97e",
+      "ja": "ああクソッ、頼む、急いでくれ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310391320,
+      "src": "ef6657796904",
+      "ja": "{thinkingB}叩き壊せるかもしれない！",
+      "status": "Machine"
+    },
+    {
+      "id": 310391321,
+      "src": "8e2bdd3b675c",
+      "ja": "{fearB}うらあっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310391322,
+      "src": "4adc58e88364",
+      "ja": "ああああっ！！！",
+      "status": "Machine"
+    },
+    {
+      "id": 310391323,
+      "src": "0e71303b4bba",
+      "ja": "見る",
+      "status": "Machine"
+    },
+    {
+      "id": 310391324,
+      "src": "4fdde42eabf3",
+      "ja": "知らないんだよ！！\u3000ああっ！\u3000クソォォッ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310391325,
+      "src": "92ef7e511560",
+      "ja": "{fearB}クソッ、こいつはどうやって開けるんだ！？",
+      "status": "Machine"
+    },
+    {
+      "id": 310391326,
+      "src": "6a0796ec015a",
+      "ja": "{fearC}無理なんだよ！\u3000ロックか何かがかかってるんだ！\u3000早く！",
+      "status": "Machine"
+    },
+    {
+      "id": 310391327,
+      "src": "289f2f1bdf6f",
+      "ja": "{fearB}開きそうにない！",
+      "status": "Machine"
+    },
+    {
+      "id": 310391328,
+      "src": "1637bbcb6a0a",
+      "ja": "{fearB}この枝でこじ開けられるかもしれない。",
+      "status": "Machine"
+    },
+    {
+      "id": 310391329,
+      "src": "a6f505bd0c77",
+      "ja": "{disgustB}クソったれ！！",
+      "status": "Machine"
+    },
+    {
+      "id": 310391330,
+      "src": "f1fe8c295e63",
+      "ja": "{fearA}こいつには解除装置がない！",
+      "status": "Machine"
+    },
+    {
+      "id": 310391331,
+      "src": "a192e77bfc1a",
+      "ja": "{fearA}リー、このトラばさみは改造されてる。本来なら簡単に開くはずなんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310391332,
+      "src": "7d6d2327bac1",
+      "ja": "ぐああああ……ううう……",
+      "status": "Machine"
+    },
+    {
+      "id": 310391344,
+      "src": "2d61a0cd35bb",
+      "ja": "ぐああああっ！！！",
+      "status": "Machine"
+    },
+    {
+      "id": 310391347,
+      "src": "91f9a83a6776",
+      "ja": "枝",
+      "status": "Machine"
+    },
+    {
+      "id": 310391348,
+      "src": "f302f0ea1db5",
+      "ja": "石",
+      "status": "Machine"
+    },
+    {
+      "id": 310391352,
+      "src": "6ac8c6ca8b30",
+      "ja": "叩き切る",
+      "status": "Machine"
+    },
+    {
+      "id": 310391362,
+      "src": "dea644d2bd86",
+      "ja": "お願い、急いで！",
+      "status": "Machine"
+    },
+    {
+      "id": 310391363,
+      "src": "5a3b27a1cb65",
+      "ja": "先生を助け出してよ……絶対に！！",
+      "status": "Machine"
+    },
+    {
+      "id": 310391364,
+      "src": "147be84f3578",
+      "ja": "ああ、神様、神様、神様……",
+      "status": "Machine"
+    },
+    {
+      "id": 310391365,
+      "src": "ce24fbc730a9",
+      "ja": "こんなに血が……",
+      "status": "Machine"
+    },
+    {
+      "id": 310391366,
+      "src": "e99c8e6c1ff0",
+      "ja": "開けられそう？",
+      "status": "Machine"
+    },
+    {
+      "id": 310391367,
+      "src": "fc074661f9aa",
+      "ja": "なんで僕らがこんな目に……？",
+      "status": "Machine"
+    },
+    {
+      "id": 310391368,
+      "src": "64541dbd890a",
+      "ja": "何かできることがあるはずだよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310391369,
+      "src": "121e879d1c60",
+      "ja": "ああ、どうしよう、化け物がもうすぐ来ちゃう！",
+      "status": "Machine"
+    },
+    {
+      "id": 310391370,
+      "src": "327de4abeaa5",
+      "ja": "先生は……先生は助かるの？",
+      "status": "Machine"
+    },
+    {
+      "id": 310391371,
+      "src": "537c1b5922ac",
+      "ja": "まずいよ、本当にまずいよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310391372,
+      "src": "31539ff3bfdd",
+      "ja": "何か切り抜ける方法があるはずだよ……",
+      "status": "Machine"
+    },
+    {
+      "id": 310391373,
+      "src": "07bb7a743bf6",
+      "ja": "お願いだよ！\u3000このまま置いていくなんてできない！",
+      "status": "Machine"
+    },
+    {
+      "id": 310391374,
+      "src": "faf6b35ab639",
+      "ja": "もうこんなに血が出てるんだ……お願い、急いで！",
+      "status": "Machine"
+    },
+    {
+      "id": 310391375,
+      "src": "73aeba274949",
+      "ja": "うわあっ！！！！",
+      "status": "Machine"
+    },
+    {
+      "id": 310391376,
+      "src": "d436dd9f1767",
+      "ja": "たすけてえ――うわああ――ぐがあっ！！",
+      "status": "Machine"
+    },
+    {
+      "id": 310391377,
+      "src": "8821cc3789da",
+      "ja": "ぐああああ……",
+      "status": "Machine"
+    },
+    {
+      "id": 310391383,
+      "src": "188a3b0e728a",
+      "ja": "リー！\u3000頼む！！！",
+      "status": "Machine"
+    },
+    {
+      "id": 310391387,
+      "src": "c0327fe64a20",
+      "ja": "{surpriseA}わからない！\u3000行くぞ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310391388,
+      "src": "7ea2b23e2934",
+      "ja": "{fearB}クソッ！\u3000今のはケニーか！？",
+      "status": "Machine"
+    },
+    {
+      "id": 310391389,
+      "src": "c0327fe64a20",
+      "ja": "{surpriseA}わからない！\u3000行くぞ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310391390,
+      "src": "7ea2b23e2934",
+      "ja": "{fearB}クソッ！\u3000今のはケニーか！？",
+      "status": "Machine"
+    },
+    {
+      "id": 310391391,
+      "src": "c0327fe64a20",
+      "ja": "{surpriseA}わからない！\u3000行くぞ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310391392,
+      "src": "7ea2b23e2934",
+      "ja": "{fearB}クソッ！\u3000今のはケニーか！？",
+      "status": "Machine"
+    },
+    {
+      "id": 310391393,
+      "src": "c0327fe64a20",
+      "ja": "{surpriseA}わからない！\u3000行くぞ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310391394,
+      "src": "7ea2b23e2934",
+      "ja": "{fearB}クソッ！\u3000今のはケニーか！？",
+      "status": "Machine"
+    },
+    {
+      "id": 310391395,
+      "src": "c0327fe64a20",
+      "ja": "{surpriseA}わからない！\u3000行くぞ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310391396,
+      "src": "7ea2b23e2934",
+      "ja": "{fearB}クソッ！\u3000今のはケニーか！？",
+      "status": "Machine"
+    }
+  ]
+}

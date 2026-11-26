@@ -1,0 +1,679 @@
+{
+  "schema": 1,
+  "set": "WalkingDead104",
+  "landb": "env_crawfordexterior_act3alleyway_english.landb",
+  "entries": [
+    {
+      "id": 314691585,
+      "src": "d35083c931ac",
+      "ja": "行こう。",
+      "status": "Machine"
+    },
+    {
+      "id": 314691586,
+      "src": "77357c486f49",
+      "ja": "三つ数えたら行くよ。いち……に……さん！",
+      "status": "Machine"
+    },
+    {
+      "id": 314691587,
+      "src": "40940cdc0521",
+      "ja": "いい？\u3000自動車修理店は路地の突き当たり、向こう側にあるはず。途中であんまり観光はしないでよね。向こうに着いたらバッテリーを見つけて、まっすぐここにすっ飛んで戻る。",
+      "status": "Machine"
+    },
+    {
+      "id": 314691589,
+      "src": "ce303bdfc526",
+      "ja": "{Body-B}{ThinkingA}なるほど、今度は屋根の上か。",
+      "status": "Machine"
+    },
+    {
+      "id": 314691590,
+      "src": "83e9a639478b",
+      "ja": "{AngryA}ほら、{DisbeliefA}何なの、{Body-X}{AngryA}腰抜けなの？\u3000{AngryB}跳びなって！",
+      "status": "Machine"
+    },
+    {
+      "id": 314691591,
+      "src": "bce33e1bd3b8",
+      "ja": "{Body-X}{DisbeliefA}やれやれ。{Body-A}{AngryB}待ってて。",
+      "status": "Machine"
+    },
+    {
+      "id": 314691592,
+      "src": "19811e31cb55",
+      "ja": "{Body-A}{DisgustA}文句ばっかりだね。ほら、行くよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314691593,
+      "src": "e1b7a13608e0",
+      "ja": "{DisgustA}あんた、ほんとにタマなしなんだね。{DisbeliefB}そうでしょ？",
+      "status": "Machine"
+    },
+    {
+      "id": 314691594,
+      "src": "61f6fc973a70",
+      "ja": "{ThinkingA}それならあんたでもできそう？",
+      "status": "Machine"
+    },
+    {
+      "id": 314691595,
+      "src": "4a7e0b0b2d55",
+      "ja": "{Body-F}{FearA}わからないよ、そんなの……",
+      "status": "Machine"
+    },
+    {
+      "id": 314691596,
+      "src": "55cfffd08e28",
+      "ja": "{body-B}{ThinkingA}モリー？\u3000{FearA}ここにいるのか？",
+      "status": "Machine"
+    },
+    {
+      "id": 314691597,
+      "src": "ec9ce61631c1",
+      "ja": "{DisgustA}そっちには行けそうにないな。",
+      "status": "Machine"
+    },
+    {
+      "id": 314691598,
+      "src": "0e71303b4bba",
+      "ja": "見る",
+      "status": "Machine"
+    },
+    {
+      "id": 314691599,
+      "src": "ed077f3d8125",
+      "ja": "開ける",
+      "status": "Machine"
+    },
+    {
+      "id": 314691600,
+      "src": "1241987aa98c",
+      "ja": "{Body-B}{ThinkingA}ここが自動車修理店の入り口だな。{ThinkingB}ブリーが、バッテリーがあるって言ってた店だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314691601,
+      "src": "9cfa5a079463",
+      "ja": "{Body-B}{ThinkingA}クソ、びくともしない。",
+      "status": "Machine"
+    },
+    {
+      "id": 314691602,
+      "src": "5abff00c28a3",
+      "ja": "何をしてるんだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 314691603,
+      "src": "77b845d22632",
+      "ja": "会えてよかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 314691604,
+      "src": "ffd1b4fb5805",
+      "ja": "もう仕留めたと思うぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314691605,
+      "src": "09b86d3e31d9",
+      "ja": "落ち着け！",
+      "status": "Machine"
+    },
+    {
+      "id": 314691606,
+      "src": "6d0ed10d1899",
+      "ja": "一体何なんだ、モリー？",
+      "status": "Machine"
+    },
+    {
+      "id": 314691607,
+      "src": "4b4ab61abb38",
+      "ja": "{Body-B}{ThinkingA}こじ開けるには、何か道具がいるな。",
+      "status": "Machine"
+    },
+    {
+      "id": 314691608,
+      "src": "07442bf5d909",
+      "ja": "こじ開ける",
+      "status": "Machine"
+    },
+    {
+      "id": 314691609,
+      "src": "f362dc2c5ad5",
+      "ja": "{Body-B}{ThinkingA}そいつはそのままにしておいたほうがよさそうだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314691610,
+      "src": "0e71303b4bba",
+      "ja": "見る",
+      "status": "Machine"
+    },
+    {
+      "id": 314691611,
+      "src": "49c266baaaa7",
+      "ja": "探る",
+      "status": "Machine"
+    },
+    {
+      "id": 314691612,
+      "src": "8a393ef2b16e",
+      "ja": "どうやら……",
+      "status": "Machine"
+    },
+    {
+      "id": 314691613,
+      "src": "cd4055470cd1",
+      "ja": "{Body-B}{FearA}あっちへは行きたくないな。",
+      "status": "Machine"
+    },
+    {
+      "id": 314691614,
+      "src": "2a97f039a50b",
+      "ja": "{Body-B}{ThinkingA}あまり近づかないほうがいい。",
+      "status": "Machine"
+    },
+    {
+      "id": 314691615,
+      "src": "eee7b41120c2",
+      "ja": "{Body-B}{FearA}クソッ。{ThinkingA}ここで下がってたほうがよさそうだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314691616,
+      "src": "0c9a86b78e43",
+      "ja": "クソッ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314691617,
+      "src": "026774a088b1",
+      "ja": "{Body-A}{AngryB}ふんっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 314691618,
+      "src": "d84d497ecde1",
+      "ja": "{Body-B}{FearA}一体何だ？",
+      "status": "Machine"
+    },
+    {
+      "id": 314691619,
+      "src": "cdd567328530",
+      "ja": "{Body-B}{FearD}クソッ！",
+      "status": "Machine"
+    },
+    {
+      "id": 314691620,
+      "src": "740bd907461e",
+      "ja": "{Body-A}{DisgustB}手を出さないで、{AngryC}そいつはあたしの獲物！",
+      "status": "Machine"
+    },
+    {
+      "id": 314691621,
+      "src": "56757e014a42",
+      "ja": "何だ――",
+      "status": "Machine"
+    },
+    {
+      "id": 314691623,
+      "src": "427c5fd9620a",
+      "ja": "{Body-B}{ThinkingA}モリー……",
+      "status": "Machine"
+    },
+    {
+      "id": 314691624,
+      "src": "02a8aab3a006",
+      "ja": "{AngryB}モリー！",
+      "status": "Machine"
+    },
+    {
+      "id": 314691625,
+      "src": "8fb6a3430b1a",
+      "ja": "{AngryB}何！？",
+      "status": "Machine"
+    },
+    {
+      "id": 314691626,
+      "src": "e2b4e4d15a62",
+      "ja": "{Body-B}{AngryB}一体どこに行ってたんだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 314691627,
+      "src": "c7d56f541b1b",
+      "ja": "その辺をのぞいてた。こいつが襲いかかってきたの。何か文句ある？",
+      "status": "Machine"
+    },
+    {
+      "id": 314691628,
+      "src": "3d4f7601bd0f",
+      "ja": "{Body-B}{ThinkingA}あんな上で何してたんだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 314691629,
+      "src": "a633160aee92",
+      "ja": "このクソ野郎とやり合ってたの。襲いかかってきたから。何か文句ある？",
+      "status": "Machine"
+    },
+    {
+      "id": 314691630,
+      "src": "56757e014a42",
+      "ja": "何だ――",
+      "status": "Machine"
+    },
+    {
+      "id": 314691632,
+      "src": "427c5fd9620a",
+      "ja": "{Body-B}{ThinkingA}モリー……",
+      "status": "Machine"
+    },
+    {
+      "id": 314691633,
+      "src": "02a8aab3a006",
+      "ja": "{AngryB}モリー！",
+      "status": "Machine"
+    },
+    {
+      "id": 314691634,
+      "src": "8fb6a3430b1a",
+      "ja": "{AngryB}何！？",
+      "status": "Machine"
+    },
+    {
+      "id": 314691635,
+      "src": "a7b6709835c3",
+      "ja": "{Body-B}{HappyA}会えてよかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 314691636,
+      "src": "dc2f4d498605",
+      "ja": "寂しかった？\u3000かわいいとこあるじゃん。",
+      "status": "Machine"
+    },
+    {
+      "id": 314691637,
+      "src": "53e1d8accf68",
+      "ja": "{Body-B}もう{Body-X}仕留めたと思うぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314691638,
+      "src": "85949a669cf6",
+      "ja": "{Body-A}{AngryB}もう一発。",
+      "status": "Machine"
+    },
+    {
+      "id": 314691639,
+      "src": "d8ce542c30e8",
+      "ja": "{Body-B}{AngryB}いいから落ち着け、クソッ！\u3000{Body-X}{DisgustA}どうかしちまったのか？",
+      "status": "Machine"
+    },
+    {
+      "id": 314691640,
+      "src": "911ac1eaf69d",
+      "ja": "{Body-A}{AngryB}何？\u3000{ThinkingA}ギークを殺すとこ、見たことないわけ？",
+      "status": "Machine"
+    },
+    {
+      "id": 314691641,
+      "src": "d1012d3f28c2",
+      "ja": "{Body-B}{AngryA}一体何のつもりだ？\u3000{ThinkingA}そいつはもう死んでる。{Body-X}{DisgustA}そのへんでやめておけ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314691642,
+      "src": "fa34a1facecf",
+      "ja": "{Body-A}{AngryB}指図しないで。あんたはあんたのやり方でギークを殺しなよ。{ThinkingA}あたしはあたしのやり方で殺すから。",
+      "status": "Machine"
+    },
+    {
+      "id": 314691644,
+      "src": "524cbacb68cc",
+      "ja": "{DisgustB}あんな殺し方はな。",
+      "status": "Machine"
+    },
+    {
+      "id": 314691645,
+      "src": "2baac83fd08c",
+      "ja": "{SurpriseA}たまげたな。",
+      "status": "Machine"
+    },
+    {
+      "id": 314691646,
+      "src": "5cf951156c54",
+      "ja": "{Body-X}{ThinkingA}手術着を着てる。{Body-B}{ThinkingB}科学者か、医者か何かか？",
+      "status": "Machine"
+    },
+    {
+      "id": 314691647,
+      "src": "373aa3a0ab86",
+      "ja": "{Body-A}{AngryB}ああ、そう。今じゃクソみたいなもんだけど。{ThinkingA}中に入る道は見つかった？",
+      "status": "Machine"
+    },
+    {
+      "id": 314691648,
+      "src": "9d99759a6a5b",
+      "ja": "{ThinkingA}ああ、だがガレージのシャッターが引っかかってて、{NormalC}持ち上がらないんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314691649,
+      "src": "dd1c8fcf47fb",
+      "ja": "問題ないよ。{HappyA}ほら、いいもの見つけた。",
+      "status": "Machine"
+    },
+    {
+      "id": 314691650,
+      "src": "445d6a6df411",
+      "ja": "{NormalB}おお、いいな。{HappyA}それならいける。",
+      "status": "Machine"
+    },
+    {
+      "id": 314691651,
+      "src": "dd60cd1f7d1c",
+      "ja": "{Body-A}{AngryA}どこ行くの？\u3000{ThinkingA}自動車修理店はこっちだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314691652,
+      "src": "40e871c95fc5",
+      "ja": "{Body-A}{AngryA}リー！\u3000{AngryB}ちくしょう、仕事しに来たんでしょ。ほら、行くよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 314691653,
+      "src": "baf04fd9190c",
+      "ja": "{DisgustB}で、これは何だ？\u3000{ThinkingA}何かの暗号みたいだが、{ThinkingB}ヴァーノンの話じゃ、金庫の番号はたった四桁のはずだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314691654,
+      "src": "0fcfb820a2a3",
+      "ja": "{Body-B}{NormalC}こいつは使えそうだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314691655,
+      "src": "fda495fe351c",
+      "ja": "{AngryA}クソッ。{FearA}もう行かないと。",
+      "status": "Machine"
+    },
+    {
+      "id": 314691656,
+      "src": "f3bbbc41893c",
+      "ja": "{Body-B}{FearB}さっきより数が増えてる。",
+      "status": "Machine"
+    },
+    {
+      "id": 314691657,
+      "src": "6440257c076a",
+      "ja": "{Body-A}{NormalA}ねえリー、{ThinkingA}あげたジャッキは飾りじゃないんだけど。{DisgustA}使ってみたら？",
+      "status": "Machine"
+    },
+    {
+      "id": 314691658,
+      "src": "2c851014d408",
+      "ja": "{Body-B}{ThinkingA}間違いない、こいつだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314691659,
+      "src": "7ebeb647b10f",
+      "ja": "{Body-B}{ThinkingB}医者か何かだったんだろう。",
+      "status": "Machine"
+    },
+    {
+      "id": 314691660,
+      "src": "f625a8d70a0e",
+      "ja": "{Body-A}{DisbeliefA}おしゃべりは、{AngryA}中に入ってからにしてくんない？",
+      "status": "Machine"
+    },
+    {
+      "id": 314691661,
+      "src": "4a7e0b0b2d55",
+      "ja": "{Body-F}{FearA}わからないよ、そんなの……",
+      "status": "Machine"
+    },
+    {
+      "id": 314691662,
+      "src": "6fed536b8829",
+      "ja": "わからない……",
+      "status": "Machine"
+    },
+    {
+      "id": 314691663,
+      "src": "097793a3de03",
+      "ja": "無理だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314691664,
+      "src": "969fadc5f694",
+      "ja": "腰抜けだと？",
+      "status": "Machine"
+    },
+    {
+      "id": 314691665,
+      "src": "b5b0352c1906",
+      "ja": "{Body-F}{AngryA}無理だ。{FearB}遠すぎる。",
+      "status": "Machine"
+    },
+    {
+      "id": 314691666,
+      "src": "3faebc5b1b54",
+      "ja": "{Body-F}{AngryB}今、何て言った？",
+      "status": "Machine"
+    },
+    {
+      "id": 314691667,
+      "src": "6d19b6b995d6",
+      "ja": "{FearB}まあ、言われてみれば……",
+      "status": "Machine"
+    },
+    {
+      "id": 314691668,
+      "src": "aac93f521433",
+      "ja": "ジャッキ",
+      "status": "Machine"
+    },
+    {
+      "id": 314691669,
+      "src": "f48889357806",
+      "ja": "死体",
+      "status": "Machine"
+    },
+    {
+      "id": 314691670,
+      "src": "fa86b7c85548",
+      "ja": "ガレージのシャッター",
+      "status": "Machine"
+    },
+    {
+      "id": 314691671,
+      "src": "85bda3332651",
+      "ja": "学校のドア",
+      "status": "Machine"
+    },
+    {
+      "id": 314691672,
+      "src": "f0dd1d97e832",
+      "ja": "ゾンビ",
+      "status": "Machine"
+    },
+    {
+      "id": 314691673,
+      "src": "f0dd1d97e832",
+      "ja": "ゾンビ",
+      "status": "Machine"
+    },
+    {
+      "id": 314691675,
+      "src": "da3933a260e7",
+      "ja": "どこ行く気？\u3000ほら、さっさと片づけちゃおうよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314691676,
+      "src": "cdd567328530",
+      "ja": "{Body-B}{FearD}クソッ！",
+      "status": "Machine"
+    },
+    {
+      "id": 314691677,
+      "src": "740bd907461e",
+      "ja": "{Body-A}{DisgustB}手を出さないで、{AngryC}そいつはあたしの獲物！",
+      "status": "Machine"
+    },
+    {
+      "id": 314691678,
+      "src": "b00d21b63d02",
+      "ja": "どこに行ってたんだ！？",
+      "status": "Machine"
+    },
+    {
+      "id": 314691679,
+      "src": "cdd567328530",
+      "ja": "{Body-B}{FearD}クソッ！",
+      "status": "Machine"
+    },
+    {
+      "id": 314691680,
+      "src": "740bd907461e",
+      "ja": "{Body-A}{DisgustB}手を出さないで、{AngryC}そいつはあたしの獲物！",
+      "status": "Machine"
+    },
+    {
+      "id": 314691681,
+      "src": "338c8ac89226",
+      "ja": "棚",
+      "status": "Machine"
+    },
+    {
+      "id": 314691682,
+      "src": "807a0b8c5633",
+      "ja": "踏みつける",
+      "status": "Machine"
+    },
+    {
+      "id": 314691683,
+      "src": "fa18c06733fb",
+      "ja": "手",
+      "status": "Machine"
+    },
+    {
+      "id": 314691684,
+      "src": "c4061b600b85",
+      "ja": "穴",
+      "status": "Machine"
+    },
+    {
+      "id": 314691685,
+      "src": "4689fd49da80",
+      "ja": "{Body-B}{FearA}あそこはウォーカーが多すぎる。",
+      "status": "Machine"
+    },
+    {
+      "id": 314691686,
+      "src": "f4e1e905a582",
+      "ja": "{Body-B}{NormalC}フェンスをよじ登るのは無理だな。",
+      "status": "Machine"
+    },
+    {
+      "id": 314691687,
+      "src": "bfb65f9abd4c",
+      "ja": "{Body-B}{ThinkingA}ハーマンズ……{HappyA}探してた店はここだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314691688,
+      "src": "bec24c967001",
+      "ja": "{Body-B}{ThinkingA}自動車修理店はこの先だな。",
+      "status": "Machine"
+    },
+    {
+      "id": 314691689,
+      "src": "c1a3530e0b35",
+      "ja": "{Body-B}{DisgustA}なんてこった……",
+      "status": "Machine"
+    },
+    {
+      "id": 314691690,
+      "src": "c30ea1118b66",
+      "ja": "{Body-B}{DisgustA}何が入ってるかわからないのに、大型ゴミ箱を開ける気にはなれないな。",
+      "status": "Machine"
+    },
+    {
+      "id": 314691691,
+      "src": "60da5893ccff",
+      "ja": "そいつはあたしの獲物。",
+      "status": "Machine"
+    },
+    {
+      "id": 314691692,
+      "src": "a8e42825182f",
+      "ja": "手を出さないで！",
+      "status": "Machine"
+    },
+    {
+      "id": 314691693,
+      "src": "a8e42825182f",
+      "ja": "手を出さないで！",
+      "status": "Machine"
+    },
+    {
+      "id": 314691694,
+      "src": "f0dd1d97e832",
+      "ja": "ゾンビ",
+      "status": "Machine"
+    },
+    {
+      "id": 314691695,
+      "src": "d95c234d05c2",
+      "ja": "医者の死体",
+      "status": "Machine"
+    },
+    {
+      "id": 314691696,
+      "src": "6dd1fc19c20d",
+      "ja": "広告板",
+      "status": "Machine"
+    },
+    {
+      "id": 314691697,
+      "src": "29b52fba9738",
+      "ja": "有刺鉄線",
+      "status": "Machine"
+    },
+    {
+      "id": 314691698,
+      "src": "0c9618e9849a",
+      "ja": "看板",
+      "status": "Machine"
+    },
+    {
+      "id": 314691699,
+      "src": "0c9618e9849a",
+      "ja": "看板",
+      "status": "Machine"
+    },
+    {
+      "id": 314691702,
+      "src": "4907ee25d9f6",
+      "ja": "ほら、早く！",
+      "status": "Machine"
+    },
+    {
+      "id": 314691703,
+      "src": "96c0727e4b12",
+      "ja": "フェンス",
+      "status": "Machine"
+    }
+  ]
+}

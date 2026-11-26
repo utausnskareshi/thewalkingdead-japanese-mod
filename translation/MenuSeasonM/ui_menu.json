@@ -1,0 +1,3193 @@
+{
+  "schema": 1,
+  "set": "MenuSeasonM",
+  "landb": "ui_menu_english.landb",
+  "entries": [
+    {
+      "id": 367022084,
+      "src": "22234a915c44",
+      "ja": "メインメニューに戻りますか？\n未保存の進行状況は失われます。",
+      "status": "Edited"
+    },
+    {
+      "id": 367022134,
+      "src": "00d60e31a4e6",
+      "ja": "走る",
+      "status": "Machine"
+    },
+    {
+      "id": 367022143,
+      "src": "c640d1741bb0",
+      "ja": "現在ダウンロードできません。しばらくしてからもう一度お試しください。",
+      "status": "Machine"
+    },
+    {
+      "id": 367022146,
+      "src": "188990149ad6",
+      "ja": "現在このエピソードをアンインストールできません。",
+      "status": "Machine"
+    },
+    {
+      "id": 367022161,
+      "src": "93d9001ddc57",
+      "ja": "ゲームを終了してデスクトップに戻りますか？\n保存されていない進行状況はすべて失われます。",
+      "status": "Machine"
+    },
+    {
+      "id": 367022162,
+      "src": "d028919323e0",
+      "ja": "保護者による使用制限のため、PlayStation™Network のアカウントでオンラインサービスが無効になっています。",
+      "status": "Machine"
+    },
+    {
+      "id": 367022169,
+      "src": "e96fec5e9b7a",
+      "ja": "シーズンパス",
+      "status": "Machine"
+    },
+    {
+      "id": 367022180,
+      "src": "1361843f1e06",
+      "ja": "設定を変更しました。変更を保存しますか？",
+      "status": "Machine"
+    },
+    {
+      "id": 367022186,
+      "src": "1e6a6f9266e5",
+      "ja": "インターネットに接続してください",
+      "status": "Machine"
+    },
+    {
+      "id": 367022187,
+      "src": "eea3facdae93",
+      "ja": "エラーが発生しました。もう一度お試しください。",
+      "status": "Machine"
+    },
+    {
+      "id": 367022188,
+      "src": "9b26b8a557e5",
+      "ja": "先にエピソード1を購入してください。",
+      "status": "Machine"
+    },
+    {
+      "id": 367022193,
+      "src": "09e368b843eb",
+      "ja": "今すぐディスカッションに参加しよう！",
+      "status": "Machine"
+    },
+    {
+      "id": 367022198,
+      "src": "180bebb4c522",
+      "ja": "先にエピソード1を購入してから、シーズンパスを購入してください。",
+      "status": "Machine"
+    },
+    {
+      "id": 367022204,
+      "src": "cc0d5c1ee983",
+      "ja": "LB",
+      "status": "Machine"
+    },
+    {
+      "id": 367022205,
+      "src": "dffe8596427f",
+      "ja": "L1",
+      "status": "Machine"
+    },
+    {
+      "id": 367022206,
+      "src": "eac8a36c12c9",
+      "ja": "RB",
+      "status": "Machine"
+    },
+    {
+      "id": 367022207,
+      "src": "a791366f6f62",
+      "ja": "R1",
+      "status": "Machine"
+    },
+    {
+      "id": 367022217,
+      "src": "9bd59ffc884c",
+      "ja": "端末をインターネットに接続してください",
+      "status": "Machine"
+    },
+    {
+      "id": 367022218,
+      "src": "c703bf207e25",
+      "ja": "現在ダウンロードできるコンテンツはありません。しばらくしてからもう一度お試しください。",
+      "status": "Machine"
+    },
+    {
+      "id": 367022220,
+      "src": "e122c64b95bb",
+      "ja": "マルチパック",
+      "status": "Machine"
+    },
+    {
+      "id": 367022227,
+      "src": "0bacd7c7deaa",
+      "ja": "一番お得！\u3000『Minecraft: Story Mode』の全4エピソードをまとめて購入して、配信され次第プレイしよう！",
+      "status": "Machine"
+    },
+    {
+      "id": 367022228,
+      "src": "8ca1c8715ba0",
+      "ja": "一番お得！\u3000エピソード2～4をまとめて購入して、配信され次第プレイしよう！",
+      "status": "Machine"
+    },
+    {
+      "id": 367022235,
+      "src": "8275a915cd4e",
+      "ja": "画面のどこかをタップすると、タッチ操作を表示します。",
+      "status": "Machine"
+    },
+    {
+      "id": 367022237,
+      "src": "f2e62ea4c2ea",
+      "ja": "Xbox Live の機能を利用するには、Xbox Live にサインインする必要があります。",
+      "status": "Machine"
+    },
+    {
+      "id": 367022242,
+      "src": "51ce3c8b906a",
+      "ja": "このアカウントでは支払いが許可されていません",
+      "status": "Machine"
+    },
+    {
+      "id": 367022246,
+      "src": "f2e62ea4c2ea",
+      "ja": "Xbox Live の機能を利用するには、Xbox Live にサインインする必要があります。",
+      "status": "Machine"
+    },
+    {
+      "id": 367022248,
+      "src": "c640d1741bb0",
+      "ja": "現在ダウンロードできません。しばらくしてからもう一度お試しください。",
+      "status": "Machine"
+    },
+    {
+      "id": 367022250,
+      "src": "7ec1a59611cc",
+      "ja": "コンテンツはすでに購入済みです。",
+      "status": "Machine"
+    },
+    {
+      "id": 367022252,
+      "src": "2733a534a0da",
+      "ja": "コンテンツのダウンロードに失敗しました。",
+      "status": "Machine"
+    },
+    {
+      "id": 367022254,
+      "src": "f66a5d420e59",
+      "ja": "シーズン全編をそろえよう！",
+      "status": "Machine"
+    },
+    {
+      "id": 367022263,
+      "src": "c94d2fe05c17",
+      "ja": "保護者による使用制限のため、アカウントでオンラインサービスが無効になっています。",
+      "status": "Machine"
+    },
+    {
+      "id": 367022266,
+      "src": "492299e75f80",
+      "ja": "オンラインでディスカッションに参加しよう！",
+      "status": "Machine"
+    },
+    {
+      "id": 367022275,
+      "src": "d297631477dc",
+      "ja": "サーバーへの接続または応答の待機がタイムアウトしました。",
+      "status": "Machine"
+    },
+    {
+      "id": 367022277,
+      "src": "6dc7d57b3214",
+      "ja": "ホスト名を解決できませんでした。",
+      "status": "Machine"
+    },
+    {
+      "id": 367022279,
+      "src": "427c10c5ae35",
+      "ja": "ホストへの接続に失敗しました。",
+      "status": "Machine"
+    },
+    {
+      "id": 367022281,
+      "src": "98bb908a95b7",
+      "ja": "ダウンロードしたファイルをディスクに保存する際に問題が発生しました。空き容量が不足している可能性があります。",
+      "status": "Machine"
+    },
+    {
+      "id": 367022283,
+      "src": "773cc698e402",
+      "ja": "ユーザーが操作をキャンセルしました。",
+      "status": "Machine"
+    },
+    {
+      "id": 367022285,
+      "src": "32cb2b088797",
+      "ja": "現在のプラットフォームでは購入システムに対応していません。",
+      "status": "Machine"
+    },
+    {
+      "id": 367022290,
+      "src": "7d63a08cd166",
+      "ja": "このエピソードは一部だけダウンロードされています。\nダウンロードを再開するか、ダウンロード済みの部分を削除してください。",
+      "status": "Machine"
+    },
+    {
+      "id": 367022294,
+      "src": "29a2f0001437",
+      "ja": "一部だけダウンロードされたデータが見つかりました。［エピソード］で、ダウンロードを再開するか、ダウンロード済みの部分を削除してください。",
+      "status": "Machine"
+    },
+    {
+      "id": 367022301,
+      "src": "4a1109897216",
+      "ja": "コンテンツはすでにインストールされています。",
+      "status": "Machine"
+    },
+    {
+      "id": 367022302,
+      "src": "1f7b1b8322b0",
+      "ja": "パスワードが正しくありません",
+      "status": "Machine"
+    },
+    {
+      "id": 367022303,
+      "src": "4e191cd3861f",
+      "ja": "アカウントを連携できません",
+      "status": "Machine"
+    },
+    {
+      "id": 367022304,
+      "src": "30aa69b29d9f",
+      "ja": "不明なエラーが発生しました。",
+      "status": "Machine"
+    },
+    {
+      "id": 367022305,
+      "src": "755b760bea0d",
+      "ja": "アカウントが見つかりません",
+      "status": "Machine"
+    },
+    {
+      "id": 367022306,
+      "src": "f5bb6da2d79e",
+      "ja": "メールアドレスが正しくありません",
+      "status": "Machine"
+    },
+    {
+      "id": 367022307,
+      "src": "1f7b1b8322b0",
+      "ja": "パスワードが正しくありません",
+      "status": "Machine"
+    },
+    {
+      "id": 367022308,
+      "src": "72616468c932",
+      "ja": "パスワードは6文字以上にしてください。",
+      "status": "Machine"
+    },
+    {
+      "id": 367022309,
+      "src": "9bf89b3dacd2",
+      "ja": "アカウントはすでに存在します",
+      "status": "Machine"
+    },
+    {
+      "id": 367022310,
+      "src": "dbb189c58dc2",
+      "ja": "このメールアドレスのアカウントはすでに存在します。",
+      "status": "Machine"
+    },
+    {
+      "id": 367022312,
+      "src": "d3f3387adb13",
+      "ja": "入力されたアカウントは存在しません。",
+      "status": "Machine"
+    },
+    {
+      "id": 367022313,
+      "src": "c1428bef5691",
+      "ja": "アカウントを作成しました",
+      "status": "Machine"
+    },
+    {
+      "id": 367022314,
+      "src": "6427a34250a6",
+      "ja": "アカウントを連携中……",
+      "status": "Machine"
+    },
+    {
+      "id": 367022315,
+      "src": "75606a00e297",
+      "ja": "サインイン",
+      "status": "Machine"
+    },
+    {
+      "id": 367022316,
+      "src": "cdc48fd55b59",
+      "ja": "Telltale Games にサインインするには、必須項目（*）を入力してください。",
+      "status": "Machine"
+    },
+    {
+      "id": 367022317,
+      "src": "a9e153ee4bba",
+      "ja": "参加",
+      "status": "Machine"
+    },
+    {
+      "id": 367022318,
+      "src": "56318693db07",
+      "ja": "Telltale Games アカウントを作成するには、必須項目（*）を入力してください。",
+      "status": "Machine"
+    },
+    {
+      "id": 367022319,
+      "src": "ea2e40e577f3",
+      "ja": "パスワードが無効です",
+      "status": "Machine"
+    },
+    {
+      "id": 367022321,
+      "src": "24092cad2a2f",
+      "ja": "利用規約",
+      "status": "Machine"
+    },
+    {
+      "id": 367022329,
+      "src": "add91cd3700c",
+      "ja": "TTG からのお知らせメールを受け取る",
+      "status": "Machine"
+    },
+    {
+      "id": 367022344,
+      "src": "ebc4eb7d58d9",
+      "ja": "無効なメールアドレスが入力されました。",
+      "status": "Machine"
+    },
+    {
+      "id": 367022345,
+      "src": "d4c9c5226f23",
+      "ja": "無効なパスワードが入力されました。",
+      "status": "Machine"
+    },
+    {
+      "id": 367022348,
+      "src": "7adc5f7dfe94",
+      "ja": "パスワードが一致しません",
+      "status": "Machine"
+    },
+    {
+      "id": 367022349,
+      "src": "a6a413115393",
+      "ja": "確認欄と一致するように、パスワードを入力し直してください。",
+      "status": "Machine"
+    },
+    {
+      "id": 367022364,
+      "src": "7215a32fb913",
+      "ja": "利用規約に同意してください",
+      "status": "Machine"
+    },
+    {
+      "id": 367022368,
+      "src": "331ce8ca1955",
+      "ja": "エピソードをやり直すと、選んだエピソードより後のデータはすべて失われます。",
+      "status": "Machine"
+    },
+    {
+      "id": 367022374,
+      "src": "509b03b18a7e",
+      "ja": "メールで最新情報を受け取る",
+      "status": "Machine"
+    },
+    {
+      "id": 367022375,
+      "src": "00485f4baf15",
+      "ja": "サインイン済み",
+      "status": "Machine"
+    },
+    {
+      "id": 367022376,
+      "src": "ef5d26540980",
+      "ja": "メールアドレスまたはパスワードを入力し直す",
+      "status": "Machine"
+    },
+    {
+      "id": 367022377,
+      "src": "29e21db77278",
+      "ja": "Telltale Games のウェブサイトへ行こう！",
+      "status": "Machine"
+    },
+    {
+      "id": 367022402,
+      "src": "363aa2a0022b",
+      "ja": "メールアドレスを入力",
+      "status": "Machine"
+    },
+    {
+      "id": 367022403,
+      "src": "f1e8a2e2c92a",
+      "ja": "パスワードを入力",
+      "status": "Machine"
+    },
+    {
+      "id": 367022404,
+      "src": "b72e4380be28",
+      "ja": "メールアドレスとパスワードでサインイン",
+      "status": "Machine"
+    },
+    {
+      "id": 367022405,
+      "src": "0ec180147756",
+      "ja": "メールアドレスとパスワードを入力してアカウントを作成",
+      "status": "Machine"
+    },
+    {
+      "id": 367022418,
+      "src": "6ecc3df6bffd",
+      "ja": "移動",
+      "status": "Machine"
+    },
+    {
+      "id": 367022419,
+      "src": "167429dae80c",
+      "ja": "カーソル移動／\nカメラ移動",
+      "status": "Machine"
+    },
+    {
+      "id": 367022420,
+      "src": "4548f9248c22",
+      "ja": "持ち物を\n切り替え",
+      "status": "Machine"
+    },
+    {
+      "id": 367022421,
+      "src": "ffb3c5f2edc3",
+      "ja": "ポーズメニュー",
+      "status": "Machine"
+    },
+    {
+      "id": 367022422,
+      "src": "4548f9248c22",
+      "ja": "持ち物を\n切り替え",
+      "status": "Machine"
+    },
+    {
+      "id": 367022423,
+      "src": "ff8059dc6752",
+      "ja": "アクション",
+      "status": "Machine"
+    },
+    {
+      "id": 367022424,
+      "src": "ffb3c5f2edc3",
+      "ja": "ポーズメニュー",
+      "status": "Machine"
+    },
+    {
+      "id": 367022425,
+      "src": "77361aeaf974",
+      "ja": "画面をタッチしてドラッグすると移動します。",
+      "status": "Machine"
+    },
+    {
+      "id": 367022426,
+      "src": "3676800cd56a",
+      "ja": "アクションを選択",
+      "status": "Machine"
+    },
+    {
+      "id": 367022427,
+      "src": "909bc17d6ca7",
+      "ja": "調べられる物を表示",
+      "status": "Machine"
+    },
+    {
+      "id": 367022428,
+      "src": "ece2fffd5e5c",
+      "ja": "調べられる物を\n表示",
+      "status": "Machine"
+    },
+    {
+      "id": 367022511,
+      "src": "758f487fe8e9",
+      "ja": "持ち物",
+      "status": "Machine"
+    },
+    {
+      "id": 367022512,
+      "src": "ada05346e994",
+      "ja": "アクション／\n会話の選択肢",
+      "status": "Machine"
+    },
+    {
+      "id": 367022516,
+      "src": "167429dae80c",
+      "ja": "カーソル移動／\nカメラ移動",
+      "status": "Machine"
+    },
+    {
+      "id": 367022525,
+      "src": "6625e8a020fe",
+      "ja": "PlayStation®3 を PlayStation™Network に接続してください",
+      "status": "Machine"
+    },
+    {
+      "id": 367022526,
+      "src": "e3627854dfe4",
+      "ja": "PlayStation®4 を PlayStation™Network に接続してください",
+      "status": "Machine"
+    },
+    {
+      "id": 367022527,
+      "src": "478890a4bb78",
+      "ja": "PlayStation®Vita を PlayStation™Network に接続してください",
+      "status": "Machine"
+    },
+    {
+      "id": 367022530,
+      "src": "6625e8a020fe",
+      "ja": "PlayStation®3 を PlayStation™Network に接続してください",
+      "status": "Machine"
+    },
+    {
+      "id": 367022531,
+      "src": "f2e62ea4c2ea",
+      "ja": "Xbox Live の機能を利用するには、Xbox Live にサインインする必要があります。",
+      "status": "Machine"
+    },
+    {
+      "id": 367022532,
+      "src": "e3627854dfe4",
+      "ja": "PlayStation®4 を PlayStation™Network に接続してください",
+      "status": "Machine"
+    },
+    {
+      "id": 367022533,
+      "src": "478890a4bb78",
+      "ja": "PlayStation®Vita を PlayStation™Network に接続してください",
+      "status": "Machine"
+    },
+    {
+      "id": 367022542,
+      "src": "4874f29d71ad",
+      "ja": "ゲームを終了して Xbox ダッシュボードに戻りますか？\u3000保存されていない進行状況はすべて失われます。",
+      "status": "Machine"
+    },
+    {
+      "id": 367022544,
+      "src": "e07daef73daf",
+      "ja": "ゲームを終了してデスクトップに戻りますか？\n保存されていない進行状況はすべて失われます。",
+      "status": "Machine"
+    },
+    {
+      "id": 367022545,
+      "src": "e3627854dfe4",
+      "ja": "PlayStation®4 を PlayStation™Network に接続してください",
+      "status": "Machine"
+    },
+    {
+      "id": 367022546,
+      "src": "6625e8a020fe",
+      "ja": "PlayStation®3 を PlayStation™Network に接続してください",
+      "status": "Machine"
+    },
+    {
+      "id": 367022547,
+      "src": "478890a4bb78",
+      "ja": "PlayStation®Vita を PlayStation™Network に接続してください",
+      "status": "Machine"
+    },
+    {
+      "id": 367022551,
+      "src": "f2e62ea4c2ea",
+      "ja": "Xbox Live の機能を利用するには、Xbox Live にサインインする必要があります。",
+      "status": "Machine"
+    },
+    {
+      "id": 367022552,
+      "src": "9bd59ffc884c",
+      "ja": "端末をインターネットに接続してください",
+      "status": "Machine"
+    },
+    {
+      "id": 367022553,
+      "src": "1e6a6f9266e5",
+      "ja": "インターネットに接続してください",
+      "status": "Machine"
+    },
+    {
+      "id": 367022554,
+      "src": "9bd59ffc884c",
+      "ja": "端末をインターネットに接続してください",
+      "status": "Machine"
+    },
+    {
+      "id": 367022555,
+      "src": "1e6a6f9266e5",
+      "ja": "インターネットに接続してください",
+      "status": "Machine"
+    },
+    {
+      "id": 367022556,
+      "src": "ffb3c5f2edc3",
+      "ja": "ポーズメニュー",
+      "status": "Machine"
+    },
+    {
+      "id": 367022557,
+      "src": "129a0fe2602f",
+      "ja": "走る／\n戦闘アクション",
+      "status": "Machine"
+    },
+    {
+      "id": 367022559,
+      "src": "7be69726b8cd",
+      "ja": "サーバーに接続しています……\n\nコンテンツを保存しています。本体の電源を切らないでください。",
+      "status": "Machine"
+    },
+    {
+      "id": 367022560,
+      "src": "e2c370929072",
+      "ja": "サーバーに接続しています……",
+      "status": "Machine"
+    },
+    {
+      "id": 367022561,
+      "src": "2945c50e5b3b",
+      "ja": "Telltale のサーバーとの通信に問題が発生しています。詳しくは http://ttg.io/cs をご覧ください。",
+      "status": "Machine"
+    },
+    {
+      "id": 367022575,
+      "src": "6acdb3e1a2cb",
+      "ja": "このエピソードを始めますか？\u3000未クリアのエピソードの選択は、自動で決められます。",
+      "status": "Machine"
+    },
+    {
+      "id": 367022578,
+      "src": "56e3040656f2",
+      "ja": "このエピソードをアンインストールしますか？\u3000セーブデータは失われず、いつでも再インストールできます。",
+      "status": "Machine"
+    },
+    {
+      "id": 367022579,
+      "src": "f95c5d670dff",
+      "ja": "Telltale Games アカウントにサインインしました。次回からはゲームを起動すると自動的にログインします。アカウントの詳細は http://ttg.io/me をご覧ください。",
+      "status": "Machine"
+    },
+    {
+      "id": 367022580,
+      "src": "f95c5d670dff",
+      "ja": "Telltale Games アカウントにサインインしました。次回からはゲームを起動すると自動的にログインします。アカウントの詳細は http://ttg.io/me をご覧ください。",
+      "status": "Machine"
+    },
+    {
+      "id": 367022592,
+      "src": "3991e578a5b1",
+      "ja": "ゲームを終了してホーム画面に戻りますか？",
+      "status": "Machine"
+    },
+    {
+      "id": 367022735,
+      "src": "61dff0202634",
+      "ja": "メールアドレス*",
+      "status": "Machine"
+    },
+    {
+      "id": 367022736,
+      "src": "e7cf3ef4f17c",
+      "ja": "パスワード",
+      "status": "Machine"
+    },
+    {
+      "id": 367022737,
+      "src": "82cd649707d7",
+      "ja": "利用規約に同意する*",
+      "status": "Machine"
+    },
+    {
+      "id": 367022738,
+      "src": "1ccf3cd8156a",
+      "ja": "登録してサインイン",
+      "status": "Machine"
+    },
+    {
+      "id": 367022799,
+      "src": "a64148c94a4e",
+      "ja": "製品版のエピソード1を入手",
+      "status": "Machine"
+    },
+    {
+      "id": 367022836,
+      "src": "3b6916660e81",
+      "ja": "全体の音量を調整します。",
+      "status": "Machine"
+    },
+    {
+      "id": 367022837,
+      "src": "5172ffeeaf94",
+      "ja": "音楽の音量を調整します。",
+      "status": "Machine"
+    },
+    {
+      "id": 367022838,
+      "src": "a7974db52e5e",
+      "ja": "画面の下部に字幕を表示します。",
+      "status": "Machine"
+    },
+    {
+      "id": 367022839,
+      "src": "142fe3e3112d",
+      "ja": "字幕の大きさを調整します。",
+      "status": "Machine"
+    },
+    {
+      "id": 367022840,
+      "src": "03941c3682de",
+      "ja": "画面全体の明るさを調整します。",
+      "status": "Machine"
+    },
+    {
+      "id": 367022841,
+      "src": "6f2606f15090",
+      "ja": "画面上のカーソルのY軸を反転し、\n入力機器の操作と逆方向に動かします。",
+      "status": "Machine"
+    },
+    {
+      "id": 367022842,
+      "src": "602736b3c2dc",
+      "ja": "［標準］では周囲の調べられる場所をすべて表示し、［最小限］では表示しません。",
+      "status": "Machine"
+    },
+    {
+      "id": 367022843,
+      "src": "3186e80c12d3",
+      "ja": "テクスチャの解像度を調整します。高くすると動作が重くなります。",
+      "status": "Machine"
+    },
+    {
+      "id": 367022844,
+      "src": "8028c766ce2c",
+      "ja": "アンチエイリアスで物体の輪郭のギザギザを滑らかにします。",
+      "status": "Machine"
+    },
+    {
+      "id": 367022846,
+      "src": "b044d4ef0753",
+      "ja": "解像度と画面比率を調整します。",
+      "status": "Machine"
+    },
+    {
+      "id": 367022847,
+      "src": "967a7551fbbf",
+      "ja": "フルスクリーンでプレイします。",
+      "status": "Machine"
+    },
+    {
+      "id": 367022852,
+      "src": "d14a405f9b51",
+      "ja": "\u003Cui_accountLinking_facebuttonDown.d3dtx: -15\u003E 選択       \u003Cui_accountLinking_facebuttonRight.d3dtx:  -15\u003E キャンセル       \u003Cui_accountLinking_faceButtonUp.d3dtx:-15\u003E プロフィールの変更",
+      "status": "Machine"
+    },
+    {
+      "id": 367022853,
+      "src": "dce00ae010bc",
+      "ja": "\u003Cui_accountLinking_facebuttonDown.d3dtx: -15\u003E 選択       \u003Cui_accountLinking_facebuttonRight.d3dtx:  -15\u003E キャンセル",
+      "status": "Machine"
+    },
+    {
+      "id": 367022863,
+      "src": "c568a7f4c65f",
+      "ja": "新しいコンテンツをダウンロードしました。インストールの準備ができています。メインメニューを再起動してインストールしますか？",
+      "status": "Machine"
+    },
+    {
+      "id": 367022882,
+      "src": "a4249c7ec2ef",
+      "ja": "ゲームを終了して Xbox ホームに戻りますか？\u3000保存されていない進行状況はすべて失われます。",
+      "status": "Machine"
+    },
+    {
+      "id": 367022884,
+      "src": "c58080cd23dd",
+      "ja": "エピソードをアンインストールするとディスクの空き容量が増えますが、セーブデータは削除されません。アプリを削除しない限り、セーブデータは失われません。",
+      "status": "Machine"
+    },
+    {
+      "id": 367022905,
+      "src": "0a808d0c827e",
+      "ja": "最初のエピソードはインストール済みです。ほかのエピソードをインストールするには、オンラインでダウンロードしてから、この画面で管理してください。",
+      "status": "Machine"
+    },
+    {
+      "id": 367022913,
+      "src": "9eff6717ed13",
+      "ja": "クラウド同期中に競合が見つかりました。ローカルのファイルをサーバーにアップロードしますか？\u3000それともサーバーのファイルをダウンロードして、ローカルのファイルを上書きしますか？",
+      "status": "Machine"
+    },
+    {
+      "id": 367022925,
+      "src": "8049dcee452c",
+      "ja": "Telltale Games のクラウドセーブを有効にする",
+      "status": "Machine"
+    },
+    {
+      "id": 367022928,
+      "src": "fa4eb16da7e9",
+      "ja": "Telltale Games のクラウドセーブを使うと、ゲームの進行状況をサーバーに保存して、あとで引き継げます。詳しくは［設定］をご覧ください。",
+      "status": "Machine"
+    },
+    {
+      "id": 367022931,
+      "src": "263bc78365ea",
+      "ja": "TTG クラウドセーブ",
+      "status": "Machine"
+    },
+    {
+      "id": 367022935,
+      "src": "6f2629e116d4",
+      "ja": "エピソードをやり直すと、Telltale Games のクラウドセーブのデータも含めて、セーブデータが削除されます。",
+      "status": "Machine"
+    },
+    {
+      "id": 367022936,
+      "src": "dbe98e3ea6f9",
+      "ja": "巻き戻すと、選んだチャプターより後のデータはすべて失われます。",
+      "status": "Machine"
+    },
+    {
+      "id": 367022937,
+      "src": "e6ced77d4321",
+      "ja": "巻き戻すと、選んだ巻き戻しポイントより後の現在のデータはすべて削除されます。注意：Telltale Games のクラウドセーブにあるこのデータも削除されます。",
+      "status": "Machine"
+    },
+    {
+      "id": 367022945,
+      "src": "1d8f9f83020d",
+      "ja": "あなたの選択をオンラインでもっと見よう！",
+      "status": "Machine"
+    },
+    {
+      "id": 367022970,
+      "src": "8e63914b2e3b",
+      "ja": "複数の端末でこのゲームがプレイされており、サーバー上のデータとこの端末のデータが異なります。［続ける］を選ぶとクラウドセーブを試みます。［クラウドセーブを無効にする］を選ぶとクラウドセーブをオフにして、この端末のセーブデータでプレイを続けられます。",
+      "status": "Machine"
+    },
+    {
+      "id": 367022981,
+      "src": "2945c50e5b3b",
+      "ja": "Telltale のサーバーとの通信に問題が発生しています。詳しくは http://ttg.io/cs をご覧ください。",
+      "status": "Machine"
+    },
+    {
+      "id": 367022983,
+      "src": "3aeea12b5055",
+      "ja": "体験版をやり直しますか？",
+      "status": "Machine"
+    },
+    {
+      "id": 367022997,
+      "src": "2d75b76b2dcf",
+      "ja": "アカウント",
+      "status": "Machine"
+    },
+    {
+      "id": 367023029,
+      "src": "199716144d88",
+      "ja": "更新すると最新の選択データをダウンロードします。",
+      "status": "Machine"
+    },
+    {
+      "id": 367023031,
+      "src": "9afae03de1da",
+      "ja": "最終的に決めるのは、ホストと観客のどちらにしますか？\n\n注意：この設定は［設定］メニューで変更できます。",
+      "status": "Machine"
+    },
+    {
+      "id": 367023037,
+      "src": "2f51be480649",
+      "ja": "クラウドプレイでは、ほかの人が会話の選択肢を提案して、一緒に遊べます。\nクラウドプレイを有効にしますか？",
+      "status": "Machine"
+    },
+    {
+      "id": 367023044,
+      "src": "8026c74c035f",
+      "ja": "クラウドプレイを利用するには、メインメニューから Telltale Games アカウントにログインしてください。",
+      "status": "Machine"
+    },
+    {
+      "id": 367023046,
+      "src": "2945c50e5b3b",
+      "ja": "Telltale のサーバーとの通信に問題が発生しています。詳しくは http://ttg.io/cs をご覧ください。",
+      "status": "Machine"
+    },
+    {
+      "id": 367023047,
+      "src": "3f73cab3b518",
+      "ja": "クラウドプレイのルームコードを作成して表示します。ほかのプレイヤーは、インターネットにつながる別の端末からあなたのゲームに参加できます。",
+      "status": "Machine"
+    },
+    {
+      "id": 367023048,
+      "src": "6ef817d7ed4d",
+      "ja": "会話の選択肢を、ホストの選択と最多得票のどちらで決めるかを設定します。",
+      "status": "Machine"
+    },
+    {
+      "id": 367023049,
+      "src": "bf9561e031f5",
+      "ja": "プレイ中もルームコードを表示して、遅れて来た人が途中から参加できるようにします。",
+      "status": "Machine"
+    },
+    {
+      "id": 367023051,
+      "src": "a97fee85719a",
+      "ja": "このゲームを削除すると、ローカルのセーブデータが削除されます。Telltale Games アカウントを作成してクラウドセーブを有効にすれば、あとでセーブデータのコピーをダウンロードできます。",
+      "status": "Machine"
+    },
+    {
+      "id": 367023054,
+      "src": "622a54fda9ee",
+      "ja": "このコンテンツのアップデートがあります。ダウンロードしますか？",
+      "status": "Machine"
+    },
+    {
+      "id": 374075395,
+      "src": "73178fb36df5",
+      "ja": "{SAVE FILE NAME}に上書きコピーしますか？\u3000このスロットのデータはすべて上書きされます。",
+      "status": "Machine"
+    },
+    {
+      "id": 374075396,
+      "src": "abf146127f68",
+      "ja": "{SAVE FILE NAME}に上書きコピーしますか？\u3000コピーすると、Telltale Games のクラウドセーブが置き換わります。",
+      "status": "Machine"
+    },
+    {
+      "id": 374075397,
+      "src": "3d84049a57cf",
+      "ja": "{SAVE FILE NAME}を削除しますか？",
+      "status": "Machine"
+    },
+    {
+      "id": 374075398,
+      "src": "a528b72c2214",
+      "ja": "セーブスロット1の{SAVE FILE NAME}を削除すると、ローカルのセーブと TTG クラウドセーブの両方が削除されます。両方を削除するには［OK］を、残すには［キャンセル］をクリックしてください。",
+      "status": "Machine"
+    },
+    {
+      "id": 374075400,
+      "src": "aa3ef299b485",
+      "ja": "^color:#b6aecc^^glyphScale:1.25^^font:CheapSignage_big^プレイしていただき\nありがとうございます！\n^imageScale:2^ \u003Cui_empty.d3dtx\u003E\n^glyphScale:1.25^^color:#e8e6f2^^font:universExt_small^製品版のエピソードにアップグレードして、物語の続きを楽しもう。",
+      "status": "Machine"
+    },
+    {
+      "id": 374075409,
+      "src": "91ca5ee94bca",
+      "ja": "^imageScale:1.2^\u003Cui_listButton_lock.d3dtx:-15\u003E{EPISODE NUMBER}は近日配信",
+      "status": "Machine"
+    },
+    {
+      "id": 374075416,
+      "src": "d565d15e2f22",
+      "ja": "TTG アカウント設定",
+      "status": "Machine"
+    },
+    {
+      "id": 374075417,
+      "src": "10dceb6abf4a",
+      "ja": "実績",
+      "status": "Machine"
+    },
+    {
+      "id": 374075418,
+      "src": "833975c9f2c8",
+      "ja": "トロフィー",
+      "status": "Machine"
+    },
+    {
+      "id": 374075419,
+      "src": "6473858853a9",
+      "ja": "映像と音声の設定",
+      "status": "Machine"
+    },
+    {
+      "id": 374075420,
+      "src": "aad811b9d416",
+      "ja": "外見を選択",
+      "status": "Machine"
+    },
+    {
+      "id": 374075421,
+      "src": "39d667b8a523",
+      "ja": "貼り付け先のスロットを選択",
+      "status": "Machine"
+    },
+    {
+      "id": 374075422,
+      "src": "efe972a7286e",
+      "ja": "クラウドセーブに使うスロットを選択",
+      "status": "Machine"
+    },
+    {
+      "id": 374075423,
+      "src": "084b6ab4c33b",
+      "ja": "コピー中……",
+      "status": "Machine"
+    },
+    {
+      "id": 374075424,
+      "src": "8f650e1beb32",
+      "ja": "クレジットを見る",
+      "status": "Machine"
+    },
+    {
+      "id": 374075425,
+      "src": "01cb1cfcae3b",
+      "ja": "クラウドプレイ設定",
+      "status": "Machine"
+    },
+    {
+      "id": 374075426,
+      "src": "607bb0ae9e38",
+      "ja": "削除するスロットを選択",
+      "status": "Machine"
+    },
+    {
+      "id": 374075427,
+      "src": "1c1afb89ccda",
+      "ja": "デバイス操作",
+      "status": "Machine"
+    },
+    {
+      "id": 374075428,
+      "src": "583dc7711871",
+      "ja": "ゲームプレイ設定",
+      "status": "Machine"
+    },
+    {
+      "id": 374075429,
+      "src": "f656cdab39d4",
+      "ja": "グラフィック設定",
+      "status": "Machine"
+    },
+    {
+      "id": 374075430,
+      "src": "5b5f8d4f6743",
+      "ja": "一時停止中",
+      "status": "Machine"
+    },
+    {
+      "id": 374075431,
+      "src": "6543114f6862",
+      "ja": "名前を変更するスロットを選択",
+      "status": "Machine"
+    },
+    {
+      "id": 374075432,
+      "src": "1dea2e54630b",
+      "ja": "巻き戻し",
+      "status": "Machine"
+    },
+    {
+      "id": 374075433,
+      "src": "c992d987fdd3",
+      "ja": "セーブデータ",
+      "status": "Machine"
+    },
+    {
+      "id": 374075434,
+      "src": "02f6ea12816a",
+      "ja": "設定",
+      "status": "Machine"
+    },
+    {
+      "id": 374075436,
+      "src": "5fd69ba0fffd",
+      "ja": "タッチ操作",
+      "status": "Machine"
+    },
+    {
+      "id": 374075437,
+      "src": "9733b1fc5f97",
+      "ja": "遊び方",
+      "status": "Machine"
+    },
+    {
+      "id": 374075438,
+      "src": "e910f44e38d3",
+      "ja": "操作方法",
+      "status": "Machine"
+    },
+    {
+      "id": 374075446,
+      "src": "9df6f1905e2d",
+      "ja": "エピソード1：深みにはまって",
+      "status": "Machine"
+    },
+    {
+      "id": 374075447,
+      "src": "708561b60c3f",
+      "ja": "エピソード2：逃げ場はない",
+      "status": "Machine"
+    },
+    {
+      "id": 374075448,
+      "src": "1d06e225a567",
+      "ja": "エピソード3：受けるべき報い",
+      "status": "Machine"
+    },
+    {
+      "id": 374075449,
+      "src": "22655acc6c55",
+      "ja": "OK",
+      "status": "Edited"
+    },
+    {
+      "id": 374075450,
+      "src": "a77ea8f3f7f5",
+      "ja": "TTG アカウント",
+      "status": "Machine"
+    },
+    {
+      "id": 374075451,
+      "src": "a77ea8f3f7f5",
+      "ja": "TTG アカウント",
+      "status": "Machine"
+    },
+    {
+      "id": 374075452,
+      "src": "10dceb6abf4a",
+      "ja": "実績",
+      "status": "Machine"
+    },
+    {
+      "id": 374075453,
+      "src": "833975c9f2c8",
+      "ja": "トロフィー",
+      "status": "Machine"
+    },
+    {
+      "id": 374075454,
+      "src": "4bd4cc7abb67",
+      "ja": "アンチエイリアス",
+      "status": "Machine"
+    },
+    {
+      "id": 374075455,
+      "src": "2cbf6555f21e",
+      "ja": "適用",
+      "status": "Machine"
+    },
+    {
+      "id": 374075456,
+      "src": "3f9f777419b9",
+      "ja": "映像と音声",
+      "status": "Machine"
+    },
+    {
+      "id": 374075457,
+      "src": "cf35dd586bd7",
+      "ja": "セーブデータ {NAME} の{CHAPTER}から分岐",
+      "status": "Machine"
+    },
+    {
+      "id": 374075458,
+      "src": "67298f78a4f0",
+      "ja": "明るさ",
+      "status": "Machine"
+    },
+    {
+      "id": 374075459,
+      "src": "5f38c52d341e",
+      "ja": "購入！",
+      "status": "Machine"
+    },
+    {
+      "id": 374075460,
+      "src": "2318e6c3b5ae",
+      "ja": "製品版をアンロック",
+      "status": "Machine"
+    },
+    {
+      "id": 374075461,
+      "src": "9f3b23cb8e90",
+      "ja": "^font:cheapSignage_medium^エピソード1を購入",
+      "status": "Machine"
+    },
+    {
+      "id": 374075462,
+      "src": "ad8d698573fc",
+      "ja": "キャンセル",
+      "status": "Machine"
+    },
+    {
+      "id": 374075463,
+      "src": "05fb1f55390b",
+      "ja": "セーブデータの変更",
+      "status": "Machine"
+    },
+    {
+      "id": 374075464,
+      "src": "8ed906945500",
+      "ja": "チャプター1",
+      "status": "Machine"
+    },
+    {
+      "id": 374075465,
+      "src": "3dd550927b5a",
+      "ja": "チャプター2",
+      "status": "Machine"
+    },
+    {
+      "id": 374075466,
+      "src": "2d0bc72e9ae7",
+      "ja": "チャプター3",
+      "status": "Machine"
+    },
+    {
+      "id": 374075467,
+      "src": "5fa32fc8421d",
+      "ja": "チャプター4",
+      "status": "Machine"
+    },
+    {
+      "id": 374075468,
+      "src": "6b5eb0fc805d",
+      "ja": "チャプター5",
+      "status": "Machine"
+    },
+    {
+      "id": 374075469,
+      "src": "8c0b75f67ad6",
+      "ja": "チャプター6",
+      "status": "Machine"
+    },
+    {
+      "id": 374075470,
+      "src": "dc6cfa218fef",
+      "ja": "チャプター選択",
+      "status": "Machine"
+    },
+    {
+      "id": 374075471,
+      "src": "f1d993dcd47d",
+      "ja": "クラウドセーブ",
+      "status": "Machine"
+    },
+    {
+      "id": 374075472,
+      "src": "bf3efc6a0ecb",
+      "ja": "近日配信",
+      "status": "Machine"
+    },
+    {
+      "id": 374075473,
+      "src": "628db0c75988",
+      "ja": "続きから",
+      "status": "Machine"
+    },
+    {
+      "id": 374075474,
+      "src": "9733b1fc5f97",
+      "ja": "遊び方",
+      "status": "Machine"
+    },
+    {
+      "id": 374075475,
+      "src": "e910f44e38d3",
+      "ja": "操作方法",
+      "status": "Machine"
+    },
+    {
+      "id": 374075476,
+      "src": "2c9f6d96316f",
+      "ja": "コピーしました",
+      "status": "Machine"
+    },
+    {
+      "id": 374075477,
+      "src": "400d38e5cfee",
+      "ja": "コピー中",
+      "status": "Machine"
+    },
+    {
+      "id": 374075478,
+      "src": "850da70ac0d2",
+      "ja": "コピー先のセーブデータを選択",
+      "status": "Machine"
+    },
+    {
+      "id": 374075480,
+      "src": "4325a27b45a8",
+      "ja": "クレジット",
+      "status": "Machine"
+    },
+    {
+      "id": 374075482,
+      "src": "263d3de23f03",
+      "ja": "クラウドプレイ",
+      "status": "Machine"
+    },
+    {
+      "id": 374075483,
+      "src": "75617cfc18c5",
+      "ja": "\u003Cui_popupSaveButton_checkMark.d3dtx:-8\u003E現在のセーブ",
+      "status": "Machine"
+    },
+    {
+      "id": 374075484,
+      "src": "65daeb378bde",
+      "ja": "削除",
+      "status": "Machine"
+    },
+    {
+      "id": 374075485,
+      "src": "f3663d929e3c",
+      "ja": "削除するセーブデータを選択",
+      "status": "Machine"
+    },
+    {
+      "id": 374075486,
+      "src": "22a9d07a998c",
+      "ja": "クラウドセーブを無効にする",
+      "status": "Machine"
+    },
+    {
+      "id": 374075488,
+      "src": "00d3b376495c",
+      "ja": "調べられる物を表示",
+      "status": "Machine"
+    },
+    {
+      "id": 374075489,
+      "src": "e4056e1e3d7b",
+      "ja": "表示スタイル",
+      "status": "Machine"
+    },
+    {
+      "id": 374075490,
+      "src": "adaa62fa4edc",
+      "ja": "ダウンロード",
+      "status": "Machine"
+    },
+    {
+      "id": 374075491,
+      "src": "e981ce930581",
+      "ja": "エピソードをダウンロード",
+      "status": "Machine"
+    },
+    {
+      "id": 374075492,
+      "src": "35783e718c01",
+      "ja": "ダウンロード中",
+      "status": "Machine"
+    },
+    {
+      "id": 374075493,
+      "src": "cc1d2f838445",
+      "ja": "空き",
+      "status": "Machine"
+    },
+    {
+      "id": 374075494,
+      "src": "ef2d46a1df79",
+      "ja": "ルームコードを表示",
+      "status": "Machine"
+    },
+    {
+      "id": 374075495,
+      "src": "23c20624cadd",
+      "ja": "観客が決める",
+      "status": "Machine"
+    },
+    {
+      "id": 374075497,
+      "src": "189126670d85",
+      "ja": "有効にする",
+      "status": "Machine"
+    },
+    {
+      "id": 374075498,
+      "src": "3984e0854304",
+      "ja": "エピソード",
+      "status": "Machine"
+    },
+    {
+      "id": 374075499,
+      "src": "676d698f4f87",
+      "ja": "エピソード1",
+      "status": "Machine"
+    },
+    {
+      "id": 374075500,
+      "src": "9681e7146695",
+      "ja": "エピソード2",
+      "status": "Machine"
+    },
+    {
+      "id": 374075501,
+      "src": "921c167d68ef",
+      "ja": "エピソード2：",
+      "status": "Machine"
+    },
+    {
+      "id": 374075502,
+      "src": "d20b20a73ece",
+      "ja": "エピソード3",
+      "status": "Machine"
+    },
+    {
+      "id": 374075503,
+      "src": "1b8d840cd302",
+      "ja": "エピソード3：",
+      "status": "Machine"
+    },
+    {
+      "id": 374075504,
+      "src": "f0d0f4bc6f5c",
+      "ja": "体験版を終了",
+      "status": "Machine"
+    },
+    {
+      "id": 374075505,
+      "src": "bb1c907db60c",
+      "ja": "体験版を終了",
+      "status": "Machine"
+    },
+    {
+      "id": 374075506,
+      "src": "d9b942dbac27",
+      "ja": "ゲームを終了",
+      "status": "Machine"
+    },
+    {
+      "id": 374075507,
+      "src": "0b04d93aa95c",
+      "ja": "ゲームプレイ",
+      "status": "Machine"
+    },
+    {
+      "id": 374075508,
+      "src": "8eab2d06693c",
+      "ja": "グラフィック",
+      "status": "Machine"
+    },
+    {
+      "id": 374075509,
+      "src": "37a6760fa43c",
+      "ja": "ヘルプ",
+      "status": "Machine"
+    },
+    {
+      "id": 374075510,
+      "src": "b43e72eed048",
+      "ja": "高",
+      "status": "Machine"
+    },
+    {
+      "id": 374075512,
+      "src": "b83b327f0b62",
+      "ja": "インストール",
+      "status": "Machine"
+    },
+    {
+      "id": 374075513,
+      "src": "9d6508713873",
+      "ja": "ホストが決める",
+      "status": "Machine"
+    },
+    {
+      "id": 374075514,
+      "src": "aa7201ea5372",
+      "ja": "インストール済み",
+      "status": "Machine"
+    },
+    {
+      "id": 374075515,
+      "src": "bc0c63a5d212",
+      "ja": "Y軸反転",
+      "status": "Machine"
+    },
+    {
+      "id": 374075516,
+      "src": "60f4336aeb28",
+      "ja": "^font:cheapSignage_medium^参加",
+      "status": "Machine"
+    },
+    {
+      "id": 374075517,
+      "src": "50728905a0cd",
+      "ja": "Telltale アカウントの作成／サインイン",
+      "status": "Machine"
+    },
+    {
+      "id": 374075518,
+      "src": "83d64bba2216",
+      "ja": "参加 ^imageScale: .5^\u003Cui_accountLinking_cloudSave.d3dtx: -50\u003E",
+      "status": "Machine"
+    },
+    {
+      "id": 374075519,
+      "src": "4f7ccb5f68b2",
+      "ja": "大",
+      "status": "Machine"
+    },
+    {
+      "id": 374075520,
+      "src": "39889426da05",
+      "ja": "ローカルのファイル",
+      "status": "Machine"
+    },
+    {
+      "id": 374075521,
+      "src": "5fbdda1b8c72",
+      "ja": "低",
+      "status": "Machine"
+    },
+    {
+      "id": 374075522,
+      "src": "cb2a495822a6",
+      "ja": "メインメニュー",
+      "status": "Machine"
+    },
+    {
+      "id": 374075523,
+      "src": "7c48dd672a68",
+      "ja": "中",
+      "status": "Machine"
+    },
+    {
+      "id": 374075524,
+      "src": "2bbc36294444",
+      "ja": "最小限",
+      "status": "Machine"
+    },
+    {
+      "id": 374075525,
+      "src": "23794d91c53a",
+      "ja": "いいえ",
+      "status": "Machine"
+    },
+    {
+      "id": 374075526,
+      "src": "5f83aa292ca0",
+      "ja": "結構です",
+      "status": "Machine"
+    },
+    {
+      "id": 374075527,
+      "src": "38cca6bea010",
+      "ja": "オフ",
+      "status": "Machine"
+    },
+    {
+      "id": 374075528,
+      "src": "e8a01133b135",
+      "ja": "オン",
+      "status": "Machine"
+    },
+    {
+      "id": 374075529,
+      "src": "f53a7ab988e2",
+      "ja": "プレイ",
+      "status": "Machine"
+    },
+    {
+      "id": 374075530,
+      "src": "38baf228f7d5",
+      "ja": "体験版をプレイ",
+      "status": "Machine"
+    },
+    {
+      "id": 374075532,
+      "src": "ab6eeb6a0062",
+      "ja": "ポイント",
+      "status": "Machine"
+    },
+    {
+      "id": 374075534,
+      "src": "5db570de5d5f",
+      "ja": "名前を変更",
+      "status": "Machine"
+    },
+    {
+      "id": 374075535,
+      "src": "8b36ffa25897",
+      "ja": "名前を変更するセーブデータを選択",
+      "status": "Machine"
+    },
+    {
+      "id": 374075536,
+      "src": "5443880cfd8c",
+      "ja": "解像度",
+      "status": "Machine"
+    },
+    {
+      "id": 374075537,
+      "src": "bac1f4be06da",
+      "ja": "チャプターをやり直す",
+      "status": "Machine"
+    },
+    {
+      "id": 374075538,
+      "src": "5fb8779282d5",
+      "ja": "体験版をやり直す",
+      "status": "Machine"
+    },
+    {
+      "id": 374075539,
+      "src": "f568dc032a38",
+      "ja": "エピソードをやり直す",
+      "status": "Machine"
+    },
+    {
+      "id": 374075540,
+      "src": "565be3f826b6",
+      "ja": "復元",
+      "status": "Machine"
+    },
+    {
+      "id": 374075541,
+      "src": "65fddafd6953",
+      "ja": "購入の復元",
+      "status": "Machine"
+    },
+    {
+      "id": 374075542,
+      "src": "56ac734fc074",
+      "ja": "ダウンロードを再開",
+      "status": "Machine"
+    },
+    {
+      "id": 374075543,
+      "src": "d485c9082df8",
+      "ja": "ゲームを再開",
+      "status": "Machine"
+    },
+    {
+      "id": 374075544,
+      "src": "1dea2e54630b",
+      "ja": "巻き戻し",
+      "status": "Machine"
+    },
+    {
+      "id": 374075545,
+      "src": "9131f76fe9a0",
+      "ja": "セーブ1",
+      "status": "Machine"
+    },
+    {
+      "id": 374075546,
+      "src": "27c9bb2b4f74",
+      "ja": "セーブ2",
+      "status": "Machine"
+    },
+    {
+      "id": 374075547,
+      "src": "9d81e42ad330",
+      "ja": "セーブ3",
+      "status": "Machine"
+    },
+    {
+      "id": 374075548,
+      "src": "f2c8f4b6e8b1",
+      "ja": "セーブ4",
+      "status": "Machine"
+    },
+    {
+      "id": 374075549,
+      "src": "7ce2b8de8a87",
+      "ja": "セーブデータ {NAME}",
+      "status": "Machine"
+    },
+    {
+      "id": 374075550,
+      "src": "c992d987fdd3",
+      "ja": "セーブデータ",
+      "status": "Machine"
+    },
+    {
+      "id": 374075551,
+      "src": "ed7bdb4d22b2",
+      "ja": "ゲームをセーブ",
+      "status": "Machine"
+    },
+    {
+      "id": 374075552,
+      "src": "413277d9ec31",
+      "ja": "セーブデータの名前を入力",
+      "status": "Machine"
+    },
+    {
+      "id": 374075553,
+      "src": "e96fec5e9b7a",
+      "ja": "シーズンパス",
+      "status": "Machine"
+    },
+    {
+      "id": 374075554,
+      "src": "69c2102efc44",
+      "ja": "セーブデータを選択",
+      "status": "Machine"
+    },
+    {
+      "id": 374075555,
+      "src": "792afa26bcf1",
+      "ja": "サーバーのファイル",
+      "status": "Machine"
+    },
+    {
+      "id": 374075556,
+      "src": "02f6ea12816a",
+      "ja": "設定",
+      "status": "Machine"
+    },
+    {
+      "id": 374075557,
+      "src": "0b1dbc2e9910",
+      "ja": "影の品質",
+      "status": "Machine"
+    },
+    {
+      "id": 374075558,
+      "src": "74f46cca7801",
+      "ja": "ログイン",
+      "status": "Machine"
+    },
+    {
+      "id": 374075559,
+      "src": "3fa512d77042",
+      "ja": "サインイン ^imageScale: .5^\u003Cui_accountLinking_cloudSave.d3dtx: -50\u003E",
+      "status": "Machine"
+    },
+    {
+      "id": 374075560,
+      "src": "74dc4b485158",
+      "ja": "小",
+      "status": "Machine"
+    },
+    {
+      "id": 374075561,
+      "src": "335fd665f279",
+      "ja": "標準",
+      "status": "Machine"
+    },
+    {
+      "id": 374075562,
+      "src": "e0047f49b308",
+      "ja": "エピソードを始める",
+      "status": "Machine"
+    },
+    {
+      "id": 374075563,
+      "src": "68e39ea17ad3",
+      "ja": "エピソード1を開始",
+      "status": "Machine"
+    },
+    {
+      "id": 374075564,
+      "src": "de938188d41b",
+      "ja": "エピソード2を開始",
+      "status": "Machine"
+    },
+    {
+      "id": 374075565,
+      "src": "a6e0e09e0909",
+      "ja": "エピソード3を開始",
+      "status": "Machine"
+    },
+    {
+      "id": 374075567,
+      "src": "d56c3fb51a0b",
+      "ja": "エピソード1をアンロック",
+      "status": "Machine"
+    },
+    {
+      "id": 374075568,
+      "src": "bfc68b6f08e7",
+      "ja": "コンテンツのダウンロード",
+      "status": "Machine"
+    },
+    {
+      "id": 374075569,
+      "src": "4ce9868f9c1b",
+      "ja": "エピソード",
+      "status": "Machine"
+    },
+    {
+      "id": 374075570,
+      "src": "6c02c797a033",
+      "ja": "字幕を表示",
+      "status": "Machine"
+    },
+    {
+      "id": 374075571,
+      "src": "0c0101534510",
+      "ja": "字幕のサイズ",
+      "status": "Machine"
+    },
+    {
+      "id": 374075572,
+      "src": "4bade7ebff37",
+      "ja": "テクスチャの品質",
+      "status": "Machine"
+    },
+    {
+      "id": 374075573,
+      "src": "d31d3eb7fcba",
+      "ja": "再試行",
+      "status": "Machine"
+    },
+    {
+      "id": 374075574,
+      "src": "eb0be6d636d5",
+      "ja": "利用できません",
+      "status": "Machine"
+    },
+    {
+      "id": 374075575,
+      "src": "f7455e555bae",
+      "ja": "未インストール",
+      "status": "Machine"
+    },
+    {
+      "id": 374075576,
+      "src": "2318e6c3b5ae",
+      "ja": "製品版をアンロック",
+      "status": "Machine"
+    },
+    {
+      "id": 374075577,
+      "src": "ff1b5a54ad7f",
+      "ja": "アンロック要素",
+      "status": "Machine"
+    },
+    {
+      "id": 374075578,
+      "src": "643b734951ae",
+      "ja": "マスター音量",
+      "status": "Machine"
+    },
+    {
+      "id": 374075579,
+      "src": "2fe9feaf93ab",
+      "ja": "音楽の音量",
+      "status": "Machine"
+    },
+    {
+      "id": 374075580,
+      "src": "cfd989394f98",
+      "ja": "フルスクリーン",
+      "status": "Machine"
+    },
+    {
+      "id": 374075581,
+      "src": "f91711645937",
+      "ja": "はい",
+      "status": "Machine"
+    },
+    {
+      "id": 374075582,
+      "src": "60fe490f6445",
+      "ja": "クラウド同期の競合",
+      "status": "Machine"
+    },
+    {
+      "id": 374075583,
+      "src": "6cdd3d4dbce1",
+      "ja": "TTG クラウド同期エラー",
+      "status": "Machine"
+    },
+    {
+      "id": 374075584,
+      "src": "157b5135ef09",
+      "ja": "クラウドセーブが一時的にロックされています",
+      "status": "Machine"
+    },
+    {
+      "id": 374075585,
+      "src": "5cf89b861151",
+      "ja": "ローカルのセーブが同期されていません",
+      "status": "Machine"
+    },
+    {
+      "id": 374075586,
+      "src": "229e0610a0f5",
+      "ja": "TTG アカウントの特典機能",
+      "status": "Machine"
+    },
+    {
+      "id": 374075587,
+      "src": "8a2409ae870d",
+      "ja": "接続できません",
+      "status": "Machine"
+    },
+    {
+      "id": 374075588,
+      "src": "65daeb378bde",
+      "ja": "削除",
+      "status": "Machine"
+    },
+    {
+      "id": 374075589,
+      "src": "d98ee0e5f939",
+      "ja": "エラー",
+      "status": "Machine"
+    },
+    {
+      "id": 374075590,
+      "src": "a65af09cb568",
+      "ja": "エピソード2～5のダウンロードはこちら！",
+      "status": "Machine"
+    },
+    {
+      "id": 374075591,
+      "src": "cb2a495822a6",
+      "ja": "メインメニュー",
+      "status": "Machine"
+    },
+    {
+      "id": 374075592,
+      "src": "fa90d63ed533",
+      "ja": "新しいコンテンツをダウンロードしました",
+      "status": "Machine"
+    },
+    {
+      "id": 374075594,
+      "src": "3426c0c5bc84",
+      "ja": "上書き",
+      "status": "Machine"
+    },
+    {
+      "id": 374075595,
+      "src": "3fd8ea07e9b7",
+      "ja": "ゲームを終了",
+      "status": "Machine"
+    },
+    {
+      "id": 374075596,
+      "src": "3fd8ea07e9b7",
+      "ja": "ゲームを終了",
+      "status": "Machine"
+    },
+    {
+      "id": 374075597,
+      "src": "51b1de27dc0b",
+      "ja": "未クリアのエピソード",
+      "status": "Machine"
+    },
+    {
+      "id": 374075598,
+      "src": "f568dc032a38",
+      "ja": "エピソードをやり直す",
+      "status": "Machine"
+    },
+    {
+      "id": 374075599,
+      "src": "5fb8779282d5",
+      "ja": "体験版をやり直す",
+      "status": "Machine"
+    },
+    {
+      "id": 374075600,
+      "src": "1dea2e54630b",
+      "ja": "巻き戻し",
+      "status": "Machine"
+    },
+    {
+      "id": 374075601,
+      "src": "f75ad1c4d3e8",
+      "ja": "設定が変更されました",
+      "status": "Machine"
+    },
+    {
+      "id": 374075602,
+      "src": "66683d762a6d",
+      "ja": "アンインストール",
+      "status": "Machine"
+    },
+    {
+      "id": 374075603,
+      "src": "49697c69a276",
+      "ja": "アンインストールに失敗しました",
+      "status": "Machine"
+    },
+    {
+      "id": 374075604,
+      "src": "b8bfbb641ee6",
+      "ja": "警告",
+      "status": "Machine"
+    },
+    {
+      "id": 374075605,
+      "src": "20e8111d0108",
+      "ja": "DLCのアップデートがあります",
+      "status": "Machine"
+    },
+    {
+      "id": 374075606,
+      "src": "5f38c52d341e",
+      "ja": "購入！",
+      "status": "Machine"
+    },
+    {
+      "id": 374075607,
+      "src": "5f38c52d341e",
+      "ja": "購入！",
+      "status": "Machine"
+    },
+    {
+      "id": 374075608,
+      "src": "5f38c52d341e",
+      "ja": "購入！",
+      "status": "Machine"
+    },
+    {
+      "id": 374075609,
+      "src": "adaa62fa4edc",
+      "ja": "ダウンロード",
+      "status": "Machine"
+    },
+    {
+      "id": 374075610,
+      "src": "b22d4829484e",
+      "ja": "\u003Cui_legend_faceButtonDown.d3dtx: -8\u003Eダウンロード",
+      "status": "Machine"
+    },
+    {
+      "id": 374075613,
+      "src": "b83b327f0b62",
+      "ja": "インストール",
+      "status": "Machine"
+    },
+    {
+      "id": 374075614,
+      "src": "321226fda107",
+      "ja": "\u003Cui_legend_faceButtonDown.d3dtx: -8\u003Eインストール",
+      "status": "Machine"
+    },
+    {
+      "id": 374075616,
+      "src": "37fbd098dfa4",
+      "ja": "一部ダウンロード",
+      "status": "Machine"
+    },
+    {
+      "id": 374075618,
+      "src": "e122c64b95bb",
+      "ja": "マルチパック",
+      "status": "Machine"
+    },
+    {
+      "id": 374075619,
+      "src": "e96fec5e9b7a",
+      "ja": "シーズンパス",
+      "status": "Machine"
+    },
+    {
+      "id": 374075620,
+      "src": "66683d762a6d",
+      "ja": "アンインストール",
+      "status": "Machine"
+    },
+    {
+      "id": 374075621,
+      "src": "45a601107cde",
+      "ja": "\u003Cui_legend_faceButtonDown.d3dtx: -8\u003Eアンインストール",
+      "status": "Machine"
+    },
+    {
+      "id": 374075623,
+      "src": "61dff0202634",
+      "ja": "メールアドレス*",
+      "status": "Machine"
+    },
+    {
+      "id": 374075624,
+      "src": "6eb2726fb914",
+      "ja": "ウォーキング・デッド ミショーンへようこそ！",
+      "status": "Machine"
+    },
+    {
+      "id": 374075625,
+      "src": "745e33639147",
+      "ja": "配信状況を確認",
+      "status": "Machine"
+    },
+    {
+      "id": 374075626,
+      "src": "7a5c370fbd44",
+      "ja": "{EPISODE NUMBER}を続ける",
+      "status": "Machine"
+    },
+    {
+      "id": 374075627,
+      "src": "8b884a9f9100",
+      "ja": "{EPISODE NUMBER}をダウンロード",
+      "status": "Machine"
+    },
+    {
+      "id": 374075628,
+      "src": "76e947ba82b2",
+      "ja": "{EPISODE NUMBER}をインストール",
+      "status": "Machine"
+    },
+    {
+      "id": 374075629,
+      "src": "cccca691b7bc",
+      "ja": "エピソード選択",
+      "status": "Machine"
+    },
+    {
+      "id": 374075630,
+      "src": "3b72d29cf9df",
+      "ja": "{EPISODE NUMBER}を購入",
+      "status": "Machine"
+    },
+    {
+      "id": 374075631,
+      "src": "82965d90f7b3",
+      "ja": "{EPISODE NUMBER}をやり直す",
+      "status": "Machine"
+    },
+    {
+      "id": 374075632,
+      "src": "a5ba71172632",
+      "ja": "{EPISODE NUMBER}を始める",
+      "status": "Machine"
+    },
+    {
+      "id": 374075633,
+      "src": "ee67a7f8aaac",
+      "ja": "オンライン無効",
+      "status": "Machine"
+    },
+    {
+      "id": 374075634,
+      "src": "8ab6812a66e4",
+      "ja": "キャンセルされました",
+      "status": "Machine"
+    },
+    {
+      "id": 374075635,
+      "src": "d664101e6238",
+      "ja": "接続に失敗しました",
+      "status": "Machine"
+    },
+    {
+      "id": 374075636,
+      "src": "010642e40696",
+      "ja": "支払いができません",
+      "status": "Machine"
+    },
+    {
+      "id": 374075637,
+      "src": "5e001b851c75",
+      "ja": "ホスト名を解決できません",
+      "status": "Machine"
+    },
+    {
+      "id": 374075638,
+      "src": "4cc46b806b5a",
+      "ja": "ネットワークを利用できません",
+      "status": "Machine"
+    },
+    {
+      "id": 374075639,
+      "src": "d260637d4a35",
+      "ja": "しばらくしてからお試しください",
+      "status": "Machine"
+    },
+    {
+      "id": 374075640,
+      "src": "36e6774dae5f",
+      "ja": "データを書き込めません",
+      "status": "Machine"
+    },
+    {
+      "id": 374075641,
+      "src": "02bd34929917",
+      "ja": "失敗しました",
+      "status": "Machine"
+    },
+    {
+      "id": 374075642,
+      "src": "98d409eaa027",
+      "ja": "インストール済み",
+      "status": "Machine"
+    },
+    {
+      "id": 374075643,
+      "src": "d260637d4a35",
+      "ja": "しばらくしてからお試しください",
+      "status": "Machine"
+    },
+    {
+      "id": 374075644,
+      "src": "db8ee45f8fe2",
+      "ja": "エピソード1を購入",
+      "status": "Machine"
+    },
+    {
+      "id": 374075645,
+      "src": "4cc46b806b5a",
+      "ja": "ネットワークを利用できません",
+      "status": "Machine"
+    },
+    {
+      "id": 374075646,
+      "src": "4cc46b806b5a",
+      "ja": "ネットワークを利用できません",
+      "status": "Machine"
+    },
+    {
+      "id": 374075647,
+      "src": "24ca328def52",
+      "ja": "DLCが見つかりません",
+      "status": "Machine"
+    },
+    {
+      "id": 374075649,
+      "src": "c910882fdac8",
+      "ja": "DLCが見つかりませんでした。",
+      "status": "Machine"
+    },
+    {
+      "id": 374075650,
+      "src": "31aa1f1510c2",
+      "ja": "購入済み",
+      "status": "Machine"
+    },
+    {
+      "id": 374075651,
+      "src": "8a2409ae870d",
+      "ja": "接続できません",
+      "status": "Machine"
+    },
+    {
+      "id": 374075652,
+      "src": "248904924946",
+      "ja": "タイムアウト",
+      "status": "Machine"
+    },
+    {
+      "id": 374075653,
+      "src": "8282430b9198",
+      "ja": "非対応",
+      "status": "Machine"
+    },
+    {
+      "id": 374075654,
+      "src": "33bf9eeb20a9",
+      "ja": "変更を適用",
+      "status": "Machine"
+    },
+    {
+      "id": 374075655,
+      "src": "639807a2e018",
+      "ja": "戻る",
+      "status": "Machine"
+    },
+    {
+      "id": 374075656,
+      "src": "d9af1a8284a0",
+      "ja": "購入",
+      "status": "Machine"
+    },
+    {
+      "id": 374075657,
+      "src": "ad8d698573fc",
+      "ja": "キャンセル",
+      "status": "Machine"
+    },
+    {
+      "id": 374075658,
+      "src": "343a739da7f3",
+      "ja": "外見を変更",
+      "status": "Machine"
+    },
+    {
+      "id": 374075659,
+      "src": "2257cae6e394",
+      "ja": "性別を変更",
+      "status": "Machine"
+    },
+    {
+      "id": 374075660,
+      "src": "2d29af8d5d61",
+      "ja": "プロフィールの変更",
+      "status": "Machine"
+    },
+    {
+      "id": 374075661,
+      "src": "05fb1f55390b",
+      "ja": "セーブデータの変更",
+      "status": "Machine"
+    },
+    {
+      "id": 374075662,
+      "src": "02552f0e78f3",
+      "ja": "ストレージデバイスの変更",
+      "status": "Machine"
+    },
+    {
+      "id": 374075663,
+      "src": "628db0c75988",
+      "ja": "続きから",
+      "status": "Machine"
+    },
+    {
+      "id": 374075664,
+      "src": "dc26bc50abf8",
+      "ja": "コピー",
+      "status": "Machine"
+    },
+    {
+      "id": 374075665,
+      "src": "65daeb378bde",
+      "ja": "削除",
+      "status": "Machine"
+    },
+    {
+      "id": 374075666,
+      "src": "adaa62fa4edc",
+      "ja": "ダウンロード",
+      "status": "Machine"
+    },
+    {
+      "id": 374075667,
+      "src": "3a0931580d18",
+      "ja": "終了",
+      "status": "Machine"
+    },
+    {
+      "id": 374075668,
+      "src": "b83b327f0b62",
+      "ja": "インストール",
+      "status": "Machine"
+    },
+    {
+      "id": 374075669,
+      "src": "317f4f668981",
+      "ja": "移動",
+      "status": "Machine"
+    },
+    {
+      "id": 374075670,
+      "src": "02b41b73f655",
+      "ja": "前のメニュー",
+      "status": "Machine"
+    },
+    {
+      "id": 374075671,
+      "src": "dd1edb44f082",
+      "ja": "購入",
+      "status": "Machine"
+    },
+    {
+      "id": 374075672,
+      "src": "3d3a2787e2c2",
+      "ja": "統計を更新",
+      "status": "Machine"
+    },
+    {
+      "id": 374075673,
+      "src": "5db570de5d5f",
+      "ja": "名前を変更",
+      "status": "Machine"
+    },
+    {
+      "id": 374075674,
+      "src": "56ac734fc074",
+      "ja": "ダウンロードを再開",
+      "status": "Machine"
+    },
+    {
+      "id": 374075675,
+      "src": "d485c9082df8",
+      "ja": "ゲームを再開",
+      "status": "Machine"
+    },
+    {
+      "id": 374075676,
+      "src": "8acaaa1f22e8",
+      "ja": "メインメニューに戻る",
+      "status": "Machine"
+    },
+    {
+      "id": 374075677,
+      "src": "1dea2e54630b",
+      "ja": "巻き戻し",
+      "status": "Machine"
+    },
+    {
+      "id": 374075678,
+      "src": "6e4261695ad1",
+      "ja": "選択",
+      "status": "Machine"
+    },
+    {
+      "id": 374075679,
+      "src": "26bece65e8b5",
+      "ja": "プロフィールの選択",
+      "status": "Machine"
+    },
+    {
+      "id": 374075680,
+      "src": "66683d762a6d",
+      "ja": "アンインストール",
+      "status": "Machine"
+    },
+    {
+      "id": 374075681,
+      "src": "33bf9eeb20a9",
+      "ja": "変更を適用",
+      "status": "Machine"
+    },
+    {
+      "id": 374075682,
+      "src": "639807a2e018",
+      "ja": "戻る",
+      "status": "Machine"
+    },
+    {
+      "id": 374075683,
+      "src": "02b41b73f655",
+      "ja": "前のメニュー",
+      "status": "Machine"
+    },
+    {
+      "id": 374075684,
+      "src": "ad8d698573fc",
+      "ja": "キャンセル",
+      "status": "Machine"
+    },
+    {
+      "id": 374075685,
+      "src": "c992d987fdd3",
+      "ja": "セーブデータ",
+      "status": "Machine"
+    },
+    {
+      "id": 374075686,
+      "src": "05fb1f55390b",
+      "ja": "セーブデータの変更",
+      "status": "Machine"
+    },
+    {
+      "id": 374075687,
+      "src": "628db0c75988",
+      "ja": "続きから",
+      "status": "Machine"
+    },
+    {
+      "id": 374075688,
+      "src": "dc26bc50abf8",
+      "ja": "コピー",
+      "status": "Machine"
+    },
+    {
+      "id": 374075689,
+      "src": "f66f44bfbdd6",
+      "ja": "クラウドプレイ（ベータ版）",
+      "status": "Machine"
+    },
+    {
+      "id": 374075690,
+      "src": "65daeb378bde",
+      "ja": "削除",
+      "status": "Machine"
+    },
+    {
+      "id": 374075691,
+      "src": "5f83aa292ca0",
+      "ja": "結構です",
+      "status": "Machine"
+    },
+    {
+      "id": 374075692,
+      "src": "1c3108ccf1f5",
+      "ja": "更新",
+      "status": "Machine"
+    },
+    {
+      "id": 374075693,
+      "src": "5db570de5d5f",
+      "ja": "名前を変更",
+      "status": "Machine"
+    },
+    {
+      "id": 374075694,
+      "src": "565be3f826b6",
+      "ja": "復元",
+      "status": "Machine"
+    },
+    {
+      "id": 374075695,
+      "src": "65fddafd6953",
+      "ja": "購入の復元",
+      "status": "Machine"
+    },
+    {
+      "id": 374075696,
+      "src": "1dea2e54630b",
+      "ja": "巻き戻し",
+      "status": "Machine"
+    },
+    {
+      "id": 374075698,
+      "src": "c8cb5e330ff0",
+      "ja": "サーバーに接続しています……",
+      "status": "Machine"
+    },
+    {
+      "id": 374075701,
+      "src": "ac66c2c17ed2",
+      "ja": "サーバーから最新の統計を取得中……",
+      "status": "Machine"
+    },
+    {
+      "id": 374075702,
+      "src": "c949382bd661",
+      "ja": "コンテンツを更新中",
+      "status": "Machine"
+    },
+    {
+      "id": 374075703,
+      "src": "6fb8d75248ce",
+      "ja": "セーブデータを読み込み中",
+      "status": "Machine"
+    },
+    {
+      "id": 374075704,
+      "src": "dc30334f83bf",
+      "ja": "エピソードがインストールされていません",
+      "status": "Machine"
+    },
+    {
+      "id": 374075705,
+      "src": "2aa1750b6699",
+      "ja": "購入を復元中",
+      "status": "Machine"
+    },
+    {
+      "id": 374075706,
+      "src": "9018518e4ae4",
+      "ja": "コンテンツを更新中……",
+      "status": "Machine"
+    },
+    {
+      "id": 374075707,
+      "src": "c949382bd661",
+      "ja": "コンテンツを更新中",
+      "status": "Machine"
+    },
+    {
+      "id": 374075716,
+      "src": "e106e0edc611",
+      "ja": "サーバーと通信中……",
+      "status": "Machine"
+    },
+    {
+      "id": 374075717,
+      "src": "9fc9376096e8",
+      "ja": "サーバーからダウンロード中……",
+      "status": "Machine"
+    },
+    {
+      "id": 374075718,
+      "src": "3d8276c5b02d",
+      "ja": "コンテンツを購入中……",
+      "status": "Machine"
+    },
+    {
+      "id": 374075729,
+      "src": "a31ab32d235c",
+      "ja": "一部ダウンロード済み",
+      "status": "Machine"
+    },
+    {
+      "id": 374075734,
+      "src": "ebcfa76124a1",
+      "ja": "^glyphScale:0.6^購入済み",
+      "status": "Machine"
+    },
+    {
+      "id": 374075736,
+      "src": "347ba01532d7",
+      "ja": "配信中！",
+      "status": "Machine"
+    },
+    {
+      "id": 374075740,
+      "src": "d819862eb19a",
+      "ja": "逃げ場は\n ^glyphScale:1.55^ない\n^glyphScale:.55^",
+      "status": "Machine"
+    },
+    {
+      "id": 374075741,
+      "src": "3b1d3892d0dd",
+      "ja": "^glyphScale:0.7^深みに\n ^glyphScale:1.45^はまって\n^glyphScale:1.05^",
+      "status": "Machine"
+    },
+    {
+      "id": 374075742,
+      "src": "75e90c19a107",
+      "ja": "^glyphScale:0.8^受けるべき\n ^glyphScale:1.55^報い\n^glyphScale:.55^",
+      "status": "Machine"
+    },
+    {
+      "id": 374075743,
+      "src": "676d698f4f87",
+      "ja": "エピソード1",
+      "status": "Machine"
+    },
+    {
+      "id": 374075744,
+      "src": "9681e7146695",
+      "ja": "エピソード2",
+      "status": "Machine"
+    },
+    {
+      "id": 374075745,
+      "src": "d20b20a73ece",
+      "ja": "エピソード3",
+      "status": "Machine"
+    },
+    {
+      "id": 374075747,
+      "src": "d0af481ffa8e",
+      "ja": "逃げ場は\n^glyphScale:1.2^ない",
+      "status": "Machine"
+    },
+    {
+      "id": 374075749,
+      "src": "c66f5a3c7018",
+      "ja": "^glyphScale:2^シーズンパス\n^font:univers_medium.font^^glyphScale:1.2^一番お得！\u3000残りの全エピソード（エピソード2～3）をまとめて購入して、配信され次第プレイしよう！",
+      "status": "Machine"
+    },
+    {
+      "id": 374075750,
+      "src": "c66f5a3c7018",
+      "ja": "^glyphScale:2^シーズンパス\n^font:univers_medium.font^^glyphScale:1.2^一番お得！\u3000残りの全エピソード（エピソード2～3）をまとめて購入して、配信され次第プレイしよう！",
+      "status": "Machine"
+    },
+    {
+      "id": 374075751,
+      "src": "ecb3aed9a16e",
+      "ja": "^glyphScale:2^マルチパック\n^font:univers_medium.font^^glyphScale:1.3^一番お得！\u3000エピソード2～3をまとめて購入して、配信され次第プレイしよう！",
+      "status": "Machine"
+    },
+    {
+      "id": 374075752,
+      "src": "1d81d0ab589b",
+      "ja": "^glyphScale:2^マルチパック\n^font:univers_medium.font^^glyphScale:1.3^一番お得！\u3000エピソード2～3をまとめて購入して、配信され次第プレイしよう！",
+      "status": "Machine"
+    },
+    {
+      "id": 374075753,
+      "src": "92d24eaf6a30",
+      "ja": "^glyphScale:2^シーズンパス\n^font:univers_medium.font^^glyphScale:1.3^一番お得！\u3000全3エピソードをまとめて購入して、配信され次第プレイしよう！",
+      "status": "Machine"
+    },
+    {
+      "id": 374075754,
+      "src": "79dea4b59e3f",
+      "ja": "購入済み（未インストール）",
+      "status": "Machine"
+    },
+    {
+      "id": 374075755,
+      "src": "415a9099cd2f",
+      "ja": "購入済み・インストール済み",
+      "status": "Machine"
+    },
+    {
+      "id": 374075756,
+      "src": "2766bb6b064e",
+      "ja": "購入済み（未ダウンロード）",
+      "status": "Machine"
+    },
+    {
+      "id": 374075757,
+      "src": "3b107edefda3",
+      "ja": "購入済み・近日配信",
+      "status": "Machine"
+    },
+    {
+      "id": 374075760,
+      "src": "2758a9a0e1c7",
+      "ja": "受けるべき\n^glyphScale:1.2^報い",
+      "status": "Machine"
+    },
+    {
+      "id": 374075761,
+      "src": "d72bbe61f5d6",
+      "ja": "近日配信",
+      "status": "Machine"
+    },
+    {
+      "id": 374075764,
+      "src": "86f0ce54bfe2",
+      "ja": "^font:universExt_medium.font^あなたの選択をオンラインでもっと見よう！\n^color:#756e9e^^font:univers_medium.font^Telltale Games アカウントに登録して、こちらへ：^color:#779648^http://ttg.io/wdm",
+      "status": "Machine"
+    },
+    {
+      "id": 374075766,
+      "src": "8bbf69dc993b",
+      "ja": "ゲームを終了してメニュー画面に戻りますか？\u3000保存されていない進行状況はすべて失われます。",
+      "status": "Machine"
+    },
+    {
+      "id": 374075767,
+      "src": "c45d95b6e65a",
+      "ja": "追加アクション",
+      "status": "Machine"
+    },
+    {
+      "id": 374075768,
+      "src": "ec7b4df96584",
+      "ja": "ポーズメニュー／前のメニュー",
+      "status": "Machine"
+    },
+    {
+      "id": 374075769,
+      "src": "e27316f9bc84",
+      "ja": "タッチ面をスワイプ、タッチ、ドラッグして移動や選択をします。",
+      "status": "Machine"
+    },
+    {
+      "id": 374075770,
+      "src": "7e4e2ee8864c",
+      "ja": "決定／アクション",
+      "status": "Machine"
+    },
+    {
+      "id": 374075771,
+      "src": "8158504d4b40",
+      "ja": "^glyphScale:0.9^プレイ\n^glyphScale:0.4^^color:#57527a^^imageScale:0.7^\u003Cui_saveIcon.d3dtx:-10\u003E",
+      "status": "Machine"
+    },
+    {
+      "id": 374075773,
+      "src": "ecc37fbc3301",
+      "ja": "パスワード*",
+      "status": "Machine"
+    },
+    {
+      "id": 374075774,
+      "src": "1efe8a8c8e47",
+      "ja": "{EPISODE NUMBER}をインストール中",
+      "status": "Machine"
+    },
+    {
+      "id": 374075775,
+      "src": "da34b3c320c7",
+      "ja": "エピソードをインストール中",
+      "status": "Machine"
+    },
+    {
+      "id": 374075776,
+      "src": "ea8797f36105",
+      "ja": "^glyphScale:1.05^深みに\n^glyphScale:1.4^はまって",
+      "status": "Machine"
+    },
+    {
+      "id": 374075777,
+      "src": "140238a3bed0",
+      "ja": "アップデートが必要です",
+      "status": "Machine"
+    },
+    {
+      "id": 374075778,
+      "src": "1c340144ca99",
+      "ja": "このコンテンツを利用するには、アップデートが必要です。",
+      "status": "Machine"
+    },
+    {
+      "id": 374075779,
+      "src": "b8775d0a75c6",
+      "ja": "^color:#b6aecc^^font: cheapSignage_big^^glyphScale:1.25^サインイン済み\n^imageScale:2^\u003Cui_empty.d3dtx\u003E\n^font:univers_medium^^color:#e8e6f2^^glyphScale:1^Telltale Games アカウントにサインインしました。次回からはゲームを起動すると自動的にログインします。\n^imageScale:2^\u003Cui_empty.d3dtx\u003E\nアカウントの詳細はこちら：^font:cheapSignate_small^^color:#b6aecc^http://ttg.io/me",
+      "status": "Machine"
+    },
+    {
+      "id": 374075780,
+      "src": "3811ff02aad8",
+      "ja": "あなたの選択",
+      "status": "Machine"
+    },
+    {
+      "id": 374075781,
+      "src": "3811ff02aad8",
+      "ja": "あなたの選択",
+      "status": "Machine"
+    },
+    {
+      "id": 374075783,
+      "src": "776ff932ae52",
+      "ja": "^color:#b1a195^^font: cheapSignage_big^^glyphScale:1.25^ゲームを\n^glyphScale:1.25^もっと楽しもう！\n^imageScale:2^\u003Cui_empty.d3dtx\u003E\n^font:univers_medium^^color:#e8e6f2^^glyphScale:1^Telltale アカウントを使えば、限定機能を利用でき、新しいエピソードの情報もいち早く受け取れます。\n^imageScale:2^\u003Cui_empty.d3dtx\u003E\nTelltale アカウントの特典について詳しくはこちら：\n^font:cheapSignate_small^^color:#b6aecc^http://ttg.io/accounts",
+      "status": "Machine"
+    },
+    {
+      "id": 374075784,
+      "src": "a235113fe442",
+      "ja": "^color:#b6aecc^^font: cheapSignage_big^^glyphScale:1.1^シーズンパスを手に入れよう\n^imageScale:2^\u003Cui_empty.d3dtx\u003E\n^^ ^font:univers_medium^^color:#e8e6f2^^glyphScale:1^ミショーンとの旅を続けよう。\nミニシリーズ最後の2エピソードを入手できます。\n^imageScale:2^\u003Cui_empty.d3dtx\u003E\n^font:univers_medium^詳しくはこちら：^font:cheapSignate_small^^color:#b6aecc^http://ttg.io/wdm",
+      "status": "Machine"
+    },
+    {
+      "id": 374075794,
+      "src": "c3bd0aae5dc9",
+      "ja": "^font:cheapSignage_big^^glyphScale:.90^購入",
+      "status": "Machine"
+    },
+    {
+      "id": 374075798,
+      "src": "7aea2a7c6c65",
+      "ja": "^color:e8e6f2^製品版のエピソードにアップグレードして、\n物語の続きを楽しもう。",
+      "status": "Machine"
+    },
+    {
+      "id": 374075799,
+      "src": "5f83aa292ca0",
+      "ja": "結構です",
+      "status": "Machine"
+    },
+    {
+      "id": 374075800,
+      "src": "883f6468736a",
+      "ja": "^font:cheapSignage_big.font^プレイ",
+      "status": "Machine"
+    },
+    {
+      "id": 374075801,
+      "src": "a8720721d99d",
+      "ja": "^font:cheapSignage_big.font^プレイ^font:univers_small.font^^color:#36324d^^imageScale:0.7^\u003Cui_saveIcon.d3dtx:-10\u003E",
+      "status": "Machine"
+    },
+    {
+      "id": 374075803,
+      "src": "565339bc4d33",
+      "ja": "OK",
+      "status": "Machine"
+    },
+    {
+      "id": 374075804,
+      "src": "5382a476e093",
+      "ja": "^color:#b6aecc^^font: cheapSignage_big^^glyphScale:1.1^オフラインです\n^imageScale:2^\u003Cui_empty.d3dtx\u003E\n^color:#b6aecc^^font: cheapSignage_medium^^glyphScale:1^オンラインに接続して統計を見よう！\n^imageScale:2^\u003Cui_empty.d3dtx\u003E\n^font:univers_medium^^color:#e8e6f2^^glyphScale:1^Telltale のゲームでは、あなたの選択をほかのプレイヤーの選択と比べられます。自分が多数派か少数派か、確かめてみよう。\n^imageScale:2^\u003Cui_empty.d3dtx\u003E\n今すぐオンラインに接続しよう！",
+      "status": "Machine"
+    },
+    {
+      "id": 374075805,
+      "src": "a9e153ee4bba",
+      "ja": "参加",
+      "status": "Machine"
+    },
+    {
+      "id": 374075806,
+      "src": "c992d987fdd3",
+      "ja": "セーブデータ",
+      "status": "Machine"
+    },
+    {
+      "id": 374075807,
+      "src": "3811ff02aad8",
+      "ja": "あなたの選択",
+      "status": "Machine"
+    },
+    {
+      "id": 374075808,
+      "src": "d485c9082df8",
+      "ja": "ゲームを再開",
+      "status": "Machine"
+    },
+    {
+      "id": 374075809,
+      "src": "1c3108ccf1f5",
+      "ja": "更新",
+      "status": "Machine"
+    },
+    {
+      "id": 374075810,
+      "src": "1dea2e54630b",
+      "ja": "巻き戻し",
+      "status": "Machine"
+    },
+    {
+      "id": 374075811,
+      "src": "baaaf61f6153",
+      "ja": "［ベータ版］最低投票時間",
+      "status": "Machine"
+    },
+    {
+      "id": 374075812,
+      "src": "d9469c830fcd",
+      "ja": "［ベータ版］会話の選択肢ごとに、観客が投票できる最低秒数を調整します。",
+      "status": "Machine"
+    },
+    {
+      "id": 374075813,
+      "src": "db8ee45f8fe2",
+      "ja": "エピソード1を購入",
+      "status": "Machine"
+    },
+    {
+      "id": 374075815,
+      "src": "643b734951ae",
+      "ja": "マスター音量",
+      "status": "Machine"
+    },
+    {
+      "id": 374075816,
+      "src": "2fe9feaf93ab",
+      "ja": "音楽の音量",
+      "status": "Machine"
+    },
+    {
+      "id": 374075817,
+      "src": "6c02c797a033",
+      "ja": "字幕を表示",
+      "status": "Machine"
+    },
+    {
+      "id": 374075818,
+      "src": "0c0101534510",
+      "ja": "字幕のサイズ",
+      "status": "Machine"
+    },
+    {
+      "id": 374075819,
+      "src": "1092e2e43a48",
+      "ja": "記録",
+      "status": "Machine"
+    },
+    {
+      "id": 374075820,
+      "src": "2bb7fc77811d",
+      "ja": "\u003Cui_telltaleCrowdPlay_facebuttonDown.d3dtx: -15\u003E スキップ",
+      "status": "Machine"
+    },
+    {
+      "id": 374075822,
+      "src": "a9ec3150ad7c",
+      "ja": "いや、大丈夫じゃない。",
+      "status": "Machine"
+    },
+    {
+      "id": 374075824,
+      "src": "5eb22b5f3895",
+      "ja": "よくなってきてる。",
+      "status": "Machine"
+    },
+    {
+      "id": 374075825,
+      "src": "a05f6859b238",
+      "ja": "スマートフォン、タブレット、PC を使って、ほかのプレイヤーがあなたと一緒に会話の選択肢を選びます。",
+      "status": "Machine"
+    },
+    {
+      "id": 374075826,
+      "src": "565339bc4d33",
+      "ja": "OK",
+      "status": "Machine"
+    },
+    {
+      "id": 374075827,
+      "src": "8b9bd680c0b4",
+      "ja": "イントロをもう一度見る",
+      "status": "Machine"
+    },
+    {
+      "id": 374075828,
+      "src": "d17d84a60499",
+      "ja": "終了",
+      "status": "Machine"
+    },
+    {
+      "id": 374075829,
+      "src": "8b7e16f5b04d",
+      "ja": "エピソードを始める",
+      "status": "Machine"
+    },
+    {
+      "id": 374075830,
+      "src": "19766ed6ccb2",
+      "ja": "キャンセル",
+      "status": "Machine"
+    },
+    {
+      "id": 374075831,
+      "src": "2f0196319751",
+      "ja": "\u003Cui_telltaleCrowdPlay_facebuttonDown.d3dtx: -15\u003E 選択  \u003Cui_telltaleCrowdPlay_facebuttonRight.d3dtx: -15\u003E 終了",
+      "status": "Machine"
+    },
+    {
+      "id": 374075833,
+      "src": "777539d2ac3d",
+      "ja": "正直、わからない。",
+      "status": "Machine"
+    },
+    {
+      "id": 374075834,
+      "src": "efbbd96745b0",
+      "ja": "スマートフォン、タブレット、PC で、次のアドレスから参加しよう：^font:Rockwell^^color:black^",
+      "status": "Machine"
+    },
+    {
+      "id": 374075835,
+      "src": "37aa70c8a867",
+      "ja": "^^あなたのルームコード：^font:Rockwell^^color:black^",
+      "status": "Machine"
+    },
+    {
+      "id": 374075838,
+      "src": "11182ba37911",
+      "ja": "^^ルームの参加人数：^color:black^",
+      "status": "Machine"
+    },
+    {
+      "id": 374075839,
+      "src": "1786879764e3",
+      "ja": "^glyphScale:0.8^別の端末でクラウドセーブの処理が行われています。その処理が終わってから［再試行］をクリックすると、クラウドセーブを試みます。［クラウドセーブを無効にする］をクリックするとクラウドセーブをオフにして、ローカルのセーブデータでプレイを続けられます。",
+      "status": "Machine"
+    },
+    {
+      "id": 374075840,
+      "src": "3d9958ac2ea8",
+      "ja": "^glyphScale:0.8^クラウドセーブの処理中にエラーが発生しました。［再試行］をクリックすると、もう一度クラウドセーブを試みます。［クラウドセーブを無効にする］をクリックするとクラウドセーブをオフにして、ローカルのセーブデータでプレイを続けられます。",
+      "status": "Machine"
+    },
+    {
+      "id": 374075841,
+      "src": "b294cab60ade",
+      "ja": "クラウドプレイでは、ほかの人がスマートフォン、タブレット、PC からあなたのゲームに参加できます！\n\n^glyphScale:.75^注意：Twitch などの配信サービスを通じたプレイは、遅延が生じるためおすすめしません。",
+      "status": "Machine"
+    },
+    {
+      "id": 374075842,
+      "src": "20e6795c300d",
+      "ja": "ゲームをもっと楽しもう！",
+      "status": "Machine"
+    },
+    {
+      "id": 374075843,
+      "src": "75da75b09ca4",
+      "ja": "お見逃しなく！\u3000シーズンパスを購入して、冒険のすべてを今すぐ楽しもう！",
+      "status": "Machine"
+    },
+    {
+      "id": 374075844,
+      "src": "77dfb4fef4c0",
+      "ja": "(2) 巻き戻し",
+      "status": "Machine"
+    },
+    {
+      "id": 374075845,
+      "src": "5d61a56019fb",
+      "ja": "(5) セーブデータの変更",
+      "status": "Machine"
+    },
+    {
+      "id": 374075846,
+      "src": "cfde49bbfd74",
+      "ja": "\u003Cui_menu_twoButton.d3dtx :-20\u003Eコピー",
+      "status": "Machine"
+    },
+    {
+      "id": 374075847,
+      "src": "44148a841e28",
+      "ja": "\u003Cui_menu_fiveButton.d3dtx :-20\u003E削除",
+      "status": "Machine"
+    },
+    {
+      "id": 374075848,
+      "src": "010c64af4dc5",
+      "ja": "キャラクター移動／\nカーソル移動",
+      "status": "Machine"
+    },
+    {
+      "id": 374075849,
+      "src": "16d0de064a85",
+      "ja": "決定／\nモード切り替え",
+      "status": "Machine"
+    },
+    {
+      "id": 374075850,
+      "src": "b3690010c884",
+      "ja": "\u003Cui_menu_lastButton.d3dtx :-20\u003E前のメニュー",
+      "status": "Machine"
+    },
+    {
+      "id": 374075851,
+      "src": "a2bbafb03176",
+      "ja": "\u003Cui_menu_fiveButton.d3dtx :-20\u003Eセーブデータの変更",
+      "status": "Machine"
+    },
+    {
+      "id": 374075852,
+      "src": "7acd98be1c4c",
+      "ja": "\u003Cui_menu_twoButton.d3dtx :-20\u003E巻き戻し",
+      "status": "Machine"
+    },
+    {
+      "id": 374075853,
+      "src": "951e64d11646",
+      "ja": "\u003Cui_menu_lastButton.d3dtx :-20\u003Eキャンセル",
+      "status": "Machine"
+    },
+    {
+      "id": 374075854,
+      "src": "686696aa3583",
+      "ja": "^color:#b6aecc^^glyphScale:1.25^^font:CheapSignage_big^プレイしていただき\nありがとうございます！\n^imageScale:2^ \u003Cui_empty.d3dtx\u003E\n^glyphScale:1.25^^color:#e8e6f2^^font:universExt_small^ほかのエピソードをプレイするには、『ウォーキング・デッド ミショーン』の製品版を購入する必要があります。シーズン全体を購入するには、X1 で Telltale Games を検索してください。",
+      "status": "Machine"
+    },
+    {
+      "id": 374075855,
+      "src": "31fbef162594",
+      "ja": "続ける",
+      "status": "Machine"
+    },
+    {
+      "id": 374075856,
+      "src": "a452a980018a",
+      "ja": "グラフィック・ブラック",
+      "status": "Machine"
+    },
+    {
+      "id": 374075857,
+      "src": "5206ed2c7990",
+      "ja": "［グラフィック・ブラック］では、コミック風の陰影で表示します。",
+      "status": "Machine"
+    },
+    {
+      "id": 374075858,
+      "src": "2044514096fc",
+      "ja": "デフィニティブ・メニュー",
+      "status": "Machine"
+    },
+    {
+      "id": 374075859,
+      "src": "2044514096fc",
+      "ja": "デフィニティブ・メニュー",
+      "status": "Machine"
+    },
+    {
+      "id": 374075860,
+      "src": "ab8cd1c713a6",
+      "ja": "デフィニティブ・エディションの\nメニューに戻りますか？",
+      "status": "Edited"
+    },
+    {
+      "id": 374075861,
+      "src": "5c8fee12744c",
+      "ja": "画面上のカーソルのY軸を反転し、\n右スティックの操作と逆方向に動かします。",
+      "status": "Machine"
+    }
+  ]
+}

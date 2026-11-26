@@ -1,0 +1,2149 @@
+{
+  "schema": 1,
+  "set": "WalkingDead103",
+  "landb": "trainafterstop_clementine_english.landb",
+  "entries": [
+    {
+      "id": 312651832,
+      "src": "ceebcff98953",
+      "ja": "{angryA}あいつはどこに行った？",
+      "status": "Machine"
+    },
+    {
+      "id": 312651833,
+      "src": "61552faf0132",
+      "ja": "{sadA}「怒らないで」って言ったのに。",
+      "status": "Machine"
+    },
+    {
+      "id": 312651834,
+      "src": "e2248d962865",
+      "ja": "{angryA}ああ、聞いたよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312651835,
+      "src": "af4af18daaf5",
+      "ja": "{angryA}すぐ戻る。",
+      "status": "Machine"
+    },
+    {
+      "id": 312651836,
+      "src": "cb00fdef598d",
+      "ja": "{sadB}危ないからな。",
+      "status": "Machine"
+    },
+    {
+      "id": 312651837,
+      "src": "52f713f4d17e",
+      "ja": "{fearA}ちょっと切るだけだよね？",
+      "status": "Machine"
+    },
+    {
+      "id": 312651838,
+      "src": "b1c820b11bc2",
+      "ja": "{sadB}えっ……何かあったの？",
+      "status": "Machine"
+    },
+    {
+      "id": 312651839,
+      "src": "3afc034da0c2",
+      "ja": "{sadA}それでな、たぶん君は嫌がると思うんだけど。",
+      "status": "Machine"
+    },
+    {
+      "id": 312651840,
+      "src": "9d57e277e091",
+      "ja": "{sadB}うん……",
+      "status": "Machine"
+    },
+    {
+      "id": 312651841,
+      "src": "6b7cb5ecd1d0",
+      "ja": "{surpriseA}何もないよ。{sadA}君の髪のことで話があるんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312651842,
+      "src": "d525b8354d93",
+      "ja": "{angryA}ひどい。",
+      "status": "Machine"
+    },
+    {
+      "id": 312651843,
+      "src": "ae3d45f7ab07",
+      "ja": "{sadA}髪がくさいってこと？",
+      "status": "Machine"
+    },
+    {
+      "id": 312651844,
+      "src": "13eba6856ef3",
+      "ja": "{thinkingA}えっ？",
+      "status": "Machine"
+    },
+    {
+      "id": 312651846,
+      "src": "37b0f824ce72",
+      "ja": "{happyA}違うよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312651847,
+      "src": "0abea6642a9d",
+      "ja": "{thinkingA}つかまれないくらい、短く切らなきゃならないんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312651848,
+      "src": "b8f416bd544c",
+      "ja": "{sadA}……わかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 312651849,
+      "src": "0c2deceaa38f",
+      "ja": "{sadA}また同じことが起きるかもしれない。それがウォーカーだったら……切っておかないとな。",
+      "status": "Machine"
+    },
+    {
+      "id": 312651850,
+      "src": "bb953ee539e0",
+      "ja": "{sadB}だって、ちょっとくさいもん。",
+      "status": "Machine"
+    },
+    {
+      "id": 312651851,
+      "src": "34d8b2796dc7",
+      "ja": "{thinkingB}アンディ・セント・ジョンに髪をつかまれたのを覚えてるかい？\u3000俺がカッとなったときのことだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312651852,
+      "src": "995b50cf8bd0",
+      "ja": "それで……君の髪のことなんだが。",
+      "status": "Machine"
+    },
+    {
+      "id": 312651856,
+      "src": "48ecdd0ba3a4",
+      "ja": "チャックの言うことにも一理あった。",
+      "status": "Machine"
+    },
+    {
+      "id": 312651857,
+      "src": "9e77e0364010",
+      "ja": "ちょっと探し物をしてくる。",
+      "status": "Machine"
+    },
+    {
+      "id": 312651858,
+      "src": "21ea8f6aa475",
+      "ja": "サバンナのことを話したい。",
+      "status": "Machine"
+    },
+    {
+      "id": 312651859,
+      "src": "6eff66fc1c2e",
+      "ja": "自分の身を守れるようにならないとな。",
+      "status": "Machine"
+    },
+    {
+      "id": 312651861,
+      "src": "795541af830b",
+      "ja": "ベンには気をつけるんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312651862,
+      "src": "6ffd6fb45402",
+      "ja": "{thinkingA}少し休んでおくといい。",
+      "status": "Machine"
+    },
+    {
+      "id": 312651864,
+      "src": "bdc5044d123c",
+      "ja": "{thinkingA}すぐ戻るよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312651865,
+      "src": "03b25bed61da",
+      "ja": "うん。",
+      "status": "Machine"
+    },
+    {
+      "id": 312651866,
+      "src": "1bb22d884c46",
+      "ja": "チャックのこと、どう思う？",
+      "status": "Machine"
+    },
+    {
+      "id": 312651867,
+      "src": "2bdf21be3635",
+      "ja": "ひどい一日だったな。",
+      "status": "Machine"
+    },
+    {
+      "id": 312651868,
+      "src": "a6dd39b0beba",
+      "ja": "わかった。どうすればいい？",
+      "status": "Machine"
+    },
+    {
+      "id": 312651869,
+      "src": "04c006157864",
+      "ja": "{thinkingA}そうだな、サバンナに着いたときの計画を立てて、{happyA}君に身の守り方を教えて、それと、その、ちょっと身なりを整えよう。{FearA}そう簡単につかまれないようにね。",
+      "status": "Machine"
+    },
+    {
+      "id": 312651870,
+      "src": "86c4fd5d83ed",
+      "ja": "うん、そうしたい。",
+      "status": "Machine"
+    },
+    {
+      "id": 312651871,
+      "src": "13e9425616a1",
+      "ja": "{happyA}よし。",
+      "status": "Machine"
+    },
+    {
+      "id": 312651872,
+      "src": "0d116ba294f1",
+      "ja": "{sadB}チャックの言うことにも一理あったんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312651873,
+      "src": "25d6484ed579",
+      "ja": "{thinkingA}いいかい、君に悪いことなんか起こさせない。{sadA}でも、用心のためにやっておかなきゃならないことがあるんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312651874,
+      "src": "dcb62b83c7d7",
+      "ja": "うん、そうだね。それならわかる。",
+      "status": "Machine"
+    },
+    {
+      "id": 312651875,
+      "src": "0c30aa165c67",
+      "ja": "{happyA}心配いらないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312651882,
+      "src": "bc2f180e5457",
+      "ja": "{happyA}やあ、クレム。",
+      "status": "Machine"
+    },
+    {
+      "id": 312651883,
+      "src": "b796947ff13a",
+      "ja": "あの人と話した？",
+      "status": "Machine"
+    },
+    {
+      "id": 312651884,
+      "src": "0a8c3833986d",
+      "ja": "{thinkingA}ああ、話したよ。あいつにはあいつなりの、{sadB}その……ちゃんとわけを説明してくれたし、もっともなことも言ってた。",
+      "status": "Machine"
+    },
+    {
+      "id": 312651886,
+      "src": "bd58c89b42f4",
+      "ja": "{thinkingA}調子はどうだい？",
+      "status": "Machine"
+    },
+    {
+      "id": 312651887,
+      "src": "0d514bfefa87",
+      "ja": "手が痛いし、耳の中がキーンってしてる。",
+      "status": "Machine"
+    },
+    {
+      "id": 312651889,
+      "src": "10699aeda5aa",
+      "ja": "{sadA}そのうち慣れるさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312651890,
+      "src": "bd58c89b42f4",
+      "ja": "{thinkingA}調子はどうだい？",
+      "status": "Machine"
+    },
+    {
+      "id": 312651891,
+      "src": "8b092bb21ebd",
+      "ja": "元気だよ。計画ができてよかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 312651892,
+      "src": "1626fb834b76",
+      "ja": "{happyA}俺もだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312651893,
+      "src": "bc2f180e5457",
+      "ja": "{happyA}やあ、クレム。",
+      "status": "Machine"
+    },
+    {
+      "id": 312651894,
+      "src": "17f4444f3932",
+      "ja": "なあに？",
+      "status": "Machine"
+    },
+    {
+      "id": 312651897,
+      "src": "efebdded5737",
+      "ja": "髪を切る",
+      "status": "Machine"
+    },
+    {
+      "id": 312651898,
+      "src": "26b83994dca8",
+      "ja": "待つ",
+      "status": "Machine"
+    },
+    {
+      "id": 312651899,
+      "src": "38389102a66e",
+      "ja": "{thinkingA}今やってもいいかな？",
+      "status": "Machine"
+    },
+    {
+      "id": 312651900,
+      "src": "6d242da74254",
+      "ja": "{sadB}……いいけど。",
+      "status": "Machine"
+    },
+    {
+      "id": 312651901,
+      "src": "244ae62d7b78",
+      "ja": "{normalD}そうしょげるな。{happyA}いいことなんだから。",
+      "status": "Machine"
+    },
+    {
+      "id": 312651902,
+      "src": "bf21e7e3f018",
+      "ja": "{thinkingA}まあ、今すぐやらなくてもいいんだけどな。",
+      "status": "Machine"
+    },
+    {
+      "id": 312651903,
+      "src": "05c247a314a0",
+      "ja": "{happyA}うん、よかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 312651911,
+      "src": "7ac8c8a1646c",
+      "ja": "それがいいね。向こうが安全だといいな。",
+      "status": "Machine"
+    },
+    {
+      "id": 312651912,
+      "src": "7e0696dc6ab2",
+      "ja": "{sadB}ああ、本当にそう願うよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312651913,
+      "src": "ac448c8f3a2b",
+      "ja": "{thinkingB}サバンナに着いたときに備えて、いくつか探しておきたい物があるんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312651914,
+      "src": "6ada7ed2346d",
+      "ja": "{fearB}髪の切り方、知ってるの？",
+      "status": "Machine"
+    },
+    {
+      "id": 312651915,
+      "src": "3dfca548daa7",
+      "ja": "いや、全然わからない。",
+      "status": "Machine"
+    },
+    {
+      "id": 312651916,
+      "src": "e9b18a0e40cd",
+      "ja": "そんなに難しいもんじゃないだろう？",
+      "status": "Machine"
+    },
+    {
+      "id": 312651917,
+      "src": "6d6eebc95634",
+      "ja": "ああ、もちろんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312651918,
+      "src": "874442a2512d",
+      "ja": "{sadC}死んだほうがまし。",
+      "status": "Machine"
+    },
+    {
+      "id": 312651919,
+      "src": "1792ac7bfa16",
+      "ja": "{angryA}こら、そんなこと言うんじゃない。",
+      "status": "Machine"
+    },
+    {
+      "id": 312651920,
+      "src": "c1452a071e35",
+      "ja": "{sadA}いや、全然わからない。{thinkingA}美容師ってガラじゃないからな。",
+      "status": "Machine"
+    },
+    {
+      "id": 312651921,
+      "src": "a5eaa4765660",
+      "ja": "{sadB}男の子みたいになっちゃう。",
+      "status": "Machine"
+    },
+    {
+      "id": 312651922,
+      "src": "3dbdb03ada44",
+      "ja": "{happyA}でも、そのほうがずっと安全なんだぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312651923,
+      "src": "a5eaa4765660",
+      "ja": "{sadB}男の子みたいになっちゃう。",
+      "status": "Machine"
+    },
+    {
+      "id": 312651924,
+      "src": "f63018b6f84f",
+      "ja": "{happyA}そんなに難しいもんじゃないだろう？",
+      "status": "Machine"
+    },
+    {
+      "id": 312651925,
+      "src": "1792ac7bfa16",
+      "ja": "{angryA}こら、そんなこと言うんじゃない。",
+      "status": "Machine"
+    },
+    {
+      "id": 312651926,
+      "src": "100c89c7242e",
+      "ja": "{thinkingA}人が嘘をついてるのを見抜けるってことだからな。{happyA}それも、生き延びるための大事な技術だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312651927,
+      "src": "8a140e9e9d6e",
+      "ja": "{happyA}ああ、もちろんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312651928,
+      "src": "12ea1e862951",
+      "ja": "{sadA}嘘でしょ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312651929,
+      "src": "029cd92dce54",
+      "ja": "{thinkingA}そうか……それでいい。",
+      "status": "Machine"
+    },
+    {
+      "id": 312651930,
+      "src": "a0b6a0004557",
+      "ja": "{thinkingA}いいの？",
+      "status": "Machine"
+    },
+    {
+      "id": 312651931,
+      "src": "a5eaa4765660",
+      "ja": "{sadB}男の子みたいになっちゃう。",
+      "status": "Machine"
+    },
+    {
+      "id": 312651944,
+      "src": "0a382169a8a9",
+      "ja": "{sadA}ああ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312651945,
+      "src": "93c6764a5afb",
+      "ja": "{sadA}じゃあ、前に人を殺したことがあるんだね。",
+      "status": "Machine"
+    },
+    {
+      "id": 312651946,
+      "src": "caaafa9e79fd",
+      "ja": "{sadA}やっと話してくれて、うれしい。",
+      "status": "Machine"
+    },
+    {
+      "id": 312651947,
+      "src": "55d7bd42f091",
+      "ja": "{sadB}俺も、話せてよかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 312651948,
+      "src": "8bf5d8a066a5",
+      "ja": "{thinkingA}今だって、いっぱい殺してるでしょ。{sadA}だから、そんなの関係ないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312651949,
+      "src": "fff6c963f73f",
+      "ja": "{sadC}ごめんな。",
+      "status": "Machine"
+    },
+    {
+      "id": 312651950,
+      "src": "03f813759b7d",
+      "ja": "{thinkingA}普通に話してくれればよかったのに。{sadA}リーのこと、怖がったりなんかしなかったよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312651951,
+      "src": "8bf5d8a066a5",
+      "ja": "{thinkingA}今だって、いっぱい殺してるでしょ。{sadA}だから、そんなの関係ないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312651952,
+      "src": "d955c223334f",
+      "ja": "いや、それとは違うんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312651953,
+      "src": "42417c228903",
+      "ja": "どんな理由があっても、殺しはいけないことだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312651954,
+      "src": "7e287f455337",
+      "ja": "君の言うとおりだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312651955,
+      "src": "eae53ef52235",
+      "ja": "{thinkingA}悪くないのに刑務所に入れられちゃった人って、いたの？",
+      "status": "Machine"
+    },
+    {
+      "id": 312651956,
+      "src": "40512491b28b",
+      "ja": "{thinkingA}しょっちゅうさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312651957,
+      "src": "19da815f7b9a",
+      "ja": "{sadB}俺は刑務所に送られたんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312651958,
+      "src": "3bd6e2e4dec4",
+      "ja": "{thinkingA}でも今は、自分を守るためにやってるんでしょ――それに、わたしを守るためにも。",
+      "status": "Machine"
+    },
+    {
+      "id": 312651959,
+      "src": "090b6267ba56",
+      "ja": "{sadA}いや、それとは違うんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312651960,
+      "src": "b3429346866e",
+      "ja": "{thinkingB}どんな理由があっても、殺しはいけないことだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312651961,
+      "src": "5ddf4d035113",
+      "ja": "{thinkingA}でも、やらなきゃいけないんでしょ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312651962,
+      "src": "3bd6e2e4dec4",
+      "ja": "{thinkingA}でも今は、自分を守るためにやってるんでしょ――それに、わたしを守るためにも。",
+      "status": "Machine"
+    },
+    {
+      "id": 312651963,
+      "src": "8a9116da127b",
+      "ja": "{sadA}だからって、いいことにはならないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312651964,
+      "src": "c9deccdd3db9",
+      "ja": "{angryA}必要だからやってるんだ。それに、ウォーカーは人間じゃない。",
+      "status": "Machine"
+    },
+    {
+      "id": 312651965,
+      "src": "1796f8c577b1",
+      "ja": "{thinkingA}君の言うとおりだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312651967,
+      "src": "eae53ef52235",
+      "ja": "{thinkingA}悪くないのに刑務所に入れられちゃった人って、いたの？",
+      "status": "Machine"
+    },
+    {
+      "id": 312651968,
+      "src": "40512491b28b",
+      "ja": "{thinkingA}しょっちゅうさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312651969,
+      "src": "29880372505e",
+      "ja": "{thinkingB}こうなる前、俺は刑務所に送られたんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312651973,
+      "src": "d3898f50616e",
+      "ja": "{happyB}よし、できたぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312651974,
+      "src": "e7a14d8f62f3",
+      "ja": "{happyA}はい、髪ゴムなら持ってるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312651975,
+      "src": "7196bbf11b5c",
+      "ja": "{thinkingA}えっと、うん。{happyA}寝るときに使いなさいって、リリーがくれたの。",
+      "status": "Machine"
+    },
+    {
+      "id": 312651976,
+      "src": "53519548454b",
+      "ja": "{happyA}よし、だいたい終わったかな。{thinkingA}この辺の毛は、何かで後ろに結べそうだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312651977,
+      "src": "66d34bfef931",
+      "ja": "{thinkingA}持ってるのかい？",
+      "status": "Machine"
+    },
+    {
+      "id": 312651978,
+      "src": "1e3cbc6b4d20",
+      "ja": "{happyA}はは、そんなことないよ。かわいいよ――{thinkingA}それに、ずっとつかまれにくくなった。",
+      "status": "Machine"
+    },
+    {
+      "id": 312651979,
+      "src": "4fd90bec3463",
+      "ja": "{fearA}変じゃない？",
+      "status": "Machine"
+    },
+    {
+      "id": 312652004,
+      "src": "19a3754d0637",
+      "ja": "{thinkingB}ベンには気をつけるんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652005,
+      "src": "41576a896b69",
+      "ja": "わたし、ベンのこと好きだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652006,
+      "src": "f35aeed86f28",
+      "ja": "{sadA}わかってる。あいつはただ……若いんだ。それに、いつも正しい判断ができるわけじゃない。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652007,
+      "src": "c7075467714b",
+      "ja": "わたしだって若いよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652008,
+      "src": "cc3db0422e64",
+      "ja": "{happyA}君は賢いからな。{thinkingA}とにかく、俺の言うことを聞いてくれ、いいね？\u3000それと、気をつけるんだぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652009,
+      "src": "8ea8a31e73ef",
+      "ja": "{sadB}ひどい一日だったな。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652010,
+      "src": "22f7dec75dee",
+      "ja": "最悪の一日だよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652011,
+      "src": "b88223aeb1c4",
+      "ja": "{sadA}君がこんなものを見ることになるって三か月前にわかってたら、連れてきたかどうかわからないな。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652012,
+      "src": "ac74ff9adb38",
+      "ja": "たぶん、食べ物がなくなってたと思う。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652013,
+      "src": "1072e6092246",
+      "ja": "{angryA}俺と一緒でも、危うく飢え死にするところだったけどな。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652014,
+      "src": "8194363855e4",
+      "ja": "リーと一緒に来て、よかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652015,
+      "src": "c4f159f5dc4f",
+      "ja": "{fearC}何だ！？\u3000言われたとおりにしろ！\u3000すぐ戻る！",
+      "status": "Machine"
+    },
+    {
+      "id": 312652016,
+      "src": "01c5e8b57431",
+      "ja": "うおっ、クソッ！\u3000みんな、何かにつかまれ！",
+      "status": "Machine"
+    },
+    {
+      "id": 312652017,
+      "src": "e285e1a8f92f",
+      "ja": "{thinkingA}よし。気分はどうだい？",
+      "status": "Machine"
+    },
+    {
+      "id": 312652018,
+      "src": "fa0992bcb18c",
+      "ja": "{thinkingA}いいよ。{happyA}さっきより元気。{happyB}計画ができてよかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652019,
+      "src": "92250f8e444a",
+      "ja": "{happyB}それに、射撃もなかなかの腕前だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652020,
+      "src": "9d0879f3de45",
+      "ja": "{happyA}ありがとう。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652021,
+      "src": "739cd12809bb",
+      "ja": "{thinkingA}あとどのくらいで着くか、確かめに――",
+      "status": "Machine"
+    },
+    {
+      "id": 312652022,
+      "src": "810d7c3ca6aa",
+      "ja": "わかんない。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652023,
+      "src": "0af342da3ee3",
+      "ja": "{normalD}あいつのことは、決めつけないでおこう。{sadA}たぶん、かなりつらい目にあってきたんだろう。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652024,
+      "src": "4fd88096634c",
+      "ja": "そう思う？",
+      "status": "Machine"
+    },
+    {
+      "id": 312652025,
+      "src": "844de956002b",
+      "ja": "{thinkingB}俺もわからない。{thinkingA}でも、案外いい奴かもしれないぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652026,
+      "src": "f4d873ad0a0d",
+      "ja": "{thinkingA}チャックのこと、どう思う？",
+      "status": "Machine"
+    },
+    {
+      "id": 312652027,
+      "src": "fffe3d3a8b43",
+      "ja": "{fearA}う、うん。わかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652028,
+      "src": "564e730edb84",
+      "ja": "{thinkingA}まず、怖がらないこと。ただの物だ。ほら、持ってごらん。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652029,
+      "src": "005b48229d03",
+      "ja": "{thinkingA}でも、指がどこにあるかは、いつも気をつけておくんだ。{angryA}誰かを傷つけるつもりがないなら、引き金に指をかけちゃだめだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652031,
+      "src": "5cee228f11ef",
+      "ja": "{angryA}自分の身の守り方を知っておかないとな。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652032,
+      "src": "6ab91f983b38",
+      "ja": "{thinkingA}つまり、こいつを使ってってことだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652036,
+      "src": "1626fb834b76",
+      "ja": "{happyA}わたしも。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652037,
+      "src": "82e66eda83a0",
+      "ja": "{thinkingB}それと、向こうに着いたらどうするかもな。何が待ってるかわからない――{sadA}街はひどい有様かもしれないし、{happyA}ちゃんと秩序が保たれてるかもしれない。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652038,
+      "src": "5daeabb367c7",
+      "ja": "{normalD}サバンナのことを話したい。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652039,
+      "src": "b42dd7973f1d",
+      "ja": "お父さんとお母さんを探そう。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652040,
+      "src": "cf7ab49ac1ab",
+      "ja": "船探しを手伝わないと。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652041,
+      "src": "b0984bbb5b2a",
+      "ja": "俺たちだけで行こう。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652059,
+      "src": "3ddfcc38315f",
+      "ja": "{fearB}えっと、その……わたし、パパとママを見つけたい。{fearA}ここまで来たんだもん。見つけなきゃ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652060,
+      "src": "d9b28ffdc8ce",
+      "ja": "{sadA}そうか。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652061,
+      "src": "1a86d1a0ce66",
+      "ja": "{happyB}つまりさ、君と俺はチームなんだ。で、チームには計画が要る。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652062,
+      "src": "96732d0dee16",
+      "ja": "{happyB}はは、よし。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652063,
+      "src": "781127b6d2c6",
+      "ja": "計画かあ。いいね。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652064,
+      "src": "341f5636eaa6",
+      "ja": "{thinkingA}ああ。{sadA}二人が無事かどうか、知っておかないとな。それに、{sadB}その、もし無事じゃなかったら、何があったのかも。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652065,
+      "src": "e373e6f0b950",
+      "ja": "{happyA}きっと無事だよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652066,
+      "src": "e62815407652",
+      "ja": "{sadA}お父さんとお母さんを探すべきだと思う。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652067,
+      "src": "9eb8cd756595",
+      "ja": "本当？",
+      "status": "Machine"
+    },
+    {
+      "id": 312652068,
+      "src": "8abab4477a28",
+      "ja": "あまり期待しすぎるなよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652069,
+      "src": "260471548edd",
+      "ja": "二人が死ぬところを聞いた気がするんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652070,
+      "src": "8c55d11cbbb8",
+      "ja": "ああ、前向きにいこう。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652071,
+      "src": "f87276c2154d",
+      "ja": "{FearA}やだ。安全なんてどうでもいい。{sadA}パパとママを見つけたいの。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652072,
+      "src": "019e1a46c38d",
+      "ja": "{thinkingB}わかった。でも、{fearB}わたしたち、サバンナに行くんだよ？\u3000パパとママは、そのサバンナにいたんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652073,
+      "src": "d88a7af46ea4",
+      "ja": "{sadA}わかってる。でもな――",
+      "status": "Machine"
+    },
+    {
+      "id": 312652074,
+      "src": "3b56e110d4ee",
+      "ja": "{thinkingB}船探しを手伝わないと。それが一番安全な道だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652075,
+      "src": "f6c0262c175e",
+      "ja": "二人は死んだんだ。前に進まないと。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652076,
+      "src": "fea9d00b171b",
+      "ja": "わかった。探そう。でも、そのあとは船だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652077,
+      "src": "9f4f03c1ee62",
+      "ja": "探すって、どこを？",
+      "status": "Machine"
+    },
+    {
+      "id": 312652078,
+      "src": "50a7cd4e1aca",
+      "ja": "{thinkingA}向こうに着いたら、俺たちだけで行くべきだ。{sadB}みんな、ばらばらになりかけてる。君と俺の二人だけのほうが強い。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652079,
+      "src": "84e59c854d76",
+      "ja": "{sadA}あいつなら大丈夫さ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652080,
+      "src": "ffbaa18512e6",
+      "ja": "{fearB}向こうに着いたら、出ていく前に、せめてパパとママを探すだけでもいいでしょ？",
+      "status": "Machine"
+    },
+    {
+      "id": 312652081,
+      "src": "f59435663805",
+      "ja": "{thinkingA}船はどうするの……ベンは？",
+      "status": "Machine"
+    },
+    {
+      "id": 312652083,
+      "src": "f6c0262c175e",
+      "ja": "二人は死んだんだ。前に進まないと。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652084,
+      "src": "b479af7b0698",
+      "ja": "わかった。探そう。でも、そのあとは先へ進む。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652085,
+      "src": "0bcfdd1cd8b5",
+      "ja": "探すって、どこを？",
+      "status": "Machine"
+    },
+    {
+      "id": 312652087,
+      "src": "9dbb60effd42",
+      "ja": "{happyA}ほかのみんなはともかく、この列車が止まったとき、君と俺は自分たちが何をするのか、はっきりわかってないとな。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652088,
+      "src": "36958edbad03",
+      "ja": "{thinkingA}うん。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652089,
+      "src": "54bfcccc0236",
+      "ja": "{sadA}あまり期待しすぎるなよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652090,
+      "src": "e4cf18d40f13",
+      "ja": "{thinkingB}地図を見てみよう。二人がどこにいたかわかれば、そこから探し始められる。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652091,
+      "src": "ce90126daeaf",
+      "ja": "{happyB}うん、見よう。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652092,
+      "src": "744ba0cccf2e",
+      "ja": "{sadC}死んでなんかない。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652093,
+      "src": "d72bc291e3f9",
+      "ja": "{sadC}二人が死ぬところを聞いた気がするんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652094,
+      "src": "c1090afbfece",
+      "ja": "{cryingA}死んでてほしいの？",
+      "status": "Machine"
+    },
+    {
+      "id": 312652095,
+      "src": "364e6d8ba813",
+      "ja": "{sadB}そんなわけないだろう。{fearA}これ以上、君に傷ついてほしくないだけなんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652096,
+      "src": "e4cf18d40f13",
+      "ja": "{thinkingB}地図を見てみよう。二人がどこにいたかわかれば、そこから探し始められる。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652097,
+      "src": "ce90126daeaf",
+      "ja": "{happyB}うん、見よう。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652098,
+      "src": "8353768fbc7d",
+      "ja": "{happyA}パパもいつもそう言ってる。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652099,
+      "src": "505f56828064",
+      "ja": "{fearA}ああ、前向きでいるのが一番だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652100,
+      "src": "e4cf18d40f13",
+      "ja": "{thinkingB}地図を見てみよう。二人がどこにいたかわかれば、そこから探し始められる。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652101,
+      "src": "e0bc5c8e5e09",
+      "ja": "{thinkingB}二人とも無事だって、わかってるもん。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652102,
+      "src": "e4cf18d40f13",
+      "ja": "{thinkingB}地図を見てみよう。二人がどこにいたかわかれば、そこから探し始められる。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652103,
+      "src": "b5fae88672bb",
+      "ja": "{sadC}二人は死んだんだ。前に進まないと。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652104,
+      "src": "8a097028da5e",
+      "ja": "{happyA}よし。それで決まりだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652105,
+      "src": "d8490ca0a12b",
+      "ja": "{sadC}ごめんな。泣かないでくれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652106,
+      "src": "23e693fc05e9",
+      "ja": "{cryingA}もし……見つからなかったら、船に乗ろう。{happyA}見つかったら、パパとママも一緒に来ればいいよね。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652107,
+      "src": "e7c3a9918f7d",
+      "ja": "{sadC}船の計画はそのままだ。でも、先にお父さんとお母さんを探そう。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652109,
+      "src": "b5d12e7348fe",
+      "ja": "{sadB}おいで。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652116,
+      "src": "744ba0cccf2e",
+      "ja": "{sadC}死んでなんかない。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652117,
+      "src": "c1090afbfece",
+      "ja": "{cryingA}死んでてほしいの？",
+      "status": "Machine"
+    },
+    {
+      "id": 312652118,
+      "src": "7a1fd2a15cc9",
+      "ja": "{thinkingB}わかった。探そう。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652119,
+      "src": "3a98881a732f",
+      "ja": "{sadA}ああ、もちろんだ。ごめんな。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652120,
+      "src": "2152f095ce25",
+      "ja": "{happyA}本当？",
+      "status": "Machine"
+    },
+    {
+      "id": 312652121,
+      "src": "e4cf18d40f13",
+      "ja": "{thinkingB}地図を見てみよう。二人がどこにいたかわかれば、そこから探し始められる。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652122,
+      "src": "ce90126daeaf",
+      "ja": "{happyB}うん、見よう。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652123,
+      "src": "dfd7d1c11293",
+      "ja": "{sadA}クレメンタイン……",
+      "status": "Machine"
+    },
+    {
+      "id": 312652124,
+      "src": "317c3efb5b67",
+      "ja": "{fearA}パパとママが泊まってたところ、思い出せるよ。そんなに遠くへは行ってないかも。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652125,
+      "src": "5b5b87d20450",
+      "ja": "{fearB}お願い、リー。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652126,
+      "src": "4d10134f4f8b",
+      "ja": "{thinkingB}探すって、どこを？",
+      "status": "Machine"
+    },
+    {
+      "id": 312652127,
+      "src": "f4c9eab7f50f",
+      "ja": "{sadB}わかった。それは地図で確かめよう。でも、最終的には船だからな。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652128,
+      "src": "b05e22d914a7",
+      "ja": "{sadA}うん。{fearA}パパとママも一緒に来ていいんだよね？",
+      "status": "Machine"
+    },
+    {
+      "id": 312652129,
+      "src": "38499d4620b4",
+      "ja": "{sadA}ああ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652132,
+      "src": "e7c3a9918f7d",
+      "ja": "{sadC}船の計画はそのままだ。でも、先にお父さんとお母さんを探そう。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652133,
+      "src": "d8490ca0a12b",
+      "ja": "{sadC}ごめんな。泣かないでくれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652134,
+      "src": "b5d12e7348fe",
+      "ja": "{sadB}おいで。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652135,
+      "src": "23e693fc05e9",
+      "ja": "{cryingA}もし……見つからなかったら、船に乗ろう。{happyA}見つかったら、パパとママも一緒に来ればいいよね。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652136,
+      "src": "8a097028da5e",
+      "ja": "{happyA}よし。それで決まりだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652137,
+      "src": "07e23a55388a",
+      "ja": "{sadC}なあ……",
+      "status": "Machine"
+    },
+    {
+      "id": 312652138,
+      "src": "b5fae88672bb",
+      "ja": "{sadC}二人は死んだんだ。前に進まないと。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652139,
+      "src": "c1090afbfece",
+      "ja": "{cryingA}死んでてほしいの？",
+      "status": "Machine"
+    },
+    {
+      "id": 312652140,
+      "src": "744ba0cccf2e",
+      "ja": "{sadC}死んでなんかない。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652141,
+      "src": "d8490ca0a12b",
+      "ja": "{sadC}ごめんな。泣かないでくれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652143,
+      "src": "b5d12e7348fe",
+      "ja": "{sadB}おいで。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652145,
+      "src": "8a097028da5e",
+      "ja": "{happyA}よし。それで決まりだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652147,
+      "src": "3dc00bd19c32",
+      "ja": "{sadB}見つからなかったら、行ってもいいよ。{happyB}でも、見つかったら一緒に連れていこうね。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652148,
+      "src": "f678354bafb0",
+      "ja": "{sadB}みんなとは別れなきゃならない。でも、先にお父さんとお母さんを探そう。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652149,
+      "src": "3a98881a732f",
+      "ja": "{sadA}ああ、もちろんだ。ごめんな。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652150,
+      "src": "ce90126daeaf",
+      "ja": "{happyB}うん、見よう。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652151,
+      "src": "2152f095ce25",
+      "ja": "{happyA}本当？",
+      "status": "Machine"
+    },
+    {
+      "id": 312652152,
+      "src": "e4cf18d40f13",
+      "ja": "{thinkingB}地図を見てみよう。二人がどこにいたかわかれば、そこから探し始められる。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652153,
+      "src": "7a1fd2a15cc9",
+      "ja": "{thinkingB}わかった。探そう。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652154,
+      "src": "3f90fcbc60d5",
+      "ja": "でも、そのあとは先へ進むぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652155,
+      "src": "b05e22d914a7",
+      "ja": "{sadA}うん。{fearA}パパとママも一緒に来ていいんだよね？",
+      "status": "Machine"
+    },
+    {
+      "id": 312652156,
+      "src": "317c3efb5b67",
+      "ja": "{fearA}パパとママが泊まってたところ、思い出せるよ。そんなに遠くへは行ってないかも。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652157,
+      "src": "4d10134f4f8b",
+      "ja": "{thinkingB}探すって、どこを？",
+      "status": "Machine"
+    },
+    {
+      "id": 312652158,
+      "src": "38499d4620b4",
+      "ja": "{sadA}ああ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652160,
+      "src": "5b5b87d20450",
+      "ja": "{fearB}お願い、リー。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652161,
+      "src": "dfd7d1c11293",
+      "ja": "{sadA}クレメンタイン……",
+      "status": "Machine"
+    },
+    {
+      "id": 312652162,
+      "src": "21aedf1137d7",
+      "ja": "{sadB}わかった。それは地図で確かめよう。{sadC}でも、そのあとは街を出る。止まってはいられないんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652164,
+      "src": "8a097028da5e",
+      "ja": "{happyA}よし。それで決まりだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652165,
+      "src": "b5d12e7348fe",
+      "ja": "{sadB}おいで。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652166,
+      "src": "d8490ca0a12b",
+      "ja": "{sadC}ごめんな。泣かないでくれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652167,
+      "src": "07e23a55388a",
+      "ja": "{sadC}なあ……",
+      "status": "Machine"
+    },
+    {
+      "id": 312652171,
+      "src": "f76e9f9145c7",
+      "ja": "{thinkingB}やっぱり、先へ進み続けなきゃいけないと思う。でも、まずはお父さんとお母さんを探そう。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652172,
+      "src": "a808d4d68112",
+      "ja": "{sadC}見つからなくても、いいよ……リーが言ったとおり、サバンナを出よう。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652173,
+      "src": "5a094a857aba",
+      "ja": "{thinkingA}それで、そこから見ると、サバンナの街は全部南西側にある。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652174,
+      "src": "90bb83501ae2",
+      "ja": "{thinkingA}線路に邪魔なものがなければ、街のど真ん中を通り抜けることになりそうだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652175,
+      "src": "1db2ad82dfec",
+      "ja": "{thinkingB}船を探すなら、このあたりだろうな。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652176,
+      "src": "55073efd2f80",
+      "ja": "{fearB}森はいや。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652177,
+      "src": "431603d7f9a0",
+      "ja": "{angryA}それに、サバンナにどういうわけかウォーカーがいないってことでもなけりゃ、街には近寄らないほうがいい。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652178,
+      "src": "3ed2c08a640c",
+      "ja": "{happyA}ウォーカーに不意打ちされないように、だね。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652179,
+      "src": "e8962246b331",
+      "ja": "{happyB}浜辺は好き。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652180,
+      "src": "7a46df2726f0",
+      "ja": "{fearB}森の中で暮らさなきゃいけないの？",
+      "status": "Machine"
+    },
+    {
+      "id": 312652181,
+      "src": "7876e4774e08",
+      "ja": "{happyB}そりゃよかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652182,
+      "src": "fa004c416367",
+      "ja": "{thinkingB}そうだな、俺の考えでは――お父さんとお母さんを探した後で――北へ向かうのがいいと思う。水辺を――海を――右手に見ながらね。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652183,
+      "src": "90bb83501ae2",
+      "ja": "{thinkingA}線路に邪魔なものがなければ、街のど真ん中を通り抜けることになりそうだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652184,
+      "src": "c3e02b6ef63d",
+      "ja": "{sadA}森は嫌いかい？",
+      "status": "Machine"
+    },
+    {
+      "id": 312652185,
+      "src": "a540ed234d20",
+      "ja": "{happyA}そのとおり。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652186,
+      "src": "90bb83501ae2",
+      "ja": "{thinkingA}線路に邪魔なものがなければ、街のど真ん中を通り抜けることになりそうだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652187,
+      "src": "a0fc1ba9dcaa",
+      "ja": "{thinkingB}さて、この地図にはサバンナがかなり載ってる。どう思う？",
+      "status": "Machine"
+    },
+    {
+      "id": 312652188,
+      "src": "66186b1511e1",
+      "ja": "{thinkingA}パパとママ、あそこに行くときはいつも同じところに泊まるの。{sadA}えっと……うーん。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652189,
+      "src": "d498e6bd034e",
+      "ja": "{happyA}そうだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652191,
+      "src": "456a56633a9c",
+      "ja": "{thinkingB}マ――……マ何とか。マ……マ……",
+      "status": "Machine"
+    },
+    {
+      "id": 312652193,
+      "src": "960e4768b3f3",
+      "ja": "{thinkingA}何とかハウス、みたいな感じ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652194,
+      "src": "b0d55bee0eef",
+      "ja": "{thinkingB}待てよ、ベビーシッターにメモを残してなかったか？",
+      "status": "Machine"
+    },
+    {
+      "id": 312652195,
+      "src": "8f2650489fda",
+      "ja": "{happyA}うん！\u3000{thinkingA}残さなかったら、ちょっと無責任だもん。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652198,
+      "src": "5d24a0f991c9",
+      "ja": "{happyA}よし、じゃあそこを目指そう。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652199,
+      "src": "52de5e3de758",
+      "ja": "{happyA}マーシュ・ハウス？\u3000メモにはそう書いてなかったか？\u3000{thinkingA}何か思い当たる――",
+      "status": "Machine"
+    },
+    {
+      "id": 312652200,
+      "src": "31e64a3b9a2f",
+      "ja": "{happyB}そう！\u3000そこだよ！\u3000一回泊まったことがあって、レストランにチョコレートムースがあるの！",
+      "status": "Machine"
+    },
+    {
+      "id": 312652201,
+      "src": "ce6cb854f57d",
+      "ja": "{happyA}いい計画だと思うかい？",
+      "status": "Machine"
+    },
+    {
+      "id": 312652202,
+      "src": "4014b4696949",
+      "ja": "{happyA}すごくいいと思う。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652203,
+      "src": "240351c0ed12",
+      "ja": "{happyB}わたしも。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652204,
+      "src": "cf24fedb0ca4",
+      "ja": "{happyA}案外簡単だったな。{thinkingA}君の家の台所を嗅ぎ回っておいてよかったよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652205,
+      "src": "084837e0968e",
+      "ja": "{thinkingA}一回だけ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652206,
+      "src": "f0eceeb4de4e",
+      "ja": "{happyA}そこに行ったことはあるのかい？",
+      "status": "Machine"
+    },
+    {
+      "id": 312652207,
+      "src": "e33549bf2fe9",
+      "ja": "{thinkingA}じゃあ、よく考えてごらん――地図にはホテルがたくさん載ってるけど、見てるうちに思い出すかもしれない。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652208,
+      "src": "351b3ced67eb",
+      "ja": "{thinkingA}なあ。心配するな、きっとわかるさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652209,
+      "src": "0587b3b3c6c7",
+      "ja": "{happyA}隠れたり、逃げたりとかだね。わかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652210,
+      "src": "bc2f180e5457",
+      "ja": "{happyA}やあ、クレム。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652211,
+      "src": "31394a589dc4",
+      "ja": "{thinkingA}髪のこと、ごめんな。{happyB}でも、かわいいと思うよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652212,
+      "src": "3cdeb3fd1350",
+      "ja": "ママ、きっと気に入らないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652213,
+      "src": "7f622a345926",
+      "ja": "{thinkingA}すっごくおいしいデザートがあるの。名前は、マ……マ何とか……マー……",
+      "status": "Machine"
+    },
+    {
+      "id": 312652214,
+      "src": "4644993ecab0",
+      "ja": "{thinkingA}これかい？\u3000マーシュ・ハウス？",
+      "status": "Machine"
+    },
+    {
+      "id": 312652215,
+      "src": "a3dd4bd55f40",
+      "ja": "{happyA}じゃあ、そこを目指そう。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652216,
+      "src": "ac8854b43b21",
+      "ja": "{happyB}うん、そこ！",
+      "status": "Machine"
+    },
+    {
+      "id": 312652217,
+      "src": "4014b4696949",
+      "ja": "{happyA}すごくいいと思う。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652218,
+      "src": "ce6cb854f57d",
+      "ja": "{happyA}いい計画だと思うかい？",
+      "status": "Machine"
+    },
+    {
+      "id": 312652219,
+      "src": "f8ac2b030e0e",
+      "ja": "{happyA}うん！",
+      "status": "Machine"
+    },
+    {
+      "id": 312652220,
+      "src": "42bd5cca5142",
+      "ja": "{happyA}そのうち力もつくさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652221,
+      "src": "9e6e6bc0ee00",
+      "ja": "{thinkingA}ほら、怖くないだろう。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652222,
+      "src": "601f07ef5c5c",
+      "ja": "{sadA}重い。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652223,
+      "src": "e01f788d6860",
+      "ja": "{thinkingB}狙うときは、上からまっすぐ、その切れ込みをのぞくんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652224,
+      "src": "ae7521638ab0",
+      "ja": "先っぽの照準を、狙うものに重ねるんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652225,
+      "src": "76559ef8e41f",
+      "ja": "いいぞ。肘を伸ばしきるなよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652226,
+      "src": "7f3ed1a67eec",
+      "ja": "{thinkingA}よし、もうちょっと左を狙って。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652227,
+      "src": "495b6d568b81",
+      "ja": "{thinkingA}もう少し左だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652228,
+      "src": "9e85840a9dd6",
+      "ja": "{thinkingA}もっと下を狙って。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652229,
+      "src": "40b1e0d37730",
+      "ja": "{thinkingA}もう少し下だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652230,
+      "src": "f087023a0ffb",
+      "ja": "{thinkingA}よし、ちょっと上だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652231,
+      "src": "aab5cff9afda",
+      "ja": "{thinkingA}もう少し上を狙って。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652232,
+      "src": "33a4aebfa752",
+      "ja": "{thinkingA}ちょっと右だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652233,
+      "src": "ef4988d55fa7",
+      "ja": "{thinkingA}もっと右を狙って。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652234,
+      "src": "838327663c91",
+      "ja": "{happyA}すごいぞ、いい腕だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652235,
+      "src": "144759f489c3",
+      "ja": "{happyA}その調子だ、いいぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652236,
+      "src": "ae1a8434f13b",
+      "ja": "{angryA}ああ、やらなきゃだめだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652237,
+      "src": "1c8b0c70be57",
+      "ja": "{sadB}やらなきゃだめ？",
+      "status": "Machine"
+    },
+    {
+      "id": 312652238,
+      "src": "4919a44df992",
+      "ja": "{thinkingA}もう少し続けよう、な？",
+      "status": "Machine"
+    },
+    {
+      "id": 312652239,
+      "src": "3800b5994fcc",
+      "ja": "{fearC}ひゃっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 312652240,
+      "src": "7b98ae0a8d8c",
+      "ja": "{fearA}大丈夫か？",
+      "status": "Machine"
+    },
+    {
+      "id": 312652241,
+      "src": "d866c9c44143",
+      "ja": "{sadA}手が痛い。こんなの、やだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652242,
+      "src": "1d0479981c41",
+      "ja": "{thinkingA}よし、最初の一発を撃ってみよう。引き金はなめらかに引くんだ。耳はふさいでてあげるから。ゆっくり、落ち着いて。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652243,
+      "src": "ecf79b8a5756",
+      "ja": "{thinkingA}ゆっくり、落ち着いて。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652244,
+      "src": "82a926a566d3",
+      "ja": "ううん。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652245,
+      "src": "59ec3b764bfa",
+      "ja": "{happyA}ああ、やったな。よくやった。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652246,
+      "src": "a549d1d32f19",
+      "ja": "{happyB}できた！",
+      "status": "Machine"
+    },
+    {
+      "id": 312652247,
+      "src": "00e748d4b22d",
+      "ja": "うん。いい感じ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652248,
+      "src": "e80d6e154ae7",
+      "ja": "いや、まだまだだよ。でも、これで銃の仕組みはわかったろう。いつかはウォーカー相手に卒業試験だな。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652249,
+      "src": "6a3247d4b89d",
+      "ja": "そんなに怖くないだろう？",
+      "status": "Machine"
+    },
+    {
+      "id": 312652250,
+      "src": "52151a678181",
+      "ja": "でも、ウォーカーじゃないもん。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652251,
+      "src": "180b93b7f2af",
+      "ja": "ほかに知っておいたほうがいいことはある？",
+      "status": "Machine"
+    },
+    {
+      "id": 312652252,
+      "src": "83cced228b7c",
+      "ja": "引き金は、ゆっくり絞るように引く。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652253,
+      "src": "1c0fe9b510cb",
+      "ja": "息を吸って、止めて、撃つ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652254,
+      "src": "3a27083fbe81",
+      "ja": "頭を狙うんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652255,
+      "src": "7710aade6295",
+      "ja": "引き金は、ゆっくり絞るように引くんだ、いいね？\u3000ぐいっと急に引いちゃだめだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652256,
+      "src": "d6447cf7e313",
+      "ja": "ゆっくり、だね。できるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652257,
+      "src": "985d2b474a4e",
+      "ja": "毎回だぞ。難しいだろうけど、それさえ忘れなければ、狙ったところに当たる。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652258,
+      "src": "e14ca657378f",
+      "ja": "うん。準備できた。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652259,
+      "src": "3a32e9cad877",
+      "ja": "撃つ準備ができたら、息が荒くなってないか確かめて、引き金を引く瞬間に息を止めるんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652260,
+      "src": "2cecb23c5de1",
+      "ja": "泳ぐときみたいに？",
+      "status": "Machine"
+    },
+    {
+      "id": 312652261,
+      "src": "62277502fc2f",
+      "ja": "いや――ほんの一瞬だけだ。俺はそうすると、ずっと狙いが正確になった。難しいけど、役に立つよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652262,
+      "src": "aab93217d43a",
+      "ja": "それならできる。うん。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652263,
+      "src": "c017da8e7788",
+      "ja": "頭でも体でも。どこだっていい。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652264,
+      "src": "ee1b96fb9491",
+      "ja": "そんなこと、考えたくない。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652265,
+      "src": "60dda86ca6ca",
+      "ja": "そうだな。初日にしては、ちょっと重すぎる話だったかもな。準備はいいかい？",
+      "status": "Machine"
+    },
+    {
+      "id": 312652266,
+      "src": "768937d72124",
+      "ja": "うん、いいよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652267,
+      "src": "c3f0c266ad35",
+      "ja": "ただし、相手がウォーカーじゃなくて、君を傷つけようとしてる人間なら話は別だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652268,
+      "src": "67966083d3bf",
+      "ja": "……そのときは？",
+      "status": "Machine"
+    },
+    {
+      "id": 312652269,
+      "src": "8727ee8b730d",
+      "ja": "ただの瓶なのはわかってるが、頭を狙うつもりで撃つんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652270,
+      "src": "c2c11c1a2701",
+      "ja": "わかってる。頭だけ、でしょ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652271,
+      "src": "a0f26b879f4e",
+      "ja": "じゃあ、もう全部わかってるってことだね。ちっちゃな女の子なのにさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652274,
+      "src": "d1347c1716de",
+      "ja": "言われたとおり、引き金をゆっくり絞ったよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652275,
+      "src": "edb6d70b1ddf",
+      "ja": "ああ、見てたよ。よくやった。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652276,
+      "src": "7746beeb59bd",
+      "ja": "ほらな？\u3000よくできた。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652277,
+      "src": "a0b1808a93dc",
+      "ja": "息を止めてたら、銃があんまり揺れなかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652278,
+      "src": "06276f54cb04",
+      "ja": "ウォーカーの頭だと思って撃ったの。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652279,
+      "src": "a58281066e9d",
+      "ja": "いいぞ、それでいいんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652280,
+      "src": "4560f5e31b29",
+      "ja": "ほかのアドバイスなんて、いらなかったね！",
+      "status": "Machine"
+    },
+    {
+      "id": 312652281,
+      "src": "dd8d3d4a74ff",
+      "ja": "{happyB}当たった！",
+      "status": "Machine"
+    },
+    {
+      "id": 312652282,
+      "src": "4ba4591e5e7b",
+      "ja": "{happyB}一発目でな。よくやった。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652283,
+      "src": "38bbc9e8342e",
+      "ja": "左を狙って。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652284,
+      "src": "91ebb8a94be2",
+      "ja": "右を狙って。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652285,
+      "src": "6f5d750c9c48",
+      "ja": "もっと下を狙って。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652286,
+      "src": "95565f4720ca",
+      "ja": "もっと上を狙って。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652287,
+      "src": "99371bb9dbab",
+      "ja": "パパとママに……話してもいい？\u3000ほら、わかるでしょ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652288,
+      "src": "efb5583c6873",
+      "ja": "ああ、いいよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652289,
+      "src": "132522ab5cf8",
+      "ja": "……リーが決めることじゃないもん。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652290,
+      "src": "5c695a12d789",
+      "ja": "クレメンタイン。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652291,
+      "src": "3f9ce90f0707",
+      "ja": "もうこの話はしたくない。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652292,
+      "src": "b233601d9633",
+      "ja": "クレム……よしてくれ。それはやめたほうがいい。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652293,
+      "src": "d11a011ff82d",
+      "ja": "惜しい。そのまま、ぶらさずに。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652294,
+      "src": "54725ae89fc2",
+      "ja": "落ち着いて。もう少しだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652296,
+      "src": "18f6adf9665e",
+      "ja": "きっと喜んでくれるもん。ほんとだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652297,
+      "src": "0090c188fe45",
+      "ja": "ぶらさないように。",
+      "status": "Machine"
+    },
+    {
+      "id": 312652298,
+      "src": "0090c188fe45",
+      "ja": "ぶらさないように。",
+      "status": "Machine"
+    }
+  ]
+}

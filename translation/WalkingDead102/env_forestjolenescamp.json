@@ -1,0 +1,1051 @@
+{
+  "schema": 1,
+  "set": "WalkingDead102",
+  "landb": "env_forestjolenescamp_english.landb",
+  "entries": [
+    {
+      "id": 310398978,
+      "src": "ee2dde2b8289",
+      "ja": "{ThinkingA}誰か見えるか？",
+      "status": "Machine"
+    },
+    {
+      "id": 310398979,
+      "src": "5e88bfbe2132",
+      "ja": "{body-B}{ThinkingA}誰もいないようだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310398980,
+      "src": "0ef8422a46dc",
+      "ja": "{body-A}{NormalC}よし、{ThinkingA}じゃあ、ちょっと見て回ろうぜ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310398981,
+      "src": "3ecc86a0d2f3",
+      "ja": "{body-B}{ThinkingA}何とも言えないな。",
+      "status": "Machine"
+    },
+    {
+      "id": 310398982,
+      "src": "d227851a915f",
+      "ja": "{body-A}{ThinkingA}先にテントを調べてくる。",
+      "status": "Machine"
+    },
+    {
+      "id": 310398983,
+      "src": "d3249e5f4253",
+      "ja": "{body-A}{ThinkingA}テントは俺が見る。",
+      "status": "Machine"
+    },
+    {
+      "id": 310398984,
+      "src": "e43989512189",
+      "ja": "{body-B}{AngryA}油断するなよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310398985,
+      "src": "dc295cd2ad84",
+      "ja": "油断するなよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310398986,
+      "src": "a9bb2bac94f4",
+      "ja": "何とも言えないな。",
+      "status": "Machine"
+    },
+    {
+      "id": 310398987,
+      "src": "34b0b9bcee80",
+      "ja": "誰もいないようだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310398988,
+      "src": "f43a1ac2eb3a",
+      "ja": "{ThinkingA}何かめぼしいもんはあるか？",
+      "status": "Machine"
+    },
+    {
+      "id": 310398989,
+      "src": "d1c6016f08f5",
+      "ja": "{body-B}{ThinkingA}全部セーブ・ロッツの品だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310398990,
+      "src": "40032f1e336f",
+      "ja": "{body-A}{HappyA}へっ、遠慮しとくぜ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310398993,
+      "src": "224f881b7724",
+      "ja": "{body-B}{ThinkingB}一人にしては荷物が多すぎる。",
+      "status": "Machine"
+    },
+    {
+      "id": 310398994,
+      "src": "3d1c396a17cc",
+      "ja": "{body-B}{ThinkingA}誰のキャンプかもわからないんだ。{SadA}略奪者のものとは限らない。",
+      "status": "Machine"
+    },
+    {
+      "id": 310398996,
+      "src": "9a36266bf48d",
+      "ja": "{NormalB}騒ぎが始まって数日は、{NormalC}州間高速道路のそばのセーブ・ロッツに集まれって言われてたんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310398997,
+      "src": "210954820b4c",
+      "ja": "空き缶が要るなら別だが。",
+      "status": "Machine"
+    },
+    {
+      "id": 310398998,
+      "src": "f2e13c89ec94",
+      "ja": "一人にしては荷物が多すぎる。",
+      "status": "Machine"
+    },
+    {
+      "id": 310398999,
+      "src": "0a0e37464c76",
+      "ja": "誰のキャンプかもわからないんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310399000,
+      "src": "440f0d411e91",
+      "ja": "{body-A}{ThinkingA}何を見つけた？",
+      "status": "Machine"
+    },
+    {
+      "id": 310399001,
+      "src": "bdf59f2b38b0",
+      "ja": "{AngryA}バッテリーは切れてるけどな。",
+      "status": "Machine"
+    },
+    {
+      "id": 310399002,
+      "src": "1810ac426307",
+      "ja": "{body-B}{ThinkingA}ビデオカメラだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310399003,
+      "src": "df3ec4db8274",
+      "ja": "{body-B}{NormalC}このキャンプは、{ThinkingA}これまで見た略奪者の数にしちゃ小さすぎる。",
+      "status": "Machine"
+    },
+    {
+      "id": 310399004,
+      "src": "6263c1845f6b",
+      "ja": "{body-A}{NormalB}偵察か何かの連中なんじゃねえか。",
+      "status": "Machine"
+    },
+    {
+      "id": 310399005,
+      "src": "251e5531cb05",
+      "ja": "{body-B}{FearA}ここを離れよう。",
+      "status": "Machine"
+    },
+    {
+      "id": 310399006,
+      "src": "9c8706a40f6f",
+      "ja": "{body-A}{SurprisedA}ああ、今の{ThinkingA}銃声でウォーカーが寄ってくるぜ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310399012,
+      "src": "608b2c882c37",
+      "ja": "{body-B}{ThinkingB}この略奪者たちの中に、知ってる奴はいるのか？",
+      "status": "Machine"
+    },
+    {
+      "id": 310399013,
+      "src": "9d60eefdec86",
+      "ja": "{body-A}{ThinkingA}かもな。{NormalB}顔は見たことねえけど。",
+      "status": "Machine"
+    },
+    {
+      "id": 310399014,
+      "src": "ca80a5a56a22",
+      "ja": "{NormalC}たぶん近所の連中だろうけどな、{ThinkingA}言われてみりゃ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310399018,
+      "src": "c9876967ac78",
+      "ja": "{body-B}{NormalC}テントはけっこう新しいな。",
+      "status": "Machine"
+    },
+    {
+      "id": 310399020,
+      "src": "194125a35ad7",
+      "ja": "{ThinkingA}中に誰かいるか？",
+      "status": "Machine"
+    },
+    {
+      "id": 310399021,
+      "src": "46b8bcc3ba97",
+      "ja": "{body-A}{NormalB}寝袋が二つ。{ThinkingA}片方は子ども用だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310399024,
+      "src": "db246b307002",
+      "ja": "{body-B}{SurpriseB}……何だってんだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 310399027,
+      "src": "f7439fbe0f71",
+      "ja": "{AngryD}イエス様は、あたしらを迎えに戻ってきちゃくれなかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 310399028,
+      "src": "e213ed399481",
+      "ja": "死を探しに行くまでもないよ。{HappyD}向こうがとっくにあたしらを見つけてる。",
+      "status": "Machine"
+    },
+    {
+      "id": 310399029,
+      "src": "f2142d812c44",
+      "ja": "{CrazyE}あの子を連れてった、連れてっちまったんだ。{CrazyB}残りのあたしらは置いてけぼりさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310399030,
+      "src": "c020cf319a85",
+      "ja": "{body-A}{CrazyD}あんたら、死にたがってるみたいに銃を振り回して。",
+      "status": "Machine"
+    },
+    {
+      "id": 310399031,
+      "src": "22efc21fa881",
+      "ja": "{CrazyC}あたしらの中にゃ、もう死んでるのもいるってのにさ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310399032,
+      "src": "627aba85448a",
+      "ja": "{FearB}怪物になるのを待ってるだけの身さ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310399034,
+      "src": "544ba4339d07",
+      "ja": "{body-A}{AngryB}ちくしょうめ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310399044,
+      "src": "c76cb25b2f86",
+      "ja": "{ThinkingB}何だってあんなことしたんだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 310399045,
+      "src": "f22c24ad3197",
+      "ja": "{body-A}{SurprisedA}クソッ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310399046,
+      "src": "e1ebdba0074f",
+      "ja": "{body-B}{SurpriseB}あの女は俺たち二人とも撃つところだったんだぞ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310399047,
+      "src": "a156e67c615e",
+      "ja": "{body-A}{AngryA}取り押さえるだけでよかっただろ。{ThinkingA}殺すことはなかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 310399050,
+      "src": "db37d6b584ec",
+      "ja": "{body-B}{AngryB}当然の報いだ。{ThinkingA}あいつらは人を殺しすぎた。",
+      "status": "Machine"
+    },
+    {
+      "id": 310399051,
+      "src": "e448e4661ca7",
+      "ja": "{body-A}{SurprisedA}おいおい。{HappyA}好きにしな、ガンマン。",
+      "status": "Machine"
+    },
+    {
+      "id": 310399052,
+      "src": "4a2f5dd359b9",
+      "ja": "{body-B}{AngryC}あの女の言ったことを聞いただろ。{SurpriseB}もう正気じゃなかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 310399053,
+      "src": "8db85a96e8b6",
+      "ja": "{body-A}{AngryA}確かにクソイカれた女だったけどよ、{SurprisedA}殺すことはなかっただろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310399060,
+      "src": "4b5519f44b28",
+      "ja": "{body-A}{ThinkingA}背中は頼んだぜ、リー。{NormalC}テントを調べてくる。",
+      "status": "Machine"
+    },
+    {
+      "id": 310399061,
+      "src": "fcf3cd9e9268",
+      "ja": "{body-A}{CrazyB}あたしは戻らないよ。{AngryA}あいつらに言っときな、{CrazyD}ジョリーンは戻らないってね！",
+      "status": "Machine"
+    },
+    {
+      "id": 310399062,
+      "src": "a77af3951d21",
+      "ja": "{body-A}{FearC}クソッ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310399063,
+      "src": "ab2235de79ec",
+      "ja": "{body-Crossbow}{CrazyA}銃を下ろしな！",
+      "status": "Machine"
+    },
+    {
+      "id": 310399065,
+      "src": "214a871207f7",
+      "ja": "{body-A}{SadB}いや、イカれてたのはわかってるけどさ、{SurprisedA}でも……ちくしょう！",
+      "status": "Machine"
+    },
+    {
+      "id": 310399066,
+      "src": "f33cf7c521a6",
+      "ja": "{body-A}{ThinkingB}……答えは「ノー」ってことだな。",
+      "status": "Machine"
+    },
+    {
+      "id": 310399068,
+      "src": "0c1e41c75ee9",
+      "ja": "{NormalC}このへんにあるのはわかってるんだ。{ThinkingB}近いはずだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310399069,
+      "src": "0e865fc6a5f4",
+      "ja": "{body-B}{ThinkingA}まだだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310399070,
+      "src": "1420e71225ee",
+      "ja": "{body-A}{ThinkingA}何か見えるか？",
+      "status": "Machine"
+    },
+    {
+      "id": 310399071,
+      "src": "e07506521c7d",
+      "ja": "{SurpriseA}ここだ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310399072,
+      "src": "b96029e71fde",
+      "ja": "{SurprisedA}うおっ、マジかよ！\u3000{HappyA}見つけたのか！？",
+      "status": "Machine"
+    },
+    {
+      "id": 310399073,
+      "src": "3f2a138354ee",
+      "ja": "{body-A}{HappyA}箱の中身は何だ？",
+      "status": "Machine"
+    },
+    {
+      "id": 310399076,
+      "src": "9d3cd9addf74",
+      "ja": "{SurprisedA}お、そうか。ならいい。",
+      "status": "Machine"
+    },
+    {
+      "id": 310399077,
+      "src": "bbea42666a09",
+      "ja": "{DisgustA}ちょっと見せてみな。",
+      "status": "Machine"
+    },
+    {
+      "id": 310399079,
+      "src": "ae9f619ce975",
+      "ja": "{NormalC}ほかに何がある？\u3000{ThinkingA}使えそうなもんがないか探して、さっさと移動しようぜ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310399080,
+      "src": "3fd1cc0acd7d",
+      "ja": "{body-B}{DisgustA}うえっ。{FearA}こんなのは要らない。",
+      "status": "Machine"
+    },
+    {
+      "id": 310399083,
+      "src": "ecca9bbc4e2a",
+      "ja": "{body-A}{CrazyC}動くんじゃないよ、クソったれ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310399085,
+      "src": "3a9d51e6e8ed",
+      "ja": "{body-A}{NormalB}異常なしだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310399086,
+      "src": "0e168e739814",
+      "ja": "{body-B}{ThinkingB}俺もそう思ってた。",
+      "status": "Machine"
+    },
+    {
+      "id": 310399087,
+      "src": "f374ff222b43",
+      "ja": "とにかく見て回ってくれ。{ThinkingB}このへんに、{AngryA}あいつらがうちからかっぱらったブツがあるはずだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310399088,
+      "src": "3fc0d39a83c0",
+      "ja": "{ThinkingA}このキャンプは小さすぎる。{NormalC}ここが連中の本拠地のはずがねえ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310399089,
+      "src": "e080d36d6123",
+      "ja": "セーブ・ロッツの箱",
+      "status": "Machine"
+    },
+    {
+      "id": 310399090,
+      "src": "a3024404e44d",
+      "ja": "酪農場の箱",
+      "status": "Machine"
+    },
+    {
+      "id": 310399091,
+      "src": "0e71303b4bba",
+      "ja": "見る",
+      "status": "Machine"
+    },
+    {
+      "id": 310399092,
+      "src": "370b1416608d",
+      "ja": "撃つ",
+      "status": "Machine"
+    },
+    {
+      "id": 310399093,
+      "src": "03494b0d1f80",
+      "ja": "カメラ",
+      "status": "Machine"
+    },
+    {
+      "id": 310399094,
+      "src": "52a26a2c9fda",
+      "ja": "寝袋",
+      "status": "Machine"
+    },
+    {
+      "id": 310399095,
+      "src": "180aca3484f5",
+      "ja": "テント",
+      "status": "Machine"
+    },
+    {
+      "id": 310399097,
+      "src": "df3ec4db8274",
+      "ja": "{body-B}{NormalC}このキャンプは、{ThinkingA}これまで見た略奪者の数にしちゃ小さすぎる。",
+      "status": "Machine"
+    },
+    {
+      "id": 310399098,
+      "src": "6263c1845f6b",
+      "ja": "{body-A}{NormalB}偵察か何かの連中なんじゃねえか。",
+      "status": "Machine"
+    },
+    {
+      "id": 310399102,
+      "src": "a654afcbc86a",
+      "ja": "{body-B}{SadA}空っぽだ。{ThinkingA}でも、つい最近まで誰かがこの中身を食べてたみたいだな。",
+      "status": "Machine"
+    },
+    {
+      "id": 310399104,
+      "src": "b885e80ac109",
+      "ja": "{body-A}{NormalB}何がだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 310399105,
+      "src": "c19ab845c648",
+      "ja": "{body-B}{ThinkingA}妙だな。",
+      "status": "Machine"
+    },
+    {
+      "id": 310399106,
+      "src": "af0aa78ec976",
+      "ja": "{ThinkingB}誰かが子ども向けのスープの空き缶をとっておいてるみたいだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310399107,
+      "src": "ab4c0638d60a",
+      "ja": "{body-B}{NormalB}ただの水だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310399108,
+      "src": "9a52d73e2bc4",
+      "ja": "{body-F}{SadB}ああ、ひどいな。",
+      "status": "Machine"
+    },
+    {
+      "id": 310399109,
+      "src": "3b0acf920470",
+      "ja": "空き缶が山ほど要るなら別だがな。",
+      "status": "Machine"
+    },
+    {
+      "id": 310399110,
+      "src": "0acb0c161091",
+      "ja": "瓶",
+      "status": "Machine"
+    },
+    {
+      "id": 310399111,
+      "src": "387fef843a69",
+      "ja": "ガソリン缶",
+      "status": "Machine"
+    },
+    {
+      "id": 310399112,
+      "src": "e9d28791393c",
+      "ja": "やかん",
+      "status": "Machine"
+    },
+    {
+      "id": 310399113,
+      "src": "35798f6a593d",
+      "ja": "ショッピングカート",
+      "status": "Machine"
+    },
+    {
+      "id": 310399114,
+      "src": "c560122ac470",
+      "ja": "ゴミ",
+      "status": "Machine"
+    },
+    {
+      "id": 310399115,
+      "src": "77bbed88db02",
+      "ja": "血まみれのウサギのぬいぐるみ",
+      "status": "Machine"
+    },
+    {
+      "id": 310399116,
+      "src": "d84eebada93e",
+      "ja": "写真",
+      "status": "Machine"
+    },
+    {
+      "id": 310399117,
+      "src": "7642863b54c7",
+      "ja": "ニトログリセリン",
+      "status": "Machine"
+    },
+    {
+      "id": 310399118,
+      "src": "612cd03b1e25",
+      "ja": "ガソリンの臭いしか残ってない。クソッ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310399119,
+      "src": "e7df5cb0948c",
+      "ja": "酪農場の箱がある。",
+      "status": "Machine"
+    },
+    {
+      "id": 310399120,
+      "src": "5b94a5c1686d",
+      "ja": "たぶん、うちが連中に渡してた食料だ。クソどもめ、一線を越えやがって。",
+      "status": "Machine"
+    },
+    {
+      "id": 310399121,
+      "src": "e474c0ecf482",
+      "ja": "{body-A}{SadA}あんたの仲間のことは、本当に気の毒だったな。{ThinkingA}こんなことになっちゃいけなかったんだ……",
+      "status": "Machine"
+    },
+    {
+      "id": 310399122,
+      "src": "0e1581723f9e",
+      "ja": "{body-B}{SadA}ああ、ありがとう。",
+      "status": "Machine"
+    },
+    {
+      "id": 310399123,
+      "src": "ee2c5c0e3402",
+      "ja": "{body-A}{SadA}あんたの仲間のことは気の毒だったな。",
+      "status": "Machine"
+    },
+    {
+      "id": 310399124,
+      "src": "e74f21f06f53",
+      "ja": "{body-B}{ThinkingA}気にしないでくれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310399125,
+      "src": "4b0b26b49e21",
+      "ja": "{ThinkingA}母さんが元どおりに治してくれるさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310399126,
+      "src": "7a878fdd9be5",
+      "ja": "{HappyA}ありがとう。",
+      "status": "Machine"
+    },
+    {
+      "id": 310399127,
+      "src": "1284178dba68",
+      "ja": "{body-B}{NormalB}ふむ。かなりの量の物を運んでたみたいだな。",
+      "status": "Machine"
+    },
+    {
+      "id": 310399129,
+      "src": "b8602f0a3828",
+      "ja": "{body-B}{ThinkingA}しばらくここに居座るつもりだったみたいだな。",
+      "status": "Machine"
+    },
+    {
+      "id": 310399130,
+      "src": "cf02a8bb41e9",
+      "ja": "{body-F}{FearA}なんてこった……{SadB}子どもまで巻き込まれてるのか？",
+      "status": "Machine"
+    },
+    {
+      "id": 310399131,
+      "src": "7f4cd959ebfc",
+      "ja": "{body-A}{HappyA}過去形だろうけどな。",
+      "status": "Machine"
+    },
+    {
+      "id": 310399132,
+      "src": "6d38fc52ee70",
+      "ja": "そうに違いねえ。連中は縄張りを分け合ったりしねえからな。",
+      "status": "Machine"
+    },
+    {
+      "id": 310399133,
+      "src": "fc3ac7e8ddab",
+      "ja": "信じろって。あの身勝手なクソ野郎どもは、奪うのをやめやしねえ。たぶん、ここは自分らのもんだって、俺たちに思い知らせるためだろうよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310399144,
+      "src": "97cae87762df",
+      "ja": "{Body-A}{DisgustA}腰抜けが。",
+      "status": "Machine"
+    },
+    {
+      "id": 310399145,
+      "src": "2fb7fae334b3",
+      "ja": "{body-B}{AngryB}あの女は、マークを殺した連中とは無関係だと言ってた。{AngryC}なぜ嘘つき呼ばわりした？",
+      "status": "Machine"
+    },
+    {
+      "id": 310399146,
+      "src": "58bfc446c6c4",
+      "ja": "{body-A}{AngryA}連中はみんなグルだからだよ！\u3000{AngryB}あっちがいて……{ThinkingB}こっちがいる。{DisgustA}スイスみてえな中立なんざ、クソほどもありゃしねえ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310399147,
+      "src": "3ed51df503d4",
+      "ja": "{body-B}{AngryB}あの女を、問答無用で殺したんだぞ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310399148,
+      "src": "34c7bdc37dea",
+      "ja": "{body-A}{AngryA}あの女は、俺の額にクロスボウを向けてたんだぞ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310399151,
+      "src": "903714432d5d",
+      "ja": "{Body-B}{AngryC}クレメンタインのことで、あの女は何を言おうとしてた？\u3000{ThinkingB}なんで「言ってやんな、坊や！」なんて言ったんだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 310399155,
+      "src": "6735a7998520",
+      "ja": "{Body-A}{HappyA}まあ、どういたしまして……と言っとくぜ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310399156,
+      "src": "cbeecfc2055b",
+      "ja": "{Body-B}{DisgustA}まあ、ありがとう、{DisgustB}と言っとくよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310399157,
+      "src": "72becbb7f1f9",
+      "ja": "{Body-B}{ThinkingB}あの女、あんたらに肉を届けてたと言ってたぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310399158,
+      "src": "050d9c062799",
+      "ja": "{Body-A}{NormalC}そうだったか？",
+      "status": "Machine"
+    },
+    {
+      "id": 310399159,
+      "src": "bb32893b8718",
+      "ja": "ああ。{AngryB}それを聞いて、あんたはキレた。",
+      "status": "Machine"
+    },
+    {
+      "id": 310399160,
+      "src": "a1a141ee6572",
+      "ja": "{ThinkingA}ああ、それか。",
+      "status": "Machine"
+    },
+    {
+      "id": 310399161,
+      "src": "226423e1ee28",
+      "ja": "なぜだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 310399162,
+      "src": "66ea77ce805d",
+      "ja": "{DisgustA}狩りは自分らでやってるからな。",
+      "status": "Machine"
+    },
+    {
+      "id": 310399166,
+      "src": "1259eef9a81e",
+      "ja": "{HappyB}これを見りゃ……{AngryB}連中も思い知るだろうよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310399167,
+      "src": "f3987ebf9d85",
+      "ja": "{Body-B}{SadA}それで終わりか？\u3000{ThinkingB}戻るのか？",
+      "status": "Machine"
+    },
+    {
+      "id": 310399169,
+      "src": "b3be88b58690",
+      "ja": "{Body-A}{AngryA}ここにいねえなら、どこにいるのか見当もつかねえ。{ThinkingA}連中を探して森ん中をうろつき回るのも利口じゃねえしな。{HappyA}だから、そうさ、戻るんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310399170,
+      "src": "70802b262b0f",
+      "ja": "{NormalC}行くぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310399172,
+      "src": "3dc47dae5c9e",
+      "ja": "肉を届けてたって？",
+      "status": "Machine"
+    },
+    {
+      "id": 310399176,
+      "src": "e1b4548dc488",
+      "ja": "俺が撃つつもりだった。",
+      "status": "Machine"
+    },
+    {
+      "id": 310399177,
+      "src": "53863759513a",
+      "ja": "{Body-A}{HappyB}なら、そうすりゃよかったじゃねえか！",
+      "status": "Machine"
+    },
+    {
+      "id": 310399178,
+      "src": "4659949536b2",
+      "ja": "{Body-B}{SurpriseA}あと五秒で、俺が撃つところだった。",
+      "status": "Machine"
+    },
+    {
+      "id": 310399186,
+      "src": "88ed8d501f58",
+      "ja": "当然の報いだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310399194,
+      "src": "630fd5ae231a",
+      "ja": "撃つところだったんだぞ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310399196,
+      "src": "a54c2d434ac8",
+      "ja": "{Body-B}{AngryB}聞いただろ、{surpriseA}「あんたらクソ野郎を殺すのにクロスボウが要る」だと！？",
+      "status": "Machine"
+    },
+    {
+      "id": 310399197,
+      "src": "afb140673f8b",
+      "ja": "{Body-A}{SurprisedA}わかった、わかったよ……",
+      "status": "Machine"
+    },
+    {
+      "id": 310399198,
+      "src": "ce75bd8ada1e",
+      "ja": "クレメンタインの帽子を持ってた！",
+      "status": "Machine"
+    },
+    {
+      "id": 310399199,
+      "src": "7d099a961d22",
+      "ja": "{AngryA}また同じことが起きる危険は冒せなかったんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310399200,
+      "src": "cecaefc4d713",
+      "ja": "{Body-B}{AngryB}あの女はクレメンタインの帽子を盗んだんだ。{ThinkingB}どうやってか、俺たちの目をすり抜けてな。{FearA}あのイカれたクソ女は……{FearB}あの子のすぐそばまで来てたに違いない。",
+      "status": "Machine"
+    },
+    {
+      "id": 310399202,
+      "src": "5119f46a2524",
+      "ja": "{Body-A}{HappyB}俺は別に悲しかねえよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310399203,
+      "src": "91809ac01e39",
+      "ja": "{ThinkingA}……冷たく聞こえるか？",
+      "status": "Machine"
+    },
+    {
+      "id": 310399204,
+      "src": "55bd7408c3a1",
+      "ja": "もう正気じゃなかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 310399206,
+      "src": "45a806846820",
+      "ja": "折りたたみ椅子",
+      "status": "Machine"
+    },
+    {
+      "id": 310399208,
+      "src": "f4dbb05b9319",
+      "ja": "{Body-A}{DisgustA}さっぱりわからねえな。",
+      "status": "Machine"
+    },
+    {
+      "id": 310399209,
+      "src": "12a24750aa85",
+      "ja": "{HappyB}うーん……",
+      "status": "Machine"
+    },
+    {
+      "id": 310399210,
+      "src": "5c1680b09e91",
+      "ja": "{AngryD}あの子に指一本でも触れてみろ……",
+      "status": "Machine"
+    },
+    {
+      "id": 310399211,
+      "src": "ebf175f433c3",
+      "ja": "あいつらとは取引してたんだ……",
+      "status": "Machine"
+    },
+    {
+      "id": 310399212,
+      "src": "788ce9367835",
+      "ja": "ありがとう、と言っとくよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310399213,
+      "src": "440f0d411e91",
+      "ja": "{body-A}{ThinkingA}何を見つけた？",
+      "status": "Machine"
+    },
+    {
+      "id": 310399214,
+      "src": "1810ac426307",
+      "ja": "{body-B}{ThinkingA}ビデオカメラだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310399215,
+      "src": "bbea42666a09",
+      "ja": "{DisgustA}ちょっと見せてみな。",
+      "status": "Machine"
+    },
+    {
+      "id": 310399216,
+      "src": "9d3cd9addf74",
+      "ja": "{SurprisedA}お、そうか。ならいい。",
+      "status": "Machine"
+    },
+    {
+      "id": 310399217,
+      "src": "ae9f619ce975",
+      "ja": "{NormalC}ほかに何がある？\u3000{ThinkingA}使えそうなもんがないか探して、さっさと移動しようぜ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310399218,
+      "src": "bdf59f2b38b0",
+      "ja": "{AngryA}バッテリーは切れてるけどな。",
+      "status": "Machine"
+    },
+    {
+      "id": 310399221,
+      "src": "0dca7a579a43",
+      "ja": "{Body-B}{ThinkingA}何もない。",
+      "status": "Machine"
+    },
+    {
+      "id": 310399222,
+      "src": "b9d670eb0d12",
+      "ja": "{Body-B}{AngryA}空っぽだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310399223,
+      "src": "38f8ab745ee2",
+      "ja": "{ThinkingA}それか、まだいるかだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310399224,
+      "src": "ad95e262b610",
+      "ja": "{ThinkingA}たき火の煙が残ってる。{ThinkingB}ついさっきまで誰かいたんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310399229,
+      "src": "917c49f87661",
+      "ja": "{Body-A}{ThinkingA}にしても、きれいな一発だな……{HappyA}額のど真ん中だ。{HappyB}大した腕前だぜ。{SadA}それでも、もったいねえな。",
+      "status": "Machine"
+    },
+    {
+      "id": 310399230,
+      "src": "5c3235f1f802",
+      "ja": "{Body-A}{HappyA}俺が貸した銃、ずいぶんうまく扱うじゃねえか。{ThinkingA}あんた、狩りをやるのか？",
+      "status": "Machine"
+    },
+    {
+      "id": 310399231,
+      "src": "aadef4ca702b",
+      "ja": "{Body-B}{ThinkingA}いや。だが、リリーがみんなに定期的に訓練をさせてるんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310399232,
+      "src": "2571384a5549",
+      "ja": "{Body-A}{ThinkingA}リリーか、そうだったな。あんたらを仕切ってるのはあの女だって言ってたもんな。{HappyA}いいリーダーを選んだみてえだな。",
+      "status": "Machine"
+    },
+    {
+      "id": 310399233,
+      "src": "11c7adccfbea",
+      "ja": "{Body-B}{ThinkingB}ああ、{SurpriseA}でも、その、彼女は{ThinkingA}戦闘訓練を受けてるからな。",
+      "status": "Machine"
+    },
+    {
+      "id": 310399234,
+      "src": "8552d5e871bc",
+      "ja": "{Body-A}{ThinkingA}リリー？\u3000{ThinkingB}あっちを仕切ってるのはあんただと思ってたが？",
+      "status": "Machine"
+    },
+    {
+      "id": 310399235,
+      "src": "11c7adccfbea",
+      "ja": "{Body-B}{ThinkingB}ああ、{SurpriseA}でも、その、彼女は{ThinkingA}戦闘訓練を受けてるからな。",
+      "status": "Machine"
+    },
+    {
+      "id": 310399237,
+      "src": "df1fa5d7f4f5",
+      "ja": "{Body-A}{ThinkingA}リリー？\u3000仕切ってるのは確か……{ThinkingB}えーと……ケニーだって言ってなかったか？",
+      "status": "Machine"
+    },
+    {
+      "id": 310399238,
+      "src": "10ea9138ac57",
+      "ja": "{Body-A}{ThinkingA}リリー、ねえ？\u3000{HappyA}あんたらの「民主主義」を仕切ってるのは、どうやらあの女らしいな。",
+      "status": "Machine"
+    },
+    {
+      "id": 310399239,
+      "src": "0bb83369cb2b",
+      "ja": "怖がるべきなのは、生きてる人間のほうさ……あたしが友達って呼んでた連中……奪っていった連中……",
+      "status": "Machine"
+    },
+    {
+      "id": 310399240,
+      "src": "04512957bd0e",
+      "ja": "心配いらないよ、お嬢ちゃん。略奪者どもは、あの酪農場に目をつけてる。奴らがあそこから食べ物をもらい続けてる限り、あんたは安全さ。約束するよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310399241,
+      "src": "5addc834aad5",
+      "ja": "心配いらないよ、お嬢ちゃん。あの連中は、酪農場に目をつけてる。奴らがあそこから食べ物をもらい続けてる限り、あんたは安全さ。約束するよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310399242,
+      "src": "512fd3c6042c",
+      "ja": "箱",
+      "status": "Machine"
+    },
+    {
+      "id": 310399243,
+      "src": "ef90fcddc4f0",
+      "ja": "木箱",
+      "status": "Machine"
+    },
+    {
+      "id": 310399244,
+      "src": "a33385cdf41f",
+      "ja": "{body-Crossbow}{CrazyB}ほら、言ってやんな、坊や！\u3000{CrazyD}何を企んでるのか言ってやんなよ、あの――",
+      "status": "Machine"
+    },
+    {
+      "id": 310399248,
+      "src": "0992281daa03",
+      "ja": "撃つところだったんだぞ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310399249,
+      "src": "66ec6c063ec4",
+      "ja": "あの女を殺したんだぞ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310399250,
+      "src": "52a26a2c9fda",
+      "ja": "寝袋",
+      "status": "Machine"
+    }
+  ]
+}

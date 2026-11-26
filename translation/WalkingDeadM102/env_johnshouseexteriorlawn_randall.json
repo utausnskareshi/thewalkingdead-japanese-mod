@@ -1,0 +1,3211 @@
+{
+  "schema": 1,
+  "set": "WalkingDeadM102",
+  "landb": "env_johnshouseexteriorlawn_randall_english.landb",
+  "entries": [
+    {
+      "id": 374329346,
+      "src": "4edd12c13839",
+      "ja": "［トランシーバーに出る］",
+      "status": "Machine"
+    },
+    {
+      "id": 374329347,
+      "src": "d0178c530c42",
+      "ja": "［ランダルに答えさせる］",
+      "status": "Machine"
+    },
+    {
+      "id": 374329348,
+      "src": "804256d714bc",
+      "ja": "［トランシーバーを無視する］",
+      "status": "Machine"
+    },
+    {
+      "id": 374329357,
+      "src": "1096cbdad726",
+      "ja": "質問は私がする。",
+      "status": "Machine"
+    },
+    {
+      "id": 374329358,
+      "src": "aeecea307538",
+      "ja": "手間をかけさせるな。",
+      "status": "Machine"
+    },
+    {
+      "id": 374329360,
+      "src": "27207401cf23",
+      "ja": "［万力を締める］",
+      "status": "Machine"
+    },
+    {
+      "id": 374329361,
+      "src": "a4e675d59703",
+      "ja": "どうやって私たちを見つけた？",
+      "status": "Machine"
+    },
+    {
+      "id": 374329362,
+      "src": "900b8d23db13",
+      "ja": "ノーマは私たちがここにいるって知ってる？",
+      "status": "Machine"
+    },
+    {
+      "id": 374329364,
+      "src": "d8f78dead4f8",
+      "ja": "あいつに話すことはない。",
+      "status": "Machine"
+    },
+    {
+      "id": 374329365,
+      "src": "949d209bfb8b",
+      "ja": "何も知らせないほうがいい。",
+      "status": "Machine"
+    },
+    {
+      "id": 374329366,
+      "src": "1d784134cd49",
+      "ja": "あいつを怒らせたかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 374329369,
+      "src": "81d840f92cfa",
+      "ja": "［トランシーバーを切る］",
+      "status": "Machine"
+    },
+    {
+      "id": 374329370,
+      "src": "7b5d8d114d86",
+      "ja": "［ノーマと話す］",
+      "status": "Machine"
+    },
+    {
+      "id": 374329373,
+      "src": "7e8f8823adab",
+      "ja": "話の相手は私だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374329375,
+      "src": "4c024c27906a",
+      "ja": "あいつは捕まえてある。",
+      "status": "Machine"
+    },
+    {
+      "id": 374329376,
+      "src": "169158ff3ad8",
+      "ja": "追っ手を引き揚げさせろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374329380,
+      "src": "075aaa096730",
+      "ja": "［ランダルを殴る］",
+      "status": "Machine"
+    },
+    {
+      "id": 374329381,
+      "src": "330ea5a0f470",
+      "ja": "［万力を締める］",
+      "status": "Machine"
+    },
+    {
+      "id": 374329382,
+      "src": "6d8df25c3243",
+      "ja": "誰にも手出しはさせない。",
+      "status": "Machine"
+    },
+    {
+      "id": 374329383,
+      "src": "e3b62f74f1c0",
+      "ja": "［殺す］",
+      "status": "Machine"
+    },
+    {
+      "id": 374329384,
+      "src": "bd2ef9419233",
+      "ja": "［レンチを捨てる］",
+      "status": "Machine"
+    },
+    {
+      "id": 374329389,
+      "src": "dd44572d9c6d",
+      "ja": "大丈夫？",
+      "status": "Machine"
+    },
+    {
+      "id": 374329391,
+      "src": "e80796ef3a27",
+      "ja": "{FearA}ったく、クソッ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374329394,
+      "src": "782817ab6478",
+      "ja": "連絡を入れないなら、全員そっちへ向かわせるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374329395,
+      "src": "bf9372fa9e27",
+      "ja": "銃声が聞こえたよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374329397,
+      "src": "8fb8079495dc",
+      "ja": "ランダル？\u3000聞こえてるかい？",
+      "status": "Machine"
+    },
+    {
+      "id": 374329398,
+      "src": "a5226b792695",
+      "ja": "{AngryB}ああ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374329399,
+      "src": "67ff6abf3bb1",
+      "ja": "{AngryC}あいつに言ってやりたいことがある。",
+      "status": "Machine"
+    },
+    {
+      "id": 374329401,
+      "src": "49b7dec926a9",
+      "ja": "{DoubtA}聞こえたはずだ――{AngryC}ランダルは{AngryB}連絡を入れろってさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374329403,
+      "src": "7369cea5597a",
+      "ja": "{ShockC}大した肝っ玉だ、{AngryB}ミショーン。{SmugA}大した肝っ玉だぜ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374329408,
+      "src": "eec48803e613",
+      "ja": "銃声がしたほうへ、全員向かわせるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374329409,
+      "src": "a617a01b6f89",
+      "ja": "ちくしょう、ランダル。",
+      "status": "Machine"
+    },
+    {
+      "id": 374329412,
+      "src": "209bd5c08d3a",
+      "ja": "{ShockC}姉貴と話すのが{SmugA}怖えのか？",
+      "status": "Machine"
+    },
+    {
+      "id": 374329414,
+      "src": "194ebc26efb2",
+      "ja": "{SmugA}まさか、そのまま定着しちまうとはな。",
+      "status": "Machine"
+    },
+    {
+      "id": 374329416,
+      "src": "29b1bb5aea7b",
+      "ja": "{AngryB}あいつに話すことなんて何もない。",
+      "status": "Machine"
+    },
+    {
+      "id": 374329417,
+      "src": "1af24b35e566",
+      "ja": "{ShockC}何も？\u3000{RageA}本当かよ？\u3000{AngryB}こういうのはどうだ――",
+      "status": "Machine"
+    },
+    {
+      "id": 374329418,
+      "src": "314d46b9a2f8",
+      "ja": "{RageB}「弟さんを傷つけるつもりはなかったの、ノーマ！\u3000{FearC}お願い、どうかお願い、{AngryB}しっぽを巻いて{RageA}ここから逃げさせて！」",
+      "status": "Machine"
+    },
+    {
+      "id": 374329419,
+      "src": "fd8d73837a7c",
+      "ja": "{SmugA}へっ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374329420,
+      "src": "60d0b4182bdc",
+      "ja": "{AngryA}あいつには{AngryB}クソほども知られたくない。",
+      "status": "Machine"
+    },
+    {
+      "id": 374329421,
+      "src": "25b5ccaafabc",
+      "ja": "{SternC}それに、姉貴がここに来たら、{AngryB}あとは俺の顔が教えてくれるさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374329422,
+      "src": "743918506a8b",
+      "ja": "{AngryB}姉貴は{AngryA}もう十分わかってるさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374329423,
+      "src": "4a9d9785616f",
+      "ja": "{SchemeA}ちょっと{SmugA}あいつを怒らせたかっただけ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374329424,
+      "src": "f56012700733",
+      "ja": "{AngryB}利口なやり方じゃねえな、{SternC}ミショーン。",
+      "status": "Machine"
+    },
+    {
+      "id": 374329425,
+      "src": "e183cdd6fdcb",
+      "ja": "{RageA}火に小便ひっかけたって、{RageB}湯気でやけどはするもんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374329426,
+      "src": "9ddaa1e0c11d",
+      "ja": "{SternC}だと思ったぜ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374329427,
+      "src": "4b3239971456",
+      "ja": "{AngryB}その刃物がありゃ強いつもりなんだろうが……",
+      "status": "Machine"
+    },
+    {
+      "id": 374329428,
+      "src": "9696bba735d1",
+      "ja": "{SternC}結局お前も、{RageA}ほかの連中と同じ{AngryA}腰抜けなんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374329430,
+      "src": "24461d629c00",
+      "ja": "{RageC}姉さんを引き下がらせろ……{AngryB}でないと、手の骨を一本残らずへし折る。",
+      "status": "Machine"
+    },
+    {
+      "id": 374329433,
+      "src": "1d2767c781ec",
+      "ja": "{FearA}よう、ノーマ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374329434,
+      "src": "69759fc0457e",
+      "ja": "ランダル！\u3000無事なのかい？",
+      "status": "Machine"
+    },
+    {
+      "id": 374329435,
+      "src": "1ce788f835e3",
+      "ja": "{WorryA}ああ。{SternA}無事だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374329451,
+      "src": "0deb52147e6e",
+      "ja": "迎えに行くからね。",
+      "status": "Machine"
+    },
+    {
+      "id": 374329490,
+      "src": "9e2cf85f206b",
+      "ja": "{AngryA}さぞかし得意な気分だろうな、{SmugA}え？",
+      "status": "Machine"
+    },
+    {
+      "id": 374329491,
+      "src": "c149277a8940",
+      "ja": "{SmugA}まんまと{SlyA}金の卵を産むガチョウを捕まえたってわけだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374329492,
+      "src": "48ef171d4c49",
+      "ja": "{AngryB}だが、俺が卵をひり出すとでも思ってんなら……{AngryC}大間違いだ。{AngryA}",
+      "status": "Machine"
+    },
+    {
+      "id": 374329494,
+      "src": "ecde0843abe2",
+      "ja": "{RageA}質問してるのは{AngryB}私だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374329495,
+      "src": "a11159f192e3",
+      "ja": "{HappyA}へえ、そうかい。",
+      "status": "Machine"
+    },
+    {
+      "id": 374329496,
+      "src": "59b82f3e3793",
+      "ja": "{SmugA}こいつは楽しくなりそうだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374329497,
+      "src": "02142ee7dcbf",
+      "ja": "{SternB}それはあんた次第だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374329498,
+      "src": "0fcabc24290a",
+      "ja": "{AngryB}必要以上に手間をかけさせるな。",
+      "status": "Machine"
+    },
+    {
+      "id": 374329499,
+      "src": "77d592e4a0c0",
+      "ja": "{AngryA}おいおい、なんで俺が{HappyA}そんな真似をするってんだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 374329500,
+      "src": "fd8e628f77bb",
+      "ja": "{AngryB}何だよ？",
+      "status": "Machine"
+    },
+    {
+      "id": 374329501,
+      "src": "06126cd17e39",
+      "ja": "{RageA}そうやって俺を{RageB}にらみ殺す気か？{AngryB}",
+      "status": "Machine"
+    },
+    {
+      "id": 374329506,
+      "src": "f6a2f9352249",
+      "ja": "{AngryB}どうやってこの家を見つけた？",
+      "status": "Machine"
+    },
+    {
+      "id": 374329507,
+      "src": "adee4bd26fe1",
+      "ja": "{ThinkingA}それがな、{HappyA}俺には{SmugA}たぶん見つけられなかったはずなんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374329509,
+      "src": "dc9e6db49b3b",
+      "ja": "{AngryA}まるで{AngryB}イカれた{AngryA}おとぎ話みてえにな。",
+      "status": "Machine"
+    },
+    {
+      "id": 374329510,
+      "src": "2be5e4c9d494",
+      "ja": "{AngryA}ノーマは{AngryB}私たちがここにいるって知ってる？",
+      "status": "Machine"
+    },
+    {
+      "id": 374329511,
+      "src": "64fdea3222e6",
+      "ja": "{SmugA}姉貴は、{ShockA}俺が{HappyA}ここにいることすら知らねえよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374329512,
+      "src": "e4dd357914e6",
+      "ja": "{SlyA}でなきゃ、{SmugA}ご近所さんのノックがお宅の戸に響いてるはずだぜ、{AngryB}ちょうど今ごろな。",
+      "status": "Machine"
+    },
+    {
+      "id": 374329513,
+      "src": "42dd5d2157d3",
+      "ja": "{AngryB}私のクルーは……{RageA}どこにいる？",
+      "status": "Machine"
+    },
+    {
+      "id": 374329514,
+      "src": "ec37fae95d10",
+      "ja": "{SmugA}湾の底で、{SlyA}カニにかじられてるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374329515,
+      "src": "5daf662e0451",
+      "ja": "{ShockA}おっと……{SmugA}お前にも心ってもんがあったんだな。",
+      "status": "Machine"
+    },
+    {
+      "id": 374329516,
+      "src": "a5ba5971c4da",
+      "ja": "{AngryB}ピートは……{RageA}どこ？",
+      "status": "Machine"
+    },
+    {
+      "id": 374329517,
+      "src": "479c0e37451f",
+      "ja": "{AngryA}あの男、あんまりおしゃべりが好きなもんで、{HappyA}しゃべるための穴を頭にもう一つ開けてやったよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374329518,
+      "src": "79671f887353",
+      "ja": "{SmugA}なんてな、{HappyA}ちょいとおちょくっただけだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374329523,
+      "src": "e6ab77cc5e58",
+      "ja": "{SternC}尋問の基本中の基本は、{ShockA}ちゃんと{SternA}質問することだぜ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374329534,
+      "src": "b9c1d15be513",
+      "ja": "{SmugA}ほら。{SternC}何か言ってやれよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374329535,
+      "src": "c67a2f2dcd69",
+      "ja": "{SmugA}俺はのんびり見物させてもらうぜ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374329543,
+      "src": "416ae16a9476",
+      "ja": "{SternC}どうも、ノーマ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374329544,
+      "src": "6ad6fca06da0",
+      "ja": "弟はどこだい？",
+      "status": "Machine"
+    },
+    {
+      "id": 374329545,
+      "src": "46381a96fd0f",
+      "ja": "{AngryB}話の相手は私だ。{SternB}あいつじゃない。",
+      "status": "Machine"
+    },
+    {
+      "id": 374329546,
+      "src": "59386e911748",
+      "ja": "{AngryB}あいつはここに捕まえてある。",
+      "status": "Machine"
+    },
+    {
+      "id": 374329547,
+      "src": "366fb88403d0",
+      "ja": "{AngryB}手下を引き揚げさせろ、ノーマ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374329549,
+      "src": "37da5b82095b",
+      "ja": "{SternA}ほら、話せよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374329553,
+      "src": "50d78fee18bc",
+      "ja": "あの子のトランシーバーを持ってるってことは、あの子もそばにいるんだろうね。",
+      "status": "Machine"
+    },
+    {
+      "id": 374329554,
+      "src": "3102eac3c0cc",
+      "ja": "切り刻まれてるかどうかは知らないけどね。",
+      "status": "Machine"
+    },
+    {
+      "id": 374329555,
+      "src": "74d66e74ecd5",
+      "ja": "あんたのためにも、無事なほうだと祈ってるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374329577,
+      "src": "0d9eaeae0338",
+      "ja": "すぐそっちへ行くよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374329595,
+      "src": "32bd5ecadb24",
+      "ja": "来いよ、このアマ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374329596,
+      "src": "717a847c2dcd",
+      "ja": "クソ、何を待ってやがる？",
+      "status": "Machine"
+    },
+    {
+      "id": 374329654,
+      "src": "4bd77896153a",
+      "ja": "{SmugA}窓からちっちゃい頭がのぞいてたぜ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374329655,
+      "src": "1f3781ea9598",
+      "ja": "{SternA}ガキってのはな、{ThinkingB}頭蓋骨が{ThinkingA}割れるっていうより……{HappyA}溶けるって感じなんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374329656,
+      "src": "efafd11dae63",
+      "ja": "{SmugA}腐ったカボチャみてえにな。",
+      "status": "Machine"
+    },
+    {
+      "id": 374329659,
+      "src": "a569d932b502",
+      "ja": "{AngryC}あんたには、誰にも手出しはさせない。",
+      "status": "Machine"
+    },
+    {
+      "id": 374329663,
+      "src": "ba8835355762",
+      "ja": "{SternA}あのガキどもが{SternB}お前の子だといいんだがな、ミショーン。",
+      "status": "Machine"
+    },
+    {
+      "id": 374329664,
+      "src": "03d43c33f5d5",
+      "ja": "{SternC}そうすりゃ、お前に見せてやれる。",
+      "status": "Machine"
+    },
+    {
+      "id": 374329690,
+      "src": "d90d479fbe40",
+      "ja": "{ShockA}ところが、お前らが{HappyA}ウォーカーの肉片を点々と残してくれた。{SmugA}表の門までまっすぐな。",
+      "status": "Machine"
+    },
+    {
+      "id": 374329700,
+      "src": "df328f24b28e",
+      "ja": "もう少しの辛抱だよ、ランダル。",
+      "status": "Machine"
+    },
+    {
+      "id": 374329701,
+      "src": "df328f24b28e",
+      "ja": "もう少しの辛抱だよ、ランダル。",
+      "status": "Machine"
+    },
+    {
+      "id": 374329702,
+      "src": "0deb52147e6e",
+      "ja": "迎えに行くからね。",
+      "status": "Machine"
+    },
+    {
+      "id": 374329703,
+      "src": "f2b8ac580a8e",
+      "ja": "{SternB}言ってやれよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374329709,
+      "src": "36215f7d95db",
+      "ja": "聞き分けよくしな、ミショーン。頼みはそれだけだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374329710,
+      "src": "ee9331503d9c",
+      "ja": "{SmugA}まあ……{SlyA}ノーマがここに来て、{HappyA}俺がケツ丸出しで表の門からスキップして出ていくまでは、な。",
+      "status": "Machine"
+    },
+    {
+      "id": 374329712,
+      "src": "f14b19d7bdc0",
+      "ja": "{FearC}えっ？",
+      "status": "Machine"
+    },
+    {
+      "id": 374329720,
+      "src": "a51ffcbb6177",
+      "ja": "お前は？",
+      "status": "Machine"
+    },
+    {
+      "id": 374329722,
+      "src": "83f6bb8550b6",
+      "ja": "まだくたばっちゃいないさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374329724,
+      "src": "28a744a9032e",
+      "ja": "{AngryB}それとも、{SlyA}姉貴と話すのが怖えのか？",
+      "status": "Machine"
+    },
+    {
+      "id": 374329725,
+      "src": "ed9965a91228",
+      "ja": "{AngryB}そりゃ怖えだろうよ――{AngryC}組合の男どもの半分は、{RageA}姉貴に震え上がってた{AngryB}もんさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374329730,
+      "src": "23e54e101c23",
+      "ja": "{SternC}で、そのときは必ず来る。",
+      "status": "Machine"
+    },
+    {
+      "id": 374329733,
+      "src": "a422c45c9689",
+      "ja": "ピートの船はどこ？",
+      "status": "Machine"
+    },
+    {
+      "id": 374329734,
+      "src": "928b8bfb0983",
+      "ja": "ピートはどこ？",
+      "status": "Machine"
+    },
+    {
+      "id": 374329735,
+      "src": "5c459622d461",
+      "ja": "万力を締めて！",
+      "status": "Machine"
+    },
+    {
+      "id": 374329736,
+      "src": "19d66acfc992",
+      "ja": "がっちり挟んで！",
+      "status": "Machine"
+    },
+    {
+      "id": 374329738,
+      "src": "58725332f063",
+      "ja": "{SmugA}おっと、やべえ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374329739,
+      "src": "df6b6d9f4b26",
+      "ja": "{HappyA}ノーマの嵐が来るぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374329751,
+      "src": "4b51916fe77e",
+      "ja": "弟に指一本でも触れてたら、あんたを見つけ出して、フェリーでのことがただのピクニックに思えるような目にあわせてやるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374329752,
+      "src": "38b6be00cf8a",
+      "ja": "{SchemeA}あいつは無事だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374329754,
+      "src": "124ec2439e4f",
+      "ja": "{SternC}指一本触れてない。",
+      "status": "Machine"
+    },
+    {
+      "id": 374329755,
+      "src": "1cd4066bb99d",
+      "ja": "だんまりは「イエス」と受け取るよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374329756,
+      "src": "a28f4c00c7cb",
+      "ja": "{SchemeA}腕のいい外科医を知ってる？",
+      "status": "Machine"
+    },
+    {
+      "id": 374329757,
+      "src": "64b0c7d76049",
+      "ja": "{AngryB}探しておいたほうがいい。",
+      "status": "Machine"
+    },
+    {
+      "id": 374329758,
+      "src": "1a9bb33074da",
+      "ja": "{AngryB}ランダルは、罪のない人の頭を撃ち抜いた。",
+      "status": "Machine"
+    },
+    {
+      "id": 374329759,
+      "src": "e7bc1d16a229",
+      "ja": "あいつは無事だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374329760,
+      "src": "ad528a3091c6",
+      "ja": "いい医者がいるといいけど。",
+      "status": "Machine"
+    },
+    {
+      "id": 374329761,
+      "src": "dd40ee5db886",
+      "ja": "あいつは罪のない人を殺した！",
+      "status": "Machine"
+    },
+    {
+      "id": 374329767,
+      "src": "4e25dbfe624a",
+      "ja": "{RageB}おっと、やべえ。{AngryB}",
+      "status": "Machine"
+    },
+    {
+      "id": 374329768,
+      "src": "0f745dee01b6",
+      "ja": "{RageA}ノーマの嵐が来るぞ。{HappyA}",
+      "status": "Machine"
+    },
+    {
+      "id": 374329776,
+      "src": "1f8d5e2a38d5",
+      "ja": "ミショーン。",
+      "status": "Machine"
+    },
+    {
+      "id": 374329784,
+      "src": "9424fbb9efab",
+      "ja": "{HappyA}おやおや、{SmugA}お前ら二人とも、パパにそっくりじゃねえか。",
+      "status": "Machine"
+    },
+    {
+      "id": 374329785,
+      "src": "b93b2dfd0a58",
+      "ja": "{SternC}まだ顔があったころのパパにな。",
+      "status": "Machine"
+    },
+    {
+      "id": 374329796,
+      "src": "18e32c1c2b1e",
+      "ja": "どうも、ノーマ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374329799,
+      "src": "d2754a473a14",
+      "ja": "あんたの弟は預かってる。",
+      "status": "Machine"
+    },
+    {
+      "id": 374329800,
+      "src": "229da7a224f1",
+      "ja": "話をしよう。",
+      "status": "Machine"
+    },
+    {
+      "id": 374329829,
+      "src": "4c196f909788",
+      "ja": "ランダルは、あたしのたった一人の家族なんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374329832,
+      "src": "ed7f3b77a938",
+      "ja": "冗談じゃない。",
+      "status": "Machine"
+    },
+    {
+      "id": 374329833,
+      "src": "bcc03a8c884f",
+      "ja": "二度と私たちに関わらないなら。",
+      "status": "Machine"
+    },
+    {
+      "id": 374329834,
+      "src": "a1f1822ecd6c",
+      "ja": "あいつがおとなしくしてるなら。",
+      "status": "Machine"
+    },
+    {
+      "id": 374329849,
+      "src": "b0dd2bb3f525",
+      "ja": "{WorriedA}出るの？",
+      "status": "Machine"
+    },
+    {
+      "id": 374329856,
+      "src": "0f5f8731347f",
+      "ja": "{SternB}そいつは{SternC}汚ねえぞ、ミショーン。",
+      "status": "Machine"
+    },
+    {
+      "id": 374329857,
+      "src": "b26658ee00ff",
+      "ja": "{ShockA}信じられねえな、{AngryA}縛られてる男を殴るとは。",
+      "status": "Machine"
+    },
+    {
+      "id": 374329860,
+      "src": "d42f82bb1f28",
+      "ja": "ランダル、出なってば、ちくしょう。",
+      "status": "Machine"
+    },
+    {
+      "id": 374329861,
+      "src": "9d8bc7b1bb73",
+      "ja": "{FearB}クソッ。{FearA}めっちゃキレてるじゃん。{WorriedA}",
+      "status": "Machine"
+    },
+    {
+      "id": 374329863,
+      "src": "0ea705eda74c",
+      "ja": "{FearB}何？",
+      "status": "Machine"
+    },
+    {
+      "id": 374329865,
+      "src": "f0d885ab91b8",
+      "ja": "{AngryB}鳴ってる。",
+      "status": "Machine"
+    },
+    {
+      "id": 374329867,
+      "src": "3739e186d740",
+      "ja": "{SmugA}ある男がいてな……{HappyA}いつも{RageA}いつも{AngryB}姉貴に口答えしてた。{SternC}ところがある日、{ShockC}姉貴はそいつを{HappyA}油圧リフトで吊り上げて、{SmugA}危うくケツの穴をもう一つ増やすとこだった。",
+      "status": "Machine"
+    },
+    {
+      "id": 374329869,
+      "src": "37880d284184",
+      "ja": "{SternC}それ以来、{ShockB}「嵐のノーマ」って{HappyA}呼ばれるようになったのさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374329870,
+      "src": "597d66af14b1",
+      "ja": "姉さんを引き下がらせろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374329871,
+      "src": "f94fe0339278",
+      "ja": "{SmugA}姉貴に何て言ってほしい？",
+      "status": "Machine"
+    },
+    {
+      "id": 374329872,
+      "src": "57b58f142a5a",
+      "ja": "{ThinkingB}これ以上指を折られるのはごめんなんでな……{HappyA}仰せのままに。",
+      "status": "Machine"
+    },
+    {
+      "id": 374329873,
+      "src": "121745af78bc",
+      "ja": "{SmugA}ピアノを弾く日々を{SlyA}こんなに早く終わらせたくねえからな。",
+      "status": "Machine"
+    },
+    {
+      "id": 374329874,
+      "src": "357224a25cce",
+      "ja": "何も問題ないと伝えろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374329876,
+      "src": "fd8fe93928bc",
+      "ja": "余計なことは言うな。",
+      "status": "Machine"
+    },
+    {
+      "id": 374329877,
+      "src": "05b0ec3a39ca",
+      "ja": "{AngryA}じゃあ、出たとこ勝負でいくか。",
+      "status": "Machine"
+    },
+    {
+      "id": 374329879,
+      "src": "241e8caa8f53",
+      "ja": "{AngryA}ああ、{AngryB}はいはい、{AngryA}わかったよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374329880,
+      "src": "38dda8e6c906",
+      "ja": "{AngryB}姉さんの言うとおり、{RageB}「連絡を入れろ」。",
+      "status": "Machine"
+    },
+    {
+      "id": 374329881,
+      "src": "6de1555e4403",
+      "ja": "{SternB}自分は無事だと{AngryB}伝えろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374329882,
+      "src": "384d45b751c5",
+      "ja": "{AngryA}うちの親父{FearA}そっくりの口ぶりだな。",
+      "status": "Machine"
+    },
+    {
+      "id": 374329884,
+      "src": "364898774d2a",
+      "ja": "{RageA}余計なことを言ったら、{AngryB}後悔することになる。",
+      "status": "Machine"
+    },
+    {
+      "id": 374329885,
+      "src": "1fd53bc9b8e6",
+      "ja": "{AngryA}ひでえクソ野郎だったが、{WorryC}親父のベルトは{FearA}もっとひどかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 374329888,
+      "src": "1d2767c781ec",
+      "ja": "{FearA}よう、ノーマ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374329889,
+      "src": "69759fc0457e",
+      "ja": "ランダル！\u3000無事なのかい？",
+      "status": "Machine"
+    },
+    {
+      "id": 374329890,
+      "src": "3bc3ce16bbf1",
+      "ja": "{WorryC}ああ、{FearA}ああ、{SternA}何も問題ねえ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374329891,
+      "src": "6e5c2dacfbe5",
+      "ja": "{AngryB}仲間が二人やられた――",
+      "status": "Machine"
+    },
+    {
+      "id": 374329892,
+      "src": "6d5fe9097b9a",
+      "ja": "{SternC}ミショーンと一緒だ――",
+      "status": "Machine"
+    },
+    {
+      "id": 374329893,
+      "src": "6ef44440222e",
+      "ja": "一体どこにいたんだい？",
+      "status": "Machine"
+    },
+    {
+      "id": 374329895,
+      "src": "9fb7cd699250",
+      "ja": "{RageB}だから、ノックしに来たほうがいいかもな。",
+      "status": "Machine"
+    },
+    {
+      "id": 374329896,
+      "src": "d184d0036fcb",
+      "ja": "{SternA}ああ、{SternB}わかってるって、{SternA}だから、たぶん――",
+      "status": "Machine"
+    },
+    {
+      "id": 374329898,
+      "src": "679726addfec",
+      "ja": "{SternA}けど、ここにいるミショーンがえらくご立腹でな。",
+      "status": "Machine"
+    },
+    {
+      "id": 374329899,
+      "src": "3f7540f65109",
+      "ja": "{SternB}こいつが言うには――",
+      "status": "Machine"
+    },
+    {
+      "id": 374329900,
+      "src": "427d2defd1c9",
+      "ja": "{HappyA}それから、ここにいる奴らを皆殺しにしてくれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374329901,
+      "src": "0685b51332d6",
+      "ja": "何だって！？",
+      "status": "Machine"
+    },
+    {
+      "id": 374329902,
+      "src": "ca10fb010277",
+      "ja": "{SmugA}俺を解放して――",
+      "status": "Machine"
+    },
+    {
+      "id": 374329903,
+      "src": "1d2767c781ec",
+      "ja": "{FearA}よう、ノーマ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374329904,
+      "src": "69759fc0457e",
+      "ja": "ランダル！\u3000無事なのかい？",
+      "status": "Machine"
+    },
+    {
+      "id": 374329905,
+      "src": "1ce788f835e3",
+      "ja": "{WorryA}ああ。{SternA}無事だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374329906,
+      "src": "df4825b5aff4",
+      "ja": "{SternA}跡を見つけるまではな――",
+      "status": "Machine"
+    },
+    {
+      "id": 374329907,
+      "src": "6cc7b23740f2",
+      "ja": "{HappyA}だから、来てくれよ――",
+      "status": "Machine"
+    },
+    {
+      "id": 374329908,
+      "src": "6ef44440222e",
+      "ja": "一体どこにいたんだい？",
+      "status": "Machine"
+    },
+    {
+      "id": 374329909,
+      "src": "3bda7c436010",
+      "ja": "{SlyA}こいつがいるのは、ある家で――",
+      "status": "Machine"
+    },
+    {
+      "id": 374329910,
+      "src": "859524617b46",
+      "ja": "{SternA}迷ってた。{ThinkingB}ああ、{SternB}森の中で方向がわからなくなっちまってな。",
+      "status": "Machine"
+    },
+    {
+      "id": 374329911,
+      "src": "48fe915b27bc",
+      "ja": "{SmugA}ちょいと遅えな。",
+      "status": "Machine"
+    },
+    {
+      "id": 374329912,
+      "src": "e2b5102ef48e",
+      "ja": "{SternC}ちょいと遅えな、ミショーン。",
+      "status": "Machine"
+    },
+    {
+      "id": 374329914,
+      "src": "7ef2a394d325",
+      "ja": "ランダル？",
+      "status": "Machine"
+    },
+    {
+      "id": 374329915,
+      "src": "53c1f5a3cd70",
+      "ja": "声が途切れたよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374329916,
+      "src": "27207401cf23",
+      "ja": "［万力を締める］",
+      "status": "Machine"
+    },
+    {
+      "id": 374329917,
+      "src": "075aaa096730",
+      "ja": "［ランダルを殴る］",
+      "status": "Machine"
+    },
+    {
+      "id": 374329918,
+      "src": "6c2f87bb7157",
+      "ja": "{ShockB}もう少しで身の上話を全部しゃべれたのによ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374329922,
+      "src": "3bf4af845d1f",
+      "ja": "{AngryB}まだ話の途中だったんだぜ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374329927,
+      "src": "075aaa096730",
+      "ja": "［ランダルを殴る］",
+      "status": "Machine"
+    },
+    {
+      "id": 374329928,
+      "src": "27207401cf23",
+      "ja": "［万力を締める］",
+      "status": "Machine"
+    },
+    {
+      "id": 374329929,
+      "src": "da2f22fac592",
+      "ja": "{AngryB}言われたとおりにしてたじゃねえか、ミショーン。",
+      "status": "Machine"
+    },
+    {
+      "id": 374329932,
+      "src": "c809d9c577f2",
+      "ja": "{SmugA}こんな顔を信用できねえなんて、どうかしてるぜ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374329933,
+      "src": "41ca20b936ba",
+      "ja": "{HappyA}で、ミショーン……",
+      "status": "Machine"
+    },
+    {
+      "id": 374329934,
+      "src": "e45d65dbf3ad",
+      "ja": "{ThinkingA}なあ、{ThinkingB}こいつはどうも見覚えのある光景だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374329935,
+      "src": "7cc967c852c6",
+      "ja": "{AngryB}ただし、今はお前がそっちで、{SternC}俺がこっちだがな。",
+      "status": "Machine"
+    },
+    {
+      "id": 374329936,
+      "src": "28faf0c48b90",
+      "ja": "トランシーバーに出な。",
+      "status": "Machine"
+    },
+    {
+      "id": 374329937,
+      "src": "cd2f480c5b87",
+      "ja": "ミショーン？",
+      "status": "Machine"
+    },
+    {
+      "id": 374329938,
+      "src": "6c687dc34729",
+      "ja": "今すぐだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374329939,
+      "src": "8504bd92783a",
+      "ja": "ミショーン、弟にかすり傷一つでもつけてたら――",
+      "status": "Machine"
+    },
+    {
+      "id": 374329940,
+      "src": "ca7f466605ea",
+      "ja": "{SternB}俺に見つけられたんだ、{SternC}姉貴にだって見つけられるさ。{SmugA}",
+      "status": "Machine"
+    },
+    {
+      "id": 374329941,
+      "src": "606f7733e7ba",
+      "ja": "あたしがこの手で殺してやる。",
+      "status": "Machine"
+    },
+    {
+      "id": 374329942,
+      "src": "606f7733e7ba",
+      "ja": "あたしがこの手で殺してやる。",
+      "status": "Machine"
+    },
+    {
+      "id": 374329943,
+      "src": "8504bd92783a",
+      "ja": "ミショーン、弟にかすり傷一つでもつけてたら――",
+      "status": "Machine"
+    },
+    {
+      "id": 374329944,
+      "src": "ca7f466605ea",
+      "ja": "{SternB}俺に見つけられたんだ、{SternC}姉貴にだって見つけられるさ。{SmugA}",
+      "status": "Machine"
+    },
+    {
+      "id": 374329945,
+      "src": "80d4589a639b",
+      "ja": "とっととトランシーバーに出な、クソッ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374329946,
+      "src": "9431d9d37b3f",
+      "ja": "こっちは遊びでやってんじゃないんだよ、お嬢ちゃん。",
+      "status": "Machine"
+    },
+    {
+      "id": 374329947,
+      "src": "416ae16a9476",
+      "ja": "{SternC}どうも、ノーマ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374329948,
+      "src": "1f8d5e2a38d5",
+      "ja": "ミショーン。",
+      "status": "Machine"
+    },
+    {
+      "id": 374329949,
+      "src": "d2754a473a14",
+      "ja": "あんたの弟は預かってる。",
+      "status": "Machine"
+    },
+    {
+      "id": 374329950,
+      "src": "229da7a224f1",
+      "ja": "話をしよう。",
+      "status": "Machine"
+    },
+    {
+      "id": 374329951,
+      "src": "18e32c1c2b1e",
+      "ja": "どうも、ノーマ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374329971,
+      "src": "3dd8057a9991",
+      "ja": "{HappyA}そうさ。{SmugA}今じゃそこにでっかい穴が開いてる。",
+      "status": "Machine"
+    },
+    {
+      "id": 374329973,
+      "src": "754a122b96e4",
+      "ja": "あいつはもうすぐ死ぬ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374329974,
+      "src": "5684cdc6768e",
+      "ja": "あいつは大事な取引材料だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374329975,
+      "src": "969eaf3ce880",
+      "ja": "あいつと同じところまで落ちない。",
+      "status": "Machine"
+    },
+    {
+      "id": 374329976,
+      "src": "588eec34d493",
+      "ja": "{AngryCX}あんたがそいつを殺して……{AngryB}じゃなきゃ私がやる。",
+      "status": "Machine"
+    },
+    {
+      "id": 374329980,
+      "src": "6998bb2cf462",
+      "ja": "{HappyA}いいねえ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374329981,
+      "src": "fe0310703022",
+      "ja": "{FearC}ぐおっ！\u3000{ShockC}ひゅうっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 374329982,
+      "src": "d00b463f3235",
+      "ja": "{ShockB}容赦ねえな。",
+      "status": "Machine"
+    },
+    {
+      "id": 374329983,
+      "src": "1b60143ad182",
+      "ja": "どうなってるんだい？",
+      "status": "Machine"
+    },
+    {
+      "id": 374329985,
+      "src": "70bd35a13a0e",
+      "ja": "{RageB}ノーマは待たされるのが嫌いなんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374329986,
+      "src": "d0f95f70c52a",
+      "ja": "{RageA}ほら、さっさとしな。",
+      "status": "Machine"
+    },
+    {
+      "id": 374329987,
+      "src": "118daf9f1a08",
+      "ja": "{ShockC}おいおい……",
+      "status": "Machine"
+    },
+    {
+      "id": 374329988,
+      "src": "a4899858bb99",
+      "ja": "{WorryC}まさか……",
+      "status": "Machine"
+    },
+    {
+      "id": 374329989,
+      "src": "688fddfda967",
+      "ja": "{SmugA}いい子にしてるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374329991,
+      "src": "688fddfda967",
+      "ja": "{SmugA}いい子にしてるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374329992,
+      "src": "7d1d7fb0ab13",
+      "ja": "{SadA}話を合わせてやるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374329993,
+      "src": "2cec5a43e447",
+      "ja": "{SternC}もっとも、お前が相手なら、読めりゃ便利なんだがな。",
+      "status": "Machine"
+    },
+    {
+      "id": 374329994,
+      "src": "7f9d145c033c",
+      "ja": "{AngryB}俺は人の心が読めるわけじゃねえんだ、{AngryA}ミショーン。",
+      "status": "Machine"
+    },
+    {
+      "id": 374329995,
+      "src": "a322dbe19b36",
+      "ja": "{ThinkingB}たぶんな。",
+      "status": "Machine"
+    },
+    {
+      "id": 374329996,
+      "src": "b4b776bd28b3",
+      "ja": "何かあったのかと思ったよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374329997,
+      "src": "4de4c6303687",
+      "ja": "{ThinkingB}もっと切れる女だと思ってたぜ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374329998,
+      "src": "717c2ee8e194",
+      "ja": "{SmugA}切れるのはマチェーテだけってわけか。",
+      "status": "Machine"
+    },
+    {
+      "id": 374329999,
+      "src": "09fb2175d05f",
+      "ja": "何て言ってたんだい？",
+      "status": "Machine"
+    },
+    {
+      "id": 374330032,
+      "src": "81d840f92cfa",
+      "ja": "［トランシーバーを切る］",
+      "status": "Machine"
+    },
+    {
+      "id": 374330036,
+      "src": "7b5d8d114d86",
+      "ja": "［ノーマと話す］",
+      "status": "Machine"
+    },
+    {
+      "id": 374330039,
+      "src": "9341bf7ad7d6",
+      "ja": "{SternC}自分はお利口さんだと思ってんだろ、{RageA}え？{AngryB}",
+      "status": "Machine"
+    },
+    {
+      "id": 374330041,
+      "src": "d98bbed0c3ec",
+      "ja": "{AngryB}あんたの弟は預かってる。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330043,
+      "src": "e4a5a2e52a4b",
+      "ja": "そんなことだろうと思ったよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330044,
+      "src": "fbde210437b7",
+      "ja": "そこにいるのはわかってるんだよ、ミショーン。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330045,
+      "src": "04d060e94c4a",
+      "ja": "だんまりを決め込むのは勝手だけどね。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330046,
+      "src": "45b5dc4252e1",
+      "ja": "その代わり、よーく、よーく聞いときな。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330047,
+      "src": "9ca562c25ca7",
+      "ja": "{WorryA}何とか折り合いはつけられる。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330048,
+      "src": "e867aa1cca3b",
+      "ja": "{WorryB}話し合おう、ノーマ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330049,
+      "src": "7794d59a4882",
+      "ja": "あんたはもう、あたしの仲間を何人も殺してる。幸先のいい始まりとは言えないね。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330050,
+      "src": "16b5eab0c452",
+      "ja": "あんたはもう、あたしの家を焼き払ってる。幸先のいい始まりとは言えないね。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330051,
+      "src": "4c0948bfc230",
+      "ja": "あの子を痛めつけないくらいの分別があったと思いたいね。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330052,
+      "src": "9c523f7edb82",
+      "ja": "あの子を痛めつけたのかい？",
+      "status": "Machine"
+    },
+    {
+      "id": 374330053,
+      "src": "0774529cec27",
+      "ja": "脅しなんかじゃない、必ずそうしてやるからね。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330055,
+      "src": "a60984496221",
+      "ja": "いい子だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330056,
+      "src": "4f140961b18f",
+      "ja": "このアマ！",
+      "status": "Machine"
+    },
+    {
+      "id": 374330060,
+      "src": "d2320eae5534",
+      "ja": "あの子を痛めつけたんだね？",
+      "status": "Machine"
+    },
+    {
+      "id": 374330061,
+      "src": "e867aa1cca3b",
+      "ja": "{WorryB}話し合おう、ノーマ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330063,
+      "src": "16b5eab0c452",
+      "ja": "あんたはもう、あたしの家を焼き払ってる。幸先のいい始まりとは言えないね。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330067,
+      "src": "9ca562c25ca7",
+      "ja": "{WorryA}何とか折り合いはつけられる。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330069,
+      "src": "1f8d5e2a38d5",
+      "ja": "ミショーン。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330078,
+      "src": "7794d59a4882",
+      "ja": "あんたはもう、あたしの仲間を何人も殺してる。幸先のいい始まりとは言えないね。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330079,
+      "src": "416ae16a9476",
+      "ja": "{SternC}どうも、ノーマ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330083,
+      "src": "d98bbed0c3ec",
+      "ja": "{AngryB}あんたの弟は預かってる。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330086,
+      "src": "9c523f7edb82",
+      "ja": "あの子を痛めつけたのかい？",
+      "status": "Machine"
+    },
+    {
+      "id": 374330093,
+      "src": "18e32c1c2b1e",
+      "ja": "どうも、ノーマ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330094,
+      "src": "d2754a473a14",
+      "ja": "あんたの弟は預かってる。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330097,
+      "src": "229da7a224f1",
+      "ja": "話をしよう。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330098,
+      "src": "749c1ebf34c8",
+      "ja": "ミショーン？",
+      "status": "Machine"
+    },
+    {
+      "id": 374330099,
+      "src": "749c1ebf34c8",
+      "ja": "ミショーン？",
+      "status": "Machine"
+    },
+    {
+      "id": 374330100,
+      "src": "a3b99943e69a",
+      "ja": "でも、あの子を罰するのはあたしだ。あんたじゃない。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330101,
+      "src": "fbaf8a33a780",
+      "ja": "ランダルのしたことは間違いだった――それはあたしがちゃんとわからせる。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330102,
+      "src": "462e51ce1156",
+      "ja": "{AngryD}私があいつに何をしたにしろ――{AngryB}当然の報いだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330103,
+      "src": "1a9bb33074da",
+      "ja": "{AngryB}ランダルは、罪のない人の頭を撃ち抜いた。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330104,
+      "src": "462e51ce1156",
+      "ja": "{AngryD}私があいつに何をしたにしろ――{AngryB}当然の報いだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330105,
+      "src": "fbaf8a33a780",
+      "ja": "ランダルのしたことは間違いだった――それはあたしがちゃんとわからせる。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330106,
+      "src": "a3b99943e69a",
+      "ja": "でも、あの子を罰するのはあたしだ。あんたじゃない。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330107,
+      "src": "4f140961b18f",
+      "ja": "このアマ！",
+      "status": "Machine"
+    },
+    {
+      "id": 374330108,
+      "src": "64b0c7d76049",
+      "ja": "{AngryB}探しておいたほうがいい。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330109,
+      "src": "0774529cec27",
+      "ja": "脅しなんかじゃない、必ずそうしてやるからね。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330110,
+      "src": "9c523f7edb82",
+      "ja": "あの子を痛めつけたのかい？",
+      "status": "Machine"
+    },
+    {
+      "id": 374330111,
+      "src": "a28f4c00c7cb",
+      "ja": "{SchemeA}腕のいい外科医を知ってる？",
+      "status": "Machine"
+    },
+    {
+      "id": 374330112,
+      "src": "4b51916fe77e",
+      "ja": "弟に指一本でも触れてたら、あんたを見つけ出して、フェリーでのことがただのピクニックに思えるような目にあわせてやるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330113,
+      "src": "a3b99943e69a",
+      "ja": "でも、あの子を罰するのはあたしだ。あんたじゃない。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330114,
+      "src": "1a9bb33074da",
+      "ja": "{AngryB}ランダルは、罪のない人の頭を撃ち抜いた。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330115,
+      "src": "462e51ce1156",
+      "ja": "{AngryD}私があいつに何をしたにしろ――{AngryB}当然の報いだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330116,
+      "src": "fbaf8a33a780",
+      "ja": "ランダルのしたことは間違いだった――それはあたしがちゃんとわからせる。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330117,
+      "src": "d2320eae5534",
+      "ja": "あの子を痛めつけたんだね？",
+      "status": "Machine"
+    },
+    {
+      "id": 374330118,
+      "src": "1cd4066bb99d",
+      "ja": "だんまりは「イエス」と受け取るよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330119,
+      "src": "749c1ebf34c8",
+      "ja": "ミショーン？",
+      "status": "Machine"
+    },
+    {
+      "id": 374330120,
+      "src": "4c0948bfc230",
+      "ja": "あの子を痛めつけないくらいの分別があったと思いたいね。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330121,
+      "src": "38b6be00cf8a",
+      "ja": "{SchemeA}あいつは無事だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330123,
+      "src": "124ec2439e4f",
+      "ja": "{SternC}指一本触れてない。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330124,
+      "src": "a60984496221",
+      "ja": "いい子だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330126,
+      "src": "d98bbed0c3ec",
+      "ja": "{AngryB}あんたの弟は預かってる。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330127,
+      "src": "416ae16a9476",
+      "ja": "{SternC}どうも、ノーマ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330128,
+      "src": "1f8d5e2a38d5",
+      "ja": "ミショーン。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330129,
+      "src": "e867aa1cca3b",
+      "ja": "{WorryB}話し合おう、ノーマ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330130,
+      "src": "9ca562c25ca7",
+      "ja": "{WorryA}何とか折り合いはつけられる。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330131,
+      "src": "7794d59a4882",
+      "ja": "あんたはもう、あたしの仲間を何人も殺してる。幸先のいい始まりとは言えないね。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330132,
+      "src": "16b5eab0c452",
+      "ja": "あんたはもう、あたしの家を焼き払ってる。幸先のいい始まりとは言えないね。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330135,
+      "src": "749c1ebf34c8",
+      "ja": "ミショーン？",
+      "status": "Machine"
+    },
+    {
+      "id": 374330138,
+      "src": "18e32c1c2b1e",
+      "ja": "どうも、ノーマ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330140,
+      "src": "d2754a473a14",
+      "ja": "あんたの弟は預かってる。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330142,
+      "src": "e7bc1d16a229",
+      "ja": "あいつは無事だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330143,
+      "src": "7397eec9400e",
+      "ja": "そんなことは聞いてないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330147,
+      "src": "d9f28b0d14db",
+      "ja": "生意気な口をきくんじゃないよ、ミショーン。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330148,
+      "src": "6b03600cf764",
+      "ja": "なら、傷一つつけずにそこに置いときな。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330149,
+      "src": "40a7abb51ce8",
+      "ja": "このことは正直に答えな、いいね？",
+      "status": "Machine"
+    },
+    {
+      "id": 374330155,
+      "src": "a2bd4905fff6",
+      "ja": "よく言うだろ、家族は選べない、それでも愛するしかないってね。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330156,
+      "src": "e5d0fc66fbda",
+      "ja": "そういうもんさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330157,
+      "src": "fd81cf1bf015",
+      "ja": "ずっとあの子のトランシーバーを持ってたんなら、もうわかってるだろうけど――",
+      "status": "Machine"
+    },
+    {
+      "id": 374330158,
+      "src": "800e435086a3",
+      "ja": "でも、ランダルを放してくれりゃ、みんな無事に引き揚げられるかもしれない。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330159,
+      "src": "92d802491529",
+      "ja": "銃声は聞こえた。あんたたちの居場所はわかってるんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330162,
+      "src": "7b1d13b4a72a",
+      "ja": "{AngryB}あんたの弟を返すなんて冗談じゃない。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330163,
+      "src": "d5332d40970c",
+      "ja": "{AngryC}あれだけクソみたいな真似をしておいて。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330164,
+      "src": "140a6a9e6367",
+      "ja": "{AngryC}その代わり、二度と私たちに関わるな。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330165,
+      "src": "5e83b8fd6ab3",
+      "ja": "{AngryA}あいつを返してほしい？",
+      "status": "Machine"
+    },
+    {
+      "id": 374330166,
+      "src": "8aa1e4ccc3d4",
+      "ja": "{SternC}それはあいつ次第だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330167,
+      "src": "21b8c65802aa",
+      "ja": "{AngryC}ランダルがおとなしくしてる限り、{SternB}話はつけられる。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330168,
+      "src": "bde9480b5f39",
+      "ja": "だから……あの子を放してやりな。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330169,
+      "src": "4a74f968dd0d",
+      "ja": "それに、あの子を置いていく気はないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330170,
+      "src": "0d9eaeae0338",
+      "ja": "すぐそっちへ行くよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330171,
+      "src": "86303f6e2eab",
+      "ja": "{AngryA}そのレンチを{AngryB}奪って――",
+      "status": "Machine"
+    },
+    {
+      "id": 374330172,
+      "src": "d85f549819c5",
+      "ja": "{SternC}お前の頭をかち割ってやる。{RageA}次はサムだ、{SternC}",
+      "status": "Machine"
+    },
+    {
+      "id": 374330173,
+      "src": "a3c9ba92c921",
+      "ja": "{SlyA}なあ、{SmugA}お前と二人っきりのこの時間……{HappyA}実に楽しかったぜ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330174,
+      "src": "dd648bc80ae8",
+      "ja": "{SadC}本当なの？",
+      "status": "Machine"
+    },
+    {
+      "id": 374330175,
+      "src": "b87a5541e35a",
+      "ja": "{AngryCX}じゃあ、なんでこの{AngryD}クソ野郎は{AngryCX}まだ生きてんの？",
+      "status": "Machine"
+    },
+    {
+      "id": 374330178,
+      "src": "a4ce4809b10c",
+      "ja": "{AngryC}あいつがこれ以上口を開いたら……{AngryD}すぐに死ぬことに{AngryC}なる。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330183,
+      "src": "295f6d462884",
+      "ja": "よく聞いて――そんなの通用しない。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330185,
+      "src": "1d54eeefddd6",
+      "ja": "{WorryA}ノーマが来たときの、{WorryB}取引の材料になる。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330186,
+      "src": "cc0c36d750b2",
+      "ja": "{AngryCX}あいつらの取引は銃弾だけだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330187,
+      "src": "6fa7a2222a52",
+      "ja": "{SternC}ランダルは、生かしておいたほうが価値がある。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330188,
+      "src": "752acb776bde",
+      "ja": "{AngryCX}ランダルは{PainB}父さんを殺した。{AngryCX}ザカリーにグレッグを殺させたんだよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 374330189,
+      "src": "2588fa53f3db",
+      "ja": "{AngryCX}こいつは殴り殺されて{AngryD}当然なんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330190,
+      "src": "22f00f55754c",
+      "ja": "{AngryCX}プライドだか名誉だか知らないけど、{AngryD}そんなクソみたいなもん捨ててよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330191,
+      "src": "88137815d7c1",
+      "ja": "{AngryA}私は、{AngryB}あいつと同じところまで落ちるつもりはない。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330192,
+      "src": "2588fa53f3db",
+      "ja": "{AngryCX}こいつは殴り殺されて{AngryD}当然なんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330193,
+      "src": "752acb776bde",
+      "ja": "{AngryCX}ランダルは{PainB}父さんを殺した。{AngryCX}ザカリーにグレッグを殺させたんだよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 374330208,
+      "src": "91b7c059d265",
+      "ja": "{SternC}お前、殺しが好きなんだろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330219,
+      "src": "5c9e5390bb73",
+      "ja": "とてもそうは見えねえがな。ほんとに見えねえ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330220,
+      "src": "39ef56e284b1",
+      "ja": "お前がマチェーテを振り回すとこ、見てたんだぜ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330223,
+      "src": "91cc91a9795f",
+      "ja": "目は嘘をつかねえ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330224,
+      "src": "408f601e73f8",
+      "ja": "ほらな？\u3000クソ、思ったとおりだぜ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330226,
+      "src": "eb3503afddb2",
+      "ja": "お前の目は、そのマチェーテを使うたびに、独立記念日の花火みてえに輝くんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330235,
+      "src": "068e87e69a2f",
+      "ja": "{SmugA}ランダルおじさんに正直に言ってみな。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330237,
+      "src": "806bf9199822",
+      "ja": "それは違う。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330238,
+      "src": "f267394435d2",
+      "ja": "ああ、そうしたいね。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330239,
+      "src": "cf5d9edabfc0",
+      "ja": "私よりあんたが死ぬほうがいい。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330242,
+      "src": "61e4f2e4d45e",
+      "ja": "お前の葬式になるぜ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330244,
+      "src": "6016f228782c",
+      "ja": "{SternB}お前を買いかぶってたみてえだな。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330246,
+      "src": "69bbc7aad72e",
+      "ja": "{ThinkingA}俺を殺すのも楽しいんだろ、{SternC}え？",
+      "status": "Machine"
+    },
+    {
+      "id": 374330249,
+      "src": "dd8d12ab69da",
+      "ja": "{SternB}それは違う、ランダル。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330250,
+      "src": "d485837bc8d6",
+      "ja": "{SternA}それについては、あんたの言うとおりだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330252,
+      "src": "c5bde8c6d9d4",
+      "ja": "{SternC}あんただって、私が死ぬのを見たいはずだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330254,
+      "src": "520c8d2aef92",
+      "ja": "{ThinkingB}そういう巡り合わせならな。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330257,
+      "src": "09da77e76ad8",
+      "ja": "{SlyA}じゃあ、{AngryB}一番クソ笑えるオチは何だと思う？",
+      "status": "Machine"
+    },
+    {
+      "id": 374330258,
+      "src": "578ee894ec8c",
+      "ja": "{SmugA}聖書に出てきそうなクソ話じゃねえか、{HappyA}え？",
+      "status": "Machine"
+    },
+    {
+      "id": 374330260,
+      "src": "264c75e59176",
+      "ja": "{SternA}それとも……{SternB}ひょっとして、{SternC}お前は{AngryB}そんなもんを「超越」できるとでも思ってんのか。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330261,
+      "src": "07638436a67a",
+      "ja": "{AngryB}あるのは、{AngryC}このクソみてえな毎日が{AngryA}死ぬまで続くことだけだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330262,
+      "src": "aedd9ba65d72",
+      "ja": "{RageA}あいつらには、もう青空なんかねえんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330263,
+      "src": "9ba7b0686665",
+      "ja": "{SternC}これが、{SternB}お前のガキどもが死にかけてる世界だ、{SternA}ミショーン。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330264,
+      "src": "a261c96cc813",
+      "ja": "{AngryB}だがな、お嬢ちゃん、空の上に天国なんかねえし、{AngryA}地面の下に地獄もねえ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330286,
+      "src": "49558484ff05",
+      "ja": "{AngryB}で？",
+      "status": "Machine"
+    },
+    {
+      "id": 374330288,
+      "src": "89ddddfe011b",
+      "ja": "{AngryB}同じ過ちを{AngryA}繰り返すな。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330289,
+      "src": "3ec16a35ad19",
+      "ja": "{AngryA}ノーマと話すんだ、ミショーン。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330290,
+      "src": "1c17f38ffe70",
+      "ja": "一体どこにいるんだい？",
+      "status": "Machine"
+    },
+    {
+      "id": 374330291,
+      "src": "ed0ed53e8551",
+      "ja": "{RageB}ああ、{RageA}言ってやれよ。俺の手は万力に挟まれて、{RageB}自分の血をたっぷり飲み込んじまったってな。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330292,
+      "src": "d5471ead1a0f",
+      "ja": "ランダル！？",
+      "status": "Machine"
+    },
+    {
+      "id": 374330293,
+      "src": "7434551eb3d2",
+      "ja": "{RageA}姉貴が聞きてえのは、{AngryB}まさにそういう話だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330298,
+      "src": "a4679ffa609b",
+      "ja": "誰かが出なきゃ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330300,
+      "src": "b4b776bd28b3",
+      "ja": "何かあったのかと思ったよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330301,
+      "src": "07de807a6ae6",
+      "ja": "{SmugA}まあいいさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330302,
+      "src": "72e1bf0464ff",
+      "ja": "{SternA}姉貴と話したって、どうせ無駄だしな。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330304,
+      "src": "07de807a6ae6",
+      "ja": "{SmugA}まあいいさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330305,
+      "src": "f0950bc5de2f",
+      "ja": "聞いてんのかい？",
+      "status": "Machine"
+    },
+    {
+      "id": 374330306,
+      "src": "03086e98bbd7",
+      "ja": "知りたいのは一つだけだよ……",
+      "status": "Machine"
+    },
+    {
+      "id": 374330307,
+      "src": "7547b36d64df",
+      "ja": "{SternB}それに、俺に見つけられたんなら、{SternC}姉貴にだって見つけられるさ。{SmugA}",
+      "status": "Machine"
+    },
+    {
+      "id": 374330308,
+      "src": "bc166750727e",
+      "ja": "{SternA}ノーマも、じきに何かおかしいと気づくさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330309,
+      "src": "7547b36d64df",
+      "ja": "{SternB}それに、俺に見つけられたんなら、{SternC}姉貴にだって見つけられるさ。{SmugA}",
+      "status": "Machine"
+    },
+    {
+      "id": 374330310,
+      "src": "9341bf7ad7d6",
+      "ja": "{SternC}自分はお利口さんだと思ってんだろ、{RageA}え？{AngryB}",
+      "status": "Machine"
+    },
+    {
+      "id": 374330311,
+      "src": "bc166750727e",
+      "ja": "{SternA}ノーマも、じきに何かおかしいと気づくさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330312,
+      "src": "56ba69cd087a",
+      "ja": "{SternC}えげつねえとこも、一つ残らず話してやれよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330313,
+      "src": "a847fa666608",
+      "ja": "ちょっと落ち着こうじゃないか。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330314,
+      "src": "e9cbb2350904",
+      "ja": "わかった、わかった、わかったよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330316,
+      "src": "2f609b124532",
+      "ja": "{SadB}ずっと昔の話だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330317,
+      "src": "4698f0a2fa01",
+      "ja": "なら、家族が人にとってどれほどのもんか、わかるだろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330318,
+      "src": "66f555768896",
+      "ja": "{SadA}いた。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330319,
+      "src": "cd1a50b9533d",
+      "ja": "すべてなんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330320,
+      "src": "c8f2cd24ca51",
+      "ja": "{AngryB}あんたに話すことは何もない。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330321,
+      "src": "d72adfec951e",
+      "ja": "話さなくていいよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330322,
+      "src": "4e2c4bbe4f41",
+      "ja": "誰にだって家族はいたもんさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330323,
+      "src": "632c9ad15a0f",
+      "ja": "家族があんたにとってどれほどのもんか、わかってるはずだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330324,
+      "src": "93f895b30a6e",
+      "ja": "品のない言い方で悪いけど、あんたがこの世にいるのも、そもそも家族のおかげじゃないか。わかるだろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330325,
+      "src": "08feee14c269",
+      "ja": "{AngryB}いや。{SadA}私には誰もいない。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330326,
+      "src": "e10a70a3fe03",
+      "ja": "少なくとも、昔は母親と父親がいただろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330327,
+      "src": "30c8c2fdb066",
+      "ja": "きっと、あんたのおかげで二人の世界は回ってて、二人のおかげであんたの世界も回ってたんだろうよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330328,
+      "src": "6fd0741ecdca",
+      "ja": "{SlyA}それから、忘れちゃいけねえ……{SmugA}あのおチビちゃんたちもな。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330329,
+      "src": "798d7335b939",
+      "ja": "{FearA}ミショーン？",
+      "status": "Machine"
+    },
+    {
+      "id": 374330331,
+      "src": "f870d799f22f",
+      "ja": "{AngryB}ノーマは弟を取り戻したいだけだ、{AngryA}それだけさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330332,
+      "src": "ad9acc207aac",
+      "ja": "{SurpriseA}俺たちのことは{AngryA}眼中にないんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330338,
+      "src": "d6aff1dcd5b8",
+      "ja": "{AngryB}どっちにしろ――{AngryA}苦しんでるのさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330346,
+      "src": "e6317115fd30",
+      "ja": "腕のいい外科医、知ってる？",
+      "status": "Machine"
+    },
+    {
+      "id": 374330347,
+      "src": "3020e5b948ed",
+      "ja": "{ThinkingB}そいつを{AngryA}取ってくれねえか？",
+      "status": "Machine"
+    },
+    {
+      "id": 374330350,
+      "src": "1c17f38ffe70",
+      "ja": "一体どこにいるんだい？",
+      "status": "Machine"
+    },
+    {
+      "id": 374330351,
+      "src": "ed0ed53e8551",
+      "ja": "{RageB}ああ、{RageA}言ってやれよ。俺の手は万力に挟まれて、{RageB}自分の血をたっぷり飲み込んじまったってな。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330352,
+      "src": "7434551eb3d2",
+      "ja": "{RageA}姉貴が聞きてえのは、{AngryB}まさにそういう話だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330353,
+      "src": "d5471ead1a0f",
+      "ja": "ランダル！？",
+      "status": "Machine"
+    },
+    {
+      "id": 374330357,
+      "src": "0292fa57ac28",
+      "ja": "{SternC}手を引けってさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330358,
+      "src": "bef5cd7cc61b",
+      "ja": "{SternC}家には向かわねえほうがいい。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330359,
+      "src": "1d9a8cb60d58",
+      "ja": "{SlyA}塔の南西だ――",
+      "status": "Machine"
+    },
+    {
+      "id": 374330360,
+      "src": "22ee419bce9c",
+      "ja": "{SternC}俺を人質にして、家に立てこもってやがる――",
+      "status": "Machine"
+    },
+    {
+      "id": 374330361,
+      "src": "db542c2f1b4e",
+      "ja": "{RageA}塔の南西だ――",
+      "status": "Machine"
+    },
+    {
+      "id": 374330362,
+      "src": "bcf31e45dca6",
+      "ja": "{AngryB}こいつがまた、{WorryC}もてなしのなってねえ女でな、{AngryA}信じられねえだろうが。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330363,
+      "src": "d6a5d7ebd80f",
+      "ja": "{SternB}ふーっと吹いて、ぷーっと吹いて、{SternC}このクソったれな家を丸ごと吹き飛ばしてくれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330364,
+      "src": "7c6827a98db9",
+      "ja": "{SternB}ウォーカーの肉片が点々と――",
+      "status": "Machine"
+    },
+    {
+      "id": 374330365,
+      "src": "3480a3fbfec3",
+      "ja": "{SmugA}塔の南西だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330367,
+      "src": "0a4e4fdd16fc",
+      "ja": "信じてたのに、このバカ！",
+      "status": "Machine"
+    },
+    {
+      "id": 374330368,
+      "src": "2ebe96dd13b0",
+      "ja": "{RageA}で、本当の{RageB}クソバカ野郎はどっちだ？{AngryB}",
+      "status": "Machine"
+    },
+    {
+      "id": 374330369,
+      "src": "1309d5a0f563",
+      "ja": "{SternC}ちなみに、こいつは{AngryB}答えなくていい質問ってやつだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330370,
+      "src": "f0fff5bf5d78",
+      "ja": "{RageC}このクソバカ野郎。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330371,
+      "src": "d3f33cd330b2",
+      "ja": "{AngryC}信じてたのに。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330372,
+      "src": "f123063cda89",
+      "ja": "その話はあとだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330373,
+      "src": "16d49306c258",
+      "ja": "でも、先にはっきりさせとかなきゃならないことがある。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330374,
+      "src": "1e26d9b58235",
+      "ja": "だから、こうしてまだ話してるんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330375,
+      "src": "ca6e80fc9263",
+      "ja": "どっちにしてもね。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330376,
+      "src": "5fa1a487b3aa",
+      "ja": "{AngryB}あいつは返してやる。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330377,
+      "src": "e7609888db25",
+      "ja": "{SternC}だが、それも姉貴が来りゃ全部おしまいだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330379,
+      "src": "2c4ff877f50a",
+      "ja": "{PainA}お願い、あいつがふざけてるだけだって言って。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330380,
+      "src": "fcbd48663d71",
+      "ja": "ランダルがお父さんを殺した。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330381,
+      "src": "13178913d21f",
+      "ja": "止められなかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330383,
+      "src": "808a5457ecdf",
+      "ja": "ごめん、サム。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330384,
+      "src": "482de4d42459",
+      "ja": "{FearC}ミショーン……",
+      "status": "Machine"
+    },
+    {
+      "id": 374330386,
+      "src": "02c889c834d1",
+      "ja": "{PainB}お願い。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330388,
+      "src": "56f56b971814",
+      "ja": "{AngryB}ランダルが、あんたのお父さんを{RageB}殺したんだ、{AngryB}サム。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330389,
+      "src": "6fe2b7312fe9",
+      "ja": "{FearCX}そんな！{PainC}",
+      "status": "Machine"
+    },
+    {
+      "id": 374330390,
+      "src": "528cc0a60579",
+      "ja": "{WorryC}私にはどうすることもできなかった、サム。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330393,
+      "src": "627be9081dda",
+      "ja": "{SadB}サム、私……{SadC}ごめん。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330394,
+      "src": "099fe0bd7acf",
+      "ja": "{SadCX}やだ、やだ、{PainB}またこんな……",
+      "status": "Machine"
+    },
+    {
+      "id": 374330395,
+      "src": "bf1762bc564e",
+      "ja": "{SadA}そんな……{SadB}",
+      "status": "Machine"
+    },
+    {
+      "id": 374330396,
+      "src": "377e83c89457",
+      "ja": "そいつは信じていいぜ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330397,
+      "src": "d379f6496629",
+      "ja": "{SternC}今回は、{SlyA}本当のことのほうが{SmugA}ずっと面白えからな。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330398,
+      "src": "e13da17992c3",
+      "ja": "でもまあ――親なんかいねえほうが、人生は気楽だぜ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330399,
+      "src": "4cc912e0f2c4",
+      "ja": "{HappyA}人をおちょくるのは大好きだけどな。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330401,
+      "src": "cdd289163ea5",
+      "ja": "{PainC}何なんだよ、{AngryCX}ミショーン？",
+      "status": "Machine"
+    },
+    {
+      "id": 374330402,
+      "src": "4b020b248fcb",
+      "ja": "{FearCX}ジェームズ！",
+      "status": "Machine"
+    },
+    {
+      "id": 374330403,
+      "src": "b1c200248baa",
+      "ja": "{PainC}放してよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 374330427,
+      "src": "29757a5dde72",
+      "ja": "{SmugA}今夜初めてのまともな質問だな。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330428,
+      "src": "41d9ea1302b3",
+      "ja": "ミショーンときたら、アメフトのボールとヤってる子グマみてえに、もたついてばっかりだったからな。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330432,
+      "src": "7e4e5311c9e4",
+      "ja": "{WorriedA}サム、待って！",
+      "status": "Machine"
+    },
+    {
+      "id": 374330434,
+      "src": "f97baeb43842",
+      "ja": "{SadB}俺が何を言おうが、どうせお前は{AngryA}好きなようにするんだろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330435,
+      "src": "69b2e436e175",
+      "ja": "{AngryA}もう腹は決まってるんだろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330439,
+      "src": "b2f5f00b3a5d",
+      "ja": "{AngryCX}今この場で、{AngryD}とっととやるべきだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330441,
+      "src": "6713b57317e0",
+      "ja": "{SmugA}おやまあ！\u3000{HappyA}俺ってば、すっかり舞踏会の花形じゃねえか！",
+      "status": "Machine"
+    },
+    {
+      "id": 374330443,
+      "src": "e02f5ec5a5f7",
+      "ja": "{SlyA}俺は打たれ強えんでな。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330444,
+      "src": "dd538349c900",
+      "ja": "{SmugA}傷ついたりしねえよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330445,
+      "src": "45f5ea3073f7",
+      "ja": "{SternC}腹の内をさらけ出すと気分がいいだろ、{SlyA}え？",
+      "status": "Machine"
+    },
+    {
+      "id": 374330446,
+      "src": "bbdb7878194a",
+      "ja": "{SlyA}俺を生かしときゃ……{SmugA}もっとひでえことをする。{SternC}詰みだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330447,
+      "src": "17237aed9486",
+      "ja": "{SternC}俺を殺せば、{SternB}ノーマがお前らを狩り立てる。{SternC}全員死ぬまでな。{RageA}詰みだ！",
+      "status": "Machine"
+    },
+    {
+      "id": 374330448,
+      "src": "52e3efc4e892",
+      "ja": "{SmugA}いや、詰んでるのはお前のほうか――{SternB}このダンスが終わりゃ……{SmugA}お前は詰みだからな。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330456,
+      "src": "e815e1a4e323",
+      "ja": "とっとと要点を言え。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330457,
+      "src": "1c01597d7a60",
+      "ja": "{AngryD}言いたいことがあるなら、{RageA}さっさと言え。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330460,
+      "src": "501fc3ce0288",
+      "ja": "{SternC}起き上がって、{SternB}歩き続ける{WorryA}しかねえ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330463,
+      "src": "1ee771eaf27a",
+      "ja": "そういうものだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330468,
+      "src": "70cdf68dcffc",
+      "ja": "よくしていける。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330469,
+      "src": "d5aac5ef34d7",
+      "ja": "{AngryB}変えようがない。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330470,
+      "src": "667658622763",
+      "ja": "{AngryB}そんなこたあ、{AngryA}クソほど承知してるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330471,
+      "src": "aa06cbc6918a",
+      "ja": "{AngryC}今はそういうものだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330472,
+      "src": "f39dc1112076",
+      "ja": "{SternC}まさか、まだそんな嘘を信じてるなんて言わねえよな、ミショーン。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330473,
+      "src": "46aef7e19494",
+      "ja": "{AngryB}まだ、よくしていける見込みはある。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330475,
+      "src": "51bb461d1544",
+      "ja": "{AngryA}それとも、もう死んじまったか。{AngryB}それとも、煉獄をさまよい歩いてるか。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330480,
+      "src": "6fe2b7312fe9",
+      "ja": "{FearCX}そんな！{PainC}",
+      "status": "Machine"
+    },
+    {
+      "id": 374330483,
+      "src": "d5ef88b11fed",
+      "ja": "{SmugA}今行くぜ、お嬢ちゃん。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330491,
+      "src": "47deed167da6",
+      "ja": "{SternB}中には、{SternC}心の中に巣くってる奴もいる。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330492,
+      "src": "932b60ae8e7b",
+      "ja": "{SternA}誰にだって悪魔はいるもんさ、お嬢ちゃん。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330493,
+      "src": "681fbbd19402",
+      "ja": "{AngryA}こんな{AngryB}めちゃくちゃな世の中に、{AngryC}子どもを産み落とすなんて、{AngryB}一体{AngryC}どんな母親なんだって{AngryB}悩んだりな。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330494,
+      "src": "52ba39971f92",
+      "ja": "{AngryA}目の前に座ってる奴もいる。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330495,
+      "src": "0cb66e0f782a",
+      "ja": "まあいいさ、ノーマもじきに来る。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330500,
+      "src": "2269962cb6f5",
+      "ja": "{PainB}あいつが父さんを殺したんなら……",
+      "status": "Machine"
+    },
+    {
+      "id": 374330502,
+      "src": "5c7497d7e648",
+      "ja": "さあ、どうかな？",
+      "status": "Machine"
+    },
+    {
+      "id": 374330512,
+      "src": "85378064c0af",
+      "ja": "{AngryD}黙れ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330514,
+      "src": "0a54bcb0efd1",
+      "ja": "{RageB}あの子たちのことを{RageC}口にするな。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330516,
+      "src": "e56f04c5b6b2",
+      "ja": "トランシーバー",
+      "status": "Machine"
+    },
+    {
+      "id": 374330517,
+      "src": "8b862ba45dce",
+      "ja": "取る",
+      "status": "Machine"
+    },
+    {
+      "id": 374330518,
+      "src": "fed7a569a3e3",
+      "ja": "ランダル",
+      "status": "Machine"
+    },
+    {
+      "id": 374330519,
+      "src": "ca3f8e3dff50",
+      "ja": "作業台の万力",
+      "status": "Machine"
+    },
+    {
+      "id": 374330520,
+      "src": "f1bb5ec2a980",
+      "ja": "殴る",
+      "status": "Machine"
+    },
+    {
+      "id": 374330521,
+      "src": "7d2a57a66a74",
+      "ja": "締める",
+      "status": "Machine"
+    },
+    {
+      "id": 374330522,
+      "src": "e745c55ce38d",
+      "ja": "{SadB}だから、親父には二度と逆らわねえことを覚えたのさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330523,
+      "src": "03d4439d2d87",
+      "ja": "{SternC}ミショーンのとこまで、まっすぐ続いてやがった――",
+      "status": "Machine"
+    },
+    {
+      "id": 374330525,
+      "src": "e1a7784109ed",
+      "ja": "{SmugA}まさか、しゃべらせっぱなしにしてくれるとはな。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330527,
+      "src": "3ab7deacde4d",
+      "ja": "{AngryB}必要なことは、もう全部しゃべった。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330528,
+      "src": "4134fd1f58e4",
+      "ja": "{RageB}おい！",
+      "status": "Machine"
+    },
+    {
+      "id": 374330529,
+      "src": "ca9963b5412d",
+      "ja": "もう十分しゃべった。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330530,
+      "src": "e69223c15f0d",
+      "ja": "惜しかったね。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330531,
+      "src": "6282a7e4463a",
+      "ja": "見つけたら連絡しな。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330532,
+      "src": "dd25963ab8ce",
+      "ja": "またすぐ連絡するよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330533,
+      "src": "bc166750727e",
+      "ja": "{SternA}ノーマも、じきに何かおかしいと気づくさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330534,
+      "src": "7547b36d64df",
+      "ja": "{SternB}それに、俺に見つけられたんなら、{SternC}姉貴にだって見つけられるさ。{SmugA}",
+      "status": "Machine"
+    },
+    {
+      "id": 374330535,
+      "src": "8cf1f1081fbd",
+      "ja": "そうかい、ならいいよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330536,
+      "src": "9341bf7ad7d6",
+      "ja": "{SternC}自分はお利口さんだと思ってんだろ、{RageA}え？{AngryB}",
+      "status": "Machine"
+    },
+    {
+      "id": 374330537,
+      "src": "59c628e3ffa9",
+      "ja": "ガキの話をされるのは気に入らねえらしいな。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330538,
+      "src": "a3b94b906b31",
+      "ja": "{AngryA}痛いところを突いちまったらしいな。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330539,
+      "src": "a3b94b906b31",
+      "ja": "{AngryA}痛いところを突いちまったらしいな。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330540,
+      "src": "59c628e3ffa9",
+      "ja": "ガキの話をされるのは気に入らねえらしいな。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330541,
+      "src": "8d9f2968bb27",
+      "ja": "{HappyA}最高じゃねえか。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330542,
+      "src": "a1a40f45fde4",
+      "ja": "{SmugA}俺好みの娘じゃねえか。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330544,
+      "src": "cdb0b55b2e4d",
+      "ja": "だが、これがどう終わるかは、お互いわかってるよな、ミショーン。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330549,
+      "src": "a490b52d417f",
+      "ja": "あんたのそのお遊び――クソ気に食わないね。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330554,
+      "src": "6893611788d0",
+      "ja": "しかも、ママはそばにいねえ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330557,
+      "src": "7989ec4833cb",
+      "ja": "ダンスはおしまいってわけか。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330559,
+      "src": "88a5572024a6",
+      "ja": "へえ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330563,
+      "src": "928635778360",
+      "ja": "……その次はお前だ――",
+      "status": "Machine"
+    },
+    {
+      "id": 374330565,
+      "src": "531a43d443be",
+      "ja": "痛めつけた。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330593,
+      "src": "6fa7a2222a52",
+      "ja": "{SternC}ランダルは、生かしておいたほうが価値がある。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330594,
+      "src": "1d54eeefddd6",
+      "ja": "{WorryA}ノーマが来たときの、{WorryB}取引の材料になる。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330595,
+      "src": "cc0c36d750b2",
+      "ja": "{AngryCX}あいつらの取引は銃弾だけだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330597,
+      "src": "295f6d462884",
+      "ja": "よく聞いて――そんなの通用しない。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330601,
+      "src": "a4ce4809b10c",
+      "ja": "{AngryC}あいつがこれ以上口を開いたら……{AngryD}すぐに死ぬことに{AngryC}なる。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330603,
+      "src": "b2f5f00b3a5d",
+      "ja": "{AngryCX}今この場で、{AngryD}とっととやるべきだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330606,
+      "src": "88137815d7c1",
+      "ja": "{AngryA}私は、{AngryB}あいつと同じところまで落ちるつもりはない。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330607,
+      "src": "22f00f55754c",
+      "ja": "{AngryCX}プライドだか名誉だか知らないけど、{AngryD}そんなクソみたいなもん捨ててよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330609,
+      "src": "2588fa53f3db",
+      "ja": "{AngryCX}こいつは殴り殺されて{AngryD}当然なんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330611,
+      "src": "8d9f2968bb27",
+      "ja": "{HappyA}最高じゃねえか。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330612,
+      "src": "a1a40f45fde4",
+      "ja": "{SmugA}俺好みの娘じゃねえか。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330614,
+      "src": "2588fa53f3db",
+      "ja": "{AngryCX}こいつは殴り殺されて{AngryD}当然なんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330615,
+      "src": "969eaf3ce880",
+      "ja": "あいつと同じところまで落ちない。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330616,
+      "src": "5684cdc6768e",
+      "ja": "あいつは大事な取引材料だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330617,
+      "src": "754a122b96e4",
+      "ja": "あいつはもうすぐ死ぬ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330620,
+      "src": "578ee894ec8c",
+      "ja": "{SmugA}聖書に出てきそうなクソ話じゃねえか、{HappyA}え？",
+      "status": "Machine"
+    },
+    {
+      "id": 374330628,
+      "src": "29757a5dde72",
+      "ja": "{SmugA}今夜初めてのまともな質問だな。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330629,
+      "src": "41d9ea1302b3",
+      "ja": "ミショーンときたら、アメフトのボールとヤってる子グマみてえに、もたついてばっかりだったからな。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330634,
+      "src": "7ef2a394d325",
+      "ja": "ランダル？",
+      "status": "Machine"
+    },
+    {
+      "id": 374330635,
+      "src": "229da7a224f1",
+      "ja": "話をしよう。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330636,
+      "src": "6a83c5861dce",
+      "ja": "あいつは報いを受ける。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330638,
+      "src": "66f555768896",
+      "ja": "{SadA}いた。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330640,
+      "src": "606f7733e7ba",
+      "ja": "あたしがこの手で殺してやる。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330641,
+      "src": "0d9eaeae0338",
+      "ja": "すぐそっちへ行くよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374330644,
+      "src": "752acb776bde",
+      "ja": "{AngryCX}ランダルは{PainB}父さんを殺した。{AngryCX}ザカリーにグレッグを殺させたんだよ！",
+      "status": "Machine"
+    }
+  ]
+}

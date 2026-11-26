@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "set": "MenuSeason4",
+  "landb": "ui_stateoftheschool403_english.landb",
+  "entries": [
+    {
+      "id": 396775425,
+      "src": "37eebc068db0",
+      "ja": "^font:GameplayDisplay^^color:white^学校の様子",
+      "status": "Machine"
+    },
+    {
+      "id": 396775426,
+      "src": "e6de19035d5c",
+      "ja": "^glyphScale:.5^^font:MenuBody^^color:white^オマーは^^\n^glyphScale:.75^^font:gameplayDisplay^^color:#f4d942^行方不明",
+      "status": "Machine"
+    },
+    {
+      "id": 396775429,
+      "src": "9931b26d401e",
+      "ja": "^glyphScale:.5^^font:MenuBody^^color:white^アシムは^^\n^glyphScale:.75^^font:gameplayDisplay^^color:#f4d942^行方不明",
+      "status": "Machine"
+    },
+    {
+      "id": 396775434,
+      "src": "3f197d04ed30",
+      "ja": "^font:GameplayDisplay^^glyphScale:.75^^color:#e60000^ウィリー\n^^^glyphScale:.5^^font:MenuBody^^color:white^爆弾に名前をつけたいと言われて、張り切っていた。",
+      "status": "Machine"
+    },
+    {
+      "id": 396775435,
+      "src": "30928dce07f4",
+      "ja": "^font:GameplayDisplay^^glyphScale:.75^^color:#e60000^ウィリー\n^^^glyphScale:.5^^font:MenuBody^^color:white^爆弾に名前をつけたくないと言われて、がっかりしていた。",
+      "status": "Machine"
+    },
+    {
+      "id": 396775436,
+      "src": "28a5304ac85d",
+      "ja": "^font:GameplayDisplay^^glyphScale:.75^^color:#e60000^ルビー\n^^^glyphScale:.5^^font:MenuBody^^color:white^エリクソン校の公式な心理評価が自分のものだと見抜かれて、感心していた。",
+      "status": "Machine"
+    },
+    {
+      "id": 396775437,
+      "src": "4d6d381e7ccb",
+      "ja": "^font:GameplayDisplay^^glyphScale:.75^^color:#e60000^ルビー\n^^^glyphScale:.5^^font:MenuBody^^color:white^エリクソン校の公式な心理評価が自分のものだと気づかれず、得意げだった。",
+      "status": "Machine"
+    },
+    {
+      "id": 396775438,
+      "src": "f24e0c6fc346",
+      "ja": "^font:GameplayDisplay^^glyphScale:.75^^color:#e60000^ロージー\n^^^glyphScale:.5^^font:MenuBody^^color:white^みんなのことを心配している。",
+      "status": "Machine"
+    },
+    {
+      "id": 396775442,
+      "src": "040f9090ceac",
+      "ja": "^font:GameplayDisplay^^glyphScale:.75^^color:#e60000^ウィリー\n^^^glyphScale:.5^^font:MenuBody^^color:white^爆弾の名前についてあなたが何も言わずにいると、AJが名前をつけてくれたので、喜んでいた。",
+      "status": "Machine"
+    }
+  ]
+}

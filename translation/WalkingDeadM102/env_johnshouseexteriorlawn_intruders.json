@@ -1,0 +1,949 @@
+{
+  "schema": 1,
+  "set": "WalkingDeadM102",
+  "landb": "env_johnshouseexteriorlawn_intruders_english.landb",
+  "entries": [
+    {
+      "id": 373765563,
+      "src": "4caad4023261",
+      "ja": "ぐあっ！\u3000クソッ！",
+      "status": "Machine"
+    },
+    {
+      "id": 373765564,
+      "src": "cb7669a7cf8c",
+      "ja": "何だこりゃ？",
+      "status": "Machine"
+    },
+    {
+      "id": 373765569,
+      "src": "b57c370a0fcc",
+      "ja": "おい！",
+      "status": "Machine"
+    },
+    {
+      "id": 373765572,
+      "src": "dd147668d167",
+      "ja": "クソッ！",
+      "status": "Machine"
+    },
+    {
+      "id": 373765573,
+      "src": "9e1a7039f7c0",
+      "ja": "おい、頼むよ……",
+      "status": "Machine"
+    },
+    {
+      "id": 373765574,
+      "src": "dd147668d167",
+      "ja": "クソッ！",
+      "status": "Machine"
+    },
+    {
+      "id": 373765575,
+      "src": "9e1a7039f7c0",
+      "ja": "おい、頼むよ……",
+      "status": "Machine"
+    },
+    {
+      "id": 373765582,
+      "src": "40c9a5c574bb",
+      "ja": "クソったれ！",
+      "status": "Machine"
+    },
+    {
+      "id": 373765583,
+      "src": "9bf8ee36f1ed",
+      "ja": "誰だ、こんなクソ罠を仕掛けやがったのは。",
+      "status": "Machine"
+    },
+    {
+      "id": 373765585,
+      "src": "171810a46ced",
+      "ja": "ああ、痛えな、ちくしょう。",
+      "status": "Machine"
+    },
+    {
+      "id": 373765587,
+      "src": "8870291648d0",
+      "ja": "どこにいる？",
+      "status": "Machine"
+    },
+    {
+      "id": 373765588,
+      "src": "6bec8feb37f3",
+      "ja": "ここにいるのはわかってんだぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373765732,
+      "src": "84a0ebe7b0f9",
+      "ja": "クソッ！",
+      "status": "Machine"
+    },
+    {
+      "id": 373765747,
+      "src": "17ce2cf5ee05",
+      "ja": "出てこいよ……",
+      "status": "Machine"
+    },
+    {
+      "id": 373766174,
+      "src": "33bc659910c9",
+      "ja": "女を探せ！",
+      "status": "Machine"
+    },
+    {
+      "id": 373766310,
+      "src": "bcafec1597d0",
+      "ja": "運がいいだと？",
+      "status": "Machine"
+    },
+    {
+      "id": 373766311,
+      "src": "d9b83266e748",
+      "ja": "誰だって、誰かを亡くしてる。",
+      "status": "Machine"
+    },
+    {
+      "id": 373766312,
+      "src": "a8fa1b0a097f",
+      "ja": "これが初めてなんて、あんたは運がいい。",
+      "status": "Machine"
+    },
+    {
+      "id": 373766313,
+      "src": "b14b4b6a7c9f",
+      "ja": "息子を失ったのが運がいいなどと、どうして――",
+      "status": "Machine"
+    },
+    {
+      "id": 373766317,
+      "src": "4cd548f3cc29",
+      "ja": "攻撃する",
+      "status": "Machine"
+    },
+    {
+      "id": 373766318,
+      "src": "4cd548f3cc29",
+      "ja": "攻撃する",
+      "status": "Machine"
+    },
+    {
+      "id": 373766346,
+      "src": "51daceed054d",
+      "ja": "散らばれ！",
+      "status": "Machine"
+    },
+    {
+      "id": 373766380,
+      "src": "109034b79e3e",
+      "ja": "{SadA}君には、子どもがいるのか？",
+      "status": "Machine"
+    },
+    {
+      "id": 373766384,
+      "src": "de1662ba4f7a",
+      "ja": "娘が二人。",
+      "status": "Machine"
+    },
+    {
+      "id": 373766385,
+      "src": "92fffd41392e",
+      "ja": "いや、いない。",
+      "status": "Machine"
+    },
+    {
+      "id": 373766386,
+      "src": "d4228c2099ed",
+      "ja": "余計なお世話だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373766387,
+      "src": "aa4810825d03",
+      "ja": "{HappyA}雪が降っていたよ、{SadB}妻が死んだ日は。",
+      "status": "Machine"
+    },
+    {
+      "id": 373766388,
+      "src": "8dcd26f15b7e",
+      "ja": "{ThinkingA}心臓が止まったんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373766389,
+      "src": "28a9ef7ae13e",
+      "ja": "{SadA}見つけたのはサムだった。妻は……眠ったまま逝った。",
+      "status": "Machine"
+    },
+    {
+      "id": 373766390,
+      "src": "1c4ebbe9a4c1",
+      "ja": "お気の毒に。",
+      "status": "Machine"
+    },
+    {
+      "id": 373766391,
+      "src": "b1141543d843",
+      "ja": "自殺したって聞いた。",
+      "status": "Machine"
+    },
+    {
+      "id": 373766392,
+      "src": "37d1d39d5dc2",
+      "ja": "サムはお母さんの話をしなかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 373766393,
+      "src": "3ce9ada551b6",
+      "ja": "{SadCX}ソフィアのことがあってから……家族を危険から守ろうとしてきた。",
+      "status": "Machine"
+    },
+    {
+      "id": 373766394,
+      "src": "4463d3183488",
+      "ja": "{FearC}なのに今、サムはケガをして、グレッグは……",
+      "status": "Machine"
+    },
+    {
+      "id": 373766395,
+      "src": "4b191ad61478",
+      "ja": "できることはする。",
+      "status": "Machine"
+    },
+    {
+      "id": 373766397,
+      "src": "e3cf1afd509a",
+      "ja": "助けてくれるなら、私も助ける。",
+      "status": "Machine"
+    },
+    {
+      "id": 373766398,
+      "src": "2dc57d12a519",
+      "ja": "{DisgustA}子どもが見るようなものではない。",
+      "status": "Machine"
+    },
+    {
+      "id": 373766399,
+      "src": "9b11af32431c",
+      "ja": "{ThinkingA}グレッグは……こんな化け物にはならなかった……",
+      "status": "Machine"
+    },
+    {
+      "id": 373766400,
+      "src": "b5b054fb7692",
+      "ja": "{FearA}なったのか？",
+      "status": "Machine"
+    },
+    {
+      "id": 373766401,
+      "src": "88e73a9f1c30",
+      "ja": "{SupriseCX}なったんだな、{SadC}そうだろう？",
+      "status": "Machine"
+    },
+    {
+      "id": 373766402,
+      "src": "41e99d45f132",
+      "ja": "{SternB}最後までグレッグのままだった。",
+      "status": "Machine"
+    },
+    {
+      "id": 373766403,
+      "src": "37163aff7fc0",
+      "ja": "{SadA}今は安らかに眠ってる。",
+      "status": "Machine"
+    },
+    {
+      "id": 373766411,
+      "src": "21772e832321",
+      "ja": "{NeutralA}ああ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373766412,
+      "src": "63be53f756f4",
+      "ja": "{SadA}ああ、ウォーカーになった。",
+      "status": "Machine"
+    },
+    {
+      "id": 373766413,
+      "src": "e539bf2dc5a7",
+      "ja": "{SadCX}私の息子が……",
+      "status": "Machine"
+    },
+    {
+      "id": 373766415,
+      "src": "bd7156b8f51c",
+      "ja": "{SternA}いや。",
+      "status": "Machine"
+    },
+    {
+      "id": 373766416,
+      "src": "b2adf6386882",
+      "ja": "{AngryA}あの化け物ども……",
+      "status": "Machine"
+    },
+    {
+      "id": 373766417,
+      "src": "758c8b62e01d",
+      "ja": "{FearA}一体何なんだ、あれは。",
+      "status": "Machine"
+    },
+    {
+      "id": 373766418,
+      "src": "43c54c6d69c8",
+      "ja": "息子さんはウォーカーになった。",
+      "status": "Machine"
+    },
+    {
+      "id": 373766419,
+      "src": "998c663928c8",
+      "ja": "今は安らかに眠ってる。",
+      "status": "Machine"
+    },
+    {
+      "id": 373766420,
+      "src": "c14edf6e34f8",
+      "ja": "いや、ずっとグレッグのままだった。",
+      "status": "Machine"
+    },
+    {
+      "id": 373766422,
+      "src": "875905eb3cbd",
+      "ja": "{FearB}だが、家族は少しずつ崩れていく。",
+      "status": "Machine"
+    },
+    {
+      "id": 373766423,
+      "src": "fa4d4b994058",
+      "ja": "{SadA}幼い娘が二人。",
+      "status": "Machine"
+    },
+    {
+      "id": 373766425,
+      "src": "fed8893382cb",
+      "ja": "{WorryA}いる……",
+      "status": "Machine"
+    },
+    {
+      "id": 373766427,
+      "src": "8daca10bda1d",
+      "ja": "{FearA}いや、私には……いない。",
+      "status": "Machine"
+    },
+    {
+      "id": 373766429,
+      "src": "b2ce1e6f78fa",
+      "ja": "{AngryA}それは私だけの問題だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373766439,
+      "src": "2b4a8f23c947",
+      "ja": "{SadA}本当にお気の毒に。",
+      "status": "Machine"
+    },
+    {
+      "id": 373766440,
+      "src": "12cf01a26618",
+      "ja": "{HappyA}ありがとう。",
+      "status": "Machine"
+    },
+    {
+      "id": 373766441,
+      "src": "6329637eaa99",
+      "ja": "{SadA}子どもたちのことだけを考えるようにしてきた……",
+      "status": "Machine"
+    },
+    {
+      "id": 373766451,
+      "src": "e8792161cc6c",
+      "ja": "{FearA}だろうな……あんな姿の母親を見つけたのだから。",
+      "status": "Machine"
+    },
+    {
+      "id": 373766452,
+      "src": "95f9396a2f6d",
+      "ja": "{ThinkingA}だがそのあと、サムは奮い立って、命がけで食料や薬を持ち帰ってくれた。",
+      "status": "Machine"
+    },
+    {
+      "id": 373766453,
+      "src": "10fa0f9dfe9b",
+      "ja": "{SadA}外へ出るべきは、私だったのに。",
+      "status": "Machine"
+    },
+    {
+      "id": 373766454,
+      "src": "1f4f1d01ec94",
+      "ja": "{WorryA}サムは、お母さんのことはほとんど話さなかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 373766456,
+      "src": "87e7ad6c3eb3",
+      "ja": "{SurpriseA}アレックスのおもちゃまで。",
+      "status": "Machine"
+    },
+    {
+      "id": 373766457,
+      "src": "00fd21f3892a",
+      "ja": "{SternA}できるだけのことはする。",
+      "status": "Machine"
+    },
+    {
+      "id": 373766458,
+      "src": "5f955c30d437",
+      "ja": "{HappyA}ここでうまくやってるんだね。",
+      "status": "Machine"
+    },
+    {
+      "id": 373766459,
+      "src": "7121cd6228c1",
+      "ja": "{InquireA}安全な家。いい家族。{SadA}あんたが思ってるより、ずっと貴重だよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373766460,
+      "src": "0817fc42f5a4",
+      "ja": "{HappyA}ありがとう。",
+      "status": "Machine"
+    },
+    {
+      "id": 373766461,
+      "src": "4e4e24e76c2b",
+      "ja": "{SternA}悪いけど、私のクルーがまだ外にいる。",
+      "status": "Machine"
+    },
+    {
+      "id": 373766463,
+      "src": "70036be46e42",
+      "ja": "{SternC}見つけ出さないと。",
+      "status": "Machine"
+    },
+    {
+      "id": 373766464,
+      "src": "f162a63a983d",
+      "ja": "{SternB}悪いけど、私たちのクルーがまだ外にいる。",
+      "status": "Machine"
+    },
+    {
+      "id": 373766465,
+      "src": "70036be46e42",
+      "ja": "{SternC}見つけ出さないと。",
+      "status": "Machine"
+    },
+    {
+      "id": 373766470,
+      "src": "38e209e06cfa",
+      "ja": "{SadD}あの子を行かせるべきではなかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 373766471,
+      "src": "6fe00b4e1db6",
+      "ja": "{SadB}ありがたい。",
+      "status": "Machine"
+    },
+    {
+      "id": 373766475,
+      "src": "a29e4371fa0f",
+      "ja": "あの女、これで袋のネズミだぜ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373766489,
+      "src": "6950219574b7",
+      "ja": "{ThinkingA}そのほんのひとかけらでも与えてやれたら、{HappyA}私は幸せに死ねる。",
+      "status": "Machine"
+    },
+    {
+      "id": 373766490,
+      "src": "2b877c69bae8",
+      "ja": "{SadA}この子たちには、ちゃんとした子ども時代があっていいはずだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373766491,
+      "src": "55c6a73d619c",
+      "ja": "{SadA}ばかげて聞こえるのはわかっている。",
+      "status": "Machine"
+    },
+    {
+      "id": 373766492,
+      "src": "654c7a4a7a74",
+      "ja": "{DisgustA}夢を見られる場所で。",
+      "status": "Machine"
+    },
+    {
+      "id": 373766493,
+      "src": "75afbca90422",
+      "ja": "{ThinkingA}恐怖が当たり前ではない場所で。",
+      "status": "Machine"
+    },
+    {
+      "id": 373766500,
+      "src": "affa0f3a4383",
+      "ja": "{SchemeA}そうしてくれるなら、あんたたちに手を貸す。",
+      "status": "Machine"
+    },
+    {
+      "id": 373766501,
+      "src": "9201c53ac35d",
+      "ja": "{ThinkingA}何でもしよう。",
+      "status": "Machine"
+    },
+    {
+      "id": 373766502,
+      "src": "2ec8d325e773",
+      "ja": "{InquireA}あんたなら力になってくれるって、サムが言ってた。",
+      "status": "Machine"
+    },
+    {
+      "id": 373766504,
+      "src": "d15748e3c7e7",
+      "ja": "{SadA}何があったかは聞いた。",
+      "status": "Machine"
+    },
+    {
+      "id": 373766505,
+      "src": "ba177589731e",
+      "ja": "{ThinkingA}ノーマのことは、君の友人のピートから全部聞いた。",
+      "status": "Machine"
+    },
+    {
+      "id": 373766506,
+      "src": "8f4e9622bffb",
+      "ja": "{AngryA}あの女に見つかったら……{SadB}私たちに勝ち目はない。",
+      "status": "Machine"
+    },
+    {
+      "id": 373766509,
+      "src": "ed84102d1710",
+      "ja": "{SadB}すまない。",
+      "status": "Machine"
+    },
+    {
+      "id": 373766511,
+      "src": "269ea2c57e45",
+      "ja": "{SadB}もういない。",
+      "status": "Machine"
+    },
+    {
+      "id": 373766512,
+      "src": "3ba399165c60",
+      "ja": "{SurpriseA}ああ、それは……",
+      "status": "Machine"
+    },
+    {
+      "id": 373766513,
+      "src": "e633cffd154d",
+      "ja": "{ThinkingA}息子さんか？",
+      "status": "Machine"
+    },
+    {
+      "id": 373766514,
+      "src": "5e6e33c60f4b",
+      "ja": "{ThinkingB}娘さんか？",
+      "status": "Machine"
+    },
+    {
+      "id": 373766517,
+      "src": "da2e55cf7e36",
+      "ja": "{SternA}ペイジから聞いた。{WorryA}自殺だったって。",
+      "status": "Machine"
+    },
+    {
+      "id": 373766518,
+      "src": "8aee2bb4c9ad",
+      "ja": "私は……",
+      "status": "Machine"
+    },
+    {
+      "id": 373766522,
+      "src": "936c98eb71a1",
+      "ja": "{SadCX}私は……すまない。",
+      "status": "Machine"
+    },
+    {
+      "id": 373766524,
+      "src": "2bb4f4f50a78",
+      "ja": "気持ちはわかる。",
+      "status": "Machine"
+    },
+    {
+      "id": 373766525,
+      "src": "8e7eb9109bf1",
+      "ja": "ふざけるな、よくもそんなことを！",
+      "status": "Machine"
+    },
+    {
+      "id": 373766526,
+      "src": "68ca82f84049",
+      "ja": "誰だって、誰かを亡くしてる。",
+      "status": "Machine"
+    },
+    {
+      "id": 373766527,
+      "src": "f7cd47b4c082",
+      "ja": "{ThinkingA}では、たった今知らされたとしたら？\u3000{SadA}娘さんたちが死んだと。",
+      "status": "Machine"
+    },
+    {
+      "id": 373766528,
+      "src": "d9b83266e748",
+      "ja": "誰だって、誰かを亡くしてる。",
+      "status": "Machine"
+    },
+    {
+      "id": 373766529,
+      "src": "082104684e3e",
+      "ja": "まだ家族がいるだけ、あんたは運がいい……",
+      "status": "Machine"
+    },
+    {
+      "id": 373766530,
+      "src": "bcafec1597d0",
+      "ja": "運がいいだと？",
+      "status": "Machine"
+    },
+    {
+      "id": 373766531,
+      "src": "f0dcd6b6878c",
+      "ja": "妻と息子を失ったのが運がいいなどと、どうして――",
+      "status": "Machine"
+    },
+    {
+      "id": 373766532,
+      "src": "e40020fb5049",
+      "ja": "{AngryCX}だが君には、子どもを失うのがどういうことか、わかるまい。",
+      "status": "Machine"
+    },
+    {
+      "id": 373766536,
+      "src": "b32ab664726b",
+      "ja": "あの子たちは、もう……",
+      "status": "Machine"
+    },
+    {
+      "id": 373766537,
+      "src": "84164f7560df",
+      "ja": "ああ……",
+      "status": "Machine"
+    },
+    {
+      "id": 373766538,
+      "src": "988e5e384415",
+      "ja": "なんてことだ……",
+      "status": "Machine"
+    },
+    {
+      "id": 373766539,
+      "src": "383bf5038554",
+      "ja": "その……すまない――",
+      "status": "Machine"
+    },
+    {
+      "id": 373766540,
+      "src": "df02f41c578d",
+      "ja": "ふざけるな。",
+      "status": "Machine"
+    },
+    {
+      "id": 373766541,
+      "src": "65c8df7f8ae5",
+      "ja": "{AngryC}私はあの子のために、すべてを捧げてきたんだ！{FearCX}",
+      "status": "Machine"
+    },
+    {
+      "id": 373766542,
+      "src": "24948de3fcc6",
+      "ja": "{SadCX}君にこの気持ちはわからない。",
+      "status": "Machine"
+    },
+    {
+      "id": 373766544,
+      "src": "251e0aa50326",
+      "ja": "{AngryE}あんたの気持ちは、痛いほどわかる。",
+      "status": "Machine"
+    },
+    {
+      "id": 373766545,
+      "src": "11c57c1b795a",
+      "ja": "{AngryD}私には娘が二人いた。",
+      "status": "Machine"
+    },
+    {
+      "id": 373766546,
+      "src": "e2706fb94468",
+      "ja": "{AngryCX}なのに、あの子はもういない！",
+      "status": "Machine"
+    },
+    {
+      "id": 373766548,
+      "src": "4e54b1724b52",
+      "ja": "いた。",
+      "status": "Machine"
+    },
+    {
+      "id": 373766554,
+      "src": "fcd19051bcc9",
+      "ja": "{SadA}考え直してはもらえないだろうか。",
+      "status": "Machine"
+    },
+    {
+      "id": 373766555,
+      "src": "3ab77232bfa2",
+      "ja": "{FearA}頼む……朝までいてくれないか。",
+      "status": "Machine"
+    },
+    {
+      "id": 373766556,
+      "src": "fcd19051bcc9",
+      "ja": "{SadA}考え直してはもらえないだろうか。",
+      "status": "Machine"
+    },
+    {
+      "id": 373766557,
+      "src": "3ab77232bfa2",
+      "ja": "{FearA}頼む……朝までいてくれないか。",
+      "status": "Machine"
+    },
+    {
+      "id": 373766560,
+      "src": "3cc1f16e3288",
+      "ja": "{HappyA}何でも言ってくれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373766562,
+      "src": "1349d853a35d",
+      "ja": "出ていけ！",
+      "status": "Machine"
+    },
+    {
+      "id": 373766563,
+      "src": "baec1e4e725e",
+      "ja": "君を見誤っていた！",
+      "status": "Machine"
+    },
+    {
+      "id": 373766564,
+      "src": "d5f091426b75",
+      "ja": "{AngryD}君も、君の友人もだ！",
+      "status": "Machine"
+    },
+    {
+      "id": 373766565,
+      "src": "a6c519704927",
+      "ja": "見ーつけた！",
+      "status": "Machine"
+    },
+    {
+      "id": 373766566,
+      "src": "a4f3dd9451e7",
+      "ja": "いないいない、ばあ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373766567,
+      "src": "b318abc54dac",
+      "ja": "今すぐだ！",
+      "status": "Machine"
+    },
+    {
+      "id": 373766568,
+      "src": "7042d2578815",
+      "ja": "私の子どもの話をするな！",
+      "status": "Machine"
+    },
+    {
+      "id": 373766569,
+      "src": "09e048328e86",
+      "ja": "生きる意味がなくなる。",
+      "status": "Machine"
+    },
+    {
+      "id": 373766570,
+      "src": "7cb30814f928",
+      "ja": "しっかりしないと。",
+      "status": "Machine"
+    },
+    {
+      "id": 373766571,
+      "src": "f91bad4d334d",
+      "ja": "{ThinkingA}君ならどう思う？",
+      "status": "Machine"
+    },
+    {
+      "id": 373766572,
+      "src": "2de487be8d89",
+      "ja": "{SadB}君は遠く離れた場所で、無事に過ごしていた。",
+      "status": "Machine"
+    },
+    {
+      "id": 373766573,
+      "src": "33b1ad478e60",
+      "ja": "{SadA}そして、そばにいてやれなかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 373766574,
+      "src": "70776aed2ede",
+      "ja": "{SurpriseB}す、すまない。",
+      "status": "Machine"
+    },
+    {
+      "id": 373766575,
+      "src": "3a73bcd9c086",
+      "ja": "{AngryE}私の子どもの話をするな。",
+      "status": "Machine"
+    },
+    {
+      "id": 373766577,
+      "src": "d23e50f6cb1d",
+      "ja": "{SadD}ほかに生きる意味なんて、何もなくなる。",
+      "status": "Machine"
+    },
+    {
+      "id": 373766579,
+      "src": "3d30078837cd",
+      "ja": "{SadA}残された家族――{SurpriseA}それが、私の生きる意味だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373766581,
+      "src": "28d2d8d58d24",
+      "ja": "{FearA}君の……君の言うとおりだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373766582,
+      "src": "122414c5a2df",
+      "ja": "{SadB}あの子たちには、私しかいない。",
+      "status": "Machine"
+    },
+    {
+      "id": 373766584,
+      "src": "9f7dbd041850",
+      "ja": "{SadC}娘さんたちを守れなかったと思うだろう――",
+      "status": "Machine"
+    },
+    {
+      "id": 373766586,
+      "src": "c0d863261d28",
+      "ja": "子どもたちに、母親を違う目で見てほしくなかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 373766587,
+      "src": "3507995be53d",
+      "ja": "なぜ母親が諦めてしまったのかと、悩ませたくなかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 373766589,
+      "src": "48c8769baa5f",
+      "ja": "{ThinkingB}君の助けが、どうしても必要なんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373766590,
+      "src": "43bc7117add0",
+      "ja": "{ThinkingA}だが君は、自分の身は自分で守れる人のようだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373766591,
+      "src": "1dd6f3343952",
+      "ja": "{HappyA}家族とも親しくなってもらいたい。",
+      "status": "Machine"
+    },
+    {
+      "id": 373766592,
+      "src": "ea30c8d68c32",
+      "ja": "{SurpriseA}だが君なら、私の気持ちもきっとわかってくれるはずだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373766596,
+      "src": "ab23c4ee683e",
+      "ja": "{SurpriseA}そんなつもりでは――",
+      "status": "Machine"
+    },
+    {
+      "id": 373766597,
+      "src": "e7c1a690987b",
+      "ja": "{SternA}子どもたちのためにも、あんたがしっかりしないと。",
+      "status": "Machine"
+    },
+    {
+      "id": 373766599,
+      "src": "ea30c8d68c32",
+      "ja": "{SurpriseA}だが君なら、私の気持ちもきっとわかってくれるはずだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373766601,
+      "src": "6fe9c5b92c1c",
+      "ja": "{SadD}どうにか、気をしっかり持とうとしているんだ……",
+      "status": "Machine"
+    },
+    {
+      "id": 373766602,
+      "src": "d46bcbd3f19f",
+      "ja": "だが過去というものは……いつだって追いかけてくる。",
+      "status": "Machine"
+    },
+    {
+      "id": 373766604,
+      "src": "4ca74beb402e",
+      "ja": "{SadB}息子たちにあんな姿を見せずに済むよう、妻を埋葬した。",
+      "status": "Machine"
+    },
+    {
+      "id": 373766605,
+      "src": "4b9c75d17b02",
+      "ja": "{SadA}雪が……雪が墓を覆って、消してしまった。{SadC}まるで、妻など初めからいなかったかのように。",
+      "status": "Machine"
+    },
+    {
+      "id": 373766609,
+      "src": "748e7d12ddc0",
+      "ja": "菜園のそばの奴は、私がやる。",
+      "status": "Machine"
+    },
+    {
+      "id": 373766611,
+      "src": "33bc659910c9",
+      "ja": "女を探せ！",
+      "status": "Machine"
+    },
+    {
+      "id": 373766612,
+      "src": "a29e4371fa0f",
+      "ja": "あの女、これで袋のネズミだぜ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373766613,
+      "src": "a5fdd0051784",
+      "ja": "噴水のそばの奴は、私がやる。",
+      "status": "Machine"
+    },
+    {
+      "id": 373766616,
+      "src": "54c777063d0a",
+      "ja": "何もかもだ！",
+      "status": "Machine"
+    },
+    {
+      "id": 373766617,
+      "src": "6fe00b4e1db6",
+      "ja": "{SadB}ありがたい。",
+      "status": "Machine"
+    }
+  ]
+}

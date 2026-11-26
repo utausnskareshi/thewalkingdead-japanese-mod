@@ -1,0 +1,391 @@
+{
+  "schema": 1,
+  "set": "WalkingDead102",
+  "landb": "dairymainhouseinterior_lee_brenda_english.landb",
+  "entries": [
+    {
+      "id": 310624359,
+      "src": "41ddab275317",
+      "ja": "リー！",
+      "status": "Machine"
+    },
+    {
+      "id": 310624360,
+      "src": "be33d7937686",
+      "ja": "放してやれ、ブレンダ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310624361,
+      "src": "1e4e831fc892",
+      "ja": "{FearC}来ないで！",
+      "status": "Machine"
+    },
+    {
+      "id": 310624362,
+      "src": "dd27bc02c746",
+      "ja": "どうしても嗅ぎ回らずにはいられなかったのね！？",
+      "status": "Machine"
+    },
+    {
+      "id": 310624364,
+      "src": "cebb2999b735",
+      "ja": "{FearB}そこで止まって！\u3000{SadC}本気よ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310624365,
+      "src": "551d194eea20",
+      "ja": "{AngryD}来ないで！\u3000{FearC}ばかな真似はしないで。",
+      "status": "Machine"
+    },
+    {
+      "id": 310624366,
+      "src": "8eef51d95b3a",
+      "ja": "{SadD}あなたを殺したくはないのよ、リー！！",
+      "status": "Machine"
+    },
+    {
+      "id": 310624367,
+      "src": "a32f9fc88a9f",
+      "ja": "{pickup2}止まってって言ったでしょう！！\u3000言ったのに！！",
+      "status": "Machine"
+    },
+    {
+      "id": 310624368,
+      "src": "036c59091f1f",
+      "ja": "{FearD}いや、リー！",
+      "status": "Machine"
+    },
+    {
+      "id": 310624369,
+      "src": "3fe7d3afbc78",
+      "ja": "{FearD}いやああっ！！！",
+      "status": "Machine"
+    },
+    {
+      "id": 310624371,
+      "src": "33d7c1b874ae",
+      "ja": "{AngryA}そうよ。{AngryB}そのまま、落ち着いて……",
+      "status": "Machine"
+    },
+    {
+      "id": 310624372,
+      "src": "8ca6bfd70ec7",
+      "ja": "もう私たちに構わないで！",
+      "status": "Machine"
+    },
+    {
+      "id": 310624373,
+      "src": "559589960ecf",
+      "ja": "{FearD}ああああああっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310624374,
+      "src": "952c508f77df",
+      "ja": "{FearC}ダックが連れていかれたの！\u3000ケニーはどこ！？",
+      "status": "Machine"
+    },
+    {
+      "id": 310624375,
+      "src": "7b87edc9c703",
+      "ja": "{FearC}ああ、なんてこと！",
+      "status": "Machine"
+    },
+    {
+      "id": 310624376,
+      "src": "7f01fdb84d86",
+      "ja": "てめえ、息子に手ぇ出すんじゃねえ！！！",
+      "status": "Machine"
+    },
+    {
+      "id": 310624377,
+      "src": "71fafcdde402",
+      "ja": "動くなって言ってんだろ、クソ野郎！",
+      "status": "Machine"
+    },
+    {
+      "id": 310624378,
+      "src": "c2d361cd8011",
+      "ja": "{SadA}旦那さんのことを考えろ、ブレンダ！\u3000{AngryB}彼が望んだと思うか？\u3000{SadB}自分の酪農場が……{FearA}屠殺場にされるのを！？",
+      "status": "Machine"
+    },
+    {
+      "id": 310624380,
+      "src": "8f2dc7aa5216",
+      "ja": "{SadA}ダニーは{AngryB}イカれた男だったんだ、ブレンダ！！\u3000{AngryA}こんなことを始めたのはあいつなのか！？",
+      "status": "Machine"
+    },
+    {
+      "id": 310624381,
+      "src": "6ee5a80461d5",
+      "ja": "{NormalD}あんたの息子たちは……{SadB}あんたのことをとても大事に思ってる！\u3000{ThinkingB}なら考えてみろ、ダックが{FearA}母親なしで育つことを！",
+      "status": "Machine"
+    },
+    {
+      "id": 310624382,
+      "src": "8330f7273c9f",
+      "ja": "{DisgustA}何があったんだ、ブレンダ？\u3000{ThinkingB}あんたたちは、どう見ても賢い一家だった！\u3000{SadB}どうしてこんなことになった！？",
+      "status": "Machine"
+    },
+    {
+      "id": 310624383,
+      "src": "60b14726f1c8",
+      "ja": "{AngryA}こういう物を取ってあるのは、{DisgustB}幸せだったころを思い出すためだろう！\u3000{AngryC}こんなことで、その思い出を汚すな！！",
+      "status": "Machine"
+    },
+    {
+      "id": 310624384,
+      "src": "67948053e449",
+      "ja": "{SadB}この酪農場はあんたの誇りだったはずだ！\u3000{AngryC}それを、こんなにしてしまって！！",
+      "status": "Machine"
+    },
+    {
+      "id": 310624390,
+      "src": "c2d361cd8011",
+      "ja": "{SadA}旦那さんのことを考えろ、ブレンダ！\u3000{AngryB}彼が望んだと思うか？\u3000{SadB}自分の酪農場が……{FearA}屠殺場にされるのを！？",
+      "status": "Machine"
+    },
+    {
+      "id": 310624392,
+      "src": "8330f7273c9f",
+      "ja": "{DisgustA}何があったんだ、ブレンダ？\u3000{ThinkingB}あんたたちは、どう見ても賢い一家だった！\u3000{SadB}どうしてこんなことになった！？",
+      "status": "Machine"
+    },
+    {
+      "id": 310624393,
+      "src": "67948053e449",
+      "ja": "{SadB}この酪農場はあんたの誇りだったはずだ！\u3000{AngryC}それを、こんなにしてしまって！！",
+      "status": "Machine"
+    },
+    {
+      "id": 310624399,
+      "src": "983c26aafd4c",
+      "ja": "下がって！",
+      "status": "Machine"
+    },
+    {
+      "id": 310624406,
+      "src": "eeb023bd8829",
+      "ja": "この人を殺すわよ、リー！",
+      "status": "Machine"
+    },
+    {
+      "id": 310624410,
+      "src": "ec54aa4468c2",
+      "ja": "いいから止まって！",
+      "status": "Machine"
+    },
+    {
+      "id": 310624412,
+      "src": "9a84ec97590e",
+      "ja": "止まって！\u3000本気よ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310624413,
+      "src": "7bfbff85e115",
+      "ja": "こんなこと、やめて……",
+      "status": "Machine"
+    },
+    {
+      "id": 310624414,
+      "src": "3431a1c9e6c0",
+      "ja": "ブレンダ、お願い……",
+      "status": "Machine"
+    },
+    {
+      "id": 310624417,
+      "src": "c01e0301cc0d",
+      "ja": "ブレンダ、なあ、よせ。本当はこんなことしたくないはずだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310624418,
+      "src": "59eefc52f942",
+      "ja": "リー、お願いだから、それ以上一歩も近づかないで！",
+      "status": "Machine"
+    },
+    {
+      "id": 310624419,
+      "src": "0ef90e4695e3",
+      "ja": "もう出ていって、私たちのことはほっといて！",
+      "status": "Machine"
+    },
+    {
+      "id": 310624422,
+      "src": "7c84db7c5a5d",
+      "ja": "銃を下ろせ、このクソ女！！",
+      "status": "Machine"
+    },
+    {
+      "id": 310624423,
+      "src": "f4eef895251b",
+      "ja": "お前ら全員殺してやる！\u3000一人残らずだ！！",
+      "status": "Machine"
+    },
+    {
+      "id": 310624424,
+      "src": "687cdecc73dc",
+      "ja": "あんたにそんな度胸はない！",
+      "status": "Machine"
+    },
+    {
+      "id": 310624425,
+      "src": "c9ed16206676",
+      "ja": "あんたにそんな度胸はない！",
+      "status": "Machine"
+    },
+    {
+      "id": 310624426,
+      "src": "af22baf44f1c",
+      "ja": "お前ら全員殺してやる！",
+      "status": "Machine"
+    },
+    {
+      "id": 310624427,
+      "src": "e51eaae1107e",
+      "ja": "銃を下ろせ、このクソ女！！",
+      "status": "Machine"
+    },
+    {
+      "id": 310624428,
+      "src": "d2af4b67456a",
+      "ja": "お願い、放して……",
+      "status": "Machine"
+    },
+    {
+      "id": 310624429,
+      "src": "eeb023bd8829",
+      "ja": "この人を殺すわよ、リー！",
+      "status": "Machine"
+    },
+    {
+      "id": 310624430,
+      "src": "e080d500d63a",
+      "ja": "{FearA}自分が何をしてるか、よく考えろ。{SadC}こんな終わり方をしなくてもいいはずだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310624431,
+      "src": "eeb023bd8829",
+      "ja": "この人を殺すわよ、リー！",
+      "status": "Machine"
+    },
+    {
+      "id": 310624432,
+      "src": "7bfbff85e115",
+      "ja": "こんなこと、やめて……",
+      "status": "Machine"
+    },
+    {
+      "id": 310624433,
+      "src": "c2d361cd8011",
+      "ja": "{SadA}旦那さんのことを考えろ、ブレンダ！\u3000{AngryB}彼が望んだと思うか？\u3000{SadB}自分の酪農場が……{FearA}屠殺場にされるのを！？",
+      "status": "Machine"
+    },
+    {
+      "id": 310624434,
+      "src": "d924f388a63a",
+      "ja": "お願い、この人の言うことを聞いて！",
+      "status": "Machine"
+    },
+    {
+      "id": 310624435,
+      "src": "61f9413db7df",
+      "ja": "本当にやるわよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310624436,
+      "src": "e7d02930c311",
+      "ja": "{AngryB}放してやれ、ブレンダ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310624437,
+      "src": "b9c12c581b71",
+      "ja": "お願い……",
+      "status": "Machine"
+    },
+    {
+      "id": 310624438,
+      "src": "8330f7273c9f",
+      "ja": "{DisgustA}何があったんだ、ブレンダ？\u3000{ThinkingB}あんたたちは、どう見ても賢い一家だった！\u3000{SadB}どうしてこんなことになった！？",
+      "status": "Machine"
+    },
+    {
+      "id": 310624439,
+      "src": "ec54aa4468c2",
+      "ja": "いいから止まって！",
+      "status": "Machine"
+    },
+    {
+      "id": 310624440,
+      "src": "3431a1c9e6c0",
+      "ja": "ブレンダ、お願い……",
+      "status": "Machine"
+    },
+    {
+      "id": 310624442,
+      "src": "ec54aa4468c2",
+      "ja": "いいから止まって！",
+      "status": "Machine"
+    },
+    {
+      "id": 310624443,
+      "src": "9a84ec97590e",
+      "ja": "止まって！\u3000本気よ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310624444,
+      "src": "67948053e449",
+      "ja": "{SadB}この酪農場はあんたの誇りだったはずだ！\u3000{AngryC}それを、こんなにしてしまって！！",
+      "status": "Machine"
+    },
+    {
+      "id": 310624445,
+      "src": "07fa20403b09",
+      "ja": "こんな終わり方をしなくていい。",
+      "status": "Machine"
+    },
+    {
+      "id": 310624446,
+      "src": "ba954a87b7c3",
+      "ja": "旦那さんのことを考えろ、ブレンダ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310624447,
+      "src": "9810830129e0",
+      "ja": "放してやれ、ブレンダ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310624448,
+      "src": "996eac2837a9",
+      "ja": "どうしてこんなことになった！？",
+      "status": "Machine"
+    },
+    {
+      "id": 310624450,
+      "src": "21ddc79b63b4",
+      "ja": "頼む、これ以上ひどくしないでくれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310624451,
+      "src": "3fed82439c1d",
+      "ja": "この酪農場はあんたの誇りだったはずだ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310624452,
+      "src": "7bf2fb2ab6d6",
+      "ja": "頼む、これ以上ひどくしないでくれ。",
+      "status": "Machine"
+    }
+  ]
+}

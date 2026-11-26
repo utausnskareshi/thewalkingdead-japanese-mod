@@ -1,0 +1,1429 @@
+{
+  "schema": 1,
+  "set": "WalkingDeadM102",
+  "landb": "env_johnshouseinteriormain_flashback_english.landb",
+  "entries": [
+    {
+      "id": 374587393,
+      "src": "c40a0500b3e6",
+      "ja": "{SadA}二人とも？",
+      "status": "Machine"
+    },
+    {
+      "id": 374587394,
+      "src": "e4ece37e361c",
+      "ja": "{FearA}ここにいるの？",
+      "status": "Machine"
+    },
+    {
+      "id": 374587395,
+      "src": "a865d637c3f5",
+      "ja": "{InquireA}あれ……",
+      "status": "Machine"
+    },
+    {
+      "id": 374587399,
+      "src": "be13c9357cbb",
+      "ja": "{SadA}全部置いていったの？",
+      "status": "Machine"
+    },
+    {
+      "id": 374587401,
+      "src": "491169479039",
+      "ja": "{FearA}もしもし？",
+      "status": "Machine"
+    },
+    {
+      "id": 374587402,
+      "src": "c43463660ccb",
+      "ja": "ああ、よかった！",
+      "status": "Machine"
+    },
+    {
+      "id": 374587403,
+      "src": "a04386481ab6",
+      "ja": "ミショーン！\u3000ドナよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374587404,
+      "src": "db8519ade1be",
+      "ja": "{ShockA}ドナ！？",
+      "status": "Machine"
+    },
+    {
+      "id": 374587405,
+      "src": "0332fc8246eb",
+      "ja": "あの子たち、そっちにいる？",
+      "status": "Machine"
+    },
+    {
+      "id": 374587406,
+      "src": "6a01456e5263",
+      "ja": "どこにいるのか、わからないの！",
+      "status": "Machine"
+    },
+    {
+      "id": 374587407,
+      "src": "11d82a2fa049",
+      "ja": "誰も電話に出ないの。",
+      "status": "Machine"
+    },
+    {
+      "id": 374587408,
+      "src": "2f69663a32bf",
+      "ja": "回線も半分はつながらないし。",
+      "status": "Machine"
+    },
+    {
+      "id": 374587409,
+      "src": "6e1600e0eb3c",
+      "ja": "あの子たちのお父さんに、連絡しようとしてたの。",
+      "status": "Machine"
+    },
+    {
+      "id": 374587410,
+      "src": "48f1a6c78d3c",
+      "ja": "さっきドミニクと話したんだけど、そしたら――",
+      "status": "Machine"
+    },
+    {
+      "id": 374587411,
+      "src": "4cc62d092218",
+      "ja": "悲鳴が聞こえたの！\u3000ああ、もう、ひどかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 374587412,
+      "src": "3d20f9c7756e",
+      "ja": "ドミニクだったのか誰だったのか、わからないけど――ああ、ミショーン――すごく怯えた声だった！",
+      "status": "Machine"
+    },
+    {
+      "id": 374587413,
+      "src": "a16040953be0",
+      "ja": "あの子たちも。",
+      "status": "Machine"
+    },
+    {
+      "id": 374587414,
+      "src": "ec5986ded308",
+      "ja": "泣いてた。ただ泣いてたの。",
+      "status": "Machine"
+    },
+    {
+      "id": 374587415,
+      "src": "8152714c4f40",
+      "ja": "聞いていられなかった！",
+      "status": "Machine"
+    },
+    {
+      "id": 374587416,
+      "src": "afff89fce5a0",
+      "ja": "かわいそうに！\u3000きっと怖くてたまらないはず。",
+      "status": "Machine"
+    },
+    {
+      "id": 374587419,
+      "src": "b268dfae5877",
+      "ja": "あの子たちを見つけなきゃ！",
+      "status": "Machine"
+    },
+    {
+      "id": 374587420,
+      "src": "788cbfd7850c",
+      "ja": "どうしたらいいの？",
+      "status": "Machine"
+    },
+    {
+      "id": 374587421,
+      "src": "dffc4b4af314",
+      "ja": "どこにいるか、見当もつかない。",
+      "status": "Machine"
+    },
+    {
+      "id": 374587422,
+      "src": "45f58d070aee",
+      "ja": "それに、連絡がつかないままだったら……",
+      "status": "Machine"
+    },
+    {
+      "id": 374587423,
+      "src": "f5a5427d1b94",
+      "ja": "わ、私……わからない……",
+      "status": "Machine"
+    },
+    {
+      "id": 374587424,
+      "src": "d1ad6cddf067",
+      "ja": "どこを探せば……",
+      "status": "Machine"
+    },
+    {
+      "id": 374587425,
+      "src": "8a4121b5e7b6",
+      "ja": "ちょっと！\u3000ちょっと！！\u3000何を――",
+      "status": "Machine"
+    },
+    {
+      "id": 374587426,
+      "src": "8ceaedf0263f",
+      "ja": "ああ、お願い！\u3000やめて！\u3000お願い、やめて！",
+      "status": "Machine"
+    },
+    {
+      "id": 374587429,
+      "src": "da7aae725528",
+      "ja": "誰と話してるの？",
+      "status": "Machine"
+    },
+    {
+      "id": 374587430,
+      "src": "6470a8ab2b35",
+      "ja": "誰と話してたの？",
+      "status": "Machine"
+    },
+    {
+      "id": 374587431,
+      "src": "6470a8ab2b35",
+      "ja": "誰と話してたの？",
+      "status": "Machine"
+    },
+    {
+      "id": 374587432,
+      "src": "33718c7e4092",
+      "ja": "ドナ！",
+      "status": "Machine"
+    },
+    {
+      "id": 374587433,
+      "src": "179ea35b847c",
+      "ja": "今すぐそこから逃げて！",
+      "status": "Machine"
+    },
+    {
+      "id": 374587434,
+      "src": "0ea56246481e",
+      "ja": "ドナーッ！！！",
+      "status": "Machine"
+    },
+    {
+      "id": 374587435,
+      "src": "b37f49273375",
+      "ja": "ねえ……大丈夫？",
+      "status": "Machine"
+    },
+    {
+      "id": 374587436,
+      "src": "dffd4b76d7ec",
+      "ja": "ドナって誰？",
+      "status": "Machine"
+    },
+    {
+      "id": 374587437,
+      "src": "da7aae725528",
+      "ja": "誰と話してるの？",
+      "status": "Machine"
+    },
+    {
+      "id": 374587438,
+      "src": "a42d78796bfd",
+      "ja": "そこを動かないで。",
+      "status": "Machine"
+    },
+    {
+      "id": 374587439,
+      "src": "966cd0047d0b",
+      "ja": "そっちへ行く。",
+      "status": "Machine"
+    },
+    {
+      "id": 374587440,
+      "src": "f25a9e49b3b5",
+      "ja": "私はここで探し続ける――",
+      "status": "Machine"
+    },
+    {
+      "id": 374587441,
+      "src": "fc7ed7b68999",
+      "ja": "私……",
+      "status": "Machine"
+    },
+    {
+      "id": 374587443,
+      "src": "056f8ae73b1b",
+      "ja": "どうしたらいいのかわからない――",
+      "status": "Machine"
+    },
+    {
+      "id": 374587444,
+      "src": "ca31bf5de76d",
+      "ja": "待って。",
+      "status": "Machine"
+    },
+    {
+      "id": 374587445,
+      "src": "e5d64dc9d79d",
+      "ja": "ちょっと待って――",
+      "status": "Machine"
+    },
+    {
+      "id": 374587446,
+      "src": "881399fd0768",
+      "ja": "{FearA}ドナ……{WorryA}あの人、何て言ったの？",
+      "status": "Machine"
+    },
+    {
+      "id": 374587447,
+      "src": "b63efa735ce1",
+      "ja": "な、何か言ってた……噛まれたとか。",
+      "status": "Machine"
+    },
+    {
+      "id": 374587448,
+      "src": "afd81bcba29f",
+      "ja": "隣の……そう、隣の人が噛まれたんだって。",
+      "status": "Machine"
+    },
+    {
+      "id": 374587449,
+      "src": "d32fff7319a7",
+      "ja": "ドミニクが手当てしようとしたら、その人に襲いかかられたんだって。",
+      "status": "Machine"
+    },
+    {
+      "id": 374587451,
+      "src": "4dcf7f09d47e",
+      "ja": "{WorryA}ドナ、{WorryB}あの子たちをどこへ連れていくはずだったの？",
+      "status": "Machine"
+    },
+    {
+      "id": 374587452,
+      "src": "d8e4b4ef9e31",
+      "ja": "ここよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374587453,
+      "src": "c19360979019",
+      "ja": "街の外の、私の家に。",
+      "status": "Machine"
+    },
+    {
+      "id": 374587454,
+      "src": "5d4c633a98c5",
+      "ja": "そのほうが安全だと思って。",
+      "status": "Machine"
+    },
+    {
+      "id": 374587455,
+      "src": "a817b48841ca",
+      "ja": "でも、もう何時間も前に着いてなきゃおかしいのに！",
+      "status": "Machine"
+    },
+    {
+      "id": 374587456,
+      "src": "493ff315d749",
+      "ja": "{AngryA}一体なんで私に電話してこなかったの、{WorryA}ドナ？",
+      "status": "Machine"
+    },
+    {
+      "id": 374587457,
+      "src": "98f3302cdb89",
+      "ja": "かけようとはしたのよ、ミショーン。",
+      "status": "Machine"
+    },
+    {
+      "id": 374587458,
+      "src": "ff491de71ef6",
+      "ja": "つながらないって言ってた！",
+      "status": "Machine"
+    },
+    {
+      "id": 374587459,
+      "src": "1b5279201496",
+      "ja": "{FearA}私……",
+      "status": "Machine"
+    },
+    {
+      "id": 374587460,
+      "src": "505448dc6a45",
+      "ja": "{WorryB}あの子たちを、ずっと探してる。",
+      "status": "Machine"
+    },
+    {
+      "id": 374587461,
+      "src": "762c20b866b7",
+      "ja": "私もよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374587462,
+      "src": "1b7bde19bdfc",
+      "ja": "ああ、どうか無事でいて。",
+      "status": "Machine"
+    },
+    {
+      "id": 374587465,
+      "src": "7c8b7ece1162",
+      "ja": "{FearA}何か……{WorryB}何かよくないことが、ここで起きた。",
+      "status": "Machine"
+    },
+    {
+      "id": 374587466,
+      "src": "e9ca6daf9dae",
+      "ja": "{FearA}そこらじゅう血だらけ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374587467,
+      "src": "710f26a558f1",
+      "ja": "何ですって？",
+      "status": "Machine"
+    },
+    {
+      "id": 374587468,
+      "src": "9d9535dc62bf",
+      "ja": "{WorryA}いや、{FearA}一緒じゃない。",
+      "status": "Machine"
+    },
+    {
+      "id": 374587469,
+      "src": "3132bfc90411",
+      "ja": "{WorryA}ここには私一人。",
+      "status": "Machine"
+    },
+    {
+      "id": 374587470,
+      "src": "4b392c184339",
+      "ja": "誰も出ないから、私てっきり……",
+      "status": "Machine"
+    },
+    {
+      "id": 374587471,
+      "src": "e77cc3a0c61c",
+      "ja": "ああ、口にもしたくない。",
+      "status": "Machine"
+    },
+    {
+      "id": 374587472,
+      "src": "7f1fd55c755f",
+      "ja": "はーい、こちらミショーン。メッセージをどうぞ、ピーッというトーンの後で。あ、韻を踏んじゃった。",
+      "status": "Machine"
+    },
+    {
+      "id": 374587473,
+      "src": "da091a47c55b",
+      "ja": "はーい、こちらミショーン。ピーッという音の後に、メッセージをどうぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374587474,
+      "src": "a558d96760e1",
+      "ja": "{FearA}私に電話してくれてたんだ……",
+      "status": "Machine"
+    },
+    {
+      "id": 374587475,
+      "src": "22641bb7030f",
+      "ja": "{WorryA}なんで気づかなかったんだろう？",
+      "status": "Machine"
+    },
+    {
+      "id": 374587476,
+      "src": "66edee3a02f1",
+      "ja": "{AngryA}ちくしょう。",
+      "status": "Machine"
+    },
+    {
+      "id": 374587477,
+      "src": "3890b20298fb",
+      "ja": "ちょっと！\u3000止まって！",
+      "status": "Machine"
+    },
+    {
+      "id": 374587478,
+      "src": "34621f0d50c8",
+      "ja": "待って！",
+      "status": "Machine"
+    },
+    {
+      "id": 374587480,
+      "src": "6ebe970ca47f",
+      "ja": "来ないで……それ以上近づかないで！",
+      "status": "Machine"
+    },
+    {
+      "id": 374587481,
+      "src": "4124674826a7",
+      "ja": "下がって……下がってて。",
+      "status": "Machine"
+    },
+    {
+      "id": 374587482,
+      "src": "5aba19682900",
+      "ja": "私たちには……",
+      "status": "Machine"
+    },
+    {
+      "id": 374587483,
+      "src": "2431fe6ce7b8",
+      "ja": "あまり時間がないの……",
+      "status": "Machine"
+    },
+    {
+      "id": 374587484,
+      "src": "0dac8be4f885",
+      "ja": "いや……",
+      "status": "Machine"
+    },
+    {
+      "id": 374587486,
+      "src": "6470a8ab2b35",
+      "ja": "誰と話してたの？",
+      "status": "Machine"
+    },
+    {
+      "id": 374587487,
+      "src": "184ca6c6d8a6",
+      "ja": "小さな女の子を二人、見なかった？",
+      "status": "Machine"
+    },
+    {
+      "id": 374587488,
+      "src": "8f18a9838a89",
+      "ja": "私の娘たち。ここで父親と暮らしてた。",
+      "status": "Machine"
+    },
+    {
+      "id": 374587489,
+      "src": "a59e3e5dc1bc",
+      "ja": "ああ……ええ。ええ、知ってる。",
+      "status": "Machine"
+    },
+    {
+      "id": 374587490,
+      "src": "c0bb407a2056",
+      "ja": "知ってるの？",
+      "status": "Machine"
+    },
+    {
+      "id": 374587491,
+      "src": "3c469b9efb85",
+      "ja": "エ……エロディ。それと……コレット？",
+      "status": "Machine"
+    },
+    {
+      "id": 374587492,
+      "src": "06184f6ee2f0",
+      "ja": "そう！",
+      "status": "Machine"
+    },
+    {
+      "id": 374587493,
+      "src": "60c3c4477a40",
+      "ja": "でも、見かけてはいない。",
+      "status": "Machine"
+    },
+    {
+      "id": 374587494,
+      "src": "60ba17ea66cc",
+      "ja": "ねえ、私たち……本当にここにいちゃまずいの、わかる？",
+      "status": "Machine"
+    },
+    {
+      "id": 374587495,
+      "src": "3f366cadf6d6",
+      "ja": "あいつらに見つかる……",
+      "status": "Machine"
+    },
+    {
+      "id": 374587496,
+      "src": "cb555d8ca2a0",
+      "ja": "中に戻るのも、やっとだったのに……",
+      "status": "Machine"
+    },
+    {
+      "id": 374587497,
+      "src": "32bdb52cbe60",
+      "ja": "どうして娘たちを知ってるの？",
+      "status": "Machine"
+    },
+    {
+      "id": 374587498,
+      "src": "8983b3e67c03",
+      "ja": "ご近所だから。",
+      "status": "Machine"
+    },
+    {
+      "id": 374587499,
+      "src": "7288c5fee04d",
+      "ja": "夫と何度か、子守りをしたの。",
+      "status": "Machine"
+    },
+    {
+      "id": 374587500,
+      "src": "b2113c6b07f3",
+      "ja": "いい子たちよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374587502,
+      "src": "10e619846102",
+      "ja": "最後に見たのはいつ？",
+      "status": "Machine"
+    },
+    {
+      "id": 374587503,
+      "src": "4e2c8b160709",
+      "ja": "今朝。",
+      "status": "Machine"
+    },
+    {
+      "id": 374587504,
+      "src": "64ee7f85545e",
+      "ja": "避難命令が出る前。",
+      "status": "Machine"
+    },
+    {
+      "id": 374587505,
+      "src": "d1b0c0652a24",
+      "ja": "どこへ行ったと思う？",
+      "status": "Machine"
+    },
+    {
+      "id": 374587506,
+      "src": "7fee0f95ba0a",
+      "ja": "知るわけないでしょ？",
+      "status": "Machine"
+    },
+    {
+      "id": 374587507,
+      "src": "c4da7a6b515b",
+      "ja": "誰がどこにいるのかもわからない。",
+      "status": "Machine"
+    },
+    {
+      "id": 374587508,
+      "src": "00ae755bdfaf",
+      "ja": "みんなはどこへ行ったの？",
+      "status": "Machine"
+    },
+    {
+      "id": 374587509,
+      "src": "2b6d157d0b23",
+      "ja": "人が来たの――警察か、軍か、知らないけど。建物の人を全員避難させた。",
+      "status": "Machine"
+    },
+    {
+      "id": 374587512,
+      "src": "60ba17ea66cc",
+      "ja": "ねえ、私たち……本当にここにいちゃまずいの、わかる？",
+      "status": "Machine"
+    },
+    {
+      "id": 374587513,
+      "src": "3f366cadf6d6",
+      "ja": "あいつらに見つかる……",
+      "status": "Machine"
+    },
+    {
+      "id": 374587514,
+      "src": "d992f96c75b0",
+      "ja": "中に戻るのも、やっとだったのに……",
+      "status": "Machine"
+    },
+    {
+      "id": 374587515,
+      "src": "32d8da7ee3b0",
+      "ja": "どこへ？\u3000どこへ避難させられたの？",
+      "status": "Machine"
+    },
+    {
+      "id": 374587516,
+      "src": "4e8b9c8ea4a2",
+      "ja": "ニュースだと、ダウンタウンに避難の検問所があるって。",
+      "status": "Machine"
+    },
+    {
+      "id": 374587517,
+      "src": "eff49f96fe83",
+      "ja": "私なら、さっさと街から逃げ出すけど。",
+      "status": "Machine"
+    },
+    {
+      "id": 374587518,
+      "src": "b588ab89ad89",
+      "ja": "建物の人はみんな逃げられたの？",
+      "status": "Machine"
+    },
+    {
+      "id": 374587519,
+      "src": "44026a914d41",
+      "ja": "いいえ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374587520,
+      "src": "24641fb80712",
+      "ja": "あの……あの化け物が、階段に入り込んだの。",
+      "status": "Machine"
+    },
+    {
+      "id": 374587521,
+      "src": "ccf102ab9fe3",
+      "ja": "出るなら非常階段を使って……残ってるものは、見ないほうがいい。",
+      "status": "Machine"
+    },
+    {
+      "id": 374587522,
+      "src": "8d1c67e6dc9b",
+      "ja": "避難したのはどのくらい前？",
+      "status": "Machine"
+    },
+    {
+      "id": 374587523,
+      "src": "9b9061fa4890",
+      "ja": "二、三時間前。",
+      "status": "Machine"
+    },
+    {
+      "id": 374587524,
+      "src": "46f220a242ef",
+      "ja": "ちょうど入れ違いね。",
+      "status": "Machine"
+    },
+    {
+      "id": 374587525,
+      "src": "e10f68a5a03f",
+      "ja": "無事に出られたならだけど。",
+      "status": "Machine"
+    },
+    {
+      "id": 374587526,
+      "src": "3ce208c5d461",
+      "ja": "それ、何を持ってるの？",
+      "status": "Machine"
+    },
+    {
+      "id": 374587527,
+      "src": "5fd98f38ebcc",
+      "ja": "赤ちゃんの……赤ちゃんの薬。取りに戻ってきたの。",
+      "status": "Machine"
+    },
+    {
+      "id": 374587528,
+      "src": "6c16363a1a6b",
+      "ja": "すごい熱なの。",
+      "status": "Machine"
+    },
+    {
+      "id": 374587529,
+      "src": "2fc7b5472142",
+      "ja": "あなたには関係ない。",
+      "status": "Machine"
+    },
+    {
+      "id": 374587530,
+      "src": "b721e7d7098c",
+      "ja": "こんなところで、ぐずぐずしてられない……",
+      "status": "Machine"
+    },
+    {
+      "id": 374587531,
+      "src": "5dbdd160e8ac",
+      "ja": "逃げられるうちに逃げて。",
+      "status": "Machine"
+    },
+    {
+      "id": 374587532,
+      "src": "6470a8ab2b35",
+      "ja": "誰と話してたの？",
+      "status": "Machine"
+    },
+    {
+      "id": 374587533,
+      "src": "4da4051fed0d",
+      "ja": "聞いて、助けてほしい。",
+      "status": "Machine"
+    },
+    {
+      "id": 374587534,
+      "src": "1f3ee8b61ef3",
+      "ja": "わ……私には助けられない。",
+      "status": "Machine"
+    },
+    {
+      "id": 374587537,
+      "src": "b3907b04db7b",
+      "ja": "お願い、行かないで……",
+      "status": "Machine"
+    },
+    {
+      "id": 374587538,
+      "src": "aded61588b94",
+      "ja": "話がしたいだけ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374587539,
+      "src": "9e1156a12963",
+      "ja": "じゃあ話して。早く。",
+      "status": "Machine"
+    },
+    {
+      "id": 374587540,
+      "src": "4e1c1dbe220e",
+      "ja": "私はここから動かない。",
+      "status": "Machine"
+    },
+    {
+      "id": 374587541,
+      "src": "b59140a82a74",
+      "ja": "一歩も近づかない。いい？",
+      "status": "Machine"
+    },
+    {
+      "id": 374587542,
+      "src": "d1f4c255c147",
+      "ja": "みんな……",
+      "status": "Machine"
+    },
+    {
+      "id": 374587543,
+      "src": "525db0be4e70",
+      "ja": "ここの人は、みんな死んだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374587544,
+      "src": "8d17f0404d66",
+      "ja": "{WorryA}ああ、そんな……",
+      "status": "Machine"
+    },
+    {
+      "id": 374587545,
+      "src": "a454b80dd683",
+      "ja": "{FearA}これ、誰の血？",
+      "status": "Machine"
+    },
+    {
+      "id": 374587546,
+      "src": "89d57ac92942",
+      "ja": "{WorryB}いや……{SadA}お願い、お願いだから……",
+      "status": "Machine"
+    },
+    {
+      "id": 374587549,
+      "src": "61622162cdb3",
+      "ja": "ノックする",
+      "status": "Machine"
+    },
+    {
+      "id": 374587550,
+      "src": "712285f8aea6",
+      "ja": "ドアを開ける",
+      "status": "Machine"
+    },
+    {
+      "id": 374587551,
+      "src": "0e71303b4bba",
+      "ja": "見る",
+      "status": "Machine"
+    },
+    {
+      "id": 374587552,
+      "src": "b8ff6a348191",
+      "ja": "いや、ここには私だけ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374587553,
+      "src": "820b5cb9d609",
+      "ja": "あの子たちを探してる。",
+      "status": "Machine"
+    },
+    {
+      "id": 374587554,
+      "src": "e0b65786c6fe",
+      "ja": "何かよくないことが起きた。",
+      "status": "Machine"
+    },
+    {
+      "id": 374587556,
+      "src": "1ac076320889",
+      "ja": "リダイヤルする",
+      "status": "Machine"
+    },
+    {
+      "id": 374587557,
+      "src": "cae4cd39f763",
+      "ja": "戻す",
+      "status": "Machine"
+    },
+    {
+      "id": 374587558,
+      "src": "0e71303b4bba",
+      "ja": "見る",
+      "status": "Machine"
+    },
+    {
+      "id": 374587559,
+      "src": "987da7150a9d",
+      "ja": "手に取る",
+      "status": "Machine"
+    },
+    {
+      "id": 374587560,
+      "src": "ed077f3d8125",
+      "ja": "開ける",
+      "status": "Machine"
+    },
+    {
+      "id": 374587561,
+      "src": "b2659c43c751",
+      "ja": "ファスナーを開ける",
+      "status": "Machine"
+    },
+    {
+      "id": 374587562,
+      "src": "69f689509987",
+      "ja": "触る",
+      "status": "Machine"
+    },
+    {
+      "id": 374587563,
+      "src": "0e71303b4bba",
+      "ja": "見る",
+      "status": "Machine"
+    },
+    {
+      "id": 374587564,
+      "src": "0e71303b4bba",
+      "ja": "見る",
+      "status": "Machine"
+    },
+    {
+      "id": 374587565,
+      "src": "0e71303b4bba",
+      "ja": "見る",
+      "status": "Machine"
+    },
+    {
+      "id": 374587566,
+      "src": "0e71303b4bba",
+      "ja": "見る",
+      "status": "Machine"
+    },
+    {
+      "id": 374587567,
+      "src": "0e71303b4bba",
+      "ja": "見る",
+      "status": "Machine"
+    },
+    {
+      "id": 374587568,
+      "src": "0e71303b4bba",
+      "ja": "見る",
+      "status": "Machine"
+    },
+    {
+      "id": 374587569,
+      "src": "0e71303b4bba",
+      "ja": "見る",
+      "status": "Machine"
+    },
+    {
+      "id": 374587571,
+      "src": "74fd4023b4c9",
+      "ja": "あの人、何て言ったの？",
+      "status": "Machine"
+    },
+    {
+      "id": 374587572,
+      "src": "0afb82ee27b1",
+      "ja": "どこへ連れていくはずだったの？",
+      "status": "Machine"
+    },
+    {
+      "id": 374587573,
+      "src": "bf53db83a9dd",
+      "ja": "なんで電話してこなかったの？",
+      "status": "Machine"
+    },
+    {
+      "id": 374587574,
+      "src": "966cd0047d0b",
+      "ja": "そっちへ行く。",
+      "status": "Machine"
+    },
+    {
+      "id": 374587575,
+      "src": "a4e2f3eeb987",
+      "ja": "探し続ける。",
+      "status": "Machine"
+    },
+    {
+      "id": 374587576,
+      "src": "b49c39594dce",
+      "ja": "どうしたらいいのかわからない。",
+      "status": "Machine"
+    },
+    {
+      "id": 374587577,
+      "src": "eee4e79aa86d",
+      "ja": "［聞き続ける］",
+      "status": "Machine"
+    },
+    {
+      "id": 374587578,
+      "src": "d74e1b5905fc",
+      "ja": "［電話を切る］",
+      "status": "Machine"
+    },
+    {
+      "id": 374587579,
+      "src": "8e8db3ace078",
+      "ja": "ドナ！\u3000そこから逃げて！",
+      "status": "Machine"
+    },
+    {
+      "id": 374587580,
+      "src": "4ce172b390a3",
+      "ja": "［電話に出る］",
+      "status": "Machine"
+    },
+    {
+      "id": 374587581,
+      "src": "92ef9f7227c5",
+      "ja": "［見知らぬ人を追う］",
+      "status": "Machine"
+    },
+    {
+      "id": 374587582,
+      "src": "1b833c92f2c2",
+      "ja": "助けてほしい。",
+      "status": "Machine"
+    },
+    {
+      "id": 374587583,
+      "src": "56a79a03eb34",
+      "ja": "話がしたいだけ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374587585,
+      "src": "908d212a8e24",
+      "ja": "私の娘たちを見なかった？",
+      "status": "Machine"
+    },
+    {
+      "id": 374587586,
+      "src": "23e7941a0eea",
+      "ja": "みんなはどこ？",
+      "status": "Machine"
+    },
+    {
+      "id": 374587587,
+      "src": "027badea7e24",
+      "ja": "何を持ってるの？",
+      "status": "Machine"
+    },
+    {
+      "id": 374587588,
+      "src": "32bdb52cbe60",
+      "ja": "どうして娘たちを知ってるの？",
+      "status": "Machine"
+    },
+    {
+      "id": 374587589,
+      "src": "ca15acef5020",
+      "ja": "最後に見たのはいつ？",
+      "status": "Machine"
+    },
+    {
+      "id": 374587590,
+      "src": "4012a239c048",
+      "ja": "どこへ行ったと思う？",
+      "status": "Machine"
+    },
+    {
+      "id": 374587591,
+      "src": "aba55dea2bb4",
+      "ja": "避難先はどこ？",
+      "status": "Machine"
+    },
+    {
+      "id": 374587592,
+      "src": "5c8b9c1fbbd4",
+      "ja": "みんな逃げられた？",
+      "status": "Machine"
+    },
+    {
+      "id": 374587593,
+      "src": "6a48e0c8cb75",
+      "ja": "それはどのくらい前？",
+      "status": "Machine"
+    },
+    {
+      "id": 374587594,
+      "src": "0e71303b4bba",
+      "ja": "見る",
+      "status": "Machine"
+    },
+    {
+      "id": 374587595,
+      "src": "0e71303b4bba",
+      "ja": "見る",
+      "status": "Machine"
+    },
+    {
+      "id": 374587596,
+      "src": "0e71303b4bba",
+      "ja": "見る",
+      "status": "Machine"
+    },
+    {
+      "id": 374587598,
+      "src": "0e71303b4bba",
+      "ja": "見る",
+      "status": "Machine"
+    },
+    {
+      "id": 374587599,
+      "src": "0e71303b4bba",
+      "ja": "見る",
+      "status": "Machine"
+    },
+    {
+      "id": 374587600,
+      "src": "b66d044181a0",
+      "ja": "引く",
+      "status": "Machine"
+    },
+    {
+      "id": 374587604,
+      "src": "1f67e17cc302",
+      "ja": "コードレス電話の親機",
+      "status": "Machine"
+    },
+    {
+      "id": 374587605,
+      "src": "0d11f18e61b4",
+      "ja": "包丁",
+      "status": "Machine"
+    },
+    {
+      "id": 374587608,
+      "src": "68a700bb13f5",
+      "ja": "飛び散った血",
+      "status": "Machine"
+    },
+    {
+      "id": 374587609,
+      "src": "42e139ac8bb2",
+      "ja": "キャリーケース",
+      "status": "Machine"
+    },
+    {
+      "id": 374587610,
+      "src": "3f84e64ee80f",
+      "ja": "割れた窓",
+      "status": "Machine"
+    },
+    {
+      "id": 374587611,
+      "src": "94861ef8956e",
+      "ja": "絵の具の染み",
+      "status": "Machine"
+    },
+    {
+      "id": 374587612,
+      "src": "903795258a5c",
+      "ja": "たんす",
+      "status": "Machine"
+    },
+    {
+      "id": 374587613,
+      "src": "fbf247e43d37",
+      "ja": "ドア",
+      "status": "Machine"
+    },
+    {
+      "id": 374587614,
+      "src": "51ae9309d025",
+      "ja": "クローゼット",
+      "status": "Machine"
+    },
+    {
+      "id": 374587619,
+      "src": "0e71303b4bba",
+      "ja": "見る",
+      "status": "Machine"
+    },
+    {
+      "id": 374587620,
+      "src": "0e71303b4bba",
+      "ja": "見る",
+      "status": "Machine"
+    },
+    {
+      "id": 374587621,
+      "src": "a6a0d6567c1c",
+      "ja": "{SadA}でも、誰も{FearA}何も食べてない……",
+      "status": "Machine"
+    },
+    {
+      "id": 374587622,
+      "src": "5e70ce8bbf78",
+      "ja": "{InquireA}夕飯？",
+      "status": "Machine"
+    },
+    {
+      "id": 374587623,
+      "src": "0e71303b4bba",
+      "ja": "見る",
+      "status": "Machine"
+    },
+    {
+      "id": 374587628,
+      "src": "8a4121b5e7b6",
+      "ja": "ちょっと！\u3000ちょっと！！\u3000何を――",
+      "status": "Machine"
+    },
+    {
+      "id": 374587629,
+      "src": "8a4121b5e7b6",
+      "ja": "ちょっと！\u3000ちょっと！！\u3000何を――",
+      "status": "Machine"
+    },
+    {
+      "id": 374587630,
+      "src": "8a4121b5e7b6",
+      "ja": "ちょっと！\u3000ちょっと！！\u3000何を――",
+      "status": "Machine"
+    },
+    {
+      "id": 374587631,
+      "src": "d0ae312e457f",
+      "ja": "子ども用ベッド",
+      "status": "Machine"
+    },
+    {
+      "id": 374587632,
+      "src": "8534c527c8ce",
+      "ja": "寝室",
+      "status": "Machine"
+    },
+    {
+      "id": 374587635,
+      "src": "6989596e9bad",
+      "ja": "危害は加えない。",
+      "status": "Machine"
+    },
+    {
+      "id": 374587636,
+      "src": "fbf247e43d37",
+      "ja": "ドア",
+      "status": "Machine"
+    },
+    {
+      "id": 374587637,
+      "src": "e0d242270fda",
+      "ja": "血まみれの包帯",
+      "status": "Machine"
+    },
+    {
+      "id": 374587638,
+      "src": "d4cf6eaff9bd",
+      "ja": "ナイフとフォーク",
+      "status": "Machine"
+    },
+    {
+      "id": 374587639,
+      "src": "80638b127d7f",
+      "ja": "子どものスニーカー",
+      "status": "Machine"
+    },
+    {
+      "id": 374587640,
+      "src": "3c080b85b195",
+      "ja": "絵",
+      "status": "Machine"
+    },
+    {
+      "id": 374587650,
+      "src": "eb0b0c609934",
+      "ja": "大……大丈夫だ、お前たち。",
+      "status": "Machine"
+    },
+    {
+      "id": 374587652,
+      "src": "c0926b25187f",
+      "ja": "大丈夫だ。私がついている。",
+      "status": "Machine"
+    },
+    {
+      "id": 374587653,
+      "src": "276667b6ce26",
+      "ja": "おもちゃ",
+      "status": "Machine"
+    },
+    {
+      "id": 374587654,
+      "src": "90fade6fb78e",
+      "ja": "鏡",
+      "status": "Machine"
+    },
+    {
+      "id": 374587655,
+      "src": "7f7cfe4bdf25",
+      "ja": "シャワーカーテン",
+      "status": "Machine"
+    },
+    {
+      "id": 374587656,
+      "src": "6631641367dc",
+      "ja": "コードレス電話",
+      "status": "Machine"
+    },
+    {
+      "id": 374587659,
+      "src": "f48889357806",
+      "ja": "死体",
+      "status": "Machine"
+    },
+    {
+      "id": 374587660,
+      "src": "0e71303b4bba",
+      "ja": "見る",
+      "status": "Machine"
+    },
+    {
+      "id": 374587661,
+      "src": "0e71303b4bba",
+      "ja": "見る",
+      "status": "Machine"
+    },
+    {
+      "id": 374587662,
+      "src": "0e71303b4bba",
+      "ja": "見る",
+      "status": "Machine"
+    },
+    {
+      "id": 374587663,
+      "src": "a00dedb74e56",
+      "ja": "コレット",
+      "status": "Machine"
+    },
+    {
+      "id": 374587665,
+      "src": "4a41b6fd4ab0",
+      "ja": "家族写真",
+      "status": "Machine"
+    },
+    {
+      "id": 374587666,
+      "src": "0e71303b4bba",
+      "ja": "見る",
+      "status": "Machine"
+    },
+    {
+      "id": 374587667,
+      "src": "e29dd7f12d51",
+      "ja": "エロディ",
+      "status": "Machine"
+    },
+    {
+      "id": 374587668,
+      "src": "719c6a0d31ad",
+      "ja": "焦げた死体",
+      "status": "Machine"
+    },
+    {
+      "id": 374587669,
+      "src": "40735c4153b3",
+      "ja": "ずたずたの死体",
+      "status": "Machine"
+    },
+    {
+      "id": 374587670,
+      "src": "60060d423807",
+      "ja": "テイクアウトの容器",
+      "status": "Machine"
+    },
+    {
+      "id": 374587671,
+      "src": "49be1f7fea1d",
+      "ja": "娘たちの写真",
+      "status": "Machine"
+    },
+    {
+      "id": 374587672,
+      "src": "c3f19c94033a",
+      "ja": "割れた皿と血",
+      "status": "Machine"
+    },
+    {
+      "id": 374587673,
+      "src": "67572ad41ea0",
+      "ja": "携帯に電話をくれてたの？",
+      "status": "Machine"
+    },
+    {
+      "id": 374587674,
+      "src": "b2477365797e",
+      "ja": "シャワーカーテン",
+      "status": "Machine"
+    },
+    {
+      "id": 374587675,
+      "src": "34128e1cd661",
+      "ja": "コレット……？",
+      "status": "Machine"
+    },
+    {
+      "id": 374587676,
+      "src": "412c801a1767",
+      "ja": "エロディ……？",
+      "status": "Machine"
+    },
+    {
+      "id": 374587677,
+      "src": "905acb043351",
+      "ja": "二人とも、ここにいるの？",
+      "status": "Machine"
+    },
+    {
+      "id": 374587678,
+      "src": "9f425e431b8b",
+      "ja": "クソッ、何なの……？",
+      "status": "Machine"
+    },
+    {
+      "id": 374587680,
+      "src": "cfe332d01d4f",
+      "ja": "何なの、これ？",
+      "status": "Machine"
+    },
+    {
+      "id": 374587682,
+      "src": "9d4bc23928d3",
+      "ja": "ここで何があったの？",
+      "status": "Machine"
+    },
+    {
+      "id": 374587684,
+      "src": "4a679b823614",
+      "ja": "コレット。",
+      "status": "Machine"
+    },
+    {
+      "id": 374587685,
+      "src": "f624872d16ca",
+      "ja": "エロディ。",
+      "status": "Machine"
+    }
+  ]
+}

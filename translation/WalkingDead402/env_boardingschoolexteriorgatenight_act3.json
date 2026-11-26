@@ -1,0 +1,811 @@
+{
+  "schema": 1,
+  "set": "WalkingDead402",
+  "landb": "env_boardingschoolexteriorgatenight_act3_english.landb",
+  "entries": [
+    {
+      "id": 396533762,
+      "src": "586ff07667b1",
+      "ja": "いいよ、あいつは任せる。",
+      "status": "Machine"
+    },
+    {
+      "id": 396533763,
+      "src": "ce2869846b7e",
+      "ja": "あいつ。あいつも一緒に来るよね。",
+      "status": "Machine"
+    },
+    {
+      "id": 396533765,
+      "src": "20384e1c199d",
+      "ja": "エイベルね。うん。",
+      "status": "Machine"
+    },
+    {
+      "id": 396533768,
+      "src": "85fec70372b0",
+      "ja": "うん。",
+      "status": "Machine"
+    },
+    {
+      "id": 396533770,
+      "src": "863f476c686c",
+      "ja": "{SurpriseA}{AngryA}あいつは、ファッ……{SurpriseA}あ、あの、{ThinkA}クソ鳥だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396533772,
+      "src": "6a18bcc011ea",
+      "ja": "{SurpriseA}笑いごとじゃないってば。{ConfusedA}クレム、もう。",
+      "status": "Machine"
+    },
+    {
+      "id": 396533775,
+      "src": "6552c8dd9726",
+      "ja": "{ThinkA}もう{SurpriseA}汚い言葉、使っていい？",
+      "status": "Machine"
+    },
+    {
+      "id": 396533776,
+      "src": "9016da8e6859",
+      "ja": "{ThinkA}{AngryA}だめ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396533777,
+      "src": "18efc1bf7b49",
+      "ja": "{SurpriseA}{AngryA}だって、あいつのバカ面に汚い言葉をぶつけてやりたいんだもん。{ThinkA}",
+      "status": "Machine"
+    },
+    {
+      "id": 396533795,
+      "src": "09f9200c637b",
+      "ja": "{body-StandA}{ThinkA}{FaceAccent}何かほかのことを考えなよ。{NormalA}見える{FaceAccent}怪物を数えるとか。",
+      "status": "Machine"
+    },
+    {
+      "id": 396533796,
+      "src": "21193adf61de",
+      "ja": "{Intensity-Low}{SternA}{FaceAccent}さっきと同じ数。",
+      "status": "Machine"
+    },
+    {
+      "id": 396533798,
+      "src": "21ff94aac559",
+      "ja": "{ThinkA}さん……よん……",
+      "status": "Machine"
+    },
+    {
+      "id": 396533799,
+      "src": "acbedc635fa2",
+      "ja": "{NormalA}AJ、エイベルが{FaceAccent}怖くても大丈夫だよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396533800,
+      "src": "d2f5eada156c",
+      "ja": "{FearA}怖い気持ちを{AngryA}{FaceAccent}抑える方法は知ってるでしょ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396533801,
+      "src": "bfe321c6674d",
+      "ja": "{AngryA}外に{FaceAccent}怪物が10匹いる。",
+      "status": "Machine"
+    },
+    {
+      "id": 396533802,
+      "src": "9291967df91d",
+      "ja": "{ConfusedA}あいつなんか怖くない。",
+      "status": "Machine"
+    },
+    {
+      "id": 396533803,
+      "src": "5a4036690b3a",
+      "ja": "{SternA}でも、あいつが来たら、{AngryA}ぼくが予約する。",
+      "status": "Machine"
+    },
+    {
+      "id": 396533804,
+      "src": "77d09c203d9e",
+      "ja": "{body-StandA}{AngryA}{FaceAccent}あいつを{FaceAccent}殺すのは、ぼく。",
+      "status": "Machine"
+    },
+    {
+      "id": 396533805,
+      "src": "cd8b11216bb7",
+      "ja": "{SternA}いい？",
+      "status": "Machine"
+    },
+    {
+      "id": 396533806,
+      "src": "54a9bcf24086",
+      "ja": "{body-StandA}{NormalA}{FaceAccent}いいよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396533807,
+      "src": "fe436f66db06",
+      "ja": "{ConfusedA}{body-StandA}{Intensity-Low}本当？",
+      "status": "Machine"
+    },
+    {
+      "id": 396533808,
+      "src": "08d402468a09",
+      "ja": "{AngryA}うん。どうなるかは{FaceAccent}約束できないけど、{ThinkA}もしできるなら、{AngryA}最初に{FaceAccent}狙うのはAJだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396533810,
+      "src": "fbf0c12986e5",
+      "ja": "{ThinkA}{FaceAccent}わあ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396533811,
+      "src": "c69b1e976c3e",
+      "ja": "{NormalA}何、{FaceAccent}だめって言うと思った？",
+      "status": "Machine"
+    },
+    {
+      "id": 396533812,
+      "src": "19363d85dfec",
+      "ja": "{NormalA}うん。",
+      "status": "Machine"
+    },
+    {
+      "id": 396533813,
+      "src": "e5644e86b8bd",
+      "ja": "{AngryA}{FaceAccent}まだ大人じゃないでしょ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396533814,
+      "src": "9807b586546b",
+      "ja": "{SternA}でも、もうすぐだもん。",
+      "status": "Machine"
+    },
+    {
+      "id": 396533815,
+      "src": "87822903afb0",
+      "ja": "{HappyA}ぼく、もう{FaceAccent}大人だから。",
+      "status": "Machine"
+    },
+    {
+      "id": 396533816,
+      "src": "14ba0315854e",
+      "ja": "だめ。危険すぎる。",
+      "status": "Machine"
+    },
+    {
+      "id": 396533822,
+      "src": "7f89aaf9bd2a",
+      "ja": "{body-StandA}{AngryA}だめだよ、AJ。{FearA}あいつは{FaceAccent}危険すぎる。",
+      "status": "Machine"
+    },
+    {
+      "id": 396533823,
+      "src": "6c088093896a",
+      "ja": "{PoutA}{Intensity-Low}でも――",
+      "status": "Machine"
+    },
+    {
+      "id": 396533824,
+      "src": "3a991df9b880",
+      "ja": "{AngryA}でもじゃない。",
+      "status": "Machine"
+    },
+    {
+      "id": 396533827,
+      "src": "88ffb2803d41",
+      "ja": "{ThinkA}{body-StandA}{Intensity-Low}今は{FaceAccent}12匹いる。",
+      "status": "Machine"
+    },
+    {
+      "id": 396533828,
+      "src": "12653978b0d5",
+      "ja": "{ConfusedA}じゃあ、{NormalA}{FaceAccent}じゃんけんで決めるのは？",
+      "status": "Machine"
+    },
+    {
+      "id": 396533832,
+      "src": "b573fd38fb8e",
+      "ja": "{body-StandA}{Intensity-Low}{AngryA}ぼく、あいつに{FaceAccent}勝てるよ、クレム。",
+      "status": "Machine"
+    },
+    {
+      "id": 396533833,
+      "src": "91bb118f1247",
+      "ja": "だめって言ったでしょ、AJ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396533834,
+      "src": "a5b91a18d76f",
+      "ja": "わかった、それなら公平だね。",
+      "status": "Machine"
+    },
+    {
+      "id": 396533835,
+      "src": "eff98cbd8a5e",
+      "ja": "{body-StandA}{AngryA}AJ、{FaceAccent}だめって言ったでしょ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396533836,
+      "src": "92f575a938f9",
+      "ja": "{NormalA}ほら。",
+      "status": "Machine"
+    },
+    {
+      "id": 396533837,
+      "src": "3a23b54bb256",
+      "ja": "{body-StandA}{PoutA}{Intensity-Low}{FaceAccent}いつまでも、ぼくに{AngryA}だめって{FaceAccent}言えるわけじゃないからね。",
+      "status": "Machine"
+    },
+    {
+      "id": 396533838,
+      "src": "c8ee1a93f5d8",
+      "ja": "{ThinkA}{FaceAccent}今、{AngryA}何て{FaceAccent}言った？",
+      "status": "Machine"
+    },
+    {
+      "id": 396533839,
+      "src": "a20e21a87add",
+      "ja": "{ConfusedA}何でもない。{SternA}{FaceAccent}本気じゃないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396533840,
+      "src": "ec88ec331306",
+      "ja": "{NormalA}{body-StandA}ふうん、{HappyA}そう。ならいいけど。",
+      "status": "Machine"
+    },
+    {
+      "id": 396533841,
+      "src": "115388081cea",
+      "ja": "{HappyA}{FaceAccent}三回勝負ね、{FaceAccent}へなちょこ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396533842,
+      "src": "17c850451647",
+      "ja": "{NormalA}それと、{FaceAccent}取り消しはなしだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396533843,
+      "src": "fd5eb303a338",
+      "ja": "{HappyA}{FaceAccent}へなちょこ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396533844,
+      "src": "1a1485b473f9",
+      "ja": "{AngryA}{Intensity-Low}{body-StandA}わかった、わかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 396533845,
+      "src": "e0812aefd5fc",
+      "ja": "{Intensity-Low}{HappyA}{body-StandA}{FaceAccent}遅すぎ！",
+      "status": "Machine"
+    },
+    {
+      "id": 396533846,
+      "src": "17488ffc38b4",
+      "ja": "［グー］",
+      "status": "Machine"
+    },
+    {
+      "id": 396533847,
+      "src": "d8c1e2faedc5",
+      "ja": "［パー］",
+      "status": "Machine"
+    },
+    {
+      "id": 396533848,
+      "src": "edcdd22ed76d",
+      "ja": "［チョキ］",
+      "status": "Machine"
+    },
+    {
+      "id": 396533849,
+      "src": "70277bfc409b",
+      "ja": "いち。",
+      "status": "Machine"
+    },
+    {
+      "id": 396533851,
+      "src": "1eb32d1ee445",
+      "ja": "に。",
+      "status": "Machine"
+    },
+    {
+      "id": 396533852,
+      "src": "a577a1be8915",
+      "ja": "{ThinkA}{body-StandA}{FaceAccent}{Intensity-Low}あいこ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396533853,
+      "src": "73cd5d5f6723",
+      "ja": "{HappyA}{body-StandA}もう一回ね。",
+      "status": "Machine"
+    },
+    {
+      "id": 396533854,
+      "src": "4a4dad25777a",
+      "ja": "{Intensity-Low}{HappyA}{body-StandA}もらった！",
+      "status": "Machine"
+    },
+    {
+      "id": 396533855,
+      "src": "7b69d13e1eb2",
+      "ja": "{AngryA}{Intensity-Low}{body-StandA}ちぇっ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396533856,
+      "src": "4af86af078e7",
+      "ja": "{HappyA}{body-StandA}わたしの勝ち。",
+      "status": "Machine"
+    },
+    {
+      "id": 396533863,
+      "src": "106538a6f20f",
+      "ja": "{FaceAccent}{NormalA}{body-StandA}{Intensity-Low}もう一回。",
+      "status": "Machine"
+    },
+    {
+      "id": 396533864,
+      "src": "cdd068cbd791",
+      "ja": "{body-StandA}{HappyA}{FaceAccent}じゃん。",
+      "status": "Machine"
+    },
+    {
+      "id": 396533865,
+      "src": "5486294a115f",
+      "ja": "けん。",
+      "status": "Machine"
+    },
+    {
+      "id": 396533866,
+      "src": "03ee7cb975d6",
+      "ja": "ぽん。",
+      "status": "Machine"
+    },
+    {
+      "id": 396533875,
+      "src": "98170b497030",
+      "ja": "{AngryA}{Intensity-Low}{body-StandA}{FaceAccent}ちぇっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 396533876,
+      "src": "de314aa3a2b0",
+      "ja": "{HappyA}{body-StandA}パーは{FaceAccent}グーに勝つ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396533877,
+      "src": "73cd5d5f6723",
+      "ja": "{HappyA}{body-StandA}もう一回ね。",
+      "status": "Machine"
+    },
+    {
+      "id": 396533878,
+      "src": "a577a1be8915",
+      "ja": "{ThinkA}{body-StandA}{FaceAccent}{Intensity-Low}あいこ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396533879,
+      "src": "73cd5d5f6723",
+      "ja": "{HappyA}{body-StandA}もう一回ね。",
+      "status": "Machine"
+    },
+    {
+      "id": 396533880,
+      "src": "a577a1be8915",
+      "ja": "{ThinkA}{body-StandA}{FaceAccent}{Intensity-Low}あいこ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396533881,
+      "src": "206e7d56f2e4",
+      "ja": "{HappyA}{FaceAccent}{Intensity-Low}{body-StandA}チョキの勝ち。",
+      "status": "Machine"
+    },
+    {
+      "id": 396533882,
+      "src": "d85fb3f8747f",
+      "ja": "{HappyA}{body-StandA}そうだね。",
+      "status": "Machine"
+    },
+    {
+      "id": 396533883,
+      "src": "502364755039",
+      "ja": "{HappyA}{body-StandA}{Intensity-Low}{FaceAccent}チョキ、ぶっつぶした。",
+      "status": "Machine"
+    },
+    {
+      "id": 396533884,
+      "src": "366b6d227bc6",
+      "ja": "{HappyA}{body-StandA}わかってる、{FaceAccent}わかってる。",
+      "status": "Machine"
+    },
+    {
+      "id": 396533885,
+      "src": "5afad6636d0c",
+      "ja": "{HappyA}{body-StandA}{FaceAccent}もらった。",
+      "status": "Machine"
+    },
+    {
+      "id": 396533886,
+      "src": "a1eb84da59c4",
+      "ja": "{HappyA}{body-StandA}いち。",
+      "status": "Machine"
+    },
+    {
+      "id": 396533910,
+      "src": "03e6f5a0ec96",
+      "ja": "{HappyA}{body-StandA}それ、{body-X}勝利のダンス？",
+      "status": "Machine"
+    },
+    {
+      "id": 396533911,
+      "src": "0fc7ab63dac4",
+      "ja": "{Intensity-Medium}{HappyA}{body-StandA}そう！",
+      "status": "Machine"
+    },
+    {
+      "id": 396533912,
+      "src": "f595f6b84198",
+      "ja": "{body-X}{HappyA}わかった、AJの勝ち。エイベルを最初に狙うのはAJだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396533913,
+      "src": "b9e4b6b52c4d",
+      "ja": "{HappyA}やった！",
+      "status": "Machine"
+    },
+    {
+      "id": 396533914,
+      "src": "5da42499c573",
+      "ja": "{FaceAccent}{NormalA}でも。",
+      "status": "Machine"
+    },
+    {
+      "id": 396533915,
+      "src": "bf26e2ec245f",
+      "ja": "{ThinkA}どうなるかはわからないし、{FaceAccent}だから――",
+      "status": "Machine"
+    },
+    {
+      "id": 396533916,
+      "src": "69a9ad58a7e5",
+      "ja": "{NormalA}{Intensity-Low}{SternA}ばかな真似はしないよ、クレム。{FaceAccent}約束する。",
+      "status": "Machine"
+    },
+    {
+      "id": 396533920,
+      "src": "e1c95cf45537",
+      "ja": "{AngryC}奴らが{FaceAccent}来る。",
+      "status": "Machine"
+    },
+    {
+      "id": 396533922,
+      "src": "4e1171a5a421",
+      "ja": "{AngryA}よくやったね、AJ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396533925,
+      "src": "0b15dc212fb3",
+      "ja": "{SurpriseA}{body-StandA}{Intensity-Low}本当？",
+      "status": "Machine"
+    },
+    {
+      "id": 396533927,
+      "src": "09b56ca6ab24",
+      "ja": "{NormalA}取り消しはなしだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396533929,
+      "src": "b4be37eba16c",
+      "ja": "{SternA}お願い。",
+      "status": "Machine"
+    },
+    {
+      "id": 396533930,
+      "src": "3f2a9b7f6725",
+      "ja": "{HappyA}準備して。",
+      "status": "Machine"
+    },
+    {
+      "id": 396533931,
+      "src": "906fb6a28cca",
+      "ja": "{AngryA}あいつを{FaceAccent}殺すときは、気をつけるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396533932,
+      "src": "09578682cef6",
+      "ja": "{body-X}ときどき、{body-StandA}ほんとに{FaceAccent}不気味なこと言うよね。",
+      "status": "Machine"
+    },
+    {
+      "id": 396533934,
+      "src": "f3020e5dd8f8",
+      "ja": "{AngryC}{FaceAccent}みんな、準備して！",
+      "status": "Machine"
+    },
+    {
+      "id": 396533935,
+      "src": "a1175ad7273a",
+      "ja": "{NormalA}{Intensity-Low}クレム、{AngryA}何か見える。",
+      "status": "Machine"
+    },
+    {
+      "id": 396533937,
+      "src": "3b5c8b5c2126",
+      "ja": "{ThinkA}{body-StandA}{FaceAccent}ウォーカーじゃなくて？",
+      "status": "Machine"
+    },
+    {
+      "id": 396533938,
+      "src": "dff24d3986d3",
+      "ja": "{SternA}ほら、クレムも見て。",
+      "status": "Machine"
+    },
+    {
+      "id": 396533941,
+      "src": "e9fb094caf3d",
+      "ja": "{AngryA}{body-StandA}あれは{FaceAccent}ウォーカーじゃない。",
+      "status": "Machine"
+    },
+    {
+      "id": 396533942,
+      "src": "e4fb90b51576",
+      "ja": "怖い夢……全部、あいつの夢なんでしょ？",
+      "status": "Machine"
+    },
+    {
+      "id": 396533943,
+      "src": "0a7f69c5397e",
+      "ja": "{AngryA}{FaceAccent}ぼくが勝ったら、クレムは考えを変えて、{SternA}エイベルは{FaceAccent}ぼくが予約ね。",
+      "status": "Machine"
+    },
+    {
+      "id": 396533944,
+      "src": "573628bfd820",
+      "ja": "{NormalA}だから、もう{ThinkA}予約の話はなし。{FaceAccent}いい？",
+      "status": "Machine"
+    },
+    {
+      "id": 396533945,
+      "src": "1b64b46ea23d",
+      "ja": "{PoutA}{body-StandA}{Intensity-Low}わかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 396533946,
+      "src": "1c10b7ee4058",
+      "ja": "{HappyA}うん、でもぼくが{FaceAccent}勝ったもん。",
+      "status": "Machine"
+    },
+    {
+      "id": 396533947,
+      "src": "79994284fa77",
+      "ja": "略奪者たちが……",
+      "status": "Machine"
+    },
+    {
+      "id": 396533948,
+      "src": "7d21e243795a",
+      "ja": "だめ。何度も聞かないの。",
+      "status": "Machine"
+    },
+    {
+      "id": 396533951,
+      "src": "89883ec2bb97",
+      "ja": "{ThinkA}もう、{WorryA}何度も聞かないの。",
+      "status": "Machine"
+    },
+    {
+      "id": 396533952,
+      "src": "3e22bd3f1904",
+      "ja": "ファックでも何でも、どうぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396533953,
+      "src": "5d3e0c902f98",
+      "ja": "「クソ」までならいい。",
+      "status": "Machine"
+    },
+    {
+      "id": 396533954,
+      "src": "7858e3ba8c6e",
+      "ja": "{SurpriseA}もう言ってもいいころだと思うんだけど。{ThinkA}",
+      "status": "Machine"
+    },
+    {
+      "id": 396533955,
+      "src": "c2b6eebaf0d9",
+      "ja": "クレムが言うなら、ぼくだって。",
+      "status": "Machine"
+    },
+    {
+      "id": 396533956,
+      "src": "9af347b87dea",
+      "ja": "{ThinkA}いいよ。{HappyA}でも、Fワードはなし。いい？",
+      "status": "Machine"
+    },
+    {
+      "id": 396533957,
+      "src": "f5d817956b93",
+      "ja": "「クソ」{ThinkA}までが限度。",
+      "status": "Machine"
+    },
+    {
+      "id": 396533958,
+      "src": "89f099f9d98f",
+      "ja": "{NormalA}はい、{HappyA}そこまで。",
+      "status": "Machine"
+    },
+    {
+      "id": 396533959,
+      "src": "18efc1bf7b49",
+      "ja": "{SurpriseA}{AngryA}だって、あいつのバカ面に汚い言葉をぶつけてやりたいんだもん。{ThinkA}",
+      "status": "Machine"
+    },
+    {
+      "id": 396533960,
+      "src": "7eec658e5365",
+      "ja": "{ThinkA}もういいや、ファック。",
+      "status": "Machine"
+    },
+    {
+      "id": 396533961,
+      "src": "07a00a7d1e4b",
+      "ja": "{HappyA}言っちゃいな。ほかのみんなも汚い言葉を使ってるんだから、AJも使えばいい。",
+      "status": "Machine"
+    },
+    {
+      "id": 396533962,
+      "src": "ed94d73f2f3e",
+      "ja": "{SurpriseA}本当に！？{HappyA}",
+      "status": "Machine"
+    },
+    {
+      "id": 396533963,
+      "src": "344437f2da33",
+      "ja": "{HappyC}{AngryA}ぼく、あのファッキンな{AngryC}チンカスのクソファック野郎が、ファッキン大っ嫌い。",
+      "status": "Machine"
+    },
+    {
+      "id": 396533964,
+      "src": "be9d36634398",
+      "ja": "{ShockA}うわっ！\u3000{HappyA}ちょっと言いすぎじゃない？",
+      "status": "Machine"
+    },
+    {
+      "id": 396533966,
+      "src": "be9d36634398",
+      "ja": "{ShockA}うわっ！\u3000{HappyA}ちょっと言いすぎじゃない？",
+      "status": "Machine"
+    },
+    {
+      "id": 396533967,
+      "src": "344437f2da33",
+      "ja": "{HappyC}{AngryA}ぼく、あのファッキンな{AngryC}チンカスのクソファック野郎が、ファッキン大っ嫌い。",
+      "status": "Machine"
+    },
+    {
+      "id": 396533968,
+      "src": "7a970a88bc13",
+      "ja": "だって、本当に嫌いなんだもん。",
+      "status": "Machine"
+    },
+    {
+      "id": 396533969,
+      "src": "d50ee7b4e37d",
+      "ja": "{AngryA}あいつの頭に、でっかいクソをたれてやりたい。{ThinkA}",
+      "status": "Machine"
+    },
+    {
+      "id": 396533970,
+      "src": "8306acfe23e7",
+      "ja": "ちょっと、そんな言い方しないで。",
+      "status": "Machine"
+    },
+    {
+      "id": 396533971,
+      "src": "e72a73c51f60",
+      "ja": "{AngryA}AJ、その言い方は好きじゃない。",
+      "status": "Machine"
+    },
+    {
+      "id": 396533972,
+      "src": "3f6ea33ea23e",
+      "ja": "{WorryA}殺すのは、決して簡単なことでも、楽しいことでもない。軽く考えていいことじゃないんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396533975,
+      "src": "2e0387026b6e",
+      "ja": "{ThinkA}{ConfusedA}マーロンのことがあったから、ぼくがいい子にしてなきゃいけないってこと？{ThinkA}",
+      "status": "Machine"
+    },
+    {
+      "id": 396533976,
+      "src": "0a87b0e952ba",
+      "ja": "{AngryA}{ThinkA}そうじゃなくて、殺すことを{ShockA}そんなふうに考えちゃだめってだけ。{ThinkA}",
+      "status": "Machine"
+    },
+    {
+      "id": 396533980,
+      "src": "7b010fe6512f",
+      "ja": "{ConfusedA}{ThinkA}これからは、{SternA}真剣に考えるって約束する。",
+      "status": "Machine"
+    },
+    {
+      "id": 396533981,
+      "src": "fe851bab0188",
+      "ja": "軽く考えてなんかないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396533982,
+      "src": "b4be37eba16c",
+      "ja": "{SternA}お願い。",
+      "status": "Machine"
+    },
+    {
+      "id": 396533983,
+      "src": "b573fd38fb8e",
+      "ja": "{body-StandA}{Intensity-Low}{AngryA}ぼく、あいつに{FaceAccent}勝てるよ、クレム。",
+      "status": "Machine"
+    },
+    {
+      "id": 396533985,
+      "src": "94aec0449cba",
+      "ja": "{PoutA}{AngryA}ちぇっ、{SurpriseA}ファック。",
+      "status": "Machine"
+    },
+    {
+      "id": 396533986,
+      "src": "63c30b617331",
+      "ja": "{PoutA}{AngryA}ちぇっ、{SurpriseA}クソッ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396533987,
+      "src": "6cbce1e5248d",
+      "ja": "{PoutA}言っていいって言ったじゃん。",
+      "status": "Machine"
+    },
+    {
+      "id": 396533990,
+      "src": "0ba533d7987c",
+      "ja": "{ShockA}あー、それはだめ。{HappyA}「クソファック」にしときなよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396533991,
+      "src": "e9305faccf98",
+      "ja": "わかった。あいつは殺す。それが当然の報いだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396533992,
+      "src": "28d13fb12cea",
+      "ja": "行こう、みんなに知らせなきゃ。",
+      "status": "Machine"
+    }
+  ]
+}

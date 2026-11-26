@@ -1,0 +1,529 @@
+{
+  "schema": 1,
+  "set": "WalkingDead105",
+  "landb": "env_elevatorshaft_english.landb",
+  "entries": [
+    {
+      "id": 316796930,
+      "src": "78f551682d11",
+      "ja": "{ThinkingA}できるだけ静かに進んで、誰もいない階か、いっそ屋上まで行けるか試すしかないね。",
+      "status": "Machine"
+    },
+    {
+      "id": 316796931,
+      "src": "5e0b57079f62",
+      "ja": "{ThinkingB}ああ。先に行ってくれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 316796932,
+      "src": "9563edca53ce",
+      "ja": "{ThinkingA}こいつは、その……車椅子用のスロープってわけじゃねえよな。",
+      "status": "Machine"
+    },
+    {
+      "id": 316796934,
+      "src": "278af42b3e71",
+      "ja": "{NormalB}できるだけ静かに登らなきゃならねえ。いけるか？",
+      "status": "Machine"
+    },
+    {
+      "id": 316796935,
+      "src": "5e0b57079f62",
+      "ja": "{ThinkingB}ああ。先に行ってくれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 316796936,
+      "src": "782f875b6ef7",
+      "ja": "{FearA}やれやれ、まいったな。",
+      "status": "Machine"
+    },
+    {
+      "id": 316796937,
+      "src": "d2eca6455071",
+      "ja": "{SadA}ああ、違うな。まったく違う。",
+      "status": "Machine"
+    },
+    {
+      "id": 316796938,
+      "src": "d133a04307be",
+      "ja": "{FearA}これは、その……なかなかの難関だね。",
+      "status": "Machine"
+    },
+    {
+      "id": 316796939,
+      "src": "132af5bd4a1b",
+      "ja": "{ThinkingB}ああ、まったくだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 316796940,
+      "src": "45e387fdf467",
+      "ja": "{SadA}だ、大丈夫そう？",
+      "status": "Machine"
+    },
+    {
+      "id": 316796941,
+      "src": "5e0b57079f62",
+      "ja": "{ThinkingB}ああ。先に行ってくれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 316796942,
+      "src": "888f064189e3",
+      "ja": "{SadB}さて、行くとするか。",
+      "status": "Machine"
+    },
+    {
+      "id": 316796954,
+      "src": "102af7d45be9",
+      "ja": "よし、登るぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 316796955,
+      "src": "40ba17b9699d",
+      "ja": "{SadA}あんた、それで登れそう？",
+      "status": "Machine"
+    },
+    {
+      "id": 316796958,
+      "src": "78f551682d11",
+      "ja": "{ThinkingA}できるだけ静かに進んで、誰もいない階か、いっそ屋上まで行けるか試すしかないね。",
+      "status": "Machine"
+    },
+    {
+      "id": 316796968,
+      "src": "ad29960e8142",
+      "ja": "{NormalB}いいね。",
+      "status": "Machine"
+    },
+    {
+      "id": 316796969,
+      "src": "5baead5fe681",
+      "ja": "{ThinkingA}安全な出口が見つかるまで、どこまででも登るぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 316796970,
+      "src": "74269d84c711",
+      "ja": "{NormalC}ああ、俺もそう考えてた。",
+      "status": "Machine"
+    },
+    {
+      "id": 316796971,
+      "src": "741d13b94481",
+      "ja": "{AngryA}せいぜい誰も死なせねえようにしろよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 316796972,
+      "src": "3b4a71f44cf7",
+      "ja": "{SadA}静かに、だね。わかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 316796973,
+      "src": "e01641ed502e",
+      "ja": "{AngryA}静かにだぞ。それと、安全な出口が見つかるまで登るのをやめるな。",
+      "status": "Machine"
+    },
+    {
+      "id": 316796976,
+      "src": "4663e92e3052",
+      "ja": "ランディ・チューダー。いい男だ。とびきりいい男だ。見事な口ひげ。偉大な人物の一人だよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 316796977,
+      "src": "552be88ca3f1",
+      "ja": "{FearA}みんな、そーっと静かにな……",
+      "status": "Machine"
+    },
+    {
+      "id": 316796978,
+      "src": "49cba6a0ec12",
+      "ja": "{AngryA}しっ……ゆっくりだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 316796979,
+      "src": "515f734c7533",
+      "ja": "{FearB}しーっ……",
+      "status": "Machine"
+    },
+    {
+      "id": 316796983,
+      "src": "63ca02f2a068",
+      "ja": "{AngryA}下、大丈夫か？\u3000静かにだぞ、忘れんなよ？",
+      "status": "Machine"
+    },
+    {
+      "id": 316796984,
+      "src": "880db3994f92",
+      "ja": "{AngryB}下は大丈夫か？\u3000静かにだぞ、いいな？",
+      "status": "Machine"
+    },
+    {
+      "id": 316796985,
+      "src": "ec349c76fc3e",
+      "ja": "{FearA}し、下、大丈夫？",
+      "status": "Machine"
+    },
+    {
+      "id": 316796991,
+      "src": "d85723a1a520",
+      "ja": "{ThinkingA}大したことないさ。腕がもう一本あったって、邪魔になるだけだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 316797003,
+      "src": "28d64ba1d289",
+      "ja": "うう、ちくしょう……上に……戻ら……ないと。",
+      "status": "Machine"
+    },
+    {
+      "id": 316797016,
+      "src": "0e45ff2aa2f1",
+      "ja": "うっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 316797019,
+      "src": "43dade39d42f",
+      "ja": "上に明かりが見えるぜ……",
+      "status": "Machine"
+    },
+    {
+      "id": 316797020,
+      "src": "43dade39d42f",
+      "ja": "上に明かりが見える……",
+      "status": "Machine"
+    },
+    {
+      "id": 316797021,
+      "src": "43dade39d42f",
+      "ja": "う、上に明かりが見えるよ……",
+      "status": "Machine"
+    },
+    {
+      "id": 316797026,
+      "src": "a999798bf3dd",
+      "ja": "よし。とっととこのはしごからおさらばしないとな。",
+      "status": "Machine"
+    },
+    {
+      "id": 316797035,
+      "src": "9b6622e20707",
+      "ja": "クソッ！",
+      "status": "Machine"
+    },
+    {
+      "id": 316797036,
+      "src": "8466db0ed4f9",
+      "ja": "何だ……？",
+      "status": "Machine"
+    },
+    {
+      "id": 316797041,
+      "src": "dd147668d167",
+      "ja": "クソったれ！",
+      "status": "Machine"
+    },
+    {
+      "id": 316797042,
+      "src": "c437e8c65551",
+      "ja": "危ない！",
+      "status": "Machine"
+    },
+    {
+      "id": 316797043,
+      "src": "78a6a848dd3a",
+      "ja": "危ない！",
+      "status": "Machine"
+    },
+    {
+      "id": 316797044,
+      "src": "845da68bc0d3",
+      "ja": "クソったれ！",
+      "status": "Machine"
+    },
+    {
+      "id": 316797045,
+      "src": "9b0246ec29aa",
+      "ja": "クソッ！",
+      "status": "Machine"
+    },
+    {
+      "id": 316797046,
+      "src": "13dc5173e6d6",
+      "ja": "何だ……？",
+      "status": "Machine"
+    },
+    {
+      "id": 316797047,
+      "src": "1b35134ed54c",
+      "ja": "ふう……しっかり目を開けとかないとな。",
+      "status": "Machine"
+    },
+    {
+      "id": 316797050,
+      "src": "434fc6417972",
+      "ja": "うわ、もう……勘弁してよ……",
+      "status": "Machine"
+    },
+    {
+      "id": 316797051,
+      "src": "37938597d429",
+      "ja": "黙りやがれ、ベン。",
+      "status": "Machine"
+    },
+    {
+      "id": 316797052,
+      "src": "ce5f1d82fa8a",
+      "ja": "ったく……",
+      "status": "Machine"
+    },
+    {
+      "id": 316797053,
+      "src": "6001831d761f",
+      "ja": "ほんと、クソ危なかったね。",
+      "status": "Machine"
+    },
+    {
+      "id": 316797055,
+      "src": "6a67d624abc4",
+      "ja": "うわあああああああっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 316797056,
+      "src": "f490ed146749",
+      "ja": "いやあああ！！！",
+      "status": "Machine"
+    },
+    {
+      "id": 316797060,
+      "src": "9a5ccb3c2313",
+      "ja": "上は大丈夫か？",
+      "status": "Machine"
+    },
+    {
+      "id": 316797061,
+      "src": "06c8d6bc252f",
+      "ja": "ちょっと漏らしちゃったかも。",
+      "status": "Machine"
+    },
+    {
+      "id": 316797062,
+      "src": "b233f49f1199",
+      "ja": "じゃあ、大丈夫ってことだな。",
+      "status": "Machine"
+    },
+    {
+      "id": 316797063,
+      "src": "524c1ca1f8ab",
+      "ja": "危うくクソ漏らすとこだったが、まあな。",
+      "status": "Machine"
+    },
+    {
+      "id": 316797064,
+      "src": "899c621409d6",
+      "ja": "ああ、クソ最高だよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 316797076,
+      "src": "947bf9ae5863",
+      "ja": "ううぅ……",
+      "status": "Machine"
+    },
+    {
+      "id": 316797079,
+      "src": "b625c9b087c8",
+      "ja": "リー！\u3000リー！\u3000嘘でしょ、生きてる？\u3000起きて！",
+      "status": "Machine"
+    },
+    {
+      "id": 316797080,
+      "src": "d40c824f0524",
+      "ja": "生きてる。",
+      "status": "Machine"
+    },
+    {
+      "id": 316797081,
+      "src": "89a0da2b82d6",
+      "ja": "落ちる！",
+      "status": "Machine"
+    },
+    {
+      "id": 316797082,
+      "src": "6afbef9040c5",
+      "ja": "動けない！",
+      "status": "Machine"
+    },
+    {
+      "id": 316797083,
+      "src": "01f683c896f7",
+      "ja": "リー！\u3000クソッ、何やってんだ、相棒！\u3000起きろ！\u3000起きろって！",
+      "status": "Machine"
+    },
+    {
+      "id": 316797084,
+      "src": "2aca19efa0bf",
+      "ja": "ああクソッ、嘘だろ、リー、起きて！\u3000落ちないで、落ちないで、落ちないで！",
+      "status": "Machine"
+    },
+    {
+      "id": 316797085,
+      "src": "4b05c3b2a8d1",
+      "ja": "ううっ……うぐ……",
+      "status": "Machine"
+    },
+    {
+      "id": 316797086,
+      "src": "af9860ed80f6",
+      "ja": "上に……戻ら……ないと……",
+      "status": "Machine"
+    },
+    {
+      "id": 316797087,
+      "src": "2692a767be92",
+      "ja": "生きてる……たぶんな……",
+      "status": "Machine"
+    },
+    {
+      "id": 316797088,
+      "src": "c8e09bcfb1b1",
+      "ja": "落ちる、クソッ、こりゃもうおしまいだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 316797089,
+      "src": "85f3f7a1cbdb",
+      "ja": "動けない、ちくしょう、引っかかってる！",
+      "status": "Machine"
+    },
+    {
+      "id": 316797094,
+      "src": "f2ad5156a129",
+      "ja": "自分で体を引き上げるんだよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 316797095,
+      "src": "cc7044700728",
+      "ja": "そっちまで降りてってやれねえ。自力で上がってこい！",
+      "status": "Machine"
+    },
+    {
+      "id": 316797096,
+      "src": "8f0a316e2f5e",
+      "ja": "自分で上がれる？\u3000やってみなきゃ！",
+      "status": "Machine"
+    },
+    {
+      "id": 316797097,
+      "src": "c4b009cc44d7",
+      "ja": "あんたならできる！",
+      "status": "Machine"
+    },
+    {
+      "id": 316797098,
+      "src": "c92673cbbcb7",
+      "ja": "いけるぞ、リー。",
+      "status": "Machine"
+    },
+    {
+      "id": 316797099,
+      "src": "2f4323b95592",
+      "ja": "体を引き上げて！",
+      "status": "Machine"
+    },
+    {
+      "id": 316797100,
+      "src": "062b54f721f6",
+      "ja": "その調子だ、相棒！",
+      "status": "Machine"
+    },
+    {
+      "id": 316797101,
+      "src": "2a818ba34ed2",
+      "ja": "ほら、上がってこい！",
+      "status": "Machine"
+    },
+    {
+      "id": 316797102,
+      "src": "9a24eeda6d37",
+      "ja": "ほら、やっちまえ、リー。",
+      "status": "Machine"
+    },
+    {
+      "id": 316797103,
+      "src": "e6d243bb4f01",
+      "ja": "がんばって！",
+      "status": "Machine"
+    },
+    {
+      "id": 316797104,
+      "src": "feab87740e82",
+      "ja": "いけるよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 316797105,
+      "src": "2403ed8e51a0",
+      "ja": "リーはめちゃくちゃ強いじゃないか！",
+      "status": "Machine"
+    },
+    {
+      "id": 316797107,
+      "src": "91d504e90e98",
+      "ja": "よくやったね。",
+      "status": "Machine"
+    },
+    {
+      "id": 316797108,
+      "src": "0a0d60157074",
+      "ja": "やったな、相棒。クソ肝が冷えたぜ。",
+      "status": "Machine"
+    },
+    {
+      "id": 316797109,
+      "src": "d4cb45a51a91",
+      "ja": "よかった……もう、マジでちびるかと思ったよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 316797113,
+      "src": "24cfaa211571",
+      "ja": "はしごの段",
+      "status": "Machine"
+    },
+    {
+      "id": 316797114,
+      "src": "7d935f258918",
+      "ja": "つかむ",
+      "status": "Machine"
+    },
+    {
+      "id": 316797115,
+      "src": "0e71303b4bba",
+      "ja": "見る",
+      "status": "Machine"
+    },
+    {
+      "id": 316797129,
+      "src": "0bdc7e6b3ad1",
+      "ja": "{ThinkingA}何言ってんの、リー。",
+      "status": "Machine"
+    },
+    {
+      "id": 316797130,
+      "src": "1b87f11fadab",
+      "ja": "{ThinkingA}クソッ、言うじゃねえか。",
+      "status": "Machine"
+    }
+  ]
+}

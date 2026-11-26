@@ -1,0 +1,343 @@
+{
+  "schema": 1,
+  "set": "WalkingDeadM103",
+  "landb": "env_johnshouseinteriormain103_molotov_english.landb",
+  "entries": [
+    {
+      "id": 374358443,
+      "src": "e7fc516decd9",
+      "ja": "何かでドアを押さえないと！",
+      "status": "Machine"
+    },
+    {
+      "id": 374358499,
+      "src": "ed57068be2c2",
+      "ja": "私もそう思った。",
+      "status": "Machine"
+    },
+    {
+      "id": 374358500,
+      "src": "39305bf6ced7",
+      "ja": "自分の身は自分で守れる。",
+      "status": "Machine"
+    },
+    {
+      "id": 374358501,
+      "src": "32273374b94e",
+      "ja": "心配しすぎだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374358503,
+      "src": "a5334b855d32",
+      "ja": "{WorryA}私もそう思った。{HappyA}一瞬だけね。",
+      "status": "Machine"
+    },
+    {
+      "id": 374358504,
+      "src": "5174ba789fff",
+      "ja": "{HappyA}お前が生きて戻ってきて、本当によかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 374358506,
+      "src": "ad6f17ced264",
+      "ja": "{SchemeA}あのクソみたいな状況から、どうやって抜け出せたんだか。",
+      "status": "Machine"
+    },
+    {
+      "id": 374358508,
+      "src": "58d7bc0a2671",
+      "ja": "{SmugB}あんな死に方なんて、冗談じゃない。",
+      "status": "Machine"
+    },
+    {
+      "id": 374358510,
+      "src": "d942feffba6b",
+      "ja": "{SmugA}自分の身は自分で守れる。",
+      "status": "Machine"
+    },
+    {
+      "id": 374358511,
+      "src": "5174ba789fff",
+      "ja": "{HappyA}お前が生きて戻ってきて、本当によかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 374358513,
+      "src": "03d729d0f313",
+      "ja": "{SmugA}ほら、また私の心配してる。{HappyA}飽きたりしないの？",
+      "status": "Machine"
+    },
+    {
+      "id": 374358516,
+      "src": "db83424cdfd9",
+      "ja": "{SadA}一瞬、もうだめかと思ったぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374358518,
+      "src": "5174ba789fff",
+      "ja": "{HappyA}お前が生きて戻ってきて、本当によかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 374358521,
+      "src": "5174ba789fff",
+      "ja": "{HappyA}お前が生きて戻ってきて、本当によかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 374358524,
+      "src": "e20513c6a6a2",
+      "ja": "弟たちはどこ？",
+      "status": "Machine"
+    },
+    {
+      "id": 374358525,
+      "src": "02bfa14dff5f",
+      "ja": "急いで！",
+      "status": "Machine"
+    },
+    {
+      "id": 374358526,
+      "src": "d683ca93d86b",
+      "ja": "アレックス！\u3000ジェームズ！",
+      "status": "Machine"
+    },
+    {
+      "id": 374358527,
+      "src": "dd147668d167",
+      "ja": "クソッ！",
+      "status": "Machine"
+    },
+    {
+      "id": 374358529,
+      "src": "b796586ec499",
+      "ja": "伏せろ！",
+      "status": "Machine"
+    },
+    {
+      "id": 374358531,
+      "src": "c1ba7a4eaac6",
+      "ja": "中に閉じ込めとけ！",
+      "status": "Machine"
+    },
+    {
+      "id": 374358532,
+      "src": "4b789460ee4e",
+      "ja": "燃やせ！",
+      "status": "Machine"
+    },
+    {
+      "id": 374358533,
+      "src": "aedd83b1ebc3",
+      "ja": "{FearC}ミショーン！\u3000危ない！",
+      "status": "Machine"
+    },
+    {
+      "id": 374358534,
+      "src": "220ca4a48ad1",
+      "ja": "サム！",
+      "status": "Machine"
+    },
+    {
+      "id": 374358535,
+      "src": "69bfa4e15ed2",
+      "ja": "あいつら、あたしたちを丸焼きにする気だよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 374358536,
+      "src": "7bc1f131d93d",
+      "ja": "どうなってるの！？\u3000サム！",
+      "status": "Machine"
+    },
+    {
+      "id": 374358537,
+      "src": "220ca4a48ad1",
+      "ja": "サム！",
+      "status": "Machine"
+    },
+    {
+      "id": 374358538,
+      "src": "b1bb3e8d439d",
+      "ja": "アレックス！\u3000ジェームズ！",
+      "status": "Machine"
+    },
+    {
+      "id": 374358541,
+      "src": "d26982bb383f",
+      "ja": "ママ！？",
+      "status": "Machine"
+    },
+    {
+      "id": 374358550,
+      "src": "96fb96e609ec",
+      "ja": "ママ、どこにいるの？",
+      "status": "Machine"
+    },
+    {
+      "id": 374358551,
+      "src": "fd7f730ecd4a",
+      "ja": "見えないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374358552,
+      "src": "59b569e7184e",
+      "ja": "助けて！",
+      "status": "Machine"
+    },
+    {
+      "id": 374358553,
+      "src": "cf10959051d1",
+      "ja": "お願い！",
+      "status": "Machine"
+    },
+    {
+      "id": 374358559,
+      "src": "4700e235ec2a",
+      "ja": "大丈夫だから！",
+      "status": "Machine"
+    },
+    {
+      "id": 374358560,
+      "src": "e11e77019944",
+      "ja": "どこにいるの！？",
+      "status": "Machine"
+    },
+    {
+      "id": 374358561,
+      "src": "df36cc29e890",
+      "ja": "今行く！",
+      "status": "Machine"
+    },
+    {
+      "id": 374358583,
+      "src": "8efc4a345266",
+      "ja": "コレット！",
+      "status": "Machine"
+    },
+    {
+      "id": 374358584,
+      "src": "b1bbc243be73",
+      "ja": "エロディ！",
+      "status": "Machine"
+    },
+    {
+      "id": 374358585,
+      "src": "df36cc29e890",
+      "ja": "今行く！",
+      "status": "Machine"
+    },
+    {
+      "id": 374358588,
+      "src": "4949c52bf36b",
+      "ja": "今行くからね。",
+      "status": "Machine"
+    },
+    {
+      "id": 374358589,
+      "src": "1aedee192539",
+      "ja": "怖がらないで！",
+      "status": "Machine"
+    },
+    {
+      "id": 374358596,
+      "src": "793204093e04",
+      "ja": "ここから出なきゃ！",
+      "status": "Machine"
+    },
+    {
+      "id": 374358597,
+      "src": "e4edd0f7d97c",
+      "ja": "2階！",
+      "status": "Machine"
+    },
+    {
+      "id": 374358598,
+      "src": "0217318f31fe",
+      "ja": "どこにいるの？",
+      "status": "Machine"
+    },
+    {
+      "id": 374358599,
+      "src": "59b569e7184e",
+      "ja": "助けて！",
+      "status": "Machine"
+    },
+    {
+      "id": 374358600,
+      "src": "903f83ec223b",
+      "ja": "ミショーン！",
+      "status": "Machine"
+    },
+    {
+      "id": 374358601,
+      "src": "795ced3cbf93",
+      "ja": "コレット！\u3000エロディ！",
+      "status": "Machine"
+    },
+    {
+      "id": 374358602,
+      "src": "1de339fb2486",
+      "ja": "ミショーン！？",
+      "status": "Machine"
+    },
+    {
+      "id": 374358603,
+      "src": "893710fcc48c",
+      "ja": "家を囲まれてる！",
+      "status": "Machine"
+    },
+    {
+      "id": 374358604,
+      "src": "a50a3f33f72f",
+      "ja": "{FearA}お前があそこで死んでたら……",
+      "status": "Machine"
+    },
+    {
+      "id": 374358605,
+      "src": "48fd235fbf06",
+      "ja": "{SadB}考えたくもない。",
+      "status": "Machine"
+    },
+    {
+      "id": 374358606,
+      "src": "481d15231838",
+      "ja": "{FearA}撃ってこなくなったぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374358607,
+      "src": "e417d3cd3867",
+      "ja": "指で描いた絵",
+      "status": "Machine"
+    },
+    {
+      "id": 374358608,
+      "src": "fd16c1f32fde",
+      "ja": "おもちゃ",
+      "status": "Machine"
+    },
+    {
+      "id": 374358609,
+      "src": "d25cd1b3cc3e",
+      "ja": "ドールハウス",
+      "status": "Machine"
+    },
+    {
+      "id": 374358610,
+      "src": "fbf247e43d37",
+      "ja": "ドア",
+      "status": "Machine"
+    },
+    {
+      "id": 374358611,
+      "src": "ed57068be2c2",
+      "ja": "私もそう思った。",
+      "status": "Machine"
+    }
+  ]
+}

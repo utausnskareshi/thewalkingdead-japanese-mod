@@ -1,0 +1,571 @@
+{
+  "schema": 1,
+  "set": "WalkingDead404",
+  "landb": "env_boardingschooldorm_act3_english.landb",
+  "entries": [
+    {
+      "id": 396742996,
+      "src": "2add9ff8fb8c",
+      "ja": "{PoutA}残念だな。テンはもう、{SadA}次の絵を描けないんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396742997,
+      "src": "7eb01d6d061c",
+      "ja": "{PoutA}テン、どこにいても、予備のクレヨンがあるといいね。",
+      "status": "Machine"
+    },
+    {
+      "id": 396742999,
+      "src": "7fdfc11f2e87",
+      "ja": "{HappyA}テンって、ほんとに絵がうまいな。",
+      "status": "Machine"
+    },
+    {
+      "id": 396743000,
+      "src": "b839a4fbb34e",
+      "ja": "これは、壁に飾らなきゃ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396743001,
+      "src": "9e105656f82d",
+      "ja": "{ThinkA}ねえ、知ってる？",
+      "status": "Machine"
+    },
+    {
+      "id": 396743002,
+      "src": "34e362d51167",
+      "ja": "{HappyA}ぼくって、すごい芸術家なんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396743003,
+      "src": "4c4c93c7e0e6",
+      "ja": "聞いてる、ロージー？",
+      "status": "Machine"
+    },
+    {
+      "id": 396743004,
+      "src": "ad19b8cc2deb",
+      "ja": "すごいんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396743012,
+      "src": "2c86b98ef0a1",
+      "ja": "{ThinkA}うーん……",
+      "status": "Machine"
+    },
+    {
+      "id": 396743014,
+      "src": "27da54fd45c0",
+      "ja": "もう終わり。",
+      "status": "Machine"
+    },
+    {
+      "id": 396743016,
+      "src": "ae71c95e5318",
+      "ja": "まだ終わってない。",
+      "status": "Machine"
+    },
+    {
+      "id": 396743021,
+      "src": "0e09a339d48a",
+      "ja": "{HappyA}はいはい、わかったって。ほら、入って。",
+      "status": "Machine"
+    },
+    {
+      "id": 396743026,
+      "src": "e87f8e255ea7",
+      "ja": "今行く。",
+      "status": "Machine"
+    },
+    {
+      "id": 396743028,
+      "src": "3cf96efa3e39",
+      "ja": "元は、誰だったんだろう。",
+      "status": "Machine"
+    },
+    {
+      "id": 396743029,
+      "src": "a1ac7b7e8138",
+      "ja": "すっごくかっこいい。",
+      "status": "Machine"
+    },
+    {
+      "id": 396743030,
+      "src": "138cb3998bca",
+      "ja": "魔法の力とか、あるのかな。",
+      "status": "Machine"
+    },
+    {
+      "id": 396743031,
+      "src": "046427d028c6",
+      "ja": "ないか。",
+      "status": "Machine"
+    },
+    {
+      "id": 396743032,
+      "src": "03a9e3b2d90b",
+      "ja": "やあ、アルヴィン・ジュニア。盛り上がる準備はいい？",
+      "status": "Machine"
+    },
+    {
+      "id": 396743033,
+      "src": "306730dd119b",
+      "ja": "うーん……前ほど楽しくないや。",
+      "status": "Machine"
+    },
+    {
+      "id": 396743034,
+      "src": "20b05511f295",
+      "ja": "まあ、いっか。",
+      "status": "Machine"
+    },
+    {
+      "id": 396743035,
+      "src": "7cfbc295a643",
+      "ja": "会いたいよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396743037,
+      "src": "b265c644f4dc",
+      "ja": "でも、これがまだぼくたちを見守ってくれてるって、思うことにする。",
+      "status": "Machine"
+    },
+    {
+      "id": 396743038,
+      "src": "261cc24a35fc",
+      "ja": "きっと、気に入ってくれると思う。",
+      "status": "Machine"
+    },
+    {
+      "id": 396743039,
+      "src": "5699a06b6e32",
+      "ja": "そうだと、いいんだけど。",
+      "status": "Machine"
+    },
+    {
+      "id": 396743076,
+      "src": "500226504996",
+      "ja": "ディスコ・ブロッコリーって、すっごくかっこいい。",
+      "status": "Machine"
+    },
+    {
+      "id": 396743077,
+      "src": "8d541baa6201",
+      "ja": "なんていうか……最高にかっこいい。",
+      "status": "Machine"
+    },
+    {
+      "id": 396743078,
+      "src": "a552b5ca1244",
+      "ja": "{ThinkA}いろんなもの、見てきたんでしょ？",
+      "status": "Machine"
+    },
+    {
+      "id": 396743079,
+      "src": "4f59774cb2cb",
+      "ja": "{SternA}ぼ……ぼくは、みんなが信じられないようなものを見てきた。",
+      "status": "Machine"
+    },
+    {
+      "id": 396743080,
+      "src": "0cd21cab60b5",
+      "ja": "{SadA}マッキャロル牧場の肩の向こうで燃える、おもちゃの飛行機。",
+      "status": "Machine"
+    },
+    {
+      "id": 396743081,
+      "src": "f08254e5179f",
+      "ja": "{ThinkA}もし食べられたとしても、食べないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396743082,
+      "src": "371e405f2cf3",
+      "ja": "かっこよすぎるもん。",
+      "status": "Machine"
+    },
+    {
+      "id": 396743083,
+      "src": "3212e9ef72b6",
+      "ja": "{ThinkA}ディスコって何なのか、クレムは教えてくれなかったな。",
+      "status": "Machine"
+    },
+    {
+      "id": 396743085,
+      "src": "372ace4a1c07",
+      "ja": "{PoutA}これじゃ、おなかがすくだけだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396743086,
+      "src": "df97a9d1cc05",
+      "ja": "それ、ちゃんと見えるの？",
+      "status": "Machine"
+    },
+    {
+      "id": 396743087,
+      "src": "eb8c99dd9f9f",
+      "ja": "{ThinkA}眼鏡みたいだけど……{ConfusedA}なんか、だめなやつ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396743122,
+      "src": "911ea89c43d9",
+      "ja": "部屋",
+      "status": "Machine"
+    },
+    {
+      "id": 396743123,
+      "src": "39de4731eedc",
+      "ja": "絵",
+      "status": "Machine"
+    },
+    {
+      "id": 396743124,
+      "src": "e286ed10b3da",
+      "ja": "テンの絵",
+      "status": "Machine"
+    },
+    {
+      "id": 396743127,
+      "src": "0cd4677ab091",
+      "ja": "ディスコ・ブロッコリー",
+      "status": "Machine"
+    },
+    {
+      "id": 396743128,
+      "src": "e9c430cc77c7",
+      "ja": "蓄音機",
+      "status": "Machine"
+    },
+    {
+      "id": 396743129,
+      "src": "1f86268b0192",
+      "ja": "ぼく、前よりずっと絵がうまくなった。",
+      "status": "Machine"
+    },
+    {
+      "id": 396743130,
+      "src": "98fdc04ee752",
+      "ja": "テンが教えてくれたから。",
+      "status": "Machine"
+    },
+    {
+      "id": 396743131,
+      "src": "9d3393ccbefe",
+      "ja": "うん。ぼくが描いたんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396743132,
+      "src": "63587bf949ba",
+      "ja": "よくやった、AJ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396743133,
+      "src": "fb5ee96b3523",
+      "ja": "箱に入ったルイみたい。",
+      "status": "Machine"
+    },
+    {
+      "id": 396743134,
+      "src": "041298d17d19",
+      "ja": "ルイが、これの仕組みを教えてくれた。",
+      "status": "Machine"
+    },
+    {
+      "id": 396743135,
+      "src": "83ab16d89d40",
+      "ja": "でも、やっぱり魔法みたい。",
+      "status": "Machine"
+    },
+    {
+      "id": 396743144,
+      "src": "0dd7c6ef38c9",
+      "ja": "やっぱり怖い。",
+      "status": "Machine"
+    },
+    {
+      "id": 396743145,
+      "src": "2fa3201ef2f4",
+      "ja": "枯れちゃった。",
+      "status": "Machine"
+    },
+    {
+      "id": 396743146,
+      "src": "38805b11229a",
+      "ja": "また摘んでこよう。",
+      "status": "Machine"
+    },
+    {
+      "id": 396743147,
+      "src": "dd66b5998b6b",
+      "ja": "絶対に枯れないんだよね？",
+      "status": "Machine"
+    },
+    {
+      "id": 396743148,
+      "src": "152a803c3aa7",
+      "ja": "縁起がいいんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396743149,
+      "src": "fb94f9a28af1",
+      "ja": "これ、いいやつだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396743150,
+      "src": "abb6310ac603",
+      "ja": "ぼくたちを守ってくれてるみたい。",
+      "status": "Machine"
+    },
+    {
+      "id": 396743151,
+      "src": "e8c634735c1a",
+      "ja": "おなか、すいてるのかな。",
+      "status": "Machine"
+    },
+    {
+      "id": 396743152,
+      "src": "9a2995549953",
+      "ja": "虫が食べたくて。",
+      "status": "Machine"
+    },
+    {
+      "id": 396743153,
+      "src": "182be9e34e7a",
+      "ja": "届かない。",
+      "status": "Machine"
+    },
+    {
+      "id": 396743154,
+      "src": "3f70af1239b5",
+      "ja": "ずるい。",
+      "status": "Machine"
+    },
+    {
+      "id": 396743155,
+      "src": "0f9486df55c2",
+      "ja": "がんばれ、エリクソン！",
+      "status": "Machine"
+    },
+    {
+      "id": 396743156,
+      "src": "495ba0b35b69",
+      "ja": "オマーは、これを返してほしくないって。",
+      "status": "Machine"
+    },
+    {
+      "id": 396743157,
+      "src": "041ad3699c1e",
+      "ja": "「だって、効かなかっただろ？」って言ってた。",
+      "status": "Machine"
+    },
+    {
+      "id": 396743158,
+      "src": "89bea455a24d",
+      "ja": "これ、どうやって使うのか、わかんない。",
+      "status": "Machine"
+    },
+    {
+      "id": 396743159,
+      "src": "c61212209f88",
+      "ja": "これって……すっごく難しいお絵かきみたい。",
+      "status": "Machine"
+    },
+    {
+      "id": 396743160,
+      "src": "dcaaf339aa7b",
+      "ja": "あとでクレムに聞こう。",
+      "status": "Machine"
+    },
+    {
+      "id": 396743161,
+      "src": "df66b7645a54",
+      "ja": "クレムが、いつか馬の乗り方を教えてくれるって。",
+      "status": "Machine"
+    },
+    {
+      "id": 396743162,
+      "src": "f82e1357d63a",
+      "ja": "早く大きくならなきゃ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396743163,
+      "src": "3bbec2f859ee",
+      "ja": "バイバイ、お花。",
+      "status": "Machine"
+    },
+    {
+      "id": 396743165,
+      "src": "afe1081862f8",
+      "ja": "ビート・ニック。",
+      "status": "Machine"
+    },
+    {
+      "id": 396743167,
+      "src": "3005e69961de",
+      "ja": "なんでクレムは、頭蓋骨をこんなに集めたんだろう？",
+      "status": "Machine"
+    },
+    {
+      "id": 396743168,
+      "src": "6aafac4ebf65",
+      "ja": "まずそう。",
+      "status": "Machine"
+    },
+    {
+      "id": 396743169,
+      "src": "410c75748a4a",
+      "ja": "なめないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396743170,
+      "src": "0416aa33b0ba",
+      "ja": "なめないってば。",
+      "status": "Machine"
+    },
+    {
+      "id": 396743171,
+      "src": "6029a080ec8c",
+      "ja": "なんでそう言うのか、まだわかんないや。",
+      "status": "Machine"
+    },
+    {
+      "id": 396743172,
+      "src": "7bb060f1006f",
+      "ja": "ビート・ニック",
+      "status": "Machine"
+    },
+    {
+      "id": 396743173,
+      "src": "a3b6cb52ce98",
+      "ja": "花",
+      "status": "Machine"
+    },
+    {
+      "id": 396743174,
+      "src": "0fe1cca0ac5e",
+      "ja": "造花",
+      "status": "Machine"
+    },
+    {
+      "id": 396743175,
+      "src": "4e46d8b1843c",
+      "ja": "蹄鉄",
+      "status": "Machine"
+    },
+    {
+      "id": 396743176,
+      "src": "f067a8bafce9",
+      "ja": "キノコ",
+      "status": "Machine"
+    },
+    {
+      "id": 396743177,
+      "src": "6105172f4bbe",
+      "ja": "ペナント",
+      "status": "Machine"
+    },
+    {
+      "id": 396743178,
+      "src": "68930f37b6c4",
+      "ja": "ハエトリグサ",
+      "status": "Machine"
+    },
+    {
+      "id": 396743179,
+      "src": "f9c443d28266",
+      "ja": "ウサギの足",
+      "status": "Machine"
+    },
+    {
+      "id": 396743180,
+      "src": "e6ab3532f972",
+      "ja": "お絵かきボード",
+      "status": "Machine"
+    },
+    {
+      "id": 396743181,
+      "src": "6e53e83acf03",
+      "ja": "イノシシの頭蓋骨",
+      "status": "Machine"
+    },
+    {
+      "id": 396743182,
+      "src": "b8671164f6f5",
+      "ja": "猫の頭蓋骨",
+      "status": "Machine"
+    },
+    {
+      "id": 396743183,
+      "src": "aab7a56b4a1e",
+      "ja": "鹿の頭蓋骨",
+      "status": "Machine"
+    },
+    {
+      "id": 396743184,
+      "src": "7202d39cd631",
+      "ja": "ウィンドチャイム",
+      "status": "Machine"
+    },
+    {
+      "id": 396743185,
+      "src": "03ca28f6b9f2",
+      "ja": "カリプソ・カリフラワー",
+      "status": "Machine"
+    },
+    {
+      "id": 396743186,
+      "src": "b8c18c6a3877",
+      "ja": "水晶",
+      "status": "Machine"
+    },
+    {
+      "id": 396743187,
+      "src": "dc34efd49ed7",
+      "ja": "帽子",
+      "status": "Machine"
+    },
+    {
+      "id": 396743188,
+      "src": "2fb09efc5c44",
+      "ja": "頭蓋骨",
+      "status": "Machine"
+    },
+    {
+      "id": 396743189,
+      "src": "e368929abd36",
+      "ja": "仮面",
+      "status": "Machine"
+    },
+    {
+      "id": 396743269,
+      "src": "276692d24648",
+      "ja": "{SurpriseA}死んだ夫婦のことで、クレムがぼくに罪悪感を持たせようとした、あの駅。そのそばで、缶詰の豆が暗闇にきらめくのを見た。",
+      "status": "Machine"
+    },
+    {
+      "id": 396743270,
+      "src": "76de93c4902b",
+      "ja": "{SadA}そういう瞬間も、みんな時の中に消えていく。オマーのシチューに落ちた涙みたいに。",
+      "status": "Machine"
+    },
+    {
+      "id": 396743271,
+      "src": "93d78936f844",
+      "ja": "死ぬ時間だ、マーロン。",
+      "status": "Machine"
+    }
+  ]
+}

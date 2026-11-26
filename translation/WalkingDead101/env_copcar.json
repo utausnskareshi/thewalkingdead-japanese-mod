@@ -1,0 +1,667 @@
+{
+  "schema": 1,
+  "set": "WalkingDead101",
+  "landb": "env_copcar_english.landb",
+  "entries": [
+    {
+      "id": 308322305,
+      "src": "426bb6872ec6",
+      "ja": "{sadA}{body-drive}まあ、{happyC}あんたはやってないんだろうな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308322306,
+      "src": "8ab27d7ede0b",
+      "ja": "なぜそう思う？",
+      "status": "Machine"
+    },
+    {
+      "id": 308322307,
+      "src": "ea687b24ce92",
+      "ja": "それが重要か？",
+      "status": "Machine"
+    },
+    {
+      "id": 308322308,
+      "src": "9b7cf044232a",
+      "ja": "「思い込み」についてはよく言うだろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308322310,
+      "src": "f01e08f007f3",
+      "ja": "{thinkingA}{body-sitcuffed}なぜそう思う？",
+      "status": "Machine"
+    },
+    {
+      "id": 308322311,
+      "src": "63c3dd3a1559",
+      "ja": "{angryA}{body-sitcuffed}それが{normalC}重要か？",
+      "status": "Machine"
+    },
+    {
+      "id": 308322312,
+      "src": "ebce3c1616de",
+      "ja": "{thinkingA}{body-sitcuffed}「思い込み」についてはよく言うだろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308322313,
+      "src": "e55e4728ea79",
+      "ja": "{happyC}{body-drive}いや、{sadA}大して。",
+      "status": "Machine"
+    },
+    {
+      "id": 308322314,
+      "src": "c39c282ca764",
+      "ja": "{happyA}ああ、そんなところだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308322315,
+      "src": "871277afc784",
+      "ja": "{happyB}{body-drive}はっ、知らんが、{happyC}「決めつけ」とそう変わらんだろうよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308322316,
+      "src": "658d2e96a529",
+      "ja": "{normalC}{body-drive}ふむ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308322317,
+      "src": "3f360a96b24a",
+      "ja": "{happyB}{body-drive}なあ、この刑務所には大勢の男を乗せてきた。{sadA}何人になるか見当もつかん。たいてい今ぐらいで{surprisedA}「俺はやってない」と{normalA}言い出すんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308322318,
+      "src": "2ab5ac75a95e",
+      "ja": "それで何と答える？",
+      "status": "Machine"
+    },
+    {
+      "id": 308322319,
+      "src": "d338ddc1d42d",
+      "ja": "俺は言わない。",
+      "status": "Machine"
+    },
+    {
+      "id": 308322320,
+      "src": "21f99bfd347f",
+      "ja": "毎回か？",
+      "status": "Machine"
+    },
+    {
+      "id": 308322322,
+      "src": "c61acb3efbfa",
+      "ja": "{normalC}{body-sitcuffed}それで何と答える？",
+      "status": "Machine"
+    },
+    {
+      "id": 308322323,
+      "src": "cebbfede24ce",
+      "ja": "{normalC}{body-drive}こう言うのさ。「ああ、{sadA}わかってるよ」ってな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308322324,
+      "src": "e2b6180e7c38",
+      "ja": "{angryA}{body-sitcuffed}俺は言わない。",
+      "status": "Machine"
+    },
+    {
+      "id": 308322325,
+      "src": "3a99b9f7f42f",
+      "ja": "{normalC}{body-drive}あんたの立場の連中は、もう{fearA}言い飽きたってわけか？",
+      "status": "Machine"
+    },
+    {
+      "id": 308322326,
+      "src": "abf581e11849",
+      "ja": "{normalD}{body-sitcuffed}毎回か？",
+      "status": "Machine"
+    },
+    {
+      "id": 308322327,
+      "src": "e6b7592775d6",
+      "ja": "{happyA}{body-drive}毎回だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308322328,
+      "src": "81fead830d8e",
+      "ja": "{thinkingA}{body-drive}ふーむ、それにしても{happyB}あんたは無口だな？",
+      "status": "Machine"
+    },
+    {
+      "id": 308322329,
+      "src": "60d57a719e2a",
+      "ja": "{sadA}{body-drive}あんたの裁判は{normalC}少し追ってたんだ。ほら、{happyB}あんたはメイコンの人間だからな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308322330,
+      "src": "c088991a3c72",
+      "ja": "メイコンの出身なのか。",
+      "status": "Machine"
+    },
+    {
+      "id": 308322331,
+      "src": "afbe5958e198",
+      "ja": "何か思うところがあるんだな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308322332,
+      "src": "50fc243ac041",
+      "ja": "どう思った？",
+      "status": "Machine"
+    },
+    {
+      "id": 308322334,
+      "src": "5ebc080c4a9e",
+      "ja": "{happyC}{body-drive}ああ。70年代に{happyD}アトランタに出て、市警の警官になった。{fearA}ずっと殺人事件を担当してみたくてな。{sadA}あんたが巻き込まれた上院議員の一件みたいなやつさ。{happyC}悪く思わんでくれよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308322335,
+      "src": "3f52fa02bf8a",
+      "ja": "{thinkingA}{body-sitcuffed}メイコンの出身なのか。",
+      "status": "Machine"
+    },
+    {
+      "id": 308322336,
+      "src": "5cd3d1518de2",
+      "ja": "{thinkingA}{body-sitcuffed}どう思う？",
+      "status": "Machine"
+    },
+    {
+      "id": 308322337,
+      "src": "d52b77f3a820",
+      "ja": "{happyB}{body-drive}ただ、俺は捕まえる側を選んで{happyA}よかったってことさ。裁くのは{sadA}ほかの連中に任せてな。特に大学教授が上院議員を殺したなんて話はな。{normalC}悪く思わんでくれよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308322338,
+      "src": "300cdb153ead",
+      "ja": "{sadA}{body-drive}ビブ郡の人間が{fearA}州の上院議員を殺すなんて、{normalB}そうそうあることじゃないからな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308322339,
+      "src": "f58dcfa3b033",
+      "ja": "{happyB}ああ、今もあるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308322340,
+      "src": "13e9425616a1",
+      "ja": "{happyA}そいつはよかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 308322341,
+      "src": "364a6afbf161",
+      "ja": "なんせ、うちの家族はみんな、ダウンタウンにある{happyC}あんたの親の薬局の常連だったんだ。{normalB}まだあるのかい？",
+      "status": "Machine"
+    },
+    {
+      "id": 308322342,
+      "src": "021a7100f823",
+      "ja": "{normalA}{body-drive}大学には何年いたんだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 308322343,
+      "src": "79424aa9981e",
+      "ja": "{normalA}{body-sitcuffed}六年目に入るところだった。",
+      "status": "Machine"
+    },
+    {
+      "id": 308322344,
+      "src": "9593c7ed411c",
+      "ja": "俺がどう見てるか、{sadA}聞きたいかい？",
+      "status": "Machine"
+    },
+    {
+      "id": 308322345,
+      "src": "1e77ece46b17",
+      "ja": "{happyC}奥さんとはアセンズで知り合ったのかい？{Lee sadB}",
+      "status": "Machine"
+    },
+    {
+      "id": 308322346,
+      "src": "c10c03715605",
+      "ja": "聞かせてくれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308322347,
+      "src": "0c90431c216e",
+      "ja": "別にいい。",
+      "status": "Machine"
+    },
+    {
+      "id": 308322348,
+      "src": "24512739a999",
+      "ja": "選ぶ余地があるのか？",
+      "status": "Machine"
+    },
+    {
+      "id": 308322350,
+      "src": "ec06464b70b4",
+      "ja": "{sadA}{body-drive}そういうわけじゃない。俺は{happyB}「有罪が証明されるまでは{happyC}無罪」ってやつを信じてるんでな。{normalB}あんたが殺したって言われてる相手を考えてもな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308322351,
+      "src": "eb14f3a45341",
+      "ja": "{normalD}{body-sitcuffed}聞かせてくれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308322352,
+      "src": "daebb0021c24",
+      "ja": "{normalC}{body-sitcuffed}別にいい。",
+      "status": "Machine"
+    },
+    {
+      "id": 308322353,
+      "src": "22d12e0357a6",
+      "ja": "{normalC}{body-sitcuffed}選ぶ余地があるのか？",
+      "status": "Machine"
+    },
+    {
+      "id": 308322354,
+      "src": "49b9f295ccc3",
+      "ja": "{happyB}{body-drive}そりゃ残念、こいつは{happyC}俺の車だ。あんたには黙秘権があるかもしれんが、俺まで黙ってる義理はないね。",
+      "status": "Machine"
+    },
+    {
+      "id": 308322355,
+      "src": "70db2f75bfb2",
+      "ja": "{happyC}{body-drive}ないね。",
+      "status": "Machine"
+    },
+    {
+      "id": 308322356,
+      "src": "99db8d4f6964",
+      "ja": "単に結婚相手を間違えただけかもしれんな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308322357,
+      "src": "76f00705b7ea",
+      "ja": "{fearA}{body-drive}何通りにだって{normalB}起こり得たと思うね。正当防衛、{sadA}冷酷な殺人、{fearA}事故、陰謀、{thinkingA}クソ、ええと……{surprisedA}何かのアレルギー反応とか、その……{happyD}へへっ、弾丸のな！\u3000はっ！\u3000{happyB}よくあるアレルギーだろ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308322358,
+      "src": "2b90ddac9744",
+      "ja": "そうかもしれない。",
+      "status": "Machine"
+    },
+    {
+      "id": 308322360,
+      "src": "c826d1779d68",
+      "ja": "彼女のほうが相手を間違えたのかもな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308322361,
+      "src": "df02f41c578d",
+      "ja": "くたばれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308322362,
+      "src": "782244b1bddb",
+      "ja": "{fearA}それで奴は蹴るのをやめて、{body-drive}{thinkingA}打つ手がなくなると、{disgustA}今度はママを呼んで泣きだした。{fearC}「ママ、何かの間違いなんだ！\u3000{angryA}俺じゃない！」ってな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308322363,
+      "src": "cfe54df83718",
+      "ja": "{sadA}{body-drive}前にある男を乗せたことがあってな、そ、そいつが{sadB}最悪だった。{fearA}自分はやってないって{thinkingA}延々言い続けるんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308322364,
+      "src": "89c660c04b40",
+      "ja": "{fearC}そのうち{thinkingA}{body-turnback}座席の背もたれを蹴りだしてな、ひ、飛行機でぐずる赤ん坊みたいに。{fearC}だからやめろと言ってやった。{angryA}そいつは国の財産だ、やめないなら{thinkingA}スタンガンを食らわすぞってな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308322365,
+      "src": "4348db13874a",
+      "ja": "年配の男だった。{sadA}{disgustA}インテリ風の眼鏡の奥に大きくて優しげな目をしてな、後ろで{fearB}わめきながら、{surprisedA}自分じゃないって言うんだ。{thinkingA}泣いて鼻水を垂らしてな。{happyC}ちょうどあんたが座ってるところでさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308322366,
+      "src": "d01f3d20c3d3",
+      "ja": "まいったな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308322367,
+      "src": "44932157bea9",
+      "ja": "無実だったのかもしれない。",
+      "status": "Machine"
+    },
+    {
+      "id": 308322368,
+      "src": "a991f576d43e",
+      "ja": "で、そいつはやったのか？",
+      "status": "Machine"
+    },
+    {
+      "id": 308322370,
+      "src": "6274a2f33cf4",
+      "ja": "{thinkingA}{body-sitcuffed}無実だったのかもしれない。",
+      "status": "Machine"
+    },
+    {
+      "id": 308322371,
+      "src": "44932157bea9",
+      "ja": "無実だったのかもしれない。",
+      "status": "Machine"
+    },
+    {
+      "id": 308322372,
+      "src": "c78ed41d595e",
+      "ja": "{fearB}{body-drive}まいった！？\u3000{happyC}こんなもんじゃないぞ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308322373,
+      "src": "62020bc3b9e8",
+      "ja": "{thinkingB}{body-sitcuffed}まいったな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308322374,
+      "src": "90dfb0908e40",
+      "ja": "{fearC}{body-drive}無実？",
+      "status": "Machine"
+    },
+    {
+      "id": 308322375,
+      "src": "e5b4c37eaadd",
+      "ja": "要するに、人間ってのは{disgustA}人生が終わったと思うと、{fearB}おかしくなっちまうもんなんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308322376,
+      "src": "3427161870f1",
+      "ja": "{surprisedA}{body-drive}あの{thinkingA}クソ野郎は現行犯で捕まったんだよ！\u3000{angryA}仲間が踏み込んだとき、女房を刺して切り刻んでる最中だった！\u3000{surprisedA}それが俺の車で、自分じゃないって{fearC}わめき散らすんだ！\u3000{thinkingA}本気でそう信じてたんだろうな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308322377,
+      "src": "8a05908c2194",
+      "ja": "{happyD}{body-drive}そうだ、もう一つ{body-turnback}いい話があるぜ。{surprisedA}こっちはそれほど気が滅入らなくて、{happyB}我ながら笑える話だ。{fearB}あるときな――",
+      "status": "Machine"
+    },
+    {
+      "id": 308322378,
+      "src": "9eab578e107e",
+      "ja": "そいつは震えだして、後ろで危うく漏らしそうになってな、まともにしゃべれもしない。ちょうどそこで無線が入って、人違いで別の奴を乗せちまったってわかったんだ。そのかわいそうな坊主は、前の晩にブタ箱で一晩過ごしただけの、ただの大学生だったのさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308322379,
+      "src": "b500781aa366",
+      "ja": "笑えるだろ！？",
+      "status": "Machine"
+    },
+    {
+      "id": 308322380,
+      "src": "3f32cde13e60",
+      "ja": "全車注意せよ。繰り返す、全――",
+      "status": "Machine"
+    },
+    {
+      "id": 308322381,
+      "src": "74578aac2126",
+      "ja": "メイコンで刑期を務めに行くギャングのチンピラを乗せたことがあってな。その日の俺はやけに虫の居所が悪かった。で、乗り込んできたそいつを散々脅かしてやったんだ。これから50年か75年、そのみじめな人生のあいだに中で何をされるか、全部話してやってな。いやあ、あんなに怯えた奴は後にも先にも見たことがないね。",
+      "status": "Machine"
+    },
+    {
+      "id": 308322382,
+      "src": "a3de1ec6b493",
+      "ja": "危ない！",
+      "status": "Machine"
+    },
+    {
+      "id": 308322383,
+      "src": "017eaaa364a1",
+      "ja": "クソッ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308322384,
+      "src": "ecde7cd185ba",
+      "ja": "道に人が！",
+      "status": "Machine"
+    },
+    {
+      "id": 308322385,
+      "src": "7c6b6768bc3f",
+      "ja": "前見ろ、クソッ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308322386,
+      "src": "58f3ed2a32ca",
+      "ja": "285号線ピーチツリー出口付近で10-91Eと思われる事案が発生。全車、周辺の91Vに警戒せよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308322387,
+      "src": "a9572255541d",
+      "ja": "医療班がハーツフィールドへ向かっている。各種の10コード、20コードが入電中。",
+      "status": "Machine"
+    },
+    {
+      "id": 308322388,
+      "src": "471cf9ecaafc",
+      "ja": "暴動が発生中。全警官は217の対応にあたれ。全地点に順次出動を指令する。",
+      "status": "Machine"
+    },
+    {
+      "id": 308322389,
+      "src": "efcad7e86ca6",
+      "ja": "{thinkingA}{body-drive}力はあるようだが、{happyC}そこまでじゃないだろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308322390,
+      "src": "9cbe76e5a991",
+      "ja": "{happyB}{body-drive}刑務所長がすぐに外してくれるだろうよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308322391,
+      "src": "c42885096247",
+      "ja": "{sadA}{body-drive}全部さ。だが{disgustA}あの箱は黙ることを知らん。{thinkingA}この席に座っていちいち聞いてたら、{happyC}頭がおかしくなっちまうよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308322392,
+      "src": "db50d94a6725",
+      "ja": "{thinkingA}{body-sitcuffed}何か{thinkingB}大事な話はあったか？",
+      "status": "Machine"
+    },
+    {
+      "id": 308322393,
+      "src": "334b5c0fd344",
+      "ja": "{sadA}{body-drive}どうにもならんことを{normalC}気にするのはやめるこったな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308322394,
+      "src": "9026909f7e32",
+      "ja": "{surpriseC}{body-sitcuffed}危ない！",
+      "status": "Machine"
+    },
+    {
+      "id": 308322395,
+      "src": "f2e2cc32c8ad",
+      "ja": "{fearD}{body-sitcuffed}クソッ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308322396,
+      "src": "5c0ff242982c",
+      "ja": "{surpriseC}{body-sitcuffed}道に人が！",
+      "status": "Machine"
+    },
+    {
+      "id": 308322397,
+      "src": "b56142fb7ee3",
+      "ja": "{fearD}{body-sitcuffed}前見ろ、クソッ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308322398,
+      "src": "962f96735bc6",
+      "ja": "{angryA}{body-sitcuffed}何か{thinkingA}言いたいことでも？",
+      "status": "Machine"
+    },
+    {
+      "id": 308322399,
+      "src": "29de76820df6",
+      "ja": "{happyA}{body-sitcuffed}よくあるアレルギーだな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308322400,
+      "src": "6d26688bb965",
+      "ja": "{happyB}弾丸のか？\u3000はっ、ああ、{happyD}そうだろうな。{thinkingA}単に結婚相手を間違えただけかもしれんな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308322402,
+      "src": "5fb3fc5d8012",
+      "ja": "{sadA}{body-drive}じゃあ、おしゃべりさんよ、{fearA}一つ教えてやろう。",
+      "status": "Machine"
+    },
+    {
+      "id": 308322403,
+      "src": "7a3b36ce5184",
+      "ja": "パトカーが横転し、フロントガラスが割れる",
+      "status": "Machine"
+    },
+    {
+      "id": 308322404,
+      "src": "009473203e9b",
+      "ja": "{thinkingB}{body-sitcuffed}で、そいつはやったのか？",
+      "status": "Machine"
+    },
+    {
+      "id": 308322405,
+      "src": "fb8f3c31ab70",
+      "ja": "警官",
+      "status": "Machine"
+    },
+    {
+      "id": 308322406,
+      "src": "6b8babfd4ed3",
+      "ja": "手錠",
+      "status": "Machine"
+    },
+    {
+      "id": 308322407,
+      "src": "2a7dfeb2f2b0",
+      "ja": "無線",
+      "status": "Machine"
+    },
+    {
+      "id": 308322408,
+      "src": "5d349adcdabb",
+      "ja": "バックミラー",
+      "status": "Machine"
+    },
+    {
+      "id": 308322409,
+      "src": "b78479d17f47",
+      "ja": "{thinkingA}いや、絶対に違う。",
+      "status": "Machine"
+    },
+    {
+      "id": 308322410,
+      "src": "405107822828",
+      "ja": "{sadA}本当に残念なこった。",
+      "status": "Machine"
+    },
+    {
+      "id": 308322411,
+      "src": "2b02a342a71a",
+      "ja": "{happyC}俺は捕まえる側を選んでよかったよ、裁く側じゃなくてな。{fearB}あんな大がかりで厄介な裁判だ。{sadA}たとえあんたが無実でも、{sadB}起きちまったことの多くは二度と元に戻らん。",
+      "status": "Machine"
+    },
+    {
+      "id": 308322412,
+      "src": "02bd817d3898",
+      "ja": "{normalC}甥っ子がジョージア大学に通っててな。{happyD}あそこで長く教えてたのかい？",
+      "status": "Machine"
+    },
+    {
+      "id": 308322413,
+      "src": "4037d4a9352a",
+      "ja": "{thinkingB}どっちにしろ、{disgustA}あんたは{normalC}結婚相手を間違えただけかもしれんな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308322415,
+      "src": "300cdb153ead",
+      "ja": "{sadA}{body-drive}ビブ郡の人間が{fearA}州の上院議員を殺すなんて、{normalB}そうそうあることじゃないからな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308322416,
+      "src": "658d2e96a529",
+      "ja": "{normalC}{body-drive}ふむ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308322417,
+      "src": "b78479d17f47",
+      "ja": "{thinkingA}いや、絶対に違う。",
+      "status": "Machine"
+    },
+    {
+      "id": 308322418,
+      "src": "81fead830d8e",
+      "ja": "{thinkingA}{body-drive}ふーむ、それにしても{happyB}あんたは無口だな？",
+      "status": "Machine"
+    },
+    {
+      "id": 308322419,
+      "src": "5fb3fc5d8012",
+      "ja": "{sadA}{body-drive}じゃあ、おしゃべりさんよ、{fearA}一つ教えてやろう。",
+      "status": "Machine"
+    },
+    {
+      "id": 308322421,
+      "src": "5fb3fc5d8012",
+      "ja": "{sadA}{body-drive}じゃあ、おしゃべりさんよ、{fearA}一つ教えてやろう。",
+      "status": "Machine"
+    },
+    {
+      "id": 308322422,
+      "src": "81fead830d8e",
+      "ja": "{thinkingA}{body-drive}ふーむ、それにしても{happyB}あんたは無口だな？",
+      "status": "Machine"
+    },
+    {
+      "id": 308322423,
+      "src": "300cdb153ead",
+      "ja": "{sadA}{body-drive}ビブ郡の人間が{fearA}州の上院議員を殺すなんて、{normalB}そうそうあることじゃないからな。",
+      "status": "Machine"
+    }
+  ]
+}

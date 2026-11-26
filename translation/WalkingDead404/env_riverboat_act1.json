@@ -1,0 +1,769 @@
+{
+  "schema": 1,
+  "set": "WalkingDead404",
+  "landb": "env_riverboat_act1_english.landb",
+  "entries": [
+    {
+      "id": 396705793,
+      "src": "a9baefe5f96a",
+      "ja": "クレム！",
+      "status": "Machine"
+    },
+    {
+      "id": 396705795,
+      "src": "ff6fde9af3ad",
+      "ja": "しっかりつかまってて！\u3000今行く！",
+      "status": "Machine"
+    },
+    {
+      "id": 396705796,
+      "src": "1c75fa453f2c",
+      "ja": "AJ、わたしを信じて。",
+      "status": "Machine"
+    },
+    {
+      "id": 396705797,
+      "src": "b36cfbd10113",
+      "ja": "三つ数えたら手を離して。わたしが受け止めるから。",
+      "status": "Machine"
+    },
+    {
+      "id": 396705798,
+      "src": "f591df6de068",
+      "ja": "約束する？",
+      "status": "Machine"
+    },
+    {
+      "id": 396705799,
+      "src": "acc72f522ba3",
+      "ja": "約束する。",
+      "status": "Machine"
+    },
+    {
+      "id": 396705800,
+      "src": "0b7f00292ea1",
+      "ja": "いち……に……さん！",
+      "status": "Machine"
+    },
+    {
+      "id": 396705804,
+      "src": "a8de69026b9c",
+      "ja": "下りる道を探さなきゃ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396705805,
+      "src": "39fb237dd11a",
+      "ja": "次はどうするの？",
+      "status": "Machine"
+    },
+    {
+      "id": 396705806,
+      "src": "918630c08303",
+      "ja": "この船、もう長くは浮いてられないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396705807,
+      "src": "a527359e9aa5",
+      "ja": "あそこ！",
+      "status": "Machine"
+    },
+    {
+      "id": 396705808,
+      "src": "30244b0da12e",
+      "ja": "あそこから下りられるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396705809,
+      "src": "94711522823a",
+      "ja": "よし、跳ぶしかない。",
+      "status": "Machine"
+    },
+    {
+      "id": 396705810,
+      "src": "38e6286749f5",
+      "ja": "遠いよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396705811,
+      "src": "f708f9725cf4",
+      "ja": "遠いのはわかってる。でも、ほかに方法がないの。",
+      "status": "Machine"
+    },
+    {
+      "id": 396705813,
+      "src": "354c25ed689c",
+      "ja": "AJが先に行って。",
+      "status": "Machine"
+    },
+    {
+      "id": 396705814,
+      "src": "606a1ba54da6",
+      "ja": "助走をつけてね。",
+      "status": "Machine"
+    },
+    {
+      "id": 396705815,
+      "src": "da9a90b099c2",
+      "ja": "AJならやれる。",
+      "status": "Machine"
+    },
+    {
+      "id": 396705816,
+      "src": "8122cfb364e5",
+      "ja": "急がなきゃ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396705817,
+      "src": "0fdcf12328f0",
+      "ja": "下を見ないで。",
+      "status": "Machine"
+    },
+    {
+      "id": 396705818,
+      "src": "ba832d90bd2c",
+      "ja": "ほら、AJならやれる。",
+      "status": "Machine"
+    },
+    {
+      "id": 396705819,
+      "src": "207247189a13",
+      "ja": "走って、跳ぶだけ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396705820,
+      "src": "44e46e93f3d8",
+      "ja": "大丈夫、できるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396705821,
+      "src": "f92efe30a5b4",
+      "ja": "とにかく、下は見ないで。",
+      "status": "Machine"
+    },
+    {
+      "id": 396705822,
+      "src": "3a15b9a23a6b",
+      "ja": "何があっても……",
+      "status": "Machine"
+    },
+    {
+      "id": 396705824,
+      "src": "5980d977e1fe",
+      "ja": "ためらってる時間はないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396705825,
+      "src": "c6ef000fdd22",
+      "ja": "跳ばなきゃ。今すぐ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396705826,
+      "src": "fec7509cf2be",
+      "ja": "まずは、あそこまで行かないとね。",
+      "status": "Machine"
+    },
+    {
+      "id": 396705829,
+      "src": "65668d2a9400",
+      "ja": "早く、クレム。",
+      "status": "Machine"
+    },
+    {
+      "id": 396705830,
+      "src": "a9baefe5f96a",
+      "ja": "クレム！",
+      "status": "Machine"
+    },
+    {
+      "id": 396705832,
+      "src": "497eec2c054a",
+      "ja": "桟橋まで行って。そこで落ち合おう。",
+      "status": "Machine"
+    },
+    {
+      "id": 396705833,
+      "src": "e4f822f6eead",
+      "ja": "クレムを置いていったりしない。",
+      "status": "Machine"
+    },
+    {
+      "id": 396705834,
+      "src": "b69045a3a853",
+      "ja": "ここでAJにできることはないよ。わたしも何とかしてそっちに行くから。さあ、行って！",
+      "status": "Machine"
+    },
+    {
+      "id": 396705835,
+      "src": "2bc5833f8910",
+      "ja": "急いで！",
+      "status": "Machine"
+    },
+    {
+      "id": 396705836,
+      "src": "dbc715e9a708",
+      "ja": "大丈夫、クレムならできる！\u3000跳んで！",
+      "status": "Machine"
+    },
+    {
+      "id": 396705837,
+      "src": "bd2d39c74129",
+      "ja": "何があっても、下は見ないで！",
+      "status": "Machine"
+    },
+    {
+      "id": 396705838,
+      "src": "37206ad09aa5",
+      "ja": "跳ばなきゃ！\u3000今すぐ！",
+      "status": "Machine"
+    },
+    {
+      "id": 396706023,
+      "src": "494b73fb2202",
+      "ja": "{FearA}AJ、何してるの？",
+      "status": "Machine"
+    },
+    {
+      "id": 396706034,
+      "src": "826d22d267a4",
+      "ja": "AJ、怖いときはどうするんだっけ？",
+      "status": "Machine"
+    },
+    {
+      "id": 396706035,
+      "src": "0a09ecde2450",
+      "ja": "踏ん張って、乗り越える。怖さに負けない。",
+      "status": "Machine"
+    },
+    {
+      "id": 396706036,
+      "src": "e573dfdd0959",
+      "ja": "そう、負けない。",
+      "status": "Machine"
+    },
+    {
+      "id": 396706039,
+      "src": "1b4496ac1480",
+      "ja": "落ち着いた？",
+      "status": "Machine"
+    },
+    {
+      "id": 396706040,
+      "src": "532070814ac9",
+      "ja": "落ち着いた。",
+      "status": "Machine"
+    },
+    {
+      "id": 396706041,
+      "src": "8e6317b02130",
+      "ja": "怖さなんか、クソくらえ！",
+      "status": "Machine"
+    },
+    {
+      "id": 396706042,
+      "src": "6cda2d68e4d8",
+      "ja": "その意気だよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396706045,
+      "src": "7c4e39f84c98",
+      "ja": "よし、行くよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396706047,
+      "src": "47ec3d2223da",
+      "ja": "怖さなんか――",
+      "status": "Machine"
+    },
+    {
+      "id": 396706048,
+      "src": "a12080aa1e92",
+      "ja": "いいよ。今回だけは特別。",
+      "status": "Machine"
+    },
+    {
+      "id": 396706049,
+      "src": "3c2fe6af2af2",
+      "ja": "怖さなんか「クソくらえ」って言う！",
+      "status": "Machine"
+    },
+    {
+      "id": 396706050,
+      "src": "226659ffbc12",
+      "ja": "そうだよ、言ってやるの。",
+      "status": "Machine"
+    },
+    {
+      "id": 396706095,
+      "src": "a59f5c65782a",
+      "ja": "クレム！",
+      "status": "Machine"
+    },
+    {
+      "id": 396706096,
+      "src": "a59f5c65782a",
+      "ja": "クレム！",
+      "status": "Machine"
+    },
+    {
+      "id": 396706098,
+      "src": "888991911315",
+      "ja": "クレム！",
+      "status": "Machine"
+    },
+    {
+      "id": 396706100,
+      "src": "c98e4aeb1378",
+      "ja": "急いで、クレム！",
+      "status": "Machine"
+    },
+    {
+      "id": 396706101,
+      "src": "c010ea4c3d6a",
+      "ja": "すべっちゃう！",
+      "status": "Machine"
+    },
+    {
+      "id": 396706102,
+      "src": "7949c6b1f2e7",
+      "ja": "お願い、クレム！\u3000助けて！",
+      "status": "Machine"
+    },
+    {
+      "id": 396706103,
+      "src": "e58f22cdc722",
+      "ja": "自信ないよ、クレム。",
+      "status": "Machine"
+    },
+    {
+      "id": 396706104,
+      "src": "ab0a0583d241",
+      "ja": "できる……ぼくならできる！",
+      "status": "Machine"
+    },
+    {
+      "id": 396706105,
+      "src": "ab0a0583d241",
+      "ja": "できる……ぼくならできる！",
+      "status": "Machine"
+    },
+    {
+      "id": 396706106,
+      "src": "0fdcf12328f0",
+      "ja": "下は見ない。",
+      "status": "Machine"
+    },
+    {
+      "id": 396706111,
+      "src": "a59f5c65782a",
+      "ja": "クレム！",
+      "status": "Machine"
+    },
+    {
+      "id": 396706118,
+      "src": "a59f5c65782a",
+      "ja": "クレム！",
+      "status": "Machine"
+    },
+    {
+      "id": 396706127,
+      "src": "8e32d19b09fe",
+      "ja": "忘れ物だよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 396706134,
+      "src": "65f2eadb82a2",
+      "ja": "どこへ行く気？",
+      "status": "Machine"
+    },
+    {
+      "id": 396706136,
+      "src": "b888a5b0b02e",
+      "ja": "{ShoutA}かかってきなよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 396706247,
+      "src": "8c4975586b84",
+      "ja": "［射る］",
+      "status": "Machine"
+    },
+    {
+      "id": 396706249,
+      "src": "9297a7e729ba",
+      "ja": "また逃げるんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396706251,
+      "src": "935246b78b5c",
+      "ja": "臆病者。",
+      "status": "Machine"
+    },
+    {
+      "id": 396706252,
+      "src": "c16cdda1ffeb",
+      "ja": "どうしちゃったの！？",
+      "status": "Machine"
+    },
+    {
+      "id": 396706253,
+      "src": "2929ae8347ee",
+      "ja": "あんたに仲間を持つ資格はない。",
+      "status": "Machine"
+    },
+    {
+      "id": 396706254,
+      "src": "4736eab1159a",
+      "ja": "新しいたとえ話にしなよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396706255,
+      "src": "d81c56b9407a",
+      "ja": "やるか、やられるかだった。",
+      "status": "Machine"
+    },
+    {
+      "id": 396706256,
+      "src": "52bc33d3886d",
+      "ja": "次に会ったら、殺す。",
+      "status": "Machine"
+    },
+    {
+      "id": 396706258,
+      "src": "607c569275b9",
+      "ja": "この先も無事でね。",
+      "status": "Machine"
+    },
+    {
+      "id": 396706259,
+      "src": "525cf501a5b1",
+      "ja": "哀れだね、リリー。",
+      "status": "Machine"
+    },
+    {
+      "id": 396706261,
+      "src": "f55345897066",
+      "ja": "{AngryA}デルタは、何年もさまよった末に、初めて我が家と呼べた場所だった。",
+      "status": "Machine"
+    },
+    {
+      "id": 396706263,
+      "src": "98b1076f70a0",
+      "ja": "{SadA}援軍がなければ、私の仲間は戦争に負ける。{AngryA}みんな、あなたのせいで死ぬのよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396706268,
+      "src": "c1cc90a05caa",
+      "ja": "{SadA}こうなった以上、帰る場所なんてもう何も残らない。",
+      "status": "Machine"
+    },
+    {
+      "id": 396706269,
+      "src": "50c48dcbdd04",
+      "ja": "{AngryA}やるか、やられるかだった。{AngryC}やられたのが、そっちでよかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 396706273,
+      "src": "29fba0a155ed",
+      "ja": "{AngryA}いい気味。一人きりがお似合いだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396706279,
+      "src": "d70a20ecb400",
+      "ja": "{ThinkA}そうだ。これをお話にしたら？\u3000{HappyA}「リリーのたとえ話」とでも呼んでさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396706281,
+      "src": "5f417bd61fa8",
+      "ja": "{AngryA}そうするかもね。この話に教訓があるとすれば、{HappyA}永遠に続くものなんてない、ってことよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396706288,
+      "src": "b9a35224af41",
+      "ja": "{AngryA}お互い、このまま背を向けて立ち去りましょう。",
+      "status": "Machine"
+    },
+    {
+      "id": 396706290,
+      "src": "64695a5ae777",
+      "ja": "{AngryA}私は生き残ってきた人間なの、クレム。逃げ時くらいわかってる。",
+      "status": "Machine"
+    },
+    {
+      "id": 396706293,
+      "src": "9f9d2c7bcfc1",
+      "ja": "{ThinkA}あなたの坊やは正しかった。あの子にやらせるべきだった。",
+      "status": "Machine"
+    },
+    {
+      "id": 396706296,
+      "src": "b901698bc135",
+      "ja": "{AngryA}仲間を見捨てるのだけは、ほんとクソ得意だよね。",
+      "status": "Machine"
+    },
+    {
+      "id": 396706297,
+      "src": "700bc1dee742",
+      "ja": "{DisgustA}今度はキャンピングカーじゃなくて、{AngryA}いかだってわけ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396706298,
+      "src": "18460ceecc16",
+      "ja": "{AngryA}臆病者。仲間が一番あんたを必要としてるときに、見捨てるなんて。",
+      "status": "Machine"
+    },
+    {
+      "id": 396706299,
+      "src": "6e9156f83410",
+      "ja": "{AngryA}リーから学んだのよ。私を道端に置き去りにしたときにね。",
+      "status": "Machine"
+    },
+    {
+      "id": 396706301,
+      "src": "f8bdbaf4a222",
+      "ja": "{AngryA}私だって、あの学校で同じことができた。これでおあいこね。",
+      "status": "Machine"
+    },
+    {
+      "id": 396706304,
+      "src": "54a4d689b586",
+      "ja": "{AngryA}昔は家族だったって、あなたは言った。だから、できなかったんでしょう。",
+      "status": "Machine"
+    },
+    {
+      "id": 396706306,
+      "src": "7fd8c2cc4c65",
+      "ja": "{AngryA}わたしの知ってるリリーは厳しかったけど、決して……悪人じゃなかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 396706310,
+      "src": "e63919db311b",
+      "ja": "{AngryA}愛するもののために戦うのは、悪じゃない。",
+      "status": "Machine"
+    },
+    {
+      "id": 396706320,
+      "src": "1bacadc107e2",
+      "ja": "{AngryC}どうしちゃったの！？",
+      "status": "Machine"
+    },
+    {
+      "id": 396706321,
+      "src": "48e7b146f68a",
+      "ja": "{SadA}今日のところはね。",
+      "status": "Machine"
+    },
+    {
+      "id": 396706332,
+      "src": "3ba1f9ce70a5",
+      "ja": "{ThinkA}そうかもね。正直、一人のほうが楽よ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396706333,
+      "src": "42b5c6905453",
+      "ja": "{SadA}友達も。愛も。我が家と呼ぶ場所も。",
+      "status": "Machine"
+    },
+    {
+      "id": 396706334,
+      "src": "8cf1095a64cb",
+      "ja": "いずれは、どれも崩れ落ちる。",
+      "status": "Machine"
+    },
+    {
+      "id": 396706335,
+      "src": "da93f9c2637c",
+      "ja": "{AngryA}永遠に続くものなんてないのよ、クレメンタイン。",
+      "status": "Machine"
+    },
+    {
+      "id": 396706336,
+      "src": "da93f9c2637c",
+      "ja": "{AngryA}永遠に続くものなんてないのよ、クレメンタイン。",
+      "status": "Machine"
+    },
+    {
+      "id": 396706337,
+      "src": "a63c05a635df",
+      "ja": "{AngryA}次に会ったら、殺す。",
+      "status": "Machine"
+    },
+    {
+      "id": 396706338,
+      "src": "6822ecd3c98b",
+      "ja": "{SadA}この先も無事でね、リリー。",
+      "status": "Machine"
+    },
+    {
+      "id": 396706339,
+      "src": "e56949cb1408",
+      "ja": "{SadA}自分のしたことを抱えて、生きていけるといいね。",
+      "status": "Machine"
+    },
+    {
+      "id": 396706341,
+      "src": "11e9aa29e893",
+      "ja": "心が安らぐ日が来るといいね。",
+      "status": "Machine"
+    },
+    {
+      "id": 396706345,
+      "src": "64ea20c990d4",
+      "ja": "{AngryA}哀れだね、リリー。",
+      "status": "Machine"
+    },
+    {
+      "id": 396706346,
+      "src": "3ffb611d6aa4",
+      "ja": "{AngryC}どっかで噛まれちゃえ！",
+      "status": "Machine"
+    },
+    {
+      "id": 396706347,
+      "src": "59b0fc840481",
+      "ja": "{HappyA}あなたもね、坊や。",
+      "status": "Machine"
+    },
+    {
+      "id": 396706348,
+      "src": "81cb8190df80",
+      "ja": "{AngryA}それを忘れないことね。でないと、あなたまで道連れにされる。",
+      "status": "Machine"
+    },
+    {
+      "id": 396706351,
+      "src": "9c265813346f",
+      "ja": "{AngryC}ぼくたちに手を出すから、こうなるんだ！",
+      "status": "Machine"
+    },
+    {
+      "id": 396706354,
+      "src": "6dab7e19ed26",
+      "ja": "撃って、クレム！\u3000あいつ、ジェームズを背中から刺したんだよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 396706357,
+      "src": "4482d545f62c",
+      "ja": "矢を無駄にしないで。もう終わったの。",
+      "status": "Machine"
+    },
+    {
+      "id": 396706363,
+      "src": "82df41252a60",
+      "ja": "{AngryC}私なら、やめておくけど。",
+      "status": "Machine"
+    },
+    {
+      "id": 396706364,
+      "src": "6086bf3fe022",
+      "ja": "{AngryA}チャンスならもうあったでしょう。",
+      "status": "Machine"
+    },
+    {
+      "id": 396706378,
+      "src": "da93f9c2637c",
+      "ja": "{AngryA}永遠に続くものなんてないのよ、クレメンタイン。",
+      "status": "Machine"
+    },
+    {
+      "id": 396706380,
+      "src": "3ffb611d6aa4",
+      "ja": "{AngryC}どっかで噛まれちゃえ！",
+      "status": "Machine"
+    },
+    {
+      "id": 396706382,
+      "src": "3ffb611d6aa4",
+      "ja": "{AngryC}どっかで噛まれちゃえ！",
+      "status": "Machine"
+    },
+    {
+      "id": 396706389,
+      "src": "e116b9fe8aed",
+      "ja": "{HappyA}どうも。{ThinkA}矢はありがたく使わせてもらう。",
+      "status": "Machine"
+    },
+    {
+      "id": 396706390,
+      "src": "8c4975586b84",
+      "ja": "［射る］",
+      "status": "Machine"
+    },
+    {
+      "id": 396706391,
+      "src": "9295c645a9f8",
+      "ja": "矢の無駄遣いよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396706392,
+      "src": "e116b9fe8aed",
+      "ja": "{HappyA}どうも。{ThinkA}矢はありがたく使わせてもらう。",
+      "status": "Machine"
+    },
+    {
+      "id": 396706393,
+      "src": "da93f9c2637c",
+      "ja": "{AngryA}永遠に続くものなんてないのよ、クレメンタイン。",
+      "status": "Machine"
+    },
+    {
+      "id": 396706394,
+      "src": "8c4975586b84",
+      "ja": "［射る］",
+      "status": "Machine"
+    },
+    {
+      "id": 396706396,
+      "src": "46aa6433edaf",
+      "ja": "くたばれ、クレメンタイン。",
+      "status": "Machine"
+    },
+    {
+      "id": 396706399,
+      "src": "d6e49a3ca2ff",
+      "ja": "ええ。そうね。",
+      "status": "Machine"
+    },
+    {
+      "id": 396706406,
+      "src": "d9e74e62d24d",
+      "ja": "このまま、ただで出ていかせるもんか。",
+      "status": "Machine"
+    },
+    {
+      "id": 396706410,
+      "src": "db815eae8230",
+      "ja": "人の船に乗り込んできて、仲間を殺して……それで、ただで帰れると思ってんの？\u3000くたばれ！",
+      "status": "Machine"
+    },
+    {
+      "id": 396706414,
+      "src": "b888a5b0b02e",
+      "ja": "{ShoutA}かかってきなよ！",
+      "status": "Machine"
+    }
+  ]
+}

@@ -1,0 +1,1009 @@
+{
+  "schema": 1,
+  "set": "WalkingDead201",
+  "landb": "env_clearingcampfire_english.landb",
+  "entries": [
+    {
+      "id": 358682833,
+      "src": "63a8b0f29f13",
+      "ja": "{fearB}凍えそう。",
+      "status": "Machine"
+    },
+    {
+      "id": 358682855,
+      "src": "fcca122f13ce",
+      "ja": "クリスタ。{fearC}何か言ってよ。{fearB}",
+      "status": "Machine"
+    },
+    {
+      "id": 358682997,
+      "src": "9990245fddaa",
+      "ja": "{FearC}クリスタ、{SurpriseC}逃げて！！",
+      "status": "Machine"
+    },
+    {
+      "id": 358682998,
+      "src": "8283f5dabeb0",
+      "ja": "{AngryB}ちくしょう！\u3000{ThinkingA}ウィンストン、{AngryC}逃がすんじゃねえ！",
+      "status": "Machine"
+    },
+    {
+      "id": 358683060,
+      "src": "bf3fac40de1b",
+      "ja": "たき火",
+      "status": "Machine"
+    },
+    {
+      "id": 358683062,
+      "src": "dbcd5e7bb7a0",
+      "ja": "火をつける",
+      "status": "Machine"
+    },
+    {
+      "id": 358683064,
+      "src": "71eeb8543f24",
+      "ja": "ライター",
+      "status": "Machine"
+    },
+    {
+      "id": 358683065,
+      "src": "ed6626c5a352",
+      "ja": "焼き串",
+      "status": "Machine"
+    },
+    {
+      "id": 358683066,
+      "src": "dfd8348a0cf8",
+      "ja": "足跡",
+      "status": "Machine"
+    },
+    {
+      "id": 358683067,
+      "src": "dfd8348a0cf8",
+      "ja": "足跡",
+      "status": "Machine"
+    },
+    {
+      "id": 358683068,
+      "src": "eed88b3afe90",
+      "ja": "森",
+      "status": "Machine"
+    },
+    {
+      "id": 358683069,
+      "src": "fcd15ab10f97",
+      "ja": "木の彫り込み",
+      "status": "Machine"
+    },
+    {
+      "id": 358683090,
+      "src": "5b167467a856",
+      "ja": "物盗りたち",
+      "status": "Machine"
+    },
+    {
+      "id": 358683092,
+      "src": "bb8b4c33ff1d",
+      "ja": "銃",
+      "status": "Machine"
+    },
+    {
+      "id": 358683100,
+      "src": "d35f6eae4fd0",
+      "ja": "{ThinkingB}ほかの{SurpriseA}仲間はどこだ……？",
+      "status": "Machine"
+    },
+    {
+      "id": 358683101,
+      "src": "0911efb008ac",
+      "ja": "{ThinkingB}誰も痛い目にあう必要はねえ。{HappyA}今のところはな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358683103,
+      "src": "287d540cb053",
+      "ja": "{AngryA}本当のことを言えば、{AngryB}痛い目にはあわせねえ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358683255,
+      "src": "2ed761e4195a",
+      "ja": "{Angry}こいつ、言う気はねえぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358683293,
+      "src": "dbcd5e7bb7a0",
+      "ja": "火をつける",
+      "status": "Machine"
+    },
+    {
+      "id": 358683298,
+      "src": "d84eebada93e",
+      "ja": "写真",
+      "status": "Machine"
+    },
+    {
+      "id": 358683299,
+      "src": "39de4731eedc",
+      "ja": "絵",
+      "status": "Machine"
+    },
+    {
+      "id": 358683301,
+      "src": "5118f76d9067",
+      "ja": "リュック",
+      "status": "Machine"
+    },
+    {
+      "id": 358683306,
+      "src": "21e49eb2b299",
+      "ja": "丸太",
+      "status": "Machine"
+    },
+    {
+      "id": 358683307,
+      "src": "8c50ea4af87f",
+      "ja": "破れた上着",
+      "status": "Machine"
+    },
+    {
+      "id": 358683308,
+      "src": "327d67f372f3",
+      "ja": "ナンバープレート",
+      "status": "Machine"
+    },
+    {
+      "id": 358683323,
+      "src": "5d9029ef1c1b",
+      "ja": "{FearB}諦めないで。",
+      "status": "Machine"
+    },
+    {
+      "id": 358683325,
+      "src": "8652cf158810",
+      "ja": "{fearA}ほかに何ができる？",
+      "status": "Machine"
+    },
+    {
+      "id": 358683334,
+      "src": "64f495b32ba8",
+      "ja": "{worriedA}ツイてないね……",
+      "status": "Machine"
+    },
+    {
+      "id": 358683430,
+      "src": "1266ae37f98d",
+      "ja": "火の勢いが足りない。",
+      "status": "Machine"
+    },
+    {
+      "id": 358683431,
+      "src": "c0c5b780af90",
+      "ja": "{ThinkingA}よくなった。でも、{ThinkingB}まだ足りない。",
+      "status": "Machine"
+    },
+    {
+      "id": 358683432,
+      "src": "343feea37f78",
+      "ja": "まだ小さすぎる。",
+      "status": "Machine"
+    },
+    {
+      "id": 358683433,
+      "src": "9c35ea78f49f",
+      "ja": "火が小さすぎる。",
+      "status": "Machine"
+    },
+    {
+      "id": 358683434,
+      "src": "7b40bf04b951",
+      "ja": "これなら焼ける。",
+      "status": "Machine"
+    },
+    {
+      "id": 358683435,
+      "src": "48fc5d7f3c90",
+      "ja": "これで大丈夫そう。",
+      "status": "Machine"
+    },
+    {
+      "id": 358683436,
+      "src": "a5f1a1c6e8ae",
+      "ja": "あと少し。",
+      "status": "Machine"
+    },
+    {
+      "id": 358683437,
+      "src": "076c159a9b4b",
+      "ja": "まだ足りない。",
+      "status": "Machine"
+    },
+    {
+      "id": 358683438,
+      "src": "be1eec0809a1",
+      "ja": "よし。これであったかい。",
+      "status": "Machine"
+    },
+    {
+      "id": 358683439,
+      "src": "64d21acb88f8",
+      "ja": "まだ火が弱い。",
+      "status": "Machine"
+    },
+    {
+      "id": 358683440,
+      "src": "3147ff8b4f03",
+      "ja": "よし。だいぶよくなった。",
+      "status": "Machine"
+    },
+    {
+      "id": 358683441,
+      "src": "be1eec0809a1",
+      "ja": "よし。これであったかい。",
+      "status": "Machine"
+    },
+    {
+      "id": 358683442,
+      "src": "7b40bf04b951",
+      "ja": "これなら焼ける。",
+      "status": "Machine"
+    },
+    {
+      "id": 358683443,
+      "src": "a5f1a1c6e8ae",
+      "ja": "あと少し。",
+      "status": "Machine"
+    },
+    {
+      "id": 358683444,
+      "src": "48fc5d7f3c90",
+      "ja": "これで大丈夫そう。",
+      "status": "Machine"
+    },
+    {
+      "id": 358683445,
+      "src": "9c35ea78f49f",
+      "ja": "火が小さすぎる。",
+      "status": "Machine"
+    },
+    {
+      "id": 358683446,
+      "src": "64d21acb88f8",
+      "ja": "まだ火が弱い。",
+      "status": "Machine"
+    },
+    {
+      "id": 358683447,
+      "src": "343feea37f78",
+      "ja": "まだ小さすぎる。",
+      "status": "Machine"
+    },
+    {
+      "id": 358683448,
+      "src": "076c159a9b4b",
+      "ja": "まだ足りない。",
+      "status": "Machine"
+    },
+    {
+      "id": 358683449,
+      "src": "3147ff8b4f03",
+      "ja": "よし。だいぶよくなった。",
+      "status": "Machine"
+    },
+    {
+      "id": 358683450,
+      "src": "c0c5b780af90",
+      "ja": "{ThinkingA}よくなった。でも、{ThinkingB}まだ足りない。",
+      "status": "Machine"
+    },
+    {
+      "id": 358683458,
+      "src": "f8267f376558",
+      "ja": "ほかにも何か見つかるかも……",
+      "status": "Machine"
+    },
+    {
+      "id": 358683459,
+      "src": "c67bec887cd2",
+      "ja": "うーん。これなら燃えるけど……",
+      "status": "Machine"
+    },
+    {
+      "id": 358683461,
+      "src": "557b45ceda40",
+      "ja": "ノースカロライナ……うーん。",
+      "status": "Machine"
+    },
+    {
+      "id": 358683462,
+      "src": "afb2b72adf6f",
+      "ja": "{AngryA}これは燃えない。",
+      "status": "Machine"
+    },
+    {
+      "id": 358683464,
+      "src": "dbc2d50937d0",
+      "ja": "これなら燃えるかも……",
+      "status": "Machine"
+    },
+    {
+      "id": 358683473,
+      "src": "6a4db0842e4c",
+      "ja": "ほかの仲間はどこだ……！？",
+      "status": "Machine"
+    },
+    {
+      "id": 358683480,
+      "src": "10cf31256b94",
+      "ja": "{Angry}嘘つけ……！",
+      "status": "Machine"
+    },
+    {
+      "id": 358683482,
+      "src": "3d58ff75c355",
+      "ja": "{AngryB}嘘ついてやがる……",
+      "status": "Machine"
+    },
+    {
+      "id": 358683489,
+      "src": "10cf31256b94",
+      "ja": "{Angry}嘘つけ……！",
+      "status": "Machine"
+    },
+    {
+      "id": 358683493,
+      "src": "3d58ff75c355",
+      "ja": "{AngryB}嘘ついてやがる……",
+      "status": "Machine"
+    },
+    {
+      "id": 358683495,
+      "src": "1e7af1706165",
+      "ja": "{FearA}わ、私……{FearB}一人だよ……",
+      "status": "Machine"
+    },
+    {
+      "id": 358683496,
+      "src": "76da78ddcbeb",
+      "ja": "{AngryB}こんなところに{ThinkingB}一人きりだなんて、信じると思うか……！？",
+      "status": "Machine"
+    },
+    {
+      "id": 358683498,
+      "src": "9f32c009d48c",
+      "ja": "{Angry}ふざけた嘘ついてんじゃねえ！\u3000本当のことを言え！",
+      "status": "Machine"
+    },
+    {
+      "id": 358683499,
+      "src": "906981c02423",
+      "ja": "{AngryB}嘘つきのアマが……",
+      "status": "Machine"
+    },
+    {
+      "id": 358683500,
+      "src": "66f22b386d13",
+      "ja": "{WorriedA}クレメンタイン、{SadB}逃げて……！！",
+      "status": "Machine"
+    },
+    {
+      "id": 358683501,
+      "src": "fd753396901b",
+      "ja": "{FearB}私……{WorriedA}私一人だけだって……",
+      "status": "Machine"
+    },
+    {
+      "id": 358683511,
+      "src": "b5fc6d1a6910",
+      "ja": "{AngryB}これじゃ全然焼けない。",
+      "status": "Machine"
+    },
+    {
+      "id": 358683574,
+      "src": "179dc1db0e52",
+      "ja": "{normalA}これでつらいって？\u3000{angryA}寒いって話は、ウェリントンに着いてからにして。",
+      "status": "Machine"
+    },
+    {
+      "id": 358683576,
+      "src": "5124ccf9fa37",
+      "ja": "{normalA}ここよりは安全かもね。そういう話だよ。{angryA}でも、どうだか。",
+      "status": "Machine"
+    },
+    {
+      "id": 358683577,
+      "src": "3180b4575c2d",
+      "ja": "{angryA}そうに決まってる。{angryB}絶対そうだよ。{angryA}",
+      "status": "Machine"
+    },
+    {
+      "id": 358683578,
+      "src": "91506e16428d",
+      "ja": "{normalA}そこまでたどり着ければね。",
+      "status": "Machine"
+    },
+    {
+      "id": 358683579,
+      "src": "ba24aed0914b",
+      "ja": "{thinkingA}そこに行けば、今よりよくなる。{fearA}でしょ？",
+      "status": "Machine"
+    },
+    {
+      "id": 358683580,
+      "src": "f0b863c294bd",
+      "ja": "{normalA}どうだかね。{angryA}とにかく北へ進み続けるしかない。",
+      "status": "Machine"
+    },
+    {
+      "id": 358683581,
+      "src": "6021375aaf2d",
+      "ja": "{fearA}そこは安全なの……？",
+      "status": "Machine"
+    },
+    {
+      "id": 358683582,
+      "src": "95250f747dbe",
+      "ja": "{normalA}ここよりは安全だって。{worriedA}寒いおかげでね。まあ、そういう噂だけど。",
+      "status": "Machine"
+    },
+    {
+      "id": 358683583,
+      "src": "37f71790006e",
+      "ja": "{fearA}そこまでたどり着けるかな……？",
+      "status": "Machine"
+    },
+    {
+      "id": 358683584,
+      "src": "42978e65306b",
+      "ja": "どっちにしたって、ここには絶対いられないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358683585,
+      "src": "d94e35dbe48c",
+      "ja": "{SadA}たぶんね。わからない。とにかく北へ進み続けるしかない。",
+      "status": "Machine"
+    },
+    {
+      "id": 358683586,
+      "src": "ea97b625e2f3",
+      "ja": "{SadA}ウェリントンは、ここから{AngryA}ずっと遠い。とにかく北へ進み続けるしかない。",
+      "status": "Machine"
+    },
+    {
+      "id": 358683589,
+      "src": "ea71abd8f019",
+      "ja": "{fearA}オミッドがいてくれたらな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358683609,
+      "src": "10bb674ae6bf",
+      "ja": "{normalA}{angryA}薪をもっと取ってくる。",
+      "status": "Machine"
+    },
+    {
+      "id": 358683701,
+      "src": "caeda3bc50a4",
+      "ja": "{worriedA}私にできることにも限界があるんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358683715,
+      "src": "1d58a67cf9df",
+      "ja": "たどり着ければね。",
+      "status": "Machine"
+    },
+    {
+      "id": 358683789,
+      "src": "a0acad493a66",
+      "ja": "{worriedA}見てよ、これ……{angryA}情けない。",
+      "status": "Machine"
+    },
+    {
+      "id": 358683790,
+      "src": "17dd079e2151",
+      "ja": "{angryA}薪が湿ってて燃えない……",
+      "status": "Machine"
+    },
+    {
+      "id": 358683791,
+      "src": "c97b29cb03c0",
+      "ja": "{worriedA}火より煙のほうが多い……",
+      "status": "Machine"
+    },
+    {
+      "id": 358683792,
+      "src": "d141aa7d20bf",
+      "ja": "{angryA}この調子じゃ、これを食べられるのは朝だね。",
+      "status": "Machine"
+    },
+    {
+      "id": 358683793,
+      "src": "6b97460f282a",
+      "ja": "{NormalA}燃えるものを探す、{angryA}とか。{worriedA}わからない。{angryA}暗いし雨だし、簡単じゃないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358683805,
+      "src": "aad0c9fc1e70",
+      "ja": "{worriedA}まだ二、三か月は、きつい日が続くよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358683806,
+      "src": "cf8d36c59970",
+      "ja": "{normalA}この雨はみぞれになって、氷になって、雪になる。{angryA}楽じゃないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358683810,
+      "src": "b480280b7a08",
+      "ja": "{angryA}火をおこせるか、やってみて。",
+      "status": "Machine"
+    },
+    {
+      "id": 358683811,
+      "src": "5202f3f1208b",
+      "ja": "{angryA}あんたは火を絶やさないようにして。",
+      "status": "Machine"
+    },
+    {
+      "id": 358683812,
+      "src": "ae8fe6fb8e08",
+      "ja": "{normalA}薪をもっと探してくる。",
+      "status": "Machine"
+    },
+    {
+      "id": 358683813,
+      "src": "b480280b7a08",
+      "ja": "{angryA}火をおこせるか、やってみて。",
+      "status": "Machine"
+    },
+    {
+      "id": 358683815,
+      "src": "fcfd7bff7cd0",
+      "ja": "{AngryA}これじゃ燃えないよ。{AngryB}湿りすぎてる。",
+      "status": "Machine"
+    },
+    {
+      "id": 358683817,
+      "src": "a4f6aa0da4a1",
+      "ja": "{SurpriseA}何だってんだ、クソ……？",
+      "status": "Machine"
+    },
+    {
+      "id": 358683818,
+      "src": "7d884320f2b5",
+      "ja": "おい……！！",
+      "status": "Machine"
+    },
+    {
+      "id": 358683819,
+      "src": "2443bbdde15d",
+      "ja": "{normalA}これは、あんたがやるべきことなんだよ。{angryA}私じゃなくて。",
+      "status": "Machine"
+    },
+    {
+      "id": 358683820,
+      "src": "6f9b6cf89318",
+      "ja": "{AngryA}火の番をして、料理したり暖まったり……{NormalA}そういうことは、自分でできなきゃいけないんだよ、クレメンタイン。{WorriedA}でないと……",
+      "status": "Machine"
+    },
+    {
+      "id": 358683823,
+      "src": "20bcff5f2293",
+      "ja": "{normalA}{angryA}とにかく北へ進み続けるしかない。",
+      "status": "Machine"
+    },
+    {
+      "id": 358683825,
+      "src": "a9d1a31bf32b",
+      "ja": "［こっそり逃げる］",
+      "status": "Machine"
+    },
+    {
+      "id": 358683826,
+      "src": "242fa8cb9cf7",
+      "ja": "［物盗りの気をそらす］",
+      "status": "Machine"
+    },
+    {
+      "id": 358683827,
+      "src": "7d884320f2b5",
+      "ja": "おい……！！",
+      "status": "Machine"
+    },
+    {
+      "id": 358683830,
+      "src": "c0c5b780af90",
+      "ja": "{ThinkingA}よくなった。でも、{ThinkingB}まだ足りない。",
+      "status": "Machine"
+    },
+    {
+      "id": 358683831,
+      "src": "fcfd7bff7cd0",
+      "ja": "{AngryA}これじゃ燃えないよ。{AngryB}湿りすぎてる。",
+      "status": "Machine"
+    },
+    {
+      "id": 358683832,
+      "src": "9990245fddaa",
+      "ja": "{FearC}クリスタ、{SurpriseC}逃げて！！",
+      "status": "Machine"
+    },
+    {
+      "id": 358683838,
+      "src": "352c62dc1267",
+      "ja": "くべる",
+      "status": "Machine"
+    },
+    {
+      "id": 358683840,
+      "src": "926c5b431404",
+      "ja": "燃やす",
+      "status": "Machine"
+    },
+    {
+      "id": 358683841,
+      "src": "8283f5dabeb0",
+      "ja": "{AngryB}ちくしょう！\u3000{ThinkingA}ウィンストン、{AngryC}逃がすんじゃねえ！",
+      "status": "Machine"
+    },
+    {
+      "id": 358683842,
+      "src": "8283f5dabeb0",
+      "ja": "{AngryB}ちくしょう！\u3000{ThinkingA}ウィンストン、{AngryC}逃がすんじゃねえ！",
+      "status": "Machine"
+    },
+    {
+      "id": 358683843,
+      "src": "c17b31a5f88a",
+      "ja": "ほかに何を燃やせるかな？",
+      "status": "Machine"
+    },
+    {
+      "id": 358683845,
+      "src": "cb311bf62b13",
+      "ja": "大丈夫。待てるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358683846,
+      "src": "26f913510c40",
+      "ja": "諦めないで。",
+      "status": "Machine"
+    },
+    {
+      "id": 358683847,
+      "src": "b5268badfc72",
+      "ja": "ほかに何ができる？",
+      "status": "Machine"
+    },
+    {
+      "id": 358683849,
+      "src": "0e37cddf67fe",
+      "ja": "ウェリントンは安全なの？",
+      "status": "Machine"
+    },
+    {
+      "id": 358683850,
+      "src": "46b0873ae9d5",
+      "ja": "そこまでたどり着けると思う？",
+      "status": "Machine"
+    },
+    {
+      "id": 358683879,
+      "src": "40b5e7064b68",
+      "ja": "{SadB}リーに会いたい。",
+      "status": "Machine"
+    },
+    {
+      "id": 358683882,
+      "src": "2534932241a6",
+      "ja": "{SadA}そうだろうね。",
+      "status": "Machine"
+    },
+    {
+      "id": 358683890,
+      "src": "d35f6eae4fd0",
+      "ja": "{ThinkingB}ほかの{SurpriseA}仲間はどこだ……？",
+      "status": "Machine"
+    },
+    {
+      "id": 358683891,
+      "src": "287d540cb053",
+      "ja": "{AngryA}本当のことを言えば、{AngryB}痛い目にはあわせねえ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358683892,
+      "src": "0911efb008ac",
+      "ja": "{ThinkingB}誰も痛い目にあう必要はねえ。{HappyA}今のところはな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358683893,
+      "src": "2ed761e4195a",
+      "ja": "{Angry}こいつ、言う気はねえぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358683894,
+      "src": "eb323a4716fb",
+      "ja": "{AngryA}火の番をして、料理したり暖まったり……{NormalA}そういうことは、自分でできなきゃいけないんだよ。{WorriedA}でないと……",
+      "status": "Machine"
+    },
+    {
+      "id": 358683896,
+      "src": "9ae160234522",
+      "ja": "待ってばっかり。何のために……？",
+      "status": "Machine"
+    },
+    {
+      "id": 358683897,
+      "src": "a825dea494a5",
+      "ja": "大丈夫。待てるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358683898,
+      "src": "914db67d1837",
+      "ja": "いつまでも持ち歩けないし。",
+      "status": "Machine"
+    },
+    {
+      "id": 358683899,
+      "src": "b4e3afc383af",
+      "ja": "いつまでも持ち歩くわけにはいかない、か。",
+      "status": "Machine"
+    },
+    {
+      "id": 358683900,
+      "src": "914db67d1837",
+      "ja": "いつまでも持ち歩けないし。",
+      "status": "Machine"
+    },
+    {
+      "id": 358683901,
+      "src": "b4e3afc383af",
+      "ja": "いつまでも持ち歩くわけにはいかない、か。",
+      "status": "Machine"
+    },
+    {
+      "id": 358683902,
+      "src": "e4eb18069d65",
+      "ja": "食料",
+      "status": "Machine"
+    },
+    {
+      "id": 358683903,
+      "src": "eea482d8d4b2",
+      "ja": "{SadB}オミッドが、教えてくれるって……",
+      "status": "Machine"
+    },
+    {
+      "id": 358683904,
+      "src": "6e6ac30cdc45",
+      "ja": "移動し続けよう。",
+      "status": "Machine"
+    },
+    {
+      "id": 358683905,
+      "src": "22c9931b6b73",
+      "ja": "仲間が必要だよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358683906,
+      "src": "c7ac24ed8792",
+      "ja": "大きな火はたかないほうがいい。",
+      "status": "Machine"
+    },
+    {
+      "id": 358683907,
+      "src": "72a112e81b61",
+      "ja": "オミッドが教えてくれるって言ってた。",
+      "status": "Machine"
+    },
+    {
+      "id": 358683908,
+      "src": "7904afb3ab5a",
+      "ja": "{SadA}一つの場所に長くいちゃだめ。{SadB}危なすぎるよ。{SadA}移動し続けなきゃ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358683909,
+      "src": "9a49ef55ca68",
+      "ja": "{SadA}仲間を見つけなきゃ。{SadB}信用できる人たちを。{SadA}二人きりの旅が長すぎたよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358683910,
+      "src": "324c660752c5",
+      "ja": "{SadB}夜に大きな火をたいちゃだめ。目立ちすぎるから。{SadA}二人だけで外にいるときは、危なすぎるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358683911,
+      "src": "0cd3021eaf65",
+      "ja": "{AngryA}オミッドが何て言ったかは、{SadB}わかってる。",
+      "status": "Machine"
+    },
+    {
+      "id": 358683912,
+      "src": "94dc597b2054",
+      "ja": "{SadA}ウェリントンに行かなきゃ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358683913,
+      "src": "829b23aa6159",
+      "ja": "{AngryA}私たちがやってること、{AngryC}これまでずっとやってきたことは、{AngryA}移動だけ。{AngryA}なのに、どこにもたどり着けない。",
+      "status": "Machine"
+    },
+    {
+      "id": 358683914,
+      "src": "e162372cd562",
+      "ja": "{FearA}信用？\u3000{AngryA}この世界で、誰かを{FearA}信用できると思う？\u3000{AngryA}今は無理。もう無理だよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358683915,
+      "src": "a6d5ba78f111",
+      "ja": "{WorriedA}食べなきゃいけないでしょ？\u3000{SadA}食べ物がなきゃ生きていけない。",
+      "status": "Machine"
+    },
+    {
+      "id": 358683916,
+      "src": "21111d2a53e4",
+      "ja": "{SadA}できるだけのことはやろう。",
+      "status": "Machine"
+    },
+    {
+      "id": 358683919,
+      "src": "be3d1af1d78c",
+      "ja": "{angryA}これじゃ、どうにもならない。",
+      "status": "Machine"
+    },
+    {
+      "id": 358683922,
+      "src": "dbc2d50937d0",
+      "ja": "これなら燃えるかも……",
+      "status": "Machine"
+    },
+    {
+      "id": 358683923,
+      "src": "490d1c7e5e53",
+      "ja": "［リーの写真を燃やす］",
+      "status": "Machine"
+    },
+    {
+      "id": 358683925,
+      "src": "6cda30e91302",
+      "ja": "［やめる］",
+      "status": "Machine"
+    },
+    {
+      "id": 358683926,
+      "src": "8ea0882c8c87",
+      "ja": "［丸太を燃やす］",
+      "status": "Machine"
+    },
+    {
+      "id": 358683935,
+      "src": "8ea0882c8c87",
+      "ja": "［丸太を燃やす］",
+      "status": "Machine"
+    },
+    {
+      "id": 358683936,
+      "src": "853aad003aed",
+      "ja": "［絵を燃やす］",
+      "status": "Machine"
+    },
+    {
+      "id": 358683938,
+      "src": "490d1c7e5e53",
+      "ja": "［リーの写真を燃やす］",
+      "status": "Machine"
+    },
+    {
+      "id": 358683939,
+      "src": "6cda30e91302",
+      "ja": "［やめる］",
+      "status": "Machine"
+    },
+    {
+      "id": 358683940,
+      "src": "4c1ba20b7e02",
+      "ja": "火をつける",
+      "status": "Machine"
+    },
+    {
+      "id": 358683944,
+      "src": "658ea3c4043d",
+      "ja": "誰かと一緒なのか？\u3000誰と一緒だ？",
+      "status": "Machine"
+    },
+    {
+      "id": 358683956,
+      "src": "c023c4564c0c",
+      "ja": "嘘ついてんじゃねえぞ、クソが！",
+      "status": "Machine"
+    },
+    {
+      "id": 358683963,
+      "src": "c2ac6aa4092e",
+      "ja": "さっさと本当のことを言わねえと、面倒なことになるぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358683964,
+      "src": "eda13b7c3c48",
+      "ja": "ふざけんじゃねえ、姉ちゃん！",
+      "status": "Machine"
+    },
+    {
+      "id": 358683965,
+      "src": "921587464554",
+      "ja": "誰をだませると思ってんだ、クソが？",
+      "status": "Machine"
+    },
+    {
+      "id": 358683993,
+      "src": "7d884320f2b5",
+      "ja": "おい……！！",
+      "status": "Machine"
+    },
+    {
+      "id": 358683994,
+      "src": "8283f5dabeb0",
+      "ja": "{AngryB}ちくしょう！\u3000{ThinkingA}ウィンストン、{AngryC}逃がすんじゃねえ！",
+      "status": "Machine"
+    },
+    {
+      "id": 358683995,
+      "src": "f3c81b5afc6c",
+      "ja": "なあ、こいつは言わねえって。な？",
+      "status": "Machine"
+    },
+    {
+      "id": 358683996,
+      "src": "fc6587b68815",
+      "ja": "誰をだませると思ってんだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 358683997,
+      "src": "6459d34a2711",
+      "ja": "お前、ナメてんのか？",
+      "status": "Machine"
+    },
+    {
+      "id": 358683999,
+      "src": "8a1da46b4b12",
+      "ja": "言わねえってば！",
+      "status": "Machine"
+    },
+    {
+      "id": 358684000,
+      "src": "399d5727f55f",
+      "ja": "おいおい、お前ら！",
+      "status": "Machine"
+    },
+    {
+      "id": 358684001,
+      "src": "39de4731eedc",
+      "ja": "絵",
+      "status": "Machine"
+    },
+    {
+      "id": 358684002,
+      "src": "b569c11b104a",
+      "ja": "そこに行けば、よくなる？",
+      "status": "Machine"
+    }
+  ]
+}

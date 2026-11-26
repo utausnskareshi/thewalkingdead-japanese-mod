@@ -1,0 +1,46 @@
+<Project>
+  <!--
+    リポジトリ全体で共通のビルド設定。
+    - Nullable 参照型を有効化し、警告はすべてエラーとして扱う（型の曖昧さを残さない）。
+    - 言語バージョンは SDK の最新に追従する。
+  -->
+  <PropertyGroup>
+    <LangVersion>latest</LangVersion>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <!--
+      NU1900（NuGet の脆弱性の監査で、勧告のデータを取れなかった）だけは警告のままにする（scripts_config-02）。
+      TreatWarningsAsErrors は NuGet の復元にも効くため、ネットワークが無いときや nuget.org に届かないときに、
+      パッケージがすべて手元にあり、コードも変えていなくても、復元が「エラーとして警告」で止まって配布物を作れなくなる。
+      C# の警告と、勧告そのもの（NU1901〜NU1904。直接参照するパッケージに脆弱性が見つかった）は、気づけるよう今までどおりエラーにする。
+      なお、対象を net10.0 以降に上げると NuGetAuditMode の既定が all になり、推移的に参照するパッケージの勧告でも止まるようになる。
+    -->
+    <WarningsNotAsErrors>$(WarningsNotAsErrors);NU1900</WarningsNotAsErrors>
+    <!--
+      PDB（例外のスタックトレースに .cs の行番号を出すための情報）を、全プロジェクトで DLL・exe の中に埋め込む（scripts_config-18）。
+      別ファイルの PDB（既定の portable）は単一 exe の発行に束ねられず、配布物（TWDDS_JP.exe だけを写す）に入らないため、
+      利用者のログ（例外を ToString() で書く）で TwdJp.Core・TwdJp.Formats の中のフレームに行番号が出なかった。
+      GUI（TwdJp.App.csproj）にも同じ指定があり、値は同じ。
+    -->
+    <DebugType>embedded</DebugType>
+  </PropertyGroup>
+  <!--
+    Release のビルドでは、埋め込む PDB に記録するソースのパスの先頭（このリポジトリのフォルダ。開発機のフォルダ名を含む）を
+    /_/ に置き換え、配布物に開発機のフォルダ名を残さない（scripts_config-18）。スタックトレースは /_/pipeline/… の形になる。
+    Debug のビルドは配布しないので置き換えない（Visual Studio などでのデバッグ時に、ソースのファイルを今までどおり見つけられるようにする）。
+    C# コンパイラーの pathmap は「,」で項目を、「=」で元のパスと置き換え先を区切り、パスの中の「,」「=」は「,,」「==」と重ねて書く決まりのため、
+    フォルダのパスの「,」「=」を重ねてから渡す（gui_scripts-r02。以前はそのまま渡していたので、リポジトリを「,」か「=」の入ったフォルダに置くと、
+    Release のビルドがすべて error CS8101（pathmap オプションの書式の誤り）で止まった）。コンパイラーは重ねた文字を戻してからパスを比べるので、
+    置き換えも今までどおり効く。SDK の DeterministicSourcePaths（Microsoft.Managed.Core.targets の _SetPathMapFromSourceRoots）も同じ書き方で重ねている。
+    あわせて、Release のビルドでは SourceLink を切る（敵対的検証 scripts_rules-01）。.NET 8 以降の SDK は SourceLink を既定で有効にしていて、
+    Git の remote が GitHub だと「ローカルのフォルダのパス → raw.githubusercontent.com の URL」の対応の JSON を PDB に埋め込む。この JSON の鍵
+    （ローカルのパス）は PathMap では置き換わらないため、公開のために GitHub の remote を足すと、その後のすべての配布物に開発機のフォルダのパスが入った
+    （Document の名前は /_/ なので、SourceLink の対応も合わず働かなかった）。配布物にソースの URL は要らない。
+    DeterministicSourcePaths で鍵を /_/ にする方法もあるが、Git の無いフォルダでのビルド（テストの一時フォルダなど）への影響を確かめていないので使わない。
+  -->
+  <PropertyGroup Condition="'$(Configuration)' == 'Release'">
+    <PathMap>$(MSBuildThisFileDirectory.Replace(',', ',,').Replace('=', '=='))=/_/</PathMap>
+    <EnableSourceLink>false</EnableSourceLink>
+  </PropertyGroup>
+</Project>

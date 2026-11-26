@@ -1,0 +1,421 @@
+{
+  "schema": 1,
+  "set": "ProjectSeason2",
+  "landb": "ui_text_english.landb",
+  "entries": [
+    {
+      "id": 358617089,
+      "src": "1ea442a134b2",
+      "ja": "いいえ",
+      "status": "Machine"
+    },
+    {
+      "id": 358617090,
+      "src": "85a39ab345d6",
+      "ja": "はい",
+      "status": "Machine"
+    },
+    {
+      "id": 358617091,
+      "src": "16584052fd33",
+      "ja": "OK",
+      "status": "Machine"
+    },
+    {
+      "id": 358617094,
+      "src": "98ca5f27d964",
+      "ja": "登る",
+      "status": "Machine"
+    },
+    {
+      "id": 358617095,
+      "src": "7d9eb7acb13e",
+      "ja": "閉じる",
+      "status": "Machine"
+    },
+    {
+      "id": 358617096,
+      "src": "dc8659db6d41",
+      "ja": "入る",
+      "status": "Machine"
+    },
+    {
+      "id": 358617097,
+      "src": "8898b9f2350b",
+      "ja": "調べる",
+      "status": "Machine"
+    },
+    {
+      "id": 358617098,
+      "src": "d17d84a60499",
+      "ja": "終了",
+      "status": "Machine"
+    },
+    {
+      "id": 358617099,
+      "src": "7d935f258918",
+      "ja": "つかむ",
+      "status": "Machine"
+    },
+    {
+      "id": 358617100,
+      "src": "b79cac926e0b",
+      "ja": "助ける",
+      "status": "Machine"
+    },
+    {
+      "id": 358617101,
+      "src": "8a043f55ef38",
+      "ja": "殴る",
+      "status": "Machine"
+    },
+    {
+      "id": 358617102,
+      "src": "37ca3cfb5d85",
+      "ja": "蹴る",
+      "status": "Machine"
+    },
+    {
+      "id": 358617103,
+      "src": "ee72959b9b18",
+      "ja": "殺す",
+      "status": "Machine"
+    },
+    {
+      "id": 358617104,
+      "src": "0e71303b4bba",
+      "ja": "見る",
+      "status": "Machine"
+    },
+    {
+      "id": 358617105,
+      "src": "3e0a5b82534a",
+      "ja": "中を見る",
+      "status": "Machine"
+    },
+    {
+      "id": 358617106,
+      "src": "0e6f015f9847",
+      "ja": "のぞく",
+      "status": "Machine"
+    },
+    {
+      "id": 358617107,
+      "src": "841c9190792c",
+      "ja": "下を見る",
+      "status": "Machine"
+    },
+    {
+      "id": 358617108,
+      "src": "6ecc3df6bffd",
+      "ja": "動かす",
+      "status": "Machine"
+    },
+    {
+      "id": 358617109,
+      "src": "ed077f3d8125",
+      "ja": "開ける",
+      "status": "Machine"
+    },
+    {
+      "id": 358617110,
+      "src": "987da7150a9d",
+      "ja": "拾う",
+      "status": "Machine"
+    },
+    {
+      "id": 358617111,
+      "src": "b66d044181a0",
+      "ja": "引く",
+      "status": "Machine"
+    },
+    {
+      "id": 358617112,
+      "src": "f1bb5ec2a980",
+      "ja": "殴る",
+      "status": "Machine"
+    },
+    {
+      "id": 358617113,
+      "src": "731ce7ed8089",
+      "ja": "押す",
+      "status": "Machine"
+    },
+    {
+      "id": 358617114,
+      "src": "49c266baaaa7",
+      "ja": "探る",
+      "status": "Machine"
+    },
+    {
+      "id": 358617115,
+      "src": "370b1416608d",
+      "ja": "撃つ",
+      "status": "Machine"
+    },
+    {
+      "id": 358617116,
+      "src": "8b862ba45dce",
+      "ja": "取る",
+      "status": "Machine"
+    },
+    {
+      "id": 358617117,
+      "src": "385d3427abad",
+      "ja": "話す",
+      "status": "Machine"
+    },
+    {
+      "id": 358617118,
+      "src": "4ac709aa58bc",
+      "ja": "鍵を開ける",
+      "status": "Machine"
+    },
+    {
+      "id": 358617119,
+      "src": "c36d819e7bc6",
+      "ja": "使う",
+      "status": "Machine"
+    },
+    {
+      "id": 358617120,
+      "src": "628db0c75988",
+      "ja": "続きから",
+      "status": "Machine"
+    },
+    {
+      "id": 358617121,
+      "src": "77a852cfc873",
+      "ja": "クリックして続ける",
+      "status": "Machine"
+    },
+    {
+      "id": 358617122,
+      "src": "2ce4b891ef96",
+      "ja": "タップして続ける",
+      "status": "Machine"
+    },
+    {
+      "id": 358617123,
+      "src": "5e8a37d53206",
+      "ja": "飛び移る",
+      "status": "Machine"
+    },
+    {
+      "id": 358617125,
+      "src": "e159b06187d3",
+      "ja": "一時停止中",
+      "status": "Machine"
+    },
+    {
+      "id": 358617126,
+      "src": "5d2cf954e7a0",
+      "ja": "歩いていく",
+      "status": "Machine"
+    },
+    {
+      "id": 358617127,
+      "src": "c78054582e89",
+      "ja": "投げる",
+      "status": "Machine"
+    },
+    {
+      "id": 358617128,
+      "src": "8adf97a49fe4",
+      "ja": "次回予告",
+      "status": "Machine"
+    },
+    {
+      "id": 358617129,
+      "src": "9dfce31788f0",
+      "ja": "戻る",
+      "status": "Machine"
+    },
+    {
+      "id": 358617130,
+      "src": "4cd548f3cc29",
+      "ja": "攻撃する",
+      "status": "Machine"
+    },
+    {
+      "id": 358617132,
+      "src": "c79e95506502",
+      "ja": "くぐり抜ける",
+      "status": "Machine"
+    },
+    {
+      "id": 358617133,
+      "src": "096b73624b09",
+      "ja": "セーブ中",
+      "status": "Machine"
+    },
+    {
+      "id": 358617135,
+      "src": "f37e32367dcd",
+      "ja": "エピソード1『残されたもの』をプレイ中",
+      "status": "Machine"
+    },
+    {
+      "id": 358617136,
+      "src": "629403c5eccc",
+      "ja": "エピソード2『分かたれた家』をプレイ中",
+      "status": "Machine"
+    },
+    {
+      "id": 358617137,
+      "src": "ea249e79db4c",
+      "ja": "エピソード3『危険のただ中へ』をプレイ中",
+      "status": "Machine"
+    },
+    {
+      "id": 358617138,
+      "src": "8c7de505d62e",
+      "ja": "エピソード4『廃墟の中で』をプレイ中",
+      "status": "Machine"
+    },
+    {
+      "id": 358617139,
+      "src": "cc7e93c759cd",
+      "ja": "エピソード5『もう戻れない』をプレイ中",
+      "status": "Machine"
+    },
+    {
+      "id": 358617140,
+      "src": "9b4d994b7714",
+      "ja": "メニューを表示中",
+      "status": "Machine"
+    },
+    {
+      "id": 358617141,
+      "src": "07442bf5d909",
+      "ja": "こじ開ける",
+      "status": "Machine"
+    },
+    {
+      "id": 358617142,
+      "src": "dfc61b2ed3ae",
+      "ja": "ノックする",
+      "status": "Machine"
+    },
+    {
+      "id": 358617143,
+      "src": "289a9c9cffb7",
+      "ja": "刺す",
+      "status": "Machine"
+    },
+    {
+      "id": 358617145,
+      "src": "49134cae0f3c",
+      "ja": "走っていく",
+      "status": "Machine"
+    },
+    {
+      "id": 358617146,
+      "src": "f1d66c15b699",
+      "ja": "外を見る",
+      "status": "Machine"
+    },
+    {
+      "id": 358617147,
+      "src": "c2a6ed6cdb9b",
+      "ja": "揺する",
+      "status": "Machine"
+    },
+    {
+      "id": 358617148,
+      "src": "db022d03dc59",
+      "ja": "飛び乗る",
+      "status": "Machine"
+    },
+    {
+      "id": 358617149,
+      "src": "ea10b5ff4d3e",
+      "ja": "降りる",
+      "status": "Machine"
+    },
+    {
+      "id": 358617150,
+      "src": "b823d5f9d1ce",
+      "ja": "回す",
+      "status": "Machine"
+    },
+    {
+      "id": 358617151,
+      "src": "1f45f02561f4",
+      "ja": "切る",
+      "status": "Machine"
+    },
+    {
+      "id": 358617152,
+      "src": "ed33a4b2cc4d",
+      "ja": "向こうを見る",
+      "status": "Machine"
+    },
+    {
+      "id": 358617154,
+      "src": "5ffab3969fe4",
+      "ja": "スイッチを入れる",
+      "status": "Machine"
+    },
+    {
+      "id": 358617155,
+      "src": "ccc9303affa5",
+      "ja": "切り落とす",
+      "status": "Machine"
+    },
+    {
+      "id": 358617156,
+      "src": "5b4cd3a7f069",
+      "ja": "受け止める",
+      "status": "Machine"
+    },
+    {
+      "id": 358617157,
+      "src": "641d1ef657bd",
+      "ja": "ついていく",
+      "status": "Machine"
+    },
+    {
+      "id": 358617158,
+      "src": "95f9e19b2bf6",
+      "ja": "踏みつける",
+      "status": "Machine"
+    },
+    {
+      "id": 358617159,
+      "src": "13a5669d833a",
+      "ja": "抜け出る",
+      "status": "Machine"
+    },
+    {
+      "id": 358617160,
+      "src": "b6b243caef1e",
+      "ja": "近づく",
+      "status": "Machine"
+    },
+    {
+      "id": 358617161,
+      "src": "c3812fc4acb8",
+      "ja": "外す",
+      "status": "Machine"
+    },
+    {
+      "id": 358617162,
+      "src": "f71081fb0af4",
+      "ja": "壊す",
+      "status": "Machine"
+    },
+    {
+      "id": 358617163,
+      "src": "fa8d84566676",
+      "ja": "隠れる",
+      "status": "Machine"
+    },
+    {
+      "id": 358617164,
+      "src": "82cc3c96cd97",
+      "ja": "OKを押して続ける",
+      "status": "Machine"
+    }
+  ]
+}

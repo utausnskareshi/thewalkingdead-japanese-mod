@@ -1,0 +1,1063 @@
+{
+  "schema": 1,
+  "set": "WalkingDead106",
+  "landb": "env_truckstopinteriorch5_english.landb",
+  "entries": [
+    {
+      "id": 354476090,
+      "src": "d7b531d37448",
+      "ja": "{NormalB}よし。{NormalA}今回はあんたが懐中電灯ね。{NormalB}あたしは銃を見るから。",
+      "status": "Machine"
+    },
+    {
+      "id": 354476109,
+      "src": "0b293ee2e1a7",
+      "ja": "{ThinkingB}何？",
+      "status": "Machine"
+    },
+    {
+      "id": 354476110,
+      "src": "fef62135c21c",
+      "ja": "{HappyC}何でもない。",
+      "status": "Machine"
+    },
+    {
+      "id": 354476119,
+      "src": "44834e3a5c04",
+      "ja": "{HappyC}{Body-A}いい匂い。",
+      "status": "Machine"
+    },
+    {
+      "id": 354476120,
+      "src": "0405a2886c1b",
+      "ja": "{DisgustB}ううん。{ThinkingB}ローマンとステファニーがここを見つけたときには、もうこうだったって。{DisgustB}今どき、何があってもおかしくないけどね。",
+      "status": "Machine"
+    },
+    {
+      "id": 354476121,
+      "src": "dd3f4c84d669",
+      "ja": "{ThinkingB}そこで何があったのか、結局わかったの？",
+      "status": "Machine"
+    },
+    {
+      "id": 354476122,
+      "src": "ad742a5607f5",
+      "ja": "{HappyC}きっと直せるよ。{HappyA}いつかね。",
+      "status": "Machine"
+    },
+    {
+      "id": 354476123,
+      "src": "d23d81572ebd",
+      "ja": "{NormalA}いつか、あの窓も直せたらいいのにね。",
+      "status": "Machine"
+    },
+    {
+      "id": 354476124,
+      "src": "2591aebab084",
+      "ja": "{NormalA}ジョイスは今日、具合どう？",
+      "status": "Machine"
+    },
+    {
+      "id": 354476125,
+      "src": "2d6258406438",
+      "ja": "{HappyC}調子よさそうよ。{NormalA}クライヴがついてる……{ThinkingB}いつもどおりね。{DisgustB}筋金入りの生き残りよね……{SadA}あの人たち、本当にいろんな目にあってきたから。",
+      "status": "Machine"
+    },
+    {
+      "id": 354476127,
+      "src": "7173fe905b34",
+      "ja": "{ThinkingB}これを探して、あちこちあさって回ってたころには戻りたくないな。",
+      "status": "Machine"
+    },
+    {
+      "id": 354476134,
+      "src": "c6ebf438420b",
+      "ja": "{FearC}ああ、なんてこと。",
+      "status": "Machine"
+    },
+    {
+      "id": 354476135,
+      "src": "53ec6f65ba02",
+      "ja": "{ThinkingA}うーん……あっちのは何してるんだろう？",
+      "status": "Machine"
+    },
+    {
+      "id": 354476136,
+      "src": "e873cc044829",
+      "ja": "{FearB}きゃっ！\u3000{AngryB}もう！\u3000驚かさないでよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 354476138,
+      "src": "f7b0c9cc45e7",
+      "ja": "{FearC}……かわいそうに。",
+      "status": "Machine"
+    },
+    {
+      "id": 354476140,
+      "src": "3379d3938069",
+      "ja": "{DisgustB}……うっ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354476142,
+      "src": "efbac0c2302a",
+      "ja": "{HappyC}あはははは！！",
+      "status": "Machine"
+    },
+    {
+      "id": 354476143,
+      "src": "3ddc0ec45ae6",
+      "ja": "{AngryC}うわっ！\u3000ああもう！\u3000{AngryD}二度とこんなクソみたいな真似しないで！",
+      "status": "Machine"
+    },
+    {
+      "id": 354476144,
+      "src": "2c381a26630f",
+      "ja": "{SurpriseA}うわっ！\u3000{DisgustB}何よ、どうしたの？\u3000{ThinkingB}いつもやってるのに、{DisgustB}こんなにキレたことないじゃん！",
+      "status": "Machine"
+    },
+    {
+      "id": 354476145,
+      "src": "4c936be10b41",
+      "ja": "{ThinkingA}うがあああっ！！！！",
+      "status": "Machine"
+    },
+    {
+      "id": 354476146,
+      "src": "e7cf042b2a30",
+      "ja": "{FearD}きゃあああっ！！！",
+      "status": "Machine"
+    },
+    {
+      "id": 354476147,
+      "src": "e9e02034d021",
+      "ja": "{DisgustB}でも……",
+      "status": "Machine"
+    },
+    {
+      "id": 354476148,
+      "src": "12a2c446661e",
+      "ja": "{AngryC}{ThinkingA}とにかく……{AngryA}いきなり人の前に飛び出しちゃだめ。{AngryB}もうそういう時代じゃないの。{AngryC}危ないんだから。",
+      "status": "Machine"
+    },
+    {
+      "id": 354476149,
+      "src": "5ce3c11f6098",
+      "ja": "{FearA}何言ってんの？",
+      "status": "Machine"
+    },
+    {
+      "id": 354476150,
+      "src": "cf764af7c903",
+      "ja": "{AngryB}私が武器を持ってたらどうするの？\u3000{AngryC}ウォーカーと間違えてたかもしれないのよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 354476151,
+      "src": "fbe5bf448a7a",
+      "ja": "{SadA}ごめん。{DisgustB}ただ……番犬のウォーカーが……{SadB}子犬を見つけたみたいで……",
+      "status": "Machine"
+    },
+    {
+      "id": 354476152,
+      "src": "a2b1f7f62932",
+      "ja": "{SadB}番犬のウォーカーが食べてたの……子犬を。{DisgustB}それで、ちょっと参っちゃって。",
+      "status": "Machine"
+    },
+    {
+      "id": 354476153,
+      "src": "9d9b6c189bc0",
+      "ja": "{FearA}大丈夫、お姉ちゃん？",
+      "status": "Machine"
+    },
+    {
+      "id": 354476154,
+      "src": "cae002caf6c0",
+      "ja": "{FearC}……ああ、もう……",
+      "status": "Machine"
+    },
+    {
+      "id": 354476155,
+      "src": "571e96c7cf02",
+      "ja": "{DisgustB}タイミング悪かった？\u3000{ThinkingB}何かあったの？",
+      "status": "Machine"
+    },
+    {
+      "id": 354476156,
+      "src": "657c29ac71f5",
+      "ja": "{DisgustB}うん……ちょっと……{SadA}タイミングが悪かっただけ。{DisgustB}それだけよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354476157,
+      "src": "7b38634ceeee",
+      "ja": "{SadA}うん。{DisgustB}なんていうか……{ThinkingA}こたえちゃったのよ。{FearA}すごく小さかった。{SadA}赤ちゃんのことなんて、もう考えなくなってたけど……{SadB}しばらくすると、なんとなく受け入れちゃうでしょ……{DisgustB}これが現実なんだって。",
+      "status": "Machine"
+    },
+    {
+      "id": 354476158,
+      "src": "f6b1a582cdf4",
+      "ja": "{SadA}でも……{DisgustB}ほら……{SadB}目の前にいたの。{ThinkingA}見たら、守ってあげたくなるでしょ。{DisgustA}……{DisgustB}なのに、もういない。",
+      "status": "Machine"
+    },
+    {
+      "id": 354476159,
+      "src": "7abfa79e542b",
+      "ja": "{ThinkingB}子犬？",
+      "status": "Machine"
+    },
+    {
+      "id": 354476160,
+      "src": "101760dfe548",
+      "ja": "{AngryB}私……{ThinkingA}{SadA}あのね、裏でうちのウォーカーが{SadB}子犬を食べてるのを見たのよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354476161,
+      "src": "4a2eae829001",
+      "ja": "いきなり飛び出したら危ないでしょ！",
+      "status": "Machine"
+    },
+    {
+      "id": 354476162,
+      "src": "aa4d628e9bd5",
+      "ja": "ごめん。悲しいものを見ちゃって……",
+      "status": "Machine"
+    },
+    {
+      "id": 354476163,
+      "src": "49171a6cf086",
+      "ja": "放っておいて！",
+      "status": "Machine"
+    },
+    {
+      "id": 354476164,
+      "src": "ecaf5e57a493",
+      "ja": "{ThinkingA}ウォーカーよ……{SadB}子犬を捕まえちゃったみたいで。",
+      "status": "Machine"
+    },
+    {
+      "id": 354476165,
+      "src": "8bc380c5ef11",
+      "ja": "{AngryB}ちょっと、{ThinkingB}何なの？\u3000{DisgustB}何かあったんなら話してよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354476166,
+      "src": "e3730b88b1f9",
+      "ja": "{AngryA}放っておいて！\u3000{ThinkingA}今は話したくないの。",
+      "status": "Machine"
+    },
+    {
+      "id": 354476167,
+      "src": "a6bf6a6dee74",
+      "ja": "{NormalA}次にクライヴが死んだら、代わりにあそこにつなげばいいんじゃない？\u3000{NormalB}どうせ、あいつのほうがいい番犬になるって。",
+      "status": "Machine"
+    },
+    {
+      "id": 354476168,
+      "src": "008ff0fed1e8",
+      "ja": "{AngryA}それは最悪。",
+      "status": "Machine"
+    },
+    {
+      "id": 354476169,
+      "src": "dd6b5a76d2a0",
+      "ja": "{SadB}ベッカ……",
+      "status": "Machine"
+    },
+    {
+      "id": 354476171,
+      "src": "a83625515d5f",
+      "ja": "{NormalB}{NormalA}うん。{NormalB}なんか、忘れちゃうよね。",
+      "status": "Machine"
+    },
+    {
+      "id": 354476172,
+      "src": "3ca0c43c07cb",
+      "ja": "{HappyC}{Body-A}オッケー。",
+      "status": "Machine"
+    },
+    {
+      "id": 354476173,
+      "src": "7045e713acaa",
+      "ja": "{HappyC}えっと、それはだめ！\u3000{HappyA}あんたは懐中電灯が全部ちゃんと点くか確かめて。{HappyC}暗いところで立ち往生する人が出たら困るでしょ！",
+      "status": "Machine"
+    },
+    {
+      "id": 354476174,
+      "src": "d27b430950c0",
+      "ja": "{AngryA}うん、{NormalB}それは最悪だよね。",
+      "status": "Machine"
+    },
+    {
+      "id": 354476175,
+      "src": "2845d0ceefb0",
+      "ja": "{NormalA}だーめ。危ないとき以外は、銃はいじらないで。いい？\u3000{HappyA}そっちはあとで私がやるから。",
+      "status": "Machine"
+    },
+    {
+      "id": 354476176,
+      "src": "af1981d2ed83",
+      "ja": "{AngryB}わかったよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354476177,
+      "src": "b42c29a7d039",
+      "ja": "{NormalA}いいけど、気をつけて。{SadA}みんなの命がかかってるんだから。{HappyA}手入れをサボって、いざってときに使えなかったら困るでしょ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354476180,
+      "src": "6de9794b8000",
+      "ja": "{NormalA}だめ？\u3000{AngryA}はいはい。{AngryB}懐中電灯ね。",
+      "status": "Machine"
+    },
+    {
+      "id": 354476181,
+      "src": "1bd882b6a634",
+      "ja": "オッケー。",
+      "status": "Machine"
+    },
+    {
+      "id": 354476182,
+      "src": "3c24235150cf",
+      "ja": "それはだめ！",
+      "status": "Machine"
+    },
+    {
+      "id": 354476184,
+      "src": "79ecbbab9dd4",
+      "ja": "いいけど、気をつけて。",
+      "status": "Machine"
+    },
+    {
+      "id": 354476185,
+      "src": "217d93481b04",
+      "ja": "銃はいじらないで。",
+      "status": "Machine"
+    },
+    {
+      "id": 354476188,
+      "src": "8395c393368f",
+      "ja": "{HappyA}そうだ、{HappyB}先に刃物の具合を確かめておきたかったんだ。{HappyA}懐中電灯は急がなくていいよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354476192,
+      "src": "486062a0fcff",
+      "ja": "{ThinkingB}ここに来たばかりのころ、ローマンが見つけた死人たちのこと覚えてる？\u3000{NormalA}ここにいたの。{DisgustB}何か月もずっとそのままだったのかもね。わからないけど。",
+      "status": "Machine"
+    },
+    {
+      "id": 354476198,
+      "src": "ee127f46da9c",
+      "ja": "スープ",
+      "status": "Machine"
+    },
+    {
+      "id": 354476200,
+      "src": "0e71303b4bba",
+      "ja": "見る",
+      "status": "Machine"
+    },
+    {
+      "id": 354476201,
+      "src": "385d3427abad",
+      "ja": "話す",
+      "status": "Machine"
+    },
+    {
+      "id": 354476202,
+      "src": "2d26cbfc5a7f",
+      "ja": "厨房のドア",
+      "status": "Machine"
+    },
+    {
+      "id": 354476203,
+      "src": "a960cf5d2d3b",
+      "ja": "食料庫のドア",
+      "status": "Machine"
+    },
+    {
+      "id": 354476204,
+      "src": "2f354d59ee47",
+      "ja": "裏口",
+      "status": "Machine"
+    },
+    {
+      "id": 354476206,
+      "src": "19734a1b58ca",
+      "ja": "窓",
+      "status": "Machine"
+    },
+    {
+      "id": 354476207,
+      "src": "338c8ac89226",
+      "ja": "棚",
+      "status": "Machine"
+    },
+    {
+      "id": 354476208,
+      "src": "75450a025026",
+      "ja": "缶詰",
+      "status": "Machine"
+    },
+    {
+      "id": 354476212,
+      "src": "d36b7dee3915",
+      "ja": "{NormalA}ローマン、何の用だったの？",
+      "status": "Machine"
+    },
+    {
+      "id": 354476213,
+      "src": "3bb024956508",
+      "ja": "{ThinkingB}確かめに行くの？",
+      "status": "Machine"
+    },
+    {
+      "id": 354476214,
+      "src": "b196f25dd190",
+      "ja": "{ThinkingB}まだわからない。",
+      "status": "Machine"
+    },
+    {
+      "id": 354476216,
+      "src": "19774a9b0787",
+      "ja": "{ThinkingA}腹ぺこだな！\u3000{HappyA}餌の時間だってわかってるらしい！",
+      "status": "Machine"
+    },
+    {
+      "id": 354476217,
+      "src": "9822dfa1d700",
+      "ja": "動物じゃないのよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354476218,
+      "src": "9040e0202870",
+      "ja": "{ThinkingA}動物じゃないのよ、ローマン。",
+      "status": "Machine"
+    },
+    {
+      "id": 354476219,
+      "src": "896678335304",
+      "ja": "なんだか、かわいそう。",
+      "status": "Machine"
+    },
+    {
+      "id": 354476220,
+      "src": "a955e95d38b9",
+      "ja": "{SadA}なんだか、かわいそう。",
+      "status": "Machine"
+    },
+    {
+      "id": 354476221,
+      "src": "30896ff8dfd7",
+      "ja": "気持ち悪い。",
+      "status": "Machine"
+    },
+    {
+      "id": 354476222,
+      "src": "a90e008cfd37",
+      "ja": "{ThinkingA}気持ち悪い。",
+      "status": "Machine"
+    },
+    {
+      "id": 354476223,
+      "src": "937a4edb250a",
+      "ja": "{NormalC}まあ、人間でもないけどな。{SadA}もう違う。",
+      "status": "Machine"
+    },
+    {
+      "id": 354476224,
+      "src": "fab8c255301f",
+      "ja": "{NormalB}まあな……{ThinkingA}少なくとも、こいつらの使い道は見つけたさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354476225,
+      "src": "67ba75f8d746",
+      "ja": "{DisgustA}そこは否定できないな。",
+      "status": "Machine"
+    },
+    {
+      "id": 354476226,
+      "src": "10d713ca35f4",
+      "ja": "{NormalA}そういや、{NormalB}お前の妹が、これをやってもいいって言ってたぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354476228,
+      "src": "5d40d74f9f9c",
+      "ja": "{ThinkingA}わからない。{ThinkingB}見てくる。",
+      "status": "Machine"
+    },
+    {
+      "id": 354476229,
+      "src": "8d7502485917",
+      "ja": "{NormalA}俺は表に戻らないと。{HappyA}スープ、楽しみにしてるぞ！",
+      "status": "Machine"
+    },
+    {
+      "id": 354476230,
+      "src": "0e4b85c5ad2a",
+      "ja": "{DisgustA}あっちのは何を食ってるんだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 354476231,
+      "src": "389ee41f0b91",
+      "ja": "{ThinkingA}わかったよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354476234,
+      "src": "fa04a6b71d59",
+      "ja": "{ThinkingB}ほんと気持ち悪い。",
+      "status": "Machine"
+    },
+    {
+      "id": 354476235,
+      "src": "aebc6d7fe5a8",
+      "ja": "{ThinkingA}ここを散らかさないでよね。",
+      "status": "Machine"
+    },
+    {
+      "id": 354476236,
+      "src": "72a5664f195e",
+      "ja": "{FearA}あっ、{ThinkingA}しまった！\u3000あっちのが何を捕まえたか、見ておくってローマンに言ったんだった！",
+      "status": "Machine"
+    },
+    {
+      "id": 354476237,
+      "src": "69a393b61d2e",
+      "ja": "うん、すぐ行く。",
+      "status": "Machine"
+    },
+    {
+      "id": 354476244,
+      "src": "4b1451f3ba5a",
+      "ja": "それは昔、お金を払って掃除させてたからでしょ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354476245,
+      "src": "1286dc8825f0",
+      "ja": "{HappyA}{Body-A}昔の食堂は、けっこうすてきだったのね。",
+      "status": "Machine"
+    },
+    {
+      "id": 354476246,
+      "src": "4ced4096f8c8",
+      "ja": "{NormalA}{Body-A}クライヴがこれを直したなんて、今でも信じられない。{HappyC}生のものばかり食べるより、ずっといい。",
+      "status": "Machine"
+    },
+    {
+      "id": 354476247,
+      "src": "76c2072ebbfe",
+      "ja": "{ThinkingA}{Body-A}今度物資を探しに出るときは、電球も忘れずに探さなきゃ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354476248,
+      "src": "0ee60acd349e",
+      "ja": "{DisgustA}{Body-A}これ、ずっと前から動いてない。",
+      "status": "Machine"
+    },
+    {
+      "id": 354476249,
+      "src": "0f289fd1ca60",
+      "ja": "{HappyB}{Body-A}ああ、朝にコーヒーが一杯飲めるなら、何だって差し出すのに。",
+      "status": "Machine"
+    },
+    {
+      "id": 354476250,
+      "src": "60b56e9d1cf2",
+      "ja": "{NormalA}{Body-A}これも点検しなきゃ……{ThinkingA}全部ちゃんと使えるか確かめないと。",
+      "status": "Machine"
+    },
+    {
+      "id": 354476251,
+      "src": "d3277ff836a8",
+      "ja": "{SadA}{Body-A}水が出なくなる前に、ボトルに詰めておいて正解だった。",
+      "status": "Machine"
+    },
+    {
+      "id": 354476252,
+      "src": "3d50fa4e9c81",
+      "ja": "いいね！\u3000稼いだお金は、どこにもないお店で使い放題！",
+      "status": "Machine"
+    },
+    {
+      "id": 354476253,
+      "src": "78302c0ecbe8",
+      "ja": "{HappyC}{Body-A}ねえベッカ、私たちの点検、お金を取ることにしようか？",
+      "status": "Machine"
+    },
+    {
+      "id": 354476254,
+      "src": "ee19b26d40a1",
+      "ja": "{ThinkingA}{Body-A}絵がないと、なんだか変な感じ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354476255,
+      "src": "1715ab2193fc",
+      "ja": "ほら、ボイドが自分の絵を描くキャンバス代わりに欲しがったのよ。描き終わったら、ここはボイドの個展会場になるんじゃない？",
+      "status": "Machine"
+    },
+    {
+      "id": 354476262,
+      "src": "d1eff81629e1",
+      "ja": "{NormalA}次にクライヴが死んだら、代わりにあそこにつなげばいいんじゃない？\u3000{NormalB}どうせ、あの年寄りたちより{NormalA}いい番犬になるって。",
+      "status": "Machine"
+    },
+    {
+      "id": 354476263,
+      "src": "8236283d2d5b",
+      "ja": "{ThinkingB}じいさんのほう？\u3000ばあさんのほう？\u3000どっちもちょっとキモいけど。",
+      "status": "Machine"
+    },
+    {
+      "id": 354476264,
+      "src": "a9b5a4dc663e",
+      "ja": "コンロ",
+      "status": "Machine"
+    },
+    {
+      "id": 354476265,
+      "src": "d84eebada93e",
+      "ja": "写真",
+      "status": "Machine"
+    },
+    {
+      "id": 354476266,
+      "src": "dbcd5e7bb7a0",
+      "ja": "照明",
+      "status": "Machine"
+    },
+    {
+      "id": 354476267,
+      "src": "ed0e4878bbb0",
+      "ja": "ソーダサーバー",
+      "status": "Machine"
+    },
+    {
+      "id": 354476268,
+      "src": "80d3e4291feb",
+      "ja": "コーヒーメーカー",
+      "status": "Machine"
+    },
+    {
+      "id": 354476269,
+      "src": "849ad17781e1",
+      "ja": "消火器",
+      "status": "Machine"
+    },
+    {
+      "id": 354476270,
+      "src": "35d866910e25",
+      "ja": "流し",
+      "status": "Machine"
+    },
+    {
+      "id": 354476271,
+      "src": "d64657bdde73",
+      "ja": "レジ",
+      "status": "Machine"
+    },
+    {
+      "id": 354476276,
+      "src": "ecf9aadba437",
+      "ja": "血の跡",
+      "status": "Machine"
+    },
+    {
+      "id": 354476277,
+      "src": "a40c1d86ebaf",
+      "ja": "何もない壁",
+      "status": "Machine"
+    },
+    {
+      "id": 354476279,
+      "src": "5a37450071a9",
+      "ja": "ねえシェル、妹さん、だいぶ上手になってきたじゃない？",
+      "status": "Machine"
+    },
+    {
+      "id": 354476280,
+      "src": "91232b92cbe6",
+      "ja": "{HappyC}{Body-A}ベッカは先生に恵まれたのよ、ステフ。教えてくれてありがとう。あの子には打ち込めるものが必要なの。ほかの……{SadA}ほら……いろんなこと以外にね。",
+      "status": "Machine"
+    },
+    {
+      "id": 354476281,
+      "src": "cef2432d2760",
+      "ja": "そうね。こんな世界で育つなんて……子どもにどんな影響があると思う？",
+      "status": "Machine"
+    },
+    {
+      "id": 354476282,
+      "src": "810d7c3ca6aa",
+      "ja": "わからない。",
+      "status": "Machine"
+    },
+    {
+      "id": 354476283,
+      "src": "66a4e0ff5fab",
+      "ja": "もう変わってきてる。",
+      "status": "Machine"
+    },
+    {
+      "id": 354476284,
+      "src": "bd0e5676c5b3",
+      "ja": "あの子を守ろうとしてる。",
+      "status": "Machine"
+    },
+    {
+      "id": 354476285,
+      "src": "88f55ebbd039",
+      "ja": "{SadA}{Body-A}わからない。私は変わった……ううん、みんなそうね。{SadB}でも、あの子の年で……わからない。",
+      "status": "Machine"
+    },
+    {
+      "id": 354476286,
+      "src": "2a4fb87b2853",
+      "ja": "{SadA}{Body-A}もう変わってきてる。大事なものでも、{SadB}あっさり切り捨てちゃうの。{DisgustA}これだけ失ってきたら、そうなるしかないのかもしれないけど、{SadA}やっぱり心配。",
+      "status": "Machine"
+    },
+    {
+      "id": 354476287,
+      "src": "86a8653f5a77",
+      "ja": "{SadA}{Body-A}できるだけ、あの子を守ろうとしてる。{FearA}今のところ、ここは落ち着いてるし。{NormalA}あの子には、壁の外の世界じゃなくて、ここで育ってほしいの。",
+      "status": "Machine"
+    },
+    {
+      "id": 354476290,
+      "src": "2884fe0eb239",
+      "ja": "ベッカはいい子よ。クソみたいな時代だし、あの子もいろいろ経験するでしょうね。でも、私が見てきたようなひどいものを、少しでも見せずに済むなら……",
+      "status": "Machine"
+    },
+    {
+      "id": 354476291,
+      "src": "8e02424fabf3",
+      "ja": "{HappyC}{Body-A}ありがとう、ステファニー。",
+      "status": "Machine"
+    },
+    {
+      "id": 354476292,
+      "src": "ff2c971391a5",
+      "ja": "よし、取りかかろう！",
+      "status": "Machine"
+    },
+    {
+      "id": 354476295,
+      "src": "00d344fd1c00",
+      "ja": "わかった、わかった。それじゃあ、仕事に戻ろう！",
+      "status": "Machine"
+    },
+    {
+      "id": 354476296,
+      "src": "6e17ffe58bd2",
+      "ja": "そうだ、ボイドが畑仕事を頑張ってくれたおかげで、今夜は採れたて野菜のスープだぞ！",
+      "status": "Machine"
+    },
+    {
+      "id": 354476297,
+      "src": "a32cf52c9b38",
+      "ja": "すごかったぞ、ベッカ！\u3000俺たちの暮らしには、もう少し音楽が必要だな！\u3000俺が昔バンドをやってたって話、したことあったか？",
+      "status": "Machine"
+    },
+    {
+      "id": 354476298,
+      "src": "d0e32ffb2fa9",
+      "ja": "はいはい、ローマン、もう聞いたから！\u3000あの子だって、その話はもう聞き飽きてるって！",
+      "status": "Machine"
+    },
+    {
+      "id": 354476299,
+      "src": "2c1b13c905f7",
+      "ja": "{HappyD}ベッカ、すごくよかったよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 354476300,
+      "src": "b3b832c41fd3",
+      "ja": "ありがと、お姉ちゃん！\u3000こういうの、毎週やれないかな？",
+      "status": "Machine"
+    },
+    {
+      "id": 354476301,
+      "src": "816a50ceb77e",
+      "ja": "ありがと。",
+      "status": "Machine"
+    },
+    {
+      "id": 354476315,
+      "src": "66dac6c1560c",
+      "ja": "許可をもらわなきゃね。",
+      "status": "Machine"
+    },
+    {
+      "id": 354476316,
+      "src": "35f36fc9c4e1",
+      "ja": "気が散らない程度ならね。",
+      "status": "Machine"
+    },
+    {
+      "id": 354476317,
+      "src": "63dce50be0c2",
+      "ja": "すごくいい考えね！",
+      "status": "Machine"
+    },
+    {
+      "id": 354476318,
+      "src": "ed910ed7e30f",
+      "ja": "私とシェルで物資の点検をするんだけど、手伝ってくれる？",
+      "status": "Machine"
+    },
+    {
+      "id": 354476319,
+      "src": "d68beae3e89a",
+      "ja": "シェル、手が空いたら裏に来てくれ。番犬に餌をやるのを手伝ってほしい。",
+      "status": "Machine"
+    },
+    {
+      "id": 354476320,
+      "src": "0d3a9b1d917f",
+      "ja": "まあ、考えないほうがいいよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354476321,
+      "src": "3264c8819b6f",
+      "ja": "二人とも撃たれてたけど、頭じゃなかったの。撃った奴は、頭を狙うってことをまだ知らなかったのかもね。",
+      "status": "Machine"
+    },
+    {
+      "id": 354476322,
+      "src": "22a913011fca",
+      "ja": "それに、あのころは死んだお客さんもそんなに来なかったし。",
+      "status": "Machine"
+    },
+    {
+      "id": 354476323,
+      "src": "65f31ddb5245",
+      "ja": "{HappyA}{Body-A}ローマンがいいって言えば、いいんじゃない？\u3000{HappyC}楽しそう！",
+      "status": "Machine"
+    },
+    {
+      "id": 354476324,
+      "src": "9a97943e9e5d",
+      "ja": "{HappyB}{Body-A}ここの守りがおろそかにならない程度ならね。{NormalA}それが何より大事だから。",
+      "status": "Machine"
+    },
+    {
+      "id": 354476325,
+      "src": "75f61cfaa197",
+      "ja": "{HappyD}{Body-A}すごくいい考えね！\u3000{HappyC}みんなで参加してもいいかも……毎週の隠し芸大会みたいに。",
+      "status": "Machine"
+    },
+    {
+      "id": 354476326,
+      "src": "f3fe2f8b346e",
+      "ja": "迷惑だなんて気にしないで！\u3000これからも喜んで教えるから！",
+      "status": "Machine"
+    },
+    {
+      "id": 354476327,
+      "src": "54010c8380b1",
+      "ja": "{DisgustB}{Body-A}わかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 354476328,
+      "src": "0dfbd10d63c3",
+      "ja": "{DisgustA}{Body-A}ここもだいぶ減ってきた。{SadA}今は畑があって本当によかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 354476329,
+      "src": "dea8ff35de0b",
+      "ja": "そうしないよりはましよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354476330,
+      "src": "08ebaa7762ed",
+      "ja": "楽な暮らしとは程遠いでしょ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354476331,
+      "src": "9b7ebb6d8f19",
+      "ja": "わかってる。でも、まだ早い。",
+      "status": "Machine"
+    },
+    {
+      "id": 354476332,
+      "src": "7e10c9bc06d7",
+      "ja": "なあ、あの子に楽な暮らしをさせるのが一番だと思ってるんだろうが、それは違う。",
+      "status": "Machine"
+    },
+    {
+      "id": 354476333,
+      "src": "d55a8a6ba848",
+      "ja": "{ThinkingA}{Body-A}そうしないよりはましよ。{DisgustA}恐怖と死と惨劇だらけの人生より、短くても幸せな時間を過ごしてほしいの。",
+      "status": "Machine"
+    },
+    {
+      "id": 354476334,
+      "src": "b3302cd8f995",
+      "ja": "{SadB}{Body-A}楽な暮らしとは程遠いでしょ、ローマン。",
+      "status": "Machine"
+    },
+    {
+      "id": 354476335,
+      "src": "da45643c8013",
+      "ja": "{SadA}{Body-A}ローマン、その話はしたでしょ。{NormalA}ベッカがこんなことに関わる必要はない。",
+      "status": "Machine"
+    },
+    {
+      "id": 354476336,
+      "src": "16a32a6d1b7d",
+      "ja": "{DisgustA}{Body-A}自分の身を守れるなら、それでいい。{SadA}人を思いやる気持ちまで、なくしてほしくないの。",
+      "status": "Machine"
+    },
+    {
+      "id": 354476337,
+      "src": "2c4ec177fefc",
+      "ja": "言いたいことはわかるだろう。この世界で生き延びるには何を犠牲にしなきゃならないか、あの子も知っておくべきだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354476338,
+      "src": "8a42b1adbdfa",
+      "ja": "{SadA}{Body-A}わかってる。ただ、{SadB}もう少しだけ子どもでいさせてあげたいの。",
+      "status": "Machine"
+    },
+    {
+      "id": 354476339,
+      "src": "51f828702996",
+      "ja": "あの子が傷つくのを見たくないだけだ、シェル。",
+      "status": "Machine"
+    },
+    {
+      "id": 354476340,
+      "src": "a14b908a4065",
+      "ja": "シェル、ベッカ！\u3000外で何か起きてる！",
+      "status": "Machine"
+    },
+    {
+      "id": 354476341,
+      "src": "eea8013e6225",
+      "ja": "何なの？",
+      "status": "Machine"
+    },
+    {
+      "id": 354476342,
+      "src": "8984adaeb010",
+      "ja": "わからない。何かまずいことよ。ローマンを探さなきゃ！",
+      "status": "Machine"
+    },
+    {
+      "id": 354476343,
+      "src": "7a54f3ca2dc0",
+      "ja": "{HappyA}{Body-A}手伝おうか？",
+      "status": "Machine"
+    },
+    {
+      "id": 354476344,
+      "src": "b6ede3879538",
+      "ja": "ううん、大丈夫……でしょ、ベッカ？\u3000あなたは裏でローマンを手伝ってあげて。",
+      "status": "Machine"
+    },
+    {
+      "id": 354476345,
+      "src": "e6d9961ac3df",
+      "ja": "{ThinkingA}{Body-A}弾薬はどんな感じ？",
+      "status": "Machine"
+    },
+    {
+      "id": 354476346,
+      "src": "56d143e78065",
+      "ja": "思ったよりあるよ。しばらく使わずに済んでるから。",
+      "status": "Machine"
+    },
+    {
+      "id": 354476347,
+      "src": "1402a862fc7f",
+      "ja": "心配しないで。リストに入ってるから。",
+      "status": "Machine"
+    },
+    {
+      "id": 354476348,
+      "src": "d5097c029ad9",
+      "ja": "{DisgustA}{Body-A}うーん……このナイフ、かなりボロボロね。",
+      "status": "Machine"
+    },
+    {
+      "id": 354476349,
+      "src": "eee42724231a",
+      "ja": "見つかってない。たぶん、まだトウモロコシ畑のどこかよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354476350,
+      "src": "da101c82c99b",
+      "ja": "{ThinkingA}{Body-A}うーん……やっぱり一本足りない。{DisgustA}もう一本の懐中電灯は見つからなかったの？",
+      "status": "Machine"
+    },
+    {
+      "id": 354476351,
+      "src": "61d50932724a",
+      "ja": "懐中電灯",
+      "status": "Machine"
+    },
+    {
+      "id": 354476352,
+      "src": "1105a900acb8",
+      "ja": "銃",
+      "status": "Machine"
+    },
+    {
+      "id": 354476353,
+      "src": "8acc99b3a772",
+      "ja": "ナイフ",
+      "status": "Machine"
+    },
+    {
+      "id": 354476354,
+      "src": "d7b9d9464190",
+      "ja": "あ、待って……",
+      "status": "Machine"
+    },
+    {
+      "id": 354476356,
+      "src": "da101c82c99b",
+      "ja": "{ThinkingA}{Body-A}うーん……やっぱり一本足りない。{DisgustA}もう一本の懐中電灯は見つからなかったの？",
+      "status": "Machine"
+    },
+    {
+      "id": 354476357,
+      "src": "eee42724231a",
+      "ja": "見つかってない。たぶん、まだトウモロコシ畑のどこかよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354476358,
+      "src": "e6d9961ac3df",
+      "ja": "{ThinkingA}{Body-A}弾薬はどんな感じ？",
+      "status": "Machine"
+    },
+    {
+      "id": 354476359,
+      "src": "56d143e78065",
+      "ja": "思ったよりあるよ。しばらく使わずに済んでるから。",
+      "status": "Machine"
+    }
+  ]
+}

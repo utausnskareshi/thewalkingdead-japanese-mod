@@ -1,0 +1,1429 @@
+{
+  "schema": 1,
+  "set": "WalkingDead201",
+  "landb": "env_rivercamp_english.landb",
+  "entries": [
+    {
+      "id": 358674433,
+      "src": "8d65ae4748ef",
+      "ja": "おなかすいてる？",
+      "status": "Machine"
+    },
+    {
+      "id": 358674435,
+      "src": "f640303fa0ef",
+      "ja": "一人分しかないの。",
+      "status": "Machine"
+    },
+    {
+      "id": 358674436,
+      "src": "391e3f0c824f",
+      "ja": "{Body-A}{HappyA}はい、どうぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358674458,
+      "src": "7a2a9ab3fa1f",
+      "ja": "{Body-A}{FearB}お願い、腐ってませんように。",
+      "status": "Machine"
+    },
+    {
+      "id": 358674459,
+      "src": "879aa445dfa7",
+      "ja": "{Body-A}{SadA}{HappyA}よかった……",
+      "status": "Machine"
+    },
+    {
+      "id": 358674460,
+      "src": "4ee54ec2831a",
+      "ja": "ねだらないで。",
+      "status": "Machine"
+    },
+    {
+      "id": 358674461,
+      "src": "64760e52896e",
+      "ja": "［犬にエサをやる］",
+      "status": "Machine"
+    },
+    {
+      "id": 358674462,
+      "src": "279b29949c43",
+      "ja": "{Body-A}{HappyA}……わたしと同じで、おなかぺこぺこなんだね。",
+      "status": "Machine"
+    },
+    {
+      "id": 358674463,
+      "src": "4d1d658e9fe4",
+      "ja": "{Body-A}{ThinkingA}ちょっと、ねだらないで。",
+      "status": "Machine"
+    },
+    {
+      "id": 358674464,
+      "src": "72894e5b7ccf",
+      "ja": "{FearA}残ったらあげるから、ね？",
+      "status": "Machine"
+    },
+    {
+      "id": 358674465,
+      "src": "f00e35d1556d",
+      "ja": "{Body-A}{ThinkingA}あのね、わたしの分だってギリギリなの。わかった？",
+      "status": "Machine"
+    },
+    {
+      "id": 358674466,
+      "src": "50953cb628f3",
+      "ja": "{DisgustB}自分の食べ物は自分で探して。",
+      "status": "Machine"
+    },
+    {
+      "id": 358674470,
+      "src": "9d744581c8c1",
+      "ja": "{Body-A}{SadA}何も残ってない。",
+      "status": "Machine"
+    },
+    {
+      "id": 358674471,
+      "src": "ce2c9fd2a106",
+      "ja": "{Body-A}{FearA}もうテントの形をしてないね。{Normal}きっと物盗りがめちゃくちゃにしたんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358674473,
+      "src": "fe709a771799",
+      "ja": "{SadC}{PainA}{DisgustA}この臭い、{AngryC}ほんっとに{ThinkingB}うんざり。",
+      "status": "Machine"
+    },
+    {
+      "id": 358674474,
+      "src": "cbe2055fd30b",
+      "ja": "{Body-A}{SurpriseC}うえっ！\u3000{DisgustA}もう、最悪！",
+      "status": "Machine"
+    },
+    {
+      "id": 358674475,
+      "src": "f013108844d3",
+      "ja": "{Body-A}{FearB}お願い、{FearA}何かいいものが入ってますように。",
+      "status": "Machine"
+    },
+    {
+      "id": 358674477,
+      "src": "16799ecfc088",
+      "ja": "{Body-A}{SurpriseA}むう。{Normal}食べられるものはなし。",
+      "status": "Machine"
+    },
+    {
+      "id": 358674478,
+      "src": "e3b7104911ce",
+      "ja": "{Body-A}{SadA}……どこも調べなきゃ……",
+      "status": "Machine"
+    },
+    {
+      "id": 358674479,
+      "src": "67b6f8a63c9f",
+      "ja": "{Body-A}{SurpriseA}{FearA}じゃあ……{FearB}いくよ……",
+      "status": "Machine"
+    },
+    {
+      "id": 358674480,
+      "src": "47311ae6f9d1",
+      "ja": "{SurpriseB}{SurpriseC}まさか……{HappyA}神様、ありがとう！",
+      "status": "Machine"
+    },
+    {
+      "id": 358674481,
+      "src": "feda3f4cd2d7",
+      "ja": "{HappyA}あとは……{FearA}{SadA}開けるものさえあればいいんだけど。",
+      "status": "Machine"
+    },
+    {
+      "id": 358674485,
+      "src": "8264fdc7987e",
+      "ja": "{HappyA}中身は何かな！",
+      "status": "Machine"
+    },
+    {
+      "id": 358674486,
+      "src": "feee9d27b254",
+      "ja": "{Body-A}{SurpriseA}ねえ？\u3000{HappyA}遊ぶ？\u3000{HappyB}取ってこい、する？",
+      "status": "Machine"
+    },
+    {
+      "id": 358674487,
+      "src": "feee9d27b254",
+      "ja": "{Body-A}{SurpriseA}ねえ？\u3000{HappyA}遊ぶ？\u3000{HappyB}取ってこい、する？",
+      "status": "Machine"
+    },
+    {
+      "id": 358674489,
+      "src": "5b0c2dda5158",
+      "ja": "{Body-A}{ThinkingB}わかったってば！\u3000{AngryA}やめて！",
+      "status": "Machine"
+    },
+    {
+      "id": 358674490,
+      "src": "8fd1415a4443",
+      "ja": "{Body-A}{SurpriseA}何か見つかった？",
+      "status": "Machine"
+    },
+    {
+      "id": 358674491,
+      "src": "2bfa5f4fde42",
+      "ja": "{Body-A}{SurpriseA}食べ物って、{Normal}こう、{ThinkingA}パパッと見つけられないの？",
+      "status": "Machine"
+    },
+    {
+      "id": 358674492,
+      "src": "3336574d8d6f",
+      "ja": "{Body-A}{HappyA}いい子、{HappyB}いい子。",
+      "status": "Machine"
+    },
+    {
+      "id": 358674496,
+      "src": "924da2314370",
+      "ja": "{Body-A}{SurpriseA}大丈夫。{DisgustB}もう死んでるから。",
+      "status": "Machine"
+    },
+    {
+      "id": 358674497,
+      "src": "ae6468911dad",
+      "ja": "{Body-A}{FearA}でも、そんなことしても無駄なんだよ。{SadB}絶対に。",
+      "status": "Machine"
+    },
+    {
+      "id": 358674498,
+      "src": "6d891085dfce",
+      "ja": "{FearA}ほら、噛まれた跡がある。{SadA}切り取ろうとしたみたい。",
+      "status": "Machine"
+    },
+    {
+      "id": 358674500,
+      "src": "378e5fe2785d",
+      "ja": "{Body-A}{PainA}ふんっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 358674501,
+      "src": "6195aac701ca",
+      "ja": "{Body-A}{FearA}痛かっただろうね。",
+      "status": "Machine"
+    },
+    {
+      "id": 358674502,
+      "src": "f8681c50373e",
+      "ja": "{Body-A}{AngryC}{SurpriseB}まだけっこう切れそう。",
+      "status": "Machine"
+    },
+    {
+      "id": 358674503,
+      "src": "c1ecbcbc3f51",
+      "ja": "{Body-A}{FearA}よし、{Normal}えっと、{HappyA}これで一歩前進だね。",
+      "status": "Machine"
+    },
+    {
+      "id": 358674504,
+      "src": "aea60abba85b",
+      "ja": "{FearA}もう、何も食べないで夜を越すのはおしまい。{HappyA}ね？",
+      "status": "Machine"
+    },
+    {
+      "id": 358674505,
+      "src": "62f9b13d6787",
+      "ja": "{Body-A}{FearA}こう思いたいんだ……{SadA}もしあの人たちが生きてたら、{FearA}きっと助けてあげようとするはずだって。",
+      "status": "Machine"
+    },
+    {
+      "id": 358674506,
+      "src": "64f207375de6",
+      "ja": "{SadB}何もない。",
+      "status": "Machine"
+    },
+    {
+      "id": 358674509,
+      "src": "005b4b4f01c4",
+      "ja": "{Body-A}{FearA}ねえ？\u3000{FearB}どうしたの？",
+      "status": "Machine"
+    },
+    {
+      "id": 358674515,
+      "src": "b176fa9593f2",
+      "ja": "{Body-A}{SurpriseA}ほら、大丈夫だよ、{ThinkingA}しーっ。{SurpriseA}あいつは何もできないから。",
+      "status": "Machine"
+    },
+    {
+      "id": 358674530,
+      "src": "dfdef398f025",
+      "ja": "{Body-A}{SurpriseA}大丈夫。{Normal}わたしたちは賢いけど、{ThinkingA}あいつは違う。{DisgustB}わたしたちは、あいつらの誰よりも賢いんだから。",
+      "status": "Machine"
+    },
+    {
+      "id": 358674531,
+      "src": "c3540da703da",
+      "ja": "{Body-A}{SadA}これ、きっとあの人の家族だ。{SadB}たぶん、自分で木に縛りつけたんだね。{SadA}家族を傷つけないように。",
+      "status": "Machine"
+    },
+    {
+      "id": 358674532,
+      "src": "1595bb98d267",
+      "ja": "{Body-A}{FearA}昔は幸せな家族だったみたい。",
+      "status": "Machine"
+    },
+    {
+      "id": 358674533,
+      "src": "9269c5b3f8ee",
+      "ja": "{Body-A}{SadA}{FearA}ここにも食べ物はなし。",
+      "status": "Machine"
+    },
+    {
+      "id": 358674534,
+      "src": "cbe2055fd30b",
+      "ja": "{Body-A}{SurpriseC}うえっ！\u3000{DisgustA}もう、最悪！",
+      "status": "Machine"
+    },
+    {
+      "id": 358674536,
+      "src": "319aeed89b1b",
+      "ja": "{SadA}グリルに食べ物はないし、{DisgustB}クーラーボックスも空っぽ……{AngryA}もう！\u3000{AngryB}物盗りなんて大嫌い！\u3000{AngryA}何もかも持っていっちゃうんだから！",
+      "status": "Machine"
+    },
+    {
+      "id": 358674537,
+      "src": "e3a8e76924ef",
+      "ja": "{Body-A}{HappyA}見て！\u3000{HappyB}缶詰！",
+      "status": "Machine"
+    },
+    {
+      "id": 358674541,
+      "src": "da84042da3b1",
+      "ja": "きっと、あの人の子どものおもちゃだったんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358674542,
+      "src": "638ef37b2ff0",
+      "ja": "{Body-A}{PainA}ふんっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 358674543,
+      "src": "f1830ef9d17b",
+      "ja": "{Body-A}{PainA}ふんっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 358674544,
+      "src": "bf7a85eb2ae5",
+      "ja": "{Body-A}{AngryC}{ThinkingA}下がってて。いい？",
+      "status": "Machine"
+    },
+    {
+      "id": 358674545,
+      "src": "4e936ba4a6d8",
+      "ja": "{Body-A}{HappyA}少なくとも、役に立つものは見つかったね。",
+      "status": "Machine"
+    },
+    {
+      "id": 358674548,
+      "src": "91add524c027",
+      "ja": "{Body-A}{FearA}自分で縛ったのかな、{SadA}それとも誰かに無理やりこうされたのかな？",
+      "status": "Machine"
+    },
+    {
+      "id": 358674549,
+      "src": "cda61023aaff",
+      "ja": "{FearB}ほらね……{DisgustB}あいつらの手が届かないところにいればいいの。",
+      "status": "Machine"
+    },
+    {
+      "id": 358674550,
+      "src": "f960f6ab4027",
+      "ja": "{Body-A}{SadA}かわいそうに。",
+      "status": "Machine"
+    },
+    {
+      "id": 358674551,
+      "src": "2fbb8095c3d9",
+      "ja": "{PainA}{Body-A}{SadC}……{SadCX}ごめん{SadC}ね。",
+      "status": "Machine"
+    },
+    {
+      "id": 358674553,
+      "src": "a7f28ce53551",
+      "ja": "{Body-A}{ThinkingA}でも、あれなら缶を開けられそう。",
+      "status": "Machine"
+    },
+    {
+      "id": 358674554,
+      "src": "9efc79312d93",
+      "ja": "{ThinkingB}わかった。{ThinkingA}そっちが決めることだもんね。{DisgustB}正しいと思うようにすれば。",
+      "status": "Machine"
+    },
+    {
+      "id": 358674555,
+      "src": "87cde4af80a7",
+      "ja": "バーベキューグリル",
+      "status": "Machine"
+    },
+    {
+      "id": 358674556,
+      "src": "c81bdf54755f",
+      "ja": "{Body-A}{SurpriseA}ずっと前からここにあるみたい。",
+      "status": "Machine"
+    },
+    {
+      "id": 358674557,
+      "src": "475164973eee",
+      "ja": "クーラーボックス",
+      "status": "Machine"
+    },
+    {
+      "id": 358674558,
+      "src": "512fd3c6042c",
+      "ja": "箱",
+      "status": "Machine"
+    },
+    {
+      "id": 358674559,
+      "src": "1ed83d35f95e",
+      "ja": "フリスビー",
+      "status": "Machine"
+    },
+    {
+      "id": 358674560,
+      "src": "180aca3484f5",
+      "ja": "テント",
+      "status": "Machine"
+    },
+    {
+      "id": 358674561,
+      "src": "1d319b834150",
+      "ja": "バン",
+      "status": "Machine"
+    },
+    {
+      "id": 358674562,
+      "src": "d3110187e81e",
+      "ja": "ゴミ箱",
+      "status": "Machine"
+    },
+    {
+      "id": 358674563,
+      "src": "52656e8104ee",
+      "ja": "枝",
+      "status": "Machine"
+    },
+    {
+      "id": 358674564,
+      "src": "ffb45102177a",
+      "ja": "叩きつぶす",
+      "status": "Machine"
+    },
+    {
+      "id": 358674565,
+      "src": "846e26d154ce",
+      "ja": "ナイフ",
+      "status": "Machine"
+    },
+    {
+      "id": 358674566,
+      "src": "c13c5a5f8381",
+      "ja": "ポケット",
+      "status": "Machine"
+    },
+    {
+      "id": 358674568,
+      "src": "eea3f22e5366",
+      "ja": "ふた",
+      "status": "Machine"
+    },
+    {
+      "id": 358674569,
+      "src": "d240ed1ddd93",
+      "ja": "穴を開ける",
+      "status": "Machine"
+    },
+    {
+      "id": 358674571,
+      "src": "fb0d4b067736",
+      "ja": "缶で殴る",
+      "status": "Machine"
+    },
+    {
+      "id": 358674572,
+      "src": "234ddac4dfd5",
+      "ja": "ナイフで切りつける",
+      "status": "Machine"
+    },
+    {
+      "id": 358674574,
+      "src": "396c3cb18f81",
+      "ja": "エサをやる",
+      "status": "Machine"
+    },
+    {
+      "id": 358674576,
+      "src": "9f1504bf3397",
+      "ja": "ちょっと、全部食べないでよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358674577,
+      "src": "ee72959b9b18",
+      "ja": "殺す",
+      "status": "Machine"
+    },
+    {
+      "id": 358674579,
+      "src": "2dba9a8763b1",
+      "ja": "缶詰",
+      "status": "Machine"
+    },
+    {
+      "id": 358674581,
+      "src": "850100029d3a",
+      "ja": "立ち去る",
+      "status": "Machine"
+    },
+    {
+      "id": 358674583,
+      "src": "8f0d1b30eba5",
+      "ja": "なでる",
+      "status": "Machine"
+    },
+    {
+      "id": 358674590,
+      "src": "feee9d27b254",
+      "ja": "{Body-A}{SurpriseA}ねえ？\u3000{HappyA}遊ぶ？\u3000{HappyB}取ってこい、する？",
+      "status": "Machine"
+    },
+    {
+      "id": 358674592,
+      "src": "24ddf71b06b9",
+      "ja": "なあ、大丈夫か……？",
+      "status": "Machine"
+    },
+    {
+      "id": 358674596,
+      "src": "108e4eb70747",
+      "ja": "平気だから、ほっといて。",
+      "status": "Machine"
+    },
+    {
+      "id": 358674602,
+      "src": "6ef9a7b98a84",
+      "ja": "{SadA}そうか。大丈夫じゃないってことだな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358674603,
+      "src": "1abb82365dcf",
+      "ja": "ほら、来い。逃げるぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358674604,
+      "src": "45c1e2f25550",
+      "ja": "弾切れだ！\u3000その子を連れて逃げるぞ！",
+      "status": "Machine"
+    },
+    {
+      "id": 358674605,
+      "src": "d8ebb27ef5ce",
+      "ja": "{PainA}た……たぶん、大丈夫。",
+      "status": "Machine"
+    },
+    {
+      "id": 358674607,
+      "src": "5d8b9fe24f4c",
+      "ja": "{PainA}歩け――歩けるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358674608,
+      "src": "fd652d6cb461",
+      "ja": "ああ……ああ、もう大丈夫だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358674609,
+      "src": "dd1def0df50f",
+      "ja": "お前の連れは、その……どこにいるんだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 358674610,
+      "src": "61a8305d1ea8",
+      "ja": "{HappyD}へえ、そうかい？\u3000{HappyA}さっきは、あそこの{HappyD}ラーカーから這って逃げるのもやっとだったじゃねえか。{ThinkingA}なあ、お前ボロボロだぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358674611,
+      "src": "d8aad8df6b81",
+      "ja": "こんなところで何してる？",
+      "status": "Machine"
+    },
+    {
+      "id": 358674612,
+      "src": "bd9cb69c0fb0",
+      "ja": "どうやら……どうやら、もう安全みたいだな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358674613,
+      "src": "e0451b7c1f61",
+      "ja": "うーむ……食い扶持が一人増えるとなると、みんながどう思うかな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358674614,
+      "src": "3b88606e6cfc",
+      "ja": "俺たちはお前を助けようとしてるだけだ。妙な誤解はされたくないんでな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358674615,
+      "src": "0a66be904da1",
+      "ja": "一人でここまで生き延びたなんて、ありえねえだろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358674616,
+      "src": "6e74b0c7d58c",
+      "ja": "一人だよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358674617,
+      "src": "33bbaf8e7ce1",
+      "ja": "{SadA}一人だよ。知ってる人は、みんないなくなった。{SadB}もう、わたしだけ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358674618,
+      "src": "3a672281cb0b",
+      "ja": "{SadB}俺も妹を亡くしたばかりだ……{SadD}みんな、誰かを失ってる。",
+      "status": "Machine"
+    },
+    {
+      "id": 358674619,
+      "src": "69f4a7e63e8c",
+      "ja": "{SadD}そうか……気の毒にな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358674620,
+      "src": "7ed78e7f8e91",
+      "ja": "道に迷ったの。",
+      "status": "Machine"
+    },
+    {
+      "id": 358674621,
+      "src": "d4b5852e5d52",
+      "ja": "{SurpriseA}友達とはぐれて、{SadA}道に迷ったの。",
+      "status": "Machine"
+    },
+    {
+      "id": 358674622,
+      "src": "6d6b4ab6f7d5",
+      "ja": "{Normal}まあ、そいつが近くにいるなら、{HappyD}そのうち会えるかもな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358674624,
+      "src": "7f1e0acedc0b",
+      "ja": "その……{SurpriseA}あの人は、{SadC}もう近くにはいないと思う。",
+      "status": "Machine"
+    },
+    {
+      "id": 358674625,
+      "src": "858eab77db2d",
+      "ja": "襲われたの。",
+      "status": "Machine"
+    },
+    {
+      "id": 358674626,
+      "src": "288e2a735f68",
+      "ja": "{ThinkingB}そいつら、誰かの名前を出したりしなかったか……？\u3000{ThinkingA}誰かを探してる様子は？",
+      "status": "Machine"
+    },
+    {
+      "id": 358674627,
+      "src": "d6158ab7d313",
+      "ja": "{SurpriseA}イタチ一匹のために襲ったってのか……？\u3000{DisgustA}ひでえ。最低だな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358674629,
+      "src": "63c7c1991baa",
+      "ja": "{ThinkingB}ふむ……{ThinkingA}そいつら、何が目当てか言ってたか？",
+      "status": "Machine"
+    },
+    {
+      "id": 358674630,
+      "src": "e8601bce49a2",
+      "ja": "{ThinkingB}ふむ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358674631,
+      "src": "11024af399a8",
+      "ja": "{SadA}食べ物が欲しかっただけかも。ちょうど{ThinkingA}イタチみたいなのを焼いてたから。",
+      "status": "Machine"
+    },
+    {
+      "id": 358674633,
+      "src": "2e6128392ddd",
+      "ja": "{SadC}友達と一緒にいたら、襲われたの。",
+      "status": "Machine"
+    },
+    {
+      "id": 358674634,
+      "src": "37fa7a2e4f73",
+      "ja": "{HappyB}まあ、場数だけは踏んでるからな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358674635,
+      "src": "3f3e3cd0c745",
+      "ja": "{ThinkingA}ピート、勘弁してくれよ。助け舟なんかいらねえって。",
+      "status": "Machine"
+    },
+    {
+      "id": 358674636,
+      "src": "bc372a628b76",
+      "ja": "{HappyD}言いにくいんだけどさ、えーと……{HappyA}俺は、{HappyD}口をきいてくれない女の子と話すプロなんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358674637,
+      "src": "de295ffac72d",
+      "ja": "何だ？\u3000どうした？",
+      "status": "Machine"
+    },
+    {
+      "id": 358674638,
+      "src": "ef79a94c03a0",
+      "ja": "おいおい。さっき、あそこでお前がラーカーに囲まれてるのを見たんだぞ！",
+      "status": "Machine"
+    },
+    {
+      "id": 358674639,
+      "src": "5329eff64e75",
+      "ja": "犬なんか見なかったぞ、クレメンタイン。",
+      "status": "Machine"
+    },
+    {
+      "id": 358674640,
+      "src": "6304c1cbc17a",
+      "ja": "ううっ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358674641,
+      "src": "39734d12fe52",
+      "ja": "うーむ……",
+      "status": "Machine"
+    },
+    {
+      "id": 358674642,
+      "src": "d4d953f4e556",
+      "ja": "この子……噛まれてるぞ。クソッ！\u3000クソ、クソ、クソ……どうすりゃいいんだ……？",
+      "status": "Machine"
+    },
+    {
+      "id": 358674643,
+      "src": "8e7a0c5a1065",
+      "ja": "こんにちは。わたし、クレメンタイン。",
+      "status": "Machine"
+    },
+    {
+      "id": 358674644,
+      "src": "11cf926c1d7d",
+      "ja": "えっと……俺はルーク、こっちはピートだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358674645,
+      "src": "03e782ca0809",
+      "ja": "違う！\u3000犬に噛まれたの！",
+      "status": "Machine"
+    },
+    {
+      "id": 358674646,
+      "src": "81db0f78ae00",
+      "ja": "よろしくな、クレメンタイン。とりあえず、俺たちの仲間のところに連れてくよ、いいな？\u3000医者もいるし、お前もちょっと手当てを――うわっ、クソッ！",
+      "status": "Machine"
+    },
+    {
+      "id": 358674647,
+      "src": "36cd0d2b8308",
+      "ja": "よう。",
+      "status": "Machine"
+    },
+    {
+      "id": 358674648,
+      "src": "35cc08edbc7d",
+      "ja": "で、どうすんだよ！？",
+      "status": "Machine"
+    },
+    {
+      "id": 358674649,
+      "src": "464fe2a9b683",
+      "ja": "犬なんて、最後に見たのがいつだったか思い出せんな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358674650,
+      "src": "ef8d2a90e9b6",
+      "ja": "誓うよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 358674651,
+      "src": "795c89d70237",
+      "ja": "{AngryB}誓ったからって、本当になるわけじゃない。",
+      "status": "Machine"
+    },
+    {
+      "id": 358674652,
+      "src": "6953ea79327c",
+      "ja": "{FearC}違う、違う、違う、違う！\u3000{FearB}本当のことを言ってるの！\u3000{FearC}お願い。",
+      "status": "Machine"
+    },
+    {
+      "id": 358674653,
+      "src": "fac2817d57bf",
+      "ja": "{FearB}本当に犬だったの！\u3000誓うよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 358674654,
+      "src": "6a2a25f42032",
+      "ja": "よく見て！",
+      "status": "Machine"
+    },
+    {
+      "id": 358674655,
+      "src": "7b05d1b413f6",
+      "ja": "お願い、信じて！",
+      "status": "Machine"
+    },
+    {
+      "id": 358674656,
+      "src": "9f150975795b",
+      "ja": "{FearC}違うってば！",
+      "status": "Machine"
+    },
+    {
+      "id": 358674657,
+      "src": "689cc7d2fa2a",
+      "ja": "{AngryC}だって俺には、犬の噛み傷も、蚊に刺された跡も、ラーカーの噛み傷も、{AngryA}見分けなんかつかねえんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358674658,
+      "src": "04387f5428f3",
+      "ja": "{SurpriseA}俺の首？\u3000{AngryA}なんで俺なんだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 358674659,
+      "src": "75aa121434c3",
+      "ja": "{DisgustA}ああ、そんで、お前が{SurpriseA}ピートの首にがぶりと噛みつくってか？\u3000{AngryB}冗談じゃねえ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358674660,
+      "src": "5e0dce803fa7",
+      "ja": "{FearB}違う！\u3000違うの、{FearC}よく見て！\u3000{SadC}お願い！",
+      "status": "Machine"
+    },
+    {
+      "id": 358674661,
+      "src": "952b4b0a5e1d",
+      "ja": "{FearC}違う！\u3000{FearA}その前に噛まれたの！",
+      "status": "Machine"
+    },
+    {
+      "id": 358674662,
+      "src": "025fd82107d2",
+      "ja": "{SadA}なあ、信じてやりたいよ……{AngryA}でも、まずは自分の目を信じなきゃな……犬なんか、どこにもいなかったぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358674663,
+      "src": "d8b07663acdd",
+      "ja": "{FearC}違う！\u3000{FearA}本当に犬だったの！\u3000{SadC}お願い、{FearC}信じて。",
+      "status": "Machine"
+    },
+    {
+      "id": 358674664,
+      "src": "16508a6e935c",
+      "ja": "うーむ……わかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 358674665,
+      "src": "0e2d989a04cd",
+      "ja": "見せてみろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358674666,
+      "src": "9c4b4ea075fa",
+      "ja": "おい、おい、おい。気をつけろよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358674667,
+      "src": "babe5f714647",
+      "ja": "おい、そんな目で見るなよ！\u3000噛まれてるのはお前のほうなんだからな？",
+      "status": "Machine"
+    },
+    {
+      "id": 358674668,
+      "src": "48a44d121bf1",
+      "ja": "ほらね？",
+      "status": "Machine"
+    },
+    {
+      "id": 358674669,
+      "src": "70300120bba5",
+      "ja": "その……この子の言うとおりなのか？",
+      "status": "Machine"
+    },
+    {
+      "id": 358674670,
+      "src": "21780babc5f5",
+      "ja": "うーむ……まあ、犬かもしれん。なんとも言えんな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358674671,
+      "src": "57a59aea577d",
+      "ja": "で、その「犬」とやらはどこへ行った？",
+      "status": "Machine"
+    },
+    {
+      "id": 358674672,
+      "src": "6d3b321626ca",
+      "ja": "おい……そんなことが何の関係があるんだよ、ピート？\u3000マジで。",
+      "status": "Machine"
+    },
+    {
+      "id": 358674673,
+      "src": "638c8acc75b5",
+      "ja": "これをやった犬だよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358674674,
+      "src": "9b293a93ec09",
+      "ja": "殺したの。",
+      "status": "Machine"
+    },
+    {
+      "id": 358674675,
+      "src": "1d17c2de7966",
+      "ja": "この子の話がどこまで信用できるか知りたいんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358674676,
+      "src": "3273777f4034",
+      "ja": "{SurpriseA}は？\u3000{AngryA}マジかよ？\u3000{DisgustA}犬が出てきて噛まれたからって、{AngryA}殺しちまったのか？",
+      "status": "Machine"
+    },
+    {
+      "id": 358674677,
+      "src": "0af29683586f",
+      "ja": "{FearB}こ……{SadB}殺したの。",
+      "status": "Machine"
+    },
+    {
+      "id": 358674678,
+      "src": "77d326b305ac",
+      "ja": "{FearB}向こうが襲ってきたの！",
+      "status": "Machine"
+    },
+    {
+      "id": 358674679,
+      "src": "13fc9f388f29",
+      "ja": "{AngryC}それでも……{AngryA}犬は……{SadA}犬は殺さねえだろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358674680,
+      "src": "2045f10b0d79",
+      "ja": "{AngryC}知るかよ！？",
+      "status": "Machine"
+    },
+    {
+      "id": 358674681,
+      "src": "bd4a0981ecb9",
+      "ja": "{AngryA}じゃあ、お前ならどうした？",
+      "status": "Machine"
+    },
+    {
+      "id": 358674682,
+      "src": "13f417e342d1",
+      "ja": "{FearB}に……{SadA}逃げてった。",
+      "status": "Machine"
+    },
+    {
+      "id": 358674683,
+      "src": "961b358c3db8",
+      "ja": "{FearB}わたしの食べ物を狙ってたの！",
+      "status": "Machine"
+    },
+    {
+      "id": 358674684,
+      "src": "466f6852de16",
+      "ja": "{ThinkingB}何だ、その場で待っててくれるとでも思ったのか？",
+      "status": "Machine"
+    },
+    {
+      "id": 358674685,
+      "src": "703a8e15c21a",
+      "ja": "{ThinkingB}つまり、犬が走ってきて、{ThinkingA}噛みついて、逃げてったと。{AngryA}森にいた、ただの{DisgustA}クソ犬ってわけだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358674687,
+      "src": "62d7c8360257",
+      "ja": "逃げてった。",
+      "status": "Machine"
+    },
+    {
+      "id": 358674688,
+      "src": "015d2b15049e",
+      "ja": "わからない。",
+      "status": "Machine"
+    },
+    {
+      "id": 358674690,
+      "src": "aed381343b48",
+      "ja": "{FearB}わ……{SadA}わからない。",
+      "status": "Machine"
+    },
+    {
+      "id": 358674692,
+      "src": "b5fc0ba9cd0a",
+      "ja": "{ThinkingB}つまり、犬が走ってきて、{ThinkingA}噛みついて、パッと消えたってのか？\u3000{AngryA}森に出る、魔法の{DisgustA}クソ犬か？",
+      "status": "Machine"
+    },
+    {
+      "id": 358674694,
+      "src": "e8f737af7269",
+      "ja": "{DisgustA}わからないなら、わからないって言えよ。{SadA}な？\u3000{DisgustA}じゃないと、何か隠してるみたいに見えるぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358674695,
+      "src": "405a2de4b1cb",
+      "ja": "クレメンタイン？",
+      "status": "Machine"
+    },
+    {
+      "id": 358674696,
+      "src": "87cc5d8a791c",
+      "ja": "本当のことを言ってるのか？",
+      "status": "Machine"
+    },
+    {
+      "id": 358674697,
+      "src": "a43de6857ece",
+      "ja": "うん……",
+      "status": "Machine"
+    },
+    {
+      "id": 358674698,
+      "src": "2afffa95be5a",
+      "ja": "答えるときは、俺の目を見ろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358674699,
+      "src": "5f9a2b795615",
+      "ja": "うん。",
+      "status": "Machine"
+    },
+    {
+      "id": 358674700,
+      "src": "ebc110388e37",
+      "ja": "もちろん！",
+      "status": "Machine"
+    },
+    {
+      "id": 358674701,
+      "src": "330ccaae6ae8",
+      "ja": "どう思う？",
+      "status": "Machine"
+    },
+    {
+      "id": 358674702,
+      "src": "0b32776a013f",
+      "ja": "{AngryC}そりゃ、そう答えるに決まってるだろ？",
+      "status": "Machine"
+    },
+    {
+      "id": 358674703,
+      "src": "b1e9b93c7bf9",
+      "ja": "{AngryA}ふん。{DisgustB}わかった、クレメンタイン。{ThinkingB}俺はそれで十分だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358674704,
+      "src": "6d2a4befac6b",
+      "ja": "{ThinkingB}うん……",
+      "status": "Machine"
+    },
+    {
+      "id": 358674705,
+      "src": "050725f55cb7",
+      "ja": "{AngryB}もちろん本当だよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 358674708,
+      "src": "c1e75501a296",
+      "ja": "{SurpriseA}は！？\u3000{AngryC}待てよ、そんなの答えになってねえだろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358674709,
+      "src": "3c3d0f9504b4",
+      "ja": "{AngryB}どう思う？",
+      "status": "Machine"
+    },
+    {
+      "id": 358674711,
+      "src": "c42726891c30",
+      "ja": "{AngryA}嘘つき呼ばわりされるのが嫌なんだろう。{ThinkingB}俺だって嫌だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358674712,
+      "src": "0afa523325e7",
+      "ja": "{SurpriseA}は！？\u3000{AngryC}おい、この子は何も言ってねえぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358674713,
+      "src": "05af25239b6e",
+      "ja": "{AngryA}嘘つき呼ばわりされるのが嫌なんだろう。",
+      "status": "Machine"
+    },
+    {
+      "id": 358674715,
+      "src": "58dde232e3bc",
+      "ja": "……そうだな。すいません。",
+      "status": "Machine"
+    },
+    {
+      "id": 358674716,
+      "src": "fafd038d9998",
+      "ja": "わざわざ思い出させるな、若いの。",
+      "status": "Machine"
+    },
+    {
+      "id": 358674717,
+      "src": "c6f748f7258b",
+      "ja": "大丈夫……ちょっと……疲れただけ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358674718,
+      "src": "1ba51ddd2efd",
+      "ja": "クレメンタイン、具合は大丈夫か……？",
+      "status": "Machine"
+    },
+    {
+      "id": 358674719,
+      "src": "778a8fc67c9b",
+      "ja": "俺はでたらめを見抜く鼻が利くんだよ、ルーク。だからお前はポーカーで俺に勝てねえんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358674720,
+      "src": "60d9f2ab1d40",
+      "ja": "気にしないで……",
+      "status": "Machine"
+    },
+    {
+      "id": 358674721,
+      "src": "18d072cebffb",
+      "ja": "ニックはいい顔しねえぞ……あんなことがあった後じゃ――",
+      "status": "Machine"
+    },
+    {
+      "id": 358674722,
+      "src": "36c080f069f2",
+      "ja": "まあ、判断できる医者がいるってのに、小さな女の子を森で見殺しにする気は、俺にはさらさらねえな。まずはカルロスに診てもらえばいい。",
+      "status": "Machine"
+    },
+    {
+      "id": 358674723,
+      "src": "60c16c45fd83",
+      "ja": "なら、平気でいてくれよ。腕にそんな噛み傷があるんじゃ、もうおぶってやれねえからな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358674724,
+      "src": "473b46972651",
+      "ja": "はっ。いつも勝ってるわけじゃ……まあいい、なんでそう言い切れるんだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 358674725,
+      "src": "b8f0fe6574d9",
+      "ja": "行くぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358674726,
+      "src": "86097be5899d",
+      "ja": "ああ、クソ……",
+      "status": "Machine"
+    },
+    {
+      "id": 358674727,
+      "src": "1f148aadbd46",
+      "ja": "{Body-A}{SadA}空っぽ。{Normal}もっと探さなきゃね。",
+      "status": "Machine"
+    },
+    {
+      "id": 358674728,
+      "src": "a40f25539bfe",
+      "ja": "{Body-A}{SadA}空っぽ。{Normal}もっと探さなきゃ。ね、サム？",
+      "status": "Machine"
+    },
+    {
+      "id": 358674729,
+      "src": "1fea050b69db",
+      "ja": "{FearA}のんびり確かめてる場合じゃないかもね。",
+      "status": "Machine"
+    },
+    {
+      "id": 358674730,
+      "src": "884feac34288",
+      "ja": "{Body-A}{ThinkingA}誰かここで寝てたのかな？\u3000{ThinkingB}よくわからないや。",
+      "status": "Machine"
+    },
+    {
+      "id": 358674736,
+      "src": "d01e11c034cf",
+      "ja": "{HappyC}取ってこい！",
+      "status": "Machine"
+    },
+    {
+      "id": 358674737,
+      "src": "4dc7b82da1a3",
+      "ja": "{HappyA}こういうの、恋しかったでしょ。{SadA}わたしもだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358674738,
+      "src": "9bdddd41a3c6",
+      "ja": "{Body-A}{HappyB}もう一回やる？",
+      "status": "Machine"
+    },
+    {
+      "id": 358674739,
+      "src": "eed88f6d3a5b",
+      "ja": "{ThinkingA}あーあ。{HappyA}でも、楽しかったよね？",
+      "status": "Machine"
+    },
+    {
+      "id": 358674740,
+      "src": "8362f0d906ee",
+      "ja": "{Body-A}{HappyB}もう一回いくよ！\u3000{HappyC}ほら、取ってきて！",
+      "status": "Machine"
+    },
+    {
+      "id": 358674741,
+      "src": "a5c92dfd4d45",
+      "ja": "{SadA}うん、そうだね。{ThinkingA}どっちみち、体力は無駄にできないし。",
+      "status": "Machine"
+    },
+    {
+      "id": 358674756,
+      "src": "2dba9a8763b1",
+      "ja": "缶",
+      "status": "Machine"
+    },
+    {
+      "id": 358674759,
+      "src": "884feac34288",
+      "ja": "{Body-A}{ThinkingA}誰かここで寝てたのかな？\u3000{ThinkingB}よくわからないや。",
+      "status": "Machine"
+    },
+    {
+      "id": 358674760,
+      "src": "ef2662442f29",
+      "ja": "うえっ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358674761,
+      "src": "499606f80aec",
+      "ja": "よし、持ってきて！",
+      "status": "Machine"
+    },
+    {
+      "id": 358674762,
+      "src": "f2f59078f493",
+      "ja": "いい子だね！",
+      "status": "Machine"
+    },
+    {
+      "id": 358674763,
+      "src": "a7546895f3cf",
+      "ja": "ほら……いじめたりしないから……",
+      "status": "Machine"
+    },
+    {
+      "id": 358674769,
+      "src": "053b80d95faf",
+      "ja": "どうしたの、サム？",
+      "status": "Machine"
+    },
+    {
+      "id": 358674770,
+      "src": "0038b253dbc6",
+      "ja": "取ってきて、サム！",
+      "status": "Machine"
+    },
+    {
+      "id": 358674773,
+      "src": "709b21291abb",
+      "ja": "いい子だね、サム。",
+      "status": "Machine"
+    },
+    {
+      "id": 358674778,
+      "src": "bde91fa0ff3f",
+      "ja": "ごめんね。",
+      "status": "Machine"
+    },
+    {
+      "id": 358674780,
+      "src": "69c0bd5adac7",
+      "ja": "たぶん大丈夫。",
+      "status": "Machine"
+    },
+    {
+      "id": 358674782,
+      "src": "6402e8b669c9",
+      "ja": "{PainA}平気だから……{PainB}ほっといて。",
+      "status": "Machine"
+    },
+    {
+      "id": 358674783,
+      "src": "1b8b84582491",
+      "ja": "ずいぶん荒らされてるけど……何か残ってるかもね。",
+      "status": "Machine"
+    },
+    {
+      "id": 358674784,
+      "src": "7f3b210e776f",
+      "ja": "［犬を殺す］",
+      "status": "Machine"
+    },
+    {
+      "id": 358674785,
+      "src": "061ca77a2313",
+      "ja": "［犬を置いていく］",
+      "status": "Machine"
+    },
+    {
+      "id": 358674787,
+      "src": "9a0f243efc5e",
+      "ja": "食べ物がないか、探してみよう。",
+      "status": "Machine"
+    },
+    {
+      "id": 358674788,
+      "src": "e9b6bbe92c8e",
+      "ja": "へえ。この人たちも犬を飼ってたんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358674789,
+      "src": "9fc03ab22e53",
+      "ja": "全然似てないけどね。",
+      "status": "Machine"
+    },
+    {
+      "id": 358674790,
+      "src": "e9b6bbe92c8e",
+      "ja": "へえ。この人たちも犬を飼ってたんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358674791,
+      "src": "9fc03ab22e53",
+      "ja": "全然似てないけどね。",
+      "status": "Machine"
+    },
+    {
+      "id": 358674792,
+      "src": "a10dbc812316",
+      "ja": "……ご……ごめんね、サム。",
+      "status": "Machine"
+    },
+    {
+      "id": 358674795,
+      "src": "d21ebfa24543",
+      "ja": "見て、サム、缶詰！",
+      "status": "Machine"
+    },
+    {
+      "id": 358674799,
+      "src": "69f4a7e63e8c",
+      "ja": "{SadD}そうか……気の毒にな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358674800,
+      "src": "f1830ef9d17b",
+      "ja": "{Body-A}{PainA}ふんっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 358674801,
+      "src": "61a8305d1ea8",
+      "ja": "{HappyD}へえ、そうかい？\u3000{HappyA}さっきは、あそこの{HappyD}ラーカーから這って逃げるのもやっとだったじゃねえか。{ThinkingA}なあ、お前ボロボロだぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358674802,
+      "src": "47311ae6f9d1",
+      "ja": "{SurpriseB}{SurpriseC}まさか……{HappyA}神様、ありがとう！",
+      "status": "Machine"
+    },
+    {
+      "id": 358674803,
+      "src": "67b6f8a63c9f",
+      "ja": "{Body-A}{SurpriseA}{FearA}じゃあ……{FearB}いくよ……",
+      "status": "Machine"
+    },
+    {
+      "id": 358674804,
+      "src": "819eb6587d63",
+      "ja": "{SadA}どこかに食べ物が残ってるといいな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358674805,
+      "src": "e765c244f6e7",
+      "ja": "歩けるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358674806,
+      "src": "96b329cdb885",
+      "ja": "{SurpriseA}しーっ！\u3000{ThinkingA}静かにしなきゃ。",
+      "status": "Machine"
+    }
+  ]
+}

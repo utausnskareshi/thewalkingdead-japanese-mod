@@ -1,0 +1,97 @@
+{
+  "schema": 1,
+  "set": "WalkingDead201",
+  "landb": "env_nexttimeon_english.landb",
+  "entries": [
+    {
+      "id": 358723586,
+      "src": "ecf8a22fd176",
+      "ja": "次回のウォーキング・デッドは……",
+      "status": "Machine"
+    },
+    {
+      "id": 358723648,
+      "src": "542f1097eb56",
+      "ja": "{Body-straight}{FearB}何だって？\u3000{Body-leanRight}そいつ、{FearC}名前は言ってた？",
+      "status": "Machine"
+    },
+    {
+      "id": 358723650,
+      "src": "5b5eaa6020cf",
+      "ja": "{SadA}みんなを探しに、誰かがここに来たの。{FearA}男の人。",
+      "status": "Machine"
+    },
+    {
+      "id": 358723651,
+      "src": "8eef4996aaad",
+      "ja": "外に誰かいるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358723652,
+      "src": "ed55b64f62fe",
+      "ja": "{SadB}あの人、誰なの？",
+      "status": "Machine"
+    },
+    {
+      "id": 358723653,
+      "src": "e31cf6b127db",
+      "ja": "{ThinkingA}{Body-LeanRight}以前、私たちが{Body-X}一緒にいた者の一人だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358723655,
+      "src": "01e40db60104",
+      "ja": "{FearA}あの人、何をするつもりなの？",
+      "status": "Machine"
+    },
+    {
+      "id": 358723662,
+      "src": "90bdee91e257",
+      "ja": "死んだと思ってた。",
+      "status": "Machine"
+    },
+    {
+      "id": 358723665,
+      "src": "fe628b720879",
+      "ja": "{AngryC}誰だったかなんて、{DisgustB}みんなよくわかってんだろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358723667,
+      "src": "9e7c86910dfa",
+      "ja": "もう歩けないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358723668,
+      "src": "a8c890f56715",
+      "ja": "{FearB}{Body-holdArm}どうするつもり？",
+      "status": "Machine"
+    },
+    {
+      "id": 358723669,
+      "src": "df9a27ab1522",
+      "ja": "{FearA}{Body-XLow}どうしよう！？",
+      "status": "Machine"
+    },
+    {
+      "id": 358723670,
+      "src": "b5d63ee045f6",
+      "ja": "{AngryC}{Body-B}もう、どうだっていいんだよ……",
+      "status": "Machine"
+    },
+    {
+      "id": 358723673,
+      "src": "6592c66e636f",
+      "ja": "{Normal}{Body-LeanRight}あの山までは、{ThinkingA}あと四日か……五日{ThinkingB}ってとこだな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358723675,
+      "src": "f64cbbc3e8d9",
+      "ja": "盗みに来たんじゃねえよ。落ち着いて、銃を下ろせって。",
+      "status": "Machine"
+    }
+  ]
+}

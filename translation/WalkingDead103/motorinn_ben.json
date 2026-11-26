@@ -1,0 +1,523 @@
+{
+  "schema": 1,
+  "set": "WalkingDead103",
+  "landb": "motorinn_ben_english.landb",
+  "entries": [
+    {
+      "id": 312500310,
+      "src": "5d0e01e126de",
+      "ja": "話しておきたいことがある。",
+      "status": "Machine"
+    },
+    {
+      "id": 312500311,
+      "src": "c86f9061ddab",
+      "ja": "{normalD}なあ、ベン。話しておきたいことがある。",
+      "status": "Machine"
+    },
+    {
+      "id": 312500312,
+      "src": "9b669c4f49a5",
+      "ja": "{normalb}いいよ、リー。{thinkingA}見張りのこと？\u3000{fearA}ちゃんとやろうとはしてるんだけど……",
+      "status": "Machine"
+    },
+    {
+      "id": 312500313,
+      "src": "e3504bce6c6e",
+      "ja": "{normalD}よくやってるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312500314,
+      "src": "481bc7476efd",
+      "ja": "俺は有罪になった殺人犯だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312500315,
+      "src": "32de3b93fc3e",
+      "ja": "こうなる前、俺は刑務所に向かう途中だった。",
+      "status": "Machine"
+    },
+    {
+      "id": 312500316,
+      "src": "7bb8184155cd",
+      "ja": "いや、何でもない。",
+      "status": "Machine"
+    },
+    {
+      "id": 312500317,
+      "src": "901cfcb5f3c6",
+      "ja": "{sadA}俺は{normalD}有罪になった殺人犯だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312500318,
+      "src": "cf906bcdcaae",
+      "ja": "{surprisedA}うわ、{sadB}本当に？",
+      "status": "Machine"
+    },
+    {
+      "id": 312500319,
+      "src": "0ddfcd8e6622",
+      "ja": "{thinkingA}こんなことで冗談を言うと思うか？",
+      "status": "Machine"
+    },
+    {
+      "id": 312500320,
+      "src": "a68abc84816f",
+      "ja": "{surprisedA}さ、さあ、{feara}えっと……{sadA}うわあ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312500321,
+      "src": "8afb37cddb2a",
+      "ja": "{normalD}君もこのグループの一員だ。知っておくべきだと思ってな。",
+      "status": "Machine"
+    },
+    {
+      "id": 312500322,
+      "src": "b01126ecc96b",
+      "ja": "{fearb}人殺しになんて会ったことないよ。{sadB}あ、いや、なかったって意味で。",
+      "status": "Machine"
+    },
+    {
+      "id": 312500323,
+      "src": "338055ea78b6",
+      "ja": "{normalD}言いたいことはわかるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312500324,
+      "src": "6cdcbf595955",
+      "ja": "{normalb}信用してくれてありがとう。{fearA}僕、その、僕……",
+      "status": "Machine"
+    },
+    {
+      "id": 312500325,
+      "src": "59209c7c4041",
+      "ja": "{normalC}ベン、落ち着け。",
+      "status": "Machine"
+    },
+    {
+      "id": 312500326,
+      "src": "8bce000ef4cb",
+      "ja": "{fearA}う、うん。",
+      "status": "Machine"
+    },
+    {
+      "id": 312500327,
+      "src": "83bde6d64008",
+      "ja": "{normalc}こうなる前、俺は刑務所に向かう途中だった。",
+      "status": "Machine"
+    },
+    {
+      "id": 312500328,
+      "src": "cf906bcdcaae",
+      "ja": "{surprisedA}うわ、{sadB}本当に？",
+      "status": "Machine"
+    },
+    {
+      "id": 312500329,
+      "src": "851639f72765",
+      "ja": "{feara}えっと、その……何の罪で？",
+      "status": "Machine"
+    },
+    {
+      "id": 312500330,
+      "src": "09e99a08894f",
+      "ja": "{normalb}それはどうでもいい。",
+      "status": "Machine"
+    },
+    {
+      "id": 312500331,
+      "src": "45949c988fdc",
+      "ja": "{surpriseda}あ……そう。",
+      "status": "Machine"
+    },
+    {
+      "id": 312500332,
+      "src": "db4c298ea1c5",
+      "ja": "{thinkinga}ただ、何か耳にしたら、{normalb}たぶんそれは本当だ。これで君も知ったわけだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312500333,
+      "src": "6cdcbf595955",
+      "ja": "{normalb}信用してくれてありがとう。{fearA}僕、その、僕……",
+      "status": "Machine"
+    },
+    {
+      "id": 312500334,
+      "src": "59209c7c4041",
+      "ja": "{normalC}ベン、落ち着け。",
+      "status": "Machine"
+    },
+    {
+      "id": 312500335,
+      "src": "8bce000ef4cb",
+      "ja": "{fearA}う、うん。",
+      "status": "Machine"
+    },
+    {
+      "id": 312500336,
+      "src": "5c5d8b232be2",
+      "ja": "{sadA}いや、何でもない。",
+      "status": "Machine"
+    },
+    {
+      "id": 312500337,
+      "src": "426e8fc4d382",
+      "ja": "{fearA}あ、うん。",
+      "status": "Machine"
+    },
+    {
+      "id": 312500338,
+      "src": "cda982a95a16",
+      "ja": "{normalA}大したことじゃなかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 312500339,
+      "src": "e1fa1de4e099",
+      "ja": "{fearb}僕、何かまずいことした？",
+      "status": "Machine"
+    },
+    {
+      "id": 312500340,
+      "src": "54f58fb593c6",
+      "ja": "{sadA}いや、ベン。{normalA}何も問題ないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312500341,
+      "src": "ac81297f15e3",
+      "ja": "{thinkingA}何の話？",
+      "status": "Machine"
+    },
+    {
+      "id": 312500342,
+      "src": "41fd79307399",
+      "ja": "{fearB}僕、何かやらかした？",
+      "status": "Machine"
+    },
+    {
+      "id": 312500343,
+      "src": "b45827e5e7e3",
+      "ja": "{thinkingb}じゃあ、僕は……戻る……ね。",
+      "status": "Machine"
+    },
+    {
+      "id": 312500344,
+      "src": "2a80966bb096",
+      "ja": "{normalA}どうしたの、リー？",
+      "status": "Machine"
+    },
+    {
+      "id": 312500345,
+      "src": "a7dfb7265a32",
+      "ja": "{normalA}やあ、ベン。",
+      "status": "Machine"
+    },
+    {
+      "id": 312500346,
+      "src": "745a12e23dce",
+      "ja": "グループの役に立ててると思うか？",
+      "status": "Machine"
+    },
+    {
+      "id": 312500347,
+      "src": "2af66d2e8726",
+      "ja": "{normalA}リリーのことをどう思う？",
+      "status": "Machine"
+    },
+    {
+      "id": 312500348,
+      "src": "7635ffcfd809",
+      "ja": "{fearb}あの人、マジでおっかないんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312500349,
+      "src": "3ce446bddfa2",
+      "ja": "{thinkingA}そう感じるのも{normalc}無理はないな。",
+      "status": "Machine"
+    },
+    {
+      "id": 312500350,
+      "src": "5cea22a9e418",
+      "ja": "{fearA}いつかキレるんじゃないかって心配なんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312500351,
+      "src": "819f65974719",
+      "ja": "リリーのことをどう思う？",
+      "status": "Machine"
+    },
+    {
+      "id": 312500352,
+      "src": "f73958cb0b3a",
+      "ja": "{normalA}ああ。気持ちのほうはどうだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 312500353,
+      "src": "f12878183713",
+      "ja": "{thinkingA}平気だよ。{feara}僕、役に立ってるよね？",
+      "status": "Machine"
+    },
+    {
+      "id": 312500354,
+      "src": "97a1e969df24",
+      "ja": "{happya}もちろんだ、ベン。",
+      "status": "Machine"
+    },
+    {
+      "id": 312500355,
+      "src": "9e11b87d6d14",
+      "ja": "{thinkingA}グループの役に立ててると思うか？",
+      "status": "Machine"
+    },
+    {
+      "id": 312500356,
+      "src": "c08ca3d0fc04",
+      "ja": "{sadA}え？\u3000{thinkinga}役に立ってるかって？",
+      "status": "Machine"
+    },
+    {
+      "id": 312500357,
+      "src": "f6949d1e9196",
+      "ja": "見張り中に何か変なものを見たか？",
+      "status": "Machine"
+    },
+    {
+      "id": 312500358,
+      "src": "40b44e153473",
+      "ja": "{thinkingA}本当か。",
+      "status": "Machine"
+    },
+    {
+      "id": 312500359,
+      "src": "8c0dbd055167",
+      "ja": "{happyb}うん、もちろん。{happya}いいことだよね。",
+      "status": "Machine"
+    },
+    {
+      "id": 312500360,
+      "src": "6cc583b6e36f",
+      "ja": "{thinkingA}見張り中に何か変なものを見なかったか？\u3000外で何か企んでる奴はいないか？",
+      "status": "Machine"
+    },
+    {
+      "id": 312500361,
+      "src": "a940d75dbd8e",
+      "ja": "{normalA}ううん。すごく静かだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312500362,
+      "src": "7cc4b5dc23e2",
+      "ja": "メイコンにはよく来てたのか？",
+      "status": "Machine"
+    },
+    {
+      "id": 312500363,
+      "src": "607bfe23e4e3",
+      "ja": "{thinkingb}俺はメイコン育ちなんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312500364,
+      "src": "acf68efd8c55",
+      "ja": "{happya}すごくいいところだよね。{sadA}その、今はあれだけど、前はきっと……いや、今も。",
+      "status": "Machine"
+    },
+    {
+      "id": 312500365,
+      "src": "791ed4d034ef",
+      "ja": "{thinkingA}あんまり来る理由がなくて。{normalb}週末は親が車を貸してくれて、都会に出られたし。{thinkingb}でも、メイコンに何がある？\u3000{normalA}アトランタと比べたら、来るだけ時間の無駄っていうか。",
+      "status": "Machine"
+    },
+    {
+      "id": 312500366,
+      "src": "a2642f462d1b",
+      "ja": "{surprisedA}あ。{fearA}しょぼい町だとか、そういう意味じゃないから。",
+      "status": "Machine"
+    },
+    {
+      "id": 312500367,
+      "src": "e768d93dd9a5",
+      "ja": "{normalA}メイコンにはよく来てたのか？",
+      "status": "Machine"
+    },
+    {
+      "id": 312500368,
+      "src": "074062372ca6",
+      "ja": "なくなった薬のことで何か知らないか？",
+      "status": "Machine"
+    },
+    {
+      "id": 312500369,
+      "src": "b658591203aa",
+      "ja": "{thinkingb}えっと、僕じゃないよ。{feara}僕は何もしてない。",
+      "status": "Machine"
+    },
+    {
+      "id": 312500370,
+      "src": "596cd67534f2",
+      "ja": "{normalA}数え間違いじゃない。物に足が生えて、勝手に出ていってるようなんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312500371,
+      "src": "a3b518ac9b58",
+      "ja": "{normalC}薬がいくつかなくなってる。{thinkingb}何か知らないか？",
+      "status": "Machine"
+    },
+    {
+      "id": 312500372,
+      "src": "33ea40473a08",
+      "ja": "{normalA}わかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 312500373,
+      "src": "fd9d746a3f8f",
+      "ja": "{fearA}数が合わないの？",
+      "status": "Machine"
+    },
+    {
+      "id": 312500374,
+      "src": "d7314b95846e",
+      "ja": "懐中電灯が壊れてた。君か？",
+      "status": "Machine"
+    },
+    {
+      "id": 312500375,
+      "src": "119194c26c74",
+      "ja": "{fearA}違うよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312500376,
+      "src": "339df0a7cb18",
+      "ja": "{normala}もしそうでも、責めたりしない。{thinkingA}君は緊張しやすいからな。トイレに行こうと外に出て、壊して、心配になって捨てたのかもしれない。",
+      "status": "Machine"
+    },
+    {
+      "id": 312500377,
+      "src": "10c3b7600672",
+      "ja": "{thinkingb}なんで尋問みたいなことするの？\u3000{fearb}懐中電灯なんて壊してないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312500378,
+      "src": "bd35a5f7903e",
+      "ja": "{normalc}懐中電灯が壊れてた。{thinkingA}君がやったのか？",
+      "status": "Machine"
+    },
+    {
+      "id": 312500379,
+      "src": "f937c7d43716",
+      "ja": "{normalc}そうか、わかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 312500380,
+      "src": "d94cedcacb8c",
+      "ja": "チョークを貸してくれないか？",
+      "status": "Machine"
+    },
+    {
+      "id": 312500381,
+      "src": "fc6eaf33fd1a",
+      "ja": "{normalb}そのために置いてあるんだからな。",
+      "status": "Machine"
+    },
+    {
+      "id": 312500382,
+      "src": "ad82f268427d",
+      "ja": "{normalA}みんなに聞いて回ってるだけだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312500383,
+      "src": "88a556907a66",
+      "ja": "{normalA}なあ、ベン。チョークが要るんだが、どこかで手に入らないか？",
+      "status": "Machine"
+    },
+    {
+      "id": 312500384,
+      "src": "4a493227e908",
+      "ja": "{thinkingb}えっと、僕はそういうので遊ばないから。僕には、その……{normalb}まあ、考えごとがあるし、部屋で見つけた聖書を読んでるんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312500385,
+      "src": "3e5f1217a277",
+      "ja": "{thinkingA}なんで僕が持ってると思うの？",
+      "status": "Machine"
+    },
+    {
+      "id": 312500386,
+      "src": "ce5f35516e5b",
+      "ja": "{normalA}じゃあね。",
+      "status": "Machine"
+    },
+    {
+      "id": 312500387,
+      "src": "212600437bc2",
+      "ja": "{normalA}またな、ベン。",
+      "status": "Machine"
+    },
+    {
+      "id": 312500388,
+      "src": "98109611fbad",
+      "ja": "{normalA}相変わらず平気だよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312500389,
+      "src": "fe95cce03b3c",
+      "ja": "{normalA}調子はどうだ、ベン？",
+      "status": "Machine"
+    },
+    {
+      "id": 312500390,
+      "src": "3217fa55f7da",
+      "ja": "{thinkingA}誰かを責める前に、これをリリーに見せたほうがいいな。",
+      "status": "Machine"
+    },
+    {
+      "id": 312500391,
+      "src": "69972e7229c1",
+      "ja": "話す",
+      "status": "Machine"
+    },
+    {
+      "id": 312500392,
+      "src": "e2e744617a06",
+      "ja": "袋を見せる",
+      "status": "Machine"
+    },
+    {
+      "id": 312500393,
+      "src": "09de39883b41",
+      "ja": "懐中電灯を見せる",
+      "status": "Machine"
+    },
+    {
+      "id": 312500394,
+      "src": "05347d2de4c4",
+      "ja": "チョークのことを聞く",
+      "status": "Machine"
+    },
+    {
+      "id": 312500395,
+      "src": "874549fef019",
+      "ja": "俺は、森で会っただけのただの男じゃない。こうなる前は囚人だった。有罪判決を受けた身なんだ。",
+      "status": "Machine"
+    }
+  ]
+}

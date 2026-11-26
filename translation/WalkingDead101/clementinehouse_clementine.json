@@ -1,0 +1,307 @@
+{
+  "schema": 1,
+  "set": "WalkingDead101",
+  "landb": "clementinehouse_clementine_english.landb",
+  "entries": [
+    {
+      "id": 308305921,
+      "src": "2a64d50d4e30",
+      "ja": "{fearA}まいったな……",
+      "status": "Machine"
+    },
+    {
+      "id": 308305922,
+      "src": "12d601991caa",
+      "ja": "{fearA}殺したの？",
+      "status": "Machine"
+    },
+    {
+      "id": 308305923,
+      "src": "5f9a2b795615",
+      "ja": "ああ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308305924,
+      "src": "b8b82866bd39",
+      "ja": "わからない。たぶんね。",
+      "status": "Machine"
+    },
+    {
+      "id": 308305925,
+      "src": "f8c44303bdf2",
+      "ja": "別の何かが殺した。",
+      "status": "Machine"
+    },
+    {
+      "id": 308305927,
+      "src": "31f46c624542",
+      "ja": "{normalD}{body-c2}ああ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308305928,
+      "src": "3c081511d848",
+      "ja": "{normalB}俺もそう思う。",
+      "status": "Machine"
+    },
+    {
+      "id": 308305929,
+      "src": "ee0deecd3acd",
+      "ja": "{sadA}{body-handsopen}いいんだよ。あの人、もう怪物だったんだと思う。",
+      "status": "Machine"
+    },
+    {
+      "id": 308305930,
+      "src": "72efcad824ef",
+      "ja": "{fearB}{body-handonwrist}ときどき、また起き上がってくるの。",
+      "status": "Machine"
+    },
+    {
+      "id": 308305931,
+      "src": "15cf959c10ec",
+      "ja": "{surpriseA}君は殺したことがあるのかい？",
+      "status": "Machine"
+    },
+    {
+      "id": 308305932,
+      "src": "a7f6e4339824",
+      "ja": "{thinkingB}{body-c2}わからない。{sadA}たぶんね。",
+      "status": "Machine"
+    },
+    {
+      "id": 308305933,
+      "src": "343c9052c7f6",
+      "ja": "{thinkingB}{body-c2}別の何かが殺したんだと思う。{normalD}俺より前に、{sadA}たぶんね。",
+      "status": "Machine"
+    },
+    {
+      "id": 308305934,
+      "src": "bb56742ca49b",
+      "ja": "{sadC}{body-handonwrist}おとといの夜、あの人が叫ぶのが聞こえたの。{fearA}怪物にやられちゃったのかも。",
+      "status": "Machine"
+    },
+    {
+      "id": 308305935,
+      "src": "14087c2635ca",
+      "ja": "{surpriseB}おとといの夜？\u3000{sadB}ああ、たぶんそういうことだろうな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308305936,
+      "src": "6cf3375eddaf",
+      "ja": "外に誰かいる。",
+      "status": "Machine"
+    },
+    {
+      "id": 308305937,
+      "src": "c11ce05e8932",
+      "ja": "{cryingA}……そっか。",
+      "status": "Machine"
+    },
+    {
+      "id": 308305938,
+      "src": "42e16916be3d",
+      "ja": "{sadA}{body-handsopen}うん。{sadC}もうパパとママに帰ってきてほしい。",
+      "status": "Machine"
+    },
+    {
+      "id": 308305939,
+      "src": "c53b03c8f22b",
+      "ja": "生きてる人だ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308305940,
+      "src": "e3d4017bb7e4",
+      "ja": "ああ、行ってみよう。",
+      "status": "Machine"
+    },
+    {
+      "id": 308305941,
+      "src": "edd277da6a29",
+      "ja": "{sadC}それは、しばらく先になるかもしれないな。{normalD}わかるかい？",
+      "status": "Machine"
+    },
+    {
+      "id": 308305942,
+      "src": "9ac924a814c6",
+      "ja": "{sadA}{body-c2}こんなことになってから、ずっと一人だったのか？",
+      "status": "Machine"
+    },
+    {
+      "id": 308305943,
+      "src": "8477e9378c8f",
+      "ja": "{sadB}{body-fists}ううん。{fearA}でも、よく撃たれてるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308305944,
+      "src": "c552aa11f777",
+      "ja": "{disgustA}でも、ちょっと座らせてくれ。その……気持ちを落ち着けたいんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308305945,
+      "src": "cf9a0caf098f",
+      "ja": "{normalC}いいかい、何があったのかはわからない。{thinkingA}でも、それまでは俺が君の面倒を見る。",
+      "status": "Machine"
+    },
+    {
+      "id": 308305946,
+      "src": "08e20ae49d5a",
+      "ja": "{fearB}だめ！\u3000ここはよくないよ。{fearA}暗くなったら特に。",
+      "status": "Machine"
+    },
+    {
+      "id": 308305947,
+      "src": "28f579f38685",
+      "ja": "{sadB}うん……それなら、いいよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308305948,
+      "src": "a471a1e9580b",
+      "ja": "{surpriseA}じゃあ、どこに？",
+      "status": "Machine"
+    },
+    {
+      "id": 308305949,
+      "src": "157263d8eed3",
+      "ja": "{normalD}やあ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308305950,
+      "src": "57b188cc01cf",
+      "ja": "暗くなる前に助けを探す。",
+      "status": "Machine"
+    },
+    {
+      "id": 308305951,
+      "src": "7bf5c7677a20",
+      "ja": "これからどうするの？",
+      "status": "Machine"
+    },
+    {
+      "id": 308305952,
+      "src": "1ca239d55f25",
+      "ja": "日が沈んだらここを出る。",
+      "status": "Machine"
+    },
+    {
+      "id": 308305953,
+      "src": "309883c5a825",
+      "ja": "助けを探したほうがいい……",
+      "status": "Machine"
+    },
+    {
+      "id": 308305954,
+      "src": "c68ab600c0dd",
+      "ja": "うん、夜は危ないもんね。",
+      "status": "Machine"
+    },
+    {
+      "id": 308305955,
+      "src": "d0f055179673",
+      "ja": "行こう。俺から離れるなよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308305956,
+      "src": "391f977f90d2",
+      "ja": "暗くなる前に助けを見つけないとな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308305957,
+      "src": "0202dc0d4519",
+      "ja": "いいと思う。それまで、わたしのツリーハウスに隠れていられるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308305958,
+      "src": "1a919819a37c",
+      "ja": "この辺りから出ないと。ここは安全じゃない。夜に動けば、見つかりにくいはずだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308305959,
+      "src": "ba00cc548cc3",
+      "ja": "パパとママが帰ってくるかもしれないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308305960,
+      "src": "01e53c519acd",
+      "ja": "遠くへは行かないよ。避難場所を探して、ほかの人たちと一緒にここへ戻ってこよう。",
+      "status": "Machine"
+    },
+    {
+      "id": 308305961,
+      "src": "d0f055179673",
+      "ja": "行こう。俺から離れるなよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308305962,
+      "src": "7c5121f8b467",
+      "ja": "この脚じゃ登るのはひと苦労だけど、いい考えだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308305963,
+      "src": "391f977f90d2",
+      "ja": "暗くなる前に助けを見つけないとな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308305964,
+      "src": "d0f055179673",
+      "ja": "行こう。俺から離れるなよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308305965,
+      "src": "c68ab600c0dd",
+      "ja": "うん、夜は危ないもんね。",
+      "status": "Machine"
+    },
+    {
+      "id": 308305966,
+      "src": "7c5121f8b467",
+      "ja": "この脚じゃ登るのはひと苦労だけど、いい考えだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308305967,
+      "src": "ba00cc548cc3",
+      "ja": "パパとママが帰ってくるかもしれないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308305968,
+      "src": "1a919819a37c",
+      "ja": "この辺りから出ないと。ここは安全じゃない。夜に動けば、見つかりにくいはずだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308305969,
+      "src": "0202dc0d4519",
+      "ja": "いいと思う。それまで、わたしのツリーハウスに隠れていられるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308305970,
+      "src": "d0f055179673",
+      "ja": "行こう。俺から離れるなよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308305971,
+      "src": "01e53c519acd",
+      "ja": "遠くへは行かないよ。避難場所を探して、ほかの人たちと一緒にここへ戻ってこよう。",
+      "status": "Machine"
+    }
+  ]
+}

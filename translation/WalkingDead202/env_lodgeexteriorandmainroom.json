@@ -1,0 +1,1225 @@
+{
+  "schema": 1,
+  "set": "WalkingDead202",
+  "landb": "env_lodgeexteriorandmainroom_english.landb",
+  "entries": [
+    {
+      "id": 358862849,
+      "src": "b2dd09cc1dcc",
+      "ja": "{Body-A}{NormalA}ほら、さっさと歩きな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358862850,
+      "src": "3d68fa1839ec",
+      "ja": "{NormalA}中へ入れ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358862851,
+      "src": "9c0221d790dc",
+      "ja": "{Body-A}{ThinkingA}大したとこだね。",
+      "status": "Machine"
+    },
+    {
+      "id": 358862854,
+      "src": "4800ce58774a",
+      "ja": "{Body-A}{NormalA}ジョニー、その窓を見張って。",
+      "status": "Machine"
+    },
+    {
+      "id": 358862855,
+      "src": "2e93efdb991a",
+      "ja": "{sada}下に行かなきゃ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358862856,
+      "src": "6057eeb21750",
+      "ja": "{angrya}それにアルヴィン。ルークもだ。{angryb}あの女の子もな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358862857,
+      "src": "ec767d75a944",
+      "ja": "{angryc}いいか、一度しか聞かないぞ。{angrycx}レベッカはどこだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 358862858,
+      "src": "6317b5f34e11",
+      "ja": "{surprisecx}ぐあああっ……",
+      "status": "Machine"
+    },
+    {
+      "id": 358862861,
+      "src": "6259066a58a9",
+      "ja": "{angrya}レベッカ？",
+      "status": "Machine"
+    },
+    {
+      "id": 358862862,
+      "src": "92bd591e7e3f",
+      "ja": "{surpriseb}パパにひどいことしないで！\u3000お願い！",
+      "status": "Machine"
+    },
+    {
+      "id": 358862863,
+      "src": "5c904a7f0870",
+      "ja": "{feara}だめだよ、アルヴィン。",
+      "status": "Machine"
+    },
+    {
+      "id": 358862864,
+      "src": "c400712611fb",
+      "ja": "{disgustb}カルロスが殺されちまう。",
+      "status": "Machine"
+    },
+    {
+      "id": 358862865,
+      "src": "9dc3764c1bac",
+      "ja": "{thinkinga}簡単な話だ。さっさと終わらせたいなら、{disgusta}お前たち、おとなしく出てきて顔を見せるんだな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358862866,
+      "src": "c0c6cc7ab1b5",
+      "ja": "{sada}そんなこと、できないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358862875,
+      "src": "a55eb3c0d2e7",
+      "ja": "いいから行って、クレム！",
+      "status": "Machine"
+    },
+    {
+      "id": 358862877,
+      "src": "d01ce00941ec",
+      "ja": "クレム、助けを呼んできて。",
+      "status": "Machine"
+    },
+    {
+      "id": 358862878,
+      "src": "63287cbf4d70",
+      "ja": "カルロスが殺されちまうよ、ベック！",
+      "status": "Machine"
+    },
+    {
+      "id": 358862882,
+      "src": "305d3bbf0ef0",
+      "ja": "{ThinkingA}急げ！",
+      "status": "Machine"
+    },
+    {
+      "id": 358862883,
+      "src": "ec79ed22715c",
+      "ja": "{Body-A}{AngryA}ちくしょう。",
+      "status": "Machine"
+    },
+    {
+      "id": 358862884,
+      "src": "dd8973ea0327",
+      "ja": "{Body-A}{FearA}ルークとケニーを探してくる。{SadA}ここにいて。",
+      "status": "Machine"
+    },
+    {
+      "id": 358862885,
+      "src": "f56c524abd15",
+      "ja": "{Body-A}{NormalA}お前は、昔から人の話を聞かなかったな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358862888,
+      "src": "4bd94f7c0577",
+      "ja": "{Body-A}{FearC}ビル、やめて！",
+      "status": "Machine"
+    },
+    {
+      "id": 358862889,
+      "src": "85b0d943423b",
+      "ja": "{Body-A}{FearB}カルロスが殺されちゃう。{FearA}レベッカ、{ThinkingA}降参しなきゃ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358862892,
+      "src": "70e479744fda",
+      "ja": "{ThinkingA}大丈夫か？",
+      "status": "Machine"
+    },
+    {
+      "id": 358862893,
+      "src": "3d9b09c737be",
+      "ja": "{Body-A}{NormalA}ああ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358862894,
+      "src": "55f00bb5978d",
+      "ja": "{AngryB}くたばれ、ビル。",
+      "status": "Machine"
+    },
+    {
+      "id": 358862905,
+      "src": "ea2abd92a478",
+      "ja": "{Body-A}{FearA}愛してるよ、ベック。",
+      "status": "Machine"
+    },
+    {
+      "id": 358862906,
+      "src": "3b41a0250f81",
+      "ja": "{Body-A}{FearC}ビル、やめて！\u3000{AngryA}何でも言うとおりにするから！",
+      "status": "Machine"
+    },
+    {
+      "id": 358862907,
+      "src": "84bad809e6c6",
+      "ja": "{FearC}ビル！\u3000お願い！",
+      "status": "Machine"
+    },
+    {
+      "id": 358862909,
+      "src": "3d9b09c737be",
+      "ja": "{Body-A}{NormalA}ああ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358862910,
+      "src": "3d0cc27cb48f",
+      "ja": "{Body-A}{NormalA}一晩中だって続けられるぞ。{ThinkingA}それがお望みか？",
+      "status": "Machine"
+    },
+    {
+      "id": 358862911,
+      "src": "3ee9e856b883",
+      "ja": "{Body-A}{FearC}ケニー！\u3000ルーク！\u3000撃たないで！",
+      "status": "Machine"
+    },
+    {
+      "id": 358862912,
+      "src": "6106ec5d0b98",
+      "ja": "{Body-A}{NormalA}俺は一晩中だって続けられるんだぞ！",
+      "status": "Machine"
+    },
+    {
+      "id": 358862913,
+      "src": "e578367097ce",
+      "ja": "{Body-A}{FearC}いやあっ！\u3000アルヴィン！",
+      "status": "Machine"
+    },
+    {
+      "id": 358862914,
+      "src": "24d96856108b",
+      "ja": "{Body-A}{FearC}お願い、{FearB}やめて！",
+      "status": "Machine"
+    },
+    {
+      "id": 358862915,
+      "src": "77d024d1296d",
+      "ja": "{FearC}ケニー！\u3000{FearB}やめて！",
+      "status": "Machine"
+    },
+    {
+      "id": 358862917,
+      "src": "7709d209c665",
+      "ja": "{NormalA}ああ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358862921,
+      "src": "a7095278a73e",
+      "ja": "{FearA}こいつら何者だ？\u3000{ThinkingA}やれそうか？",
+      "status": "Machine"
+    },
+    {
+      "id": 358862922,
+      "src": "d430b8ac7445",
+      "ja": "{Body-A}{Normal}うん。{SadB}ルークはどこ？",
+      "status": "Machine"
+    },
+    {
+      "id": 358862927,
+      "src": "e30d88dadf1b",
+      "ja": "{Body-A}{FearC}クレム！",
+      "status": "Machine"
+    },
+    {
+      "id": 358862931,
+      "src": "de5a4086dc27",
+      "ja": "{Body-A}{FearA}大丈夫か？",
+      "status": "Machine"
+    },
+    {
+      "id": 358862932,
+      "src": "ffe1660b0418",
+      "ja": "{Body-A}{ThinkingA}クレム？",
+      "status": "Machine"
+    },
+    {
+      "id": 358862933,
+      "src": "b1ba619df01f",
+      "ja": "{AngryA}狙えるぞ！",
+      "status": "Machine"
+    },
+    {
+      "id": 358862935,
+      "src": "e578367097ce",
+      "ja": "{Body-A}{FearC}いやあっ！\u3000アルヴィン！",
+      "status": "Machine"
+    },
+    {
+      "id": 358862941,
+      "src": "89584f5d4629",
+      "ja": "{Body-A}{FearC}殺されちゃう！",
+      "status": "Machine"
+    },
+    {
+      "id": 358862942,
+      "src": "65d623fee6e8",
+      "ja": "{Body-A}{FearB}撃たないで！",
+      "status": "Machine"
+    },
+    {
+      "id": 358862943,
+      "src": "e1703c9fdf11",
+      "ja": "{Body-A}{FearB}何だと！？",
+      "status": "Machine"
+    },
+    {
+      "id": 358862944,
+      "src": "93e364cac77a",
+      "ja": "{SadA}ケニー。{FearB}カーヴァーは、これをやめないよ。{ThinkingA}サリタのことを考えて。",
+      "status": "Machine"
+    },
+    {
+      "id": 358862945,
+      "src": "2c8204a3f0f7",
+      "ja": "{Body-A}{FearB}このまま降参なんてできるか！",
+      "status": "Machine"
+    },
+    {
+      "id": 358862946,
+      "src": "53a103824ad3",
+      "ja": "{Body-A}{ThinkingA}今から出ていく！",
+      "status": "Machine"
+    },
+    {
+      "id": 358862947,
+      "src": "0c726956a51d",
+      "ja": "{Body-A}{AngryB}何やってんだ、お前！？",
+      "status": "Machine"
+    },
+    {
+      "id": 358862958,
+      "src": "dc91515ddf49",
+      "ja": "{NormalA}とうとう逃げ出したってわけか、え？",
+      "status": "Machine"
+    },
+    {
+      "id": 358862959,
+      "src": "414994ace022",
+      "ja": "{Body-A}{ThinkingA}ルークはどこだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 358862960,
+      "src": "f8ff3f51b69d",
+      "ja": "{AngryA}よし。{NormalA}全員集めろ。{ThinkingA}キャンプに戻るぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358862961,
+      "src": "df0bceca7a40",
+      "ja": "{disgustb}下に行くぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358862962,
+      "src": "8d04c9ee80d3",
+      "ja": "{sadcx}ぐあああっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 358862963,
+      "src": "9158b2632f0e",
+      "ja": "{surprisecx}パパ！",
+      "status": "Machine"
+    },
+    {
+      "id": 358862965,
+      "src": "5bf0321975cc",
+      "ja": "{sada}殺されちゃうよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358862968,
+      "src": "c17b02cc65f4",
+      "ja": "{disgusta}だめ。{sada}ルークとケニーはどこ？",
+      "status": "Machine"
+    },
+    {
+      "id": 358862969,
+      "src": "8bdefaee0b3d",
+      "ja": "{sada}クレムなら通れる。",
+      "status": "Machine"
+    },
+    {
+      "id": 358862970,
+      "src": "f991170bc052",
+      "ja": "{sada}出口は、この窓しかねえ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358862971,
+      "src": "56b62fa37221",
+      "ja": "{sada}ここから逃げよう。",
+      "status": "Machine"
+    },
+    {
+      "id": 358862973,
+      "src": "becc2f43d095",
+      "ja": "{sada}カルロスを助けるには、{thinkinga}あいつの言うとおりにするしかねえ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358862974,
+      "src": "c08753f53f18",
+      "ja": "{sadb}ルークとケニーは？",
+      "status": "Machine"
+    },
+    {
+      "id": 358862975,
+      "src": "6c297d7f17a4",
+      "ja": "{thinkinga}カルロスを助けなきゃ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358862976,
+      "src": "c764c099bebf",
+      "ja": "{sadb}あの銃を見ろよ。{disgusta}撃ち合いになったら、どっちの側にも{sada}死人が出る。",
+      "status": "Machine"
+    },
+    {
+      "id": 358862977,
+      "src": "b2f8678fe28f",
+      "ja": "{sada}医者を殺したりしないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358862978,
+      "src": "0d7b71d0d1f2",
+      "ja": "{sada}あいつは何だってやるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358862979,
+      "src": "e5ab8bd7c102",
+      "ja": "{sada}聞いただろ。{disgustb}あいつ、レベッカがここにいるって知ってるんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358862980,
+      "src": "63a30ca7e928",
+      "ja": "{sada}ベック……赤ん坊が……お前には{sadb}医者が要るんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358862981,
+      "src": "08808cadf3a8",
+      "ja": "{sadcx}そんなの、俺にわかるわけねえだろ？",
+      "status": "Machine"
+    },
+    {
+      "id": 358862982,
+      "src": "dd48a2b99bb2",
+      "ja": "{Sada}この子に一体何ができるってんだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 358862983,
+      "src": "c01e6723e339",
+      "ja": "{sadb}クレムならこっそり抜け出せる。ルークを探して。",
+      "status": "Machine"
+    },
+    {
+      "id": 358862984,
+      "src": "b47b6ad964f1",
+      "ja": "{sadcx}もうやめて！\u3000パパにひどいことしないで。お願い。",
+      "status": "Machine"
+    },
+    {
+      "id": 358862985,
+      "src": "078a6bc12135",
+      "ja": "{sada}二人はまだ外にいる。助けてくれるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358862991,
+      "src": "c02342953f27",
+      "ja": "そこにいるのはわかってるんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358862992,
+      "src": "61358571413e",
+      "ja": "{thinkinga}レベッカ、俺たちの子は、{thinkingb}安全な場所で育てられるべきなんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358863001,
+      "src": "01cfc1a45b79",
+      "ja": "{Body-A}{FearC}サリタ……！",
+      "status": "Machine"
+    },
+    {
+      "id": 358863007,
+      "src": "cb4bbb227419",
+      "ja": "それに、聞いただろ。{sadb}カーヴァーは、レベッカが俺たちと一緒だって知ってる。",
+      "status": "Machine"
+    },
+    {
+      "id": 358863008,
+      "src": "56735e51eaaf",
+      "ja": "{Body-A}{AngryA}こいつらを見張ってろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358863009,
+      "src": "94c3d42b70b2",
+      "ja": "{Body-A}{FearB}ビル！",
+      "status": "Machine"
+    },
+    {
+      "id": 358863011,
+      "src": "a0f83d2132e4",
+      "ja": "{Body-A}{ThinkingA}ケニー……！",
+      "status": "Machine"
+    },
+    {
+      "id": 358863012,
+      "src": "e314d17207b5",
+      "ja": "{FearB}姿が見えないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358863013,
+      "src": "0018fb80f774",
+      "ja": "{Body-A}{AngryA}動くんじゃないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358863014,
+      "src": "35a1473a7986",
+      "ja": "{Body-A}{FearB}ビル、やめて！\u3000{FearC}ケニーを止めて。{FearB}ケニー、やめて！",
+      "status": "Machine"
+    },
+    {
+      "id": 358863015,
+      "src": "bbba439bf190",
+      "ja": "{Body-A}{AngryA}こいつは、うちの仲間の分だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358863016,
+      "src": "e4f429d6d803",
+      "ja": "{Body-A}{FearA}ぐああっ……",
+      "status": "Machine"
+    },
+    {
+      "id": 358863017,
+      "src": "c241ab0dec1a",
+      "ja": "{Body-A}{ThinkingA}クレム。{Normal}私の手に届くか？",
+      "status": "Machine"
+    },
+    {
+      "id": 358863021,
+      "src": "3bf2ef78b2c6",
+      "ja": "{Body-A}{Normal}クレム……",
+      "status": "Machine"
+    },
+    {
+      "id": 358863022,
+      "src": "bc37391b75a1",
+      "ja": "{Body-A}{FearA}やってみる。",
+      "status": "Machine"
+    },
+    {
+      "id": 358863023,
+      "src": "e0e74c2bbcf7",
+      "ja": "{Body-A}{FearA}無理だよ。{FearB}見られちゃう。",
+      "status": "Machine"
+    },
+    {
+      "id": 358863026,
+      "src": "84fb97a5ed62",
+      "ja": "{Body-A}{FearA}静かにしてて。{SadA}ルークとケニーが外にいるから。",
+      "status": "Machine"
+    },
+    {
+      "id": 358863027,
+      "src": "a0e0bfce632a",
+      "ja": "{Body-A}{FearC}アルヴィン！",
+      "status": "Machine"
+    },
+    {
+      "id": 358863028,
+      "src": "511ae15f1a6d",
+      "ja": "{AngryA}ウォルト！",
+      "status": "Machine"
+    },
+    {
+      "id": 358863029,
+      "src": "9c763a045e9a",
+      "ja": "{Body-A}{AngryA}地獄に落ち――",
+      "status": "Machine"
+    },
+    {
+      "id": 358863030,
+      "src": "e8c1cb1dea17",
+      "ja": "{AngryA}クソッ。{ThinkingA}狙いにくいな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358863031,
+      "src": "9e585f990c21",
+      "ja": "{Body-A}{SurpriseA}仕留めた！",
+      "status": "Machine"
+    },
+    {
+      "id": 358863033,
+      "src": "528eadba20f5",
+      "ja": "{Body-A}{AngryC}クソ野郎が。",
+      "status": "Machine"
+    },
+    {
+      "id": 358863035,
+      "src": "43d0fba32228",
+      "ja": "{AngryB}撃つぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358863039,
+      "src": "42c944b75902",
+      "ja": "{Body-A}{ThinkingA}あいつなら、かなり狙いやすいぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358863040,
+      "src": "82113c2d2e37",
+      "ja": "{Body-A}{FearA}だめ。{SadA}みんな殺されちゃう！",
+      "status": "Machine"
+    },
+    {
+      "id": 358863041,
+      "src": "24a39c54fcd2",
+      "ja": "{Body-A}{ThinkingA}やるしかないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358863042,
+      "src": "b2dce33e0aa2",
+      "ja": "{Body-A}{SadA}わからない。ルークを探しに行ったほうがいいかも。",
+      "status": "Machine"
+    },
+    {
+      "id": 358863044,
+      "src": "05f2e8dc2fe3",
+      "ja": "{ThinkingA}みんな捕まっちまったみてえだな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358863045,
+      "src": "c5d046e15685",
+      "ja": "{NormalA}もうちょい左だ、{AngryA}このクソ野郎。",
+      "status": "Machine"
+    },
+    {
+      "id": 358863046,
+      "src": "d1c22de98a2f",
+      "ja": "{ThinkingA}そうだ……",
+      "status": "Machine"
+    },
+    {
+      "id": 358863047,
+      "src": "a8483227e157",
+      "ja": "{fearc}うぐっ……",
+      "status": "Machine"
+    },
+    {
+      "id": 358863050,
+      "src": "ce69f733a42a",
+      "ja": "どうせやるよ、あいつは。",
+      "status": "Machine"
+    },
+    {
+      "id": 358863051,
+      "src": "d71252961182",
+      "ja": "そんなの、わかんねえだろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358863062,
+      "src": "be8ff3f8e7cd",
+      "ja": "{Body-A}{AngryA}行くよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358863063,
+      "src": "97db726a9f6f",
+      "ja": "{angryb}くたばれ。{sadc}撃て！\u3000誰か、こいつを撃――",
+      "status": "Machine"
+    },
+    {
+      "id": 358863064,
+      "src": "cdc11b80f6e5",
+      "ja": "{sadc}サラ、こっちを見なさい。{sadcx}大丈夫だから。",
+      "status": "Machine"
+    },
+    {
+      "id": 358863065,
+      "src": "572b23ce261a",
+      "ja": "{surprisecx}パパ！",
+      "status": "Machine"
+    },
+    {
+      "id": 358863066,
+      "src": "4a1720e73309",
+      "ja": "見るんじゃない。見ちゃいけない。",
+      "status": "Machine"
+    },
+    {
+      "id": 358863067,
+      "src": "5d3c639051ae",
+      "ja": "パパ！",
+      "status": "Machine"
+    },
+    {
+      "id": 358863069,
+      "src": "5a815fb68c20",
+      "ja": "{AngryA}知るかよ。{ThinkingA}何だかんだ泣き言を並べやがるから、{AngryA}とっとと失せろって言ってやったんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358863070,
+      "src": "c5613d4341b9",
+      "ja": "{HappyA}俺も会えてうれしいよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358863071,
+      "src": "99fa3e42109d",
+      "ja": "{FearB}サラ！",
+      "status": "Machine"
+    },
+    {
+      "id": 358863072,
+      "src": "3c835d572cba",
+      "ja": "{NormalA}レベッカはどこだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 358863073,
+      "src": "127a9fd54d34",
+      "ja": "{Body-A}{FearB}パパ！",
+      "status": "Machine"
+    },
+    {
+      "id": 358863074,
+      "src": "748da31178ab",
+      "ja": "{Body-A}{FearB}クレメンタイン！\u3000大丈夫？",
+      "status": "Machine"
+    },
+    {
+      "id": 358863075,
+      "src": "ebc824df0e97",
+      "ja": "{Body-A}{FearB}何だってんだ……？",
+      "status": "Machine"
+    },
+    {
+      "id": 358863076,
+      "src": "f86fe81aa6cb",
+      "ja": "{Body-A}{FearA}カーヴァー……！",
+      "status": "Machine"
+    },
+    {
+      "id": 358863077,
+      "src": "b5bf3d89fcc0",
+      "ja": "{Body-A}{HappyA}やあ、みんな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358863079,
+      "src": "a70554d88ef8",
+      "ja": "{Body-A}{FearA}君だったのか。",
+      "status": "Machine"
+    },
+    {
+      "id": 358863080,
+      "src": "af6c0af5bc53",
+      "ja": "{AngryA}黙って！",
+      "status": "Machine"
+    },
+    {
+      "id": 358863083,
+      "src": "22397e4be9dc",
+      "ja": "{Body-A}{ThinkingA}君だって、こんなことはしたくないはずだ。{AngryA}頼む、この人たちを放してやってくれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358863084,
+      "src": "99253034b9b0",
+      "ja": "{Body-A}{AngryA}いいから、黙ってよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 358863085,
+      "src": "fe1cf7fbae67",
+      "ja": "君だって、こんなことは――",
+      "status": "Machine"
+    },
+    {
+      "id": 358863086,
+      "src": "6f6a75aa00df",
+      "ja": "地獄に落ちろ、このクソ――",
+      "status": "Machine"
+    },
+    {
+      "id": 358863087,
+      "src": "26e5bc860360",
+      "ja": "{ThinkingA}ジョージを覚えてるか、アルヴィン？\u3000{NormalA}俺は覚えてるぞ。お前の友達だった、ジョージって男をな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358863088,
+      "src": "80fe08b0f021",
+      "ja": "{HappyA}よう、アルヴィン。",
+      "status": "Machine"
+    },
+    {
+      "id": 358863089,
+      "src": "5c06b92c6428",
+      "ja": "{AngryA}このクソ野郎。",
+      "status": "Machine"
+    },
+    {
+      "id": 358863090,
+      "src": "1ce05c1cbfac",
+      "ja": "{AngryA}お前があいつを冷酷に殺したときのこともな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358863091,
+      "src": "6d016b0de6a4",
+      "ja": "{NormalA}穏便に済ませることだってできたんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358863092,
+      "src": "33b5d1fc3b29",
+      "ja": "苦情を申し立てることだってできた。{ThinkingA}ほかにも――",
+      "status": "Machine"
+    },
+    {
+      "id": 358863093,
+      "src": "a6a4291fb54c",
+      "ja": "{ThinkingA}それも何のためだ？\u3000{NormalA}俺が気に食わなかったからか？",
+      "status": "Machine"
+    },
+    {
+      "id": 358863094,
+      "src": "c0a4a154faf1",
+      "ja": "{ThinkingA}これなら、ちっとは聞く気になるかな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358863098,
+      "src": "9580c1daa896",
+      "ja": "{NormalA}お前たちの仲間を、もう一人ここに引っぱり出して、{ThinkingA}後頭部に弾をぶち込んでやる。",
+      "status": "Machine"
+    },
+    {
+      "id": 358863099,
+      "src": "0a98cce3daaf",
+      "ja": "{NormalA}それとも、今すぐ降参するか。決めるのはお前たちだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358863100,
+      "src": "cff91ca98f59",
+      "ja": "{NormalA}いいか、こんなことはしたくなかったが、お前たちのせいで、ほかに手がないんでな。{ThinkingA}だから、こうさせてもらう。",
+      "status": "Machine"
+    },
+    {
+      "id": 358863101,
+      "src": "c175b2a7ce68",
+      "ja": "［銃をつかむ］",
+      "status": "Machine"
+    },
+    {
+      "id": 358863102,
+      "src": "59d02b97e745",
+      "ja": "［アルヴィンをかばう］",
+      "status": "Machine"
+    },
+    {
+      "id": 358863103,
+      "src": "acce9c8d86ee",
+      "ja": "降参しなきゃ。殺されちゃう。",
+      "status": "Machine"
+    },
+    {
+      "id": 358863104,
+      "src": "4577500726fd",
+      "ja": "ルークとケニーを探してくる。",
+      "status": "Machine"
+    },
+    {
+      "id": 358863105,
+      "src": "b77328c62ac9",
+      "ja": "殺したりしないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358863108,
+      "src": "af7a80d23c73",
+      "ja": "撃って！",
+      "status": "Machine"
+    },
+    {
+      "id": 358863109,
+      "src": "3194ce566ed7",
+      "ja": "どう思う？",
+      "status": "Machine"
+    },
+    {
+      "id": 358863110,
+      "src": "47921da8cee5",
+      "ja": "どうすりゃいい？",
+      "status": "Machine"
+    },
+    {
+      "id": 358863111,
+      "src": "b9537188a814",
+      "ja": "ルークはどこ？",
+      "status": "Machine"
+    },
+    {
+      "id": 358863112,
+      "src": "171875abb85f",
+      "ja": "わからねえ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358863113,
+      "src": "87006bb3da6e",
+      "ja": "どうするの？",
+      "status": "Machine"
+    },
+    {
+      "id": 358863114,
+      "src": "efaccbdd393a",
+      "ja": "大丈夫。",
+      "status": "Machine"
+    },
+    {
+      "id": 358863115,
+      "src": "ad14b96ae440",
+      "ja": "ああ、よかった。サリタは無事か？",
+      "status": "Machine"
+    },
+    {
+      "id": 358863116,
+      "src": "91d018e9a121",
+      "ja": "ちくしょう。",
+      "status": "Machine"
+    },
+    {
+      "id": 358863117,
+      "src": "8eb5ed9bd839",
+      "ja": "捕まってる。",
+      "status": "Machine"
+    },
+    {
+      "id": 358863122,
+      "src": "43b60226436a",
+      "ja": "問題ないか？",
+      "status": "Machine"
+    },
+    {
+      "id": 358863124,
+      "src": "88fcd6af2421",
+      "ja": "さあ、うちの者たちを家に連れて帰ろうじゃないか、な？",
+      "status": "Machine"
+    },
+    {
+      "id": 358863125,
+      "src": "48237a741b8a",
+      "ja": "サラ、こっちを見なさい。",
+      "status": "Machine"
+    },
+    {
+      "id": 358863126,
+      "src": "e6cfb64f040f",
+      "ja": "大丈夫だから。",
+      "status": "Machine"
+    },
+    {
+      "id": 358863127,
+      "src": "9580c1daa896",
+      "ja": "{NormalA}お前たちの仲間を、もう一人ここに引っぱり出して、{ThinkingA}後頭部に弾をぶち込んでやる。",
+      "status": "Machine"
+    },
+    {
+      "id": 358863128,
+      "src": "cff91ca98f59",
+      "ja": "{NormalA}いいか、こんなことはしたくなかったが、お前たちのせいで、ほかに手がないんでな。{ThinkingA}だから、こうさせてもらう。",
+      "status": "Machine"
+    },
+    {
+      "id": 358863129,
+      "src": "0a98cce3daaf",
+      "ja": "{NormalA}それとも、今すぐ降参するか。決めるのはお前たちだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358863130,
+      "src": "94c3d42b70b2",
+      "ja": "{Body-A}{FearB}ビル！",
+      "status": "Machine"
+    },
+    {
+      "id": 358863134,
+      "src": "e2145fcf04c2",
+      "ja": "誰も出てこないのか？\u3000そいつはがっかりだな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358863135,
+      "src": "091e36d6aeb0",
+      "ja": "お別れを言え、カルロス。",
+      "status": "Machine"
+    },
+    {
+      "id": 358863136,
+      "src": "2f8949b39e27",
+      "ja": "すぐに済む。",
+      "status": "Machine"
+    },
+    {
+      "id": 358863139,
+      "src": "ed9aefbadafb",
+      "ja": "警告したはずだ。あいつについていくなと警告したよな。見ろ、あいつのせいでこのざまだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358863140,
+      "src": "fd33cd493f96",
+      "ja": "まあ、驚きゃしないがな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358863142,
+      "src": "4c13719574c3",
+      "ja": "だが、もう安全だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358863143,
+      "src": "224e945d9e6d",
+      "ja": "家に帰るぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358863146,
+      "src": "bcf32b17406a",
+      "ja": "家族としてな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358863147,
+      "src": "fbf247e43d37",
+      "ja": "ドア",
+      "status": "Machine"
+    },
+    {
+      "id": 358863149,
+      "src": "ac4ccd65e299",
+      "ja": "ルークを探しに行ったほうがいい。",
+      "status": "Machine"
+    },
+    {
+      "id": 358863151,
+      "src": "940f17f64ea2",
+      "ja": "静かにしてて。",
+      "status": "Machine"
+    },
+    {
+      "id": 358863154,
+      "src": "5584363a1aec",
+      "ja": "{AngryA}こんなクソすげえ場所、信じられるか、ボニー？",
+      "status": "Machine"
+    },
+    {
+      "id": 358863155,
+      "src": "e75c61d4d520",
+      "ja": "アルヴィン！",
+      "status": "Machine"
+    },
+    {
+      "id": 358863158,
+      "src": "888193eeec81",
+      "ja": "レベッカ。見るな。とにかく見るんじゃない、レベッカ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358863159,
+      "src": "a7246a1bcd5a",
+      "ja": "なんてことだ。なんてことだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358863160,
+      "src": "57f21f5fe928",
+      "ja": "大丈夫だ。大丈夫だ。大丈夫だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358863161,
+      "src": "815c92e8477f",
+      "ja": "そんな！",
+      "status": "Machine"
+    },
+    {
+      "id": 358863162,
+      "src": "bbcef7ea5e25",
+      "ja": "{AngryA}ビルは気に入らねえだろうな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358863163,
+      "src": "1b713ba20106",
+      "ja": "{FearA}けど、窓がやたらと多いな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358863165,
+      "src": "73b0c25b69f9",
+      "ja": "{SurpriseA}電気まであるぜ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358863167,
+      "src": "1d7e9f3294e9",
+      "ja": "残りの奴らは、どこにいるかわかったもんじゃねえ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358863168,
+      "src": "182954984ad8",
+      "ja": "{SurpriseA}クソでけえな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358863169,
+      "src": "f248f4326266",
+      "ja": "こいつらを見張りながら、残りの奴らも探すって、どうやんだよ？",
+      "status": "Machine"
+    },
+    {
+      "id": 358863173,
+      "src": "9d25207435ec",
+      "ja": "ケニー、あそこ！",
+      "status": "Machine"
+    },
+    {
+      "id": 358863175,
+      "src": "e342b3a8cf7e",
+      "ja": "ウォルター！",
+      "status": "Machine"
+    },
+    {
+      "id": 358863176,
+      "src": "1a5fe341f689",
+      "ja": "お願い！\u3000やめて！",
+      "status": "Machine"
+    },
+    {
+      "id": 358863177,
+      "src": "91305534606e",
+      "ja": "誰か、何とかして！",
+      "status": "Machine"
+    },
+    {
+      "id": 358863179,
+      "src": "3a98955f2ad0",
+      "ja": "だめ、みんな殺されちゃう！",
+      "status": "Machine"
+    },
+    {
+      "id": 358863180,
+      "src": "6f39d87e8755",
+      "ja": "そんな……",
+      "status": "Machine"
+    },
+    {
+      "id": 358863196,
+      "src": "ab9588fb7f1b",
+      "ja": "{AngryB}クソッ、何も見えやしねえ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358863197,
+      "src": "d0c272229aca",
+      "ja": "{AngryA}ちくしょう、真っ暗だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358863200,
+      "src": "c88e649073e7",
+      "ja": "ウォルター！",
+      "status": "Machine"
+    },
+    {
+      "id": 358863201,
+      "src": "62d1a3258058",
+      "ja": "お願い！\u3000やめて！",
+      "status": "Machine"
+    },
+    {
+      "id": 358863202,
+      "src": "c3413367b26f",
+      "ja": "カーヴァー、お願い！\u3000やめて！",
+      "status": "Machine"
+    },
+    {
+      "id": 358863203,
+      "src": "8db774c064fd",
+      "ja": "どうするの！？",
+      "status": "Machine"
+    },
+    {
+      "id": 358863204,
+      "src": "a236e3f5b048",
+      "ja": "やるしかないよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 358863205,
+      "src": "3311ab50e30f",
+      "ja": "撃たないで！",
+      "status": "Machine"
+    },
+    {
+      "id": 358863206,
+      "src": "6374738929aa",
+      "ja": "撃って！",
+      "status": "Machine"
+    },
+    {
+      "id": 358863207,
+      "src": "451b3d61374c",
+      "ja": "ケニー！\u3000ルーク！\u3000撃たないで！",
+      "status": "Machine"
+    }
+  ]
+}

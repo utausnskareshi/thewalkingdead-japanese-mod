@@ -1,0 +1,655 @@
+{
+  "schema": 1,
+  "set": "WalkingDeadM101",
+  "landb": "ui_episode_english.landb",
+  "entries": [
+    {
+      "id": 374063105,
+      "src": "a210176b60d7",
+      "ja": "ピートはこのことを覚えているだろう。",
+      "status": "Machine"
+    },
+    {
+      "id": 374063106,
+      "src": "add714747461",
+      "ja": "マチェーテ",
+      "status": "Machine"
+    },
+    {
+      "id": 374063107,
+      "src": "7b6ecc38b247",
+      "ja": "双眼鏡",
+      "status": "Machine"
+    },
+    {
+      "id": 374063108,
+      "src": "be176b0015c4",
+      "ja": "地図",
+      "status": "Machine"
+    },
+    {
+      "id": 374063109,
+      "src": "e2ed3c69bc28",
+      "ja": "懐中電灯",
+      "status": "Machine"
+    },
+    {
+      "id": 374063110,
+      "src": "114c14ab33f4",
+      "ja": "ノーマはこのことを覚えているだろう。",
+      "status": "Machine"
+    },
+    {
+      "id": 374063111,
+      "src": "80448537d15f",
+      "ja": "黙っていると、相手を怒らせる……",
+      "status": "Machine"
+    },
+    {
+      "id": 374063112,
+      "src": "bdbf367c02d9",
+      "ja": "嘘をついていると思われると、相手は怒る……",
+      "status": "Machine"
+    },
+    {
+      "id": 374063113,
+      "src": "e494f406c977",
+      "ja": "失礼な態度をとると、相手を怒らせる……",
+      "status": "Machine"
+    },
+    {
+      "id": 374063114,
+      "src": "3e21b6da3302",
+      "ja": "ドライバー",
+      "status": "Machine"
+    },
+    {
+      "id": 374063116,
+      "src": "c0a04440b38d",
+      "ja": "グレッグはこのことを覚えているだろう。",
+      "status": "Machine"
+    },
+    {
+      "id": 374063117,
+      "src": "0316beb2d623",
+      "ja": "ランダルはこのことを覚えているだろう。",
+      "status": "Machine"
+    },
+    {
+      "id": 374063118,
+      "src": "716dbaf269d7",
+      "ja": "サムはこのことを覚えているだろう。",
+      "status": "Machine"
+    },
+    {
+      "id": 374063119,
+      "src": "b074275d2ba1",
+      "ja": "ギャビーはこのことを覚えているだろう。",
+      "status": "Machine"
+    },
+    {
+      "id": 374063120,
+      "src": "ef267f935681",
+      "ja": "ジョナスはこのことを覚えているだろう。",
+      "status": "Machine"
+    },
+    {
+      "id": 374063121,
+      "src": "ff13ae3dbdf8",
+      "ja": "彼はこのことを覚えているだろう。",
+      "status": "Machine"
+    },
+    {
+      "id": 374063122,
+      "src": "0bd4bcbfde4f",
+      "ja": "難しい選択をした。",
+      "status": "Machine"
+    },
+    {
+      "id": 374063123,
+      "src": "f40921d5889b",
+      "ja": "彼はあなたが黙っていることに気づいた。",
+      "status": "Machine"
+    },
+    {
+      "id": 374063124,
+      "src": "001fc569ebea",
+      "ja": "彼女はこのことを覚えているだろう。",
+      "status": "Machine"
+    },
+    {
+      "id": 374063125,
+      "src": "05eec13dd040",
+      "ja": "彼女はあなたが黙っていることに気づいた。",
+      "status": "Machine"
+    },
+    {
+      "id": 374063126,
+      "src": "f1c22828c068",
+      "ja": "ノーマは、あなたを危険だと思っている。",
+      "status": "Machine"
+    },
+    {
+      "id": 374063127,
+      "src": "9fdfdc513462",
+      "ja": "ランダルは、あなたを危険だと思っている。",
+      "status": "Machine"
+    },
+    {
+      "id": 374063131,
+      "src": "b0f828853157",
+      "ja": "ランダルはあなたが黙っていることに気づいた。",
+      "status": "Machine"
+    },
+    {
+      "id": 374063132,
+      "src": "a22ec8240159",
+      "ja": "ノーマはそれに気づいた。",
+      "status": "Machine"
+    },
+    {
+      "id": 374063134,
+      "src": "2bfe4311f802",
+      "ja": "影響アイコンは、あなたの行動や選択で物語が変わったときに表示される。",
+      "status": "Machine"
+    },
+    {
+      "id": 374063135,
+      "src": "aca13c573bcc",
+      "ja": "サムはミショーンの様子をうかがっている。",
+      "status": "Machine"
+    },
+    {
+      "id": 374063136,
+      "src": "f33eee624d99",
+      "ja": "ピートは、それが嘘であってほしいと思っている……",
+      "status": "Machine"
+    },
+    {
+      "id": 374063139,
+      "src": "581908468916",
+      "ja": "ピートを失望させた。",
+      "status": "Machine"
+    },
+    {
+      "id": 374063140,
+      "src": "4518891d8058",
+      "ja": "ランダルを感心させた。",
+      "status": "Machine"
+    },
+    {
+      "id": 374063142,
+      "src": "5c4a3fd964c7",
+      "ja": "ランダルは面白く思っていない。",
+      "status": "Machine"
+    },
+    {
+      "id": 374063143,
+      "src": "53658935e01c",
+      "ja": "グレッグを不安にさせた。",
+      "status": "Machine"
+    },
+    {
+      "id": 374063144,
+      "src": "2e56d97730d1",
+      "ja": "グレッグは敵意を強めている。",
+      "status": "Machine"
+    },
+    {
+      "id": 374063145,
+      "src": "08e331c7a475",
+      "ja": "グレッグは少し安心した。",
+      "status": "Machine"
+    },
+    {
+      "id": 374063146,
+      "src": "a8ab7bc15b96",
+      "ja": "物語が変わった。",
+      "status": "Machine"
+    },
+    {
+      "id": 374063147,
+      "src": "d1d73e179f79",
+      "ja": "ランダルを面白がらせた。",
+      "status": "Machine"
+    },
+    {
+      "id": 374063148,
+      "src": "09adf56364c1",
+      "ja": "ピートはあなたが黙っていることに気づいた。",
+      "status": "Machine"
+    },
+    {
+      "id": 374063149,
+      "src": "50022feb2c76",
+      "ja": "\u003Cui_notification_analogStickLeft.d3dtx:-20\u003Eを下に倒し続けて、中に手を入れよう。",
+      "status": "Machine"
+    },
+    {
+      "id": 374063150,
+      "src": "e25e42b74f74",
+      "ja": "Sキーを押し続けて、中に手を入れよう。",
+      "status": "Machine"
+    },
+    {
+      "id": 374063151,
+      "src": "ed34153ba891",
+      "ja": "下にドラッグして、中に手を入れよう。",
+      "status": "Machine"
+    },
+    {
+      "id": 374063152,
+      "src": "4f66ae9fca3c",
+      "ja": "ランダルはそれに気づいた。",
+      "status": "Machine"
+    },
+    {
+      "id": 374063153,
+      "src": "14de8955d7f2",
+      "ja": "オークはこのことを覚えているだろう。",
+      "status": "Machine"
+    },
+    {
+      "id": 374063154,
+      "src": "b01c5a474e1d",
+      "ja": "ベルトはこのことを覚えているだろう。",
+      "status": "Machine"
+    },
+    {
+      "id": 374063155,
+      "src": "5085b3e9c220",
+      "ja": "シディークはこのことを覚えているだろう。",
+      "status": "Machine"
+    },
+    {
+      "id": 374063156,
+      "src": "f17024807622",
+      "ja": "オークはそれに気づいた。",
+      "status": "Machine"
+    },
+    {
+      "id": 374063157,
+      "src": "8696c010de38",
+      "ja": "ベルトはそれに気づいた。",
+      "status": "Machine"
+    },
+    {
+      "id": 374063158,
+      "src": "3ba35be51d0c",
+      "ja": "シディークはそれに気づいた。",
+      "status": "Machine"
+    },
+    {
+      "id": 374063159,
+      "src": "75cc1d3e57c1",
+      "ja": "あなたの行動は、サムに影響を与えている。",
+      "status": "Machine"
+    },
+    {
+      "id": 374063160,
+      "src": "53fd259d2548",
+      "ja": "あなたが黙っているので、ノーマは我慢の限界に近づいている。",
+      "status": "Machine"
+    },
+    {
+      "id": 374063161,
+      "src": "a8d849ac859d",
+      "ja": "あなたの失礼な態度に、ノーマはムカついている。",
+      "status": "Machine"
+    },
+    {
+      "id": 374063163,
+      "src": "b54f4a220f7d",
+      "ja": "ピートに人間らしい一面を見せている。",
+      "status": "Machine"
+    },
+    {
+      "id": 374063164,
+      "src": "f3cd3f7ab7de",
+      "ja": "あなたの腕前に、ピートは感心している。",
+      "status": "Machine"
+    },
+    {
+      "id": 374063165,
+      "src": "32158a30056e",
+      "ja": "ザカリーはこのことを覚えているだろう。",
+      "status": "Machine"
+    },
+    {
+      "id": 374063166,
+      "src": "598f5d6119d7",
+      "ja": "左右にドラッグしてダイヤルを回そう。",
+      "status": "Machine"
+    },
+    {
+      "id": 374063167,
+      "src": "b6bc1c513c90",
+      "ja": "AキーかDキーを押し続けてダイヤルを回そう。",
+      "status": "Machine"
+    },
+    {
+      "id": 374063168,
+      "src": "06598d376b57",
+      "ja": "\u003Cui_notification_analogStickLeft.d3dtx:-20\u003Eを動かしてダイヤルを回そう。",
+      "status": "Machine"
+    },
+    {
+      "id": 374063169,
+      "src": "30c4d3f23750",
+      "ja": "ピートはそれに気づいた。",
+      "status": "Machine"
+    },
+    {
+      "id": 374063170,
+      "src": "039bca14ae91",
+      "ja": "3週間後",
+      "status": "Machine"
+    },
+    {
+      "id": 374063173,
+      "src": "e4a50d0a4e03",
+      "ja": "上にドラッグしてドアを開けよう。",
+      "status": "Machine"
+    },
+    {
+      "id": 374063174,
+      "src": "2beca9bceca9",
+      "ja": "Wキーを押し続けてドアを開けよう。",
+      "status": "Machine"
+    },
+    {
+      "id": 374063175,
+      "src": "96025bb0430d",
+      "ja": "\u003Cui_notification_analogStickLeft.d3dtx:-20\u003Eを上に倒し続けてドアを開けよう。",
+      "status": "Machine"
+    },
+    {
+      "id": 374063180,
+      "src": "837d97295a24",
+      "ja": "素早く左右にスワイプしよう。",
+      "status": "Machine"
+    },
+    {
+      "id": 374063183,
+      "src": "b1a706a60b20",
+      "ja": "\u003Cui_notification_analogStickLeft.d3dtx:-20\u003Eを素早く左右に動かそう。",
+      "status": "Machine"
+    },
+    {
+      "id": 374063184,
+      "src": "9508dc4e54ee",
+      "ja": "マウスを素早く左右に動かそう。",
+      "status": "Machine"
+    },
+    {
+      "id": 374063185,
+      "src": "ecd4d0e558f8",
+      "ja": "スワイプして周りを見回そう。",
+      "status": "Machine"
+    },
+    {
+      "id": 374063186,
+      "src": "1a7a8e22853a",
+      "ja": "マウスを動かして周りを見回そう。",
+      "status": "Machine"
+    },
+    {
+      "id": 374063187,
+      "src": "ca465f5971e8",
+      "ja": "\u003Cui_notification_analogStickRight.d3dtx:-20\u003Eを動かして周りを見回そう。",
+      "status": "Machine"
+    },
+    {
+      "id": 374063188,
+      "src": "5033c85a6b4b",
+      "ja": "画面をタッチしたままドラッグして歩こう。タップして選ぼう。",
+      "status": "Machine"
+    },
+    {
+      "id": 374063189,
+      "src": "d3037a20d793",
+      "ja": "WASDキーでピートの船を見て回ろう。\nマウスでカーソルを人や物に合わせよう。",
+      "status": "Machine"
+    },
+    {
+      "id": 374063190,
+      "src": "25a8e394edb9",
+      "ja": "\u003Cui_notification_analogStickLeft.d3dtx:-20\u003Eで歩き、\u003Cui_notification_analogStickRight.d3dtx:-20\u003Eで周りを見回そう。",
+      "status": "Machine"
+    },
+    {
+      "id": 374063191,
+      "src": "d49f1b818af5",
+      "ja": "下にスワイプしてシディークを助けろ！",
+      "status": "Machine"
+    },
+    {
+      "id": 374063192,
+      "src": "24ba6861f30c",
+      "ja": "Sキーを押してシディークを助けろ！",
+      "status": "Machine"
+    },
+    {
+      "id": 374063193,
+      "src": "1205da1d8f77",
+      "ja": "\u003Cui_notification_analogStickLeft.d3dtx:-20\u003Eを下に倒してシディークを助けろ！",
+      "status": "Machine"
+    },
+    {
+      "id": 374063197,
+      "src": "99ee8f245945",
+      "ja": "人や物をタップして、話したり調べたりしよう……",
+      "status": "Machine"
+    },
+    {
+      "id": 374063199,
+      "src": "8112ef95af43",
+      "ja": "ボタンを押して、人や物と話したり調べたりしよう……",
+      "status": "Machine"
+    },
+    {
+      "id": 374063200,
+      "src": "1f042ff79444",
+      "ja": "人や物を左クリックして、話したり調べたりしよう……",
+      "status": "Machine"
+    },
+    {
+      "id": 374063201,
+      "src": "439d03e3f7ca",
+      "ja": "上にドラッグしてはしごを登ろう。",
+      "status": "Machine"
+    },
+    {
+      "id": 374063202,
+      "src": "efcefdea64f1",
+      "ja": "Wキーを押し続けてはしごを登ろう。",
+      "status": "Machine"
+    },
+    {
+      "id": 374063203,
+      "src": "d8482cdab012",
+      "ja": "\u003Cui_notification_analogStickLeft.d3dtx:-20\u003Eを上に倒し続けてはしごを登ろう。",
+      "status": "Machine"
+    },
+    {
+      "id": 374063205,
+      "src": "5013624d041e",
+      "ja": "ノーマに失礼な態度をとった。",
+      "status": "Machine"
+    },
+    {
+      "id": 374063206,
+      "src": "981ceedb5fa0",
+      "ja": "あなたの話は、でたらめにしか聞こえない。",
+      "status": "Machine"
+    },
+    {
+      "id": 374063207,
+      "src": "aaf54138b48d",
+      "ja": "本当のことを話したが……信じがたい話に聞こえる……",
+      "status": "Machine"
+    },
+    {
+      "id": 374063208,
+      "src": "4844f7ca8fa8",
+      "ja": "ノーマはあなたが黙っていることに気づいた。",
+      "status": "Machine"
+    },
+    {
+      "id": 374063209,
+      "src": "b04b48edb5a6",
+      "ja": "スワイプして茂みを切り払え！",
+      "status": "Machine"
+    },
+    {
+      "id": 374063210,
+      "src": "9271ee6c17fc",
+      "ja": "Aキーを押して茂みを切り払え！",
+      "status": "Machine"
+    },
+    {
+      "id": 374063211,
+      "src": "4cf7f04d3c92",
+      "ja": "\u003Cui_notification_analogStickLeft.d3dtx:-20\u003Eを左に倒して茂みを切り払え！",
+      "status": "Machine"
+    },
+    {
+      "id": 374063212,
+      "src": "c9fce3fa0b06",
+      "ja": "アイコンをタップしろ！",
+      "status": "Machine"
+    },
+    {
+      "id": 374063213,
+      "src": "d4fccf5b67ad",
+      "ja": "表示されたキーを押せ！",
+      "status": "Machine"
+    },
+    {
+      "id": 374063214,
+      "src": "ea28fa5cd073",
+      "ja": "表示されたボタンを押せ！",
+      "status": "Machine"
+    },
+    {
+      "id": 374063215,
+      "src": "2a415a936b8c",
+      "ja": "アイコンを連打して抵抗しろ！",
+      "status": "Machine"
+    },
+    {
+      "id": 374063216,
+      "src": "66466cfdc0bb",
+      "ja": "表示されたキーを連打して抵抗しろ！",
+      "status": "Machine"
+    },
+    {
+      "id": 374063217,
+      "src": "df1823f2fe70",
+      "ja": "表示されたボタンを連打して抵抗しろ！",
+      "status": "Machine"
+    },
+    {
+      "id": 374063221,
+      "src": "bb7e6dbfa60a",
+      "ja": "タップして選ぼう。",
+      "status": "Machine"
+    },
+    {
+      "id": 374063227,
+      "src": "bc17328e0dc6",
+      "ja": "選択には制限時間がある。\n選びたい選択肢をタップしよう。",
+      "status": "Machine"
+    },
+    {
+      "id": 374063228,
+      "src": "388c5b3c1c6e",
+      "ja": "選択には制限時間がある。\n選びたい選択肢を左クリックしよう。",
+      "status": "Machine"
+    },
+    {
+      "id": 374063229,
+      "src": "a314cb331544",
+      "ja": "選択には制限時間がある。\n選びたい選択肢に対応するボタンを押そう。",
+      "status": "Machine"
+    },
+    {
+      "id": 374063230,
+      "src": "2ceb941d7dac",
+      "ja": "黙っているのも、常に一つの選択だ……",
+      "status": "Machine"
+    },
+    {
+      "id": 374063231,
+      "src": "92ed2283a6ec",
+      "ja": "無線のダイヤルとスケルチで、電波を拾おう。\nあるいは、無線を切ってもいい……",
+      "status": "Machine"
+    },
+    {
+      "id": 374063235,
+      "src": "b04b48edb5a6",
+      "ja": "スワイプして茂みを切り払え！",
+      "status": "Machine"
+    },
+    {
+      "id": 374063236,
+      "src": "da585a355ee0",
+      "ja": "Dキーを押して茂みを切り払え！",
+      "status": "Machine"
+    },
+    {
+      "id": 374063237,
+      "src": "314878c84965",
+      "ja": "\u003Cui_notification_analogStickLeft.d3dtx:-20\u003Eを右に倒して茂みを切り払え！",
+      "status": "Machine"
+    },
+    {
+      "id": 374063241,
+      "src": "143d7312373e",
+      "ja": "上にスワイプしてウォーカーと戦え！",
+      "status": "Machine"
+    },
+    {
+      "id": 374063242,
+      "src": "eb26e6a7f870",
+      "ja": "Wキーを押してウォーカーと戦え！",
+      "status": "Machine"
+    },
+    {
+      "id": 374063243,
+      "src": "96a76c04ef25",
+      "ja": "\u003Cui_notification_analogStickLeft.d3dtx:-20\u003Eを上に倒してウォーカーと戦え！",
+      "status": "Machine"
+    },
+    {
+      "id": 374063244,
+      "src": "3493fce3e09e",
+      "ja": "\u003Cui_notification_analogStickRight.d3dtx:-20\u003Eで周りを見回そう。",
+      "status": "Machine"
+    },
+    {
+      "id": 374063245,
+      "src": "7ea294063f88",
+      "ja": "マウスで周りを見回そう。",
+      "status": "Machine"
+    },
+    {
+      "id": 374063246,
+      "src": "243acae2aede",
+      "ja": "鉄筋",
+      "status": "Machine"
+    },
+    {
+      "id": 374063247,
+      "src": "3493fce3e09e",
+      "ja": "\u003Cui_notification_analogStickRight.d3dtx:-20\u003Eで周りを見回そう。",
+      "status": "Machine"
+    },
+    {
+      "id": 374063248,
+      "src": "670f740013c4",
+      "ja": "WASDキーで歩き、マウスで周りを見回そう。",
+      "status": "Machine"
+    }
+  ]
+}

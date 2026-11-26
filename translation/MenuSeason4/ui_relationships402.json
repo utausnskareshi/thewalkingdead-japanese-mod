@@ -1,0 +1,541 @@
+{
+  "schema": 1,
+  "set": "MenuSeason4",
+  "landb": "ui_relationships402_english.landb",
+  "entries": [
+    {
+      "id": 396750849,
+      "src": "a976e628e98a",
+      "ja": "AJ",
+      "status": "Machine"
+    },
+    {
+      "id": 396750850,
+      "src": "6e2cb0cf0221",
+      "ja": "エイベルを殺す「予約」を認めてもらえず、AJは渋々諦めた。",
+      "status": "Machine"
+    },
+    {
+      "id": 396750851,
+      "src": "e0808782c29f",
+      "ja": "あなたのベッドで一緒に寝て、AJは落ち着いた。",
+      "status": "Machine"
+    },
+    {
+      "id": 396750856,
+      "src": "f6b5d1f6c31d",
+      "ja": "エイベルを殺す「予約」が取れて、AJは満足した。",
+      "status": "Machine"
+    },
+    {
+      "id": 396750857,
+      "src": "269f748e18c7",
+      "ja": "パトロールに行かせてもらえて、AJは一人前になった気がした。",
+      "status": "Machine"
+    },
+    {
+      "id": 396750859,
+      "src": "60a68999f5b2",
+      "ja": "^font:menuBody^AJの心に残ったのは\n^font:gameplayDisplay^^glyphScale:2^正当だという思い",
+      "status": "Machine"
+    },
+    {
+      "id": 396750860,
+      "src": "4e1ec70449a8",
+      "ja": "^font:menuBody^AJの心に残ったのは\n^font:gameplayDisplay^^glyphScale:2^償いの気持ち",
+      "status": "Machine"
+    },
+    {
+      "id": 396750862,
+      "src": "35220cb3f81d",
+      "ja": "想いを打ち明けられて、ヴァイオレットは胸を躍らせた。",
+      "status": "Machine"
+    },
+    {
+      "id": 396750864,
+      "src": "d9ea8b8fef8a",
+      "ja": "学校に戻ったとき、皮肉まじりにあいさつされて、ヴァイオレットはいらだった。",
+      "status": "Machine"
+    },
+    {
+      "id": 396750866,
+      "src": "981539fe0abc",
+      "ja": "一緒に過ごしたのに、略奪者にさらわれるのを見過ごされて、ヴァイオレットは裏切られたと感じた。",
+      "status": "Machine"
+    },
+    {
+      "id": 396750867,
+      "src": "0a4942aecc78",
+      "ja": "自分ではなくルイと過ごすほうを選ばれて、ヴァイオレットはがっかりした。",
+      "status": "Machine"
+    },
+    {
+      "id": 396750868,
+      "src": "22d6b32c5b63",
+      "ja": "学校に戻ったとき、クソ野郎呼ばわりされて、ヴァイオレットは頭にきた。",
+      "status": "Machine"
+    },
+    {
+      "id": 396750869,
+      "src": "e62fe189ee8a",
+      "ja": "略奪者にさらわれるのを見過ごされて、ヴァイオレットは見捨てられたと感じた。",
+      "status": "Machine"
+    },
+    {
+      "id": 396750872,
+      "src": "43a8038d2b6a",
+      "ja": "^font:menuBody^あなたが救わなかったヴァイオレットは\n^font:gameplayDisplay^^glyphScale:2^^color:#f4d942^さらわれた",
+      "status": "Machine"
+    },
+    {
+      "id": 396750873,
+      "src": "800eafddcd1b",
+      "ja": "^font:menuBody^ヴァイオレットの心に残ったのは\n^font:gameplayDisplay^^glyphScale:2^復讐心",
+      "status": "Machine"
+    },
+    {
+      "id": 396750874,
+      "src": "2a36428839a3",
+      "ja": "ヴァイオレット",
+      "status": "Machine"
+    },
+    {
+      "id": 396750876,
+      "src": "1af7f1afbd2f",
+      "ja": "追い出したことをまだ許していないと言われ、ルイは複雑な気持ちになった。",
+      "status": "Machine"
+    },
+    {
+      "id": 396750877,
+      "src": "aa7971ca6fcf",
+      "ja": "想いを打ち明けられて、ルイはひどく驚いた。",
+      "status": "Machine"
+    },
+    {
+      "id": 396750878,
+      "src": "d054124c403b",
+      "ja": "自分ではなくヴァイオレットと過ごすほうを選ばれて、ルイは落ち込んだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396750879,
+      "src": "c9c4a9489acc",
+      "ja": "一緒に過ごしたのに、連れ去られるのを見過ごされて、ルイは裏切られたと感じた。",
+      "status": "Machine"
+    },
+    {
+      "id": 396750880,
+      "src": "9105294d1403",
+      "ja": "会いたかったと伝えると、ルイはあなたを優しく気づかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 396750882,
+      "src": "fa9270b8cd7f",
+      "ja": "略奪者に連れ去られるのを見過ごされて、ルイは切り捨てられたと感じた。",
+      "status": "Machine"
+    },
+    {
+      "id": 396750883,
+      "src": "9293e16b8e01",
+      "ja": "ルイ",
+      "status": "Machine"
+    },
+    {
+      "id": 396750885,
+      "src": "b53d2b6c51e9",
+      "ja": "^font:menuBody^あなたが救わなかったルイは\n^font:gameplayDisplay^^glyphScale:2^^color:#f4d942^さらわれた",
+      "status": "Machine"
+    },
+    {
+      "id": 396750886,
+      "src": "5fdf6fcc52e2",
+      "ja": "^font:menuBody^ルイの心に残ったのは\n^font:gameplayDisplay^^glyphScale:2^自責の念",
+      "status": "Machine"
+    },
+    {
+      "id": 396750887,
+      "src": "9e3123b4c696",
+      "ja": "テン",
+      "status": "Machine"
+    },
+    {
+      "id": 396750888,
+      "src": "01a4e04513e2",
+      "ja": "AJに絵をけなされて、テンはしょんぼりした。",
+      "status": "Machine"
+    },
+    {
+      "id": 396750890,
+      "src": "7d1ee003e382",
+      "ja": "「ウォーカーの時代」はいつか終わると信じていることを話して、テンは希望を抱いた。",
+      "status": "Machine"
+    },
+    {
+      "id": 396750893,
+      "src": "05892d7b0cb3",
+      "ja": "絵を描いてくれるなんて優しいねと言われて、テンはほっとした。",
+      "status": "Machine"
+    },
+    {
+      "id": 396750894,
+      "src": "2e2cb87952bc",
+      "ja": "ウォーカーがいつか消えると信じるなんて、どうかしてると言われ、テンは気落ちした。",
+      "status": "Machine"
+    },
+    {
+      "id": 396750899,
+      "src": "0a40f4ba5687",
+      "ja": "^font:menuBody^テンの心に残ったのは\n^font:gameplayDisplay^^glyphScale:2^恥ずかしさ",
+      "status": "Machine"
+    },
+    {
+      "id": 396750900,
+      "src": "378604656ffb",
+      "ja": "^font:menuBody^テンの心に残ったのは\n^font:gameplayDisplay^^glyphScale:2^失意",
+      "status": "Machine"
+    },
+    {
+      "id": 396750902,
+      "src": "108040ac289a",
+      "ja": "ルビー",
+      "status": "Machine"
+    },
+    {
+      "id": 396750904,
+      "src": "0d9d94bc6ce7",
+      "ja": "看護師だった先生を「肥料」呼ばわりされて、ルビーはぞっとした。",
+      "status": "Machine"
+    },
+    {
+      "id": 396750906,
+      "src": "1a7c84356b48",
+      "ja": "あなたが何もかもマーロンのせいにしたので、ルビーは激怒した。",
+      "status": "Machine"
+    },
+    {
+      "id": 396750907,
+      "src": "70f80f5cc264",
+      "ja": "看護師の先生を見つけたときに思いやりを示すと、ルビーは慰められた。",
+      "status": "Machine"
+    },
+    {
+      "id": 396750908,
+      "src": "301b42752391",
+      "ja": "マーロンに起きたことは全員の責任だとあなたが言うと、ルビーは心を痛めた。",
+      "status": "Machine"
+    },
+    {
+      "id": 396750910,
+      "src": "0bdeda6aee34",
+      "ja": "AJがマーロンを殺した責任を認めると、ルビーは取り乱した。",
+      "status": "Machine"
+    },
+    {
+      "id": 396750911,
+      "src": "60355b6beb1b",
+      "ja": "^font:menuBody^ルビーの心に残ったのは\n^font:gameplayDisplay^^glyphScale:2^感謝",
+      "status": "Machine"
+    },
+    {
+      "id": 396750912,
+      "src": "158dd104a4f7",
+      "ja": "AJがマーロンを殺したのは間違いだったとあなたが認めたので、ミッチは驚いた。",
+      "status": "Machine"
+    },
+    {
+      "id": 396750914,
+      "src": "b3053aebe255",
+      "ja": "あなたがルビーを手伝ってウォーカーを埋めることにしたので、ミッチはいらだった。",
+      "status": "Machine"
+    },
+    {
+      "id": 396750915,
+      "src": "17d80c8e1288",
+      "ja": "一緒にウォーカーを燃やすとあなたが決めたので、ミッチは意を強くした。",
+      "status": "Machine"
+    },
+    {
+      "id": 396750918,
+      "src": "7fbcedc107ab",
+      "ja": "葬式で口を慎むよう言われて、ミッチはうんざりした。",
+      "status": "Machine"
+    },
+    {
+      "id": 396750920,
+      "src": "dcf9b2fd5813",
+      "ja": "^font:menuBody^^color:white^ミッチ\n^font:gameplayDisplay^^color:#e60000^^glyphScale:3^死亡",
+      "status": "Machine"
+    },
+    {
+      "id": 396750921,
+      "src": "4ab41d4f63ed",
+      "ja": "ミッチ",
+      "status": "Machine"
+    },
+    {
+      "id": 396750922,
+      "src": "881f62c784e5",
+      "ja": "リンゴをAJのためにもらわず、そのまま持たせておくと、ジェームズは興味を引かれた。",
+      "status": "Machine"
+    },
+    {
+      "id": 396750923,
+      "src": "ad2638294af0",
+      "ja": "AJにリンゴを食べさせる役を任せると、ジェームズは役に立てたと感じた。",
+      "status": "Machine"
+    },
+    {
+      "id": 396750925,
+      "src": "8a068adb799b",
+      "ja": "近くの学校で暮らしていたと言うと、ジェームズは気になった様子だった。",
+      "status": "Machine"
+    },
+    {
+      "id": 396750928,
+      "src": "1f4e78a7ba67",
+      "ja": "もともとジョージアの出身だと言うと、ジェームズは熱心に耳を傾けた。",
+      "status": "Machine"
+    },
+    {
+      "id": 396750929,
+      "src": "68560fe3d983",
+      "ja": "どこの出身かなんてもう関係ないと言うと、ジェームズは沈んだ顔をした。",
+      "status": "Machine"
+    },
+    {
+      "id": 396750931,
+      "src": "9345a35a6fdf",
+      "ja": "ジェームズ",
+      "status": "Machine"
+    },
+    {
+      "id": 396750939,
+      "src": "8251b90b6688",
+      "ja": "AJと二人でルイを傷つけたことを謝ると、ルイは慰められた。",
+      "status": "Machine"
+    },
+    {
+      "id": 396750947,
+      "src": "04ecb8272e70",
+      "ja": "「ウォーカーの時代」が終わる前にみんな死んでいると言われ、テンは打ちのめされた。",
+      "status": "Machine"
+    },
+    {
+      "id": 396750948,
+      "src": "ae7a732b44bc",
+      "ja": "あなたがAJと学校に戻ってきたので、ヴァイオレットはほっとした。",
+      "status": "Machine"
+    },
+    {
+      "id": 396750949,
+      "src": "6be88898f74b",
+      "ja": "二人きりで過ごせて、ヴァイオレットは満ち足りた気持ちになった。",
+      "status": "Machine"
+    },
+    {
+      "id": 396750950,
+      "src": "608083201078",
+      "ja": "親友だと言われて、ヴァイオレットは胸を打たれた。",
+      "status": "Machine"
+    },
+    {
+      "id": 396750951,
+      "src": "ba12ae3f0657",
+      "ja": "部屋に来たルイに、あなたが何も言えずにいると、ルイは悔やんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396750952,
+      "src": "55ee53c446a2",
+      "ja": "友達だと思っていると伝えると、ルイは元気を取り戻した。",
+      "status": "Machine"
+    },
+    {
+      "id": 396750953,
+      "src": "671b4a5219b4",
+      "ja": "ピアノのある部屋で二人きりで過ごして、ルイは勇気づけられた。",
+      "status": "Machine"
+    },
+    {
+      "id": 396750954,
+      "src": "4431156609f0",
+      "ja": "テンの絵をけなしたAJをあなたが叱ったので、テンは心強く思った。",
+      "status": "Machine"
+    },
+    {
+      "id": 396750955,
+      "src": "410db4123cc3",
+      "ja": "もう法廷なんてないと言われて、テンは恥ずかしくなった。",
+      "status": "Machine"
+    },
+    {
+      "id": 396750956,
+      "src": "c202bba2af07",
+      "ja": "裁判や法廷なんて作り話だとAJに言われて、テンは気を悪くした。",
+      "status": "Machine"
+    },
+    {
+      "id": 396750957,
+      "src": "4f5afc76f77b",
+      "ja": "昔の世界なんてもう関係ないと言われて、テンは動揺した。",
+      "status": "Machine"
+    },
+    {
+      "id": 396750958,
+      "src": "d482a2044817",
+      "ja": "人は新しい決まりを作らなきゃいけないと言われて、テンは考え込んだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396750960,
+      "src": "1b119403ef0d",
+      "ja": "マーロンを殺したのは正当だったとAJが言うと、ルビーは愕然とした。",
+      "status": "Machine"
+    },
+    {
+      "id": 396750961,
+      "src": "3aeeb805257a",
+      "ja": "AJがマーロンを殺したのは正しかったとあなたが言うと、ルビーはショックを受けた。",
+      "status": "Machine"
+    },
+    {
+      "id": 396750962,
+      "src": "cd267cad010e",
+      "ja": "看護師だった先生がウォーカーになっているのを見つけて、ルビーは打ちひしがれた。",
+      "status": "Machine"
+    },
+    {
+      "id": 396750964,
+      "src": "bc273d0934e8",
+      "ja": "^font:menuBody^ルビーの心に残ったのは\n^font:gameplayDisplay^^glyphScale:2^嫌悪感",
+      "status": "Machine"
+    },
+    {
+      "id": 396750965,
+      "src": "57c8fe2513ce",
+      "ja": "マーロンは死んで当然だったとあなたが言うと、ミッチは激怒した。",
+      "status": "Machine"
+    },
+    {
+      "id": 396750966,
+      "src": "55b37de8693a",
+      "ja": "あなたがAJと葬式に来ると、ミッチは憤った。",
+      "status": "Machine"
+    },
+    {
+      "id": 396750967,
+      "src": "034af530e582",
+      "ja": "出身を話したがらないあなたを、ジェームズは気づかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 396750969,
+      "src": "3919e2b4f69d",
+      "ja": "^font:menuBody^ジェームズの心に残ったのは\n^font:gameplayDisplay^^glyphScale:2^感謝の気持ち",
+      "status": "Machine"
+    },
+    {
+      "id": 396750970,
+      "src": "0feda489d3d8",
+      "ja": "^font:menuBody^ジェームズの心に残ったのは\n^font:gameplayDisplay^^glyphScale:2^信頼された実感",
+      "status": "Machine"
+    },
+    {
+      "id": 396750972,
+      "src": "8dace67efdb9",
+      "ja": "森であなたがヴァイオレットとルイに逃げろと警告したので、エイベルはいらだった。",
+      "status": "Machine"
+    },
+    {
+      "id": 396750977,
+      "src": "39db81f12288",
+      "ja": "差し出された手を借りて立ち上がると、リリーは気をよくした。",
+      "status": "Machine"
+    },
+    {
+      "id": 396750978,
+      "src": "e254d0bd3114",
+      "ja": "立ち上がるのに差し出された手を拒むと、リリーは苦々しく思った。",
+      "status": "Machine"
+    },
+    {
+      "id": 396750979,
+      "src": "64c6a17f6d04",
+      "ja": "あなたが自分を差し出して、ほかのみんなは見逃せとリリーに言うと、エイベルは驚いた。",
+      "status": "Machine"
+    },
+    {
+      "id": 396750980,
+      "src": "9e4181f03216",
+      "ja": "あなたが自分を覚えていたので、リリーはうれしく思った。",
+      "status": "Machine"
+    },
+    {
+      "id": 396750981,
+      "src": "c3760e920789",
+      "ja": "ヴァイオレットに、リリーを射るよう言うと、エイベルは激怒した。",
+      "status": "Machine"
+    },
+    {
+      "id": 396750984,
+      "src": "fc1661448ecd",
+      "ja": "中庭に罠があるとあなたが言うと、エイベルは警戒した。",
+      "status": "Machine"
+    },
+    {
+      "id": 396750987,
+      "src": "43873c333a36",
+      "ja": "性悪のクソ女と呼ばれて、リリーは気分を害した。",
+      "status": "Machine"
+    },
+    {
+      "id": 396750991,
+      "src": "70716c62fa86",
+      "ja": "あなたが昔の知り合いだと気づいて、リリーは懐かしさを覚えた。",
+      "status": "Machine"
+    },
+    {
+      "id": 396750993,
+      "src": "1c87abb93646",
+      "ja": "リリー",
+      "status": "Machine"
+    },
+    {
+      "id": 396750994,
+      "src": "4ac9b4811ab4",
+      "ja": "^font:menuBody^リリーの心に残ったのは\n^font:gameplayDisplay^^glyphScale:2^物足りなさ",
+      "status": "Machine"
+    },
+    {
+      "id": 396750995,
+      "src": "7d6acc5371e5",
+      "ja": "^font:menuBody^リリーの心に残ったのは\n^font:gameplayDisplay^^glyphScale:2^疑念",
+      "status": "Machine"
+    },
+    {
+      "id": 396750996,
+      "src": "7852caa21e8b",
+      "ja": "^font:menuBody^リリーの心に残ったのは\n^font:gameplayDisplay^^glyphScale:2^胸騒ぎ",
+      "status": "Machine"
+    },
+    {
+      "id": 396750997,
+      "src": "47c9825d344a",
+      "ja": "^font:menuBody^^color:white^エイベル\n^font:gameplayDisplay^^color:#f4d942^^glyphScale:2^捕虜",
+      "status": "Machine"
+    },
+    {
+      "id": 396750998,
+      "src": "744346004d55",
+      "ja": "エイベル",
+      "status": "Machine"
+    },
+    {
+      "id": 396750999,
+      "src": "35552ed79054",
+      "ja": "撃てるものなら撃ってみろとリリーを挑発すると、エイベルは感心した。",
+      "status": "Machine"
+    }
+  ]
+}

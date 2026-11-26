@@ -1,0 +1,325 @@
+{
+  "schema": 1,
+  "set": "WalkingDead104",
+  "landb": "env_manorexterior_act2boatdiscovery_english.landb",
+  "entries": [
+    {
+      "id": 314634241,
+      "src": "3f83281c7ac0",
+      "ja": "{NormalD}クレメンタイン？\u3000{FearB}クレメンタイン！！！",
+      "status": "Machine"
+    },
+    {
+      "id": 314634242,
+      "src": "7ea25f2d4fe6",
+      "ja": "{NormalD}クレメンタイン！\u3000{FearA}そこにいるのか？",
+      "status": "Machine"
+    },
+    {
+      "id": 314634243,
+      "src": "0e71303b4bba",
+      "ja": "見る",
+      "status": "Machine"
+    },
+    {
+      "id": 314634244,
+      "src": "482b3ae9fd7e",
+      "ja": "{NormalD}ここで一体何があったんだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 314634245,
+      "src": "0e71303b4bba",
+      "ja": "見る",
+      "status": "Machine"
+    },
+    {
+      "id": 314634246,
+      "src": "ce214244ab93",
+      "ja": "{ThinkingA}何だ、こりゃ――？",
+      "status": "Machine"
+    },
+    {
+      "id": 314634247,
+      "src": "0e71303b4bba",
+      "ja": "見る",
+      "status": "Machine"
+    },
+    {
+      "id": 314634248,
+      "src": "ed077f3d8125",
+      "ja": "開ける",
+      "status": "Machine"
+    },
+    {
+      "id": 314634249,
+      "src": "59fe43149910",
+      "ja": "呼びかける",
+      "status": "Machine"
+    },
+    {
+      "id": 314634250,
+      "src": "95954c79b199",
+      "ja": "クレメンタイン！\u3000そこにいるのか？",
+      "status": "Machine"
+    },
+    {
+      "id": 314634251,
+      "src": "b304261572a3",
+      "ja": "{HappyC}やあ、お嬢さん。",
+      "status": "Machine"
+    },
+    {
+      "id": 314634252,
+      "src": "e57c2b218f7e",
+      "ja": "{HappyC}一人で勝手にどこかへ行っちゃだめだって、言っただろう？",
+      "status": "Machine"
+    },
+    {
+      "id": 314634253,
+      "src": "2bc6720ca3a7",
+      "ja": "{HappyA}わかってる、わかってる、リーのそばにいる、でしょ！\u3000{SadA}でも、リーがいなかったんだもん！",
+      "status": "Machine"
+    },
+    {
+      "id": 314634254,
+      "src": "cf9f636fe0c1",
+      "ja": "{SurpriseA}こいつは……クソすげえ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314634255,
+      "src": "f2722a5364bb",
+      "ja": "{HappyB}でしょ？",
+      "status": "Machine"
+    },
+    {
+      "id": 314634256,
+      "src": "14f63a354ef0",
+      "ja": "{ThinkingA}……クレム？",
+      "status": "Machine"
+    },
+    {
+      "id": 314634257,
+      "src": "888b1d76bfed",
+      "ja": "{HappyC}リー！",
+      "status": "Machine"
+    },
+    {
+      "id": 314634258,
+      "src": "7ea25f2d4fe6",
+      "ja": "{NormalD}クレメンタイン！\u3000{FearA}そこにいるのか？",
+      "status": "Machine"
+    },
+    {
+      "id": 314634259,
+      "src": "adeed9054cd9",
+      "ja": "やあ、お嬢さん。",
+      "status": "Machine"
+    },
+    {
+      "id": 314634260,
+      "src": "e8a918461de6",
+      "ja": "勝手に出歩くなと言っただろう。",
+      "status": "Machine"
+    },
+    {
+      "id": 314634261,
+      "src": "09ffdf25320f",
+      "ja": "{HappyB}こっち来て！\u3000見て、これ見つけたの！",
+      "status": "Machine"
+    },
+    {
+      "id": 314634262,
+      "src": "5a83492a9bbc",
+      "ja": "そこで何してたんだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 314634263,
+      "src": "5a83492a9bbc",
+      "ja": "そこで何してたんだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 314634264,
+      "src": "0ddc8e1c7a3c",
+      "ja": "{SadA}勝手にいなくなって怒ってるのはわかってる。{HappyB}でも見て、これ見つけたの！",
+      "status": "Machine"
+    },
+    {
+      "id": 314634265,
+      "src": "7d2c80cd44aa",
+      "ja": "{HappyA}あ、今の悪い言葉。",
+      "status": "Machine"
+    },
+    {
+      "id": 314634266,
+      "src": "e87ba0804f1a",
+      "ja": "おお……",
+      "status": "Machine"
+    },
+    {
+      "id": 314634267,
+      "src": "6dc01c054d0f",
+      "ja": "{SurpriseA}おお……",
+      "status": "Machine"
+    },
+    {
+      "id": 314634268,
+      "src": "378e6117069a",
+      "ja": "ずっとここにあったのか！？",
+      "status": "Machine"
+    },
+    {
+      "id": 314634269,
+      "src": "378e6117069a",
+      "ja": "ずっとここにあったのか！？",
+      "status": "Machine"
+    },
+    {
+      "id": 314634270,
+      "src": "f2722a5364bb",
+      "ja": "{HappyB}でしょ？",
+      "status": "Machine"
+    },
+    {
+      "id": 314634271,
+      "src": "90d75fa7b615",
+      "ja": "{NormalC}探検。",
+      "status": "Machine"
+    },
+    {
+      "id": 314634272,
+      "src": "f87a98e02229",
+      "ja": "{HappyC}そこで何してたんだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 314634273,
+      "src": "a17cca037962",
+      "ja": "{HappyB}それに見て！\u3000これ見つけたの！",
+      "status": "Machine"
+    },
+    {
+      "id": 314634274,
+      "src": "a17cca037962",
+      "ja": "{HappyB}それに見て！\u3000これ見つけたの！",
+      "status": "Machine"
+    },
+    {
+      "id": 314634275,
+      "src": "97323554e33a",
+      "ja": "{HappyB}ずっとここにあったのか！？",
+      "status": "Machine"
+    },
+    {
+      "id": 314634276,
+      "src": "f2722a5364bb",
+      "ja": "{HappyB}でしょ？",
+      "status": "Machine"
+    },
+    {
+      "id": 314634277,
+      "src": "cccca27e2ed4",
+      "ja": "家のドア",
+      "status": "Machine"
+    },
+    {
+      "id": 314634278,
+      "src": "fa77a5252d38",
+      "ja": "門",
+      "status": "Machine"
+    },
+    {
+      "id": 314634279,
+      "src": "f76b47e9465a",
+      "ja": "盛り土",
+      "status": "Machine"
+    },
+    {
+      "id": 314634280,
+      "src": "6db93477c1f8",
+      "ja": "物置のドア",
+      "status": "Machine"
+    },
+    {
+      "id": 314634281,
+      "src": "0e71303b4bba",
+      "ja": "見る",
+      "status": "Machine"
+    },
+    {
+      "id": 314634282,
+      "src": "ed077f3d8125",
+      "ja": "開ける",
+      "status": "Machine"
+    },
+    {
+      "id": 314634283,
+      "src": "3ccaffab4ac1",
+      "ja": "ケニー！\u3000{HappyB}ちょっと来て、これを見てくれ！",
+      "status": "Machine"
+    },
+    {
+      "id": 314634285,
+      "src": "bd7463798de5",
+      "ja": "ドアがツタに覆われてる……{ThinkingA}ここから誰かが入ったわけじゃなさそうだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314634286,
+      "src": "568deff8674e",
+      "ja": "{DrunkA}こいつはでけえ船だ！",
+      "status": "Machine"
+    },
+    {
+      "id": 314634287,
+      "src": "c94c73dc31e9",
+      "ja": "犬小屋",
+      "status": "Machine"
+    },
+    {
+      "id": 314634288,
+      "src": "0e71303b4bba",
+      "ja": "見る",
+      "status": "Machine"
+    },
+    {
+      "id": 314634289,
+      "src": "2db40f700739",
+      "ja": "植え込み",
+      "status": "Machine"
+    },
+    {
+      "id": 314634290,
+      "src": "dfc0c15480ad",
+      "ja": "通気口",
+      "status": "Machine"
+    },
+    {
+      "id": 314634291,
+      "src": "0e71303b4bba",
+      "ja": "見る",
+      "status": "Machine"
+    },
+    {
+      "id": 314634292,
+      "src": "96c0727e4b12",
+      "ja": "フェンス",
+      "status": "Machine"
+    },
+    {
+      "id": 314634293,
+      "src": "c94c73dc31e9",
+      "ja": "犬小屋",
+      "status": "Machine"
+    },
+    {
+      "id": 314634294,
+      "src": "72fddc2b9230",
+      "ja": "墓",
+      "status": "Machine"
+    }
+  ]
+}

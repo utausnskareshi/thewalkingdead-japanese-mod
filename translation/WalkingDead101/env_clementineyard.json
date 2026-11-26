@@ -1,0 +1,697 @@
+{
+  "schema": 1,
+  "set": "WalkingDead101",
+  "landb": "env_clementineyard_english.landb",
+  "entries": [
+    {
+      "id": 308314113,
+      "src": "16d5c4518dd1",
+      "ja": "{FearA}おーい！\u3000{SurpriseB}誰かいないか！？",
+      "status": "Machine"
+    },
+    {
+      "id": 308314114,
+      "src": "fdd6adc2649c",
+      "ja": "クソったれ！\u003C\u003Cid:{9F783173-C747-48C0-99DE-8CA69C0A1E47}\u003E\u003E",
+      "status": "Machine"
+    },
+    {
+      "id": 308314115,
+      "src": "532eaabd9574",
+      "ja": "テスト",
+      "status": "Machine"
+    },
+    {
+      "id": 308314116,
+      "src": "310ca8da3508",
+      "ja": "{DisgustA}{body-A}はしごがない……{ThinkingA}どのみち上には登れないな。{NormalD}{body-C}この脚じゃ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308314117,
+      "src": "e3515fed6400",
+      "ja": "{SurpriseB}{body-B}上に誰かいるのか？",
+      "status": "Machine"
+    },
+    {
+      "id": 308314118,
+      "src": "e4bade4e046d",
+      "ja": "{SurpriseA}{body-B}おーい？\u3000{ThinkingB}中に誰かいるのか？",
+      "status": "Machine"
+    },
+    {
+      "id": 308314119,
+      "src": "2983506476d5",
+      "ja": "{body-B}{ThinkingB}森で女の子を見た気がしたんだが……{SurpriseC}そこにいるのか？\u3000{AngryD}{body-C}俺はあの化け物の仲間じゃない。",
+      "status": "Machine"
+    },
+    {
+      "id": 308314120,
+      "src": "8363a3f4577e",
+      "ja": "{SadA}{body-b}誰もいないみたいだな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308314121,
+      "src": "d622a22f20d5",
+      "ja": "{ThinkingB}{body-B}家に誰かいるだろうか。",
+      "status": "Machine"
+    },
+    {
+      "id": 308314122,
+      "src": "b8ffced3b9fd",
+      "ja": "{AngryB}{body-B}ええい、構うもんか。{ThinkingB}入らせてもらおう。",
+      "status": "Machine"
+    },
+    {
+      "id": 308314123,
+      "src": "b9ac9c8cff11",
+      "ja": "{surpriseA}{body-B}おーい？\u3000{ThinkingA}誰かいないか？\u3000{FearB}ちょっと助けてほしいんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308314124,
+      "src": "39b6968d0b9e",
+      "ja": "{SurpriseB}{body-B}おーーい。{ThinkingA}大変なことが起きてるんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308314125,
+      "src": "048dbee28cf5",
+      "ja": "{SadB}{body-B}留守みたいだな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308314126,
+      "src": "34e72bc788a4",
+      "ja": "{ThinkingA}{body-B}鍵が開いてるかもしれない。",
+      "status": "Machine"
+    },
+    {
+      "id": 308314127,
+      "src": "0e519cf169ca",
+      "ja": "{ThinkingA}{body-B}入るぞ。{FearA}撃たないでくれよ、{SadB}いいな？",
+      "status": "Machine"
+    },
+    {
+      "id": 308314128,
+      "src": "147fe00134db",
+      "ja": "何かわかるかもしれない。",
+      "status": "Machine"
+    },
+    {
+      "id": 308314129,
+      "src": "d2afcc80873e",
+      "ja": "サバンナでも何かあったのか。メイコンが無事だといいが。",
+      "status": "Machine"
+    },
+    {
+      "id": 308314130,
+      "src": "6cc7f75412e1",
+      "ja": "新しいメッセージは3件です。",
+      "status": "Machine"
+    },
+    {
+      "id": 308314131,
+      "src": "c88e3f294c23",
+      "ja": "1件目のメッセージ。午後5時43分の録音です。",
+      "status": "Machine"
+    },
+    {
+      "id": 308314132,
+      "src": "373a881823ba",
+      "ja": "もしもし、サンドラ？\u3000ダイアナよ。私たち、まだサバンナにいるの。エドがホテルの近くで、頭のおかしな人とちょっとした「トラブル」になってね。それで救急に連れていって、診てもらわなきゃならなかったの。とにかく、今夜は運転して帰れるほど具合がよくないから、もう一日泊まっていくことにしたの。クレメンタインの面倒を見てくれて本当にありがとう。あなたの春休みまでには必ず帰るって約束するから！",
+      "status": "Machine"
+    },
+    {
+      "id": 308314133,
+      "src": "8b52a2dd0b11",
+      "ja": "2件目のメッセージ。午後11時19分の録音です。",
+      "status": "Machine"
+    },
+    {
+      "id": 308314134,
+      "src": "40e5fde9321a",
+      "ja": "ああ、やっとつながった！\u3000そっちから連絡してくれたかどうかわからないけど、電話がみんな途中で切れちゃうの。ここから出してもらえないし、アトランタのことも何も教えてくれないのよ。お願い、お願いだから、とにかく街を出て、クレメンタインを連れてマリエッタに戻って。私は病院に戻らなきゃ。無事なら知らせてちょうだい。",
+      "status": "Machine"
+    },
+    {
+      "id": 308314135,
+      "src": "075c6404745f",
+      "ja": "3件目のメッセージ。午前6時51分の録音です。",
+      "status": "Machine"
+    },
+    {
+      "id": 308314136,
+      "src": "66332a17a738",
+      "ja": "クレメンタイン？\u3000いい子だから、これを聞いたら警察に電話して。911番よ。パパとママは、いつまでもあなたを愛して――",
+      "status": "Machine"
+    },
+    {
+      "id": 308314137,
+      "src": "6af76e97cec1",
+      "ja": "メッセージが途切れる。",
+      "status": "Machine"
+    },
+    {
+      "id": 308314138,
+      "src": "008348305e03",
+      "ja": "新しいメッセージはありません。",
+      "status": "Machine"
+    },
+    {
+      "id": 308314139,
+      "src": "4e3639299baa",
+      "ja": "見に行こう！",
+      "status": "Machine"
+    },
+    {
+      "id": 308314140,
+      "src": "67f9f733fd7f",
+      "ja": "うん！",
+      "status": "Machine"
+    },
+    {
+      "id": 308314141,
+      "src": "4013e4d777e5",
+      "ja": "{ThinkingA}向こうに誰かいる。",
+      "status": "Machine"
+    },
+    {
+      "id": 308314142,
+      "src": "fb22d2d65388",
+      "ja": "{SurpriseA}{body-B}今の、聞こえたか？",
+      "status": "Machine"
+    },
+    {
+      "id": 308314143,
+      "src": "965ea55c2e1c",
+      "ja": "{ThinkingB}{body-C}わかった。でも気をつけて――{NormalD}周りによく注意するんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308314144,
+      "src": "7163ad9071ec",
+      "ja": "{ThinkingA}{body-B}まずはガラス戸から入って、{ThinkingB}家の中を確かめたほうがいいかもな。{NormalB}{body-A}近所をうろつくのはそれからだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308314145,
+      "src": "9b813de8abe2",
+      "ja": "{FearA}{body-B}表に誰かいる。{ThinkingA}あそこには戻らないぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308314146,
+      "src": "0e519cf169ca",
+      "ja": "{ThinkingA}{body-B}入るぞ。{FearA}撃たないでくれよ、{SadB}いいな？",
+      "status": "Machine"
+    },
+    {
+      "id": 308314147,
+      "src": "a8a04e15adab",
+      "ja": "{DisgustA}{body-B}そもそも森は好きじゃないんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308314148,
+      "src": "bf0a538d95a8",
+      "ja": "{HappyA}{body-B}ひと泳ぎでもするか。",
+      "status": "Machine"
+    },
+    {
+      "id": 308314149,
+      "src": "9c4228347727",
+      "ja": "{FearA}{body-B}できることなら、あのティーカップにバーボンを注ぎたいところだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308314150,
+      "src": "e8d845302559",
+      "ja": "{FearA}{body-A}クソッ、みんなどうなっちまったんだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 308314151,
+      "src": "bf73e392dec4",
+      "ja": "{FearB}{body-C}あっちへは戻れない。",
+      "status": "Machine"
+    },
+    {
+      "id": 308314152,
+      "src": "b2f8f0a72115",
+      "ja": "おーーい！\u3000誰かいないか！？",
+      "status": "Machine"
+    },
+    {
+      "id": 308314153,
+      "src": "72479895cf6e",
+      "ja": "{Body-B}{FearB}助けてくれ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308314154,
+      "src": "60f9194a9cb3",
+      "ja": "{Body-B}{SadB}誰か？\u3000{FearA}聞こえたら返事をしてくれ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308314155,
+      "src": "7c114230b7fd",
+      "ja": "{Body-B}{SurpriseA}誰かいないのか！？",
+      "status": "Machine"
+    },
+    {
+      "id": 308314156,
+      "src": "f5631b59dd94",
+      "ja": "{Body-B}{DisgustA}怪しい男がここにいるぞ！\u3000お宅の裏庭で血を流してるぞ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308314157,
+      "src": "58f10eb65bf4",
+      "ja": "{Body-B}{AngryA}普通ならこれで逮捕されるところだぞ……またしてもな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308314158,
+      "src": "61d2f3d53daa",
+      "ja": "{Body-B}{SadA}頼む……頼むよ……{SadB}誰か……誰か……誰でもいい……",
+      "status": "Machine"
+    },
+    {
+      "id": 308314159,
+      "src": "301b7dd8ba80",
+      "ja": "ツリーハウス",
+      "status": "Machine"
+    },
+    {
+      "id": 308314160,
+      "src": "fa77a5252d38",
+      "ja": "ゲート",
+      "status": "Machine"
+    },
+    {
+      "id": 308314161,
+      "src": "9d2dc069bb1e",
+      "ja": "ティーセット",
+      "status": "Machine"
+    },
+    {
+      "id": 308314162,
+      "src": "d5a71b977ee1",
+      "ja": "プールカバー",
+      "status": "Machine"
+    },
+    {
+      "id": 308314163,
+      "src": "b59c32d835b4",
+      "ja": "森",
+      "status": "Machine"
+    },
+    {
+      "id": 308314164,
+      "src": "96c0727e4b12",
+      "ja": "フェンス",
+      "status": "Machine"
+    },
+    {
+      "id": 308314165,
+      "src": "c6d68d0546ea",
+      "ja": "ガラスの引き戸",
+      "status": "Machine"
+    },
+    {
+      "id": 308314166,
+      "src": "0e71303b4bba",
+      "ja": "見る",
+      "status": "Machine"
+    },
+    {
+      "id": 308314167,
+      "src": "69972e7229c1",
+      "ja": "話す",
+      "status": "Machine"
+    },
+    {
+      "id": 308314168,
+      "src": "e43fa23cc462",
+      "ja": "見る",
+      "status": "Machine"
+    },
+    {
+      "id": 308314169,
+      "src": "ed077f3d8125",
+      "ja": "開ける",
+      "status": "Machine"
+    },
+    {
+      "id": 308314170,
+      "src": "473c0cbb31e4",
+      "ja": "いいか、静かにな。前庭に出て、道沿いにこの辺りから抜け出そう。",
+      "status": "Machine"
+    },
+    {
+      "id": 308314171,
+      "src": "e73291bba4ef",
+      "ja": "大丈夫だ。俺のそばにいるんだ。できるだけ急いで進むぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308314172,
+      "src": "56b9ba25d309",
+      "ja": "うん。",
+      "status": "Machine"
+    },
+    {
+      "id": 308314173,
+      "src": "eb1a734ffe53",
+      "ja": "わたしたち、死んじゃうの？",
+      "status": "Machine"
+    },
+    {
+      "id": 308314174,
+      "src": "d8e5a0b0a666",
+      "ja": "野郎を見つけたぞ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308314175,
+      "src": "38178a20b470",
+      "ja": "いや。",
+      "status": "Machine"
+    },
+    {
+      "id": 308314176,
+      "src": "810d7c3ca6aa",
+      "ja": "わからない。",
+      "status": "Machine"
+    },
+    {
+      "id": 308314177,
+      "src": "e7cd4efb6718",
+      "ja": "狙われてるのは君じゃない、俺だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308314178,
+      "src": "20ace04fac63",
+      "ja": "［黙っている］",
+      "status": "Machine"
+    },
+    {
+      "id": 308314179,
+      "src": "335d9a98993c",
+      "ja": "いや、きっと大丈夫だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308314180,
+      "src": "2d3d4181299a",
+      "ja": "わからない。すまない。",
+      "status": "Machine"
+    },
+    {
+      "id": 308314181,
+      "src": "0e639a0a7196",
+      "ja": "わ、わたし……",
+      "status": "Machine"
+    },
+    {
+      "id": 308314182,
+      "src": "6ce1a5c69a3a",
+      "ja": "狙われてるのは君じゃない、俺だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308314183,
+      "src": "f98e4f5a3620",
+      "ja": "どうして？",
+      "status": "Machine"
+    },
+    {
+      "id": 308314184,
+      "src": "5ff91c7da451",
+      "ja": "パパに会いたい。",
+      "status": "Machine"
+    },
+    {
+      "id": 308314185,
+      "src": "e3e4cf0b97c0",
+      "ja": "おい、そいつにそんなこと言っても聞かないって。",
+      "status": "Machine"
+    },
+    {
+      "id": 308314186,
+      "src": "16a2392a7113",
+      "ja": "伏せてろ！\u3000ジョージア州警察だ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308314187,
+      "src": "20ace04fac63",
+      "ja": "［黙っている］",
+      "status": "Machine"
+    },
+    {
+      "id": 308314188,
+      "src": "ab030ef908b7",
+      "ja": "わかった！",
+      "status": "Machine"
+    },
+    {
+      "id": 308314189,
+      "src": "8a3ee354cd7a",
+      "ja": "抵抗はしない！",
+      "status": "Machine"
+    },
+    {
+      "id": 308314190,
+      "src": "1de1a8476cf9",
+      "ja": "敵じゃない！",
+      "status": "Machine"
+    },
+    {
+      "id": 308314191,
+      "src": "fb6b8a6c0ee9",
+      "ja": "わかった！",
+      "status": "Machine"
+    },
+    {
+      "id": 308314192,
+      "src": "70a3a7c13a55",
+      "ja": "抵抗はしない！",
+      "status": "Machine"
+    },
+    {
+      "id": 308314193,
+      "src": "dd5a803164ca",
+      "ja": "ここに小さな女の子がいるんだ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308314194,
+      "src": "668260781507",
+      "ja": "敵じゃない！",
+      "status": "Machine"
+    },
+    {
+      "id": 308314195,
+      "src": "dd5a803164ca",
+      "ja": "ここに小さな女の子がいるんだ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308314196,
+      "src": "9b1bade0f56d",
+      "ja": "おい、化け物は弾なんか怖がらないって。この人たちは生存者だよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308314197,
+      "src": "a32184f6271b",
+      "ja": "よっしゃ、野郎をやったぞ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308314198,
+      "src": "b1176a20bcfa",
+      "ja": "俺もこの子も違う。",
+      "status": "Machine"
+    },
+    {
+      "id": 308314199,
+      "src": "3ee51ea6dc6f",
+      "ja": "やべえ！\u3000あんた、化け物じゃないのか！",
+      "status": "Machine"
+    },
+    {
+      "id": 308314200,
+      "src": "30b2675a9b8c",
+      "ja": "待てよ、なんで抵抗しないなんて言ったんだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 308314201,
+      "src": "5f89cceb2b84",
+      "ja": "ミッチェル巡査だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308314202,
+      "src": "94fbd60da5d3",
+      "ja": "悪かったな。いや、悪いのはアンドレのほうだけどさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308314203,
+      "src": "5156c2f131d2",
+      "ja": "危うくあんたの頭を吹っ飛ばすところだった。",
+      "status": "Machine"
+    },
+    {
+      "id": 308314204,
+      "src": "dfde1a9dd849",
+      "ja": "ちょっと混乱してたんだよ。面倒は起こしたくなかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 308314205,
+      "src": "79f30e9b1a19",
+      "ja": "うわ、マジかよ。そいつは悪かった。",
+      "status": "Machine"
+    },
+    {
+      "id": 308314206,
+      "src": "06a1bdc1ddeb",
+      "ja": "あんたは警察だろ？\u3000逆らうもんじゃない。",
+      "status": "Machine"
+    },
+    {
+      "id": 308314207,
+      "src": "24b9e0e09b88",
+      "ja": "逮捕されると思ったんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308314208,
+      "src": "9f9cfc4b4141",
+      "ja": "ったく、アンドレ。この人、チビりそうなほどビビってるぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308314209,
+      "src": "79f30e9b1a19",
+      "ja": "うわ、マジかよ。そいつは悪かった。",
+      "status": "Machine"
+    },
+    {
+      "id": 308314210,
+      "src": "94fbd60da5d3",
+      "ja": "悪かったな。いや、悪いのはアンドレのほうだけどさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308314211,
+      "src": "5f89cceb2b84",
+      "ja": "ミッチェル巡査だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308314212,
+      "src": "5156c2f131d2",
+      "ja": "危うくあんたの頭を吹っ飛ばすところだった。",
+      "status": "Machine"
+    },
+    {
+      "id": 308314213,
+      "src": "766ccea344b6",
+      "ja": "おいおい、小さい女の子連れかよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308314214,
+      "src": "94fbd60da5d3",
+      "ja": "悪かったな。いや、悪いのはアンドレのほうだけどさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308314215,
+      "src": "5f89cceb2b84",
+      "ja": "ミッチェル巡査だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308314216,
+      "src": "0e71303b4bba",
+      "ja": "見る",
+      "status": "Machine"
+    },
+    {
+      "id": 308314217,
+      "src": "61622162cdb3",
+      "ja": "ノックする",
+      "status": "Machine"
+    },
+    {
+      "id": 308314218,
+      "src": "ed077f3d8125",
+      "ja": "開ける",
+      "status": "Machine"
+    },
+    {
+      "id": 308314219,
+      "src": "74e477de13a4",
+      "ja": "混乱してた。",
+      "status": "Machine"
+    },
+    {
+      "id": 308314220,
+      "src": "fa0ae9d16936",
+      "ja": "あんたは警察だろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308314221,
+      "src": "9f4d8401fbf7",
+      "ja": "逮捕されると思ったんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308314222,
+      "src": "20ace04fac63",
+      "ja": "［黙っている］",
+      "status": "Machine"
+    },
+    {
+      "id": 308314223,
+      "src": "5ff91c7da451",
+      "ja": "パパに会いたい。",
+      "status": "Machine"
+    },
+    {
+      "id": 308314224,
+      "src": "9f9cfc4b4141",
+      "ja": "ったく、アンドレ。この人、チビりそうなほどビビってるぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308314225,
+      "src": "5f89cceb2b84",
+      "ja": "ミッチェル巡査だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308314226,
+      "src": "5156c2f131d2",
+      "ja": "危うくあんたの頭を吹っ飛ばすところだった。",
+      "status": "Machine"
+    },
+    {
+      "id": 308314227,
+      "src": "94fbd60da5d3",
+      "ja": "悪かったな。いや、悪いのはアンドレのほうだけどさ。",
+      "status": "Machine"
+    }
+  ]
+}

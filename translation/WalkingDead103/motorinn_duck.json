@@ -1,0 +1,97 @@
+{
+  "schema": 1,
+  "set": "WalkingDead103",
+  "landb": "motorinn_duck_english.landb",
+  "entries": [
+    {
+      "id": 312520781,
+      "src": "b87bb6700168",
+      "ja": "ほかに何か見つけたか？",
+      "status": "Machine"
+    },
+    {
+      "id": 312520782,
+      "src": "18ebe7b6207f",
+      "ja": "懐中電灯を壊したりしてないよな？",
+      "status": "Machine"
+    },
+    {
+      "id": 312520783,
+      "src": "5adbe588bfcf",
+      "ja": "ずいぶん詳しいみたいだな……",
+      "status": "Machine"
+    },
+    {
+      "id": 312520784,
+      "src": "a60d96692033",
+      "ja": "{normalA}ほかに何か見つけたか？",
+      "status": "Machine"
+    },
+    {
+      "id": 312520785,
+      "src": "4b7cb7199a5f",
+      "ja": "{normalA}チョークだけ。{thinkingA}あと、階段の下で虫も見つけたよ。{sadA}クレメンタインには言わないでね。",
+      "status": "Machine"
+    },
+    {
+      "id": 312520786,
+      "src": "c2a783b07a75",
+      "ja": "{thinkingA}ああ……言わないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312520787,
+      "src": "abc497e28fed",
+      "ja": "{normalB}懐中電灯を壊したりしてないよな、ダック？",
+      "status": "Machine"
+    },
+    {
+      "id": 312520788,
+      "src": "f6d9758913d9",
+      "ja": "{sadB}してないよ。パパもママも、自分たちの物には何もさわらせてくれないんだ。リリーもだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312520789,
+      "src": "4aa522157f17",
+      "ja": "{normalC}たぶん、そのほうがいいな。",
+      "status": "Machine"
+    },
+    {
+      "id": 312520790,
+      "src": "0abef92209e5",
+      "ja": "{happyC}違うよ！\u3000ぼくは正義の味方だもん。",
+      "status": "Machine"
+    },
+    {
+      "id": 312520791,
+      "src": "51c95a78cb2d",
+      "ja": "{thinkingA}ずいぶん詳しいみたいだな……{thinkingB}チョークのことといい、ここのこすれた跡を見つけたことといい。おかしなことを聞くようだが、まさか関わってたりはしないよな？",
+      "status": "Machine"
+    },
+    {
+      "id": 312520792,
+      "src": "41014acbb5b2",
+      "ja": "{angrya}ゲートの内側にいるんだぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312520793,
+      "src": "be13f39016f7",
+      "ja": "{sadB}わかってる、わかってるってば。",
+      "status": "Machine"
+    },
+    {
+      "id": 312520794,
+      "src": "385d3427abad",
+      "ja": "話す",
+      "status": "Machine"
+    },
+    {
+      "id": 312520796,
+      "src": "09de39883b41",
+      "ja": "懐中電灯を見せる",
+      "status": "Machine"
+    }
+  ]
+}

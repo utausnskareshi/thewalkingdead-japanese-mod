@@ -1,0 +1,421 @@
+{
+  "schema": 1,
+  "set": "WalkingDeadM101",
+  "landb": "env_shorelineapproachferry_english.landb",
+  "entries": [
+    {
+      "id": 373404729,
+      "src": "bed5b3829895",
+      "ja": "上にアンテナがある。私たちが拾った電波は、あそこからかも。",
+      "status": "Machine"
+    },
+    {
+      "id": 373404736,
+      "src": "aab369a7f6ad",
+      "ja": "あの子は、まだ中にいるかもしれない。",
+      "status": "Machine"
+    },
+    {
+      "id": 373411960,
+      "src": "14053d83278f",
+      "ja": "{FearA}よし、{NeutralB}こいつがもってくれるといいけど。",
+      "status": "Machine"
+    },
+    {
+      "id": 373412111,
+      "src": "bd4470350525",
+      "ja": "ここから上の甲板に行けそう。こいつが壊れなければね。",
+      "status": "Machine"
+    },
+    {
+      "id": 373412157,
+      "src": "366f7cf6f9a7",
+      "ja": "{SchemeB}あの子は「モブジャック」って言ってた。",
+      "status": "Machine"
+    },
+    {
+      "id": 373412158,
+      "src": "1e9b8f7d0e83",
+      "ja": "{SchemeA}モブジャック。",
+      "status": "Machine"
+    },
+    {
+      "id": 373412167,
+      "src": "12fef0ae1b6b",
+      "ja": "そりゃどうも。",
+      "status": "Machine"
+    },
+    {
+      "id": 373412168,
+      "src": "d8c22a4225fe",
+      "ja": "{SmugA}ほら、行くよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373412171,
+      "src": "9cfb6d7ea695",
+      "ja": "{NeutralA}落ちたり{SternA}しないで。",
+      "status": "Machine"
+    },
+    {
+      "id": 373412196,
+      "src": "1ea910b2e4f5",
+      "ja": "窓から入る",
+      "status": "Machine"
+    },
+    {
+      "id": 373412212,
+      "src": "df578d8a3865",
+      "ja": "最近、手を入れたばかりだな。",
+      "status": "Machine"
+    },
+    {
+      "id": 373412222,
+      "src": "e5d92c8e8d9b",
+      "ja": "{SchemeA}あの子が言ってたのは、これのことかな。",
+      "status": "Machine"
+    },
+    {
+      "id": 373412228,
+      "src": "116406d790aa",
+      "ja": "はしごを登る",
+      "status": "Machine"
+    },
+    {
+      "id": 373412256,
+      "src": "52801dd87bf3",
+      "ja": "{SternA}入り口は{SternB}二つありそうだ。{InquireA}はしごか、{DoubtA}窓か。",
+      "status": "Machine"
+    },
+    {
+      "id": 373412273,
+      "src": "52dfaef1b5eb",
+      "ja": "あのはしご、あまり重さには耐えられそうにないね。",
+      "status": "Machine"
+    },
+    {
+      "id": 373412282,
+      "src": "0ebcddfbc695",
+      "ja": "船名",
+      "status": "Machine"
+    },
+    {
+      "id": 373412283,
+      "src": "f52bdea88ef9",
+      "ja": "支柱",
+      "status": "Machine"
+    },
+    {
+      "id": 373412284,
+      "src": "8a2a138da8f4",
+      "ja": "溶接の当て板",
+      "status": "Machine"
+    },
+    {
+      "id": 373412285,
+      "src": "df0663641d3e",
+      "ja": "はしご",
+      "status": "Machine"
+    },
+    {
+      "id": 373412286,
+      "src": "3f84e64ee80f",
+      "ja": "割れた窓",
+      "status": "Machine"
+    },
+    {
+      "id": 373412299,
+      "src": "e0ee22849090",
+      "ja": "{AngryA}誰かが、このフェリーが{ThinkingA}傾かないように、ずいぶん手をかけてたんだな。",
+      "status": "Machine"
+    },
+    {
+      "id": 373412303,
+      "src": "c0f863a4f616",
+      "ja": "{DoubtA}この当て板、溶接されてる。",
+      "status": "Machine"
+    },
+    {
+      "id": 373412308,
+      "src": "c398cf1608d8",
+      "ja": "中は狭いね。",
+      "status": "Machine"
+    },
+    {
+      "id": 373412309,
+      "src": "3fa7c5075139",
+      "ja": "下手をすると、逃げ場がなくなる。",
+      "status": "Machine"
+    },
+    {
+      "id": 373412314,
+      "src": "ae8d21d9370c",
+      "ja": "暗いのが怖くないといいけど。",
+      "status": "Machine"
+    },
+    {
+      "id": 373412327,
+      "src": "2a4ee2163fcb",
+      "ja": "{SadA}嫌な{SadB}感じだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373412328,
+      "src": "428f2dcc6e33",
+      "ja": "{AngryA}何かに怯えて、{AngryB}逃げ出したのかも。",
+      "status": "Machine"
+    },
+    {
+      "id": 373412333,
+      "src": "6ae6f5c8d153",
+      "ja": "{WorryA}ここの人たちは、{SadA}どこにいるんだろう。",
+      "status": "Machine"
+    },
+    {
+      "id": 373412409,
+      "src": "dbe902ab3a7c",
+      "ja": "{SadA}誰かがいる{SadB}気配もない。",
+      "status": "Machine"
+    },
+    {
+      "id": 373412410,
+      "src": "f3072dba55ba",
+      "ja": "何かに怯えて逃げたのかも……",
+      "status": "Machine"
+    },
+    {
+      "id": 373412411,
+      "src": "323c0304dc17",
+      "ja": "たぶん死んでる。",
+      "status": "Machine"
+    },
+    {
+      "id": 373412412,
+      "src": "1fdd16425d21",
+      "ja": "探し続けよう。",
+      "status": "Machine"
+    },
+    {
+      "id": 373412413,
+      "src": "beebf36d77d2",
+      "ja": "{SadA}そうだといいがな。{SadC}もっといい場所を見つけたのかもしれない。",
+      "status": "Machine"
+    },
+    {
+      "id": 373412415,
+      "src": "b1368efb90d8",
+      "ja": "{SadA}たぶん{SternB}みんな死んでるよ、ピート。",
+      "status": "Machine"
+    },
+    {
+      "id": 373412416,
+      "src": "3c989c6acb52",
+      "ja": "{SternB}探し続けよう。{SadA}まだ手がかりが足りない。",
+      "status": "Machine"
+    },
+    {
+      "id": 373412417,
+      "src": "51c3ebed2bb7",
+      "ja": "{SadA}そうだな。{AngryA}あれこれ考えても仕方ない。",
+      "status": "Machine"
+    },
+    {
+      "id": 373412419,
+      "src": "6e9b912d6c7a",
+      "ja": "{DisgustB}いるのは、{AngryB}クソったれのカラスどもだけだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373412433,
+      "src": "125d9ea991b5",
+      "ja": "中にいるのかも？",
+      "status": "Machine"
+    },
+    {
+      "id": 373412434,
+      "src": "855143a1fdfe",
+      "ja": "{SadB}ああ。{SadC}ずいぶん静かにしてるもんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373412435,
+      "src": "eefbe8c2bc87",
+      "ja": "{SternB}中のどこかに{SadA}いるのかもしれない。",
+      "status": "Machine"
+    },
+    {
+      "id": 373412438,
+      "src": "990f868ff14c",
+      "ja": "{AngryB}お前はいつも、{ThinkingB}最悪のことばかり考えるんだな。",
+      "status": "Machine"
+    },
+    {
+      "id": 373412439,
+      "src": "35af94df5a8c",
+      "ja": "{AngryB}そうと決まった{DisgustA}わけじゃない。",
+      "status": "Machine"
+    },
+    {
+      "id": 373412440,
+      "src": "7ddfd768f7c1",
+      "ja": "ラシードのときも、同じことを言ってたな。",
+      "status": "Machine"
+    },
+    {
+      "id": 373412441,
+      "src": "74f3690ed843",
+      "ja": "ラシードたちと一緒に、どこかにいるのかもしれない。",
+      "status": "Machine"
+    },
+    {
+      "id": 373412442,
+      "src": "42eb980816cd",
+      "ja": "俺たちが見えたなら、出てきそうなもんだがな。",
+      "status": "Machine"
+    },
+    {
+      "id": 373412443,
+      "src": "377e1db71220",
+      "ja": "あんたの友達が、中にいると思う？",
+      "status": "Machine"
+    },
+    {
+      "id": 373412446,
+      "src": "eb90eb04a86a",
+      "ja": "{SadC}ここから{DisgustA}動けなくなったな。",
+      "status": "Machine"
+    },
+    {
+      "id": 373412448,
+      "src": "6ea25020bdbc",
+      "ja": "{ThinkingB}まあ、別の{SadA}舟でも見つかれば話は別だが……",
+      "status": "Machine"
+    },
+    {
+      "id": 373412449,
+      "src": "9a6db9986e1f",
+      "ja": "知恵を絞ろう。",
+      "status": "Machine"
+    },
+    {
+      "id": 373412450,
+      "src": "799af1ad3fa6",
+      "ja": "あんたの友達を探そう。",
+      "status": "Machine"
+    },
+    {
+      "id": 373412451,
+      "src": "935f5b7aee03",
+      "ja": "戻らないと。",
+      "status": "Machine"
+    },
+    {
+      "id": 373412452,
+      "src": "e0211f43f6fe",
+      "ja": "{SternA}何か手を{InquireA}考えよう。",
+      "status": "Machine"
+    },
+    {
+      "id": 373412454,
+      "src": "20e29c1c73ac",
+      "ja": "{SadA}あんたの友達が{InquireA}見つかるか、探してみよう。",
+      "status": "Machine"
+    },
+    {
+      "id": 373412455,
+      "src": "4c165bdf7d6f",
+      "ja": "{DisgustB}もう誰も{ThinkingA}いないみたいだが……{SadA}中で何か{DisgustA}見つかるかもしれない。",
+      "status": "Machine"
+    },
+    {
+      "id": 373412456,
+      "src": "571c48fe2725",
+      "ja": "{SadA}必要なものだけ手に入れて、{SmugB}さっさと戻ろう。",
+      "status": "Machine"
+    },
+    {
+      "id": 373412457,
+      "src": "da088c8cf88a",
+      "ja": "{ThinkingA}ときどき{ThinkingB}思うよ。俺より{HappyA}お前のほうが、あの船が{HappyB}好きなんじゃないかって。",
+      "status": "Machine"
+    },
+    {
+      "id": 373412458,
+      "src": "1546db205266",
+      "ja": "{DisgustA}だからって、本当に{DisgustB}そうとは限らないがな。",
+      "status": "Machine"
+    },
+    {
+      "id": 373412459,
+      "src": "05d00c343f80",
+      "ja": "{ThinkingA}もぬけの殻みたいだな……",
+      "status": "Machine"
+    },
+    {
+      "id": 373412463,
+      "src": "5ff123661511",
+      "ja": "{AngryA}あいつらのことは{ThinkingA}諦めたんだと思ってたよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373412468,
+      "src": "94bb513adc0a",
+      "ja": "{DisgustB}あの{AngryB}「たぶんよそへ{ThinkingB}移った」って話はどうしたんだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 373412469,
+      "src": "ec5d1252ddda",
+      "ja": "{SternA}探して{DoubtA}損はない。",
+      "status": "Machine"
+    },
+    {
+      "id": 373412471,
+      "src": "fc80c3180dc6",
+      "ja": "{HappyA}お前がそんなに{DisgustB}前向きになってくれて、うれしいよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373412472,
+      "src": "ec5d1252ddda",
+      "ja": "{SternA}探して{DoubtA}損はない。",
+      "status": "Machine"
+    },
+    {
+      "id": 373412473,
+      "src": "7ff8c602eb38",
+      "ja": "{ThinkingA}独り言を{AngryA}言ってるだけか。",
+      "status": "Machine"
+    },
+    {
+      "id": 373412476,
+      "src": "0cff7feae9e5",
+      "ja": "切断された腕",
+      "status": "Machine"
+    },
+    {
+      "id": 373412477,
+      "src": "c0e2cc67fed4",
+      "ja": "みんながどこへ行ったか、教えてくれる奴がいるかもしれない。",
+      "status": "Machine"
+    },
+    {
+      "id": 373412479,
+      "src": "f7f827c431c8",
+      "ja": "あのウォーカーたちは、いつまでもじっとしてない。急がないと。",
+      "status": "Machine"
+    },
+    {
+      "id": 373412481,
+      "src": "552672704065",
+      "ja": "ウォーカー",
+      "status": "Machine"
+    },
+    {
+      "id": 373412482,
+      "src": "7b2e6c058944",
+      "ja": "アンテナ",
+      "status": "Machine"
+    }
+  ]
+}

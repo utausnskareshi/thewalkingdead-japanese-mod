@@ -1,0 +1,433 @@
+{
+  "schema": 1,
+  "set": "WalkingDead101",
+  "landb": "hershelsfarm_hershel_english.landb",
+  "entries": [
+    {
+      "id": 308367361,
+      "src": "3868f210ba2c",
+      "ja": "{normalC}名を聞かれたら、名乗るものだ。{disgustA}その名に後ろ暗いところがあるなら別だがね。",
+      "status": "Machine"
+    },
+    {
+      "id": 308367362,
+      "src": "95e7c394cb06",
+      "ja": "{angryA}言っておくが、君が今日ケニーと出ていくのでなければ、{disgustA}昨夜の不誠実を見過ごしはしなかったぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308367363,
+      "src": "975a7731b507",
+      "ja": "{thinkingB}話が見えないな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308367364,
+      "src": "89c120a00579",
+      "ja": "{disgustA}アトランタからどうやって出てきた？",
+      "status": "Machine"
+    },
+    {
+      "id": 308367365,
+      "src": "66365bab106a",
+      "ja": "{sadA}……歩いてだ。南へ向かって、{fearA}自分の足で抜け出した。",
+      "status": "Machine"
+    },
+    {
+      "id": 308367366,
+      "src": "36f0894c084e",
+      "ja": "{normalD}……車に乗せてもらったんだが、事故に遭ってね。それから歩いてたところを、息子さんに見つけてもらった。",
+      "status": "Machine"
+    },
+    {
+      "id": 308367367,
+      "src": "f09d4e355df1",
+      "ja": "{normalD}……どのみち出ていくところだったんだ。たまたまタイミングが合っただけさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308367368,
+      "src": "88c735de09b3",
+      "ja": "歩いてきた。",
+      "status": "Machine"
+    },
+    {
+      "id": 308367369,
+      "src": "d3f231685b03",
+      "ja": "車に乗せてもらった。",
+      "status": "Machine"
+    },
+    {
+      "id": 308367370,
+      "src": "57a0bd3b30c0",
+      "ja": "どのみち出ていくところだった。",
+      "status": "Machine"
+    },
+    {
+      "id": 308367371,
+      "src": "57a0bd3b30c0",
+      "ja": "どのみち出ていくところだった。",
+      "status": "Machine"
+    },
+    {
+      "id": 308367372,
+      "src": "20ace04fac63",
+      "ja": "［黙っている］",
+      "status": "Machine"
+    },
+    {
+      "id": 308367373,
+      "src": "721f69d03a0b",
+      "ja": "{thinkingA}ずいぶん長い道のりだな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308367374,
+      "src": "69591e7ce137",
+      "ja": "{thinkingA}ふむ。そのわりには元気そうだな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308367375,
+      "src": "d7c167489048",
+      "ja": "{thinkingA}はっ、いわゆる「世の終わり」に、いい時期なんてものがあるならな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308367376,
+      "src": "86d57bbaacba",
+      "ja": "{thinkingA}まあ、いろいろ込み入った事情があったんだろうな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308367377,
+      "src": "fdbab5077809",
+      "ja": "{thinkingA}ああ、そう教わって育った。",
+      "status": "Machine"
+    },
+    {
+      "id": 308367378,
+      "src": "88fb51097a1c",
+      "ja": "{fearA}{body-C}この農場は{happyB}いい土地だな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308367379,
+      "src": "e0791a1e04b8",
+      "ja": "{sadA}こんな場所を持つつもりなど、なかったんだがね。代々うちの土地で、私もその家に生まれた、というわけだ。{happyA}家族は大事だ。それがすべてだ。{thinkingA}君もそう思うかね？",
+      "status": "Machine"
+    },
+    {
+      "id": 308367380,
+      "src": "bd2a9174624b",
+      "ja": "{thinkingA}君の家族は今どこに？\u3000両親は？\u3000奥さんは？\u3000恋人は？",
+      "status": "Machine"
+    },
+    {
+      "id": 308367381,
+      "src": "6f16bb336b91",
+      "ja": "{thinkingA}ふっ、20年前に、この先もまだこれを続けてると言われたら、{happyA}たわごとを抜かすなと返しただろうな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308367382,
+      "src": "495bc87bad88",
+      "ja": "{normalD}両親は弟と一緒に、メイコンにいる。",
+      "status": "Machine"
+    },
+    {
+      "id": 308367383,
+      "src": "27d1d2bd2de5",
+      "ja": "{normalD}妻はいない。もうな。たぶんヴァージニアのほうにいると思う。",
+      "status": "Machine"
+    },
+    {
+      "id": 308367384,
+      "src": "74fa050a7355",
+      "ja": "{normalD}家族はいない。{happyA}大学の机でベタを飼ってたくらいだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308367386,
+      "src": "bf95626807dc",
+      "ja": "両親はメイコンにいる。",
+      "status": "Machine"
+    },
+    {
+      "id": 308367387,
+      "src": "dd3e7d852fa6",
+      "ja": "妻はもういない。",
+      "status": "Machine"
+    },
+    {
+      "id": 308367388,
+      "src": "f3f54f2c795c",
+      "ja": "家族はいない。",
+      "status": "Machine"
+    },
+    {
+      "id": 308367389,
+      "src": "20ace04fac63",
+      "ja": "［黙っている］",
+      "status": "Machine"
+    },
+    {
+      "id": 308367390,
+      "src": "fea485ab99ed",
+      "ja": "{happyA}無事だといいな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308367391,
+      "src": "c169d4124e92",
+      "ja": "{sadA}それは気の毒に。",
+      "status": "Machine"
+    },
+    {
+      "id": 308367392,
+      "src": "4b24a4121c1a",
+      "ja": "{sadA}誰かが餌をやってくれているといいがな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308367393,
+      "src": "f951e116650d",
+      "ja": "{angryA}いいだろう。黙っていればいい。{disgustA}とんでもなく無礼だが、仕方あるまい。",
+      "status": "Machine"
+    },
+    {
+      "id": 308367394,
+      "src": "cacaf4de0b6f",
+      "ja": "{sadA}{body-D}だが今の君には、面倒を見なきゃならん女の子がいる。{body-handships}クレメンタイン、だったかな？\u3000{thinkingA}たまたま出くわしたというのかね？",
+      "status": "Machine"
+    },
+    {
+      "id": 308367395,
+      "src": "20ace04fac63",
+      "ja": "［黙っている］",
+      "status": "Machine"
+    },
+    {
+      "id": 308367396,
+      "src": "ce487df83c32",
+      "ja": "{normalC}{body-A}ああ、助けを求めて、あの子の家に入ったんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308367397,
+      "src": "6069407349f4",
+      "ja": "{normalC}{body-A}襲われてたところを、あの子が助けてくれたんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308367398,
+      "src": "8a6c54b31238",
+      "ja": "{thinkingA}{body-A}何が言いたい？",
+      "status": "Machine"
+    },
+    {
+      "id": 308367399,
+      "src": "233316685846",
+      "ja": "助けを求めて、あの子の家に入ったんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308367400,
+      "src": "9b3b6bdbf8c4",
+      "ja": "襲われてたところを、あの子が助けてくれたんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308367401,
+      "src": "ee071e526745",
+      "ja": "何が言いたい？",
+      "status": "Machine"
+    },
+    {
+      "id": 308367402,
+      "src": "c9da92aa359e",
+      "ja": "{disgustA}ふん。",
+      "status": "Machine"
+    },
+    {
+      "id": 308367403,
+      "src": "6c1e8cce7e9e",
+      "ja": "{angryA}一つ忠告してもいいかね？",
+      "status": "Machine"
+    },
+    {
+      "id": 308367404,
+      "src": "362e3114dd15",
+      "ja": "{normalB}ああ、聞こう。",
+      "status": "Machine"
+    },
+    {
+      "id": 308367405,
+      "src": "c48030ed4fc5",
+      "ja": "{angryA}{body-C}何だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308367406,
+      "src": "47e9546a1b5b",
+      "ja": "{angryB}{body-C}余計なお世話だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308367407,
+      "src": "c10c03715605",
+      "ja": "ああ、聞こう。",
+      "status": "Machine"
+    },
+    {
+      "id": 308367408,
+      "src": "bbff7b98d6da",
+      "ja": "何だ？",
+      "status": "Machine"
+    },
+    {
+      "id": 308367409,
+      "src": "d4228c2099ed",
+      "ja": "余計なお世話だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308367410,
+      "src": "20ace04fac63",
+      "ja": "［黙っている］",
+      "status": "Machine"
+    },
+    {
+      "id": 308367411,
+      "src": "1e0bae71351c",
+      "ja": "{normalC}{body-D}君が何者で、何をしたのかは知らん。",
+      "status": "Machine"
+    },
+    {
+      "id": 308367412,
+      "src": "2b6293056dad",
+      "ja": "{thinkingA}{body-D}だが、もっと嘘がうまくなったほうがいい。それも急いでな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308367413,
+      "src": "1fffffd99af9",
+      "ja": "{thinkingA}だが、自分の身の上をどう話すか決めておくことだ。少なくとも、どういう話にしたいのかをな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308367414,
+      "src": "94bf35392231",
+      "ja": "{fearA}仮に、都会の状況がよくならないとしよう。{normalB}あるいは、よくなる前にもっと悪くなるとな。{thinkingA}生き延びたければ、見知らぬ人間の誠実さを頼りにするしかなくなる。{sadA}そして、その連中に君の誠実さを疑われたら、厄介なことになるぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308367415,
+      "src": "9bd0ccf7d79b",
+      "ja": "{disgustA}だから、君が何者で何をしたにせよ、そいつは自分の胸だけにしまっておけ。いいな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308367416,
+      "src": "407772480381",
+      "ja": "{happyA}だが少なくとも、人の忠告に耳を貸す分別はあるようだな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308367417,
+      "src": "5fc42d9b2919",
+      "ja": "{fearA}ああ、それと、{angryA}その態度も改めたほうがいいぞ、君。",
+      "status": "Machine"
+    },
+    {
+      "id": 308367418,
+      "src": "56ab0e662de4",
+      "ja": "{sadA}ああ、それと、{angryA}もう少しクソ野郎ぶりを控えれば、君のためになるだろう。",
+      "status": "Machine"
+    },
+    {
+      "id": 308367419,
+      "src": "35fadeb94e65",
+      "ja": "{angryA}それからもう一つ。{thinkingA}人に聞かれたら、ちゃんと答えるってことを、いいかげん覚えるんだな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308367420,
+      "src": "3621318767cb",
+      "ja": "{surprisedA}行け！\u3000私は銃を取ってくる。",
+      "status": "Machine"
+    },
+    {
+      "id": 308367421,
+      "src": "43f931b799d6",
+      "ja": "クソッ、来やがった！\u3000うわあっ！\u3000助けて！",
+      "status": "Machine"
+    },
+    {
+      "id": 308367422,
+      "src": "63f5f8ca7b7f",
+      "ja": "きゃあああっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308367423,
+      "src": "b85ac4682af0",
+      "ja": "{fearC}何だ――！？",
+      "status": "Machine"
+    },
+    {
+      "id": 308367424,
+      "src": "c0902f68d495",
+      "ja": "正直なところ、知りたくもない。",
+      "status": "Machine"
+    },
+    {
+      "id": 308367425,
+      "src": "8855b205f710",
+      "ja": "{disgustA}私はバカじゃない。昨夜の嘘には気づいていたぞ。あの車に誰と乗っていたかについてのな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308367426,
+      "src": "86eefc9f4b06",
+      "ja": "ふんっ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308367427,
+      "src": "94bf35392231",
+      "ja": "{fearA}仮に、都会の状況がよくならないとしよう。{normalB}あるいは、よくなる前にもっと悪くなるとな。{thinkingA}生き延びたければ、見知らぬ人間の誠実さを頼りにするしかなくなる。{sadA}そして、その連中に君の誠実さを疑われたら、厄介なことになるぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308367428,
+      "src": "9bd0ccf7d79b",
+      "ja": "{disgustA}だから、君が何者で何をしたにせよ、そいつは自分の胸だけにしまっておけ。いいな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308367429,
+      "src": "94bf35392231",
+      "ja": "{fearA}仮に、都会の状況がよくならないとしよう。{normalB}あるいは、よくなる前にもっと悪くなるとな。{thinkingA}生き延びたければ、見知らぬ人間の誠実さを頼りにするしかなくなる。{sadA}そして、その連中に君の誠実さを疑われたら、厄介なことになるぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308367430,
+      "src": "86d57bbaacba",
+      "ja": "{thinkingA}まあ、いろいろ込み入った事情があったんだろうな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308367431,
+      "src": "f951e116650d",
+      "ja": "{angryA}いいだろう。黙っていればいい。{disgustA}とんでもなく無礼だが、仕方あるまい。",
+      "status": "Machine"
+    },
+    {
+      "id": 308367432,
+      "src": "86eefc9f4b06",
+      "ja": "ふんっ。",
+      "status": "Machine"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <!--
+    日本語化ツール本体（WinForms）。
+    配布用の単一 exe は、ランタイム同梱（self-contained）・単一ファイル（PublishSingleFile）・win-x64 で発行する。
+    発行手順は pipeline\build-release.ps1 にまとめる（XML コメント内に二重ハイフンを書けないため、ここではオプション名を省略）。
+  -->
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <AssemblyName>TWDDS_JP</AssemblyName>
+    <RootNamespace>TwdJp.App</RootNamespace>
+    <Version>1.0.0</Version>
+    <Product>The Walking Dead: The Telltale Definitive Series 日本語化ツール</Product>
+    <Copyright>Copyright (c) 2026 歌うＬＩＮＥ彼氏</Copyright>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <ApplicationHighDpiMode>PerMonitorV2</ApplicationHighDpiMode>
+    <ApplicationVisualStyles>true</ApplicationVisualStyles>
+    <ApplicationDefaultFont>Yu Gothic UI, 9pt</ApplicationDefaultFont>
+    <!-- 発行時の単一ファイル化の設定（publish 以外のビルドには影響しない） -->
+    <IncludeNativeLibrariesForSelfExtract>true</IncludeNativeLibrariesForSelfExtract>
+    <EnableCompressionInSingleFile>true</EnableCompressionInSingleFile>
+    <DebugType>embedded</DebugType>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\pipeline\TwdJp.Core\TwdJp.Core.csproj" />
+  </ItemGroup>
+
+  <!--
+    発行（publish）の一覧から、WPF のネイティブ DLL 5 本を外す（ローカル環境の全テスト L1・F1・tempenv-01）。
+    UseWindowsForms の自己完結の発行には、Windows デスクトップのランタイム（WPF と WinForms の両方）のネイティブ DLL
+    （D3DCompiler_47_cor3・PenImc_cor3・PresentationNative_cor3・vcruntime140_cor3・wpfgfx_cor3）が入る。単一ファイルの束に入った
+    ネイティブ DLL は、.NET のホストが起動のたびに一時フォルダ（%TEMP%\.net\TWDDS_JP\束の ID）へ取り出してから読むので、環境変数 TEMP・TMP が
+    無いフォルダ・ファイル・書けないフォルダを指す PC では、exe が画面もログも出さずに終わっていた（終了コード 0x8000809F）。
+    取り出したもの（約 8 MB）は版ごとに一時フォルダに残り続けてもいた。この 5 本は WPF だけが使い、WinForms は読み込まない
+    （外した exe で、本物のゲームの日本語化と元に戻すが通ることを確かめた）。外すと束にネイティブ DLL が無くなり、取り出しも起きず、
+    exe は約 3.7 MB 小さくなる。publish のときだけ動き、ふつうのビルドの出力は変わらない。
+    戻ってしまったとき（設定の書き換え・SDK の変化）は、配布スクリプト（pipeline\build-release.ps1 の Assert-NoBundleExtraction）が
+    発行の直後に束を読んで止める。
+  -->
+  <Target Name="RemoveWpfNativeLibraries" AfterTargets="ComputeResolvedFilesToPublishList">
+    <ItemGroup>
+      <ResolvedFileToPublish Remove="@(ResolvedFileToPublish)" Condition="'%(Filename)%(Extension)' == 'D3DCompiler_47_cor3.dll' or '%(Filename)%(Extension)' == 'PenImc_cor3.dll' or '%(Filename)%(Extension)' == 'PresentationNative_cor3.dll' or '%(Filename)%(Extension)' == 'vcruntime140_cor3.dll' or '%(Filename)%(Extension)' == 'wpfgfx_cor3.dll'" />
+    </ItemGroup>
+  </Target>
+
+</Project>

@@ -1,0 +1,247 @@
+{
+  "schema": 1,
+  "set": "WalkingDead104",
+  "landb": "env_cancergrouphideout_act4epilogue_english.landb",
+  "entries": [
+    {
+      "id": 314724353,
+      "src": "b0ba8f2a48be",
+      "ja": "{ThinkingA}あいつら、一体どこに{AngryA}行ったんだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 314724354,
+      "src": "1d5bfe8fe8c4",
+      "ja": "{thinkingA}どうやら連中、{disgustA}慌ててここを出ていったみてえだな。",
+      "status": "Machine"
+    },
+    {
+      "id": 314724355,
+      "src": "9eb7bd4ecda3",
+      "ja": "{angryA}慌ててここを出ていったみたいだね。",
+      "status": "Machine"
+    },
+    {
+      "id": 314724356,
+      "src": "0daf09f98a45",
+      "ja": "{angryA}ヴァーノン！\u3000{angryC}出てこい！\u3000{thinkingB}揉め事にする{angryA}必要はない。俺はあの子を取り戻したいだけだ！\u3000{angryC}あの子を返せば、誰も痛い目を見ずに済む！",
+      "status": "Machine"
+    },
+    {
+      "id": 314724357,
+      "src": "906e9bd75895",
+      "ja": "{fearA}前にあの人たちを{fearB}見つけたのって、ここ？",
+      "status": "Machine"
+    },
+    {
+      "id": 314724358,
+      "src": "1b51254de838",
+      "ja": "{thinkingB}ああ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314724359,
+      "src": "29940640eda2",
+      "ja": "やあ、リー。",
+      "status": "Machine"
+    },
+    {
+      "id": 314724360,
+      "src": "081f2df41465",
+      "ja": "{disgustA}クソ野郎が。",
+      "status": "Machine"
+    },
+    {
+      "id": 314724361,
+      "src": "0f3d1ab78b19",
+      "ja": "{angryA}あの子をどこへ連れていった？",
+      "status": "Machine"
+    },
+    {
+      "id": 314724362,
+      "src": "44bbe06621b8",
+      "ja": "俺はヴァーノンじゃない。それと、口の利き方にはくれぐれも気をつけたほうがいいな。",
+      "status": "Machine"
+    },
+    {
+      "id": 314724363,
+      "src": "763c53ba528a",
+      "ja": "お前は一体誰だ？\u3000答えろ！",
+      "status": "Machine"
+    },
+    {
+      "id": 314724365,
+      "src": "81003d90ad8f",
+      "ja": "お前、あの車を置いていった男だな。",
+      "status": "Machine"
+    },
+    {
+      "id": 314724367,
+      "src": "0bffa009a9d5",
+      "ja": "一体何の話をしてやがるんだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 314724368,
+      "src": "ca27ad988517",
+      "ja": "{surpriseB}クレメンタイン？\u3000{fearC}大丈夫か？\u3000{fearB}どこにいるんだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 314724369,
+      "src": "84a93c341aa1",
+      "ja": "リー？\u3000リーなの？",
+      "status": "Machine"
+    },
+    {
+      "id": 314724370,
+      "src": "33629dcb7419",
+      "ja": "今はこのくらいにしておこう。",
+      "status": "Machine"
+    },
+    {
+      "id": 314724371,
+      "src": "312ba29c81f0",
+      "ja": "お前に打つ手なんかないさ。こっちには、お前の大事なあの子がいるんだからな。だから俺だったら、次の言葉はよくよく慎重に選ぶがね。",
+      "status": "Machine"
+    },
+    {
+      "id": 314724372,
+      "src": "f3ab461ff59c",
+      "ja": "ぶっ殺してやる！",
+      "status": "Machine"
+    },
+    {
+      "id": 314724373,
+      "src": "d42bce9455aa",
+      "ja": "頼む、あの子を傷つけないでくれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314724374,
+      "src": "7a9d843213cb",
+      "ja": "何が望みだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 314724375,
+      "src": "4da563a4854b",
+      "ja": "{angryA}あいつら、一体どこに行ったんだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 314724376,
+      "src": "b169c967083f",
+      "ja": "あの子をどこへ連れていった？",
+      "status": "Machine"
+    },
+    {
+      "id": 314724377,
+      "src": "b7f28b09afe4",
+      "ja": "お前は誰だ？",
+      "status": "Machine"
+    },
+    {
+      "id": 314724378,
+      "src": "9d8a278bf484",
+      "ja": "クレメンタインを出せ！",
+      "status": "Machine"
+    },
+    {
+      "id": 314724379,
+      "src": "098701c9cdbe",
+      "ja": "{angryC}お前は誰だ？",
+      "status": "Machine"
+    },
+    {
+      "id": 314724380,
+      "src": "f5edcab68209",
+      "ja": "ヴァーノンだと思ってるなら、はずれだ。それと、口の利き方にはくれぐれも気をつけたほうがいいな。",
+      "status": "Machine"
+    },
+    {
+      "id": 314724381,
+      "src": "c6faf5e4b3fe",
+      "ja": "{angryC}ヴァーノン、クレメンタインを出せ。あの子と話をさせろ！",
+      "status": "Machine"
+    },
+    {
+      "id": 314724382,
+      "src": "3579994bab50",
+      "ja": "それじゃ、確かめてみようか。",
+      "status": "Machine"
+    },
+    {
+      "id": 314724383,
+      "src": "5c21d528b438",
+      "ja": "どうした、口がきけなくなったか？\u3000まだわかってないようだから言っておくが――俺はヴァーノンじゃない。",
+      "status": "Machine"
+    },
+    {
+      "id": 314724384,
+      "src": "9a282dcb3667",
+      "ja": "ぶっ殺してやる！",
+      "status": "Machine"
+    },
+    {
+      "id": 314724385,
+      "src": "17e44d88fef6",
+      "ja": "頼む、あの子を傷つけないでくれ！",
+      "status": "Machine"
+    },
+    {
+      "id": 314724386,
+      "src": "f50fa855e87c",
+      "ja": "何が望みだ！？",
+      "status": "Machine"
+    },
+    {
+      "id": 314724387,
+      "src": "bf2dc5f209d8",
+      "ja": "{surpriseB}クレム？\u3000{fearD}クレム！？",
+      "status": "Machine"
+    },
+    {
+      "id": 314724388,
+      "src": "4bc208945c6c",
+      "ja": "わからない。何も見えないの。わたし――",
+      "status": "Machine"
+    },
+    {
+      "id": 314724389,
+      "src": "6d17e77d62b2",
+      "ja": "クレメンタインは無事だ。だが俺だったら、次の言葉はよくよく慎重に選ぶがね。",
+      "status": "Machine"
+    },
+    {
+      "id": 314724390,
+      "src": "44bbe06621b8",
+      "ja": "俺はヴァーノンじゃない。それと、口の利き方にはくれぐれも気をつけたほうがいいな。",
+      "status": "Machine"
+    },
+    {
+      "id": 314724391,
+      "src": "844c30978887",
+      "ja": "リー？",
+      "status": "Machine"
+    },
+    {
+      "id": 314724392,
+      "src": "2aeea499ee4f",
+      "ja": "クレメンタイン！\u3000大丈夫か？\u3000どこにいるんだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 314724393,
+      "src": "6d17e77d62b2",
+      "ja": "クレメンタインは無事だ。だが俺だったら、次の言葉はよくよく慎重に選ぶがね。",
+      "status": "Machine"
+    },
+    {
+      "id": 314724394,
+      "src": "55aed177a744",
+      "ja": "ヴァーノン、{angryC}このクソ野郎。",
+      "status": "Machine"
+    }
+  ]
+}

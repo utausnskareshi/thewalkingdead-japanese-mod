@@ -1,0 +1,607 @@
+{
+  "schema": 1,
+  "set": "WalkingDead201",
+  "landb": "env_riverwoods_english.landb",
+  "entries": [
+    {
+      "id": 358666246,
+      "src": "bba3c0f0d1a2",
+      "ja": "うおおっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 358666251,
+      "src": "44706a12947c",
+      "ja": "だったら逃げるんじゃねえ、クソが！",
+      "status": "Machine"
+    },
+    {
+      "id": 358666252,
+      "src": "43d4f329f1ff",
+      "ja": "とっととこっちに来やがれ！\u3000今すぐだ！",
+      "status": "Machine"
+    },
+    {
+      "id": 358666253,
+      "src": "0ce6f6907365",
+      "ja": "ちくしょう、ふざけてんのか！？",
+      "status": "Machine"
+    },
+    {
+      "id": 358666254,
+      "src": "0b8b32653f5a",
+      "ja": "ぐうっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 358666257,
+      "src": "f548c66641e5",
+      "ja": "いいから！\u3000来い！",
+      "status": "Machine"
+    },
+    {
+      "id": 358666258,
+      "src": "850346397889",
+      "ja": "上等だ、このクソが――",
+      "status": "Machine"
+    },
+    {
+      "id": 358666260,
+      "src": "d9eee09a7aaf",
+      "ja": "そこから出てこい！",
+      "status": "Machine"
+    },
+    {
+      "id": 358666261,
+      "src": "938bd73fd0e0",
+      "ja": "こっちに来やがれ、クソが！",
+      "status": "Machine"
+    },
+    {
+      "id": 358666265,
+      "src": "91621669630b",
+      "ja": "ぎゃあああああっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 358666269,
+      "src": "7d60f30fff8b",
+      "ja": "銃さえありゃ、クソッ、銃さえありゃな、このクソ野良犬が、とにかく――",
+      "status": "Machine"
+    },
+    {
+      "id": 358666271,
+      "src": "e62de6585dc6",
+      "ja": "いいから――クソッ――",
+      "status": "Machine"
+    },
+    {
+      "id": 358666272,
+      "src": "eff7f85dbf63",
+      "ja": "蹴るんじゃねえ、クソが！",
+      "status": "Machine"
+    },
+    {
+      "id": 358666273,
+      "src": "68259966c2d5",
+      "ja": "ちくしょう、暴れるな！",
+      "status": "Machine"
+    },
+    {
+      "id": 358666275,
+      "src": "7e5bd6bc0f87",
+      "ja": "ぐああっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 358666276,
+      "src": "3d49b3947c83",
+      "ja": "痛っ、クソッ！",
+      "status": "Machine"
+    },
+    {
+      "id": 358666278,
+      "src": "efe391dcd8fe",
+      "ja": "{AngryA}いいから出てこい、ガキ。ったく、なんてこった。",
+      "status": "Machine"
+    },
+    {
+      "id": 358666284,
+      "src": "3bae403af5e1",
+      "ja": "{AngryA}じたばたすんな！",
+      "status": "Machine"
+    },
+    {
+      "id": 358666285,
+      "src": "0810730675f0",
+      "ja": "{AngryA}ぶん殴って気絶させるぞ、おい！",
+      "status": "Machine"
+    },
+    {
+      "id": 358666287,
+      "src": "70387ecc5910",
+      "ja": "ぎゃああっ！\u3000痛え、放せ、このクソガキ、ちくしょう！",
+      "status": "Machine"
+    },
+    {
+      "id": 358666290,
+      "src": "f7c81c21b92d",
+      "ja": "{AngryB}ぎゃああああああああああっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 358666295,
+      "src": "449bac220c4c",
+      "ja": "マジかよ、ガキ？\u3000クソったれ、そこから出てこい！",
+      "status": "Machine"
+    },
+    {
+      "id": 358666296,
+      "src": "0e6e8b68467a",
+      "ja": "ったく、何なんだ、てめえは。運動神経抜群のガキか何かか？",
+      "status": "Machine"
+    },
+    {
+      "id": 358666297,
+      "src": "1607b7409037",
+      "ja": "出てこい、今度はてめえの手をへし折ってやる！",
+      "status": "Machine"
+    },
+    {
+      "id": 358666298,
+      "src": "ff32393b634c",
+      "ja": "ガキ、こっちはもう我慢の限界なんだよ、クソが。",
+      "status": "Machine"
+    },
+    {
+      "id": 358666299,
+      "src": "22da2a63cb36",
+      "ja": "ガキ、いいかげんにしろ、とっとと観念しやがれ！",
+      "status": "Machine"
+    },
+    {
+      "id": 358666300,
+      "src": "404b594dcc23",
+      "ja": "来ないで！！",
+      "status": "Machine"
+    },
+    {
+      "id": 358666317,
+      "src": "21e49eb2b299",
+      "ja": "丸太",
+      "status": "Machine"
+    },
+    {
+      "id": 358666320,
+      "src": "d979d0ff5cc9",
+      "ja": "物盗りの膝",
+      "status": "Machine"
+    },
+    {
+      "id": 358666322,
+      "src": "bc90326a37fb",
+      "ja": "物盗りの手",
+      "status": "Machine"
+    },
+    {
+      "id": 358666323,
+      "src": "b1e515dd5c6c",
+      "ja": "物盗りの頭",
+      "status": "Machine"
+    },
+    {
+      "id": 358666328,
+      "src": "690c93d4869b",
+      "ja": "{AngryB}ああ、いいかげんにしろよ、ガキ！",
+      "status": "Machine"
+    },
+    {
+      "id": 358666329,
+      "src": "6ed6a1ac04d7",
+      "ja": "{AngryA}ああそうかい、ちくしょう。{DisgustA}痛い目にあいてえのか、ああ？",
+      "status": "Machine"
+    },
+    {
+      "id": 358666331,
+      "src": "5baa53565e15",
+      "ja": "{AngryB}こっちは今、そういう気分なんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358666334,
+      "src": "3a30a899b87b",
+      "ja": "{SurpriseA}よせ！\u3000クソッ！",
+      "status": "Machine"
+    },
+    {
+      "id": 358666335,
+      "src": "e2485d3dda86",
+      "ja": "{FearC}ああっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 358666336,
+      "src": "1baaa467ae01",
+      "ja": "{AngryA}ったく、勘弁しろよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358666338,
+      "src": "6862572d9301",
+      "ja": "喜んで。",
+      "status": "Machine"
+    },
+    {
+      "id": 358666340,
+      "src": "253bbca72f63",
+      "ja": "{AngryB}クソォォォォッ！",
+      "status": "Machine"
+    },
+    {
+      "id": 358666342,
+      "src": "a968f29d8039",
+      "ja": "痛っ！\u3000クソッ！",
+      "status": "Machine"
+    },
+    {
+      "id": 358666343,
+      "src": "b1b3c7907700",
+      "ja": "ぐふっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 358666352,
+      "src": "f23e4f824ff8",
+      "ja": "トチの実",
+      "status": "Machine"
+    },
+    {
+      "id": 358666353,
+      "src": "eed88b3afe90",
+      "ja": "森",
+      "status": "Machine"
+    },
+    {
+      "id": 358666359,
+      "src": "a391f54c890e",
+      "ja": "トチの実を投げる",
+      "status": "Machine"
+    },
+    {
+      "id": 358666360,
+      "src": "969a5e0e7722",
+      "ja": "石で殴る",
+      "status": "Machine"
+    },
+    {
+      "id": 358666361,
+      "src": "ee72959b9b18",
+      "ja": "殺す",
+      "status": "Machine"
+    },
+    {
+      "id": 358666362,
+      "src": "d6550e4b633b",
+      "ja": "肩を刺す",
+      "status": "Machine"
+    },
+    {
+      "id": 358666363,
+      "src": "f302f0ea1db5",
+      "ja": "石",
+      "status": "Machine"
+    },
+    {
+      "id": 358666364,
+      "src": "f302f0ea1db5",
+      "ja": "石",
+      "status": "Machine"
+    },
+    {
+      "id": 358666365,
+      "src": "37ca3cfb5d85",
+      "ja": "蹴る",
+      "status": "Machine"
+    },
+    {
+      "id": 358666366,
+      "src": "b85f5fabf97d",
+      "ja": "木",
+      "status": "Machine"
+    },
+    {
+      "id": 358666367,
+      "src": "52656e8104ee",
+      "ja": "枝",
+      "status": "Machine"
+    },
+    {
+      "id": 358666368,
+      "src": "8b6a79963925",
+      "ja": "物盗りの親指",
+      "status": "Machine"
+    },
+    {
+      "id": 358666369,
+      "src": "6e5597953e98",
+      "ja": "噛みつく",
+      "status": "Machine"
+    },
+    {
+      "id": 358666372,
+      "src": "ac428e2a7ff2",
+      "ja": "物盗りの股間",
+      "status": "Machine"
+    },
+    {
+      "id": 358666377,
+      "src": "6544d4e951e1",
+      "ja": "ぐあああっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 358666378,
+      "src": "80927a15ef60",
+      "ja": "おい、そのガキはもういい、行くぞ！\u3000さっさと始末しろ！",
+      "status": "Machine"
+    },
+    {
+      "id": 358666380,
+      "src": "969a5e0e7722",
+      "ja": "石で殴る",
+      "status": "Machine"
+    },
+    {
+      "id": 358666383,
+      "src": "44706a12947c",
+      "ja": "だったら逃げるんじゃねえ、クソが！",
+      "status": "Machine"
+    },
+    {
+      "id": 358666384,
+      "src": "404b594dcc23",
+      "ja": "来ないで！！",
+      "status": "Machine"
+    },
+    {
+      "id": 358666385,
+      "src": "7d60f30fff8b",
+      "ja": "銃さえありゃ、クソッ、銃さえありゃな、このクソ野良犬が、とにかく――",
+      "status": "Machine"
+    },
+    {
+      "id": 358666386,
+      "src": "e62de6585dc6",
+      "ja": "いいから――クソッ――",
+      "status": "Machine"
+    },
+    {
+      "id": 358666388,
+      "src": "b1b3c7907700",
+      "ja": "ぐふっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 358666390,
+      "src": "938bd73fd0e0",
+      "ja": "こっちに来やがれ、クソが！",
+      "status": "Machine"
+    },
+    {
+      "id": 358666391,
+      "src": "d9eee09a7aaf",
+      "ja": "そこから出てこい！",
+      "status": "Machine"
+    },
+    {
+      "id": 358666395,
+      "src": "0ce6f6907365",
+      "ja": "ちくしょう、ふざけてんのか！？",
+      "status": "Machine"
+    },
+    {
+      "id": 358666398,
+      "src": "850346397889",
+      "ja": "上等だ、このクソが――",
+      "status": "Machine"
+    },
+    {
+      "id": 358666399,
+      "src": "91621669630b",
+      "ja": "ぎゃあああああっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 358666400,
+      "src": "0b8b32653f5a",
+      "ja": "ぐうっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 358666403,
+      "src": "bba3c0f0d1a2",
+      "ja": "うおおっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 358666404,
+      "src": "6544d4e951e1",
+      "ja": "ぐあああっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 358666405,
+      "src": "b1b3c7907700",
+      "ja": "ぐふっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 358666406,
+      "src": "a968f29d8039",
+      "ja": "痛っ！\u3000クソッ！",
+      "status": "Machine"
+    },
+    {
+      "id": 358666407,
+      "src": "43d4f329f1ff",
+      "ja": "とっととこっちに来やがれ！\u3000今すぐだ！",
+      "status": "Machine"
+    },
+    {
+      "id": 358666413,
+      "src": "6ecc3df6bffd",
+      "ja": "移動する",
+      "status": "Machine"
+    },
+    {
+      "id": 358666414,
+      "src": "6ecc3df6bffd",
+      "ja": "移動する",
+      "status": "Machine"
+    },
+    {
+      "id": 358666415,
+      "src": "6ecc3df6bffd",
+      "ja": "移動する",
+      "status": "Machine"
+    },
+    {
+      "id": 358666416,
+      "src": "6ecc3df6bffd",
+      "ja": "移動する",
+      "status": "Machine"
+    },
+    {
+      "id": 358666417,
+      "src": "6ecc3df6bffd",
+      "ja": "移動する",
+      "status": "Machine"
+    },
+    {
+      "id": 358666421,
+      "src": "0255a138e821",
+      "ja": "出てこい、小娘。ふざけてねえぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358666422,
+      "src": "91203f16f0e6",
+      "ja": "ガキを痛めつけたかねえ。だが、やらねえとは言ってねえぞ……",
+      "status": "Machine"
+    },
+    {
+      "id": 358666427,
+      "src": "51d0bdc00b75",
+      "ja": "てめえの連れは、俺たちに嘘なんかつくんじゃなかったな。ありゃとんだ間違いだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358666429,
+      "src": "60e7df22c5b8",
+      "ja": "いいか、小娘。てめえの頭じゃ、ここから逃げられっこねえ。おとなしく出てこい。",
+      "status": "Machine"
+    },
+    {
+      "id": 358666432,
+      "src": "78a7426147a7",
+      "ja": "ったく、マジでクソだな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358666436,
+      "src": "37ca3cfb5d85",
+      "ja": "蹴る",
+      "status": "Machine"
+    },
+    {
+      "id": 358666437,
+      "src": "11fbaf8c85de",
+      "ja": "普段は女は殴らねえが、捕まえたらボコボコにしてやるからな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358666439,
+      "src": "e187cb1f460b",
+      "ja": "ほら、来いよ、小娘。",
+      "status": "Machine"
+    },
+    {
+      "id": 358666440,
+      "src": "d3c46d1747f2",
+      "ja": "どこにも逃げ場なんかねえぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358666442,
+      "src": "6ba7352a7313",
+      "ja": "逃がしゃしねえよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358666444,
+      "src": "144fd72d6c40",
+      "ja": "ちくしょう、てめえはホントにクソ面倒なガキだな！",
+      "status": "Machine"
+    },
+    {
+      "id": 358666445,
+      "src": "182a59cd723c",
+      "ja": "クソッ！",
+      "status": "Machine"
+    },
+    {
+      "id": 358666447,
+      "src": "d686bd3a1e90",
+      "ja": "ちくしょう！",
+      "status": "Machine"
+    },
+    {
+      "id": 358666449,
+      "src": "31f1076463bb",
+      "ja": "クソったれが！",
+      "status": "Machine"
+    },
+    {
+      "id": 358666450,
+      "src": "0ff97bfb1a3e",
+      "ja": "なんてこった！",
+      "status": "Machine"
+    },
+    {
+      "id": 358666451,
+      "src": "7a8d14d7621f",
+      "ja": "クソッ、おとなしくついてくりゃ、優しくしてやったかもしれねえのによ！",
+      "status": "Machine"
+    },
+    {
+      "id": 358666452,
+      "src": "b4e09904d3d4",
+      "ja": "ちくしょうめ！",
+      "status": "Machine"
+    },
+    {
+      "id": 358666455,
+      "src": "62e1c2921cbc",
+      "ja": "うおっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 358666456,
+      "src": "f9b84d399c97",
+      "ja": "どうせ死ぬんだ、もうやめろ！",
+      "status": "Machine"
+    },
+    {
+      "id": 358666457,
+      "src": "efdc989184dc",
+      "ja": "ぶっ殺してやる！",
+      "status": "Machine"
+    },
+    {
+      "id": 358666459,
+      "src": "b4e09904d3d4",
+      "ja": "ちくしょうめ！",
+      "status": "Machine"
+    }
+  ]
+}

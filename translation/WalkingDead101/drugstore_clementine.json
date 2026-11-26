@@ -1,0 +1,331 @@
+{
+  "schema": 1,
+  "set": "WalkingDead101",
+  "landb": "drugstore_clementine_english.landb",
+  "entries": [
+    {
+      "id": 308289537,
+      "src": "14924a58be10",
+      "ja": "{NormalA}{body-A}{DisgustA}{body-F}やあ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308289538,
+      "src": "cf50eae93185",
+      "ja": "{NormalA}こんにちは。",
+      "status": "Machine"
+    },
+    {
+      "id": 308289540,
+      "src": "28d139ffbd79",
+      "ja": "{NormalD}{body-F}グレンから何か連絡は？",
+      "status": "Machine"
+    },
+    {
+      "id": 308289541,
+      "src": "5ba07c5ecfad",
+      "ja": "{sadA}ううん、何も。{FearA}グレン、大丈夫かな？",
+      "status": "Machine"
+    },
+    {
+      "id": 308289542,
+      "src": "d8bdf21407c0",
+      "ja": "{normalD}ああ、大丈夫だと思うよ。{thinkingB}君はよくやってる。",
+      "status": "Machine"
+    },
+    {
+      "id": 308289543,
+      "src": "d000b15ad86c",
+      "ja": "順番に話題を出す",
+      "status": "Machine"
+    },
+    {
+      "id": 308289544,
+      "src": "c5bf8060cb96",
+      "ja": "何か持ってこようか？",
+      "status": "Machine"
+    },
+    {
+      "id": 308289545,
+      "src": "0bbddc9bc8fc",
+      "ja": "お互いのことを知っておこう。",
+      "status": "Machine"
+    },
+    {
+      "id": 308289546,
+      "src": "b0b83f6db53d",
+      "ja": "{ThinkingB}{body-F}何か持ってこようか？",
+      "status": "Machine"
+    },
+    {
+      "id": 308289547,
+      "src": "7eea5b49cbd3",
+      "ja": "{NormalC}大丈夫。",
+      "status": "Machine"
+    },
+    {
+      "id": 308289548,
+      "src": "dc8d874ae66d",
+      "ja": "{thinkingA}ちょっとおなかすいてるかも。",
+      "status": "Machine"
+    },
+    {
+      "id": 308289549,
+      "src": "1fa89e0aa79b",
+      "ja": "{ThinkingA}まだすいてるのかい？",
+      "status": "Machine"
+    },
+    {
+      "id": 308289550,
+      "src": "7aa65f3d45a4",
+      "ja": "{sadC}うん。少ししかなかったから。",
+      "status": "Machine"
+    },
+    {
+      "id": 308289551,
+      "src": "85ff3b8c6a3d",
+      "ja": "{thinkingA}そうだよな、クレム。{thinkingB}ほかに何かないか探してみるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308289552,
+      "src": "7478cee1a059",
+      "ja": "{thinkingA}何とかしてみよう。",
+      "status": "Machine"
+    },
+    {
+      "id": 308289553,
+      "src": "75090036ff91",
+      "ja": "{ThinkingB}{Body-f}それで……ええと……",
+      "status": "Machine"
+    },
+    {
+      "id": 308289554,
+      "src": "51c1c4ddc860",
+      "ja": "{thinkingA}大丈夫？",
+      "status": "Machine"
+    },
+    {
+      "id": 308289555,
+      "src": "1f80f96596aa",
+      "ja": "{SurpriseA}え？\u3000{HappyB}ああ、うん、うん、だ、大丈夫だよ。ただ、その、{thinkingA}元気だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308289556,
+      "src": "bede9145d15a",
+      "ja": "{NormalD}よかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 308289557,
+      "src": "1bb830ac3f79",
+      "ja": "{sadA}ああ、そうだな。{thinkingA}元気なのはいいことだ。{NormalD}こんな状況でもね。",
+      "status": "Machine"
+    },
+    {
+      "id": 308289558,
+      "src": "d23d5e83f920",
+      "ja": "{thinkingA}{normalD}うん。",
+      "status": "Machine"
+    },
+    {
+      "id": 308289559,
+      "src": "d17d84a60499",
+      "ja": "終了",
+      "status": "Machine"
+    },
+    {
+      "id": 308289560,
+      "src": "24d9d30c3544",
+      "ja": "{SadA}{Body-F}じゃあ、ここでじっとしてるんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308289561,
+      "src": "6339d0b37517",
+      "ja": "{NormalC}うん。",
+      "status": "Machine"
+    },
+    {
+      "id": 308289562,
+      "src": "1b84ce211406",
+      "ja": "{SadA}{Body-F}何か要るものがあったら言うんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308289563,
+      "src": "bf39a2bff6ff",
+      "ja": "{NormalB}わかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 308289564,
+      "src": "d000b15ad86c",
+      "ja": "順番に話題を出す",
+      "status": "Machine"
+    },
+    {
+      "id": 308289565,
+      "src": "33ec662bc2ea",
+      "ja": "指の具合は？",
+      "status": "Machine"
+    },
+    {
+      "id": 308289566,
+      "src": "23d5c0d23190",
+      "ja": "君のお父さんじゃないけど……",
+      "status": "Machine"
+    },
+    {
+      "id": 308289567,
+      "src": "23a5bd5fdba5",
+      "ja": "{SadA}{Body-F}指の具合はどうだい、クレム？",
+      "status": "Machine"
+    },
+    {
+      "id": 308289568,
+      "src": "0f4376c91c31",
+      "ja": "{normalB}平気。{HappyA}もうそんなに痛くないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308289569,
+      "src": "3397f6f60f4f",
+      "ja": "{HappyA}よかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 308289570,
+      "src": "156ceacf7e88",
+      "ja": "{SadC}{Body-F}君のお父さんじゃないけど……{SadB}何かあったら、俺が君の味方だ。いいね？",
+      "status": "Machine"
+    },
+    {
+      "id": 308289571,
+      "src": "fe91e2cc4af5",
+      "ja": "{sadB}うん。わたしも。",
+      "status": "Machine"
+    },
+    {
+      "id": 308289572,
+      "src": "7e935cb7bbae",
+      "ja": "{happyA}君が俺の味方かい？",
+      "status": "Machine"
+    },
+    {
+      "id": 308289573,
+      "src": "b7f4ce1e81aa",
+      "ja": "{thinkingA}あ……そうじゃなくて。{HappyA}その……",
+      "status": "Machine"
+    },
+    {
+      "id": 308289574,
+      "src": "35d5d7f1f867",
+      "ja": "{happyA}お互いに助け合っていこうな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308289575,
+      "src": "fa4f9e8b5e0d",
+      "ja": "{HappyB}うん。約束ね。",
+      "status": "Machine"
+    },
+    {
+      "id": 308289576,
+      "src": "ca74c11d0b77",
+      "ja": "グレンからはまだ連絡なしか？",
+      "status": "Machine"
+    },
+    {
+      "id": 308289577,
+      "src": "3d08b37cdf5c",
+      "ja": "うん、ないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308289578,
+      "src": "255c7f868840",
+      "ja": "{SadA}{body-F}変わりないかい？",
+      "status": "Machine"
+    },
+    {
+      "id": 308289579,
+      "src": "0142d3a3e129",
+      "ja": "うん。",
+      "status": "Machine"
+    },
+    {
+      "id": 308289580,
+      "src": "d5961c513fbe",
+      "ja": "{SadA}{Body-F}少しだけど、{HappyA}はい、どうぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308289581,
+      "src": "1abcbb455800",
+      "ja": "{NormalC}ありがとう。",
+      "status": "Machine"
+    },
+    {
+      "id": 308289582,
+      "src": "ec0a8e9f1767",
+      "ja": "{HappyA}いいんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308289583,
+      "src": "9f98b7c7f071",
+      "ja": "An",
+      "status": "Machine"
+    },
+    {
+      "id": 308289584,
+      "src": "71c932e1c8c7",
+      "ja": "グレンから何か連絡は？",
+      "status": "Machine"
+    },
+    {
+      "id": 308289585,
+      "src": "0126acd29e62",
+      "ja": "トランシーバー、残念だったな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308289586,
+      "src": "7da0bee00419",
+      "ja": "{NormalC}代わりのを見つけられるかもしれないよ。{ThinkingA}何か別のものでも……",
+      "status": "Machine"
+    },
+    {
+      "id": 308289587,
+      "src": "4c88db2b33e3",
+      "ja": "{SadB}{body-F}トランシーバー、残念だったな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308289588,
+      "src": "63cadb2eee0c",
+      "ja": "{angryB}いいの。",
+      "status": "Machine"
+    },
+    {
+      "id": 308289589,
+      "src": "c3200bfd3ae3",
+      "ja": "{angryB}うん。かもね。",
+      "status": "Machine"
+    },
+    {
+      "id": 308289590,
+      "src": "69972e7229c1",
+      "ja": "話す",
+      "status": "Machine"
+    },
+    {
+      "id": 308289591,
+      "src": "4929af8c3018",
+      "ja": "食べ物を渡す",
+      "status": "Machine"
+    }
+  ]
+}

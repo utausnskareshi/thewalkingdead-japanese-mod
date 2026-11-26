@@ -1,0 +1,1099 @@
+{
+  "schema": 1,
+  "set": "WalkingDead104",
+  "landb": "env_savannahsewers_act2exploring_english.landb",
+  "entries": [
+    {
+      "id": 314662913,
+      "src": "c92bbf9d2ed8",
+      "ja": "リーーーッ！",
+      "status": "Machine"
+    },
+    {
+      "id": 314662914,
+      "src": "460dc7adea17",
+      "ja": "{fearB}クレメンタイン！\u3000聞こえるか！？",
+      "status": "Machine"
+    },
+    {
+      "id": 314662915,
+      "src": "271952011320",
+      "ja": "{fearA}聞こえるなら、屋敷に戻るんだ、いいな？\u3000そこで会おう！",
+      "status": "Machine"
+    },
+    {
+      "id": 314662916,
+      "src": "faa50d8f9ea0",
+      "ja": "{angryA}クソッ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314662917,
+      "src": "79120e80c136",
+      "ja": "{disgustB}食いかけの下水のネズミか。{fearA}ここにもウォーカーがいるに違いない。",
+      "status": "Machine"
+    },
+    {
+      "id": 314662918,
+      "src": "1aa12f92209a",
+      "ja": "左に回す",
+      "status": "Machine"
+    },
+    {
+      "id": 314662919,
+      "src": "f00ba3f3067d",
+      "ja": "右に回す",
+      "status": "Machine"
+    },
+    {
+      "id": 314662920,
+      "src": "53ea4f4c46e8",
+      "ja": "{angryB}びくともしない。壊しちまったか！",
+      "status": "Machine"
+    },
+    {
+      "id": 314662921,
+      "src": "96c8024a286c",
+      "ja": "{angryA}そっちにはもう回らない。",
+      "status": "Machine"
+    },
+    {
+      "id": 314662922,
+      "src": "d77ed523fc83",
+      "ja": "{fearB}来たぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314662923,
+      "src": "65894425c7fa",
+      "ja": "{fearA}ここでは用心したほうがいいな。",
+      "status": "Machine"
+    },
+    {
+      "id": 314662924,
+      "src": "e43fa23cc462",
+      "ja": "見る",
+      "status": "Machine"
+    },
+    {
+      "id": 314662925,
+      "src": "0e71303b4bba",
+      "ja": "見る",
+      "status": "Machine"
+    },
+    {
+      "id": 314662926,
+      "src": "89633889b2f2",
+      "ja": "排水管か何かみたいだな。",
+      "status": "Machine"
+    },
+    {
+      "id": 314662927,
+      "src": "94866f7fe4df",
+      "ja": "{angryB}クソ、こいつはイカれちまってる。{fearA}とっととここから出ないと。",
+      "status": "Machine"
+    },
+    {
+      "id": 314662928,
+      "src": "53ea4f4c46e8",
+      "ja": "{angryB}びくともしない。壊しちまったか！",
+      "status": "Machine"
+    },
+    {
+      "id": 314662929,
+      "src": "6a95a638505d",
+      "ja": "{disgustB}あれには触りたくない。{sadB}ひどい病気にでもかかったら目も当てられない。",
+      "status": "Machine"
+    },
+    {
+      "id": 314662930,
+      "src": "0e71303b4bba",
+      "ja": "見る",
+      "status": "Machine"
+    },
+    {
+      "id": 314662931,
+      "src": "987da7150a9d",
+      "ja": "拾う",
+      "status": "Machine"
+    },
+    {
+      "id": 314662932,
+      "src": "0e71303b4bba",
+      "ja": "見る",
+      "status": "Machine"
+    },
+    {
+      "id": 314662933,
+      "src": "660b4a5e5ba8",
+      "ja": "{angryC}放せ、ちくしょう！",
+      "status": "Machine"
+    },
+    {
+      "id": 314662934,
+      "src": "370b1416608d",
+      "ja": "撃つ",
+      "status": "Machine"
+    },
+    {
+      "id": 314662936,
+      "src": "4c1371f2129a",
+      "ja": "{fearC}クソッ！",
+      "status": "Machine"
+    },
+    {
+      "id": 314662937,
+      "src": "50f7576a0601",
+      "ja": "{fearB}これじゃだめだ！",
+      "status": "Machine"
+    },
+    {
+      "id": 314662938,
+      "src": "07442bf5d909",
+      "ja": "こじ開ける",
+      "status": "Machine"
+    },
+    {
+      "id": 314662939,
+      "src": "0e71303b4bba",
+      "ja": "見る",
+      "status": "Machine"
+    },
+    {
+      "id": 314662940,
+      "src": "660b4a5e5ba8",
+      "ja": "{angryC}放せ、ちくしょう！",
+      "status": "Machine"
+    },
+    {
+      "id": 314662941,
+      "src": "370b1416608d",
+      "ja": "撃つ",
+      "status": "Machine"
+    },
+    {
+      "id": 314662942,
+      "src": "4c1371f2129a",
+      "ja": "{fearC}クソッ！",
+      "status": "Machine"
+    },
+    {
+      "id": 314662943,
+      "src": "50f7576a0601",
+      "ja": "{fearB}これじゃだめだ！",
+      "status": "Machine"
+    },
+    {
+      "id": 314662944,
+      "src": "4cd548f3cc29",
+      "ja": "攻撃する",
+      "status": "Machine"
+    },
+    {
+      "id": 314662945,
+      "src": "8ab84cca8513",
+      "ja": "{fearC}届かない！",
+      "status": "Machine"
+    },
+    {
+      "id": 314662946,
+      "src": "b59e4ae7c1b2",
+      "ja": "{angryC}クソッ！",
+      "status": "Machine"
+    },
+    {
+      "id": 314662947,
+      "src": "8ab84cca8513",
+      "ja": "{fearC}届かない！",
+      "status": "Machine"
+    },
+    {
+      "id": 314662948,
+      "src": "b59e4ae7c1b2",
+      "ja": "{angryC}クソッ！",
+      "status": "Machine"
+    },
+    {
+      "id": 314662949,
+      "src": "b59e4ae7c1b2",
+      "ja": "{angryC}クソッ！",
+      "status": "Machine"
+    },
+    {
+      "id": 314662951,
+      "src": "58068b020b18",
+      "ja": "{sadC}弾がない。最後の一発は、自分のために取っておいたんだな。",
+      "status": "Machine"
+    },
+    {
+      "id": 314662952,
+      "src": "f764107ace04",
+      "ja": "{sadC}なんてこった。チャック。{sadB}ここに隠れようとしたんだな。{sadC}気の毒に……",
+      "status": "Machine"
+    },
+    {
+      "id": 314662953,
+      "src": "1aa12f92209a",
+      "ja": "左に回す",
+      "status": "Machine"
+    },
+    {
+      "id": 314662954,
+      "src": "96c8024a286c",
+      "ja": "{angryA}そっちにはもう回らない。",
+      "status": "Machine"
+    },
+    {
+      "id": 314662955,
+      "src": "53ea4f4c46e8",
+      "ja": "{angryB}びくともしない。壊しちまったか！",
+      "status": "Machine"
+    },
+    {
+      "id": 314662956,
+      "src": "f00ba3f3067d",
+      "ja": "右に回す",
+      "status": "Machine"
+    },
+    {
+      "id": 314662957,
+      "src": "53ea4f4c46e8",
+      "ja": "{angryB}びくともしない。壊しちまったか！",
+      "status": "Machine"
+    },
+    {
+      "id": 314662958,
+      "src": "0e71303b4bba",
+      "ja": "見る",
+      "status": "Machine"
+    },
+    {
+      "id": 314662959,
+      "src": "f00ba3f3067d",
+      "ja": "右に回す",
+      "status": "Machine"
+    },
+    {
+      "id": 314662960,
+      "src": "89633889b2f2",
+      "ja": "排水管か何かみたいだな。",
+      "status": "Machine"
+    },
+    {
+      "id": 314662961,
+      "src": "94866f7fe4df",
+      "ja": "{angryB}クソ、こいつはイカれちまってる。{fearA}とっととここから出ないと。",
+      "status": "Machine"
+    },
+    {
+      "id": 314662962,
+      "src": "987da7150a9d",
+      "ja": "拾う",
+      "status": "Machine"
+    },
+    {
+      "id": 314662963,
+      "src": "53ea4f4c46e8",
+      "ja": "{angryB}びくともしない。壊しちまったか！",
+      "status": "Machine"
+    },
+    {
+      "id": 314662964,
+      "src": "da88f574f2a2",
+      "ja": "{thinkingA}そっちにはもう動かない。",
+      "status": "Machine"
+    },
+    {
+      "id": 314662965,
+      "src": "b1cd9c511aec",
+      "ja": "{disgustA}あっちじゃなく、こっちにいてよかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 314662966,
+      "src": "0e71303b4bba",
+      "ja": "見る",
+      "status": "Machine"
+    },
+    {
+      "id": 314662967,
+      "src": "987da7150a9d",
+      "ja": "拾う",
+      "status": "Machine"
+    },
+    {
+      "id": 314662968,
+      "src": "95b7c52ba43d",
+      "ja": "{thinkingA}ふむ、緩んでるみたいだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314662969,
+      "src": "6e4f930c4fcc",
+      "ja": "バルブを取りつける",
+      "status": "Machine"
+    },
+    {
+      "id": 314662970,
+      "src": "f00ba3f3067d",
+      "ja": "右に回す",
+      "status": "Machine"
+    },
+    {
+      "id": 314662971,
+      "src": "6fbdf8cb5b1b",
+      "ja": "{thinkingA}引っかかってる。",
+      "status": "Machine"
+    },
+    {
+      "id": 314662972,
+      "src": "6e4f930c4fcc",
+      "ja": "バルブを取りつける",
+      "status": "Machine"
+    },
+    {
+      "id": 314662973,
+      "src": "e30c64830c4d",
+      "ja": "{thinkingA}排水管か何かみたいだな。",
+      "status": "Machine"
+    },
+    {
+      "id": 314662974,
+      "src": "cef83f06aaa0",
+      "ja": "{normalD}排水管だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314662975,
+      "src": "abd8d5d4abcd",
+      "ja": "{thinkingB}ここにハンドルがはまるんだろう。だが、そのハンドルがない。",
+      "status": "Machine"
+    },
+    {
+      "id": 314662976,
+      "src": "cef83f06aaa0",
+      "ja": "{normalD}排水管だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314662977,
+      "src": "987da7150a9d",
+      "ja": "拾う",
+      "status": "Machine"
+    },
+    {
+      "id": 314662978,
+      "src": "21e01f5900f9",
+      "ja": "{thinkingB}一人じゃとても持ち上げられない。",
+      "status": "Machine"
+    },
+    {
+      "id": 314662979,
+      "src": "0e71303b4bba",
+      "ja": "見る",
+      "status": "Machine"
+    },
+    {
+      "id": 314662980,
+      "src": "671fdbc78da0",
+      "ja": "{angryA}誰かがこいつを、のこぎりで切り落としやがったらしい。",
+      "status": "Machine"
+    },
+    {
+      "id": 314662981,
+      "src": "f5671623bc42",
+      "ja": "{angryA}クソ、届かない。",
+      "status": "Machine"
+    },
+    {
+      "id": 314662982,
+      "src": "987da7150a9d",
+      "ja": "拾う",
+      "status": "Machine"
+    },
+    {
+      "id": 314662983,
+      "src": "6e4f930c4fcc",
+      "ja": "バルブを取りつける",
+      "status": "Machine"
+    },
+    {
+      "id": 314662984,
+      "src": "6e4f930c4fcc",
+      "ja": "バルブを取りつける",
+      "status": "Machine"
+    },
+    {
+      "id": 314662985,
+      "src": "987da7150a9d",
+      "ja": "拾う",
+      "status": "Machine"
+    },
+    {
+      "id": 314662986,
+      "src": "6e4f930c4fcc",
+      "ja": "バルブを取りつける",
+      "status": "Machine"
+    },
+    {
+      "id": 314662987,
+      "src": "70786aecd2fd",
+      "ja": "通路",
+      "status": "Machine"
+    },
+    {
+      "id": 314662988,
+      "src": "094db509c61f",
+      "ja": "バルブ",
+      "status": "Machine"
+    },
+    {
+      "id": 314662989,
+      "src": "3725dbfedcd5",
+      "ja": "パイプ",
+      "status": "Machine"
+    },
+    {
+      "id": 314662990,
+      "src": "3725dbfedcd5",
+      "ja": "パイプ",
+      "status": "Machine"
+    },
+    {
+      "id": 314662991,
+      "src": "30ef88556ad5",
+      "ja": "通路",
+      "status": "Machine"
+    },
+    {
+      "id": 314662992,
+      "src": "5605a516a7eb",
+      "ja": "はしご",
+      "status": "Machine"
+    },
+    {
+      "id": 314662993,
+      "src": "df0663641d3e",
+      "ja": "はしご",
+      "status": "Machine"
+    },
+    {
+      "id": 314662994,
+      "src": "0e71303b4bba",
+      "ja": "見る",
+      "status": "Machine"
+    },
+    {
+      "id": 314662995,
+      "src": "79120e80c136",
+      "ja": "{disgustB}食いかけの下水のネズミか。{fearA}ここにもウォーカーがいるに違いない。",
+      "status": "Machine"
+    },
+    {
+      "id": 314662996,
+      "src": "65894425c7fa",
+      "ja": "{fearA}ここでは用心したほうがいいな。",
+      "status": "Machine"
+    },
+    {
+      "id": 314662997,
+      "src": "987da7150a9d",
+      "ja": "拾う",
+      "status": "Machine"
+    },
+    {
+      "id": 314662998,
+      "src": "6a95a638505d",
+      "ja": "{disgustB}あれには触りたくない。{sadB}ひどい病気にでもかかったら目も当てられない。",
+      "status": "Machine"
+    },
+    {
+      "id": 314662999,
+      "src": "077038aeec49",
+      "ja": "{sadA}もう引き返せない。",
+      "status": "Machine"
+    },
+    {
+      "id": 314663000,
+      "src": "0e71303b4bba",
+      "ja": "見る",
+      "status": "Machine"
+    },
+    {
+      "id": 314663001,
+      "src": "7d97d378b629",
+      "ja": "排水溝の蓋",
+      "status": "Machine"
+    },
+    {
+      "id": 314663002,
+      "src": "c7cda702f1c4",
+      "ja": "{thinkingA}頑丈だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314663003,
+      "src": "ffe979a2eff3",
+      "ja": "{thinkingB}こじ開けるのはとても無理だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314663004,
+      "src": "fbf247e43d37",
+      "ja": "ドア",
+      "status": "Machine"
+    },
+    {
+      "id": 314663005,
+      "src": "0e71303b4bba",
+      "ja": "見る",
+      "status": "Machine"
+    },
+    {
+      "id": 314663006,
+      "src": "79120e80c136",
+      "ja": "{disgustB}食いかけの下水のネズミか。{fearA}ここにもウォーカーがいるに違いない。",
+      "status": "Machine"
+    },
+    {
+      "id": 314663007,
+      "src": "65894425c7fa",
+      "ja": "{fearA}ここでは用心したほうがいいな。",
+      "status": "Machine"
+    },
+    {
+      "id": 314663008,
+      "src": "987da7150a9d",
+      "ja": "拾う",
+      "status": "Machine"
+    },
+    {
+      "id": 314663009,
+      "src": "6a95a638505d",
+      "ja": "{disgustB}あれには触りたくない。{sadB}ひどい病気にでもかかったら目も当てられない。",
+      "status": "Machine"
+    },
+    {
+      "id": 314663010,
+      "src": "07442bf5d909",
+      "ja": "こじ開ける",
+      "status": "Machine"
+    },
+    {
+      "id": 314663011,
+      "src": "3eed145eb3ae",
+      "ja": "{angryA}鍵がかかってる。{angryB}クソ、最高だな。",
+      "status": "Machine"
+    },
+    {
+      "id": 314663012,
+      "src": "030602bc32f0",
+      "ja": "{fearB}クソ、折れた！",
+      "status": "Machine"
+    },
+    {
+      "id": 314663013,
+      "src": "7d935f258918",
+      "ja": "つかむ",
+      "status": "Machine"
+    },
+    {
+      "id": 314663014,
+      "src": "3eed145eb3ae",
+      "ja": "{angryA}鍵がかかってる。{angryB}クソ、最高だな。",
+      "status": "Machine"
+    },
+    {
+      "id": 314663015,
+      "src": "07442bf5d909",
+      "ja": "こじ開ける",
+      "status": "Machine"
+    },
+    {
+      "id": 314663016,
+      "src": "030602bc32f0",
+      "ja": "{fearB}クソ、折れた！",
+      "status": "Machine"
+    },
+    {
+      "id": 314663017,
+      "src": "244a54db82c9",
+      "ja": "{thinkingB}何だ？",
+      "status": "Machine"
+    },
+    {
+      "id": 314663018,
+      "src": "786077aaad64",
+      "ja": "{fearD}うぐっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 314663019,
+      "src": "dc1d579dd1e4",
+      "ja": "助走をつけないとだめだな……",
+      "status": "Machine"
+    },
+    {
+      "id": 314663020,
+      "src": "987da7150a9d",
+      "ja": "拾う",
+      "status": "Machine"
+    },
+    {
+      "id": 314663021,
+      "src": "f5671623bc42",
+      "ja": "{angryA}クソ、届かない。",
+      "status": "Machine"
+    },
+    {
+      "id": 314663022,
+      "src": "07442bf5d909",
+      "ja": "こじ開ける",
+      "status": "Machine"
+    },
+    {
+      "id": 314663023,
+      "src": "244a54db82c9",
+      "ja": "{thinkingB}何だ？",
+      "status": "Machine"
+    },
+    {
+      "id": 314663024,
+      "src": "786077aaad64",
+      "ja": "{fearD}うぐっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 314663025,
+      "src": "0e71303b4bba",
+      "ja": "見る",
+      "status": "Machine"
+    },
+    {
+      "id": 314663026,
+      "src": "0b330841cf36",
+      "ja": "{normalD}ただの看板だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314663027,
+      "src": "5d6bd3f3968f",
+      "ja": "{thinkingB}奥に何かありそうだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314663028,
+      "src": "372f6ab2ad60",
+      "ja": "{thinkingB}あれじゃ、ここから出る道は見つかりそうにない。",
+      "status": "Machine"
+    },
+    {
+      "id": 314663029,
+      "src": "3fe5bd96d2bf",
+      "ja": "{thinkingB}あれは絶対に届かない。",
+      "status": "Machine"
+    },
+    {
+      "id": 314663030,
+      "src": "e5c3bfd62734",
+      "ja": "{angryA}それはもう試した！\u3000びくともしない。",
+      "status": "Machine"
+    },
+    {
+      "id": 314663031,
+      "src": "468aff76571a",
+      "ja": "{angryA}クソ、あのドアはもうだめだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314663032,
+      "src": "62761cf29038",
+      "ja": "壊れたはしご",
+      "status": "Machine"
+    },
+    {
+      "id": 314663033,
+      "src": "df0663641d3e",
+      "ja": "はしご",
+      "status": "Machine"
+    },
+    {
+      "id": 314663034,
+      "src": "7d97d378b629",
+      "ja": "排水溝の蓋",
+      "status": "Machine"
+    },
+    {
+      "id": 314663035,
+      "src": "987da7150a9d",
+      "ja": "拾う",
+      "status": "Machine"
+    },
+    {
+      "id": 314663036,
+      "src": "f5671623bc42",
+      "ja": "{angryA}クソ、届かない。",
+      "status": "Machine"
+    },
+    {
+      "id": 314663037,
+      "src": "3fe5bd96d2bf",
+      "ja": "{thinkingB}あれは絶対に届かない。",
+      "status": "Machine"
+    },
+    {
+      "id": 314663038,
+      "src": "07442bf5d909",
+      "ja": "こじ開ける",
+      "status": "Machine"
+    },
+    {
+      "id": 314663039,
+      "src": "786077aaad64",
+      "ja": "{fearD}うぐっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 314663040,
+      "src": "244a54db82c9",
+      "ja": "{thinkingB}何だ？",
+      "status": "Machine"
+    },
+    {
+      "id": 314663041,
+      "src": "fdc6c401a55d",
+      "ja": "{thinkingB}この鉄格子は頑丈すぎる。",
+      "status": "Machine"
+    },
+    {
+      "id": 314663042,
+      "src": "8e551de10e91",
+      "ja": "{angryA}くっ。これじゃ、この鉄格子はこじ開けられない。",
+      "status": "Machine"
+    },
+    {
+      "id": 314663043,
+      "src": "1889f1089f34",
+      "ja": "{angryA}それはもう試した。",
+      "status": "Machine"
+    },
+    {
+      "id": 314663044,
+      "src": "5098574eb64b",
+      "ja": "通り抜ける",
+      "status": "Machine"
+    },
+    {
+      "id": 314663045,
+      "src": "add97cab7aa7",
+      "ja": "出口かもしれない。だが、あれだけの化け物を一人で相手にするのは無理だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314663046,
+      "src": "958fe43cace8",
+      "ja": "あのトンネルを通れるようにする方法を探さないと。",
+      "status": "Machine"
+    },
+    {
+      "id": 314663047,
+      "src": "b6125402e98a",
+      "ja": "そろそろ行くか。",
+      "status": "Machine"
+    },
+    {
+      "id": 314663048,
+      "src": "e30c64830c4d",
+      "ja": "{thinkingA}排水管か何かみたいだな。",
+      "status": "Machine"
+    },
+    {
+      "id": 314663049,
+      "src": "cef83f06aaa0",
+      "ja": "{normalD}排水管だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314663050,
+      "src": "cc67291f7760",
+      "ja": "もっとましな最期を迎えるべきだったよ、じいさん。",
+      "status": "Machine"
+    },
+    {
+      "id": 314663051,
+      "src": "a1eca80f880d",
+      "ja": "クソ、チャック。本当にすまない。",
+      "status": "Machine"
+    },
+    {
+      "id": 314663052,
+      "src": "bd5c1d00b548",
+      "ja": "一人きりってわけか。",
+      "status": "Machine"
+    },
+    {
+      "id": 314663053,
+      "src": "388bde842490",
+      "ja": "ここは静かだな。一人きりになるのは初めてだ……この騒ぎが始まってから。",
+      "status": "Machine"
+    },
+    {
+      "id": 314663054,
+      "src": "427cfcbfa1d0",
+      "ja": "ネズミの死骸",
+      "status": "Machine"
+    },
+    {
+      "id": 314663055,
+      "src": "6ccaa6415b5e",
+      "ja": "死体",
+      "status": "Machine"
+    },
+    {
+      "id": 314663056,
+      "src": "bb8b4c33ff1d",
+      "ja": "銃",
+      "status": "Machine"
+    },
+    {
+      "id": 314663057,
+      "src": "0c9618e9849a",
+      "ja": "看板",
+      "status": "Machine"
+    },
+    {
+      "id": 314663058,
+      "src": "8b862ba45dce",
+      "ja": "取る",
+      "status": "Machine"
+    },
+    {
+      "id": 314663059,
+      "src": "0e71303b4bba",
+      "ja": "見る",
+      "status": "Machine"
+    },
+    {
+      "id": 314663060,
+      "src": "660b4a5e5ba8",
+      "ja": "{angryC}放せ、ちくしょう！",
+      "status": "Machine"
+    },
+    {
+      "id": 314663061,
+      "src": "370b1416608d",
+      "ja": "撃つ",
+      "status": "Machine"
+    },
+    {
+      "id": 314663062,
+      "src": "4c1371f2129a",
+      "ja": "{fearC}クソッ！",
+      "status": "Machine"
+    },
+    {
+      "id": 314663063,
+      "src": "50f7576a0601",
+      "ja": "{fearB}これじゃだめだ！",
+      "status": "Machine"
+    },
+    {
+      "id": 314663064,
+      "src": "07442bf5d909",
+      "ja": "こじ開ける",
+      "status": "Machine"
+    },
+    {
+      "id": 314663065,
+      "src": "ed077f3d8125",
+      "ja": "開ける",
+      "status": "Machine"
+    },
+    {
+      "id": 314663066,
+      "src": "e4774b98d29e",
+      "ja": "{normalB}鍵がかかってる。",
+      "status": "Machine"
+    },
+    {
+      "id": 314663067,
+      "src": "e4774b98d29e",
+      "ja": "{normalB}鍵がかかってる。",
+      "status": "Machine"
+    },
+    {
+      "id": 314663068,
+      "src": "370b1416608d",
+      "ja": "撃つ",
+      "status": "Machine"
+    },
+    {
+      "id": 314663069,
+      "src": "0e71303b4bba",
+      "ja": "見る",
+      "status": "Machine"
+    },
+    {
+      "id": 314663070,
+      "src": "8ab84cca8513",
+      "ja": "{fearC}届かない！",
+      "status": "Machine"
+    },
+    {
+      "id": 314663071,
+      "src": "0e71303b4bba",
+      "ja": "見る",
+      "status": "Machine"
+    },
+    {
+      "id": 314663072,
+      "src": "ed7db801e4ec",
+      "ja": "{thinkinga}やめておこう。{normalb}銃声でウォーカーが余計に集まるだけだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314663073,
+      "src": "c1a3530e0b35",
+      "ja": "{Body-B}{DisgustA}なんてこった……",
+      "status": "Machine"
+    },
+    {
+      "id": 314663074,
+      "src": "faa50d8f9ea0",
+      "ja": "{angryA}クソッ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314663075,
+      "src": "dc8659db6d41",
+      "ja": "入る",
+      "status": "Machine"
+    },
+    {
+      "id": 314663076,
+      "src": "ed077f3d8125",
+      "ja": "開ける",
+      "status": "Machine"
+    },
+    {
+      "id": 314663077,
+      "src": "ed077f3d8125",
+      "ja": "開ける",
+      "status": "Machine"
+    },
+    {
+      "id": 314663078,
+      "src": "ed077f3d8125",
+      "ja": "開ける",
+      "status": "Machine"
+    },
+    {
+      "id": 314663079,
+      "src": "07442bf5d909",
+      "ja": "こじ開ける",
+      "status": "Machine"
+    },
+    {
+      "id": 314663080,
+      "src": "e4774b98d29e",
+      "ja": "{normalB}鍵がかかってる。",
+      "status": "Machine"
+    },
+    {
+      "id": 314663081,
+      "src": "5d6bd3f3968f",
+      "ja": "{thinkingB}奥に何かありそうだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314663082,
+      "src": "372f6ab2ad60",
+      "ja": "{thinkingB}あれじゃ、ここから出る道は見つかりそうにない。",
+      "status": "Machine"
+    },
+    {
+      "id": 314663083,
+      "src": "0b330841cf36",
+      "ja": "{normalD}ただの看板だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314663084,
+      "src": "e5c3bfd62734",
+      "ja": "{angryA}それはもう試した！\u3000びくともしない。",
+      "status": "Machine"
+    },
+    {
+      "id": 314663085,
+      "src": "030602bc32f0",
+      "ja": "{fearB}クソ、折れた！",
+      "status": "Machine"
+    },
+    {
+      "id": 314663086,
+      "src": "468aff76571a",
+      "ja": "{angryA}クソ、あのドアはもうだめだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314663087,
+      "src": "3eed145eb3ae",
+      "ja": "{angryA}鍵がかかってる。{angryB}クソ、最高だな。",
+      "status": "Machine"
+    },
+    {
+      "id": 314663088,
+      "src": "1889f1089f34",
+      "ja": "{angryA}それはもう試した。",
+      "status": "Machine"
+    },
+    {
+      "id": 314663089,
+      "src": "8e551de10e91",
+      "ja": "{angryA}くっ。これじゃ、この鉄格子はこじ開けられない。",
+      "status": "Machine"
+    },
+    {
+      "id": 314663090,
+      "src": "fdc6c401a55d",
+      "ja": "{thinkingB}この鉄格子は頑丈すぎる。",
+      "status": "Machine"
+    },
+    {
+      "id": 314663091,
+      "src": "786077aaad64",
+      "ja": "{fearD}うぐっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 314663092,
+      "src": "244a54db82c9",
+      "ja": "{thinkingB}何だ？",
+      "status": "Machine"
+    },
+    {
+      "id": 314663093,
+      "src": "3fe5bd96d2bf",
+      "ja": "{thinkingB}あれは絶対に届かない。",
+      "status": "Machine"
+    },
+    {
+      "id": 314663094,
+      "src": "f5671623bc42",
+      "ja": "{angryA}クソ、届かない。",
+      "status": "Machine"
+    },
+    {
+      "id": 314663095,
+      "src": "0e71303b4bba",
+      "ja": "見る",
+      "status": "Machine"
+    },
+    {
+      "id": 314663096,
+      "src": "3eed145eb3ae",
+      "ja": "{angryA}鍵がかかってる。{angryB}クソ、最高だな。",
+      "status": "Machine"
+    }
+  ]
+}

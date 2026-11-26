@@ -1,0 +1,289 @@
+{
+  "schema": 1,
+  "set": "WalkingDead101",
+  "landb": "hershelsfarm_kenny_english.landb",
+  "entries": [
+    {
+      "id": 308379649,
+      "src": "22671a9fba1f",
+      "ja": "やあ、ええと、ケニー。",
+      "status": "Machine"
+    },
+    {
+      "id": 308379650,
+      "src": "36cd0d2b8308",
+      "ja": "やあ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308379651,
+      "src": "580684f8909e",
+      "ja": "よう。",
+      "status": "Machine"
+    },
+    {
+      "id": 308379652,
+      "src": "bd64acfbdeaa",
+      "ja": "{happyA}{body-A}何か手伝おうか？",
+      "status": "Machine"
+    },
+    {
+      "id": 308379653,
+      "src": "a6e9cae05a00",
+      "ja": "{normalD}家族はどうしてる？",
+      "status": "Machine"
+    },
+    {
+      "id": 308379654,
+      "src": "11f103298500",
+      "ja": "{thinkingA}で、あんたたち家族はこれからどうするんだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 308379655,
+      "src": "e3a5d71a27f7",
+      "ja": "{happyA}じゃあな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308379656,
+      "src": "b627f02bce58",
+      "ja": "何か手伝おうか？",
+      "status": "Machine"
+    },
+    {
+      "id": 308379657,
+      "src": "7d10c096f8d5",
+      "ja": "息子さんはどうだい？",
+      "status": "Machine"
+    },
+    {
+      "id": 308379658,
+      "src": "66259d12eb6a",
+      "ja": "これからどうする？",
+      "status": "Machine"
+    },
+    {
+      "id": 308379659,
+      "src": "09cf04fd3167",
+      "ja": "{happyA}{body-B}そっちこそ、手助けが要るんじゃねえか？",
+      "status": "Machine"
+    },
+    {
+      "id": 308379660,
+      "src": "d56757c9299c",
+      "ja": "{normalB}いや、一人で何とかなる。",
+      "status": "Machine"
+    },
+    {
+      "id": 308379661,
+      "src": "79b27bddd0d6",
+      "ja": "{thinkingA}どういう意味だ？",
+      "status": "Machine"
+    },
+    {
+      "id": 308379662,
+      "src": "999812b0c308",
+      "ja": "{normalA}あの女の子の面倒を見ることさ。{sadA}ちゃんとわかってやってんのか？\u3000自分の子はいるのか？",
+      "status": "Machine"
+    },
+    {
+      "id": 308379664,
+      "src": "6c61fe498281",
+      "ja": "黙っている",
+      "status": "Machine"
+    },
+    {
+      "id": 308379665,
+      "src": "317c67561cb7",
+      "ja": "{normalD}いや、いや。子どもは……いない。",
+      "status": "Machine"
+    },
+    {
+      "id": 308379666,
+      "src": "d5381f20da4f",
+      "ja": "{normalB}何とかやれてると思う。{angryA}あの子を守れてさえいれば、それで十分だろう。",
+      "status": "Machine"
+    },
+    {
+      "id": 308379667,
+      "src": "24e3401f8961",
+      "ja": "{happyA}自分が何をしてるのか、さっぱりわからないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308379668,
+      "src": "6e1cfd56181c",
+      "ja": "{happyB}欲しかったってわけか。",
+      "status": "Machine"
+    },
+    {
+      "id": 308379669,
+      "src": "330aaf538fed",
+      "ja": "{thinkingA}まあ、な。",
+      "status": "Machine"
+    },
+    {
+      "id": 308379670,
+      "src": "3bed6ea356a2",
+      "ja": "子どもはいない。",
+      "status": "Machine"
+    },
+    {
+      "id": 308379671,
+      "src": "8fdeb39bb5f0",
+      "ja": "何とかやってる。",
+      "status": "Machine"
+    },
+    {
+      "id": 308379672,
+      "src": "38a38df04a69",
+      "ja": "さっぱりわからない。",
+      "status": "Machine"
+    },
+    {
+      "id": 308379673,
+      "src": "2eef67ec352d",
+      "ja": "{fearA}あんな化け物どもがうろついてるんだ、まあ、確かにそれで十分かもな。{thinkingA}だが、自分に聞いてみな。{sadA}もしあの子の親が現れなかったら、それ以上のことをしてやれる男なのかってな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308379674,
+      "src": "1087380d2714",
+      "ja": "{thinkingA}覚えておくよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308379675,
+      "src": "58dfb573d62f",
+      "ja": "{happyA}少なくとも正直だな。{disgustA}クソ、ダックが生まれたときの俺よりよっぽどましだぜ。{happyB}そのうちわかるさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308379676,
+      "src": "a406e93388eb",
+      "ja": "{normalC}まあ、どっちにしろ、あの子はいい子だ。{fearA}ここに来るまでに、イカれたクソみてえなもんを山ほど見たぜ。あんな天使みたいな子がおかしくなっちまうようなやつをな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308379677,
+      "src": "d56757c9299c",
+      "ja": "{normalB}いや、一人で何とかなる。",
+      "status": "Machine"
+    },
+    {
+      "id": 308379678,
+      "src": "69a02caef8ec",
+      "ja": "{sadA}元気だと思うぜ。{normalB}カーチャの妹がメンフィスにいてな、会いに行った帰りだったんだ。{disgustA}ガソリンスタンドにいたら、どっかの野郎がうちの坊主につかみかかってきやがった。",
+      "status": "Machine"
+    },
+    {
+      "id": 308379679,
+      "src": "6c8b32785ede",
+      "ja": "{fearA}さらわれるのかと思った。ものの二秒であのクソ野郎に飛びかかって……{happyB}なんてこった。{normalC}俺がその場にいて運がよかったぜ。ハーシェルのところにたどり着くまでに、死体をさんざん見た。{angryA}だが、うちはタフな家族なんだ、リー。何が来たってビクともしねえよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308379680,
+      "src": "51785929b23d",
+      "ja": "{happyB}元気にやってるぜ。気にかけてくれてありがとよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308379681,
+      "src": "b66d7f8a0316",
+      "ja": "{angryA}ローダーデールに戻って、この騒ぎが片づくのを待つさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308379682,
+      "src": "6047ff4e9334",
+      "ja": "{happyA}俺は漁師でな、サバだのシイラだの、食いついて金になるもんなら何でも獲る。{disgustA}カーチャはあんまり乗り気じゃねえだろうが、{happyA}船もそう悪くはねえぜ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308379683,
+      "src": "fad82953591f",
+      "ja": "{normalD}船を持ってるのか？",
+      "status": "Machine"
+    },
+    {
+      "id": 308379684,
+      "src": "4373f22e2ffd",
+      "ja": "{normalA}政府がワクチンを配りはじめて、州兵が仕事をするさ。{thinkingA}万が一ひどいことになっても、俺の船に乗って逃げりゃいい。",
+      "status": "Machine"
+    },
+    {
+      "id": 308379685,
+      "src": "b66d7f8a0316",
+      "ja": "{angryA}ローダーデールに戻って、この騒ぎが片づくのを待つさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308379686,
+      "src": "92a130f4278c",
+      "ja": "やあ、ケニー、調子はどうだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 308379687,
+      "src": "6eaba6ac4f20",
+      "ja": "ああ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308379688,
+      "src": "c5bf8060cb96",
+      "ja": "何か持ってこようか？",
+      "status": "Machine"
+    },
+    {
+      "id": 308379689,
+      "src": "1006c4fe114a",
+      "ja": "大丈夫だ、ありがとよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308379690,
+      "src": "f8e9e235c329",
+      "ja": "じゃあな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308379691,
+      "src": "7d10c096f8d5",
+      "ja": "息子さんはどうだい？",
+      "status": "Machine"
+    },
+    {
+      "id": 308379692,
+      "src": "50f55eada4d0",
+      "ja": "なかなかいい奴みたいだな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308379693,
+      "src": "6a0fced815bc",
+      "ja": "トラックをいじってるな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308379694,
+      "src": "0e71303b4bba",
+      "ja": "見る",
+      "status": "Machine"
+    },
+    {
+      "id": 308379695,
+      "src": "69972e7229c1",
+      "ja": "話す",
+      "status": "Machine"
+    },
+    {
+      "id": 308379696,
+      "src": "a406e93388eb",
+      "ja": "{normalC}まあ、どっちにしろ、あの子はいい子だ。{fearA}ここに来るまでに、イカれたクソみてえなもんを山ほど見たぜ。あんな天使みたいな子がおかしくなっちまうようなやつをな。",
+      "status": "Machine"
+    }
+  ]
+}

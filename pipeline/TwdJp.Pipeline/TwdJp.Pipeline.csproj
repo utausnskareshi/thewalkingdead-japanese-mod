@@ -1,0 +1,23 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <ProjectReference Include="..\TwdJp.Formats\TwdJp.Formats.csproj" />
+    <ProjectReference Include="..\TwdJp.Core\TwdJp.Core.csproj" />
+  </ItemGroup>
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <!--
+    CLI の判定（引数の解析・文字集合・取り込みの条件・出力先の確かめ など）を TwdJp.Tests から直接試せるようにする。
+    クラスは internal のままにして、公開の API を増やさない（cli-16）。
+  -->
+  <ItemGroup>
+    <InternalsVisibleTo Include="TwdJp.Tests" />
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,847 @@
+{
+  "schema": 1,
+  "set": "WalkingDead203",
+  "landb": "env_hardwarestoreexterioryardafternoon_english.landb",
+  "entries": [
+    {
+      "id": 358957058,
+      "src": "f88fdca22c50",
+      "ja": "{angryB}――それで、俺たちの信頼は{thinkingA}どう報われた？\u3000{surpriseB}裏切りでか……？\u3000{thinkingB}欺きでか……？",
+      "status": "Machine"
+    },
+    {
+      "id": 358957059,
+      "src": "220b893674e0",
+      "ja": "{thinkingA}盗みでだ！",
+      "status": "Machine"
+    },
+    {
+      "id": 358957060,
+      "src": "155a338de4b1",
+      "ja": "{sadB}何を企んでたにしろ、{angryA}それはもう終わりだ……{thinkingA}おしまいだ。{thinkingB}問題から逃げてばかりはいられない。{angryB}厳しくなったからって、さっさと出ていくわけにはいかない……{surpriseB}厳しくない場所なんか、{disgustB}どこにもないんだからな。今の俺たちには、{thinkingA}厳しさしかない。{angryA}そのクソ頭に叩き込んでおけ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358957061,
+      "src": "5b40709e679f",
+      "ja": "{disgustB}このルークは、もう{thinkingB}お前たちを助けられない……{fearA}自分で自分を助けるしかないんだ……{sadB}俺がお前たちを許す強さを見つけられるよう、{angryA}手を貸してもらおう。",
+      "status": "Machine"
+    },
+    {
+      "id": 358957062,
+      "src": "284943214535",
+      "ja": "{angryB}手始めに……もう一台がどこにあるか、{angryA}教えてもらおうか。",
+      "status": "Machine"
+    },
+    {
+      "id": 358957063,
+      "src": "e8932b5f42e6",
+      "ja": "{surpriseA}三つ数える。{angryD}それまでにトランシーバーをこの手に渡さなきゃ、{thinkingA}もっと面倒なことになるぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358957064,
+      "src": "4b18c686842c",
+      "ja": "{angryC}……ひとつ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358957065,
+      "src": "d75cf82e31c3",
+      "ja": "{angryB}……ふたつ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358957066,
+      "src": "ff46ff904cce",
+      "ja": "……みっ――",
+      "status": "Machine"
+    },
+    {
+      "id": 358957067,
+      "src": "1cafa3d93d7e",
+      "ja": "{happya}もういいさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358957068,
+      "src": "9423e51b595d",
+      "ja": "{normalB}悪かったな……{thinkingA}自分でも何を考えてたんだか{happyA}わからねえ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358957069,
+      "src": "bab603d33337",
+      "ja": "{angryB}みっつ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358957070,
+      "src": "8556c019af5b",
+      "ja": "{normalA}……へっ。クソ野郎。",
+      "status": "Machine"
+    },
+    {
+      "id": 358957071,
+      "src": "728628804ffd",
+      "ja": "{surpriseC}やめて！",
+      "status": "Machine"
+    },
+    {
+      "id": 358957072,
+      "src": "e443653e6718",
+      "ja": "{fearB}あの人を止めて！\u3000誰か{surpriseB}止めて！\u3000{angryC}放して！",
+      "status": "Machine"
+    },
+    {
+      "id": 358957073,
+      "src": "6527a08b7188",
+      "ja": "{fearB}やめなさい！\u3000クレメンタイン、{surpriseB}手を貸してくれ！",
+      "status": "Machine"
+    },
+    {
+      "id": 358957074,
+      "src": "c8758f9b50cd",
+      "ja": "{fearB}いや！\u3000やめて！\u3000{surpriseC}ケニー！\u3000ケニー！",
+      "status": "Machine"
+    },
+    {
+      "id": 358957079,
+      "src": "b955f1c917b3",
+      "ja": "{fearC}いや！\u3000や……やめて！",
+      "status": "Machine"
+    },
+    {
+      "id": 358957080,
+      "src": "f2d283f9c441",
+      "ja": "{thinkingA}下がれ！\u3000全員、{angryC}とっとと下がりやがれ！",
+      "status": "Machine"
+    },
+    {
+      "id": 358957082,
+      "src": "b0d3e839e01e",
+      "ja": "［サリタを押さえる］",
+      "status": "Machine"
+    },
+    {
+      "id": 358957083,
+      "src": "c38b473f7984",
+      "ja": "［ケニーを助ける］",
+      "status": "Machine"
+    },
+    {
+      "id": 358957084,
+      "src": "47c80537c772",
+      "ja": "このクソガキ……",
+      "status": "Machine"
+    },
+    {
+      "id": 358957085,
+      "src": "0710d30bcb05",
+      "ja": "うっ！\u3000うう……",
+      "status": "Machine"
+    },
+    {
+      "id": 358957086,
+      "src": "fe8e81095342",
+      "ja": "もうやめて、ビル！\u3000お願い！",
+      "status": "Machine"
+    },
+    {
+      "id": 358957087,
+      "src": "01e2d8912e8c",
+      "ja": "今夜は、お前たちみんな夕飯抜きだ。腹をすかせりゃ、少しはものの見方も変わるだろう……明日、もう一度やり直しだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358957089,
+      "src": "cceb6949605f",
+      "ja": "わたしが持ってる。",
+      "status": "Machine"
+    },
+    {
+      "id": 358957090,
+      "src": "468d50a2e516",
+      "ja": "{fearA}わたしが持って――",
+      "status": "Machine"
+    },
+    {
+      "id": 358957091,
+      "src": "562bd6293031",
+      "ja": "{fearA}俺が持ってる、ここだ！",
+      "status": "Machine"
+    },
+    {
+      "id": 358957092,
+      "src": "163f2f2c5839",
+      "ja": "なくしたんじゃない？",
+      "status": "Machine"
+    },
+    {
+      "id": 358957093,
+      "src": "50f2549d8556",
+      "ja": "{fearA}ここにある。{thinkingA}俺が持ってるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358957098,
+      "src": "3d0ad3af2776",
+      "ja": "{fearB}ルーク、捕まっちゃったんだ……",
+      "status": "Machine"
+    },
+    {
+      "id": 358957100,
+      "src": "fe1228ca4a89",
+      "ja": "{fearA}どうなってるの？",
+      "status": "Machine"
+    },
+    {
+      "id": 358957101,
+      "src": "411ef176a89b",
+      "ja": "{sadC}お願いぃ……！",
+      "status": "Machine"
+    },
+    {
+      "id": 358957102,
+      "src": "30bd1d9f23a7",
+      "ja": "{fearB}お願い！\u3000お願いだからやめて……！",
+      "status": "Machine"
+    },
+    {
+      "id": 358957103,
+      "src": "a129a702922a",
+      "ja": "{sadB}いや、いや、いや……！",
+      "status": "Machine"
+    },
+    {
+      "id": 358957104,
+      "src": "ca08676b1164",
+      "ja": "{SadA}それに、ボニーなら{DisgustA}別の夜にだって手を貸せるだろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358957106,
+      "src": "2dd7848560d5",
+      "ja": "ボニーが言うには、放送設備を動かせれば、囲いから出してくれるってさ。音が聞こえたらすぐ駆けつけて、俺たちを逃がしてくれる。",
+      "status": "Machine"
+    },
+    {
+      "id": 358957107,
+      "src": "c84a570b5c58",
+      "ja": "{ThinkingA}何の話？",
+      "status": "Machine"
+    },
+    {
+      "id": 358957108,
+      "src": "83c4d7918484",
+      "ja": "{ThinkingA}ああ、でも今は、{SadA}ボコボコにされた奴がいるし、{ThinkingB}サリタは何もできる状態じゃねえし、{SadA}俺だってクソみてえなざまだ。{ThinkingA}なあ、休んだほうがいい。{Normal}焦らずじっくり構えて、{SadB}隙ができるのを待つべきだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358957109,
+      "src": "2eb0d94431f1",
+      "ja": "{ThinkingA}ボニーは何て？",
+      "status": "Machine"
+    },
+    {
+      "id": 358957110,
+      "src": "c350e193a79e",
+      "ja": "{ThinkingA}よくはねえよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358957111,
+      "src": "58733c410bec",
+      "ja": "危ねえだと？\u3000あのクソ野郎が今何をしたか見ただろ？\u3000いいか、作戦はうまくいく。何も変える必要はねえ。準備はできてる。一番難しいとこはもう済んだんだ。あいつは完全にイカれてる。次に何をしでかすか、わかったもんじゃねえ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358957112,
+      "src": "adb245621ee9",
+      "ja": "ボニーが、今夜手を貸してくれるってさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358957113,
+      "src": "96424cf8fc4e",
+      "ja": "{Normal}よかったじゃない。",
+      "status": "Machine"
+    },
+    {
+      "id": 358957115,
+      "src": "1b2df808e46b",
+      "ja": "{AngryA}待つなんてごめんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358957118,
+      "src": "c4fbc66aa09d",
+      "ja": "{Normal}外には何もねえよ、みんな。{ThinkingA}ほんとだって、見てきたんだ！\u3000{SadA}食い物もねえし、物資もねえ。{SadB}何もかも取り尽くされてる。",
+      "status": "Machine"
+    },
+    {
+      "id": 358957119,
+      "src": "a227cb3993ed",
+      "ja": "{ThinkingA}俺はただ、{ThinkingB}冷静に考えようって言ってるんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358957120,
+      "src": "b0ac9a9dfade",
+      "ja": "冷静に考えた結果がこれだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358957121,
+      "src": "4b5e0032c4f8",
+      "ja": "{ThinkingB}俺が言ってるのは、そういうことだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358957122,
+      "src": "180b2af9c35a",
+      "ja": "{SadA}今は、とても動ける状態じゃねえ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358957123,
+      "src": "99a7e03a70bf",
+      "ja": "クソッ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358957124,
+      "src": "750c18a4c0ff",
+      "ja": "{ThinkingA}できる限り容体を安定させて、{Normal}傷を洗い、{ThinkingA}腫れも少し引かせた。{SadA}包帯もできるだけのことはした……だが、目を覚ますまでは……{SadB}脳に損傷があるかどうかわからない。",
+      "status": "Machine"
+    },
+    {
+      "id": 358957125,
+      "src": "d700dd067b87",
+      "ja": "{SadA}眼窩がつぶれている……{SadB}目は、望みが薄いだろう……",
+      "status": "Machine"
+    },
+    {
+      "id": 358957127,
+      "src": "1de8e1edfa5f",
+      "ja": "{FearA}ケニーは大丈夫なの？",
+      "status": "Machine"
+    },
+    {
+      "id": 358957129,
+      "src": "ffcd433b5619",
+      "ja": "{SadA}会ってもいい？",
+      "status": "Machine"
+    },
+    {
+      "id": 358957130,
+      "src": "ef1e9c6fb4aa",
+      "ja": "{SadA}それは……やめておいたほうがいい。",
+      "status": "Machine"
+    },
+    {
+      "id": 358957132,
+      "src": "5b543c2c124a",
+      "ja": "{SadA}最善を尽くしているよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358957133,
+      "src": "cd65bb692b46",
+      "ja": "{ThinkingA}ちゃんと治してよ……{SadA}絶対に。",
+      "status": "Machine"
+    },
+    {
+      "id": 358957134,
+      "src": "918dfbf547db",
+      "ja": "あいつの具合は？",
+      "status": "Machine"
+    },
+    {
+      "id": 358957136,
+      "src": "04a7de91ad42",
+      "ja": "{Normal}先生があっちで手当てしてる。{SadA}よくなさそうだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358957137,
+      "src": "5b55bf2e058b",
+      "ja": "{FearA}ケニーはどこ？",
+      "status": "Machine"
+    },
+    {
+      "id": 358957139,
+      "src": "24ed54f6a867",
+      "ja": "{ThinkingA}今すぐ出なきゃ。{SadA}このままじゃ、悪くなる一方だよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358957141,
+      "src": "48f98211e5da",
+      "ja": "{ThinkingA}みんな、ケガしてる。{SadA}みんな、疲れてる。{FearA}やめたほうがいい。",
+      "status": "Machine"
+    },
+    {
+      "id": 358957142,
+      "src": "ebf8998ba867",
+      "ja": "{ThinkingA}待ったほうがいい。",
+      "status": "Machine"
+    },
+    {
+      "id": 358957143,
+      "src": "6d1aebd243dc",
+      "ja": "{SadA}どうだろうな、みんな……{ThinkingA}ルークの言うことにも一理ある。{SadA}待ったほうがいいかもしれねえ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358957144,
+      "src": "40076a0a5578",
+      "ja": "{SurpriseA}うっ。痛たた……{PainA}もう、{AngryA}最悪。",
+      "status": "Machine"
+    },
+    {
+      "id": 358957145,
+      "src": "91a83d35a263",
+      "ja": "{Normal}よし、いいか……{ThinkingA}あえて反対の立場で言ってるだけかもしれねえけど、もし……{Normal}ちくしょう、もしみんなが本気で今夜行くつもりなら、{ThinkingA}そろそろ話し合わなきゃならねえ……{SadA}何人か置いていくことをな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358957146,
+      "src": "6d5f69f6ca5d",
+      "ja": "{ThinkingB}ほかに方法はねえんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358957147,
+      "src": "c494e5e3e179",
+      "ja": "{SadA}俺だって気に入らねえよ。{ThinkingA}でもな、これが現実なんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358957148,
+      "src": "043b639d81d7",
+      "ja": "{SurpriseB}だめよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 358957149,
+      "src": "faec7cab6612",
+      "ja": "{AngryA}ふざけんじゃないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358957150,
+      "src": "70ec7ad6cdf0",
+      "ja": "{AngryB}何言ってんの？",
+      "status": "Machine"
+    },
+    {
+      "id": 358957151,
+      "src": "9c6288872224",
+      "ja": "{ThinkingB}いや、別に……{SadA}た、ただ考えを口にしているだけだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358957152,
+      "src": "c77d5c3764fb",
+      "ja": "{AngryA}あの人を置いていくなんて、絶対にだめ！",
+      "status": "Machine"
+    },
+    {
+      "id": 358957153,
+      "src": "b128e7040a05",
+      "ja": "{ThinkingB}では、全員の命を危険にさらせというのかね？",
+      "status": "Machine"
+    },
+    {
+      "id": 358957154,
+      "src": "fd7f9977f077",
+      "ja": "{ThinkingB}ケニーと私がここにいるのは、{DisgustA}あなたたちのせいなのよ……{SadA}なのに今度は、私たちを置いていくつもりなのね。",
+      "status": "Machine"
+    },
+    {
+      "id": 358957155,
+      "src": "9fe855624e2b",
+      "ja": "{NormalA}今夜出る……{ThinkingA}計画は変えねえ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358957156,
+      "src": "68b6e08e85b6",
+      "ja": "{SadA}タフな野郎が、みんなの前で{ThinkingA}ボコボコにされるかよ？",
+      "status": "Machine"
+    },
+    {
+      "id": 358957157,
+      "src": "936e50fa5c9b",
+      "ja": "{FearA}俺は大丈夫だよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358957158,
+      "src": "be5ab54fe74d",
+      "ja": "あんた、本当にタフな野郎だな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358957159,
+      "src": "87ef5dce4c69",
+      "ja": "{NormalA}お前、大丈夫か？",
+      "status": "Machine"
+    },
+    {
+      "id": 358957160,
+      "src": "58e17e469238",
+      "ja": "{SadA}お前のせいじゃねえ。いいな？",
+      "status": "Machine"
+    },
+    {
+      "id": 358957161,
+      "src": "f89ba9f03620",
+      "ja": "{SadB}だから、自分を責めるんじゃねえぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358957163,
+      "src": "a15ad3c7a885",
+      "ja": "{NormalA}大丈夫だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358957165,
+      "src": "563c17006967",
+      "ja": "{HappyA}無事でよかった……",
+      "status": "Machine"
+    },
+    {
+      "id": 358957166,
+      "src": "6a67af04e875",
+      "ja": "{NormalA}俺もだ……{SadA}これを無事って言えるならな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358957168,
+      "src": "1e68bd2117ee",
+      "ja": "{FearA}本当に行けそう？",
+      "status": "Machine"
+    },
+    {
+      "id": 358957169,
+      "src": "9ef024814fb6",
+      "ja": "{HappyB}ああ、こんなのどうってことねえ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358957170,
+      "src": "8848cb6ca0f6",
+      "ja": "{NormalA}俺たちは大丈夫だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358957172,
+      "src": "b4ca361b505c",
+      "ja": "{ThinkingB}世の中は不公平なんだよ、クレム。{SadB}ひでえ状況で、できるだけのことをしようとしてるだけだ。{SadA}誰もケニーを置いていきたくなんかねえよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358957173,
+      "src": "190d34033f6b",
+      "ja": "{FearA}だめ！\u3000{AngryA}ケニーは置いていかない！",
+      "status": "Machine"
+    },
+    {
+      "id": 358957174,
+      "src": "27068f888ec9",
+      "ja": "{DisgustA}そんなの不公平だよ。{AngryA}みんな一緒じゃなきゃ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358957175,
+      "src": "05d0d5663cdb",
+      "ja": "{ThinkingA}ありがとな、クレム。{SadA}そんな……そんな必要はねえよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358957176,
+      "src": "b4a6e8a457b8",
+      "ja": "{AngryA}だったら、わたしも行かない！",
+      "status": "Machine"
+    },
+    {
+      "id": 358957178,
+      "src": "4e88076c2c59",
+      "ja": "{ThinkingA}そうか、{SadA}けど……残る必要はねえよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358957180,
+      "src": "34f60c8f64c7",
+      "ja": "{SadB}そんなの不公平だよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 358957181,
+      "src": "9ad3e388ce8a",
+      "ja": "{FearA}何か方法を考えようよ！\u3000{SadA}ね、{ThinkingB}だから……",
+      "status": "Machine"
+    },
+    {
+      "id": 358957183,
+      "src": "71d3bb12ed84",
+      "ja": "{SadA}ケニーなら、行けって言うよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358957184,
+      "src": "1419ecedcef6",
+      "ja": "{ThinkingA}まあ、そんなとこだな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358957185,
+      "src": "0d1d268f1783",
+      "ja": "{SurpriseA}どうしてそんなことが言えるの！？\u3000{ThinkingB}ケニーがあなたのために、あれだけのことをしてくれたのに。",
+      "status": "Machine"
+    },
+    {
+      "id": 358957186,
+      "src": "dd443db10449",
+      "ja": "{SadA}話せたら、ケニーはきっとそう言うよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358957187,
+      "src": "b5721819ed1b",
+      "ja": "{FearA}だから、ケニーはサリタに無事でいてほしいはずだよ……{SadB}みんなに無事でいてほしいはず。",
+      "status": "Machine"
+    },
+    {
+      "id": 358957188,
+      "src": "7651a307b00d",
+      "ja": "{ThinkingA}行ける……俺は行けるぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358957189,
+      "src": "78815544aba8",
+      "ja": "じゃあ、あとは誰かがあの放送設備を動かしに行けばいいんだな？\u3000っていうか、誰がそれをやるのか、一度も説明してくれてねえだろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358957190,
+      "src": "66e7578f6e23",
+      "ja": "今って、今すぐか？",
+      "status": "Machine"
+    },
+    {
+      "id": 358957191,
+      "src": "51dbcab42315",
+      "ja": "当たり前でしょ！",
+      "status": "Machine"
+    },
+    {
+      "id": 358957192,
+      "src": "e3da6991473b",
+      "ja": "こんなとこ、とっととおさらばするんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358957193,
+      "src": "f72cb0bd9929",
+      "ja": "わかったよ……じゃあ、どうするんだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 358957194,
+      "src": "634d0243d51c",
+      "ja": "待て、待て、ちょっと待てよ……",
+      "status": "Machine"
+    },
+    {
+      "id": 358957195,
+      "src": "6d983e99ba4c",
+      "ja": "作戦って、この子のことか？",
+      "status": "Machine"
+    },
+    {
+      "id": 358957198,
+      "src": "07b6bed516cf",
+      "ja": "気をつけてね！",
+      "status": "Machine"
+    },
+    {
+      "id": 358957199,
+      "src": "e0e2412e3ba1",
+      "ja": "はーい。",
+      "status": "Machine"
+    },
+    {
+      "id": 358957202,
+      "src": "b129df1b5a0d",
+      "ja": "完璧。",
+      "status": "Machine"
+    },
+    {
+      "id": 358957204,
+      "src": "73def5ad8089",
+      "ja": "カーヴァーの事務所で放送設備を動かしたら、また屋根に登って、倉庫に降りる。そこで落ち合うんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358957205,
+      "src": "cd5592e5e314",
+      "ja": "うん。",
+      "status": "Machine"
+    },
+    {
+      "id": 358957206,
+      "src": "a3d02414451e",
+      "ja": "もう一回言ってくれる？",
+      "status": "Machine"
+    },
+    {
+      "id": 358957208,
+      "src": "1cef24ff9e43",
+      "ja": "うん。わかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 358957210,
+      "src": "683b4e11d080",
+      "ja": "行こう。",
+      "status": "Machine"
+    },
+    {
+      "id": 358957212,
+      "src": "6622054b6e4a",
+      "ja": "持ち上げてもらわないとね。",
+      "status": "Machine"
+    },
+    {
+      "id": 358957214,
+      "src": "4b7cb8886227",
+      "ja": "なんでいつもわたしなの？",
+      "status": "Machine"
+    },
+    {
+      "id": 358957263,
+      "src": "7a3610a72b49",
+      "ja": "わたしが見つけたの。",
+      "status": "Machine"
+    },
+    {
+      "id": 358957264,
+      "src": "bce4fe208d1a",
+      "ja": "{fearA}もしかして、どこかで――",
+      "status": "Machine"
+    },
+    {
+      "id": 358957269,
+      "src": "1a7ee5cb7ae6",
+      "ja": "{disgustA}このこと、知ってたの？",
+      "status": "Machine"
+    },
+    {
+      "id": 358957275,
+      "src": "6eff3ed26308",
+      "ja": "あっちへ行け。",
+      "status": "Machine"
+    },
+    {
+      "id": 358957276,
+      "src": "4e86200e4e7c",
+      "ja": "ああ……そうみてえだな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358957277,
+      "src": "6ca30196508d",
+      "ja": "わからねえよ、クレム。",
+      "status": "Machine"
+    },
+    {
+      "id": 358957278,
+      "src": "bc040c8b962a",
+      "ja": "わたしが見つけ――",
+      "status": "Machine"
+    },
+    {
+      "id": 358957306,
+      "src": "fe8e81095342",
+      "ja": "もうやめて、ビル！\u3000お願い！",
+      "status": "Machine"
+    },
+    {
+      "id": 358957308,
+      "src": "01e2d8912e8c",
+      "ja": "今夜は、お前たちみんな夕飯抜きだ。腹をすかせりゃ、少しはものの見方も変わるだろう……明日、もう一度やり直しだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358957312,
+      "src": "39e45eebed7b",
+      "ja": "ビル！",
+      "status": "Machine"
+    },
+    {
+      "id": 358957313,
+      "src": "c751932a7587",
+      "ja": "うん……わかったよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358957314,
+      "src": "5d3a21fca4bc",
+      "ja": "よし、みんな、ついてこい。ボニー、お前は残れ。こいつらがこれ以上面倒を起こさないよう見張ってろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358957315,
+      "src": "6b299b77904f",
+      "ja": "ビル、壁が破られてる！",
+      "status": "Machine"
+    },
+    {
+      "id": 358957316,
+      "src": "1dbab409facf",
+      "ja": "カルロス、ケニーをできるだけ診てやって。動けるようにしてやらないと。今夜、ここを出るんだから。",
+      "status": "Machine"
+    },
+    {
+      "id": 358957317,
+      "src": "fa1a99fc3cee",
+      "ja": "今夜、ここを出るよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358957318,
+      "src": "072574416af9",
+      "ja": "ひでえ！\u3000やめろ！",
+      "status": "Machine"
+    },
+    {
+      "id": 358957319,
+      "src": "53ecdd2b58c1",
+      "ja": "嘘だろ……",
+      "status": "Machine"
+    },
+    {
+      "id": 358957320,
+      "src": "e88025c244e5",
+      "ja": "こんなことする必要ねえだろ、ビル！",
+      "status": "Machine"
+    },
+    {
+      "id": 358957321,
+      "src": "8a920e508c1b",
+      "ja": "ああ、なんてこった！",
+      "status": "Machine"
+    },
+    {
+      "id": 358957322,
+      "src": "ff78c4dd121f",
+      "ja": "トロイ、何とかしろよ！",
+      "status": "Machine"
+    }
+  ]
+}

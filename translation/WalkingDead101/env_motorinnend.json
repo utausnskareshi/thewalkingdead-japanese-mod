@@ -1,0 +1,1285 @@
+{
+  "schema": 1,
+  "set": "WalkingDead101",
+  "landb": "env_motorinnend_english.landb",
+  "entries": [
+    {
+      "id": 308473857,
+      "src": "ae5bb6d50c61",
+      "ja": "{NormalB}一か八か、賭けてみるしかないんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308473858,
+      "src": "c707c8a25ed4",
+      "ja": "ああ……向こうに友達がいるんだ。{ThinkingA}あいつらがあの街に閉じ込められてるかもしれないってのに、ここでじっとしてられないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308473859,
+      "src": "b824708276f6",
+      "ja": "{NormalB}俺、行かなきゃって思うんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308473860,
+      "src": "147a66f630d6",
+      "ja": "{NormalC}やあ、グレン。",
+      "status": "Machine"
+    },
+    {
+      "id": 308473861,
+      "src": "78459757c647",
+      "ja": "{ThinkingA}向こうで何が起きてるのか、誰にもわかってないらしい。{NormalC}数日前に俺たちが出たときは、どっちに転んでもおかしくない状況だった。",
+      "status": "Machine"
+    },
+    {
+      "id": 308473862,
+      "src": "94aea3e00642",
+      "ja": "……バンナは現在、ステージ9の壊滅的災害に指定されています。一方、内陸のアトランタは一時的にステージ8へ引き下げられましたが、全地区で襲撃や暴動が報告されています。市民の皆さんには現在、自宅にとどまるか、シャーロット、アトランタ、オーランドの各都市へ移動するよう勧告が出ています。自宅にとどまる方は、ラジオのそばで今後の指示をお待ちください。全市民の安全を確保するため、シャーロット、アトランタ、オーランドへの移動が必要となる場合があります……",
+      "status": "Machine"
+    },
+    {
+      "id": 308473863,
+      "src": "9ea58a438046",
+      "ja": "{SurpriseA}アトランタへか？",
+      "status": "Machine"
+    },
+    {
+      "id": 308473864,
+      "src": "dc09daeddb40",
+      "ja": "全郡で数えきれないほどの深刻な非常事態が発生しています。ジョージア州各都市の現在の災害レベルは次のとおりです。アトランタ、ステージ9、壊滅的災害。オーガスタ、ステージ8、災害。コロンバス、ステージ6、感染地域。サバンナ、ステージ9、壊滅的災害。アセンズ、ステージ8、災害。サンディ・スプリングス、ステージ7、感染拡大。メイコン、ステージ9、壊滅的災害。ロズウェル、ステージ9、壊滅的災害。オールバニー、ステージ9、壊滅的災害。繰り返します。サバンナは現在、ステージ9の壊滅的災害です……",
+      "status": "Machine"
+    },
+    {
+      "id": 308473865,
+      "src": "3b35ebdaee80",
+      "ja": "{HappyA}気をつけるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308473866,
+      "src": "5cabc2c5982a",
+      "ja": "{NormalB}あんたたちも気をつけてな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308473867,
+      "src": "0dfcfe9c176f",
+      "ja": "{ThinkingA}ときには、{FearA}安全がすべてじゃないってこと。{NormalC}とにかく、えっと、じゃあな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308473868,
+      "src": "d37300c3b710",
+      "ja": "{NormalA}ああ、あんたたちなら大丈夫だろうけど。でも、ときには……{NormalC}ほら……",
+      "status": "Machine"
+    },
+    {
+      "id": 308473869,
+      "src": "d26f7a8f66d9",
+      "ja": "{DisgustA}何だ？",
+      "status": "Machine"
+    },
+    {
+      "id": 308473870,
+      "src": "75e288a403f7",
+      "ja": "間違った判断だと思う。",
+      "status": "Machine"
+    },
+    {
+      "id": 308473871,
+      "src": "65162890d32d",
+      "ja": "{NormalC}かもな。でも俺は、間違った判断をしてでも確かめたいんだ。{ThinkingA}正しい判断をして、何もわからないままでいるよりはな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308473872,
+      "src": "e4a824481859",
+      "ja": "{ThinkingA}その判断は間違ってると思う。",
+      "status": "Machine"
+    },
+    {
+      "id": 308473873,
+      "src": "3c0b5d971085",
+      "ja": "{NormalC}その考えは尊重するよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308473874,
+      "src": "c7442f84a24c",
+      "ja": "やるべきことをやるしかないな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308473875,
+      "src": "3ed2dca9f04c",
+      "ja": "{FearA}俺がやるべきなのは、これなんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308473876,
+      "src": "a06b864b88d7",
+      "ja": "{NormalD}やるべきことをやるしかないな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308473877,
+      "src": "3c0b5d971085",
+      "ja": "{NormalC}その考えは尊重するよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308473878,
+      "src": "a8657c716a06",
+      "ja": "友達を見つけるんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308473879,
+      "src": "ecde0057ff47",
+      "ja": "{ThinkingA}そうだといいがな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308473880,
+      "src": "b579d3501283",
+      "ja": "{HappyA}友達を見つけるんだ。無事でな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308473881,
+      "src": "af8ee6c945f8",
+      "ja": "{HappyA}ありがとう、リー。そう言ってもらえると心強いよ。{SadA}あんたたちを見捨てるつもりはないんだ。でも{NormalC}ここはなかなかいい感じだし、このへんもすぐに元どおりになるさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308473882,
+      "src": "12cf2a1b3880",
+      "ja": "{NormalC}リー、ちょっと来い。",
+      "status": "Machine"
+    },
+    {
+      "id": 308473883,
+      "src": "d0e3f46d3572",
+      "ja": "{AngryA}何の用だ？",
+      "status": "Machine"
+    },
+    {
+      "id": 308473884,
+      "src": "766a1c700296",
+      "ja": "{DisgustA}うちの娘が気に入ったか？",
+      "status": "Machine"
+    },
+    {
+      "id": 308473885,
+      "src": "288d8537fca4",
+      "ja": "{AngryC}てめえが{DisgustA}どうなろうが、知ったこっちゃねえ。{AngryC}だが、うちの娘や、てめえが連れてるあのちびっ子に何かあったら、{DisgustA}へっ、ただじゃおかねえからな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308473886,
+      "src": "04747a0730da",
+      "ja": "{DisgustA}てめえが何者か知ってるぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308473887,
+      "src": "36588ed28ae1",
+      "ja": "ああ、素晴らしい人だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308473888,
+      "src": "f600a8e15b6e",
+      "ja": "{DisgustA}でなきゃ、そうだな、{AngryA}てめえが、リー・エヴェレットが{AngryB}人殺しだってことが全員に知れ渡る。{AngryA}生き延びるために殺すしかなくなる前から、てめえは人殺しだったってな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308473889,
+      "src": "919d45968a6d",
+      "ja": "{SurpriseA}ああ、素晴らしい人だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308473890,
+      "src": "4cea20cfecbd",
+      "ja": "{AngryA}だったら、娘に{AngryC}近寄るんじゃねえぞ、クソが。",
+      "status": "Machine"
+    },
+    {
+      "id": 308473891,
+      "src": "a564b6191b1d",
+      "ja": "{DisgustA}近寄ったら、どうなる？",
+      "status": "Machine"
+    },
+    {
+      "id": 308473892,
+      "src": "efa87d8d991c",
+      "ja": "父親に殺されかけたんでね、まあ……",
+      "status": "Machine"
+    },
+    {
+      "id": 308473893,
+      "src": "3c56f4080718",
+      "ja": "{AngryA}そりゃあ、その親父が、リー・エヴェレットは{AngryB}有罪判決を受けた人殺しだと知ってるからだ。{AngryA}娘に近づけば、ほかの連中も知ることになる。",
+      "status": "Machine"
+    },
+    {
+      "id": 308473894,
+      "src": "225e6d446e63",
+      "ja": "{AngryC}父親に殺されかけたんでね、{DisgustA}まあ……",
+      "status": "Machine"
+    },
+    {
+      "id": 308473895,
+      "src": "e9238efd391a",
+      "ja": "{DisgustA}わかったか？",
+      "status": "Machine"
+    },
+    {
+      "id": 308473896,
+      "src": "e3f9ec8bc7cd",
+      "ja": "まあまあだな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308473897,
+      "src": "84f9aef239a8",
+      "ja": "{ThinkingA}まあまあだな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308473898,
+      "src": "37132cb7d5ae",
+      "ja": "{AngryC}まあまあ、だと？\u3000{AngryB}くたばりやがれ、リー・エヴェレット。",
+      "status": "Machine"
+    },
+    {
+      "id": 308473899,
+      "src": "2b3f8db575e5",
+      "ja": "{HappyB}そうとも。{AngryA}てめえが何者か知ってるぞ。{AngryB}人殺しだってこともな。娘に近づくか、{AngryC}一度でも妙な真似をしてみろ。{DisgustA}全員に知れ渡るからな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308473900,
+      "src": "0c90431c216e",
+      "ja": "いや、別に。",
+      "status": "Machine"
+    },
+    {
+      "id": 308473901,
+      "src": "ed9b47dd817a",
+      "ja": "{HappyA}結構。{AngryB}娘には近づくな。{AngryA}さもねえと、{DisgustA}リー・エヴェレットが人殺しだってことが、ここの全員に知れ渡る。{AngryB}外の化け物どもを殺したって話じゃねえぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308473902,
+      "src": "9bce617814cc",
+      "ja": "{NormalB}いや、別に。",
+      "status": "Machine"
+    },
+    {
+      "id": 308473903,
+      "src": "f90925876ade",
+      "ja": "{HappyA}もっとも、{DisgustA}有罪判決を受けた人殺しが、人の言うことに耳を貸すとは思っちゃいねえがな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308473904,
+      "src": "7ec84422a912",
+      "ja": "{DisgustA}わかったか？",
+      "status": "Machine"
+    },
+    {
+      "id": 308473905,
+      "src": "f9a4e7f729df",
+      "ja": "{AngryB}質問してんだぞ、小僧。",
+      "status": "Machine"
+    },
+    {
+      "id": 308473906,
+      "src": "f600a8e15b6e",
+      "ja": "{DisgustA}でなきゃ、そうだな、{AngryA}てめえが、リー・エヴェレットが{AngryB}人殺しだってことが全員に知れ渡る。{AngryA}生き延びるために殺すしかなくなる前から、てめえは人殺しだったってな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308473907,
+      "src": "6672d64a3db5",
+      "ja": "答えは「ノー」にしとくんだな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308473908,
+      "src": "041d385b3f98",
+      "ja": "{body-HoldWrist}{HappyC}{body-B}あなたがいなかったら、父さんは死んでたはずよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308473909,
+      "src": "387c68dc83ca",
+      "ja": "{NormalC}そんなふうに考えちゃだめ。あなただって一人の人間なのよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308473910,
+      "src": "4a4ebaee3fb8",
+      "ja": "{ThinkingB}{body-C2}どうだかな……",
+      "status": "Machine"
+    },
+    {
+      "id": 308473911,
+      "src": "8a2a4e669805",
+      "ja": "{HappyC}あなたがいてくれて、私たちは運がよかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 308473912,
+      "src": "3aeafd5ae2b0",
+      "ja": "{body-A}{HappyB}あれが、俺たちが勝ってる音だといいんだがな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308473913,
+      "src": "ac2beb776b6c",
+      "ja": "{HappyA}私もよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308473914,
+      "src": "f603c7df3444",
+      "ja": "{ThinkingA}このモーテルは、守りを固めるにゃもってこいだぜ。{body-HandsHips}入口を車でふさいで見張りを立てときゃ、{HappyA}軍が来るまでここにいられる。",
+      "status": "Machine"
+    },
+    {
+      "id": 308473915,
+      "src": "c34be58cb2d2",
+      "ja": "{body-HandOnHip}{HappyB}その計画には、珍しく私も賛成よ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308473916,
+      "src": "9b87c725bed0",
+      "ja": "{HappyA}俺もだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308473917,
+      "src": "344d2018ce29",
+      "ja": "{HappyB}ベッドはある、水もある、それに何より{body-B}{HappyA}明かりがある。{ThinkingA}ここよりひでえ住処なんざ、いくらでもあるさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308473918,
+      "src": "0eb94baf0a78",
+      "ja": "{HappyA}ええ。そのとおりね。{body-A}{HappyC}ねえ、みんな。きっと大丈夫よ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308473919,
+      "src": "c87cdf6330fc",
+      "ja": "{ThinkingB}{body-C2}あのリポーターは俺のせいで死んだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308473920,
+      "src": "cfa51addd0a7",
+      "ja": "{ThinkingB}{body-C2}あの男……ダグは俺のせいで死んだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308473922,
+      "src": "b2f1979c8bf9",
+      "ja": "{body-HoldWrist}{HappyA}ねえ、リー。ちょっといい？",
+      "status": "Machine"
+    },
+    {
+      "id": 308473923,
+      "src": "89e0574f86a8",
+      "ja": "{body-HoldWrist}{HappyA}ねえ、リー。少し時間ある？",
+      "status": "Machine"
+    },
+    {
+      "id": 308473924,
+      "src": "81afc3c906af",
+      "ja": "ダグの様子を見に行ったほうがいいかもしれない。",
+      "status": "Machine"
+    },
+    {
+      "id": 308473925,
+      "src": "923340c8d611",
+      "ja": "{NormalD}調子はどうだ、ダグ？",
+      "status": "Machine"
+    },
+    {
+      "id": 308473926,
+      "src": "17b7081340fc",
+      "ja": "{SurpriseA}ダグ？",
+      "status": "Machine"
+    },
+    {
+      "id": 308473927,
+      "src": "555f33b008b5",
+      "ja": "{SadA}{body-B}彼女は助けられなかったんだよね？",
+      "status": "Machine"
+    },
+    {
+      "id": 308473928,
+      "src": "d16e7a4f0c98",
+      "ja": "{NormalC}無理だったと思う。あっという間の出来事だった。",
+      "status": "Machine"
+    },
+    {
+      "id": 308473929,
+      "src": "e140174e0511",
+      "ja": "{NormalC}わ……わかってる、バカみたいだよね。会ったばかりなのに……{ThinkingA}ばかげてるけど、その……なんていうか……その……{NormalA}たぶん、生き残った者同士ってやつなんだろうけど、{SadB}本当に彼女のことが好きだったんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308473930,
+      "src": "624ae94f6c4c",
+      "ja": "{NormalA}とにかく、今は一人でいたいかな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308473931,
+      "src": "7f0271eac301",
+      "ja": "わかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 308473932,
+      "src": "ea1cdec64949",
+      "ja": "{FearA}待って、{NormalC}リー。",
+      "status": "Machine"
+    },
+    {
+      "id": 308473933,
+      "src": "dd066aae9060",
+      "ja": "どうした、相棒？",
+      "status": "Machine"
+    },
+    {
+      "id": 308473934,
+      "src": "56ae5ce6f56f",
+      "ja": "どうやって選んだの？\u3000{SadA}だって、僕たち二人とも助けが必要だったのに……選ばれたのは僕だった。",
+      "status": "Machine"
+    },
+    {
+      "id": 308473935,
+      "src": "c45d75b1f4d8",
+      "ja": "{SadB}ただ、彼女のほうを選んでほしかったな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308473936,
+      "src": "bf44f055f2c4",
+      "ja": "選んだわけじゃない。",
+      "status": "Machine"
+    },
+    {
+      "id": 308473937,
+      "src": "b9023b3a79db",
+      "ja": "{NormalC}選んだわけじゃない。",
+      "status": "Machine"
+    },
+    {
+      "id": 308473938,
+      "src": "66a9453f2c74",
+      "ja": "{SadA}そっか。",
+      "status": "Machine"
+    },
+    {
+      "id": 308473939,
+      "src": "dde3271674ec",
+      "ja": "{NormalB}選んでるわけじゃないときもある。{NormalC}ただ体が動くんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308473940,
+      "src": "acf0e163245e",
+      "ja": "助けが必要そうに見えた。",
+      "status": "Machine"
+    },
+    {
+      "id": 308473941,
+      "src": "b7a669ac6596",
+      "ja": "{NormalB}君には助けが必要だと思った。",
+      "status": "Machine"
+    },
+    {
+      "id": 308473942,
+      "src": "6ff0ee45f791",
+      "ja": "{NormalC}そっか、それなら納得かな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308473943,
+      "src": "109a44605d5c",
+      "ja": "でも、そういう選択だったわけじゃない。{ThinkingA}ただ……{NormalC}体が勝手に動いたんだ。{NormalB}なぜかはわからない。",
+      "status": "Machine"
+    },
+    {
+      "id": 308473944,
+      "src": "adba6e986da7",
+      "ja": "二人とも助けるつもりだった。",
+      "status": "Machine"
+    },
+    {
+      "id": 308473945,
+      "src": "f5d3b3eade07",
+      "ja": "{NormalD}二人とも助けるつもりだった。",
+      "status": "Machine"
+    },
+    {
+      "id": 308473946,
+      "src": "572a7fbc5c18",
+      "ja": "{NormalB}まあ、そういうものなのかもね。{NormalC}でも、先に助けてもらったのは僕だった。",
+      "status": "Machine"
+    },
+    {
+      "id": 308473947,
+      "src": "a41cdb3abeb2",
+      "ja": "{NormalC}ああ、そうだな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308473948,
+      "src": "11e34b33526b",
+      "ja": "{SadA}今さら関係ないか。",
+      "status": "Machine"
+    },
+    {
+      "id": 308473949,
+      "src": "f631ad6592a2",
+      "ja": "彼女も君が好きだったよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308473950,
+      "src": "86482642e539",
+      "ja": "{HappyA}彼女も君が好きだったよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308473951,
+      "src": "b884bda9f604",
+      "ja": "{HappyA}ありがとう、リー。",
+      "status": "Machine"
+    },
+    {
+      "id": 308473952,
+      "src": "eb86bd79d9a9",
+      "ja": "気の毒に。",
+      "status": "Machine"
+    },
+    {
+      "id": 308473953,
+      "src": "e51133e1bdd7",
+      "ja": "{NormalD}気の毒に、ダグ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308473954,
+      "src": "33d56249e6bc",
+      "ja": "{SadA}いいんだ。{NormalC}でも、ありがとう。",
+      "status": "Machine"
+    },
+    {
+      "id": 308473955,
+      "src": "957cd67e581a",
+      "ja": "君なら大丈夫だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308473956,
+      "src": "138e747e6b9e",
+      "ja": "{NormalC}君なら大丈夫だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308473957,
+      "src": "7e0a0893f66f",
+      "ja": "{NormalA}うん、{SadA}わかってる。",
+      "status": "Machine"
+    },
+    {
+      "id": 308473958,
+      "src": "36d94f9f9273",
+      "ja": "{SadA}ごめん、バカみたいだよね。",
+      "status": "Machine"
+    },
+    {
+      "id": 308473959,
+      "src": "e46561175b5d",
+      "ja": "カーリーの様子を見に行ったほうがいいかもしれない。",
+      "status": "Machine"
+    },
+    {
+      "id": 308473960,
+      "src": "76e0434f7fa4",
+      "ja": "{NormalD}調子はどうだ、カーリー？",
+      "status": "Machine"
+    },
+    {
+      "id": 308473961,
+      "src": "e7eb843e65fc",
+      "ja": "{NormalA}大丈夫よ。{SadA}まあ、こんな状況のわりにはね。",
+      "status": "Machine"
+    },
+    {
+      "id": 308473962,
+      "src": "3f04da5d528c",
+      "ja": "{NormalC}ああ、わかるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308473963,
+      "src": "2548203e066d",
+      "ja": "ダグのことが頭から離れないの。{ThinkingA}彼を助けることはできなかったのよね？",
+      "status": "Machine"
+    },
+    {
+      "id": 308473964,
+      "src": "8cbc8b788097",
+      "ja": "{ThinkingA}無理だったと思う。あっという間の出来事だった。",
+      "status": "Machine"
+    },
+    {
+      "id": 308473965,
+      "src": "bfe341bf4475",
+      "ja": "{FearA}バカみたいなのはわかってる……会ったばかりだったし……{ThinkingB}それに彼って、すごく……ただ、なんていうか……{DisgustA}私、彼のことが好きだったんだと思う。",
+      "status": "Machine"
+    },
+    {
+      "id": 308473966,
+      "src": "0cf751a5d1ea",
+      "ja": "{ThinkingB}とにかく、今は一人でいたいかな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308473967,
+      "src": "f6b766cbd564",
+      "ja": "{NormalC}わかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 308473968,
+      "src": "c0f5fa11d5f4",
+      "ja": "{FearA}待って、リー。",
+      "status": "Machine"
+    },
+    {
+      "id": 308473969,
+      "src": "552e3800e549",
+      "ja": "{ThinkingA}どうした？",
+      "status": "Machine"
+    },
+    {
+      "id": 308473970,
+      "src": "823439612222",
+      "ja": "{ThinkingA}どうやって選んだの？\u3000私たち二人とも、あなたが必要だったのに……{DisgustA}あなたは私を選んだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308473971,
+      "src": "0df352655daa",
+      "ja": "ただ、二人とも生き残れたらよかったのにって。わかるでしょ？",
+      "status": "Machine"
+    },
+    {
+      "id": 308473972,
+      "src": "3d2582cc8f0b",
+      "ja": "{SadA}俺もだよ、カーリー。",
+      "status": "Machine"
+    },
+    {
+      "id": 308473973,
+      "src": "bf44f055f2c4",
+      "ja": "選んだわけじゃない。",
+      "status": "Machine"
+    },
+    {
+      "id": 308473974,
+      "src": "49158cf92108",
+      "ja": "{NormalC}選んだわけじゃない。",
+      "status": "Machine"
+    },
+    {
+      "id": 308473975,
+      "src": "6232ac7b5866",
+      "ja": "{ThinkingB}そう。",
+      "status": "Machine"
+    },
+    {
+      "id": 308473976,
+      "src": "dde3271674ec",
+      "ja": "{NormalB}選んでるわけじゃないときもある。{NormalC}ただ体が動くんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308473977,
+      "src": "8598d75f1ca1",
+      "ja": "君には助けが必要だと思った。",
+      "status": "Machine"
+    },
+    {
+      "id": 308473978,
+      "src": "8db00764df05",
+      "ja": "{NormalB}君には助けが必要だと思った。",
+      "status": "Machine"
+    },
+    {
+      "id": 308473979,
+      "src": "0f6cee2f690c",
+      "ja": "{NormalC}ああ、なるほどね。",
+      "status": "Machine"
+    },
+    {
+      "id": 308473980,
+      "src": "109a44605d5c",
+      "ja": "でも、そういう選択だったわけじゃない。{ThinkingA}ただ……{NormalC}体が勝手に動いたんだ。{NormalB}なぜかはわからない。",
+      "status": "Machine"
+    },
+    {
+      "id": 308473981,
+      "src": "adba6e986da7",
+      "ja": "二人とも助けるつもりだった。",
+      "status": "Machine"
+    },
+    {
+      "id": 308473982,
+      "src": "1e3d764b694a",
+      "ja": "{NormalD}二人とも助けるつもりだった。",
+      "status": "Machine"
+    },
+    {
+      "id": 308473983,
+      "src": "a2cf58376842",
+      "ja": "{ThinkingA}でも、先に助けてもらったのは私だった。",
+      "status": "Machine"
+    },
+    {
+      "id": 308473984,
+      "src": "a41cdb3abeb2",
+      "ja": "{NormalC}ああ、そうだな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308473985,
+      "src": "0b4b58505482",
+      "ja": "{ThinkingA}今さら関係ないわよね。",
+      "status": "Machine"
+    },
+    {
+      "id": 308473986,
+      "src": "546544b12003",
+      "ja": "きっと、あいつも君が好きだったさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308473987,
+      "src": "f58be792c4d5",
+      "ja": "{HappyA}まあ、あいつも君のことが好きだったに決まってるさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308473988,
+      "src": "4ca81a4dd75b",
+      "ja": "{HappyC}はっ、そうじゃなきゃ承知しないわよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308473989,
+      "src": "518231952066",
+      "ja": "気の毒に、カーリー。",
+      "status": "Machine"
+    },
+    {
+      "id": 308473990,
+      "src": "f9328f3c4b73",
+      "ja": "{SadA}気の毒に、カーリー。",
+      "status": "Machine"
+    },
+    {
+      "id": 308473991,
+      "src": "392ae9892f21",
+      "ja": "{SadA}いいの。{HappyA}でも、ありがとう。{ThinkingA}この数日で、たくさんの人が死んだもの。",
+      "status": "Machine"
+    },
+    {
+      "id": 308473992,
+      "src": "6d1def02fb34",
+      "ja": "君なら大丈夫だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308473993,
+      "src": "138e747e6b9e",
+      "ja": "{NormalC}君なら大丈夫だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308473994,
+      "src": "f12a62c2877b",
+      "ja": "{NormalB}ええ。{ThinkingA}きっとね。",
+      "status": "Machine"
+    },
+    {
+      "id": 308473995,
+      "src": "d397f688eafe",
+      "ja": "{body-A}{NormalA}やあ、ケン。",
+      "status": "Machine"
+    },
+    {
+      "id": 308473996,
+      "src": "acea8243c425",
+      "ja": "{body-B}{FearA}さっきは危なかったな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308473997,
+      "src": "02f3c146d0ff",
+      "ja": "{body-C}拾ってくれて助かった。",
+      "status": "Machine"
+    },
+    {
+      "id": 308473998,
+      "src": "f654efb95459",
+      "ja": "{NormalC}気にすんな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308473999,
+      "src": "34c76378345a",
+      "ja": "{body-HandsHips}{HappyA}お互い、助け合わなきゃな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308474000,
+      "src": "eb3b4d6265b6",
+      "ja": "{HappyA}ああ、そうだな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308474001,
+      "src": "3ed0d89489af",
+      "ja": "{NormalB}{body-B}前に、子どもが欲しかったって言ってたよな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308474002,
+      "src": "6f2fff2f02ed",
+      "ja": "{HappyA}{body-A}ああ、言ったな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308474003,
+      "src": "14c4f941d731",
+      "ja": "まあ、{body-B}あの子は{NormalC}あんたの娘じゃねえ。だから、娘みたいに扱うわけにはいかねえ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308474004,
+      "src": "bacab6490267",
+      "ja": "{NormalD}{body-C2}ああ、わかってる。",
+      "status": "Machine"
+    },
+    {
+      "id": 308474005,
+      "src": "debcd188d5e7",
+      "ja": "だが、{NormalB}面倒を見てやることはできる。{body-A}なんなら、{HappyB}本当の父親よりうまくやれるかもしれねえぜ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308474006,
+      "src": "48669cea50b5",
+      "ja": "{body-B}{HappyB}ありがとう、ケニー。",
+      "status": "Machine"
+    },
+    {
+      "id": 308474007,
+      "src": "395afb5d01e8",
+      "ja": "{HappyA}背中は任せとけ、相棒。",
+      "status": "Machine"
+    },
+    {
+      "id": 308474008,
+      "src": "4631fd679c0f",
+      "ja": "{NormalB}{body-B}さっき、クレメンタインの親が現れなかったらどうするか考えとけって言ったろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308474009,
+      "src": "707ecc63d0f6",
+      "ja": "{NormalB}ああ、言ってたな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308474010,
+      "src": "9963813e55f8",
+      "ja": "{SadA}{body-A}そうなると思うか？",
+      "status": "Machine"
+    },
+    {
+      "id": 308474011,
+      "src": "caf3d59b9f7b",
+      "ja": "{ThinkingB}{body-C}あの子の両親が現れるかって？\u3000{SadA}{body-C2}いや、思わない。",
+      "status": "Machine"
+    },
+    {
+      "id": 308474012,
+      "src": "c03081d4ea34",
+      "ja": "{NormalC}なあ、あんたにはそれだけの力があると俺は思ってる。{body-HandsHips}{ThinkingA}あの子の面倒くらい、ちゃんと見てやれるさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308474013,
+      "src": "f355cae187fb",
+      "ja": "{body-C}{HappyA}ありがとう、ケニー。",
+      "status": "Machine"
+    },
+    {
+      "id": 308474014,
+      "src": "d85c4fdf03df",
+      "ja": "{HappyB}おうよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308474015,
+      "src": "ee604b1ea0c4",
+      "ja": "{body-HandsHips}{ThinkingA}あんたは、ちゃんとわかってやってると思うぜ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308474016,
+      "src": "3c5af5681b84",
+      "ja": "{body-A}{HappyB}クソ、まいったな。{body-B}{ThinkingA}わかってる奴なんているのか？",
+      "status": "Machine"
+    },
+    {
+      "id": 308474017,
+      "src": "f29bf55070da",
+      "ja": "{NormalC}クレメンタインのことさ。{NormalB}{body-A}さっき、あんたはさっぱりわからねえって言ってたろ。でもな、{ThinkingA}俺から見りゃ、あんたは{HappyA}ちゃんと答えを見つけるタイプの男だ。{HappyB}{body-B}あの子はきっと大丈夫さ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308474018,
+      "src": "37592d76c37a",
+      "ja": "{HappyA}ありがとう、ケニー。",
+      "status": "Machine"
+    },
+    {
+      "id": 308474019,
+      "src": "afca25be7433",
+      "ja": "おうよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308474020,
+      "src": "837017f88f5f",
+      "ja": "{NormalC}{body-A}なあ、クレメンタインのことなんだが。",
+      "status": "Machine"
+    },
+    {
+      "id": 308474021,
+      "src": "05df09da3279",
+      "ja": "{NormalC}{body-B}何だ？",
+      "status": "Machine"
+    },
+    {
+      "id": 308474022,
+      "src": "9d3dc4c8d702",
+      "ja": "{NormalB}さっき、外にはあの子みたいな{ThinkingA}いたいけな女の子をおかしくしちまうもんがあるって言ったよな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308474023,
+      "src": "992adedf08a3",
+      "ja": "言ってたな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308474024,
+      "src": "4f3ff286a6d1",
+      "ja": "{NormalC}今でもそう思ってる。だが、{ThinkingA}今日見たかぎりじゃ、あんたが{HappyA}あの子の面倒を見て、あの子も自分の身を守れりゃ、{HappyB}{body-B}あんたたち二人はきっと大丈夫だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308474025,
+      "src": "37592d76c37a",
+      "ja": "{HappyA}ありがとう、ケニー。",
+      "status": "Machine"
+    },
+    {
+      "id": 308474026,
+      "src": "afca25be7433",
+      "ja": "おうよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308474027,
+      "src": "fa236fd4757d",
+      "ja": "それにさ、リー、このまま状況がよくならなかったら、みんな本当に諦めちまうぞ――上の階にいたあの子みたいに。",
+      "status": "Machine"
+    },
+    {
+      "id": 308474028,
+      "src": "5fffdaafec5d",
+      "ja": "それを黙って見てるつもりか？\u3000カーリーに、あの子に銃を渡せって言ったよな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308474029,
+      "src": "92be307c6581",
+      "ja": "あんたが正しかったのかもな。ああいうの、俺にはどうしたらいいのかわからないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308474030,
+      "src": "3bf922b121a4",
+      "ja": "とにかく、またどこかでな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308474031,
+      "src": "0e71303b4bba",
+      "ja": "見る",
+      "status": "Machine"
+    },
+    {
+      "id": 308474032,
+      "src": "385d3427abad",
+      "ja": "話す",
+      "status": "Machine"
+    },
+    {
+      "id": 308474033,
+      "src": "0e71303b4bba",
+      "ja": "見る",
+      "status": "Machine"
+    },
+    {
+      "id": 308474034,
+      "src": "385d3427abad",
+      "ja": "話す",
+      "status": "Machine"
+    },
+    {
+      "id": 308474035,
+      "src": "ad5e6f1fb6cf",
+      "ja": "それでね、あるときデレクとスーパー・ダイナソーがスクイディアスに待ち伏せされたんだ！\u3000でもデレクは水中メガレーザーを持ってたんだよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308474036,
+      "src": "995a85a914d3",
+      "ja": "すっげーかっこよかったんだ！\u3000SDはイカした水中ジェットパックを持ってて、水の中をめちゃくちゃ速く進めるんだよ、超かっこいいんだ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308474037,
+      "src": "943d1f6dd136",
+      "ja": "うわあ、聞いてよ！\u3000ドゥームトロンは肩にミニガンがついてて、バババババッて撃ちまくるんだ。スーパー・ダイナソーはもうおしまいだと思ったよ。でもさ、どうなったと思う！？\u3000平気だったんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308474038,
+      "src": "7beb7bf3d983",
+      "ja": "{NormalB}でも、俺がそばにいただろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308474039,
+      "src": "418a5c96542e",
+      "ja": "転んじゃって……{SadB}トランシーバーが壊れちゃったの。{ThinkingA}もう片方はグレンが持ってたのに。",
+      "status": "Machine"
+    },
+    {
+      "id": 308474040,
+      "src": "e507d7e1f160",
+      "ja": "{NormalD}悪いな、ここには、その、子どもがあまりいなくて。",
+      "status": "Machine"
+    },
+    {
+      "id": 308474041,
+      "src": "4c772ce9759a",
+      "ja": "{ThinkingA}ううん、そうじゃないの。ただ……{SadA}また捕まっちゃったから。",
+      "status": "Machine"
+    },
+    {
+      "id": 308474042,
+      "src": "d7d0457cb1e7",
+      "ja": "{NormalC}{Body-F}なあダック、ちょっと静かにしてくれるか？",
+      "status": "Machine"
+    },
+    {
+      "id": 308474043,
+      "src": "003c76fa08b5",
+      "ja": "{SadA}わかった、ごめんなさい。",
+      "status": "Machine"
+    },
+    {
+      "id": 308474044,
+      "src": "0c4eaaef1846",
+      "ja": "{HappyC}あっ！\u3000それから？",
+      "status": "Machine"
+    },
+    {
+      "id": 308474045,
+      "src": "20ace04fac63",
+      "ja": "［黙っている］",
+      "status": "Machine"
+    },
+    {
+      "id": 308474046,
+      "src": "92b71c2332c1",
+      "ja": "そうか、残念だったな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308474047,
+      "src": "c7fe2f77afda",
+      "ja": "ただのトランシーバーだろ……",
+      "status": "Machine"
+    },
+    {
+      "id": 308474048,
+      "src": "f15416bc8581",
+      "ja": "だから？\u3000役に立たないだろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308474049,
+      "src": "090eafee8b63",
+      "ja": "{NormalD}そうか、残念だったな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308474050,
+      "src": "3b81248cc8d0",
+      "ja": "{NormalA}ありがとう。{SadB}強くならなきゃいけないのはわかってる。でも、悲しいの。",
+      "status": "Machine"
+    },
+    {
+      "id": 308474051,
+      "src": "bdf28a6e43a5",
+      "ja": "{AngryA}ただのトランシーバーじゃなかったもん。",
+      "status": "Machine"
+    },
+    {
+      "id": 308474052,
+      "src": "7a772a3b0604",
+      "ja": "ただのトランシーバーだろ。どうせ、もともと大して役に立たなかったさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308474053,
+      "src": "c1b50ed7040f",
+      "ja": "{FearB}でも……わかってる、{ThinkingA}ただ、{CryingA}あれが必要なの。",
+      "status": "Machine"
+    },
+    {
+      "id": 308474054,
+      "src": "5b450dfda2de",
+      "ja": "{HappyB}だから？\u3000{ThinkingA}どうせ大して役には立たないだろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308474055,
+      "src": "2d0553bc1968",
+      "ja": "{SadC}わたしのこと、バカだと思ってるでしょ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308474056,
+      "src": "ccae293d7c77",
+      "ja": "{NormalD}別のを見つけてあげられるかもしれないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308474057,
+      "src": "2853e03790fa",
+      "ja": "{SadB}これ、このまま持っておくね。",
+      "status": "Machine"
+    },
+    {
+      "id": 308474058,
+      "src": "7251ad256ca7",
+      "ja": "{AngryA}ちょっと{NormalB}相手してくるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308474059,
+      "src": "827c54c1c42d",
+      "ja": "{SadB}おかしいのはわかってる……{CryingA}でも、これでパパとママとお話ししてたの……{CryingB}なのに、もう二人ともいない。これもなくなっちゃった。",
+      "status": "Machine"
+    },
+    {
+      "id": 308474060,
+      "src": "12cf2a1b3880",
+      "ja": "{NormalC}リー、ちょっと来い。",
+      "status": "Machine"
+    },
+    {
+      "id": 308474061,
+      "src": "ad0e4976cab8",
+      "ja": "グローブボックスは見た？\u3000さっき絶対に見かけたのよ。あなたっていつも、どこに物を置いたか気にしないんだから。",
+      "status": "Machine"
+    },
+    {
+      "id": 308474062,
+      "src": "03a07f709a37",
+      "ja": "ケン、ちょっとあっちを見てくれる？\u3000あなたを五分一人にしたら、うちの持ち物なんて全部なくなっちゃうんだから。",
+      "status": "Machine"
+    },
+    {
+      "id": 308474063,
+      "src": "e637ec7e0d88",
+      "ja": "物をなくさないでおくのが、そんなに難しいことかしら。もともと大して持ってないのに。",
+      "status": "Machine"
+    },
+    {
+      "id": 308474064,
+      "src": "6cc9434e8b7a",
+      "ja": "荷造りしたとき、「これはきっと必要になるし、ケニーはなくすだろうから、このフロントポケットに入れておこう」って言ったのを覚えてるのよ。なのにあなたったら、わざわざ動かしちゃうんだから。",
+      "status": "Machine"
+    },
+    {
+      "id": 308474065,
+      "src": "d6da69c70b40",
+      "ja": "ねえねえ、クレメンタイン！\u3000もう一つあるんだ……！",
+      "status": "Machine"
+    },
+    {
+      "id": 308474066,
+      "src": "36d94f9f9273",
+      "ja": "{SadA}ごめん、バカみたいだよね。",
+      "status": "Machine"
+    },
+    {
+      "id": 308474067,
+      "src": "0b4b58505482",
+      "ja": "{ThinkingA}今さら関係ないわよね。",
+      "status": "Machine"
+    },
+    {
+      "id": 308474068,
+      "src": "11e34b33526b",
+      "ja": "{SadA}今さら関係ないか。",
+      "status": "Machine"
+    },
+    {
+      "id": 308474069,
+      "src": "2d0553bc1968",
+      "ja": "{SadC}わたしのこと、バカだと思ってるでしょ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308474070,
+      "src": "1ed60f2074e4",
+      "ja": "ねえねえ、クレメンタイン！",
+      "status": "Machine"
+    }
+  ]
+}

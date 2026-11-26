@@ -1,0 +1,691 @@
+{
+  "schema": 1,
+  "set": "WalkingDead303",
+  "landb": "env_richmondbackentrance_english.landb",
+  "entries": [
+    {
+      "id": 371483177,
+      "src": "3118824a2203",
+      "ja": "{ThinkA}AJがどこにいるか知ってるなら、{SternA}吐かせてやる。",
+      "status": "Machine"
+    },
+    {
+      "id": 371483178,
+      "src": "83805441bf93",
+      "ja": "{WorryA}AJを見つけたら、{SternA}すぐにあのトラックで{BodyAccent}{AngryA}こんなところからおさらばする。",
+      "status": "Machine"
+    },
+    {
+      "id": 371483186,
+      "src": "19faf7b71b13",
+      "ja": "{ThinkB}手分けしたほうが、ずっとうまくいくと思う。",
+      "status": "Machine"
+    },
+    {
+      "id": 371483188,
+      "src": "e808146f3e67",
+      "ja": "{ThinkA}全員そこで落ち合おう――{FaceAccent}{AngryA}俺がジョーンのところへちょっと挨拶に行ってからな……",
+      "status": "Machine"
+    },
+    {
+      "id": 371483189,
+      "src": "8b6efbf31510",
+      "ja": "{ThinkA}エレノアはあの中のどこかにいる。{FaceAccent}{SternA}俺はあいつを迎えに行く。",
+      "status": "Machine"
+    },
+    {
+      "id": 371483190,
+      "src": "0c0514cd3be2",
+      "ja": "{body-CrouchA}{SternA}なら、俺も一緒に行く。",
+      "status": "Machine"
+    },
+    {
+      "id": 371483191,
+      "src": "947394fc6b78",
+      "ja": "{body-CrouchA}{WorryA}見つかるなよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371483196,
+      "src": "5dd693931804",
+      "ja": "{body-CrouchA}{WorryA}ケイトとゲイブを連れ出したら、{FearA}すぐ家で落ち合おう。",
+      "status": "Machine"
+    },
+    {
+      "id": 371483197,
+      "src": "435bb07cca55",
+      "ja": "{body-CrouchA}{ThinkA}了解。",
+      "status": "Machine"
+    },
+    {
+      "id": 371483198,
+      "src": "75a455dfc606",
+      "ja": "{body-CrouchA}{ThinkA}じゃあ、決まりだな。",
+      "status": "Machine"
+    },
+    {
+      "id": 371483203,
+      "src": "9961be1b1dca",
+      "ja": "{ThinkA}同感だ、クレム。{SternA}あいつはどうも気に食わない。",
+      "status": "Machine"
+    },
+    {
+      "id": 371483204,
+      "src": "109d7cda309d",
+      "ja": "{SternA}ケイトとゲイブを連れ出したら、{BodyAccent}{ThinkA}俺たちにとって何が一番いいか考える。",
+      "status": "Machine"
+    },
+    {
+      "id": 371483209,
+      "src": "a4673cfe70bd",
+      "ja": "{FaceAccent}その答えが、{HappyA}ここからうんと遠くへ行くことだといいけど。",
+      "status": "Machine"
+    },
+    {
+      "id": 371483210,
+      "src": "7ccca9b1161e",
+      "ja": "{FaceAccent}{WorryA}ただ、それに縛られないで。",
+      "status": "Machine"
+    },
+    {
+      "id": 371483214,
+      "src": "88ad7131d561",
+      "ja": "{body-CrouchA}{FaceAccent}{ThinkA}とにかく……{WorryA}用心して。言いたいのはそれだけ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371483215,
+      "src": "420adba81d76",
+      "ja": "じゃあ、また会えたらね。",
+      "status": "Machine"
+    },
+    {
+      "id": 371483217,
+      "src": "eb8f2391e14a",
+      "ja": "{SternB}この人数じゃ、こっそり動き回るのは無理だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371483218,
+      "src": "26ea8ca08fa9",
+      "ja": "{BodyAccent}それから二人を俺の家に連れてこい。{ThinkB}馬つなぎの柱にカラスの飾りがある家だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371483221,
+      "src": "96235b9596d2",
+      "ja": "{BodyAccent}{SternA}ケイトとゲイブを守るためなら、{FaceAccent}何だってやる。",
+      "status": "Machine"
+    },
+    {
+      "id": 371483222,
+      "src": "96854fcc06ff",
+      "ja": "{AngryA}その先のことは、約束できない。",
+      "status": "Machine"
+    },
+    {
+      "id": 371483223,
+      "src": "16153c83dfd2",
+      "ja": "気が変わったら……俺の居場所はわかってるな。",
+      "status": "Machine"
+    },
+    {
+      "id": 371483224,
+      "src": "2f996ffa8ae3",
+      "ja": "{body-CrouchA}{ThinkA}{FaceAccent}お前はどうする、クレム？",
+      "status": "Machine"
+    },
+    {
+      "id": 371483227,
+      "src": "d41c6bd5f913",
+      "ja": "{body-CrouchA}{ThinkA}ただ――俺を待たなくていい。いいな？",
+      "status": "Machine"
+    },
+    {
+      "id": 371483228,
+      "src": "37688b828ab5",
+      "ja": "{body-StandA}{WorryA}ハビ？",
+      "status": "Machine"
+    },
+    {
+      "id": 371483232,
+      "src": "5a00fbf5546c",
+      "ja": "{FaceAccent}奴らが待ち構えてるなら、なおさらだ……",
+      "status": "Machine"
+    },
+    {
+      "id": 371483233,
+      "src": "46a5d39f732d",
+      "ja": "{SternA}奴らは俺たちを警戒してるはずだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371483234,
+      "src": "33bf93718859",
+      "ja": "{body-CrouchA}{ThinkA}リンガードが診療所に連れていった。{FaceAccent}そこを当たるのが一番だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371483237,
+      "src": "63f379670b7a",
+      "ja": "一緒に動こう。",
+      "status": "Machine"
+    },
+    {
+      "id": 371483238,
+      "src": "9f6c589da410",
+      "ja": "あいつなら俺が何とかする。",
+      "status": "Machine"
+    },
+    {
+      "id": 371483239,
+      "src": "a8a2260d765f",
+      "ja": "兄貴を信じてる。",
+      "status": "Machine"
+    },
+    {
+      "id": 371483240,
+      "src": "5140fa028ca3",
+      "ja": "そのとおりだ、クレム。",
+      "status": "Machine"
+    },
+    {
+      "id": 371483241,
+      "src": "966e8ab27d68",
+      "ja": "向こうで会おう。",
+      "status": "Machine"
+    },
+    {
+      "id": 371483242,
+      "src": "47fd6345a492",
+      "ja": "待たなくていい。",
+      "status": "Machine"
+    },
+    {
+      "id": 371483246,
+      "src": "8ed5b70ccb8b",
+      "ja": "{SternA}あの建物の{FaceAccent}すぐ向こうが広場だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371483247,
+      "src": "f5da775c276a",
+      "ja": "{body-CrouchA}{ThinkA}な？\u3000人っ子一人いない。",
+      "status": "Machine"
+    },
+    {
+      "id": 371483249,
+      "src": "bbeffd30f374",
+      "ja": "左だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371483250,
+      "src": "e2476f023370",
+      "ja": "{SternB}突き当たりを右に曲がって、あとはまっすぐ進め。",
+      "status": "Machine"
+    },
+    {
+      "id": 371483251,
+      "src": "42ff57d2dd5d",
+      "ja": "{body-CrouchA}{AngryA}ハビ、とにかく計画どおりにやれ。{SternA}自分の役目はきっちり果たしてもらうぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371483252,
+      "src": "54ad040faeb0",
+      "ja": "{ThinkA}俺が先を見てくる。",
+      "status": "Machine"
+    },
+    {
+      "id": 371483253,
+      "src": "1056dd3255a5",
+      "ja": "{ThinkA}まあ、お前には車を一台やる約束だったしな。",
+      "status": "Machine"
+    },
+    {
+      "id": 371483254,
+      "src": "d91449fe85d0",
+      "ja": "{SternA}ハビは数少ない、まともな人だよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371483258,
+      "src": "c9e578c4737f",
+      "ja": "{FaceAccent}{WorryA}兄貴なんだよ、クレム。{SternA}俺にとっては、今でも大事なことなんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371483259,
+      "src": "4510c1266a4d",
+      "ja": "{FaceAccent}{ShockA}少しは信用してくれよ、クレム。{SternA}デヴィッドなら俺が何とかする。",
+      "status": "Machine"
+    },
+    {
+      "id": 371483260,
+      "src": "3c280723f4d0",
+      "ja": "{WorryA}本当にそうだといいけど。",
+      "status": "Machine"
+    },
+    {
+      "id": 371483261,
+      "src": "b3c25634228b",
+      "ja": "{body-StandA}{SternA}デヴィッドは、あの角を右だって言ってたな。",
+      "status": "Machine"
+    },
+    {
+      "id": 371483262,
+      "src": "dc8b3065dd9f",
+      "ja": "{body-StandA}{SternB}行こう。",
+      "status": "Machine"
+    },
+    {
+      "id": 371483263,
+      "src": "9d99e8e702f0",
+      "ja": "{ThinkA}今のところ、誰もいねえな。",
+      "status": "Machine"
+    },
+    {
+      "id": 371483278,
+      "src": "75be6ea43ff1",
+      "ja": "{body-CrouchA}{WorryA}一緒に動いたほうが安全だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371483279,
+      "src": "d45064eda6fd",
+      "ja": "{SternB}却下だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371483281,
+      "src": "06d4d096826b",
+      "ja": "危険すぎる。",
+      "status": "Machine"
+    },
+    {
+      "id": 371483282,
+      "src": "b5cc44dca48c",
+      "ja": "{ThinkA}こうすれば、少なくとも誰かが捕まっても、{FaceAccent}残りの者が任務を果たせる。",
+      "status": "Machine"
+    },
+    {
+      "id": 371483283,
+      "src": "94009b06137a",
+      "ja": "{SternA}家族なのはわかってる……",
+      "status": "Machine"
+    },
+    {
+      "id": 371483284,
+      "src": "443090bd2f7c",
+      "ja": "{FaceAccent}{WorryA}でも、今はもう誰もが昔とは違う。",
+      "status": "Machine"
+    },
+    {
+      "id": 371483286,
+      "src": "d71ab7cbd702",
+      "ja": "{WorryA}みんな変わったんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371483287,
+      "src": "50fa8492a419",
+      "ja": "{body-CrouchA}{body-Stan}{ThinkA}今は、家族の意味も昔とは違う。",
+      "status": "Machine"
+    },
+    {
+      "id": 371483288,
+      "src": "bcf0171f19ad",
+      "ja": "{SternA}自分で作るしかないんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371483289,
+      "src": "61a9bf119c0b",
+      "ja": "{body-CrouchA}{SternA}大事なのは、生き延びることだけ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371483290,
+      "src": "4290a4d1eeea",
+      "ja": "{body-CrouchA}{ThinkA}{FaceAccent}わからない。",
+      "status": "Machine"
+    },
+    {
+      "id": 371483291,
+      "src": "dbce42415168",
+      "ja": "{body-CrouchA}{ThinkA}でも、ハビはバカじゃない。",
+      "status": "Machine"
+    },
+    {
+      "id": 371483292,
+      "src": "2e6473f16d99",
+      "ja": "{SternA}ハビの勘は、たいてい当たってた。",
+      "status": "Machine"
+    },
+    {
+      "id": 371483293,
+      "src": "dd6e6a1439f6",
+      "ja": "{body-CrouchA}{FaceAccent}{WorryA}でも、自分と家族に何が一番いいかは、ハビが一番わかってる。",
+      "status": "Machine"
+    },
+    {
+      "id": 371483294,
+      "src": "59651d06e36d",
+      "ja": "{ShockA}わたしが{WorryA}間違ってるのかもしれない。",
+      "status": "Machine"
+    },
+    {
+      "id": 371483297,
+      "src": "d6fbad53f49a",
+      "ja": "{SternA}ほかの誰にも決められない。",
+      "status": "Machine"
+    },
+    {
+      "id": 371483298,
+      "src": "482f020b583a",
+      "ja": "大切な人たちに何が一番いいか、ハビならわかってる。",
+      "status": "Machine"
+    },
+    {
+      "id": 371483299,
+      "src": "c7ee09c24041",
+      "ja": "{FaceAccent}{WorryB}ハビなら、きっと正しい判断ができるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371483300,
+      "src": "05c0c0366c75",
+      "ja": "ハビ・ガルシアって知ってるか？",
+      "status": "Machine"
+    },
+    {
+      "id": 371483301,
+      "src": "b03b85548075",
+      "ja": "あのハビエル・ガルシアか？",
+      "status": "Machine"
+    },
+    {
+      "id": 371483302,
+      "src": "85fec70372b0",
+      "ja": "ああ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371483310,
+      "src": "9771b2fae0b3",
+      "ja": "あれが医療センターだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371483311,
+      "src": "53fc8ed41f3b",
+      "ja": "あれが病院だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371483312,
+      "src": "f15a83fa682d",
+      "ja": "中に入って、エルを連れ出して、ケイトとゲイブも連れ出して、ずらかる。",
+      "status": "Machine"
+    },
+    {
+      "id": 371483313,
+      "src": "26b0b3acb885",
+      "ja": "そう簡単にはいかねえよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371483314,
+      "src": "84ecc97323b7",
+      "ja": "あのAKは前にも見たし、奴らがためらわずにぶっ放すのも見ただろうが。",
+      "status": "Machine"
+    },
+    {
+      "id": 371483315,
+      "src": "11d99fc0216e",
+      "ja": "あそこのお友達はどうする？",
+      "status": "Machine"
+    },
+    {
+      "id": 371483316,
+      "src": "e53c5b2cb8cb",
+      "ja": "どう見ても、歓迎の出迎えじゃないな。",
+      "status": "Machine"
+    },
+    {
+      "id": 371483321,
+      "src": "8180414916f0",
+      "ja": "よし。しばらくここで休もうぜ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371483323,
+      "src": "cbc2704671a2",
+      "ja": "クソッ。奴らの気をそらさねえと。",
+      "status": "Machine"
+    },
+    {
+      "id": 371483324,
+      "src": "dc1dead2b22a",
+      "ja": "お前、肩はなまってねえか？",
+      "status": "Machine"
+    },
+    {
+      "id": 371483326,
+      "src": "bbfd7e49f87e",
+      "ja": "今のは何だ？",
+      "status": "Machine"
+    },
+    {
+      "id": 371483327,
+      "src": "69529c022cd8",
+      "ja": "見に行こうぜ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371483328,
+      "src": "8e5ef4475a9e",
+      "ja": "お前が先に行け。",
+      "status": "Machine"
+    },
+    {
+      "id": 371483330,
+      "src": "f8fd5a33a132",
+      "ja": "肩は衰えてねえな。",
+      "status": "Machine"
+    },
+    {
+      "id": 371483331,
+      "src": "f51bead488e1",
+      "ja": "どうも。",
+      "status": "Machine"
+    },
+    {
+      "id": 371483332,
+      "src": "9e3d3b48d09b",
+      "ja": "何だ、こりゃ！？",
+      "status": "Machine"
+    },
+    {
+      "id": 371483333,
+      "src": "3d76bb08fcc6",
+      "ja": "クソッ、消防を呼んでこねえと、このあたり一帯が丸焼けになっちまう。",
+      "status": "Machine"
+    },
+    {
+      "id": 371483334,
+      "src": "909f0c1e4910",
+      "ja": "窓を割るくらいにしとけなかったのかよ？",
+      "status": "Machine"
+    },
+    {
+      "id": 371483335,
+      "src": "8545e11ae1d6",
+      "ja": "うまくいったろ？",
+      "status": "Machine"
+    },
+    {
+      "id": 371483336,
+      "src": "7498616b4ffe",
+      "ja": "ハビ――お前はそこへ行って、ケイトとゲイブを連れ出せ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371483337,
+      "src": "4073f0415f85",
+      "ja": "{body-CrouchA}ニュー・フロンティアには、まだ何人か味方がいるはずだから。",
+      "status": "Machine"
+    },
+    {
+      "id": 371483338,
+      "src": "1714be3b4a43",
+      "ja": "わたしはリンガードを探しに行く。",
+      "status": "Machine"
+    },
+    {
+      "id": 371483339,
+      "src": "f1c79dc62b13",
+      "ja": "いい人ぶってるけど、わたしなら用心する。",
+      "status": "Machine"
+    },
+    {
+      "id": 371483340,
+      "src": "01a0f22f0c62",
+      "ja": "デヴィッドから目を離さないで。",
+      "status": "Machine"
+    },
+    {
+      "id": 371483341,
+      "src": "830a52a3a67d",
+      "ja": "わたしが思ってるような男じゃないのかもしれないけど。",
+      "status": "Machine"
+    },
+    {
+      "id": 371483347,
+      "src": "7151470ffb99",
+      "ja": "変圧器",
+      "status": "Machine"
+    },
+    {
+      "id": 371483348,
+      "src": "19734a1b58ca",
+      "ja": "窓",
+      "status": "Machine"
+    },
+    {
+      "id": 371483349,
+      "src": "6408d4ce4abe",
+      "ja": "石を投げる",
+      "status": "Machine"
+    },
+    {
+      "id": 371483351,
+      "src": "ed9fbf93c355",
+      "ja": "とにかく、被害妄想もいいとこのたわごとだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371483352,
+      "src": "b6e2cd856934",
+      "ja": "野郎はただの野球選手だろうが。",
+      "status": "Machine"
+    },
+    {
+      "id": 371483355,
+      "src": "08a70054f59e",
+      "ja": "だな……",
+      "status": "Machine"
+    },
+    {
+      "id": 371483356,
+      "src": "3b4b1bcdc8ce",
+      "ja": "まあ……そこそこだったな。",
+      "status": "Machine"
+    },
+    {
+      "id": 371483357,
+      "src": "f628a2572c9a",
+      "ja": "ロニーの隠し物から拝借したお宝でも、ゆっくり味わおうぜ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371483358,
+      "src": "9414f87ff40c",
+      "ja": "おいおい、キューバ産の葉巻か？",
+      "status": "Machine"
+    },
+    {
+      "id": 371483359,
+      "src": "c10c03715605",
+      "ja": "そうさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371483360,
+      "src": "c236b7448250",
+      "ja": "これ、捨てたほうがいいか？",
+      "status": "Machine"
+    },
+    {
+      "id": 371483361,
+      "src": "cbc32b3c6b08",
+      "ja": "知るかよ！\u3000ほら、行くぞ！",
+      "status": "Machine"
+    },
+    {
+      "id": 371483362,
+      "src": "b4b8c31353c3",
+      "ja": "AJの居場所を知ってるなら、吐かせてやる。",
+      "status": "Machine"
+    },
+    {
+      "id": 371483363,
+      "src": "3e6bf712764b",
+      "ja": "一服しようぜ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371483364,
+      "src": "90977dbf8e23",
+      "ja": "北から来る奴は、どうしたってここを通る。",
+      "status": "Machine"
+    },
+    {
+      "id": 371483365,
+      "src": "18be2ab5caa9",
+      "ja": "途中で見えるはずだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371483366,
+      "src": "0bd78abf0de2",
+      "ja": "昔、ボルティモアでショートを守ってた奴だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371483368,
+      "src": "2846e4aa6e9a",
+      "ja": "そいつを探してるってのか？",
+      "status": "Machine"
+    },
+    {
+      "id": 371483369,
+      "src": "cdfda3757e18",
+      "ja": "あのハビエル・ガルシアだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371483370,
+      "src": "8177126cd333",
+      "ja": "忍者みてえに忍び込んできて、騒ぎを起こすってわけでもあるまいし。",
+      "status": "Machine"
+    },
+    {
+      "id": 371483371,
+      "src": "031d7dcfd7f5",
+      "ja": "でも、なかなかいい選手だったよな。",
+      "status": "Machine"
+    }
+  ]
+}

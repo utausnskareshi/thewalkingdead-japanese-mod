@@ -1,0 +1,391 @@
+{
+  "schema": 1,
+  "set": "WalkingDeadM102",
+  "landb": "ui_episode_english.landb",
+  "entries": [
+    {
+      "id": 374239233,
+      "src": "a210176b60d7",
+      "ja": "ピートはこのことを覚えているだろう。",
+      "status": "Machine"
+    },
+    {
+      "id": 374239234,
+      "src": "add714747461",
+      "ja": "マチェーテ",
+      "status": "Machine"
+    },
+    {
+      "id": 374239235,
+      "src": "7b6ecc38b247",
+      "ja": "双眼鏡",
+      "status": "Machine"
+    },
+    {
+      "id": 374239236,
+      "src": "be176b0015c4",
+      "ja": "地図",
+      "status": "Machine"
+    },
+    {
+      "id": 374239237,
+      "src": "e2ed3c69bc28",
+      "ja": "懐中電灯",
+      "status": "Machine"
+    },
+    {
+      "id": 374239239,
+      "src": "80448537d15f",
+      "ja": "黙っていると、相手を怒らせる……",
+      "status": "Machine"
+    },
+    {
+      "id": 374239240,
+      "src": "bdbf367c02d9",
+      "ja": "嘘をついていると思われると、相手は怒る……",
+      "status": "Machine"
+    },
+    {
+      "id": 374239241,
+      "src": "e494f406c977",
+      "ja": "失礼な態度をとると、相手を怒らせる……",
+      "status": "Machine"
+    },
+    {
+      "id": 374239242,
+      "src": "3e21b6da3302",
+      "ja": "ドライバー",
+      "status": "Machine"
+    },
+    {
+      "id": 374239245,
+      "src": "0316beb2d623",
+      "ja": "ランダルはこのことを覚えているだろう。",
+      "status": "Machine"
+    },
+    {
+      "id": 374239246,
+      "src": "716dbaf269d7",
+      "ja": "サムはこのことを覚えているだろう。",
+      "status": "Machine"
+    },
+    {
+      "id": 374239248,
+      "src": "ef267f935681",
+      "ja": "ジョナスはこのことを覚えているだろう。",
+      "status": "Machine"
+    },
+    {
+      "id": 374239249,
+      "src": "ff13ae3dbdf8",
+      "ja": "彼はこのことを覚えているだろう。",
+      "status": "Machine"
+    },
+    {
+      "id": 374239250,
+      "src": "0bd4bcbfde4f",
+      "ja": "難しい選択をした。",
+      "status": "Machine"
+    },
+    {
+      "id": 374239251,
+      "src": "f40921d5889b",
+      "ja": "彼はあなたが黙っていることに気づいた。",
+      "status": "Machine"
+    },
+    {
+      "id": 374239252,
+      "src": "001fc569ebea",
+      "ja": "彼女はこのことを覚えているだろう。",
+      "status": "Machine"
+    },
+    {
+      "id": 374239253,
+      "src": "05eec13dd040",
+      "ja": "彼女はあなたが黙っていることに気づいた。",
+      "status": "Machine"
+    },
+    {
+      "id": 374239262,
+      "src": "256ca6e4522c",
+      "ja": "影響アイコンは、あなたの行動や選択で物語の流れが変わったことを知らせる。",
+      "status": "Machine"
+    },
+    {
+      "id": 374239274,
+      "src": "a8ab7bc15b96",
+      "ja": "物語が変わった。",
+      "status": "Machine"
+    },
+    {
+      "id": 374239276,
+      "src": "09adf56364c1",
+      "ja": "ピートはあなたが黙っていることに気づいた。",
+      "status": "Machine"
+    },
+    {
+      "id": 374239277,
+      "src": "15b260669e92",
+      "ja": "\u003Cui_notification_analogStickLeft.d3dtx:-20\u003Eを下に倒し続けて、中に手を入れよう……",
+      "status": "Machine"
+    },
+    {
+      "id": 374239278,
+      "src": "39065588c9ee",
+      "ja": "Sキーを押し続けて、中に手を入れよう……",
+      "status": "Machine"
+    },
+    {
+      "id": 374239279,
+      "src": "9448a9554a56",
+      "ja": "下にドラッグして、中に手を入れよう……",
+      "status": "Machine"
+    },
+    {
+      "id": 374239281,
+      "src": "14de8955d7f2",
+      "ja": "オークはこのことを覚えているだろう。",
+      "status": "Machine"
+    },
+    {
+      "id": 374239282,
+      "src": "b01c5a474e1d",
+      "ja": "ベルトはこのことを覚えているだろう。",
+      "status": "Machine"
+    },
+    {
+      "id": 374239283,
+      "src": "5085b3e9c220",
+      "ja": "シディークはこのことを覚えているだろう。",
+      "status": "Machine"
+    },
+    {
+      "id": 374239284,
+      "src": "f17024807622",
+      "ja": "オークはそれに気づいた。",
+      "status": "Machine"
+    },
+    {
+      "id": 374239285,
+      "src": "8696c010de38",
+      "ja": "ベルトはそれに気づいた。",
+      "status": "Machine"
+    },
+    {
+      "id": 374239286,
+      "src": "3ba35be51d0c",
+      "ja": "シディークはそれに気づいた。",
+      "status": "Machine"
+    },
+    {
+      "id": 374239295,
+      "src": "ff3948c1cf96",
+      "ja": "ペイジはこのことを覚えているだろう。",
+      "status": "Machine"
+    },
+    {
+      "id": 374239297,
+      "src": "f935032cb76a",
+      "ja": "アレックスはこのことを覚えているだろう。",
+      "status": "Machine"
+    },
+    {
+      "id": 374239299,
+      "src": "3853400cdfa2",
+      "ja": "ジョンはこのことを覚えているだろう。",
+      "status": "Machine"
+    },
+    {
+      "id": 374239301,
+      "src": "ceec604c6335",
+      "ja": "ジェームズはこのことを覚えているだろう。",
+      "status": "Machine"
+    },
+    {
+      "id": 374239303,
+      "src": "28f6cc249771",
+      "ja": "ヴァネッサはこのことを覚えているだろう。",
+      "status": "Machine"
+    },
+    {
+      "id": 374239313,
+      "src": "031cfd72a855",
+      "ja": "サムライ",
+      "status": "Machine"
+    },
+    {
+      "id": 374239314,
+      "src": "3b72841e8e94",
+      "ja": "グランプルファー",
+      "status": "Machine"
+    },
+    {
+      "id": 374239315,
+      "src": "ade8e55cff0d",
+      "ja": "ロジェ",
+      "status": "Machine"
+    },
+    {
+      "id": 374239316,
+      "src": "ade8e55cff0d",
+      "ja": "ロジェ",
+      "status": "Machine"
+    },
+    {
+      "id": 374239318,
+      "src": "91d123f820fc",
+      "ja": "全員がそれに気づいた。",
+      "status": "Machine"
+    },
+    {
+      "id": 374239319,
+      "src": "d11634165e57",
+      "ja": "世界が、どこか違う……",
+      "status": "Machine"
+    },
+    {
+      "id": 374239320,
+      "src": "8ad63f94b952",
+      "ja": "ローズマリー",
+      "status": "Machine"
+    },
+    {
+      "id": 374239323,
+      "src": "4a8cbbf9b0b9",
+      "ja": "鍵束",
+      "status": "Machine"
+    },
+    {
+      "id": 374239324,
+      "src": "050991792ba0",
+      "ja": "ショットガン",
+      "status": "Machine"
+    },
+    {
+      "id": 374239325,
+      "src": "82db59b60c48",
+      "ja": "ティラーレバー",
+      "status": "Machine"
+    },
+    {
+      "id": 374239326,
+      "src": "39de4731eedc",
+      "ja": "絵",
+      "status": "Machine"
+    },
+    {
+      "id": 374239328,
+      "src": "2595046f69e1",
+      "ja": "安全な場所まで這って逃げろ！",
+      "status": "Machine"
+    },
+    {
+      "id": 374239330,
+      "src": "4054a0b62a98",
+      "ja": "一家はこのことを覚えているだろう。",
+      "status": "Machine"
+    },
+    {
+      "id": 374239331,
+      "src": "32158a30056e",
+      "ja": "ザカリーはこのことを覚えているだろう。",
+      "status": "Machine"
+    },
+    {
+      "id": 374239333,
+      "src": "932fc73b60b4",
+      "ja": "子どもたちの居場所の手がかりを探そう。",
+      "status": "Machine"
+    },
+    {
+      "id": 374239336,
+      "src": "d3bc7298ec31",
+      "ja": "押したままドラッグして、傷口を開こう。",
+      "status": "Machine"
+    },
+    {
+      "id": 374239337,
+      "src": "1256a1ff1d20",
+      "ja": "押したままドラッグして、弾をつかんで取り出そう。",
+      "status": "Machine"
+    },
+    {
+      "id": 374239338,
+      "src": "9b620fc5abde",
+      "ja": "娘たちに何があったのか、痕跡を探そう。",
+      "status": "Machine"
+    },
+    {
+      "id": 374239353,
+      "src": "f2eb81da3739",
+      "ja": "\u003Cui_notification_analogStickLeft.d3dtx:-20\u003Eでミショーンを動かそう。",
+      "status": "Machine"
+    },
+    {
+      "id": 374239354,
+      "src": "e3a4cfef035a",
+      "ja": "WASDキーでミショーンを動かそう。",
+      "status": "Machine"
+    },
+    {
+      "id": 374239356,
+      "src": "d9a1e95cb8e5",
+      "ja": "タッチし続けて送信、離して停止。",
+      "status": "Machine"
+    },
+    {
+      "id": 374239357,
+      "src": "494ccb387656",
+      "ja": "ドラッグし続けてミショーンを動かそう。",
+      "status": "Machine"
+    },
+    {
+      "id": 374239358,
+      "src": "778007c7c992",
+      "ja": "\u003Cui_pressAndHold_actionPromptMouse.d3dtx:-20\u003Eを押し続けて送信、離して停止。",
+      "status": "Machine"
+    },
+    {
+      "id": 374239359,
+      "src": "121d2e15bec1",
+      "ja": "\u003Cui_dialog_controllerFacebuttonDown.d3dtx:-20\u003Eを押し続けて送信、離して停止。",
+      "status": "Machine"
+    },
+    {
+      "id": 374239360,
+      "src": "44151996b61b",
+      "ja": "全員がこのことを覚えているだろう。",
+      "status": "Machine"
+    },
+    {
+      "id": 374239361,
+      "src": "eae4f94b54d6",
+      "ja": "ジョンはこのことを覚え――",
+      "status": "Machine"
+    },
+    {
+      "id": 374239362,
+      "src": "d4a71ebbc963",
+      "ja": "\u003Cui_notification_facebuttonDown.d3dtx:-20\u003Eを押しながら\u003Cui_notification_analogStickLeft.d3dtx:-20\u003Eを倒して、サムに包帯を巻こう。",
+      "status": "Machine"
+    },
+    {
+      "id": 374239365,
+      "src": "949d935771d5",
+      "ja": "タッチしたままドラッグして、サムに包帯を巻こう。",
+      "status": "Machine"
+    },
+    {
+      "id": 374239367,
+      "src": "b981497fbfe7",
+      "ja": "押したままドラッグして、サムに包帯を巻こう。",
+      "status": "Machine"
+    },
+    {
+      "id": 374239368,
+      "src": "908015bd0949",
+      "ja": "^imageScale:1.3^\u003Cui_station_backOut_mouse.d3dtx:-20\u003Eを押し続けて送信、離して停止。",
+      "status": "Machine"
+    }
+  ]
+}

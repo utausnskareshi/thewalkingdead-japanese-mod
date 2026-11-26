@@ -1,0 +1,1009 @@
+{
+  "schema": 1,
+  "set": "WalkingDead103",
+  "landb": "motorinn_carley_english.landb",
+  "entries": [
+    {
+      "id": 312512670,
+      "src": "10cac1ce6708",
+      "ja": "{normalA}話したかったのはね、{happyA}ずっと考えてたの。{happyb}あなたのこと。",
+      "status": "Machine"
+    },
+    {
+      "id": 312512671,
+      "src": "a4a0a32bc34a",
+      "ja": "俺も君のことを考えてる。",
+      "status": "Machine"
+    },
+    {
+      "id": 312512672,
+      "src": "2e21aa0b86c0",
+      "ja": "俺の何を？",
+      "status": "Machine"
+    },
+    {
+      "id": 312512673,
+      "src": "afb4e6588445",
+      "ja": "俺は大丈夫だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312512674,
+      "src": "a14317ce4a8c",
+      "ja": "{happya}俺も君のことを考えてる。",
+      "status": "Machine"
+    },
+    {
+      "id": 312512676,
+      "src": "aa22d4db4488",
+      "ja": "{happya}うちのグループって、小さいでしょ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312512677,
+      "src": "828613b7bb29",
+      "ja": "{happyb}君だって小さい。",
+      "status": "Machine"
+    },
+    {
+      "id": 312512678,
+      "src": "910b3ed0f61f",
+      "ja": "{normalA}俺の何を？",
+      "status": "Machine"
+    },
+    {
+      "id": 312512679,
+      "src": "104a447287bf",
+      "ja": "{normalD}俺は大丈夫だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312512680,
+      "src": "34e56d86f4a5",
+      "ja": "{thinkingA}ふさぎ込まないで。あなたが「大丈夫」なのはわかってるから。",
+      "status": "Machine"
+    },
+    {
+      "id": 312512681,
+      "src": "5738d274489d",
+      "ja": "{AngryA}カーリー、勘弁してくれ……",
+      "status": "Machine"
+    },
+    {
+      "id": 312512682,
+      "src": "21a0befb5c85",
+      "ja": "{normalC}みんなに知らせなきゃ。私たち、首の皮{sadA}一枚でつながってるようなものなんだから。リリーがあなたの話をするたびに、次はそのことを言い出すんじゃないかって思えてならないの。",
+      "status": "Machine"
+    },
+    {
+      "id": 312512683,
+      "src": "1f972df9d44a",
+      "ja": "{normalB}あなたは有罪判決を受けた人殺しなのよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312512684,
+      "src": "10184a9b1917",
+      "ja": "{normalC}みんなにも知らせるべきだと思う。",
+      "status": "Machine"
+    },
+    {
+      "id": 312512685,
+      "src": "9c6f61aaeb6c",
+      "ja": "{sadA}みんなに知る権利があるからでも、あなたが悪い人だからでもない。{normalA}その二つは、むしろ逆だと思ってる。",
+      "status": "Machine"
+    },
+    {
+      "id": 312512686,
+      "src": "2c23783bb4ab",
+      "ja": "もう遠い昔のことだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312512687,
+      "src": "d7546424c448",
+      "ja": "たぶん君の言うとおりだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312512688,
+      "src": "3356356425f1",
+      "ja": "忘れてくれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312512689,
+      "src": "8818687d65f7",
+      "ja": "{sadA}もう遠い昔のことだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312512690,
+      "src": "41a512fde64a",
+      "ja": "{angryA}だからこそよ。ずっと隠してたとか、まだほかにも隠してるんじゃないかって思われて、余計にまずいことになる。",
+      "status": "Machine"
+    },
+    {
+      "id": 312512692,
+      "src": "10b25da5f242",
+      "ja": "{normald}たぶん君の言うとおりだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312512693,
+      "src": "dca468fee10b",
+      "ja": "{happyb}もちろん、たぶん私の言うとおりよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312512694,
+      "src": "3a41ca6542a1",
+      "ja": "{normalC}忘れてくれ。俺はもう忘れた。君もそうしろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312512695,
+      "src": "bf478812e5c1",
+      "ja": "{angryA}もう、そういうところが嫌なのよ。私の話、ちゃんと聞いてる？",
+      "status": "Machine"
+    },
+    {
+      "id": 312512696,
+      "src": "53f322ddb43d",
+      "ja": "{angrya}ラリーは死んだけど、あの人は知ってた。リリーにはっきり言ってなかったとしても、怪しませるくらいのことは話してたはずよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312512697,
+      "src": "5f252557be67",
+      "ja": "{normalB}それに、私たちがあなたの両親の薬局で出会ったって、ケニーに話したでしょ。私が真っ先に言ったのは、何が何でも黙っとけってことだったのに。",
+      "status": "Machine"
+    },
+    {
+      "id": 312512698,
+      "src": "0d9be73d8e59",
+      "ja": "{normalB}世界が終わろうが終わるまいが、誰にでも同じことを言うけど――こういう話は、広まる前に自分から切り出して、自分の言葉で語れるタイミングがあるの。",
+      "status": "Machine"
+    },
+    {
+      "id": 312512699,
+      "src": "4bb5d42b0fc6",
+      "ja": "{sadA}そのチャンスがなくなる前に話して。",
+      "status": "Machine"
+    },
+    {
+      "id": 312512700,
+      "src": "71d15322a5d7",
+      "ja": "{normalb}みんな怒るかもしれない。{normalC}話せば多少は揉めるかもしれないけど、あなたの口から聞かなかった場合に比べたら、ずっとましよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312512701,
+      "src": "fa35ea65827a",
+      "ja": "{normalD}ああ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312512702,
+      "src": "9d73631cd4f7",
+      "ja": "{normalB}じゃあ、話すのね？",
+      "status": "Machine"
+    },
+    {
+      "id": 312512703,
+      "src": "eeb2ac8a87ad",
+      "ja": "みんなに話すよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312512704,
+      "src": "38178a20b470",
+      "ja": "いや。",
+      "status": "Machine"
+    },
+    {
+      "id": 312512705,
+      "src": "5462ccd431c7",
+      "ja": "{thinkingA}みんなに話すよ。{NormalB}君の言うとおりだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312512706,
+      "src": "762b0b4a1b29",
+      "ja": "{happyA}よかった。それが{fearA}一番だと思う。",
+      "status": "Machine"
+    },
+    {
+      "id": 312512707,
+      "src": "460ec1a6526f",
+      "ja": "{happyC}小さいなんて言わないで。",
+      "status": "Machine"
+    },
+    {
+      "id": 312512708,
+      "src": "527dd4912c05",
+      "ja": "{happyC}平気なふりはやめて。おでこにしわが寄るから。",
+      "status": "Machine"
+    },
+    {
+      "id": 312512709,
+      "src": "b653778cc8e3",
+      "ja": "{happyC}うまくいかせたいなら、もっとしゃべってくれないとね。",
+      "status": "Machine"
+    },
+    {
+      "id": 312512710,
+      "src": "33d2e9741b63",
+      "ja": "{happyC}あとで感謝することになるわよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312512711,
+      "src": "e0eb316a5ba3",
+      "ja": "{AngryA}いや、それはしない。{NormalD}みんな、心配事はもう十分抱えてる。",
+      "status": "Machine"
+    },
+    {
+      "id": 312512712,
+      "src": "a0186ed92a45",
+      "ja": "{fearA}何をそんなに怖がってるの？\u3000{ThinkingA}三か月前は誰にも言うなって言った私が、今はみんなに話せって言ってるのよ。みんなが敵に回るとでも思ってるの？\u3000{AngryC}クソッ、私たち食われかけたのよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 312512713,
+      "src": "ec9328de531f",
+      "ja": "{normalA}今は状況が違うの。",
+      "status": "Machine"
+    },
+    {
+      "id": 312512714,
+      "src": "7bdf9532ceab",
+      "ja": "{fearA}考え直してくれるといいけど。",
+      "status": "Machine"
+    },
+    {
+      "id": 312512715,
+      "src": "514541a57067",
+      "ja": "{NormalA}それで、えっと、{fearA}ほかに何か話したいことはある？",
+      "status": "Machine"
+    },
+    {
+      "id": 312512716,
+      "src": "654908075c8a",
+      "ja": "{thinkingA}いや、そろそろ行くよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312512717,
+      "src": "464a10306ec0",
+      "ja": "{normalA}わかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 312512718,
+      "src": "954299e30f7c",
+      "ja": "{normalb}いい考えね。",
+      "status": "Machine"
+    },
+    {
+      "id": 312512719,
+      "src": "d672891cfd71",
+      "ja": "{thinkingA}例の件を調べてみる。",
+      "status": "Machine"
+    },
+    {
+      "id": 312512720,
+      "src": "e46eaad4c7ac",
+      "ja": "{normalA}またあとで話そう。",
+      "status": "Machine"
+    },
+    {
+      "id": 312512721,
+      "src": "fa66b097f7d5",
+      "ja": "{happyA}ええ、またあとで。あなたとね。",
+      "status": "Machine"
+    },
+    {
+      "id": 312512722,
+      "src": "0334d3967b3e",
+      "ja": "なくなった薬のことで何か知らないか？",
+      "status": "Machine"
+    },
+    {
+      "id": 312512723,
+      "src": "d94cedcacb8c",
+      "ja": "チョークを貸してくれないか？",
+      "status": "Machine"
+    },
+    {
+      "id": 312512724,
+      "src": "8d7f915e85c6",
+      "ja": "リリーのことをどう思う？",
+      "status": "Machine"
+    },
+    {
+      "id": 312512725,
+      "src": "fddf87f9cd8a",
+      "ja": "{normalA}やあ、カーリー。",
+      "status": "Machine"
+    },
+    {
+      "id": 312512726,
+      "src": "8ecb23380922",
+      "ja": "みんな、俺の話を聞く準備ができてると思うか？",
+      "status": "Machine"
+    },
+    {
+      "id": 312512728,
+      "src": "dc4ad77f1b00",
+      "ja": "ケニーに話した。",
+      "status": "Machine"
+    },
+    {
+      "id": 312512729,
+      "src": "dd1055eafb98",
+      "ja": "カーチャに話した。",
+      "status": "Machine"
+    },
+    {
+      "id": 312512730,
+      "src": "87f366f4fe07",
+      "ja": "クレメンタインに話した。",
+      "status": "Machine"
+    },
+    {
+      "id": 312512731,
+      "src": "d595cf45c191",
+      "ja": "ベンに話した。",
+      "status": "Machine"
+    },
+    {
+      "id": 312512732,
+      "src": "8d77118abaf2",
+      "ja": "リリーに話した。",
+      "status": "Machine"
+    },
+    {
+      "id": 312512733,
+      "src": "dc4ad77f1b00",
+      "ja": "ケニーに話した。",
+      "status": "Machine"
+    },
+    {
+      "id": 312512734,
+      "src": "dd1055eafb98",
+      "ja": "カーチャに話した。",
+      "status": "Machine"
+    },
+    {
+      "id": 312512735,
+      "src": "87f366f4fe07",
+      "ja": "クレメンタインに話した。",
+      "status": "Machine"
+    },
+    {
+      "id": 312512736,
+      "src": "d595cf45c191",
+      "ja": "ベンに話した。",
+      "status": "Machine"
+    },
+    {
+      "id": 312512737,
+      "src": "8d77118abaf2",
+      "ja": "リリーに話した。",
+      "status": "Machine"
+    },
+    {
+      "id": 312512738,
+      "src": "6977df8f9ec2",
+      "ja": "ここにいて安心できるか？",
+      "status": "Machine"
+    },
+    {
+      "id": 312512741,
+      "src": "8bd0391410cf",
+      "ja": "{normalD}ケニーに俺のことを話した。",
+      "status": "Machine"
+    },
+    {
+      "id": 312512742,
+      "src": "8a633235365f",
+      "ja": "{normalA}気が変わったんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312512743,
+      "src": "27d4155e46cb",
+      "ja": "{normalA}話さないつもりなんだと思ってた。",
+      "status": "Machine"
+    },
+    {
+      "id": 312512744,
+      "src": "389ab544e457",
+      "ja": "{thinkingA}それで？",
+      "status": "Machine"
+    },
+    {
+      "id": 312512745,
+      "src": "254b0dc17e34",
+      "ja": "{happyA}思ったほど難しくなかったでしょ、タフガイ？",
+      "status": "Machine"
+    },
+    {
+      "id": 312512746,
+      "src": "f224e1ee7050",
+      "ja": "{happyA}落ち着いてたよ。家族のことを心配してるだけだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312512747,
+      "src": "5d42eca8ed05",
+      "ja": "{sadA}さあな。いざ人数を絞るって厳しい判断をするときが来たら、あいつに攻撃材料をくれてやったようなもんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312512748,
+      "src": "b2b539025290",
+      "ja": "{normalC}ああ。まあ、心配しないで。",
+      "status": "Machine"
+    },
+    {
+      "id": 312512749,
+      "src": "4ecf38a42be4",
+      "ja": "{normalA}カーチャに話した。",
+      "status": "Machine"
+    },
+    {
+      "id": 312512750,
+      "src": "8a633235365f",
+      "ja": "{normalA}気が変わったんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312512751,
+      "src": "27d4155e46cb",
+      "ja": "{normalA}話さないつもりなんだと思ってた。",
+      "status": "Machine"
+    },
+    {
+      "id": 312512752,
+      "src": "389ab544e457",
+      "ja": "{thinkingA}それで？",
+      "status": "Machine"
+    },
+    {
+      "id": 312512753,
+      "src": "6b841e787fba",
+      "ja": "{normalA}リリーとはもう話した？",
+      "status": "Machine"
+    },
+    {
+      "id": 312512754,
+      "src": "6766ba334063",
+      "ja": "{happyA}そうしてくれてありがとう。",
+      "status": "Machine"
+    },
+    {
+      "id": 312512755,
+      "src": "1e43079e50fa",
+      "ja": "{thinkingA}本当に？",
+      "status": "Machine"
+    },
+    {
+      "id": 312512756,
+      "src": "97c07b04267f",
+      "ja": "{normalA}ああ。{sadA}物資がどこかに消えてるって言ってる。",
+      "status": "Machine"
+    },
+    {
+      "id": 312512757,
+      "src": "9eb6a7d5ea48",
+      "ja": "{thinkingA}壊された道具もある。{normalA}俺が調べてみる。",
+      "status": "Machine"
+    },
+    {
+      "id": 312512758,
+      "src": "67ea228f2c36",
+      "ja": "{normalb}いや、まだだ。{normalA}これから話す。",
+      "status": "Machine"
+    },
+    {
+      "id": 312512759,
+      "src": "11bf61a75cf6",
+      "ja": "{sadA}大丈夫だったと思う。それより、ケニーのことで動揺してるみたいだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312512760,
+      "src": "3f50a3586e0f",
+      "ja": "{sadA}セント・ジョン家の件で？\u3000あそこで、あの人は一体何をしたの？",
+      "status": "Machine"
+    },
+    {
+      "id": 312512761,
+      "src": "8fbcdcb02ae0",
+      "ja": "{normalC}君まで言い出すのはよしてくれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312512762,
+      "src": "b0b84f4e6bfa",
+      "ja": "{normalA}あの子はあなたが大好きなのよ。{happyA}心配しないで。",
+      "status": "Machine"
+    },
+    {
+      "id": 312512763,
+      "src": "9ad1d52ee29e",
+      "ja": "{sadA}どうかな。{thinkingA}あの子の気持ちは読みにくい。",
+      "status": "Machine"
+    },
+    {
+      "id": 312512764,
+      "src": "a11793622844",
+      "ja": "{thinkingA}彼女、どう受け止めてた？",
+      "status": "Machine"
+    },
+    {
+      "id": 312512765,
+      "src": "8a633235365f",
+      "ja": "{normalA}気が変わったんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312512766,
+      "src": "27d4155e46cb",
+      "ja": "{normalA}話さないつもりなんだと思ってた。",
+      "status": "Machine"
+    },
+    {
+      "id": 312512767,
+      "src": "8e76163f0c6a",
+      "ja": "{thinkingb}さっぱりだったよ。{normalA}何か打ち明けてもらえたのが、ただうれしいみたいだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312512768,
+      "src": "8e693840c5ce",
+      "ja": "{normalB}ベンに話したの？",
+      "status": "Machine"
+    },
+    {
+      "id": 312512769,
+      "src": "70d263c1a20c",
+      "ja": "{thinkingb}あの子、その話をどう受け止めていいかわからなかったんじゃない？",
+      "status": "Machine"
+    },
+    {
+      "id": 312512770,
+      "src": "01fefe487dfb",
+      "ja": "{normalA}一番リスクが低いからな。",
+      "status": "Machine"
+    },
+    {
+      "id": 312512771,
+      "src": "0dc77781f6df",
+      "ja": "{thinkingA}あの子を選ぶなんて、面白いわね。",
+      "status": "Machine"
+    },
+    {
+      "id": 312512772,
+      "src": "0eee88957c96",
+      "ja": "{normalA}ベンに話した。",
+      "status": "Machine"
+    },
+    {
+      "id": 312512773,
+      "src": "8a633235365f",
+      "ja": "{normalA}気が変わったんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312512774,
+      "src": "27d4155e46cb",
+      "ja": "{normalA}話さないつもりなんだと思ってた。",
+      "status": "Machine"
+    },
+    {
+      "id": 312512775,
+      "src": "8a633235365f",
+      "ja": "{normalA}気が変わったんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312512776,
+      "src": "5f765daa181b",
+      "ja": "{normalB}リリーに話した。",
+      "status": "Machine"
+    },
+    {
+      "id": 312512777,
+      "src": "389ab544e457",
+      "ja": "{thinkingA}それで？",
+      "status": "Machine"
+    },
+    {
+      "id": 312512778,
+      "src": "4a3abd1bab77",
+      "ja": "{thinkingb}君の言うとおり、彼女はラリーから聞いてた。{normalB}当然だな。",
+      "status": "Machine"
+    },
+    {
+      "id": 312512779,
+      "src": "23a7ff2c2f78",
+      "ja": "{thinkingA}まあ、今の彼女にはあなたくらいしか残ってないもの。",
+      "status": "Machine"
+    },
+    {
+      "id": 312512780,
+      "src": "841f8e9062bd",
+      "ja": "{normalA}でも、彼女は平気そうだった。",
+      "status": "Machine"
+    },
+    {
+      "id": 312512781,
+      "src": "a86c0669f3f4",
+      "ja": "{feara}まあ、予想どおりの反応だったよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312512782,
+      "src": "4a3abd1bab77",
+      "ja": "{thinkingb}君の言うとおり、彼女はラリーから聞いてた。{normalB}当然だな。",
+      "status": "Machine"
+    },
+    {
+      "id": 312512783,
+      "src": "8bd0391410cf",
+      "ja": "{normalD}ケニーに俺のことを話した。",
+      "status": "Machine"
+    },
+    {
+      "id": 312512784,
+      "src": "389ab544e457",
+      "ja": "{thinkingA}それで？",
+      "status": "Machine"
+    },
+    {
+      "id": 312512785,
+      "src": "254b0dc17e34",
+      "ja": "{happyA}思ったほど難しくなかったでしょ、タフガイ？",
+      "status": "Machine"
+    },
+    {
+      "id": 312512786,
+      "src": "f224e1ee7050",
+      "ja": "{happyA}落ち着いてたよ。家族のことを心配してるだけだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312512787,
+      "src": "5d42eca8ed05",
+      "ja": "{sadA}さあな。いざ人数を絞るって厳しい判断をするときが来たら、あいつに攻撃材料をくれてやったようなもんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312512788,
+      "src": "b2b539025290",
+      "ja": "{normalC}ああ。まあ、心配しないで。",
+      "status": "Machine"
+    },
+    {
+      "id": 312512789,
+      "src": "4ecf38a42be4",
+      "ja": "{normalA}カーチャに話した。",
+      "status": "Machine"
+    },
+    {
+      "id": 312512790,
+      "src": "4775a9427ba8",
+      "ja": "{thinkingA}クレメンタインにいろいろ話した。",
+      "status": "Machine"
+    },
+    {
+      "id": 312512791,
+      "src": "4a41415184b3",
+      "ja": "{normalB}あの子、どんな反応だった？",
+      "status": "Machine"
+    },
+    {
+      "id": 312512792,
+      "src": "3f50a3586e0f",
+      "ja": "{sadA}セント・ジョン家の件で？\u3000あそこで、あの人は一体何をしたの？",
+      "status": "Machine"
+    },
+    {
+      "id": 312512793,
+      "src": "8fbcdcb02ae0",
+      "ja": "{normalC}君まで言い出すのはよしてくれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312512794,
+      "src": "11bf61a75cf6",
+      "ja": "{sadA}大丈夫だったと思う。それより、ケニーのことで動揺してるみたいだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312512795,
+      "src": "b0b84f4e6bfa",
+      "ja": "{normalA}あの子はあなたが大好きなのよ。{happyA}心配しないで。",
+      "status": "Machine"
+    },
+    {
+      "id": 312512796,
+      "src": "9ad1d52ee29e",
+      "ja": "{sadA}どうかな。{thinkingA}あの子の気持ちは読みにくい。",
+      "status": "Machine"
+    },
+    {
+      "id": 312512797,
+      "src": "a11793622844",
+      "ja": "{thinkingA}彼女、どう受け止めてた？",
+      "status": "Machine"
+    },
+    {
+      "id": 312512798,
+      "src": "4775a9427ba8",
+      "ja": "{thinkingA}クレメンタインにいろいろ話した。",
+      "status": "Machine"
+    },
+    {
+      "id": 312512799,
+      "src": "27d4155e46cb",
+      "ja": "{normalA}話さないつもりなんだと思ってた。",
+      "status": "Machine"
+    },
+    {
+      "id": 312512800,
+      "src": "8e693840c5ce",
+      "ja": "{normalB}ベンに話したの？",
+      "status": "Machine"
+    },
+    {
+      "id": 312512801,
+      "src": "0eee88957c96",
+      "ja": "{normalA}ベンに話した。",
+      "status": "Machine"
+    },
+    {
+      "id": 312512802,
+      "src": "01fefe487dfb",
+      "ja": "{normalA}一番リスクが低いからな。",
+      "status": "Machine"
+    },
+    {
+      "id": 312512803,
+      "src": "70d263c1a20c",
+      "ja": "{thinkingb}あの子、その話をどう受け止めていいかわからなかったんじゃない？",
+      "status": "Machine"
+    },
+    {
+      "id": 312512804,
+      "src": "0dc77781f6df",
+      "ja": "{thinkingA}あの子を選ぶなんて、面白いわね。",
+      "status": "Machine"
+    },
+    {
+      "id": 312512805,
+      "src": "8e76163f0c6a",
+      "ja": "{thinkingb}さっぱりだったよ。{normalA}何か打ち明けてもらえたのが、ただうれしいみたいだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312512806,
+      "src": "5f765daa181b",
+      "ja": "{normalB}リリーに話した。",
+      "status": "Machine"
+    },
+    {
+      "id": 312512807,
+      "src": "23a7ff2c2f78",
+      "ja": "{thinkingA}まあ、今の彼女にはあなたくらいしか残ってないもの。",
+      "status": "Machine"
+    },
+    {
+      "id": 312512808,
+      "src": "4a3abd1bab77",
+      "ja": "{thinkingb}君の言うとおり、彼女はラリーから聞いてた。{normalB}当然だな。",
+      "status": "Machine"
+    },
+    {
+      "id": 312512809,
+      "src": "841f8e9062bd",
+      "ja": "{normalA}でも、彼女は平気そうだった。",
+      "status": "Machine"
+    },
+    {
+      "id": 312512810,
+      "src": "a86c0669f3f4",
+      "ja": "{feara}まあ、予想どおりの反応だったよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312512811,
+      "src": "4a3abd1bab77",
+      "ja": "{thinkingb}君の言うとおり、彼女はラリーから聞いてた。{normalB}当然だな。",
+      "status": "Machine"
+    },
+    {
+      "id": 312512812,
+      "src": "92bfb99ff3d8",
+      "ja": "{thinkingA}本当に、みんな俺の話を聞く準備ができてると思うか？",
+      "status": "Machine"
+    },
+    {
+      "id": 312512813,
+      "src": "7b43e21b65da",
+      "ja": "{thinkingA}準備ができてるかどうかの問題じゃないの。{normalB}いいタイミングなんて永遠に来ない。{sadA}でも、悪いタイミングならいくらでも来る。{normalC}今はそのどれでもなさそうってこと。",
+      "status": "Machine"
+    },
+    {
+      "id": 312512814,
+      "src": "30465816954e",
+      "ja": "{thinkingA}どうかしら。ここは悪くないけど、いつ状況が変わってもおかしくないのは、みんなわかってる。",
+      "status": "Machine"
+    },
+    {
+      "id": 312512815,
+      "src": "78445bf8efbc",
+      "ja": "{thinkingA}ここにいて安心できるか？",
+      "status": "Machine"
+    },
+    {
+      "id": 312512816,
+      "src": "ff21d4a31b81",
+      "ja": "{normalB}高層マンションの床暖房つきのバスルームに案内して、フルボディのマルベックでも手渡してくれたら、安心できるかもね。",
+      "status": "Machine"
+    },
+    {
+      "id": 312512817,
+      "src": "b68431c8dee0",
+      "ja": "{thinkingA}リリーのことをどう思う？",
+      "status": "Machine"
+    },
+    {
+      "id": 312512818,
+      "src": "9d60050f5cff",
+      "ja": "{sadA}心配ではあるわね。それくらいかな。{normalb}何でも仕切ろうとしてるけど、全然うまくいってない。",
+      "status": "Machine"
+    },
+    {
+      "id": 312512819,
+      "src": "3de7137ea6dc",
+      "ja": "{normalC}じゃあ、持ってないんだな？",
+      "status": "Machine"
+    },
+    {
+      "id": 312512820,
+      "src": "7e1cd75510a1",
+      "ja": "{thinkingA}チョークを貸してくれないか？",
+      "status": "Machine"
+    },
+    {
+      "id": 312512821,
+      "src": "3bbc3703ef03",
+      "ja": "{thinkingA}何、クレメンタインが貸してくれないの？",
+      "status": "Machine"
+    },
+    {
+      "id": 312512822,
+      "src": "2e1ae355afe3",
+      "ja": "{normalA}ないわよ。持ってるわけないでしょ？",
+      "status": "Machine"
+    },
+    {
+      "id": 312512823,
+      "src": "21f63f7be785",
+      "ja": "{thinkingA}なくなった薬のことで何か知らないか？",
+      "status": "Machine"
+    },
+    {
+      "id": 312512824,
+      "src": "283c3a66e2a3",
+      "ja": "{thinkingA}本気で聞いてるの？",
+      "status": "Machine"
+    },
+    {
+      "id": 312512825,
+      "src": "1c42de30acf3",
+      "ja": "{normalB}おい、聞かないわけにいかないだろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312512826,
+      "src": "67ee325764d9",
+      "ja": "{thinkingA}いいえ、刑事さん。そのことは何も知りません。",
+      "status": "Machine"
+    },
+    {
+      "id": 312512827,
+      "src": "50b546fc0209",
+      "ja": "{happyA}よせよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312512828,
+      "src": "f86c6528d2cf",
+      "ja": "この懐中電灯のことで何か知らないか？",
+      "status": "Machine"
+    },
+    {
+      "id": 312512829,
+      "src": "57a13c0aea04",
+      "ja": "{normalD}この懐中電灯のことで何か知らないか？",
+      "status": "Machine"
+    },
+    {
+      "id": 312512830,
+      "src": "f4a6e7602671",
+      "ja": "電池は一本しか使わないんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312512831,
+      "src": "cc133168238a",
+      "ja": "{normalC}何でもそうならいいのに。{normalA}で、質問は何だっけ？",
+      "status": "Machine"
+    },
+    {
+      "id": 312512832,
+      "src": "ede96fc2d399",
+      "ja": "{sadA}懐中電灯を壊したのは君か？",
+      "status": "Machine"
+    },
+    {
+      "id": 312512833,
+      "src": "618f368d3d2a",
+      "ja": "{normalA}違うわ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312512834,
+      "src": "464a10306ec0",
+      "ja": "{normalA}わかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 312512835,
+      "src": "7f7566d373da",
+      "ja": "{angrya}壊れてるのはわかってる。",
+      "status": "Machine"
+    },
+    {
+      "id": 312512836,
+      "src": "b34c42a78d61",
+      "ja": "{normalA}それに、電池が逆に入ってるかも。",
+      "status": "Machine"
+    },
+    {
+      "id": 312512837,
+      "src": "78102e89b424",
+      "ja": "{normalA}壊れてるわね。",
+      "status": "Machine"
+    },
+    {
+      "id": 312512838,
+      "src": "43f459a1dfed",
+      "ja": "でも、人それぞれでしょ。誰がどう受け止めるかなんてわからない。誰に話すか、考えてみてもいいかもね。",
+      "status": "Machine"
+    },
+    {
+      "id": 312512839,
+      "src": "a82545d6eac5",
+      "ja": "全員に話す必要はないわ。でも、誰を信頼するか考えて、チャンスがあるうちに話しておいて。",
+      "status": "Machine"
+    },
+    {
+      "id": 312512840,
+      "src": "0e71303b4bba",
+      "ja": "見る",
+      "status": "Machine"
+    },
+    {
+      "id": 312512841,
+      "src": "385d3427abad",
+      "ja": "話す",
+      "status": "Machine"
+    }
+  ]
+}

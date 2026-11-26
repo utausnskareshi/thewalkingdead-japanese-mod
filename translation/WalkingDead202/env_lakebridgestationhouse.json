@@ -1,0 +1,1099 @@
+{
+  "schema": 1,
+  "set": "WalkingDead202",
+  "landb": "env_lakebridgestationhouse_english.landb",
+  "entries": [
+    {
+      "id": 358776833,
+      "src": "b14daaade354",
+      "ja": "{angryA}へえ、そうだったのか？",
+      "status": "Machine"
+    },
+    {
+      "id": 358776834,
+      "src": "ed33e4bf8fc6",
+      "ja": "{angryB}あのクソ野郎、俺に銃を向けやがったんだぞ！\u3000{fearA}撃つ寸前だったんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358776835,
+      "src": "9df9a10a339b",
+      "ja": "{fearA}わからねえ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358776836,
+      "src": "1a3547e6078b",
+      "ja": "{fearA}あいつ、お前に銃を突きつけてるように見えたぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358776837,
+      "src": "9c75f35654ab",
+      "ja": "{FearA}だから言ってんだろ、{fearB}先に銃を向けたのは、あいつのほうだって。",
+      "status": "Machine"
+    },
+    {
+      "id": 358776838,
+      "src": "8853497b0baf",
+      "ja": "{fearA}さっきのは一体……{fearB}どこのどいつなんだよ？",
+      "status": "Machine"
+    },
+    {
+      "id": 358776839,
+      "src": "ff29ddbe0e63",
+      "ja": "{normal}{angryB}お前がクソ野郎だからだろ？",
+      "status": "Machine"
+    },
+    {
+      "id": 358776841,
+      "src": "c06f4c349a3d",
+      "ja": "{angryA}ふざけんなよ、ルーク。{angryB}この一週間、ずっと俺に突っかかってきやがって。",
+      "status": "Machine"
+    },
+    {
+      "id": 358776842,
+      "src": "864a28f37970",
+      "ja": "{angryA}なんでだと思う、ニック？",
+      "status": "Machine"
+    },
+    {
+      "id": 358776846,
+      "src": "33371d6b8fc5",
+      "ja": "{fearA}ほらな？\u3000言っただろ、この野郎。{angryA}俺にどうしろってんだよ？",
+      "status": "Machine"
+    },
+    {
+      "id": 358776847,
+      "src": "6460cc8bfe4b",
+      "ja": "{fearA}あの人、何もする気なんてなかったよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358776848,
+      "src": "bb4e036c3c3c",
+      "ja": "{angryA}俺はこの目で見たんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358776849,
+      "src": "9d128876b0f0",
+      "ja": "{fearA}なあ、俺……ピートがお前にとって大事な人だったのはわかってる、ニック。{angryA}けど、だからって――",
+      "status": "Machine"
+    },
+    {
+      "id": 358776850,
+      "src": "4027a7cbd7dc",
+      "ja": "{thinkingB}どっちにしろ、{angryA}俺たちに当たってたかもしれねえんだぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358776851,
+      "src": "243cf4d56c76",
+      "ja": "{angryC}ふざけんな、おじさんの話はすんじゃねえ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358776852,
+      "src": "ceeea659467c",
+      "ja": "{angryA}ああ、でも当たらなかっただろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358776868,
+      "src": "21faa67974fa",
+      "ja": "{FearA}アルヴィン、平気だって言ったじゃない。",
+      "status": "Machine"
+    },
+    {
+      "id": 358776869,
+      "src": "9689f3f870d0",
+      "ja": "{normal}ちょっと見てきてくれねえか？",
+      "status": "Machine"
+    },
+    {
+      "id": 358776870,
+      "src": "3394542efd86",
+      "ja": "{SadA}あの人、管理小屋に食べ物があるって言ってた。",
+      "status": "Machine"
+    },
+    {
+      "id": 358776871,
+      "src": "4a4cd5318a71",
+      "ja": "{FearA}なあ、クレム、何か食い物持ってねえか？\u3000ベックが腹ぺこで参ってんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358776872,
+      "src": "d0e77664cdf0",
+      "ja": "うん、わたしも。",
+      "status": "Machine"
+    },
+    {
+      "id": 358776873,
+      "src": "b3f449ff558f",
+      "ja": "{angryA}あのパックのジュースが、まだ残ってりゃなあ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358776884,
+      "src": "742f086c1331",
+      "ja": "{normal}{fearA}あの人、撃つ気だった。",
+      "status": "Machine"
+    },
+    {
+      "id": 358776885,
+      "src": "53818a11f0d9",
+      "ja": "{normal}{thinkingA}クレム、お前は何を見た？\u3000あの男、撃つ気だったのか？",
+      "status": "Machine"
+    },
+    {
+      "id": 358776886,
+      "src": "6d2311f66ca5",
+      "ja": "{angryA}俺には、そうは見えなかったけどな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358776889,
+      "src": "2f545c232918",
+      "ja": "{happyA}かばってくれてありがとな、クレム。",
+      "status": "Machine"
+    },
+    {
+      "id": 358776890,
+      "src": "e56dd1e924bf",
+      "ja": "{angryA}さっきは、かばってくれてどうもありがとよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358776891,
+      "src": "afc2b7160f82",
+      "ja": "{sadA}どうせ今ごろ、みんなで俺の噂をしてんだろうな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358776892,
+      "src": "1d667166dac9",
+      "ja": "{angryA}「ルーク、彼は一行にとって危険な存在になりつつある！」",
+      "status": "Machine"
+    },
+    {
+      "id": 358776893,
+      "src": "372600da37ec",
+      "ja": "{thinkingA}で、あいつは誰だったんだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 358776894,
+      "src": "9d7e9ba9a204",
+      "ja": "{fearA}普通の人だったよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358776895,
+      "src": "d002747e3324",
+      "ja": "{fearA}いい人そうだった。",
+      "status": "Machine"
+    },
+    {
+      "id": 358776896,
+      "src": "00b718aa905e",
+      "ja": "{fearA}{fearB}どこの誰かなんて、わからないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358776897,
+      "src": "b3aa5755666a",
+      "ja": "{surpriseA}まったく、俺たちもひでえと思ってたけどよ。{disgustA}見ろよ、このボロ小屋。",
+      "status": "Machine"
+    },
+    {
+      "id": 358776904,
+      "src": "2d0554c84bdd",
+      "ja": "{thinkingA}マジで、あいつがお前らに銃を突きつけて脅してるように見えたんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358776905,
+      "src": "cdfb99676789",
+      "ja": "{fearA}カーヴァーの仲間だと思ったんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358776908,
+      "src": "b5ba13719186",
+      "ja": "{fearA}食い物は本当にあったんだな。{angryA}ったく、ニックの野郎、ふざけやがって。",
+      "status": "Machine"
+    },
+    {
+      "id": 358776911,
+      "src": "c2d67c482402",
+      "ja": "{surpriseA}何だ、ありゃ？",
+      "status": "Machine"
+    },
+    {
+      "id": 358776913,
+      "src": "46629e061e7c",
+      "ja": "{sadA}俺たちだって、完璧なんかじゃねえ……けどよ、{happyA}お前が一緒にいてくれてよかったよ、クレメンタイン。",
+      "status": "Machine"
+    },
+    {
+      "id": 358776914,
+      "src": "e19178c9e104",
+      "ja": "{thinkingA}何か様子がおかしい。クレム、あの双眼鏡、まだ持ってるか？",
+      "status": "Machine"
+    },
+    {
+      "id": 358776916,
+      "src": "3d7ece314715",
+      "ja": "{thinkingA}ああ、俺たちも見た。{normal}よし、上へ向かうぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358776917,
+      "src": "b4bd34fc8c2a",
+      "ja": "{fearA}まずいことになったぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358776918,
+      "src": "5c2d6de00d13",
+      "ja": "{FearA}ウォーカーだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358776919,
+      "src": "52b023ac57f6",
+      "ja": "{sadA}ニックは身内を大勢亡くしてる。{sadB}そいつは確かだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358776920,
+      "src": "d43d732f4c33",
+      "ja": "{angryA}けど、だからって知らねえ奴をバンバン撃っていいって言い訳にはならねえ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358776921,
+      "src": "8b57dd023f2c",
+      "ja": "{fearA}{sadA}大目に見てあげて。おじさんが死んだばかりなんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358776922,
+      "src": "ea08f8a2b219",
+      "ja": "{FearA}ああ、確かにな。俺だって、ベックを亡くしたらどうなっちまうか。",
+      "status": "Machine"
+    },
+    {
+      "id": 358776923,
+      "src": "30a65e65612b",
+      "ja": "{fearA}ニック、もう手がつけられないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358776924,
+      "src": "acc8b5a7cdcf",
+      "ja": "{angryA}だから、そう言ってんだ。{FearA}あの調子じゃ、そのうち俺たちの誰かが死ぬことになるぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358776925,
+      "src": "3a4856954d67",
+      "ja": "{sadA}ニックは、わたしたちを助けようとしたんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358776926,
+      "src": "4f79198252df",
+      "ja": "{fearA}ああ、それで人が死んだ。{angryA}俺は裁判官じゃねえが、あれはどう見たって人殺しだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358776937,
+      "src": "ed7ee5ff207c",
+      "ja": "{sadB}ああ……",
+      "status": "Machine"
+    },
+    {
+      "id": 358776938,
+      "src": "41dd9c098816",
+      "ja": "{sadA}ちくしょう……",
+      "status": "Machine"
+    },
+    {
+      "id": 358776939,
+      "src": "f1bb6c9e37c3",
+      "ja": "{FearA}だよな。{surpriseB}わかんねえよな。{thinkingA}そもそも、あいつがカーヴァーの仲間じゃなかったって、なんでわかるんだよ？",
+      "status": "Machine"
+    },
+    {
+      "id": 358776940,
+      "src": "d5bc60e70620",
+      "ja": "つまりさ、そもそも、あいつがカーヴァーの仲間じゃなかったって、なんでわかるんだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 358776943,
+      "src": "7814b6cfd47c",
+      "ja": "{fearA}残念だよ。ニックはいい奴だった。{normal}いや、今だっていい奴だ。{fearB}ただ、おかしくなりかけてるんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358776947,
+      "src": "ba346bbe76d7",
+      "ja": "{thinkingA}実は、いたよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358776948,
+      "src": "d77176aeed50",
+      "ja": "{sadA}何があった？",
+      "status": "Machine"
+    },
+    {
+      "id": 358776949,
+      "src": "12c531e1f3b4",
+      "ja": "わたしたちのグループにいた女の人。お父さんが死んで……そしたら急に……別の女の人を撃ったの。",
+      "status": "Machine"
+    },
+    {
+      "id": 358776950,
+      "src": "d5e8f7a4d860",
+      "ja": "{surpriseA}マジかよ。で、どうしたんだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 358776952,
+      "src": "83a6ac65e6c8",
+      "ja": "{FearA}わたしたちのグループにいた女の人。{fearB}お父さんが死んで、それで……別の男の人を撃ったの。",
+      "status": "Machine"
+    },
+    {
+      "id": 358776954,
+      "src": "86327c6fff52",
+      "ja": "{sadA}その人は置いていった。",
+      "status": "Machine"
+    },
+    {
+      "id": 358776956,
+      "src": "71a467a10bc3",
+      "ja": "{fearA}わたしの友達は、その人を許したの。",
+      "status": "Machine"
+    },
+    {
+      "id": 358776957,
+      "src": "fec247474eaa",
+      "ja": "{thinkingA}へえ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358776958,
+      "src": "8cf0d4f343a7",
+      "ja": "{disgustA}なのにその人、車を盗んで、わたしたちを置いていったんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358776959,
+      "src": "fa3d023cc762",
+      "ja": "{thinkingA}そうか。",
+      "status": "Machine"
+    },
+    {
+      "id": 358776964,
+      "src": "924582a1df10",
+      "ja": "{surpriseA}マジかよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358776967,
+      "src": "cca4e78f9163",
+      "ja": "{FearA}あの男が先に銃を向けたってお前は言うけどよ、ニックはバカみてえに突っ込んできてたんだ。{angryA}俺だって銃を向けてたさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358776970,
+      "src": "cdcec53e7749",
+      "ja": "{thinkingA}いいよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358776971,
+      "src": "ffcbde4ac022",
+      "ja": "{FearA}アルヴィンだって、俺の立場なら撃ってたさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358776972,
+      "src": "280c63c1bb8a",
+      "ja": "{angryA}まったく、クソみてえなことになっちまった。",
+      "status": "Machine"
+    },
+    {
+      "id": 358776975,
+      "src": "e3d5db5edd9e",
+      "ja": "{thinkingA}いや、言ってみただけさ……",
+      "status": "Machine"
+    },
+    {
+      "id": 358776983,
+      "src": "b2d5a869d839",
+      "ja": "{thinkinga}動かない。",
+      "status": "Machine"
+    },
+    {
+      "id": 358776984,
+      "src": "c55fb81828ab",
+      "ja": "{sadA}あの人、ここで寝てたんだね。",
+      "status": "Machine"
+    },
+    {
+      "id": 358776988,
+      "src": "6eef875fb1d0",
+      "ja": "{thinkingA}このへんに鍵はないみたい。",
+      "status": "Machine"
+    },
+    {
+      "id": 358776994,
+      "src": "3aade06ec79f",
+      "ja": "んんーっ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358776995,
+      "src": "ef3febf832da",
+      "ja": "{fearA}たぶん、あの人が持ってたんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358776996,
+      "src": "0c78f1804c19",
+      "ja": "{thinkingA}けっこういい感じ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358776997,
+      "src": "77152c2e0e19",
+      "ja": "{thinkingA}その男はカーヴァーの仲間だったと思うか？",
+      "status": "Machine"
+    },
+    {
+      "id": 358776998,
+      "src": "cd885a7d4496",
+      "ja": "{angryB}わからねえ。{angryA}俺は……いや。違うと思う。けど、あいつは落ちちまった。",
+      "status": "Machine"
+    },
+    {
+      "id": 358776999,
+      "src": "dd9c5ee623f3",
+      "ja": "あの橋から落ちたってのかよ？",
+      "status": "Machine"
+    },
+    {
+      "id": 358777000,
+      "src": "4677dc4bd1ac",
+      "ja": "{angryA}先へ進まなければ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358777001,
+      "src": "e2528518541a",
+      "ja": "{fearB}無理だよ。{fearA}少し休ませて。",
+      "status": "Machine"
+    },
+    {
+      "id": 358777002,
+      "src": "7938cefd6d4b",
+      "ja": "{thinkingA}いいだろう。",
+      "status": "Machine"
+    },
+    {
+      "id": 358777003,
+      "src": "9612f5ae9140",
+      "ja": "{fearA}ルーク、二人きりで話せるか？",
+      "status": "Machine"
+    },
+    {
+      "id": 358777005,
+      "src": "b1b04997b5ee",
+      "ja": "{SadA}俺、本当におかしくなってんのかもな。もう、わかんねえよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358777006,
+      "src": "7b5c7a762323",
+      "ja": "管理小屋",
+      "status": "Machine"
+    },
+    {
+      "id": 358777007,
+      "src": "4584cf3f8abe",
+      "ja": "アルヴィンとレベッカ",
+      "status": "Machine"
+    },
+    {
+      "id": 358777010,
+      "src": "10c81e7cf2ea",
+      "ja": "トランク",
+      "status": "Machine"
+    },
+    {
+      "id": 358777011,
+      "src": "46c2ac386d4e",
+      "ja": "サバイバルナイフ",
+      "status": "Machine"
+    },
+    {
+      "id": 358777012,
+      "src": "dc1dfef88f90",
+      "ja": "缶詰",
+      "status": "Machine"
+    },
+    {
+      "id": 358777013,
+      "src": "6f7d828836e0",
+      "ja": "アルヴィン",
+      "status": "Machine"
+    },
+    {
+      "id": 358777014,
+      "src": "24492ac2a73a",
+      "ja": "簡易ベッド",
+      "status": "Machine"
+    },
+    {
+      "id": 358777015,
+      "src": "19734a1b58ca",
+      "ja": "窓",
+      "status": "Machine"
+    },
+    {
+      "id": 358777017,
+      "src": "2a7dfeb2f2b0",
+      "ja": "無線",
+      "status": "Machine"
+    },
+    {
+      "id": 358777018,
+      "src": "570ddd8e23d8",
+      "ja": "こじ開ける",
+      "status": "Machine"
+    },
+    {
+      "id": 358777019,
+      "src": "015d2b15049e",
+      "ja": "わからない。",
+      "status": "Machine"
+    },
+    {
+      "id": 358777055,
+      "src": "f9488288e3f1",
+      "ja": "{FearA}あの人、食べ物のことで嘘をついてたのかも。",
+      "status": "Machine"
+    },
+    {
+      "id": 358777056,
+      "src": "0245139fd515",
+      "ja": "{ThinkingA}確かめてみる価値はあるだろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358777057,
+      "src": "164c155fbb18",
+      "ja": "{ThinkingA}アルヴィンが見てくれば？",
+      "status": "Machine"
+    },
+    {
+      "id": 358777058,
+      "src": "0b9e8b72b23b",
+      "ja": "{FearA}俺は、もうちょっとベックのそばにいてやりてえんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358777075,
+      "src": "12c531e1f3b4",
+      "ja": "わたしたちのグループにいた女の人。お父さんが死んで……そしたら急に……別の女の人を撃ったの。",
+      "status": "Machine"
+    },
+    {
+      "id": 358777107,
+      "src": "93e5f60a8f13",
+      "ja": "わたしたちのグループにいた女の人。",
+      "status": "Machine"
+    },
+    {
+      "id": 358777109,
+      "src": "fa30dc4bb61d",
+      "ja": "大勢いるよ。今じゃ、しょっちゅうだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358777110,
+      "src": "7013232bc440",
+      "ja": "まったく、クソイカれてやがる。おっと、汚え言葉ですまねえな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358777112,
+      "src": "865405d7ac82",
+      "ja": "その話はしたくない。",
+      "status": "Machine"
+    },
+    {
+      "id": 358777113,
+      "src": "e559313afb25",
+      "ja": "ああ、まあ、ニックは厄介の種になるぞ。何か手を打たねえとな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358777119,
+      "src": "2c936db3cc03",
+      "ja": "なあ、クレム、ここには食い物があんまりねえ。それにレベッカは、その……二人分食わなきゃならねえんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358777120,
+      "src": "dc81da59caba",
+      "ja": "このこと、俺たちだけの秘密にしといてくれねえか？",
+      "status": "Machine"
+    },
+    {
+      "id": 358777121,
+      "src": "c3cd0989e6c7",
+      "ja": "でも、俺はベックと赤ん坊のことを一番に考えなきゃならねえんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358777122,
+      "src": "0f506b087dc5",
+      "ja": "こんなこと、言いたかねえんだけどよ……",
+      "status": "Machine"
+    },
+    {
+      "id": 358777123,
+      "src": "232b750235e3",
+      "ja": "それに、みんなを裏切る気なんかさらさらねえんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358777125,
+      "src": "39f8554cd00e",
+      "ja": "{AngryA}アルヴィンのために嘘はつかないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358777126,
+      "src": "440b7054c798",
+      "ja": "レベッカにあげて。わたしは何も言わない。",
+      "status": "Machine"
+    },
+    {
+      "id": 358777127,
+      "src": "a1317f2bed00",
+      "ja": "みんなで決めるべきだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358777128,
+      "src": "1593b301057c",
+      "ja": "ありがとな、クレメンタイン。",
+      "status": "Machine"
+    },
+    {
+      "id": 358777130,
+      "src": "78994886fa07",
+      "ja": "お前の言うとおりだってのは、わかってる。ただ、今はほんとにきついんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358777131,
+      "src": "79bdacc01f88",
+      "ja": "{FearA}悪かった。お前にこんなこと頼むべきじゃなかったな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358777132,
+      "src": "79bdacc01f88",
+      "ja": "{FearA}悪かった。お前にこんなこと頼むべきじゃなかったな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358777133,
+      "src": "6478c057ebb8",
+      "ja": "大勢いるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358777135,
+      "src": "5dfbeee817c7",
+      "ja": "おもしれえな。お前にそっくりだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358777136,
+      "src": "5e883a4de028",
+      "ja": "{HappyA}ありがとな、クレム。",
+      "status": "Machine"
+    },
+    {
+      "id": 358777137,
+      "src": "21e06328f797",
+      "ja": "{SadA}おじさんの形見は、あれしかなかったのに。",
+      "status": "Machine"
+    },
+    {
+      "id": 358777138,
+      "src": "a35a66a6b3d9",
+      "ja": "山小屋で見つけたんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358777139,
+      "src": "90709ac5f4e1",
+      "ja": "ごめんね。",
+      "status": "Machine"
+    },
+    {
+      "id": 358777140,
+      "src": "a1c653d2f575",
+      "ja": "待って、今出すね。",
+      "status": "Machine"
+    },
+    {
+      "id": 358777141,
+      "src": "680605437465",
+      "ja": "え？\u3000マジかよ？",
+      "status": "Machine"
+    },
+    {
+      "id": 358777145,
+      "src": "a35a66a6b3d9",
+      "ja": "山小屋で見つけたんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358777147,
+      "src": "14fffe17c95b",
+      "ja": "ありがとう。これは、本当に……ありがとな、クレム。",
+      "status": "Machine"
+    },
+    {
+      "id": 358777148,
+      "src": "16223781378b",
+      "ja": "{ThinkingA}そういや、今何時だ？",
+      "status": "Machine"
+    },
+    {
+      "id": 358777149,
+      "src": "2114d4e0392a",
+      "ja": "よし、俺、みんなと話してくる。",
+      "status": "Machine"
+    },
+    {
+      "id": 358777150,
+      "src": "0e3f466856d5",
+      "ja": "レベッカ、大丈夫？",
+      "status": "Machine"
+    },
+    {
+      "id": 358777151,
+      "src": "f0c183497979",
+      "ja": "あと、何か食い物もな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358777152,
+      "src": "24d7c59367b1",
+      "ja": "平気。ちょっと休みたいだけ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358777153,
+      "src": "461b6d8f9fe5",
+      "ja": "アルヴィン……",
+      "status": "Machine"
+    },
+    {
+      "id": 358777154,
+      "src": "1ad53e2179ea",
+      "ja": "ううん、まだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358777156,
+      "src": "2d96bcd47b4f",
+      "ja": "なあ、クレム、管理小屋はもう見てきたか？",
+      "status": "Machine"
+    },
+    {
+      "id": 358777165,
+      "src": "0b9e8b72b23b",
+      "ja": "{FearA}俺は、もうちょっとベックのそばにいてやりてえんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358777166,
+      "src": "dcb5f208d751",
+      "ja": "俺たちには、ちょいと狭いけどな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358777167,
+      "src": "5bda758647fc",
+      "ja": "今夜はここで過ごせるかもな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358777170,
+      "src": "3f8771173254",
+      "ja": "{FearB}わからない。あっという間だったから。",
+      "status": "Machine"
+    },
+    {
+      "id": 358777171,
+      "src": "a4d4b4828d47",
+      "ja": "{ThinkingA}しかし、君はすぐそばにいたんだろう……",
+      "status": "Machine"
+    },
+    {
+      "id": 358777172,
+      "src": "c87899466109",
+      "ja": "{SadA}ああ、腹減った。",
+      "status": "Machine"
+    },
+    {
+      "id": 358777176,
+      "src": "20eb28ce9d6d",
+      "ja": "{AngryA}黙って、ニック。",
+      "status": "Machine"
+    },
+    {
+      "id": 358777177,
+      "src": "ac878c2f12f0",
+      "ja": "{FearA}ニックのせいじゃないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358777178,
+      "src": "1e7d22182ee9",
+      "ja": "{SurpriseA}みんな、落ち着いて。",
+      "status": "Machine"
+    },
+    {
+      "id": 358777179,
+      "src": "a75c9264c461",
+      "ja": "{SadA}あの人、食べ物がたくさんあるって言ってたよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358777180,
+      "src": "8f82f65fc1e3",
+      "ja": "何か残ってるはずだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358777193,
+      "src": "0eb6aed93d7a",
+      "ja": "空き缶",
+      "status": "Machine"
+    },
+    {
+      "id": 358777195,
+      "src": "64c1a36deb29",
+      "ja": "わたし、持ってるかも。",
+      "status": "Machine"
+    },
+    {
+      "id": 358777196,
+      "src": "0784c601627c",
+      "ja": "あんたは、ちょっとくらい減量したほうがいいよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358777197,
+      "src": "66dbd74c44ab",
+      "ja": "{HappyA}すぐ後から行くよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358777198,
+      "src": "0ed4172b1d4a",
+      "ja": "アルヴィン、平気だって言ったじゃない。",
+      "status": "Machine"
+    },
+    {
+      "id": 358777199,
+      "src": "b6deaeccdd51",
+      "ja": "ごめん、もう何もないんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358777200,
+      "src": "4ca29214392d",
+      "ja": "お前に言われたかねえよ{HappyB}。",
+      "status": "Machine"
+    },
+    {
+      "id": 358777201,
+      "src": "e66657860268",
+      "ja": "{FearA}どうしたの？",
+      "status": "Machine"
+    },
+    {
+      "id": 358777202,
+      "src": "ac496520d201",
+      "ja": "{SadA}腕時計を山小屋に置いてきちまった。ピートのだったんだ。おじさんが俺にくれたんだよ……",
+      "status": "Machine"
+    },
+    {
+      "id": 358777203,
+      "src": "701c6f8d3b4d",
+      "ja": "{SurpriseB}クソッ。クソッ！",
+      "status": "Machine"
+    },
+    {
+      "id": 358777204,
+      "src": "21e06328f797",
+      "ja": "{SadA}おじさんの形見は、あれしかなかったのに。",
+      "status": "Machine"
+    },
+    {
+      "id": 358777205,
+      "src": "6abf7d6ad1d9",
+      "ja": "つまりよ、あんな真似する奴、見たことあるか？",
+      "status": "Machine"
+    },
+    {
+      "id": 358777207,
+      "src": "388fd6030fa0",
+      "ja": "わかってくれるよな？",
+      "status": "Machine"
+    },
+    {
+      "id": 358777209,
+      "src": "3db6090f3cd9",
+      "ja": "［腕時計を渡す］",
+      "status": "Machine"
+    },
+    {
+      "id": 358777210,
+      "src": "a35a66a6b3d9",
+      "ja": "山小屋で見つけたんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358777211,
+      "src": "680605437465",
+      "ja": "え？\u3000マジかよ？",
+      "status": "Machine"
+    },
+    {
+      "id": 358777212,
+      "src": "a1c653d2f575",
+      "ja": "待って、今出すね。",
+      "status": "Machine"
+    },
+    {
+      "id": 358777213,
+      "src": "14fffe17c95b",
+      "ja": "ありがとう。これは、本当に……ありがとな、クレム。",
+      "status": "Machine"
+    },
+    {
+      "id": 358777214,
+      "src": "2114d4e0392a",
+      "ja": "よし、俺、みんなと話してくる。",
+      "status": "Machine"
+    },
+    {
+      "id": 358777215,
+      "src": "83ca9acf028a",
+      "ja": "嘘をついてたのかも。",
+      "status": "Machine"
+    },
+    {
+      "id": 358777217,
+      "src": "c67073e1d89d",
+      "ja": "レベッカにあげて。",
+      "status": "Machine"
+    },
+    {
+      "id": 358777219,
+      "src": "a6e738ea745b",
+      "ja": "ドアの窓",
+      "status": "Machine"
+    },
+    {
+      "id": 358777220,
+      "src": "2c12f187587c",
+      "ja": "大目に見てあげて。",
+      "status": "Machine"
+    },
+    {
+      "id": 358777231,
+      "src": "abf0d4a5b906",
+      "ja": "でも、俺は……そういうふうにはできてねえんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358777232,
+      "src": "49257992234d",
+      "ja": "おじさんに丸め込まれたときのこと、覚えてるよ。でっかい計画だとか言ってさ。とんだクソ計画だったぜ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358777233,
+      "src": "d70437114339",
+      "ja": "ビールを一ケース空けたところで、おじさんが言ったんだ。「ニック、日が暮れちまうぞ」ってな。それで決まりさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358777234,
+      "src": "33343b821310",
+      "ja": "半年で、すっからかんになった。でも、気にしちゃいなかった。楽しかったからな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358777235,
+      "src": "c5304cc7ee15",
+      "ja": "おじさんみたいになれたらな。いつだって前に進み続けられたらいいのに。",
+      "status": "Machine"
+    },
+    {
+      "id": 358777236,
+      "src": "f44a874d0493",
+      "ja": "口に出して言うと、変な感じだな？",
+      "status": "Machine"
+    },
+    {
+      "id": 358777237,
+      "src": "f84ec8a31819",
+      "ja": "ルークには、いつも尻を叩かれてたよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358777238,
+      "src": "ba0e74437a38",
+      "ja": "おじさんと商売なんて、最初からやりたくなかったんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358777239,
+      "src": "c3e269408558",
+      "ja": "{ThinkingB}母さんを殺すしかなかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 358777240,
+      "src": "f680726ddcd1",
+      "ja": "いや、言ってみただけさ……",
+      "status": "Machine"
+    },
+    {
+      "id": 358777241,
+      "src": "e2e046944cce",
+      "ja": "ごめんね。",
+      "status": "Machine"
+    }
+  ]
+}

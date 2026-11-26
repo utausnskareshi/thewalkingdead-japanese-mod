@@ -1,0 +1,1015 @@
+{
+  "schema": 1,
+  "set": "WalkingDead302",
+  "landb": "env_virginiaunderpass_roof_english.landb",
+  "entries": [
+    {
+      "id": 371361430,
+      "src": "5fb7bf8dad2f",
+      "ja": "［撃つ］",
+      "status": "Machine"
+    },
+    {
+      "id": 371361436,
+      "src": "6ad27c867d5f",
+      "ja": "{WorryA}何だ？\u3000どこだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 371361440,
+      "src": "7e6bdff42acb",
+      "ja": "{SternA}みんな、伏せろ！",
+      "status": "Machine"
+    },
+    {
+      "id": 371361441,
+      "src": "36c711690a55",
+      "ja": "{SternA}クソッ！\u3000俺にも見えたぞ！",
+      "status": "Machine"
+    },
+    {
+      "id": 371361447,
+      "src": "2175f0681070",
+      "ja": "{WorryA}こっちが気づいたのはわかってるはずだ――なんで何も言わねえんだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 371361448,
+      "src": "10e0c47a70d9",
+      "ja": "{AngryB}姿を見せろ！",
+      "status": "Machine"
+    },
+    {
+      "id": 371361449,
+      "src": "ef69a39f1069",
+      "ja": "{WorryA}出てきて遊ぶ気はねえらしいな。",
+      "status": "Machine"
+    },
+    {
+      "id": 371361450,
+      "src": "46650d51a406",
+      "ja": "{AngryB}そこにいるのが誰だか知らないが、{AngryA}こっちは面倒を起こす気はない。いいな？",
+      "status": "Machine"
+    },
+    {
+      "id": 371361452,
+      "src": "f61f3dcba2c6",
+      "ja": "{AngryA}膝がつりそうだ……",
+      "status": "Machine"
+    },
+    {
+      "id": 371361454,
+      "src": "c7efd6df4c01",
+      "ja": "{AngryA}とにかく、相手が何者かわかるまで、俺は頭を出さねえからな。",
+      "status": "Machine"
+    },
+    {
+      "id": 371361455,
+      "src": "43a87c593478",
+      "ja": "{SternA}頭を下げてろ。ライフルを持ってるかもしれねえ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371361456,
+      "src": "4e7558dff040",
+      "ja": "{ThinkA}お前らはどうか知らねえが、{SternA}俺は自分のおつむを無事にしときてえんでね。",
+      "status": "Machine"
+    },
+    {
+      "id": 371361461,
+      "src": "4983512fb5df",
+      "ja": "{ThinkA}どういうことだ？\u3000消えたぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371361462,
+      "src": "319a0ec3e8cf",
+      "ja": "{SternA}気をつけて。",
+      "status": "Machine"
+    },
+    {
+      "id": 371361463,
+      "src": "f88fa4b91478",
+      "ja": "{ThinkA}何だ？",
+      "status": "Machine"
+    },
+    {
+      "id": 371361466,
+      "src": "aeb476cdf5d9",
+      "ja": "{AngryB}動くな！",
+      "status": "Machine"
+    },
+    {
+      "id": 371361468,
+      "src": "3182c7d255d1",
+      "ja": "{AngryA}そうだ。そのまま、見えるところにいろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371361472,
+      "src": "0d9b4bbbf957",
+      "ja": "それはおもちゃじゃないんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371361473,
+      "src": "1a50b44116ac",
+      "ja": "そのガラクタの山は仕留めたみたいだね。",
+      "status": "Machine"
+    },
+    {
+      "id": 371361475,
+      "src": "b2b6011147d6",
+      "ja": "それを捨てるんだ。でないと、ケガをするかもしれないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371361657,
+      "src": "a4ca4bc84543",
+      "ja": "{ThinkA}じゃあどうしろってんだ？\u3000何も見なかったふりでもしろってのか？",
+      "status": "Machine"
+    },
+    {
+      "id": 371361680,
+      "src": "a7f1c5813f67",
+      "ja": "お前らはどうか知らねえが、俺は自分の頭蓋骨を無事にしときてえんでね。",
+      "status": "Machine"
+    },
+    {
+      "id": 371361685,
+      "src": "4f4fc8ad857b",
+      "ja": "クソ、膝がつってきやがった……",
+      "status": "Machine"
+    },
+    {
+      "id": 371361687,
+      "src": "e736b980b59c",
+      "ja": "こっちには銃があるぞ！",
+      "status": "Machine"
+    },
+    {
+      "id": 371361688,
+      "src": "3ea2605d578a",
+      "ja": "姿を見せろ！",
+      "status": "Machine"
+    },
+    {
+      "id": 371361689,
+      "src": "b8b6a041acf2",
+      "ja": "面倒を起こす気はない。",
+      "status": "Machine"
+    },
+    {
+      "id": 371361690,
+      "src": "bbb7dd3b43ce",
+      "ja": "［脅す］",
+      "status": "Machine"
+    },
+    {
+      "id": 371361692,
+      "src": "7eb2f253882b",
+      "ja": "{ShockA}おいおいおい、{AngryA}待て！\u3000{SternA}向こうに誰かいるぞ！",
+      "status": "Machine"
+    },
+    {
+      "id": 371361696,
+      "src": "dec46df3356d",
+      "ja": "{FaceAccent}ケガをする前に、それは捨てたほうがいい。",
+      "status": "Machine"
+    },
+    {
+      "id": 371361701,
+      "src": "ea94ac92191e",
+      "ja": "［話す］",
+      "status": "Machine"
+    },
+    {
+      "id": 371361702,
+      "src": "feb4cacb4540",
+      "ja": "ゆっくりと、こっちを向いてもらおうか。",
+      "status": "Machine"
+    },
+    {
+      "id": 371361703,
+      "src": "96313233b763",
+      "ja": "聞こえたか？",
+      "status": "Machine"
+    },
+    {
+      "id": 371361708,
+      "src": "3cace2f3d092",
+      "ja": "待とう。",
+      "status": "Machine"
+    },
+    {
+      "id": 371361709,
+      "src": "14ac3ff491d4",
+      "ja": "逃げよう。",
+      "status": "Machine"
+    },
+    {
+      "id": 371361711,
+      "src": "cc27b850c9aa",
+      "ja": "クソッ、もうおしまいだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371361713,
+      "src": "449d19a6d3d5",
+      "ja": "みんないい奴らだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371361716,
+      "src": "3ce6f6ca6ed8",
+      "ja": "俺たちをつけてる。",
+      "status": "Machine"
+    },
+    {
+      "id": 371361717,
+      "src": "433b9ad57981",
+      "ja": "奴らの仲間じゃない。",
+      "status": "Machine"
+    },
+    {
+      "id": 371361718,
+      "src": "fef4cd05053e",
+      "ja": "［焼き印を確かめる］",
+      "status": "Machine"
+    },
+    {
+      "id": 371361728,
+      "src": "985f73423fe4",
+      "ja": "［信じる］",
+      "status": "Machine"
+    },
+    {
+      "id": 371361729,
+      "src": "fd6d776d87c3",
+      "ja": "［縛る］",
+      "status": "Machine"
+    },
+    {
+      "id": 371361730,
+      "src": "61b3c025fb4e",
+      "ja": "会ったばかりだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371361731,
+      "src": "b1b2bb72dbfa",
+      "ja": "撃つかもな！",
+      "status": "Machine"
+    },
+    {
+      "id": 371361733,
+      "src": "54aea9a5ecd6",
+      "ja": "やり合う気はない。",
+      "status": "Machine"
+    },
+    {
+      "id": 371361734,
+      "src": "df53126f9b22",
+      "ja": "銃を下ろせ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371361735,
+      "src": "21a21d5299f5",
+      "ja": "なら、話せ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371361736,
+      "src": "0f7f3e65f1c1",
+      "ja": "急いで行こう。",
+      "status": "Machine"
+    },
+    {
+      "id": 371361737,
+      "src": "590682821b20",
+      "ja": "こいつは助けになる。",
+      "status": "Machine"
+    },
+    {
+      "id": 371361738,
+      "src": "97a86b7007d1",
+      "ja": "俺たちをだましてる。",
+      "status": "Machine"
+    },
+    {
+      "id": 371361740,
+      "src": "aeddc6bbe185",
+      "ja": "ちくしょう。どうも嫌な感じがしてたんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371361743,
+      "src": "bb6ba648ca24",
+      "ja": "で、これから一体どうすんだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 371361745,
+      "src": "a79387878002",
+      "ja": "やり過ごそう。こいつらがいなくなるまで待つんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371361746,
+      "src": "bc3f003a075f",
+      "ja": "何日もかかるかもしれない。それまでに、みんな死んでるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371361748,
+      "src": "d69a2570cffb",
+      "ja": "ほかに手はない。戦ってでも逃げるしかない。",
+      "status": "Machine"
+    },
+    {
+      "id": 371361749,
+      "src": "5e2d8ba4bb8a",
+      "ja": "勝ち目があるとは思えねえがな。",
+      "status": "Machine"
+    },
+    {
+      "id": 371361750,
+      "src": "d137c4082a55",
+      "ja": "まあ、俺たちはもうおしまいみたいだな。クソッ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371361751,
+      "src": "3618f891df59",
+      "ja": "おしまいなのは見りゃわかんだよ、クソッ！\u3000言うことはそれだけか？",
+      "status": "Machine"
+    },
+    {
+      "id": 371361752,
+      "src": "e2c0acd8d4b5",
+      "ja": "お祈りでも始めるか。",
+      "status": "Machine"
+    },
+    {
+      "id": 371361757,
+      "src": "ecd6720ee8b5",
+      "ja": "待てよ……全部罠だったのか！？",
+      "status": "Machine"
+    },
+    {
+      "id": 371361758,
+      "src": "23022d4e8bf3",
+      "ja": "ゲイブの言うとおりかも。",
+      "status": "Machine"
+    },
+    {
+      "id": 371361759,
+      "src": "15dc2037e288",
+      "ja": "確かめる方法は一つしかない……",
+      "status": "Machine"
+    },
+    {
+      "id": 371361760,
+      "src": "89464d48b0fd",
+      "ja": "さてと。撃つつもりはないよ――君たちが撃たせない限りはね。",
+      "status": "Machine"
+    },
+    {
+      "id": 371361761,
+      "src": "86f316780bd1",
+      "ja": "なあ、こっちはやり合う気はないんだ。いいだろ？",
+      "status": "Machine"
+    },
+    {
+      "id": 371361762,
+      "src": "a4303964a210",
+      "ja": "質問に答えてくれさえすれば、無事でいられる。約束するよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371361764,
+      "src": "df53126f9b22",
+      "ja": "銃を下ろせ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371361765,
+      "src": "904490755f57",
+      "ja": "それはあまり利口じゃないだろう？",
+      "status": "Machine"
+    },
+    {
+      "id": 371361766,
+      "src": "eed9276e66bd",
+      "ja": "なら、話せよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371361767,
+      "src": "33c36706cffd",
+      "ja": "それじゃあ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371361768,
+      "src": "a7b2a875518d",
+      "ja": "君と、そこの男二人、子どもたち、車の女性たち――君たちが二手に分かれるのを見ていた。",
+      "status": "Machine"
+    },
+    {
+      "id": 371361769,
+      "src": "58de73b346b7",
+      "ja": "{ThinkA}みんないい奴らだ。いろんなものを……失ってきた。",
+      "status": "Machine"
+    },
+    {
+      "id": 371361770,
+      "src": "46665e47a114",
+      "ja": "だろうね。誰だってそうさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371361771,
+      "src": "8cd6300754f4",
+      "ja": "{SadA}つい最近な。",
+      "status": "Machine"
+    },
+    {
+      "id": 371361772,
+      "src": "ff1bc1c01788",
+      "ja": "ああ、傷がまだ新しいのか。それなら納得だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371361773,
+      "src": "e90cd08d1551",
+      "ja": "{ThinkA}会ったばかりみたいなもんだ。それこそ……{SternA}昨日な。",
+      "status": "Machine"
+    },
+    {
+      "id": 371361774,
+      "src": "dbea85545b6c",
+      "ja": "そうかい？\u3000会ったばかりにしては、ずいぶん打ち解けてるように見えるけどね。",
+      "status": "Machine"
+    },
+    {
+      "id": 371361775,
+      "src": "eac10f440446",
+      "ja": "{DisgustA}今日は{SternA}長い一日だったんでね。",
+      "status": "Machine"
+    },
+    {
+      "id": 371361779,
+      "src": "c2b6684a2332",
+      "ja": "口数の少ないタイプかな？",
+      "status": "Machine"
+    },
+    {
+      "id": 371361780,
+      "src": "71dfc7bb3689",
+      "ja": "君たちはリッチモンドへ向かってる。ということは、あそこで起きてることに関わりがあるんだろう。",
+      "status": "Machine"
+    },
+    {
+      "id": 371361781,
+      "src": "c55f48aadecc",
+      "ja": "なあ、何の話だか――",
+      "status": "Machine"
+    },
+    {
+      "id": 371361783,
+      "src": "bda84177ee3e",
+      "ja": "{SternA}動くな。",
+      "status": "Machine"
+    },
+    {
+      "id": 371361784,
+      "src": "5d233d413d31",
+      "ja": "{ThinkA}で？\u3000こいつは{AngryA}奴らの仲間か？",
+      "status": "Machine"
+    },
+    {
+      "id": 371361785,
+      "src": "ac07580894f5",
+      "ja": "{SmugA}ちょっと待った、{SternA}「奴ら」って？\u3000{ThinkA}「奴ら」ってのは誰のことだい？",
+      "status": "Machine"
+    },
+    {
+      "id": 371361786,
+      "src": "23248e00b435",
+      "ja": "{ThinkA}わかってんだろうが。{DisgustA}「ニュー・フロンティア」だよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371361787,
+      "src": "eb1f5d896f44",
+      "ja": "{ShockA}何だって？\u3000{SternA}違う、俺はあの連中の仲間じゃない。",
+      "status": "Machine"
+    },
+    {
+      "id": 371361788,
+      "src": "95ff7ac4c503",
+      "ja": "{SmugA}まるで逆だよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371361789,
+      "src": "a79f6ff7e9f1",
+      "ja": "{ThinkA}ハビ、こいつの話は{AngryA}ロバのクソみてえなでたらめだぜ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371361790,
+      "src": "ac101d6ac662",
+      "ja": "{SmugB}話をさせてもらえるかな？",
+      "status": "Machine"
+    },
+    {
+      "id": 371361791,
+      "src": "d9deb5edb61f",
+      "ja": "{ThinkA}こいつは俺たちを見張ってた。{SternA}それだけは確かだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371361792,
+      "src": "431d81b19eed",
+      "ja": "{SmugA}そういうわけじゃない。",
+      "status": "Machine"
+    },
+    {
+      "id": 371361793,
+      "src": "7b670e51ea02",
+      "ja": "じゃあ{ThinkB}どういうわけだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 371361794,
+      "src": "e1bea4c3e81c",
+      "ja": "{SternA}俺は、知らない相手には近づかないことにしてる。{SternB}君たちがまともな連中か、確かめる必要があったんだ。{SmugB}どうやら見込み違いだったけどね。",
+      "status": "Machine"
+    },
+    {
+      "id": 371361797,
+      "src": "11a78df13cbd",
+      "ja": "{ThinkA}勘だが、{ThinkB}こいつは奴らの仲間じゃないと思う。",
+      "status": "Machine"
+    },
+    {
+      "id": 371361798,
+      "src": "f6fcd0a325e7",
+      "ja": "{AngryA}そりゃお前の考えだろ。{ThinkA}確かめようがあんのか？",
+      "status": "Machine"
+    },
+    {
+      "id": 371361799,
+      "src": "f61f3b0e10dc",
+      "ja": "{SmugA}本当のことだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371361804,
+      "src": "57adaff1fa23",
+      "ja": "何の意味がある？\u3000{SternA}あんたの言うことなんか、どう信じろってんだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 371361805,
+      "src": "6880ec411a29",
+      "ja": "{ThinkA}印がないか調べろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371361807,
+      "src": "39274b43a2e0",
+      "ja": "{SmugA}いいかい、本当だ。俺もリッチモンドへ向かってる。{SternA}君たちと同じでね。{SternB}ニュー・フロンティアが乗っ取ったときに、あそこの、いい仲間たちと連絡が取れなくなったんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371361808,
+      "src": "b9eec125ffb3",
+      "ja": "{AngryA}今、何て言った？",
+      "status": "Machine"
+    },
+    {
+      "id": 371361809,
+      "src": "0151e0b2dac6",
+      "ja": "{ThinkA}ニュー・フロンティアだよ。{ThinkB}あの連中がリッチモンドを乗っ取ったんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371361810,
+      "src": "c3a5e5e2e3a4",
+      "ja": "{FearA}クソッ……",
+      "status": "Machine"
+    },
+    {
+      "id": 371361811,
+      "src": "6b2be03e2e84",
+      "ja": "{ShockA}なんてこった。{FearA}エレノアとケイトが……{AngryA}あのクソ野郎どものど真ん中に向かってるってことじゃねえか！",
+      "status": "Machine"
+    },
+    {
+      "id": 371361812,
+      "src": "a7149780e9f8",
+      "ja": "{FearA}行かないと。{AngryA}今すぐだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371361813,
+      "src": "d3d7c4fdecdf",
+      "ja": "{SternA}みんな、{ThinkA}落ち着け！",
+      "status": "Machine"
+    },
+    {
+      "id": 371361814,
+      "src": "781f409a5ccb",
+      "ja": "{AngryA}嘘だったら、ただじゃおかないぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371361815,
+      "src": "f2abb59dee3c",
+      "ja": "{ShockA}嘘じゃない。{SmugA}証明だってできる。",
+      "status": "Machine"
+    },
+    {
+      "id": 371361817,
+      "src": "4254597b590f",
+      "ja": "{DoubtA}落ち着け？\u3000{AngryA}落ち着けだと！？\u3000こんな状況で、{DisgustA}一体どうやって落ち着けってんだ？\u3000{AngryB}あいつら、二人をぶっ殺す気だぞ！",
+      "status": "Machine"
+    },
+    {
+      "id": 371361818,
+      "src": "140924b71642",
+      "ja": "{AngryA}そうはさせない。{ThinkA}俺たちが先に二人のところへ行けばな。",
+      "status": "Machine"
+    },
+    {
+      "id": 371361819,
+      "src": "895b69828a7b",
+      "ja": "{AngryA}行かなきゃならねえのは、言われなくてもわかってんだよ、クソッ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371361820,
+      "src": "dfc010ec2f41",
+      "ja": "{AngryA}少なくとも、これであの{AngryB}クソったれどもを追う口実ができたってわけだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371361835,
+      "src": "5822b9e7c9e2",
+      "ja": "{ThinkB}でも、{ThinkA}このハビが、君たちはいい人たちだって言うんだから……{SmugA}まずはその銃を下ろしてもらえるかな？",
+      "status": "Machine"
+    },
+    {
+      "id": 371361836,
+      "src": "c66ab299b7cc",
+      "ja": "{ThinkB}それと、その……今日はみんな{SternB}人を信じられない気分なのはわかるけど……{SternA}まずは{SmugA}その銃を下ろしてもらえるかな？",
+      "status": "Machine"
+    },
+    {
+      "id": 371361840,
+      "src": "2b104652a87e",
+      "ja": "{ThinkA}みんな、銃を下ろせ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371361841,
+      "src": "94f72bc10110",
+      "ja": "{SmugA}ありがとう。",
+      "status": "Machine"
+    },
+    {
+      "id": 371361842,
+      "src": "5d11c3434199",
+      "ja": "{AngryA}こいつの手を縛れ。{ThinkA}",
+      "status": "Machine"
+    },
+    {
+      "id": 371361843,
+      "src": "89ae8c7bc242",
+      "ja": "用心に越したことはない。",
+      "status": "Machine"
+    },
+    {
+      "id": 371361844,
+      "src": "27fbe67da743",
+      "ja": "{ThinkA}お好きに{SmugA}どうぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371361845,
+      "src": "ca141d19ea29",
+      "ja": "{ThinkA}悪いな、兄ちゃん。{SternA}今日は危ない橋は渡らねえことにしてるんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371361846,
+      "src": "07bbf466c5c9",
+      "ja": "{SmugA}もっともだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371361847,
+      "src": "6129b7214302",
+      "ja": "{SmugA}{SternA}準備はいいかい？\u3000こっちだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371361848,
+      "src": "57c165306fa4",
+      "ja": "{ThinkA}なあ……{ThinkB}あんたのこと、何て呼べばいい？",
+      "status": "Machine"
+    },
+    {
+      "id": 371361849,
+      "src": "8a913bb0e2b1",
+      "ja": "ポールだ。でも、{SmugA}友達はジーザスって呼ぶ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371361850,
+      "src": "44dded9dcec5",
+      "ja": "まさか、気づかなかったなんて言わないよな？",
+      "status": "Machine"
+    },
+    {
+      "id": 371361854,
+      "src": "873297803117",
+      "ja": "何か作戦を考えないと。",
+      "status": "Machine"
+    },
+    {
+      "id": 371361855,
+      "src": "8b049beff5f0",
+      "ja": "そりゃ名案だ。作戦ね。誰も思いつかなかったぜ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371361859,
+      "src": "8c68482b9133",
+      "ja": "気は済んだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 371361860,
+      "src": "edca47dbad62",
+      "ja": "お前さえいなけりゃ、こんなことにはなってねえんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371361861,
+      "src": "339c3a8c663a",
+      "ja": "最高だな。まったくクソ最高だぜ。一体どうすりゃいいんだ！？",
+      "status": "Machine"
+    },
+    {
+      "id": 371361862,
+      "src": "5b0b7aef3129",
+      "ja": "落ち着いて。",
+      "status": "Machine"
+    },
+    {
+      "id": 371361863,
+      "src": "d507cab057f4",
+      "ja": "落ち着けだと？\u3000落ち着いてなんかいられるか、クソッ！\u3000エレノアは今、一人で外にいるんだぞ！",
+      "status": "Machine"
+    },
+    {
+      "id": 371361864,
+      "src": "2f717f1d915a",
+      "ja": "くたばれ、コンラッド。",
+      "status": "Machine"
+    },
+    {
+      "id": 371361865,
+      "src": "f553262079e5",
+      "ja": "そんなことないだろ！",
+      "status": "Machine"
+    },
+    {
+      "id": 371361866,
+      "src": "199b6bddb2e7",
+      "ja": "誰だか知らないが、言っておく。こっちには銃があるし、使う覚悟もある。",
+      "status": "Machine"
+    },
+    {
+      "id": 371361867,
+      "src": "3b4bd8dd0ad5",
+      "ja": "みんなはここにいて、物陰に隠れてろ。俺が様子を探ってくる。",
+      "status": "Machine"
+    },
+    {
+      "id": 371361868,
+      "src": "4d1509ad609a",
+      "ja": "どっちかがケガをする前に、それを捨ててくれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371361871,
+      "src": "d3a211ebfc43",
+      "ja": "何一つ意見がまとまらない連中には、もううんざりなんでね。",
+      "status": "Machine"
+    },
+    {
+      "id": 371361872,
+      "src": "d2f32fd8918c",
+      "ja": "君たちが仲間割れしてばらばらなら、今のうちに教えてくれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371361878,
+      "src": "5ce069aa9f05",
+      "ja": "{FearA}どうすんだよ！？",
+      "status": "Machine"
+    },
+    {
+      "id": 371361880,
+      "src": "11b123614f3b",
+      "ja": "{WorryA}二人を追うんだよ、{AngryA}それしかねえだろうが、クソッ！",
+      "status": "Machine"
+    },
+    {
+      "id": 371361889,
+      "src": "0e4d1d0a6ce2",
+      "ja": "{SmugB}ほら、あれだよ。{ThinkA}「シュッシュッポッポ」ってわかるだろ？",
+      "status": "Machine"
+    },
+    {
+      "id": 371361890,
+      "src": "baa84f1c02d3",
+      "ja": "{DoubtA}鉄道のトンネルか？",
+      "status": "Machine"
+    },
+    {
+      "id": 371361891,
+      "src": "fa707207e195",
+      "ja": "聞いた話じゃ、{SmugA}リッチモンドまで一直線らしい。",
+      "status": "Machine"
+    },
+    {
+      "id": 371361892,
+      "src": "3eb3b6b08148",
+      "ja": "{WorryA}ハビ、おい――やめとけ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371361893,
+      "src": "129c8fe870b2",
+      "ja": "{SternA}俺を信じるのか、信じないのか？",
+      "status": "Machine"
+    },
+    {
+      "id": 371361895,
+      "src": "c37600293141",
+      "ja": "{ThinkA}わからねえよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371361897,
+      "src": "2747c42ca0d5",
+      "ja": "{ThinkB}こいつとは会ったばかりだぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371361898,
+      "src": "2e21cd1c9f76",
+      "ja": "{SternA}みんな会ったばかりでしょ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371361899,
+      "src": "54c69cf69ded",
+      "ja": "作戦が要るってか！\u3000そりゃ名案だ！",
+      "status": "Machine"
+    },
+    {
+      "id": 371361901,
+      "src": "9858632c7bd2",
+      "ja": "{BodyAccent}でも、生身の人間が死ぬはめになったら気の毒だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371361902,
+      "src": "08a018cc4c4d",
+      "ja": "わかったかい？",
+      "status": "Machine"
+    },
+    {
+      "id": 371361903,
+      "src": "a4608df0d202",
+      "ja": "ちょっと話がしたいだけだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371361904,
+      "src": "00447318b972",
+      "ja": "それは「いいよ」って意味だと受け取っておこう。",
+      "status": "Machine"
+    },
+    {
+      "id": 371361906,
+      "src": "ce5c7c917a37",
+      "ja": "君たち、ちゃんとまとまってるのかい？",
+      "status": "Machine"
+    },
+    {
+      "id": 371361909,
+      "src": "568552adcba9",
+      "ja": "問題は、君たちがどっちの味方かってことだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371361911,
+      "src": "a18a8e6df812",
+      "ja": "{ThinkA}古い鉄道のトンネルがあるんだ。{SternA}ジェームズ川の下を通ってる。",
+      "status": "Machine"
+    },
+    {
+      "id": 371361912,
+      "src": "319104b22439",
+      "ja": "{ThinkB}そこまで案内してもいい……",
+      "status": "Machine"
+    },
+    {
+      "id": 371361913,
+      "src": "91d6b85f77bb",
+      "ja": "{ThinkA}失礼、{NormalA}名乗るのを忘れてた。",
+      "status": "Machine"
+    },
+    {
+      "id": 371361914,
+      "src": "85a8fd8a194b",
+      "ja": "さっきのちょっとした言い争い、聞かせてもらったよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371361915,
+      "src": "b6e735074125",
+      "ja": "{SternA}何でもない。",
+      "status": "Machine"
+    },
+    {
+      "id": 371361916,
+      "src": "4e34840de8ec",
+      "ja": "{AngryA}こそこそ嗅ぎ回ってたのはお前だろ……{ThinkA}何かいい考えでもあんのか？",
+      "status": "Machine"
+    },
+    {
+      "id": 371361918,
+      "src": "7434a673974e",
+      "ja": "{SternA}下ろせだと？\u3000ふざけんな。",
+      "status": "Machine"
+    },
+    {
+      "id": 371361920,
+      "src": "46a315a534d4",
+      "ja": "そこまでする必要はないんだけどな。",
+      "status": "Machine"
+    },
+    {
+      "id": 371361921,
+      "src": "3057fe612eed",
+      "ja": "向こうにいる君の仲間は、俺を撃ったりしないよな？",
+      "status": "Machine"
+    },
+    {
+      "id": 371361922,
+      "src": "0e8b0cead6df",
+      "ja": "{ThinkA}撃たれるかどうか{ThinkB}知りたいか？\u3000{AngryB}俺に銃を向けたままでいてみろよ。{SternA}",
+      "status": "Machine"
+    },
+    {
+      "id": 371361923,
+      "src": "c5120406654b",
+      "ja": "あと二、三質問したら、それで終わりだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371361926,
+      "src": "70491d9627c1",
+      "ja": "お前を{ThinkA}縛って、話が本当か確かめさせてもらう。",
+      "status": "Machine"
+    },
+    {
+      "id": 371361931,
+      "src": "56a79a03eb34",
+      "ja": "話がしたいだけなんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371361932,
+      "src": "11c4025ca68d",
+      "ja": "こいつは奴らの仲間じゃないと思う。",
+      "status": "Machine"
+    },
+    {
+      "id": 371361933,
+      "src": "3d222f105eb1",
+      "ja": "何でもねえよ。",
+      "status": "Machine"
+    }
+  ]
+}

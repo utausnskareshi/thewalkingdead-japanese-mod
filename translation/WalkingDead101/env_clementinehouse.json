@@ -1,0 +1,1237 @@
+{
+  "schema": 1,
+  "set": "WalkingDead101",
+  "landb": "env_clementinehouse_english.landb",
+  "entries": [
+    {
+      "id": 308301825,
+      "src": "150eb1365fa8",
+      "ja": "{thinkingB}……もしもし？",
+      "status": "Machine"
+    },
+    {
+      "id": 308301826,
+      "src": "234f9ee8357a",
+      "ja": "生きてるの？",
+      "status": "Machine"
+    },
+    {
+      "id": 308301827,
+      "src": "1f64847ea585",
+      "ja": "拾う",
+      "status": "Machine"
+    },
+    {
+      "id": 308301828,
+      "src": "a13b56a01e44",
+      "ja": "{happyA}ああ、生きてるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308301829,
+      "src": "b32c0a771cfc",
+      "ja": "{happyA}俺は怪物じゃないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308301830,
+      "src": "6ba153dc1857",
+      "ja": "{normalC}君は誰だい？",
+      "status": "Machine"
+    },
+    {
+      "id": 308301831,
+      "src": "f1736c7039e1",
+      "ja": "{sadA}大丈夫かい？",
+      "status": "Machine"
+    },
+    {
+      "id": 308301833,
+      "src": "02a504eba274",
+      "ja": "わたしも。",
+      "status": "Machine"
+    },
+    {
+      "id": 308301834,
+      "src": "b0d3f78a8d85",
+      "ja": "{happyB}よかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 308301835,
+      "src": "cf041ca9c3e0",
+      "ja": "よかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 308301836,
+      "src": "6676b3db9a67",
+      "ja": "パパじゃないんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308301837,
+      "src": "4753eb9c1612",
+      "ja": "{sadC}ああ、違うんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308301838,
+      "src": "0812fb637534",
+      "ja": "{happyA}やあ、クレメンタイン。俺はリーだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308301839,
+      "src": "010183414a34",
+      "ja": "わたしはクレメンタイン。ここはわたしの家なの。",
+      "status": "Machine"
+    },
+    {
+      "id": 308301840,
+      "src": "280c27b9e714",
+      "ja": "わたしは大丈夫。あいつらに捕まりそうになったけど、パパとママが帰ってくるまで隠れてるの。",
+      "status": "Machine"
+    },
+    {
+      "id": 308301841,
+      "src": "a0758fa18954",
+      "ja": "もしもし？\u3000あいつらに捕まっちゃったの？",
+      "status": "Machine"
+    },
+    {
+      "id": 308301842,
+      "src": "d0addf8623dc",
+      "ja": "すまない、ちゃんといるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308301843,
+      "src": "d0addf8623dc",
+      "ja": "すまない、ちゃんといるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308301844,
+      "src": "d0addf8623dc",
+      "ja": "すまない、ちゃんといるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308301845,
+      "src": "a9e6d3ee75e4",
+      "ja": "{normalB}すまない、ちゃんといるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308301846,
+      "src": "d130c7a28723",
+      "ja": "お願い、行かないで。",
+      "status": "Machine"
+    },
+    {
+      "id": 308301847,
+      "src": "623f5205dd34",
+      "ja": "……そっちも死んじゃったの？",
+      "status": "Machine"
+    },
+    {
+      "id": 308301848,
+      "src": "9b7146450bd9",
+      "ja": "もしもし……？",
+      "status": "Machine"
+    },
+    {
+      "id": 308301849,
+      "src": "cbcd74626616",
+      "ja": "ああ、違うよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308301850,
+      "src": "56e8908ad766",
+      "ja": "君の名前は？",
+      "status": "Machine"
+    },
+    {
+      "id": 308301851,
+      "src": "16037932a6be",
+      "ja": "わたしはクレメンタイン。",
+      "status": "Machine"
+    },
+    {
+      "id": 308301852,
+      "src": "d137a9fd203f",
+      "ja": "パパじゃないんだね。",
+      "status": "Machine"
+    },
+    {
+      "id": 308301853,
+      "src": "64bd3dd28eec",
+      "ja": "{happyA}それは賢いな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308301854,
+      "src": "cd38c221a073",
+      "ja": "外のツリーハウスにいるの。あいつらは入ってこられないんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308301855,
+      "src": "e32515ebd578",
+      "ja": "ほらね？",
+      "status": "Machine"
+    },
+    {
+      "id": 308301856,
+      "src": "0e21fcf30e76",
+      "ja": "{thinkingB}どこにいるんだい？",
+      "status": "Machine"
+    },
+    {
+      "id": 308301857,
+      "src": "802857e18956",
+      "ja": "わたしが見える？\u3000わたしからは窓ごしに見えるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308301858,
+      "src": "f94cf7d3a0a5",
+      "ja": "パパとママは旅行に行ってて、わたしはサンドラとお留守番なの。たぶんサバンナにいるんだと思う。船がたくさんあるところ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308301859,
+      "src": "b7b072fec82d",
+      "ja": "{sadB}お父さんとお母さんは？",
+      "status": "Machine"
+    },
+    {
+      "id": 308301860,
+      "src": "428fb032de34",
+      "ja": "うん。みんながどこにいるのか、わからないの。",
+      "status": "Machine"
+    },
+    {
+      "id": 308301861,
+      "src": "315abd1b2aa8",
+      "ja": "8歳。",
+      "status": "Machine"
+    },
+    {
+      "id": 308301862,
+      "src": "d654e50041d5",
+      "ja": "それで、一人きりなのかい？",
+      "status": "Machine"
+    },
+    {
+      "id": 308301863,
+      "src": "9b181de483e0",
+      "ja": "歳はいくつだい？",
+      "status": "Machine"
+    },
+    {
+      "id": 308301864,
+      "src": "2ab815528d37",
+      "ja": "わからない。何日か前から。でも、わたしは大丈夫。パパとママに帰ってきてほしいだけなの。",
+      "status": "Machine"
+    },
+    {
+      "id": 308301865,
+      "src": "8f6b242e3caa",
+      "ja": "{thinkingB}二人を探せるかもしれないな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308301866,
+      "src": "802857e18956",
+      "ja": "わたしが見える？\u3000わたしからは窓ごしに見えるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308301867,
+      "src": "64bd3dd28eec",
+      "ja": "{happyA}それは賢いな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308301868,
+      "src": "23111d6af755",
+      "ja": "{fearA}そこは安全かい？",
+      "status": "Machine"
+    },
+    {
+      "id": 308301869,
+      "src": "cd38c221a073",
+      "ja": "外のツリーハウスにいるの。あいつらは入ってこられないんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308301870,
+      "src": "e32515ebd578",
+      "ja": "ほらね？",
+      "status": "Machine"
+    },
+    {
+      "id": 308301871,
+      "src": "090cd25de385",
+      "ja": "ああ、生きてるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308301872,
+      "src": "56e8908ad766",
+      "ja": "君の名前は？",
+      "status": "Machine"
+    },
+    {
+      "id": 308301873,
+      "src": "d62f0bab07ec",
+      "ja": "大丈夫かい？",
+      "status": "Machine"
+    },
+    {
+      "id": 308301875,
+      "src": "0217318f31fe",
+      "ja": "どこにいるんだい？",
+      "status": "Machine"
+    },
+    {
+      "id": 308301876,
+      "src": "8bf9fb56768d",
+      "ja": "お父さんとお母さんは？",
+      "status": "Machine"
+    },
+    {
+      "id": 308301877,
+      "src": "9b181de483e0",
+      "ja": "歳はいくつだい？",
+      "status": "Machine"
+    },
+    {
+      "id": 308301878,
+      "src": "0b7a6e75303e",
+      "ja": "そこは安全かい？",
+      "status": "Machine"
+    },
+    {
+      "id": 308301879,
+      "src": "0217318f31fe",
+      "ja": "どこにいるんだい？",
+      "status": "Machine"
+    },
+    {
+      "id": 308301880,
+      "src": "b7f28b09afe4",
+      "ja": "君は誰だい？",
+      "status": "Machine"
+    },
+    {
+      "id": 308301881,
+      "src": "e0e99a4b2332",
+      "ja": "俺は怪物じゃないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308301882,
+      "src": "c52978d95e12",
+      "ja": "きゃあああっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308301884,
+      "src": "8067aeda4637",
+      "ja": "{sadC}ひどいな……",
+      "status": "Machine"
+    },
+    {
+      "id": 308301885,
+      "src": "87613c5d3632",
+      "ja": "{fearD}うわっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308301886,
+      "src": "09ab3bafe2c0",
+      "ja": "{DisgustB}うぐっ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308301887,
+      "src": "46e309327c13",
+      "ja": "一体どうなってるんだ……？",
+      "status": "Machine"
+    },
+    {
+      "id": 308301888,
+      "src": "cc27beff1755",
+      "ja": "皿で殴る",
+      "status": "Machine"
+    },
+    {
+      "id": 308301889,
+      "src": "7184627fe61e",
+      "ja": "花瓶で殴る",
+      "status": "Machine"
+    },
+    {
+      "id": 308301890,
+      "src": "7184627fe61e",
+      "ja": "花瓶で殴る",
+      "status": "Machine"
+    },
+    {
+      "id": 308301891,
+      "src": "fabef7738668",
+      "ja": "ふんっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308301892,
+      "src": "0f6b4ee82b1b",
+      "ja": "グアアアッ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308301893,
+      "src": "d61b85868ffc",
+      "ja": "はあっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308301894,
+      "src": "7184627fe61e",
+      "ja": "花瓶で殴る",
+      "status": "Machine"
+    },
+    {
+      "id": 308301895,
+      "src": "d107ea3629c3",
+      "ja": "押しのける",
+      "status": "Machine"
+    },
+    {
+      "id": 308301896,
+      "src": "59451a0897a7",
+      "ja": "ハンマーで殴る",
+      "status": "Machine"
+    },
+    {
+      "id": 308301897,
+      "src": "d61b85868ffc",
+      "ja": "はあっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308301898,
+      "src": "ba2e801ca973",
+      "ja": "瓶で殴る",
+      "status": "Machine"
+    },
+    {
+      "id": 308301899,
+      "src": "cc27beff1755",
+      "ja": "皿で殴る",
+      "status": "Machine"
+    },
+    {
+      "id": 308301900,
+      "src": "a4235ad73bb4",
+      "ja": "ボトルで殴る",
+      "status": "Machine"
+    },
+    {
+      "id": 308301901,
+      "src": "a4a3922404fd",
+      "ja": "パパ？",
+      "status": "Machine"
+    },
+    {
+      "id": 308301902,
+      "src": "3a66554a3bd4",
+      "ja": "{surpriseA}ん？",
+      "status": "Machine"
+    },
+    {
+      "id": 308301903,
+      "src": "3a66554a3bd4",
+      "ja": "{surpriseA}ん？",
+      "status": "Machine"
+    },
+    {
+      "id": 308301904,
+      "src": "3a66554a3bd4",
+      "ja": "{surpriseA}ん？",
+      "status": "Machine"
+    },
+    {
+      "id": 308301905,
+      "src": "72e70ad8499c",
+      "ja": "{surpriseA}ん？",
+      "status": "Machine"
+    },
+    {
+      "id": 308301906,
+      "src": "34b1244e9da8",
+      "ja": "パパなの？",
+      "status": "Machine"
+    },
+    {
+      "id": 308301907,
+      "src": "bc22340cc58c",
+      "ja": "お願い、パパ。わたし、一人ぼっちなの。",
+      "status": "Machine"
+    },
+    {
+      "id": 308301908,
+      "src": "f885eff21073",
+      "ja": "帰ってきて……会いたいよ……",
+      "status": "Machine"
+    },
+    {
+      "id": 308301909,
+      "src": "a817ace7a640",
+      "ja": "留守番電話を使う",
+      "status": "Machine"
+    },
+    {
+      "id": 308301910,
+      "src": "b70f1751f4cd",
+      "ja": "{thinkingB}何だ、このピーピーいう音は？",
+      "status": "Machine"
+    },
+    {
+      "id": 308301911,
+      "src": "0b880bdb207d",
+      "ja": "メッセージを確かめたほうがいいかもな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308301912,
+      "src": "218ae6b44966",
+      "ja": "飲む",
+      "status": "Machine"
+    },
+    {
+      "id": 308301913,
+      "src": "36a15b82099f",
+      "ja": "{happyB}ふう……",
+      "status": "Machine"
+    },
+    {
+      "id": 308301914,
+      "src": "f632c09ffa69",
+      "ja": "ボトル、皿、ボウル、花瓶\nだが、ついにゾンビにつかまれ、のしかかられてしまう――うなり声を上げて歯をガチガチと鳴らし、その口からは濃い胆汁と血がしたたって目に入る。もうすぐ噛まれ、そうなればすべて終わりだ。\nガラスの引き戸が開く音がする。目を向けると、戸口にクレメンタインが立っている。その手にはハンマーが握られている。",
+      "status": "Machine"
+    },
+    {
+      "id": 308301915,
+      "src": "a0de5719f595",
+      "ja": "見る",
+      "status": "Machine"
+    },
+    {
+      "id": 308301916,
+      "src": "f2b12af8544e",
+      "ja": "これならこいつを止められる。",
+      "status": "Machine"
+    },
+    {
+      "id": 308301917,
+      "src": "c36d819e7bc6",
+      "ja": "使う",
+      "status": "Machine"
+    },
+    {
+      "id": 308301918,
+      "src": "2348f9987442",
+      "ja": "開ける",
+      "status": "Machine"
+    },
+    {
+      "id": 308301919,
+      "src": "52913b928e2f",
+      "ja": "{angryA}荒らされた後だな。めぼしいものはほとんど持ち去られてる。",
+      "status": "Machine"
+    },
+    {
+      "id": 308301920,
+      "src": "b06e2d92f599",
+      "ja": "見る（散らかった跡）",
+      "status": "Machine"
+    },
+    {
+      "id": 308301921,
+      "src": "9f2c44afa25d",
+      "ja": "新しいメッセージが3件あります。",
+      "status": "Machine"
+    },
+    {
+      "id": 308301922,
+      "src": "fde5a969bbcd",
+      "ja": "{fearA}この家の人たちのほうが、俺より助けを必要としてるかもしれない。",
+      "status": "Machine"
+    },
+    {
+      "id": 308301923,
+      "src": "0eff39aeaf15",
+      "ja": "{sadA}ああ、クソ。{thinkingB}誰かいるか？\u3000怪しい者じゃない……{sadA}あいつらの仲間でもない。",
+      "status": "Machine"
+    },
+    {
+      "id": 308301924,
+      "src": "f6997f062913",
+      "ja": "{thinkingA}なるほど、サバンナでもろくでもないことが起きてるのか。{sadA}メイコンもやられたんだろうか。",
+      "status": "Machine"
+    },
+    {
+      "id": 308301925,
+      "src": "b493c388c291",
+      "ja": "クレメンタイン？\u3000いい子だから、これを聞いたら警察に電話して。9、1、1よ。愛してる……愛してるわ……愛して――",
+      "status": "Machine"
+    },
+    {
+      "id": 308301926,
+      "src": "4753eb9c1612",
+      "ja": "{sadC}ああ、違うんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308301927,
+      "src": "010183414a34",
+      "ja": "わたしはクレメンタイン。ここはわたしの家なの。",
+      "status": "Machine"
+    },
+    {
+      "id": 308301928,
+      "src": "6676b3db9a67",
+      "ja": "パパじゃないんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308301929,
+      "src": "0812fb637534",
+      "ja": "{happyA}やあ、クレメンタイン。俺はリーだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308301930,
+      "src": "7b2b7ad6af3c",
+      "ja": "俺は37だよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308301931,
+      "src": "f83058d9b859",
+      "ja": "そっか。",
+      "status": "Machine"
+    },
+    {
+      "id": 308301932,
+      "src": "5a63e28d52fa",
+      "ja": "そっちはいくつ？",
+      "status": "Machine"
+    },
+    {
+      "id": 308301933,
+      "src": "654bfdd3c55f",
+      "ja": "{fearC}あっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308301934,
+      "src": "1c62d04f12e9",
+      "ja": "{fearB}来るな！",
+      "status": "Machine"
+    },
+    {
+      "id": 308301935,
+      "src": "b08f8b0cd8bc",
+      "ja": "{fearC}ああっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308301936,
+      "src": "434da5fd7b56",
+      "ja": "{fearD}うわあああっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308301937,
+      "src": "481c0cbf300f",
+      "ja": "{fearC}さが――下がれ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308301943,
+      "src": "74e42c08df45",
+      "ja": "{thinkingA}一体どういうことなんだ？\u3000{fearB}狂牛病か何かで、そのあと暴動や略奪が起きたとか？",
+      "status": "Machine"
+    },
+    {
+      "id": 308301944,
+      "src": "52ce265b333d",
+      "ja": "{surpriseA}どこかの国に侵略されたのか……{thinkingB}それとも生物兵器の攻撃か。",
+      "status": "Machine"
+    },
+    {
+      "id": 308301945,
+      "src": "3e88ec2d5bfa",
+      "ja": "{sadC}ここで誰かがひどく血を流したんだな……",
+      "status": "Machine"
+    },
+    {
+      "id": 308301946,
+      "src": "34fd14d0c62e",
+      "ja": "{disgustA}それとも、国民がついに公教育の予算削減にうんざりして、街頭に繰り出したとか。{sadA}ああ……で、森にいた連中はただのネオコンだったってわけだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308301947,
+      "src": "0c7e4e25fe44",
+      "ja": "{fearA}うおおっ！！",
+      "status": "Machine"
+    },
+    {
+      "id": 308301948,
+      "src": "c1214ed843ad",
+      "ja": "{angryB}ああっ！！",
+      "status": "Machine"
+    },
+    {
+      "id": 308301949,
+      "src": "7201122b4d2d",
+      "ja": "{angryA}んんっ",
+      "status": "Machine"
+    },
+    {
+      "id": 308301950,
+      "src": "fae80a046379",
+      "ja": "{angryB}うらあっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308301952,
+      "src": "c23545e1441c",
+      "ja": "{angryC}うおおおおっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308301953,
+      "src": "9b181de483e0",
+      "ja": "歳はいくつだい？",
+      "status": "Machine"
+    },
+    {
+      "id": 308301954,
+      "src": "d654e50041d5",
+      "ja": "それで、一人きりなのかい？",
+      "status": "Machine"
+    },
+    {
+      "id": 308301955,
+      "src": "315abd1b2aa8",
+      "ja": "8歳。",
+      "status": "Machine"
+    },
+    {
+      "id": 308301956,
+      "src": "5a63e28d52fa",
+      "ja": "そっちはいくつ？",
+      "status": "Machine"
+    },
+    {
+      "id": 308301957,
+      "src": "7b2b7ad6af3c",
+      "ja": "俺は37だよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308301958,
+      "src": "428fb032de34",
+      "ja": "うん。みんながどこにいるのか、わからないの。",
+      "status": "Machine"
+    },
+    {
+      "id": 308301959,
+      "src": "f83058d9b859",
+      "ja": "そっか。",
+      "status": "Machine"
+    },
+    {
+      "id": 308301960,
+      "src": "a0e623ddd77c",
+      "ja": "{normalC}君の名前は？",
+      "status": "Machine"
+    },
+    {
+      "id": 308301961,
+      "src": "010183414a34",
+      "ja": "わたしはクレメンタイン。ここはわたしの家なの。",
+      "status": "Machine"
+    },
+    {
+      "id": 308301962,
+      "src": "0812fb637534",
+      "ja": "{happyA}やあ、クレメンタイン。俺はリーだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308301963,
+      "src": "6676b3db9a67",
+      "ja": "パパじゃないんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308301964,
+      "src": "4753eb9c1612",
+      "ja": "{sadC}ああ、違うんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308301965,
+      "src": "52f058bffc59",
+      "ja": "{normalC}俺は、ええと……37だよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308301966,
+      "src": "4ab346c9daec",
+      "ja": "{sadC}歳はいくつだい？",
+      "status": "Machine"
+    },
+    {
+      "id": 308301967,
+      "src": "428fb032de34",
+      "ja": "うん。みんながどこにいるのか、わからないの。",
+      "status": "Machine"
+    },
+    {
+      "id": 308301968,
+      "src": "5a63e28d52fa",
+      "ja": "そっちはいくつ？",
+      "status": "Machine"
+    },
+    {
+      "id": 308301969,
+      "src": "315abd1b2aa8",
+      "ja": "8歳。",
+      "status": "Machine"
+    },
+    {
+      "id": 308301970,
+      "src": "f83058d9b859",
+      "ja": "そっか。",
+      "status": "Machine"
+    },
+    {
+      "id": 308301971,
+      "src": "04c7bcb18ce9",
+      "ja": "{fearB}それで、一人きりなのかい？",
+      "status": "Machine"
+    },
+    {
+      "id": 308301972,
+      "src": "ec62195b9b72",
+      "ja": "{thinkingA}ふむ……マーシュ・ハウス。サバンナの市外局番だな。{sadA}だが、これはベビーシッターに残すようなメモだ……",
+      "status": "Machine"
+    },
+    {
+      "id": 308301973,
+      "src": "434da5fd7b56",
+      "ja": "{fearD}うわあああっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308301974,
+      "src": "5db3c6feed19",
+      "ja": "{thinkingA}何かわかるかもしれない。",
+      "status": "Machine"
+    },
+    {
+      "id": 308301975,
+      "src": "be141c403ff3",
+      "ja": "静かにしないとだめだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308301976,
+      "src": "fae80a046379",
+      "ja": "{angryB}うらあっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308301977,
+      "src": "9f838afd4516",
+      "ja": "308404250",
+      "status": "Machine"
+    },
+    {
+      "id": 308301979,
+      "src": "c7e67d185035",
+      "ja": "ふむ……ケーブルテレビは止まってるか。",
+      "status": "Machine"
+    },
+    {
+      "id": 308301980,
+      "src": "a4a3922404fd",
+      "ja": "パパ？",
+      "status": "Machine"
+    },
+    {
+      "id": 308301981,
+      "src": "3a66554a3bd4",
+      "ja": "{surpriseA}ん？",
+      "status": "Machine"
+    },
+    {
+      "id": 308301982,
+      "src": "c2d6ca4af6d1",
+      "ja": "留守番電話",
+      "status": "Machine"
+    },
+    {
+      "id": 308301983,
+      "src": "519933f71739",
+      "ja": "血だまり",
+      "status": "Machine"
+    },
+    {
+      "id": 308301984,
+      "src": "4fc9b1aff2aa",
+      "ja": "ガラスのボトル",
+      "status": "Machine"
+    },
+    {
+      "id": 308301985,
+      "src": "b36548cadb57",
+      "ja": "引き出し",
+      "status": "Machine"
+    },
+    {
+      "id": 308301986,
+      "src": "4295f6e42f3f",
+      "ja": "戸棚",
+      "status": "Machine"
+    },
+    {
+      "id": 308301987,
+      "src": "77f03deb5cc7",
+      "ja": "コップの水",
+      "status": "Machine"
+    },
+    {
+      "id": 308301988,
+      "src": "a74d07fdf616",
+      "ja": "ガラス瓶",
+      "status": "Machine"
+    },
+    {
+      "id": 308301989,
+      "src": "d8da2c49df39",
+      "ja": "メモ",
+      "status": "Machine"
+    },
+    {
+      "id": 308301990,
+      "src": "a7cd5d8f8422",
+      "ja": "皿",
+      "status": "Machine"
+    },
+    {
+      "id": 308301991,
+      "src": "15f09dbff105",
+      "ja": "花瓶",
+      "status": "Machine"
+    },
+    {
+      "id": 308301997,
+      "src": "b08f8b0cd8bc",
+      "ja": "{fearC}ああっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308301998,
+      "src": "1c62d04f12e9",
+      "ja": "{fearB}来るな！",
+      "status": "Machine"
+    },
+    {
+      "id": 308301999,
+      "src": "481c0cbf300f",
+      "ja": "{fearC}さが――下がれ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308302000,
+      "src": "283894658276",
+      "ja": "何か見つけたよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308302001,
+      "src": "4db875200e97",
+      "ja": "これ……",
+      "status": "Machine"
+    },
+    {
+      "id": 308302003,
+      "src": "c52978d95e12",
+      "ja": "きゃあああっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308302004,
+      "src": "5b2e46fa7727",
+      "ja": "作り物か。クソッ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308302005,
+      "src": "d05a23a44815",
+      "ja": "この辺り一帯、誰もいない……どうなってるんだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 308302006,
+      "src": "b41d66de89a0",
+      "ja": "家具はひっくり返って……そこら中血だらけだ……なんてこった……",
+      "status": "Machine"
+    },
+    {
+      "id": 308302007,
+      "src": "dd35762b8a2d",
+      "ja": "ああ、ここには子どもが住んでたのか……",
+      "status": "Machine"
+    },
+    {
+      "id": 308302008,
+      "src": "7e7536a95dcf",
+      "ja": "テレビ",
+      "status": "Machine"
+    },
+    {
+      "id": 308302009,
+      "src": "0e71303b4bba",
+      "ja": "見る",
+      "status": "Machine"
+    },
+    {
+      "id": 308302010,
+      "src": "c36d819e7bc6",
+      "ja": "使う",
+      "status": "Machine"
+    },
+    {
+      "id": 308302011,
+      "src": "a9e6d3ee75e4",
+      "ja": "{normalB}すまない、ちゃんといるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308302012,
+      "src": "a0758fa18954",
+      "ja": "もしもし？\u3000あいつらに捕まっちゃったの？",
+      "status": "Machine"
+    },
+    {
+      "id": 308302013,
+      "src": "d130c7a28723",
+      "ja": "お願い、行かないで。",
+      "status": "Machine"
+    },
+    {
+      "id": 308302014,
+      "src": "623f5205dd34",
+      "ja": "……そっちも死んじゃったの？",
+      "status": "Machine"
+    },
+    {
+      "id": 308302015,
+      "src": "9b7146450bd9",
+      "ja": "もしもし……？",
+      "status": "Machine"
+    },
+    {
+      "id": 308302016,
+      "src": "9b181de483e0",
+      "ja": "歳はいくつだい？",
+      "status": "Machine"
+    },
+    {
+      "id": 308302017,
+      "src": "56e8908ad766",
+      "ja": "君の名前は？",
+      "status": "Machine"
+    },
+    {
+      "id": 308302018,
+      "src": "a9e6d3ee75e4",
+      "ja": "{normalB}すまない、ちゃんといるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308302019,
+      "src": "a0758fa18954",
+      "ja": "もしもし？\u3000あいつらに捕まっちゃったの？",
+      "status": "Machine"
+    },
+    {
+      "id": 308302020,
+      "src": "d130c7a28723",
+      "ja": "お願い、行かないで。",
+      "status": "Machine"
+    },
+    {
+      "id": 308302021,
+      "src": "623f5205dd34",
+      "ja": "……そっちも死んじゃったの？",
+      "status": "Machine"
+    },
+    {
+      "id": 308302022,
+      "src": "9b7146450bd9",
+      "ja": "もしもし……？",
+      "status": "Machine"
+    },
+    {
+      "id": 308302023,
+      "src": "a0758fa18954",
+      "ja": "もしもし？\u3000あいつらに捕まっちゃったの？",
+      "status": "Machine"
+    },
+    {
+      "id": 308302024,
+      "src": "a9e6d3ee75e4",
+      "ja": "{normalB}すまない、ちゃんといるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308302025,
+      "src": "d130c7a28723",
+      "ja": "お願い、行かないで。",
+      "status": "Machine"
+    },
+    {
+      "id": 308302026,
+      "src": "623f5205dd34",
+      "ja": "……そっちも死んじゃったの？",
+      "status": "Machine"
+    },
+    {
+      "id": 308302027,
+      "src": "9b7146450bd9",
+      "ja": "もしもし……？",
+      "status": "Machine"
+    },
+    {
+      "id": 308302028,
+      "src": "7159cabe56e7",
+      "ja": "フルーツボウル",
+      "status": "Machine"
+    },
+    {
+      "id": 308302029,
+      "src": "913f317108e4",
+      "ja": "本棚",
+      "status": "Machine"
+    },
+    {
+      "id": 308302030,
+      "src": "4732bcbb1e8a",
+      "ja": "子どもの絵",
+      "status": "Machine"
+    },
+    {
+      "id": 308302031,
+      "src": "d598026a9cbc",
+      "ja": "窓",
+      "status": "Machine"
+    },
+    {
+      "id": 308302032,
+      "src": "6a8f3e4d126c",
+      "ja": "ぬり絵",
+      "status": "Machine"
+    },
+    {
+      "id": 308302033,
+      "src": "56e8908ad766",
+      "ja": "君の名前は？",
+      "status": "Machine"
+    },
+    {
+      "id": 308302034,
+      "src": "9b181de483e0",
+      "ja": "歳はいくつだい？",
+      "status": "Machine"
+    },
+    {
+      "id": 308302035,
+      "src": "8b52a2dd0b11",
+      "ja": "2件目のメッセージ。午後11時19分の録音です。",
+      "status": "Machine"
+    },
+    {
+      "id": 308314128,
+      "src": "147fe00134db",
+      "ja": "何かわかるかもしれない。",
+      "status": "Machine"
+    },
+    {
+      "id": 308314129,
+      "src": "d2afcc80873e",
+      "ja": "サバンナでも何かあったのか。メイコンが無事だといいが。",
+      "status": "Machine"
+    },
+    {
+      "id": 308314130,
+      "src": "6cc7f75412e1",
+      "ja": "新しいメッセージは3件です。",
+      "status": "Machine"
+    },
+    {
+      "id": 308314131,
+      "src": "c88e3f294c23",
+      "ja": "1件目のメッセージ。午後5時43分の録音です。",
+      "status": "Machine"
+    },
+    {
+      "id": 308314132,
+      "src": "373a881823ba",
+      "ja": "もしもし、サンドラ？\u3000ダイアナよ。私たち、まだサバンナにいるの。エドがホテルの近くで、頭のおかしな人とちょっとした「トラブル」になってね。それで救急に連れていって、診てもらわなきゃならなかったの。とにかく、今夜は運転して帰れるほど具合がよくないから、もう一日泊まっていくことにしたの。クレメンタインの面倒を見てくれて本当にありがとう。あなたの春休みまでには必ず帰るって約束するから！",
+      "status": "Machine"
+    },
+    {
+      "id": 308314133,
+      "src": "8b52a2dd0b11",
+      "ja": "2件目のメッセージ。午後11時19分の録音です。",
+      "status": "Machine"
+    },
+    {
+      "id": 308314134,
+      "src": "40e5fde9321a",
+      "ja": "ああ、やっとつながった！\u3000そっちから連絡してくれたかどうかわからないけど、電話がみんな途中で切れちゃうの。ここから出してもらえないし、アトランタのことも何も教えてくれないのよ。お願い、お願いだから、とにかく街を出て、クレメンタインを連れてマリエッタに戻って。私は病院に戻らなきゃ。無事なら知らせてちょうだい。",
+      "status": "Machine"
+    },
+    {
+      "id": 308314135,
+      "src": "075c6404745f",
+      "ja": "3件目のメッセージ。午前6時51分の録音です。",
+      "status": "Machine"
+    },
+    {
+      "id": 308314136,
+      "src": "66332a17a738",
+      "ja": "クレメンタイン？\u3000いい子だから、これを聞いたら警察に電話して。911番よ。パパとママは、いつまでもあなたを愛して――",
+      "status": "Machine"
+    },
+    {
+      "id": 308314138,
+      "src": "008348305e03",
+      "ja": "新しいメッセージはありません。",
+      "status": "Machine"
+    }
+  ]
+}

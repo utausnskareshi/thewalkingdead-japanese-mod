@@ -1,0 +1,2533 @@
+{
+  "schema": 1,
+  "set": "WalkingDead402",
+  "landb": "env_boardingschoolexteriordusk_act3_english.landb",
+  "entries": [
+    {
+      "id": 396546366,
+      "src": "aa4c2f960acb",
+      "ja": "{HappyA}言っとくけど、君が外したら{FaceAccent}遠慮なく大笑いするからな。",
+      "status": "Machine"
+    },
+    {
+      "id": 396546368,
+      "src": "b173750591e4",
+      "ja": "{HappyA}{body-StandA}{FaceAccent}{Intensity-Low}すげえな。胸にでかい赤丸を描いて、{SmugA}{FaceAccent}ほどよい距離に突っ立ってるときは、{BodyAccent}{body-X}{FaceAccent}絶対に君を怒らせないようにしよう。",
+      "status": "Machine"
+    },
+    {
+      "id": 396546371,
+      "src": "0706b59224f3",
+      "ja": "{Intensity-Low}{body-StandA}{FaceAccent}{HappyA}よし、戦いのときは{AngryA}略奪者全員に、{body-X}君から30センチくらいのところで{FaceAccent}じっとしててくれって{SmugA}頼むんだな。",
+      "status": "Machine"
+    },
+    {
+      "id": 396546373,
+      "src": "88c9e0eaffdd",
+      "ja": "{ThinkA}{FaceAccent}そこまでひどくなかったでしょ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396546374,
+      "src": "efc9c6001ce3",
+      "ja": "{FearA}わかったよ、{NormalA}ちょっと{FaceAccent}練習がいるね。",
+      "status": "Machine"
+    },
+    {
+      "id": 396546984,
+      "src": "7b8707399c15",
+      "ja": "{Intensity-Low}{AngryA}俺は何年も、{FaceAccent}くだらない冗談を言ったり、{SadA}{FaceAccent}くだらない遊びをしたりしてた。その間、{ThinkA}親友は{FaceAccent}責任を全部背負わされてたのに。",
+      "status": "Machine"
+    },
+    {
+      "id": 396546986,
+      "src": "8441dd516862",
+      "ja": "{AngryA}{FaceAccent}つらい決断も全部。",
+      "status": "Machine"
+    },
+    {
+      "id": 396546987,
+      "src": "82fe2f735b9e",
+      "ja": "{ThinkA}{FaceAccent}眠れない夜も全部。",
+      "status": "Machine"
+    },
+    {
+      "id": 396546988,
+      "src": "597d7d58db6c",
+      "ja": "{AngryA}そして最後は、{FaceAccent}頭に銃弾だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396547092,
+      "src": "0685e393153e",
+      "ja": "{body-StandA}{ThinkA}ねえ。何してるの？",
+      "status": "Machine"
+    },
+    {
+      "id": 396547093,
+      "src": "c863d8f54259",
+      "ja": "{body-Crouch}{AngryA}ん、テストだ。{ThinkA}{FaceAccent}爆弾がちゃんと爆発するか確かめねえと。",
+      "status": "Machine"
+    },
+    {
+      "id": 396547095,
+      "src": "4b9c26f37d3f",
+      "ja": "{body-Crouch}{NormalA}こんなちっこいのじゃ、{FaceAccent}誰も死なねえよ。{ThinkA}火がつくか見るだけだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396547096,
+      "src": "b45d93eb86de",
+      "ja": "{AngryA}{body-StandA}下がってろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396547097,
+      "src": "bd065f4d8e84",
+      "ja": "{AngryA}{BodyAccent}クソったれが。",
+      "status": "Machine"
+    },
+    {
+      "id": 396547098,
+      "src": "eb133edcdb82",
+      "ja": "別の手を考えないと。",
+      "status": "Machine"
+    },
+    {
+      "id": 396547099,
+      "src": "34314c5f782a",
+      "ja": "最高。もう詰んだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396547100,
+      "src": "26f913510c40",
+      "ja": "諦めないで。",
+      "status": "Machine"
+    },
+    {
+      "id": 396547103,
+      "src": "f4d0dea4fae8",
+      "ja": "{body-StandA}{ThinkA}どうしたの？",
+      "status": "Machine"
+    },
+    {
+      "id": 396547127,
+      "src": "a114adfa7ae5",
+      "ja": "{Intensity-Low}{AngryA}{body-StandA}ほら。{FaceAccent}君が使ってくれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396547147,
+      "src": "dc8fab713dc0",
+      "ja": "{SmugA}撃つなら{FaceAccent}あっちの方向でお願いします。",
+      "status": "Machine"
+    },
+    {
+      "id": 396547148,
+      "src": "29caca37a8bc",
+      "ja": "{HappyA}朗報だ。俺たち、そろって下手くそだな。",
+      "status": "Machine"
+    },
+    {
+      "id": 396547180,
+      "src": "9fc5a97e8388",
+      "ja": "{Intensity-Low}{AngryA}何週間か、{FaceAccent}何日か、{FaceAccent}{SadA}何時間か後には、略奪者たちがやってきて、{ThinkA}ここを焼き払って、{FaceAccent}{AngryA}俺たちをさらうか殺すんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396547192,
+      "src": "f8235723adc1",
+      "ja": "{Intensity-Low}{SadA}そうなったら、俺が{AngryA}どれだけ下手くそでも関係ない。",
+      "status": "Machine"
+    },
+    {
+      "id": 396547202,
+      "src": "f9ce9724b843",
+      "ja": "{AngryA}{FaceAccent}そうはさせない。",
+      "status": "Machine"
+    },
+    {
+      "id": 396547204,
+      "src": "451e4bc5b5c2",
+      "ja": "{Intensity-Low}{NormalA}マーロンみたいなこと言うんだな。",
+      "status": "Machine"
+    },
+    {
+      "id": 396547211,
+      "src": "f000e96698b7",
+      "ja": "{ThinkA}なのに俺は、{FaceAccent}何一つしなかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 396547252,
+      "src": "d792f56e1c6b",
+      "ja": "{SadA}それで、君があいつの本性を教えようとして、AJがあいつを撃ったとき、{AngryA}俺は君を責めた。{SadA}二人ともな。",
+      "status": "Machine"
+    },
+    {
+      "id": 396547263,
+      "src": "18bf21ce9fc7",
+      "ja": "許すよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396547264,
+      "src": "4fae7d1d889e",
+      "ja": "責めて当然だよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396547265,
+      "src": "caecdc6697c7",
+      "ja": "{Intensity-Low}{AngryA}{FaceAccent}クソッ。二人を{SadA}傷つけたかったわけじゃない。{ThinkA}ただ……俺は……{SadA}",
+      "status": "Machine"
+    },
+    {
+      "id": 396547267,
+      "src": "d1a65e672ec9",
+      "ja": "{Intensity-Low}{SadA}取り消せるものなら、{AngryA}{FaceAccent}取り消したいよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396547270,
+      "src": "6cf34d2f160c",
+      "ja": "くたばれ、ルイ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396547272,
+      "src": "d6ff15a04aab",
+      "ja": "{body-StandA}{FearA}{FaceAccent}許すよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396547275,
+      "src": "f8a0818dfd78",
+      "ja": "{ThinkA}どうしてそうしたのかはわかる。{NormalA}怒ってないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396547276,
+      "src": "5c07241d1200",
+      "ja": "{body-StandA}{AngryA}{FaceAccent}くたばれ、ルイ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396547279,
+      "src": "64c8e42a4cde",
+      "ja": "{ThinkA}AJはあいつを殺した。{AngryA}わたしは止めなかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 396547283,
+      "src": "61964a691933",
+      "ja": "埋め合わせはする。誓うよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396547285,
+      "src": "3b22e41942f2",
+      "ja": "{ThinkA}まあ、君をここに置いとくのが{FaceAccent}楽だったとは言えないけどな。{AngryA}初日からさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396547333,
+      "src": "cca3e0069dca",
+      "ja": "{SmugA}言ったろ、俺より下手なはずないって。",
+      "status": "Machine"
+    },
+    {
+      "id": 396547365,
+      "src": "6e5ab92d571d",
+      "ja": "{body-StandA}{NormalA}きっとうまくいくよ。{HappyA}{body-X}諦めないで。",
+      "status": "Machine"
+    },
+    {
+      "id": 396547381,
+      "src": "36d186688cb0",
+      "ja": "アシム",
+      "status": "Machine"
+    },
+    {
+      "id": 396547384,
+      "src": "9345a35a6fdf",
+      "ja": "ジェームズ",
+      "status": "Machine"
+    },
+    {
+      "id": 396547385,
+      "src": "108040ac289a",
+      "ja": "ルビー",
+      "status": "Machine"
+    },
+    {
+      "id": 396547387,
+      "src": "9345a35a6fdf",
+      "ja": "ジェームズ",
+      "status": "Machine"
+    },
+    {
+      "id": 396547391,
+      "src": "36d186688cb0",
+      "ja": "アシム",
+      "status": "Machine"
+    },
+    {
+      "id": 396547393,
+      "src": "108040ac289a",
+      "ja": "ルビー",
+      "status": "Machine"
+    },
+    {
+      "id": 396547395,
+      "src": "d45168329bad",
+      "ja": "すてきだね、テン。",
+      "status": "Machine"
+    },
+    {
+      "id": 396547397,
+      "src": "d81822957cb6",
+      "ja": "ウォーカーの頭にキスしてきて。",
+      "status": "Machine"
+    },
+    {
+      "id": 396547398,
+      "src": "efac0782c62a",
+      "ja": "その前にみんな死んでる。",
+      "status": "Machine"
+    },
+    {
+      "id": 396547399,
+      "src": "625c5a662986",
+      "ja": "昔はそう思ってた。",
+      "status": "Machine"
+    },
+    {
+      "id": 396547403,
+      "src": "1590bff5778f",
+      "ja": "ルビーにキスを頼んで。",
+      "status": "Machine"
+    },
+    {
+      "id": 396547405,
+      "src": "6f6dc9d52bc6",
+      "ja": "もちろんいる。",
+      "status": "Machine"
+    },
+    {
+      "id": 396547407,
+      "src": "b16bfb8a1099",
+      "ja": "答えにくいこと聞かないで。",
+      "status": "Machine"
+    },
+    {
+      "id": 396547408,
+      "src": "0c90431c216e",
+      "ja": "特にいない。",
+      "status": "Machine"
+    },
+    {
+      "id": 396547443,
+      "src": "19cae6c56790",
+      "ja": "{body-Underlying ADV}{FearC}{FaceAccent}黙れって！\u3000{AngryA}{FaceAccent}マジでぶっ飛ばすぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396547445,
+      "src": "56f82508ccb3",
+      "ja": "{SlyA}{body-Underlying ADV}{FaceAccent}あんた、ルビーのこと好きなの？",
+      "status": "Machine"
+    },
+    {
+      "id": 396547480,
+      "src": "e7580583e64b",
+      "ja": "{NormalA}全員カードを引く。{FaceAccent}一番強いカードの奴が質問して、{FaceAccent}{HappyA}一番弱いカードの奴が答える。",
+      "status": "Machine"
+    },
+    {
+      "id": 396547483,
+      "src": "e67fefa33a6a",
+      "ja": "{body-SitA}{HappyA}{FaceAccent}こりゃ面白くなりそう。{SlyA}さてと。",
+      "status": "Machine"
+    },
+    {
+      "id": 396547484,
+      "src": "a6f850d899ff",
+      "ja": "{HappyA}{FaceAccent}真実ね。{SlyA}結婚・ヤる・殺す。",
+      "status": "Machine"
+    },
+    {
+      "id": 396547485,
+      "src": "00935c5fe199",
+      "ja": "{Intensity-Low}{FearA}{FaceAccent}{body-Underlying ADV}は？\u3000{ThinkA}そういう遊びじゃないだろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396547487,
+      "src": "c8b11518c5f0",
+      "ja": "{HappyA}じゃあクレム、結婚・チュー・殺す。ルビー、アシム、それとも……{SlyA}{FaceAccent}あんたを助けた男。",
+      "status": "Machine"
+    },
+    {
+      "id": 396547488,
+      "src": "e1f458ec6d0b",
+      "ja": "{body-Underlying ADV}{DisgustA}もう、{FaceAccent}勘弁してよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396547489,
+      "src": "7f5d831ebd1c",
+      "ja": "{ThinkA}んー。そうだな。{NormalA}結婚するなら……",
+      "status": "Machine"
+    },
+    {
+      "id": 396547490,
+      "src": "efb36034867c",
+      "ja": "{HappyA}えっと、{ThinkA}チューするなら……",
+      "status": "Machine"
+    },
+    {
+      "id": 396547491,
+      "src": "ba67cb8845a2",
+      "ja": "{HappyA}{Intensity-Low}チュー、チュー、チュー、チュー……",
+      "status": "Machine"
+    },
+    {
+      "id": 396547492,
+      "src": "31152c2baeb2",
+      "ja": "{HappyA}チュー、チュー、チュー、チュー！",
+      "status": "Machine"
+    },
+    {
+      "id": 396547493,
+      "src": "f257ac898ad1",
+      "ja": "{ThinkA}ってことは、{SmugA}殺すのは……",
+      "status": "Machine"
+    },
+    {
+      "id": 396547494,
+      "src": "f59b3899f441",
+      "ja": "{HappyA}{body-Sit}これ、すっごく楽しいね。",
+      "status": "Machine"
+    },
+    {
+      "id": 396547497,
+      "src": "408c0f0c1db6",
+      "ja": "{Intensity-Low}{HappyA}最高だな。みんなで{FaceAccent}笑って、{FaceAccent}絆を深めてる。",
+      "status": "Machine"
+    },
+    {
+      "id": 396547498,
+      "src": "f2fa5e097084",
+      "ja": "{SmugA}{AngryA}人殺しの{FaceAccent}クソ野郎どもが、{ThinkA}俺たちの家に忍び込んで{HappyA}さらいに来るって話を忘れられる、いい息抜きさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396547499,
+      "src": "83ae5908ba2d",
+      "ja": "{AngryA}{body-SitA}あんたが持ち出さなきゃね。",
+      "status": "Machine"
+    },
+    {
+      "id": 396547500,
+      "src": "d2dba383af45",
+      "ja": "{HappyA}{body-SitA}ルビー！\u3000{FaceAccent}うわ、{SlyA}ルビーかわいそう。",
+      "status": "Machine"
+    },
+    {
+      "id": 396547502,
+      "src": "d9f0045e4d54",
+      "ja": "{body-SitA}{HappyA}森の男！",
+      "status": "Machine"
+    },
+    {
+      "id": 396547504,
+      "src": "af5b2b24b256",
+      "ja": "{HappyA}{body-SitA}アシム！",
+      "status": "Machine"
+    },
+    {
+      "id": 396547507,
+      "src": "88e5848df2ed",
+      "ja": "{HappyA}ルビー。",
+      "status": "Machine"
+    },
+    {
+      "id": 396547509,
+      "src": "068d533c2f37",
+      "ja": "な――悪い！\u3000{Intensity-Low}クレムに{HappyA}言い寄られて、{SmugA}ルビーが睨みつけるところを想像しちゃってさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396547510,
+      "src": "93d9fa80b71e",
+      "ja": "{FearA}「は？\u3000それ、本当にいい考えかい？\u3000{AngryA}あんた、どうかしてんじゃないの？」{HappyA}",
+      "status": "Machine"
+    },
+    {
+      "id": 396547511,
+      "src": "7f96269b7ee8",
+      "ja": "{HappyA}{body-SitA}決まりだね。{SlyA}{FaceAccent}ルビーはチュー。",
+      "status": "Machine"
+    },
+    {
+      "id": 396547527,
+      "src": "5db70ed6a681",
+      "ja": "{HappyA}アシム。",
+      "status": "Machine"
+    },
+    {
+      "id": 396547544,
+      "src": "5db70ed6a681",
+      "ja": "{HappyA}アシム。",
+      "status": "Machine"
+    },
+    {
+      "id": 396547562,
+      "src": "88e5848df2ed",
+      "ja": "{HappyA}ルビー。",
+      "status": "Machine"
+    },
+    {
+      "id": 396547581,
+      "src": "c02dcd694cbd",
+      "ja": "{HappyA}面白いな。お前の{ThinkA}{FaceAccent}「ぞっとする」は、俺のと発音が違うらしい。",
+      "status": "Machine"
+    },
+    {
+      "id": 396547599,
+      "src": "9e1ace1e8cbf",
+      "ja": "{HappyA}{Intensity-Low}じゃあ、{FaceAccent}2回戦だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396547600,
+      "src": "c2b33c645ab2",
+      "ja": "{FearA}わかったよ、{ThinkA}{FaceAccent}どうにでもしろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396547633,
+      "src": "49e0f92618bf",
+      "ja": "これは絶対、挑戦だね。",
+      "status": "Machine"
+    },
+    {
+      "id": 396547635,
+      "src": "180aa260d924",
+      "ja": "{NormalA}あんたには{HappyA}キスしてもらう……{FaceAccent}ウォーカーに。",
+      "status": "Machine"
+    },
+    {
+      "id": 396547636,
+      "src": "101ec6930159",
+      "ja": "{FearA}{Intensity-Low}{body-SitA}はあ？",
+      "status": "Machine"
+    },
+    {
+      "id": 396547637,
+      "src": "fb3b0269b451",
+      "ja": "{FearA}{FaceAccent}冗談じゃない。",
+      "status": "Machine"
+    },
+    {
+      "id": 396547640,
+      "src": "5d42aa5abecd",
+      "ja": "{FearA}そんなの……{AngryA}死ぬかもしれないだろ！",
+      "status": "Machine"
+    },
+    {
+      "id": 396547641,
+      "src": "84c0c35f3258",
+      "ja": "{NormalA}歯は避けて。{HappyA}{FaceAccent}ほっぺにすればいい。",
+      "status": "Machine"
+    },
+    {
+      "id": 396547642,
+      "src": "479d98cdf2b1",
+      "ja": "{SadA}うえっ、{FaceAccent}気持ち悪っ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396547644,
+      "src": "4265c82a8c1e",
+      "ja": "{FearA}{body-StandA}おえっ{body-Tense}。{AngryA}なんて{AngryA}こった！",
+      "status": "Machine"
+    },
+    {
+      "id": 396547646,
+      "src": "f9886e01fcf1",
+      "ja": "{AngryA}大っ嫌いだ……{FaceAccent}お前ら全員。",
+      "status": "Machine"
+    },
+    {
+      "id": 396547647,
+      "src": "50e0dcde9e48",
+      "ja": "{HappyA}{FaceAccent}最高だった。",
+      "status": "Machine"
+    },
+    {
+      "id": 396547650,
+      "src": "b94900543bed",
+      "ja": "{ThinkA}あんたは{HappyA}{FaceAccent}ルビーに頼むこと……キスしてって。",
+      "status": "Machine"
+    },
+    {
+      "id": 396547651,
+      "src": "41df16432b90",
+      "ja": "{FearA}マジかよ！？",
+      "status": "Machine"
+    },
+    {
+      "id": 396547652,
+      "src": "3f28e1a1a657",
+      "ja": "{Intensity-Low}{HappyA}挑戦の中でも{FaceAccent}最も正統な{SmugA}やつだな。",
+      "status": "Machine"
+    },
+    {
+      "id": 396547655,
+      "src": "633d55c8de17",
+      "ja": "{Intensity-Medium}{HappyA}{body-SitA}うわ、マジか！",
+      "status": "Machine"
+    },
+    {
+      "id": 396547658,
+      "src": "c7b2d84a8790",
+      "ja": "{Intensity-Medium}{HappyC}ヤバい、{HappyA}息ができない。",
+      "status": "Machine"
+    },
+    {
+      "id": 396547671,
+      "src": "de687b00f4b3",
+      "ja": "だって世界って、ぐるぐる繰り返してるんでしょ？\u3000氷河期とか、石器時代とか、えっと、ほかにもいろんな時代があって。",
+      "status": "Machine"
+    },
+    {
+      "id": 396547672,
+      "src": "7e1cf8678bf0",
+      "ja": "それと同じだよ。この時代も終わって、また別の時代が始まるんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396547674,
+      "src": "11a7476f563d",
+      "ja": "なんでみんな、そんな目で僕を見るの？",
+      "status": "Machine"
+    },
+    {
+      "id": 396547675,
+      "src": "5422553a54d2",
+      "ja": "僕、ゲームを台無しにしちゃった？",
+      "status": "Machine"
+    },
+    {
+      "id": 396547677,
+      "src": "6a8eca086c52",
+      "ja": "{body-Sit}{SadA}そうだね。でも{HappyA}少なくとも、{FaceAccent}何もかも終わるわけじゃないってことはわかるよね。",
+      "status": "Machine"
+    },
+    {
+      "id": 396547678,
+      "src": "d1253782a47d",
+      "ja": "{NormalA}それって……{HappyA}{FaceAccent}すごくすてきだね。そんなふうに{FaceAccent}考えたことなかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 396547680,
+      "src": "794994c53824",
+      "ja": "{NormalA}覚えてる。{AngryA}ウォーカーが現れたばかりのころ、{FaceAccent}みんな{FearA}何週間かで終わるって信じてた。",
+      "status": "Machine"
+    },
+    {
+      "id": 396547681,
+      "src": "126ffe70d095",
+      "ja": "{ThinkA}誰かが止めてくれるって思ってた。{FearA}{FaceAccent}何とかしてくれるって。{WorryA}いつだって{FaceAccent}誰かがそうしてくれるから。",
+      "status": "Machine"
+    },
+    {
+      "id": 396547682,
+      "src": "a3d885a50ac5",
+      "ja": "{AngryA}でも、{FaceAccent}誰も止めなかった。今じゃ{FaceAccent}人間より{FaceAccent}ウォーカーのほうが多い。",
+      "status": "Machine"
+    },
+    {
+      "id": 396547684,
+      "src": "1421541d46b7",
+      "ja": "{Intensity-Low}{body-SitA}{SadA}ううん。{FaceAccent}完璧だったよ。{HappyA}",
+      "status": "Machine"
+    },
+    {
+      "id": 396547685,
+      "src": "9a9f8327443c",
+      "ja": "{HappyA}{body-StandA}{FaceAccent}すっごく頭よさそうだった。",
+      "status": "Machine"
+    },
+    {
+      "id": 396547686,
+      "src": "ae4d01217ed4",
+      "ja": "{HappyA}{body-Sit}へへ、本を読むのが好きなんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396547737,
+      "src": "0b1b227d02b2",
+      "ja": "{Intensity-Low}{body-SitA}{SlyA}マジで？\u3000{ThinkA}「ラブの意味で」？",
+      "status": "Machine"
+    },
+    {
+      "id": 396547738,
+      "src": "06060484292e",
+      "ja": "{HappyA}あんた、6歳？",
+      "status": "Machine"
+    },
+    {
+      "id": 396547739,
+      "src": "63449c0f84bd",
+      "ja": "{SmugA}{FaceAccent}{Intensity-Low}7歳だよ、失礼な。",
+      "status": "Machine"
+    },
+    {
+      "id": 396547746,
+      "src": "3f2c09bea107",
+      "ja": "{Intensity-Low}{ThinkA}まあ、{FaceAccent}それが答えってわけか。",
+      "status": "Machine"
+    },
+    {
+      "id": 396547747,
+      "src": "66d8583980fa",
+      "ja": "{SadA}クレムには、{FaceAccent}好きな人も{FaceAccent}好きな物もないんだとさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396547748,
+      "src": "ca5488efe8d8",
+      "ja": "{NormalA}うん。{HappyA}{FaceAccent}好きな人なら、ちゃんといるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396547753,
+      "src": "0a36e1afe519",
+      "ja": "{NormalA}ここで{HappyA}友達はたくさんできたけど、{FaceAccent}好きな人がいるかは{NormalA}よくわからない。",
+      "status": "Machine"
+    },
+    {
+      "id": 396547809,
+      "src": "6b42d130d7ce",
+      "ja": "{body-StandA}{AngryA}いっそ言えよ。「しくじりやがって、ミッチ」ってな。",
+      "status": "Machine"
+    },
+    {
+      "id": 396547810,
+      "src": "036f7c55c951",
+      "ja": "{ThinkA}まあ……",
+      "status": "Machine"
+    },
+    {
+      "id": 396547825,
+      "src": "cc069c11e895",
+      "ja": "{body-X}{ThinkA}略奪者には{FearA}何も{body-StandA}燃やさせないし、{ThinkA}誰も{FaceAccent}さらわせない。",
+      "status": "Machine"
+    },
+    {
+      "id": 396547826,
+      "src": "e9d46add02e6",
+      "ja": "{Intensity-Low}{SadA}いや、{FaceAccent}戦いのことじゃなくてさ。あいつが{HappyA}みんなを{FaceAccent}元気づけようとしてたときの話。",
+      "status": "Machine"
+    },
+    {
+      "id": 396547828,
+      "src": "b0a9cd1421f9",
+      "ja": "{ThinkA}それは、君が戻ってきた日にわかってた。",
+      "status": "Machine"
+    },
+    {
+      "id": 396547829,
+      "src": "ad296977ca3b",
+      "ja": "{AngryA}{FaceAccent}今もそう思ってる。",
+      "status": "Machine"
+    },
+    {
+      "id": 396547879,
+      "src": "44d659118817",
+      "ja": "{ThinkA}{body-SitA}真実か挑戦かで{FaceAccent}カードなんか使わないでしょ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396547880,
+      "src": "b10aa36cd542",
+      "ja": "{HappyA}{FaceAccent}このバージョンでは使うんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396547883,
+      "src": "a8cd52c55c29",
+      "ja": "{NormalA}「{FaceAccent}このバージョンではそうなんだよ」",
+      "status": "Machine"
+    },
+    {
+      "id": 396547884,
+      "src": "34789d442963",
+      "ja": "{HappyA}答えなきゃだめだぜ。{SmugA}{FaceAccent}それがルールってもんさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396547887,
+      "src": "853995ca0a09",
+      "ja": "{Intensity-Low}{ThinkA}君はこいつの好みじゃないと思うな。{SmugA}こいつ、{FaceAccent}赤毛が好きだから。",
+      "status": "Machine"
+    },
+    {
+      "id": 396547888,
+      "src": "20f1debee90f",
+      "ja": "{AngryA}おい！\u3000{FaceAccent}黙れよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396547889,
+      "src": "95ad8e0bd8ea",
+      "ja": "{SmugA}気をつけろよ、{FaceAccent}アシム。{HappyA}クレムが{FaceAccent}かっさらって、お前の夢をぶち壊しちまうぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396547893,
+      "src": "cf785043f645",
+      "ja": "{FearA}あ、えっと……{FaceAccent}ありがとう？",
+      "status": "Machine"
+    },
+    {
+      "id": 396547894,
+      "src": "469f47fb8b36",
+      "ja": "{HappyA}うわあ。それは、{FaceAccent}うわあ。{SlyA}こりゃ気まずいね。",
+      "status": "Machine"
+    },
+    {
+      "id": 396547895,
+      "src": "20f1debee90f",
+      "ja": "{AngryA}おい！\u3000{FaceAccent}黙れよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396547896,
+      "src": "853995ca0a09",
+      "ja": "{Intensity-Low}{ThinkA}君はこいつの好みじゃないと思うな。{SmugA}こいつ、{FaceAccent}赤毛が好きだから。",
+      "status": "Machine"
+    },
+    {
+      "id": 396547912,
+      "src": "f00b62504300",
+      "ja": "{HappyA}その人、皮をかぶってるって言ってなかった？\u3000{ThinkA}その、{FaceAccent}人間の皮を？",
+      "status": "Machine"
+    },
+    {
+      "id": 396547913,
+      "src": "c02dcd694cbd",
+      "ja": "{HappyA}面白いな。お前の{ThinkA}{FaceAccent}「ぞっとする」は、俺のと発音が違うらしい。",
+      "status": "Machine"
+    },
+    {
+      "id": 396547916,
+      "src": "dc326695ef02",
+      "ja": "{SlyA}あんたが幸せならいいけどね、{FaceAccent}クレム。",
+      "status": "Machine"
+    },
+    {
+      "id": 396547917,
+      "src": "f00b62504300",
+      "ja": "{HappyA}その人、皮をかぶってるって言ってなかった？\u3000{ThinkA}その、{FaceAccent}人間の皮を？",
+      "status": "Machine"
+    },
+    {
+      "id": 396547920,
+      "src": "c02dcd694cbd",
+      "ja": "{HappyA}面白いな。お前の{ThinkA}{FaceAccent}「ぞっとする」は、俺のと発音が違うらしい。",
+      "status": "Machine"
+    },
+    {
+      "id": 396547922,
+      "src": "5adb1b30f69e",
+      "ja": "{body-SitA}{SlyA}謎めいてる人だね。",
+      "status": "Machine"
+    },
+    {
+      "id": 396547923,
+      "src": "ac43cc7d57e9",
+      "ja": "{ThinkA}その皮、脱いでから……{FearA}{FaceAccent}うえっ、やっぱいいや。{AngryA}{FaceAccent}忘れて。",
+      "status": "Machine"
+    },
+    {
+      "id": 396547924,
+      "src": "802585f13045",
+      "ja": "{FearA}{ThinkA}そりゃ興味深い選択だね。",
+      "status": "Machine"
+    },
+    {
+      "id": 396547928,
+      "src": "0b5ad60f4ea7",
+      "ja": "{body-Sit}{SlyA}認めなよ、{HappyA}あんたよりクレムのほうがずっといい相手だって。",
+      "status": "Machine"
+    },
+    {
+      "id": 396547929,
+      "src": "d0b50ea7d100",
+      "ja": "{Intensity-Medium}{FearA}{FaceAccent}何だと！？\u3000クレムと結婚したり{FaceAccent}チューしたりするくらいなら、{ThinkA}死んだほうがましってのか？",
+      "status": "Machine"
+    },
+    {
+      "id": 396547930,
+      "src": "c959c991c494",
+      "ja": "{FearA}い、いや、{FaceAccent}ち、違う！\u3000{SadA}{FaceAccent}そういう意味じゃない！",
+      "status": "Machine"
+    },
+    {
+      "id": 396547931,
+      "src": "5a6caca7fe9b",
+      "ja": "{FearA}{FaceAccent}ああ、助かった。",
+      "status": "Machine"
+    },
+    {
+      "id": 396547933,
+      "src": "2e07b452782f",
+      "ja": "{Intensity-Low}{SadA}誰も会ったことのない{FaceAccent}哀れな男のために、涙の一つも流してやろう。{ThinkA}どうせ{SmugA}クレムの{FaceAccent}妄想の産物だろうけどな。",
+      "status": "Machine"
+    },
+    {
+      "id": 396547934,
+      "src": "c660265d3fbe",
+      "ja": "{body-StandA}{AngryA}{FaceAccent}違うよ。{ConfusedA}ぼく、会ったもん。",
+      "status": "Machine"
+    },
+    {
+      "id": 396547935,
+      "src": "f09a320d3c78",
+      "ja": "{ThinkA}まあ、もう死んだけどな。{FaceAccent}気の毒に。",
+      "status": "Machine"
+    },
+    {
+      "id": 396547936,
+      "src": "3fa507822a12",
+      "ja": "{Intensity-Low}{SadA}かわいそうに、心優しきルビー。",
+      "status": "Machine"
+    },
+    {
+      "id": 396547937,
+      "src": "f4849dfd2a9c",
+      "ja": "{HappyA}アシムなら{FaceAccent}喜んで結婚してくれたのにな。",
+      "status": "Machine"
+    },
+    {
+      "id": 396547938,
+      "src": "946c357b2cd2",
+      "ja": "{AngryA}クソッ、{FaceAccent}ルイ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396547947,
+      "src": "cc857b63f361",
+      "ja": "{Intensity-Low}テネシー。",
+      "status": "Machine"
+    },
+    {
+      "id": 396547949,
+      "src": "35d5352c7a63",
+      "ja": "{NormalA}ううん。ウォーカーの時代が終わるころには、{ThinkA}{FaceAccent}わたしたちはみんな死んでるよ。{FearA}{FaceAccent}恐竜みたいに絶滅して。",
+      "status": "Machine"
+    },
+    {
+      "id": 396547952,
+      "src": "44e46e93f3d8",
+      "ja": "お前ならできる。",
+      "status": "Machine"
+    },
+    {
+      "id": 396547953,
+      "src": "6af1c1769f7b",
+      "ja": "僕、えっと……思うんだ……ウォーカーはずっといるわけじゃないって。いつか、いなくなるんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396547954,
+      "src": "a6e9058f920f",
+      "ja": "きっと、よくなる。",
+      "status": "Machine"
+    },
+    {
+      "id": 396547957,
+      "src": "a26444d470d8",
+      "ja": "{Intensity-Low}{ThinkA}{FaceAccent}ルールは守らないとな、{HappyA}坊主。",
+      "status": "Machine"
+    },
+    {
+      "id": 396548076,
+      "src": "644f379bc6b8",
+      "ja": "わかりやすいメッセージだね。",
+      "status": "Machine"
+    },
+    {
+      "id": 396548077,
+      "src": "613b2f61d0ac",
+      "ja": "ふうん。戦争の準備は万端って感じだね。",
+      "status": "Machine"
+    },
+    {
+      "id": 396548078,
+      "src": "eb987142801a",
+      "ja": "せめて、これで略奪者たちが気味悪がってくれるといいけど。",
+      "status": "Machine"
+    },
+    {
+      "id": 396548081,
+      "src": "e86a2f0023cf",
+      "ja": "これなら、誰も乗り越えてこられないね。",
+      "status": "Machine"
+    },
+    {
+      "id": 396548082,
+      "src": "b14cf311dd4c",
+      "ja": "つまり、入ってこられるのは門からだけ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396548090,
+      "src": "4c2a266aafe6",
+      "ja": "{body-Sit}{ThinkA}{FaceAccent}ヴァイ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396548091,
+      "src": "11eb2541d8ac",
+      "ja": "{ThinkA}はいはい。{AngryA}結婚・チュー・殺す。{SlyA}",
+      "status": "Machine"
+    },
+    {
+      "id": 396548103,
+      "src": "fd6e1a5b108f",
+      "ja": "落書き",
+      "status": "Machine"
+    },
+    {
+      "id": 396548104,
+      "src": "3a5364b82c10",
+      "ja": "バリケード",
+      "status": "Machine"
+    },
+    {
+      "id": 396548105,
+      "src": "d30b1112957b",
+      "ja": "串刺しの頭",
+      "status": "Machine"
+    },
+    {
+      "id": 396548106,
+      "src": "84a70ec6f78b",
+      "ja": "旗竿",
+      "status": "Machine"
+    },
+    {
+      "id": 396548107,
+      "src": "0cd15f93dcf3",
+      "ja": "壁",
+      "status": "Machine"
+    },
+    {
+      "id": 396548108,
+      "src": "be3702e3f1af",
+      "ja": "カード",
+      "status": "Machine"
+    },
+    {
+      "id": 396548133,
+      "src": "c60e39c01198",
+      "ja": "黙れよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396548139,
+      "src": "a7afb4c31b42",
+      "ja": "アシム！\u3000一番強いカードはお前だ。で、負けたのは……",
+      "status": "Machine"
+    },
+    {
+      "id": 396548143,
+      "src": "e1402e92c661",
+      "ja": "笑われるのが怖くて、今まで誰にも言えなかったことは何だ？",
+      "status": "Machine"
+    },
+    {
+      "id": 396548149,
+      "src": "bcf9f86fb8f3",
+      "ja": "ルビー、アシム、それとも……ジェームズ。あんたを助けたあの男。",
+      "status": "Machine"
+    },
+    {
+      "id": 396548150,
+      "src": "7e19711d5643",
+      "ja": "ジェームズ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396548151,
+      "src": "7e19711d5643",
+      "ja": "ジェームズ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396548153,
+      "src": "75d01ae4f21e",
+      "ja": "わたしの勝ち！",
+      "status": "Machine"
+    },
+    {
+      "id": 396548154,
+      "src": "d1e3c08a59c5",
+      "ja": "で、哀れなアシムの負け。",
+      "status": "Machine"
+    },
+    {
+      "id": 396548155,
+      "src": "888cc38b7a86",
+      "ja": "さて、今日は我らが親友アシムについて、みんな一つ学んだな。",
+      "status": "Machine"
+    },
+    {
+      "id": 396548156,
+      "src": "8441b12d7a0a",
+      "ja": "みんな、しゃきっとしろ。3回戦の時間だ！",
+      "status": "Machine"
+    },
+    {
+      "id": 396548159,
+      "src": "888cc38b7a86",
+      "ja": "さて、今日は我らが親友アシムについて、みんな一つ学んだな。",
+      "status": "Machine"
+    },
+    {
+      "id": 396548160,
+      "src": "15b71d2375d8",
+      "ja": "主に、こいつにはロマンチックな魅力ってもんがこれっぽっちもないってことをな。",
+      "status": "Machine"
+    },
+    {
+      "id": 396548168,
+      "src": "c78714f8ff93",
+      "ja": "俺だな。",
+      "status": "Machine"
+    },
+    {
+      "id": 396548169,
+      "src": "2f5ebca81c0b",
+      "ja": "かわいいルビーのことで、哀れなアシムをさんざんからかってきたよな。",
+      "status": "Machine"
+    },
+    {
+      "id": 396548171,
+      "src": "2d830f78715b",
+      "ja": "公平を期して、ほかの誰かの片想いも容赦なくからかうべきだろう。",
+      "status": "Machine"
+    },
+    {
+      "id": 396548178,
+      "src": "e5124442896a",
+      "ja": "というわけで、クレム。この中に、ラブの意味で好きな相手はいるかい？",
+      "status": "Machine"
+    },
+    {
+      "id": 396548180,
+      "src": "4899b0db56df",
+      "ja": "本気？\u3000人前で答えにくいこと聞くの、感じ悪いよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396548181,
+      "src": "01417aa07e2e",
+      "ja": "アシムにはやったじゃないか。",
+      "status": "Machine"
+    },
+    {
+      "id": 396548185,
+      "src": "7be0fd5491cc",
+      "ja": "{ThinkA}はい、{FaceAccent}ドカン。こうやってゲームは{FaceAccent}死ぬんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396548186,
+      "src": "7f6d52ad062f",
+      "ja": "{Intensity-Low}{body-SitA}{ThinkA}いいよ、クレム。{FaceAccent}答えなくていい。",
+      "status": "Machine"
+    },
+    {
+      "id": 396548189,
+      "src": "492c500d1449",
+      "ja": "おおっ！\u3000誰だ？",
+      "status": "Machine"
+    },
+    {
+      "id": 396548191,
+      "src": "3d7f7cb9108f",
+      "ja": "だめ。教えない。",
+      "status": "Machine"
+    },
+    {
+      "id": 396548193,
+      "src": "a88734090a99",
+      "ja": "誰でもありうるよね。ミッチ、ルビー……",
+      "status": "Machine"
+    },
+    {
+      "id": 396548199,
+      "src": "293d8f99571d",
+      "ja": "それかアシム。ほら、あんたと結婚するって言ってたし。",
+      "status": "Machine"
+    },
+    {
+      "id": 396548200,
+      "src": "3cfb8a753eae",
+      "ja": "あ、えっと、お前はいい奴だよ、クレメンタイン。でも、俺は……",
+      "status": "Machine"
+    },
+    {
+      "id": 396548201,
+      "src": "88568c57a53c",
+      "ja": "お願い、やめて。",
+      "status": "Machine"
+    },
+    {
+      "id": 396548203,
+      "src": "79f3f86c7d13",
+      "ja": "ほらね、ルイ。からかうネタなんてないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396548204,
+      "src": "58a6fbf4efc3",
+      "ja": "いや、からかうネタならまだたっぷりあるさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396548207,
+      "src": "0efbed15b88c",
+      "ja": "例えば、その帽子とか。",
+      "status": "Machine"
+    },
+    {
+      "id": 396548210,
+      "src": "c23cd446fe47",
+      "ja": "やめときなよ。クレム、すっごく怒るから。",
+      "status": "Machine"
+    },
+    {
+      "id": 396548211,
+      "src": "03798ddbceae",
+      "ja": "じゃあ、このへんでお開きにするか。",
+      "status": "Machine"
+    },
+    {
+      "id": 396548212,
+      "src": "6ebc347b619e",
+      "ja": "どっちみち、仕事を片づけなきゃ。暗くなってきたし。",
+      "status": "Machine"
+    },
+    {
+      "id": 396548213,
+      "src": "5562847f4ff2",
+      "ja": "あたしは鐘楼に行く。寝る前に、裏の壁の守りを確かめておきたいんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396548214,
+      "src": "466548f81fb6",
+      "ja": "手伝おうか？",
+      "status": "Machine"
+    },
+    {
+      "id": 396548215,
+      "src": "56347b46963a",
+      "ja": "うん、よければ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396548225,
+      "src": "c0a6085cb378",
+      "ja": "俺はピアノ当番だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396548227,
+      "src": "1209881b5446",
+      "ja": "何だよ？\u3000誰かがあれを叩き割って薪にしちまう前に、練習しとかないと。",
+      "status": "Machine"
+    },
+    {
+      "id": 396548228,
+      "src": "f2f76d9d346b",
+      "ja": "代わりに、俺を手伝ってくれてもいいんだぜ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396548230,
+      "src": "feedf333b85d",
+      "ja": "試したい企画があるんだけど、もう一人必要でさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396548260,
+      "src": "67df31bddf94",
+      "ja": "みんなボロボロだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396548261,
+      "src": "9c42c906949f",
+      "ja": "準備はできてる。",
+      "status": "Machine"
+    },
+    {
+      "id": 396548262,
+      "src": "30a076df3f2d",
+      "ja": "みんながんばってる。",
+      "status": "Machine"
+    },
+    {
+      "id": 396548271,
+      "src": "8ce65173c3cb",
+      "ja": "怖い夢を見ると、いつももっと疲れちゃう。",
+      "status": "Machine"
+    },
+    {
+      "id": 396548272,
+      "src": "47215b4a2b10",
+      "ja": "わたしも。",
+      "status": "Machine"
+    },
+    {
+      "id": 396548279,
+      "src": "9d055253888d",
+      "ja": "何か見つかった？",
+      "status": "Machine"
+    },
+    {
+      "id": 396548283,
+      "src": "56382b88f95e",
+      "ja": "うん。昨日の夜、パトロールで学校のまわりを八周したんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396548284,
+      "src": "8b17b16d8196",
+      "ja": "危ないことはなかったよ。カメを見つけて、飼えるかなって思ったんだ。でも死んでて、中に虫がいたから、やっぱりやめた。",
+      "status": "Machine"
+    },
+    {
+      "id": 396548288,
+      "src": "03f83f1d667e",
+      "ja": "ぼくが見張りの番なんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396548292,
+      "src": "353aefda5c27",
+      "ja": "見張り中なんだよ、クレム。危ないのが来ないか見てるの。",
+      "status": "Machine"
+    },
+    {
+      "id": 396548297,
+      "src": "1e789dab2ad6",
+      "ja": "どうしたの、AJ？",
+      "status": "Machine"
+    },
+    {
+      "id": 396548300,
+      "src": "a58909baaab2",
+      "ja": "ぼく……どんな感じなのか、わかんないんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396548301,
+      "src": "f2a681644723",
+      "ja": "みんなは知ってるのに、ぼくは知らない。",
+      "status": "Machine"
+    },
+    {
+      "id": 396548302,
+      "src": "73e50ef41fae",
+      "ja": "怪物がいなかったころのこと、覚えてないんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396548303,
+      "src": "c275f846f3c3",
+      "ja": "なあ、坊主。覚えてなくたっていいんだ。本当だぜ、前の世界だって相当クソだったんだから。",
+      "status": "Machine"
+    },
+    {
+      "id": 396548316,
+      "src": "b1cfafc40b9d",
+      "ja": "俺はもう何日も、クソ真剣にやってきたんだ！\u3000二週間近くもな！",
+      "status": "Machine"
+    },
+    {
+      "id": 396548317,
+      "src": "50fc1a4cacc1",
+      "ja": "みんなそうだよ。思い上がんないで！",
+      "status": "Machine"
+    },
+    {
+      "id": 396548455,
+      "src": "f08590b6e166",
+      "ja": "レンガの罠。",
+      "status": "Machine"
+    },
+    {
+      "id": 396548468,
+      "src": "dcba0eff8b68",
+      "ja": "あー、その丸太、手伝おうか？",
+      "status": "Machine"
+    },
+    {
+      "id": 396548470,
+      "src": "6f99e636fad6",
+      "ja": "よし、人類史上最凶の丸太を作りに行こう。",
+      "status": "Machine"
+    },
+    {
+      "id": 396548474,
+      "src": "5b1620db932f",
+      "ja": "レンガの罠、手伝ってくれないか？",
+      "status": "Machine"
+    },
+    {
+      "id": 396548506,
+      "src": "f16f76247347",
+      "ja": "丸太の罠。",
+      "status": "Machine"
+    },
+    {
+      "id": 396548530,
+      "src": "0567215211bd",
+      "ja": "パトロールみたいな？",
+      "status": "Machine"
+    },
+    {
+      "id": 396548531,
+      "src": "e5da055134eb",
+      "ja": "違うよ、クレム。見張りとパトロールは全然違うんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396548532,
+      "src": "6a9f41e83fde",
+      "ja": "どう違うの？",
+      "status": "Machine"
+    },
+    {
+      "id": 396548533,
+      "src": "fd5fff917bb6",
+      "ja": "歩かないの。",
+      "status": "Machine"
+    },
+    {
+      "id": 396548534,
+      "src": "7d0aa1d8acf3",
+      "ja": "ああ、そっか。",
+      "status": "Machine"
+    },
+    {
+      "id": 396548537,
+      "src": "9c8b687cdaed",
+      "ja": "クレムのベッドだと、よく眠れた。",
+      "status": "Machine"
+    },
+    {
+      "id": 396548544,
+      "src": "101e0fbed10f",
+      "ja": "ほら、遊ぼうよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396548545,
+      "src": "8bd162839db0",
+      "ja": "うん、今行く。",
+      "status": "Machine"
+    },
+    {
+      "id": 396548546,
+      "src": "aa3c9087fcd9",
+      "ja": "何して遊ぶ？",
+      "status": "Machine"
+    },
+    {
+      "id": 396548586,
+      "src": "5c94a078153d",
+      "ja": "ぼくも行っていい？",
+      "status": "Machine"
+    },
+    {
+      "id": 396548588,
+      "src": "8bbee747dc33",
+      "ja": "もちろんいいよ、坊や。",
+      "status": "Machine"
+    },
+    {
+      "id": 396548601,
+      "src": "12c2a4b3cd2a",
+      "ja": "俺にはほかにやることがあるんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396548602,
+      "src": "9b8420e7c4e0",
+      "ja": "やることって？",
+      "status": "Machine"
+    },
+    {
+      "id": 396548605,
+      "src": "7fc7856484e2",
+      "ja": "何でもない。ただ……大事なことなんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396548608,
+      "src": "4a10237f99e4",
+      "ja": "クソッ、ルイ！\u3000一生に一度くらい真剣にやってよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 396548670,
+      "src": "2d7a7192da90",
+      "ja": "ルイがやらないなら、あたしが裏の廊下に板を打ちつけてくる。",
+      "status": "Machine"
+    },
+    {
+      "id": 396548672,
+      "src": "6ccb2345d095",
+      "ja": "手を貸そうか？",
+      "status": "Machine"
+    },
+    {
+      "id": 396548673,
+      "src": "238feb2d2144",
+      "ja": "うん、実はね。みんなの様子を見て回って、ちゃんとやれてるか確かめてくれない？",
+      "status": "Machine"
+    },
+    {
+      "id": 396548675,
+      "src": "9758826c842b",
+      "ja": "うん、任せて。",
+      "status": "Machine"
+    },
+    {
+      "id": 396548676,
+      "src": "8e2f18916ce8",
+      "ja": "ありがと、クレム。",
+      "status": "Machine"
+    },
+    {
+      "id": 396548689,
+      "src": "3fa2ddb09d6a",
+      "ja": "うまくいかなかったら……",
+      "status": "Machine"
+    },
+    {
+      "id": 396548690,
+      "src": "b5c13f8a2eba",
+      "ja": "クソったれ！",
+      "status": "Machine"
+    },
+    {
+      "id": 396548694,
+      "src": "54a8680e3c2f",
+      "ja": "うん、そうじゃなきゃ困る。計画は全部、その「ちっこいの」にかかってるんだから。",
+      "status": "Machine"
+    },
+    {
+      "id": 396548699,
+      "src": "9e5e4902f73a",
+      "ja": "想定外を想定せよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396548700,
+      "src": "7acb37a64b8f",
+      "ja": "うん、まあそんな感じ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396548721,
+      "src": "48948378db29",
+      "ja": "何か考えないと。爆弾が使えないなら、計画を全部考え直さなきゃ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396548724,
+      "src": "bf626f47ce6d",
+      "ja": "クソ、ポンコツが。",
+      "status": "Machine"
+    },
+    {
+      "id": 396548725,
+      "src": "d6afbf11a955",
+      "ja": "ああ、頼めるか？\u3000一日中いじってたせいで、手がクソみてえにボロボロなんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396548726,
+      "src": "9a3a610d6bff",
+      "ja": "いいよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396548727,
+      "src": "9a62b7061a25",
+      "ja": "最高。もう完全にクソ詰んでる！",
+      "status": "Machine"
+    },
+    {
+      "id": 396548732,
+      "src": "24d122804f49",
+      "ja": "科学者ごっこして、このクソを解決する時間が無限にあるわけじゃねえんだよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 396548736,
+      "src": "3b0ebe8f933b",
+      "ja": "どうせ、直すすげえアイデアなんて持ってねえんだろ？",
+      "status": "Machine"
+    },
+    {
+      "id": 396548737,
+      "src": "fd3a6217d57a",
+      "ja": "だよな、クソッ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396548743,
+      "src": "716d44b7a1dc",
+      "ja": "何とかする。もう少し時間がいるだけだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396548744,
+      "src": "e23aa21e76aa",
+      "ja": "一人の時間がな。考えるための。",
+      "status": "Machine"
+    },
+    {
+      "id": 396548745,
+      "src": "2b3f16cbf665",
+      "ja": "わかった。一人にしてあげる。",
+      "status": "Machine"
+    },
+    {
+      "id": 396548746,
+      "src": "548b2f7028ef",
+      "ja": "でも、ありがとな。手伝ってくれて。",
+      "status": "Machine"
+    },
+    {
+      "id": 396548749,
+      "src": "627f8ffd03f4",
+      "ja": "いや、違う、2対1の割合のはずだった。でも、倍にしたせいで、もしかしたら……",
+      "status": "Machine"
+    },
+    {
+      "id": 396548750,
+      "src": "e622d5816b9a",
+      "ja": "あの、ミッチ？",
+      "status": "Machine"
+    },
+    {
+      "id": 396548751,
+      "src": "0a7cac0eee5f",
+      "ja": "何かわかった？",
+      "status": "Machine"
+    },
+    {
+      "id": 396548752,
+      "src": "3d9350886c47",
+      "ja": "いや。お前が邪魔し続けたら、わかるもんもわかんねえよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396548753,
+      "src": "bdf40a339b60",
+      "ja": "ごめん。",
+      "status": "Machine"
+    },
+    {
+      "id": 396548754,
+      "src": "8c2ee6713934",
+      "ja": "プロパンを浸しとけば、土にももう少し火が――いや、違う、違う、バカか。",
+      "status": "Machine"
+    },
+    {
+      "id": 396548755,
+      "src": "3d850a953b89",
+      "ja": "奴らが入ってきたら、わたしが引きつけるから、その間に爆弾を爆発させて。",
+      "status": "Machine"
+    },
+    {
+      "id": 396548757,
+      "src": "244b683c7732",
+      "ja": "くだらねえ標語のポスターで読んだんだよ。学校じゅうに貼ってあったんだ。世の中がクソになってすぐ、全部引っぺがしてやった。",
+      "status": "Machine"
+    },
+    {
+      "id": 396548784,
+      "src": "b99f78f8c972",
+      "ja": "うわ、クソッ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396548808,
+      "src": "b3447cfa6807",
+      "ja": "あいつは親友だった。ほとんど兄弟みたいなもんさ。でも、あいつのやったことは？\u3000クソみたいにひどかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 396548809,
+      "src": "09939cff1007",
+      "ja": "あいつが死んでよかったなんて、絶対に思わない。でも、AJがなんでそれを正しいと思ったのかは、わかるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396548813,
+      "src": "0819f7de575d",
+      "ja": "いいの？\u3000だって、それマーロンのでしょ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396548814,
+      "src": "e2819e272a0d",
+      "ja": "ああ、そうだった。あいつはこれで学校を守ってたんだ。そうしなくなる……そうしなくなるまではな。",
+      "status": "Machine"
+    },
+    {
+      "id": 396548816,
+      "src": "59e4cb66400e",
+      "ja": "ほら、やってみなよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396548822,
+      "src": "63cb83aa5e39",
+      "ja": "また練習したくなったら、いつでも言ってくれ。な？",
+      "status": "Machine"
+    },
+    {
+      "id": 396548823,
+      "src": "5dc059a04510",
+      "ja": "うん、そうする。",
+      "status": "Machine"
+    },
+    {
+      "id": 396548824,
+      "src": "b8cf8f122ae9",
+      "ja": "それと、クレム？",
+      "status": "Machine"
+    },
+    {
+      "id": 396548825,
+      "src": "c1e73599bfdf",
+      "ja": "ありがとな。何もかも。",
+      "status": "Machine"
+    },
+    {
+      "id": 396548826,
+      "src": "7a71469fb9a5",
+      "ja": "ヴァイオレットは廊下に板を打ちつけに行ったんだろ？",
+      "status": "Machine"
+    },
+    {
+      "id": 396548827,
+      "src": "da9ec86a1a40",
+      "ja": "うん。",
+      "status": "Machine"
+    },
+    {
+      "id": 396548828,
+      "src": "765957c59e20",
+      "ja": "あとでやるつもりだったんだよ。先にこっちをやりたかっただけで。",
+      "status": "Machine"
+    },
+    {
+      "id": 396548829,
+      "src": "5582ad02b1be",
+      "ja": "いいよ。ヴァイオレットも、何かして気を紛らわせたかったんだと思う。",
+      "status": "Machine"
+    },
+    {
+      "id": 396548830,
+      "src": "9754bdff4e90",
+      "ja": "なら、お役に立てて何よりだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396548831,
+      "src": "50787f5317ce",
+      "ja": "よかったら練習していけよ。準備はできてる。",
+      "status": "Machine"
+    },
+    {
+      "id": 396548832,
+      "src": "2d188fd1b83a",
+      "ja": "何か用？",
+      "status": "Machine"
+    },
+    {
+      "id": 396548833,
+      "src": "cea5c82bca6d",
+      "ja": "別に。様子を見に来ただけ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396548834,
+      "src": "635727b52b61",
+      "ja": "特に変わりなし。君がちょっといなかった間に、弓の達人になったりはしてないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396548835,
+      "src": "0f7fbb679cc2",
+      "ja": "それは驚き。",
+      "status": "Machine"
+    },
+    {
+      "id": 396548842,
+      "src": "111a28b7a52e",
+      "ja": "うまくいくよ。いかなきゃ困る。",
+      "status": "Machine"
+    },
+    {
+      "id": 396548846,
+      "src": "d8f6bc6455ca",
+      "ja": "マーティン先生？\u3000みんなを守ってくれて、ありがとう。",
+      "status": "Machine"
+    },
+    {
+      "id": 396548847,
+      "src": "c4f33c00965c",
+      "ja": "そっちがきれいなところだといいね、ブロディ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396548852,
+      "src": "4110c7edc5d5",
+      "ja": "あの人たちが来るとき、ソフィーとミニーも一緒にいるかな？",
+      "status": "Machine"
+    },
+    {
+      "id": 396548906,
+      "src": "89cb74fd09e2",
+      "ja": "裏の廊下は固めた。みんなはどう？",
+      "status": "Machine"
+    },
+    {
+      "id": 396548907,
+      "src": "46c7b380faea",
+      "ja": "大丈夫そう？\u3000それとも、ほら……",
+      "status": "Machine"
+    },
+    {
+      "id": 396548908,
+      "src": "c3f628c48b84",
+      "ja": "完全にクソめちゃくちゃ？",
+      "status": "Machine"
+    },
+    {
+      "id": 396548909,
+      "src": "8fa0c601db84",
+      "ja": "まあ、正直、完璧じゃないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396548910,
+      "src": "b5691dd3038d",
+      "ja": "でも、みんながんばってる。できることは全部やってるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396548911,
+      "src": "90c45ae3adee",
+      "ja": "「がんばってる」じゃ、さらわれるのは止められないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396548912,
+      "src": "1a7fb6a75312",
+      "ja": "「がんばってる」じゃ、略奪者があたしたちのクソ大事な家を焼き払うのは止められない。",
+      "status": "Machine"
+    },
+    {
+      "id": 396548913,
+      "src": "008f021dae2b",
+      "ja": "勘弁してよ、クレム。参加賞なんて、ウォーカーが人を食い始めたときに廃止されたんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396548914,
+      "src": "2ab6fc765a96",
+      "ja": "正直なところ？\u3000安心できる状況じゃない。",
+      "status": "Machine"
+    },
+    {
+      "id": 396548915,
+      "src": "ead4607752ab",
+      "ja": "ミッチの爆弾は使えないし。",
+      "status": "Machine"
+    },
+    {
+      "id": 396548916,
+      "src": "b99024200ff6",
+      "ja": "それに、ルイがクソ野郎になってる。",
+      "status": "Machine"
+    },
+    {
+      "id": 396548918,
+      "src": "5098bfa26378",
+      "ja": "クソッ。それって……最悪。",
+      "status": "Machine"
+    },
+    {
+      "id": 396548920,
+      "src": "66b275650af6",
+      "ja": "みんな、準備はできてる。",
+      "status": "Machine"
+    },
+    {
+      "id": 396548922,
+      "src": "198a4179362d",
+      "ja": "本当に？",
+      "status": "Machine"
+    },
+    {
+      "id": 396548923,
+      "src": "a0bda15e2c64",
+      "ja": "本当。学校の守りは固めたし、みんな早く戦いを終わらせたがってる。",
+      "status": "Machine"
+    },
+    {
+      "id": 396548929,
+      "src": "f4d77f8da884",
+      "ja": "クソッ、言うまでもないよね？\u3000棒切れ持った子どもの集まりが、銃を持った大人の集団と戦おうってんだから。",
+      "status": "Machine"
+    },
+    {
+      "id": 396548931,
+      "src": "5098bfa26378",
+      "ja": "クソッ。それって……最悪。",
+      "status": "Machine"
+    },
+    {
+      "id": 396548932,
+      "src": "e03737d2b6d0",
+      "ja": "だってお前つまんないし、お前の考えなんてバカみたいじゃん！",
+      "status": "Machine"
+    },
+    {
+      "id": 396548933,
+      "src": "2c30c839f57b",
+      "ja": "は、俺がバカだって？\u3000まともに考えられないのはお前のほうだろ。自分の言ってることを聞いてみたら――",
+      "status": "Machine"
+    },
+    {
+      "id": 396548934,
+      "src": "78487c31d0b1",
+      "ja": "あんたたち！\u3000何のクソ騒ぎ？",
+      "status": "Machine"
+    },
+    {
+      "id": 396548937,
+      "src": "dbbbc05ef221",
+      "ja": "だからって、怒鳴り合うことはないだろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396548938,
+      "src": "ff2b78104f69",
+      "ja": "お前は口出しするな。",
+      "status": "Machine"
+    },
+    {
+      "id": 396548939,
+      "src": "ffb446a294bc",
+      "ja": "ヴァイオレットが一緒に罠を作れって言ったのに、アシムが俺の言うこと全然聞かないんだ！",
+      "status": "Machine"
+    },
+    {
+      "id": 396548951,
+      "src": "a011387724b7",
+      "ja": "レンガを詰めたダッフルバッグを使う案がある。略奪者が管理棟まで来たら、上から落とすんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396548952,
+      "src": "e70e6fa2c58d",
+      "ja": "ウィリーの奴は、でっかくてばかげた振り子の丸太で、せいぜい略奪者一人を倒したいんだとさ。まったくばかげてる。",
+      "status": "Machine"
+    },
+    {
+      "id": 396548953,
+      "src": "f11089ee6b36",
+      "ja": "お前がバカなんだよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 396548954,
+      "src": "004ecb692b12",
+      "ja": "ガキっぽいんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396548955,
+      "src": "5fb5b5f115d9",
+      "ja": "違う！\u3000俺は役に立とうとしてるんだ！",
+      "status": "Machine"
+    },
+    {
+      "id": 396548956,
+      "src": "44a75b265887",
+      "ja": "なら役に立てよ！\u3000言い争うのはやめろ！",
+      "status": "Machine"
+    },
+    {
+      "id": 396548957,
+      "src": "878fc1cb592b",
+      "ja": "何してんの、クソッ！？",
+      "status": "Machine"
+    },
+    {
+      "id": 396548958,
+      "src": "4b085d99b627",
+      "ja": "おい、大丈夫か？",
+      "status": "Machine"
+    },
+    {
+      "id": 396548959,
+      "src": "5cb02c727e7a",
+      "ja": "ああ、平気だ。クソッ！",
+      "status": "Machine"
+    },
+    {
+      "id": 396548960,
+      "src": "2a2517f5b3a0",
+      "ja": "ったく、略奪者のクソどもが手を出す前に、あたしたちで殺し合っちゃうよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396548964,
+      "src": "41c5b7b613a7",
+      "ja": "よし、今の俺たちに必要なのは、この張り詰めた空気をほぐす何かだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396548967,
+      "src": "becc82f33d11",
+      "ja": "あー、ゲームなんて何週間もやってないじゃん。マーロンとやったあの夜から。",
+      "status": "Machine"
+    },
+    {
+      "id": 396548968,
+      "src": "3edd3cf8540c",
+      "ja": "わかってる。だからこそ、今みんなに必要なんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396548975,
+      "src": "afd2d8acddbc",
+      "ja": "だろ！\u3000俺もそう言ったじゃん。",
+      "status": "Machine"
+    },
+    {
+      "id": 396548976,
+      "src": "708ace9cc4b6",
+      "ja": "ああ、まあ一人くらいにはな。そもそも誰かに当たればの話だけど。",
+      "status": "Machine"
+    },
+    {
+      "id": 396548977,
+      "src": "106713aa30cd",
+      "ja": "驚くほうがおかしいか。ウィリーが最後にこの学校の役に立ったのがいつか、思い出せないもんな。",
+      "status": "Machine"
+    },
+    {
+      "id": 396548978,
+      "src": "15540aed29a9",
+      "ja": "見張り番だってろくにできなかったくせに。",
+      "status": "Machine"
+    },
+    {
+      "id": 396548987,
+      "src": "cc08a9464cdf",
+      "ja": "アシムの言うとおり。レンガの罠を使おう。",
+      "status": "Machine"
+    },
+    {
+      "id": 396548988,
+      "src": "a7c800a1eb3b",
+      "ja": "そっちのほうが実用的だと思う。",
+      "status": "Machine"
+    },
+    {
+      "id": 396548989,
+      "src": "939ed50e8c66",
+      "ja": "俺のだって実用的だよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 396548990,
+      "src": "7a46121dc9ab",
+      "ja": "いや、違うね。",
+      "status": "Machine"
+    },
+    {
+      "id": 396548991,
+      "src": "4f097d7d6d27",
+      "ja": "いかにもガキが考えそうなことだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396548992,
+      "src": "dc1c186ba724",
+      "ja": "特に、自分が何と戦うのかもわかってないガキがな。",
+      "status": "Machine"
+    },
+    {
+      "id": 396548993,
+      "src": "35297e9b80c3",
+      "ja": "アシムの案で行く。",
+      "status": "Machine"
+    },
+    {
+      "id": 396548994,
+      "src": "7a825b936b3d",
+      "ja": "でも！",
+      "status": "Machine"
+    },
+    {
+      "id": 396548995,
+      "src": "11382d8ae6b6",
+      "ja": "でもじゃない。そっちのほうが実用的。",
+      "status": "Machine"
+    },
+    {
+      "id": 396548996,
+      "src": "dc1c186ba724",
+      "ja": "特に、自分が何と戦うのかもわかってないガキがな。",
+      "status": "Machine"
+    },
+    {
+      "id": 396548997,
+      "src": "4f097d7d6d27",
+      "ja": "いかにもガキが考えそうなことだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396548998,
+      "src": "7a46121dc9ab",
+      "ja": "いや、違うね。",
+      "status": "Machine"
+    },
+    {
+      "id": 396548999,
+      "src": "939ed50e8c66",
+      "ja": "俺のだって実用的だよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 396549000,
+      "src": "8e7eb3cf3f20",
+      "ja": "よう、相棒、調子はどうだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 396549001,
+      "src": "c35119af7471",
+      "ja": "おい、失せろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396549002,
+      "src": "481340a5fbc4",
+      "ja": "隅っこでいじけてたって、略奪者は追い払えないぜ。そのしかめっ面も笑顔にはならない。",
+      "status": "Machine"
+    },
+    {
+      "id": 396549003,
+      "src": "0337381e0aea",
+      "ja": "お前、日に日にうざくなるな。",
+      "status": "Machine"
+    },
+    {
+      "id": 396549026,
+      "src": "296f3583234e",
+      "ja": "それはともかく、みんなを元気にする計画を思いついたんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396549058,
+      "src": "a0461107cf44",
+      "ja": "なんなら、ルビーを誘いに行ってきてもいいぜ。待っててやるからさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396549082,
+      "src": "b1200e73fabc",
+      "ja": "その計画ってのは、ゲームだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396549085,
+      "src": "cc47384ee106",
+      "ja": "真実か挑戦か！",
+      "status": "Machine"
+    },
+    {
+      "id": 396549092,
+      "src": "e7bc66a22602",
+      "ja": "見張りやってるの？",
+      "status": "Machine"
+    },
+    {
+      "id": 396549093,
+      "src": "e01d6522232c",
+      "ja": "そうだよ。あたしの次はクレメンタインの番さ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396549094,
+      "src": "ffe3348ed04b",
+      "ja": "よう。",
+      "status": "Machine"
+    },
+    {
+      "id": 396549095,
+      "src": "ffe3348ed04b",
+      "ja": "よう。",
+      "status": "Machine"
+    },
+    {
+      "id": 396549096,
+      "src": "d59e5585d143",
+      "ja": "あ、うん。けっこう重いんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396549097,
+      "src": "6cf3475fca70",
+      "ja": "殴って、ごめん。",
+      "status": "Machine"
+    },
+    {
+      "id": 396549098,
+      "src": "7477481ccbd5",
+      "ja": "うん、アイデアならあるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396549099,
+      "src": "dd7a795bf073",
+      "ja": "いいね。きっと役に立つ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396549100,
+      "src": "6cf3475fca70",
+      "ja": "殴って、ごめん。",
+      "status": "Machine"
+    },
+    {
+      "id": 396549101,
+      "src": "587446c2d19e",
+      "ja": "いいんだ。なかなかいいパンチだったよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396549102,
+      "src": "6cf3475fca70",
+      "ja": "殴って、ごめん。",
+      "status": "Machine"
+    },
+    {
+      "id": 396549103,
+      "src": "587446c2d19e",
+      "ja": "いいんだ。なかなかいいパンチだったよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396549167,
+      "src": "55c7a6818aea",
+      "ja": "今日は働く準備できてる？",
+      "status": "Machine"
+    },
+    {
+      "id": 396549168,
+      "src": "428b04d503bc",
+      "ja": "遅くまで起きてたでしょ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396549173,
+      "src": "ffe3348ed04b",
+      "ja": "よっ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396549190,
+      "src": "6b70890243b7",
+      "ja": "それに、ルイは……ルイだし。",
+      "status": "Machine"
+    },
+    {
+      "id": 396549196,
+      "src": "a941def2c051",
+      "ja": "さあね。準備の時間がもっと欲しいって思ってたけど、こうやって待つのは最悪だし、みんなピリピリしてる。",
+      "status": "Machine"
+    },
+    {
+      "id": 396549213,
+      "src": "04c47c5fc541",
+      "ja": "リリーとエイベルは、何日も前に来ると思ってた。なんで待ってるんだろう。",
+      "status": "Machine"
+    },
+    {
+      "id": 396549226,
+      "src": "529f2206308e",
+      "ja": "頭の山",
+      "status": "Machine"
+    },
+    {
+      "id": 396549227,
+      "src": "16d1c9050a0b",
+      "ja": "テーブル",
+      "status": "Machine"
+    },
+    {
+      "id": 396549228,
+      "src": "72fddc2b9230",
+      "ja": "墓",
+      "status": "Machine"
+    },
+    {
+      "id": 396549229,
+      "src": "29b52fba9738",
+      "ja": "有刺鉄線",
+      "status": "Machine"
+    },
+    {
+      "id": 396549234,
+      "src": "5cc01efbccd5",
+      "ja": "うーん、使えそうな物は何も残ってない。",
+      "status": "Machine"
+    },
+    {
+      "id": 396549235,
+      "src": "2249d9374c79",
+      "ja": "焼け落ちた後、建て直そうとしたことはあったのかな。",
+      "status": "Machine"
+    },
+    {
+      "id": 396549241,
+      "src": "be76e28be641",
+      "ja": "わかってる、俺は……いや、そんなつもりじゃ……",
+      "status": "Machine"
+    },
+    {
+      "id": 396549242,
+      "src": "d6d2c6bf7c11",
+      "ja": "何て言えばいいのか、わかればいいんだけどな。",
+      "status": "Machine"
+    },
+    {
+      "id": 396549342,
+      "src": "6d8600e12748",
+      "ja": "まあ、また口をきいてくれるならだけどな。",
+      "status": "Machine"
+    },
+    {
+      "id": 396549409,
+      "src": "144d128bf307",
+      "ja": "がれき",
+      "status": "Machine"
+    },
+    {
+      "id": 396549426,
+      "src": "e23aa21e76aa",
+      "ja": "一人の時間がな。考えるための。",
+      "status": "Machine"
+    },
+    {
+      "id": 396549427,
+      "src": "716d44b7a1dc",
+      "ja": "何とかする。もう少し時間がいるだけだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396549428,
+      "src": "2b3f16cbf665",
+      "ja": "わかった。一人にしてあげる。",
+      "status": "Machine"
+    },
+    {
+      "id": 396549429,
+      "src": "548b2f7028ef",
+      "ja": "でも、ありがとな。手伝ってくれて。",
+      "status": "Machine"
+    },
+    {
+      "id": 396549430,
+      "src": "062e32b399bc",
+      "ja": "わかんない。そうかも。",
+      "status": "Machine"
+    },
+    {
+      "id": 396549437,
+      "src": "c7b2d84a8790",
+      "ja": "{Intensity-Medium}{HappyC}ヤバい、{HappyA}息ができない。",
+      "status": "Machine"
+    },
+    {
+      "id": 396549440,
+      "src": "633d55c8de17",
+      "ja": "{Intensity-Medium}{HappyA}{body-SitA}うわ、マジか！",
+      "status": "Machine"
+    },
+    {
+      "id": 396549441,
+      "src": "a01546128a83",
+      "ja": "弓",
+      "status": "Machine"
+    },
+    {
+      "id": 396549442,
+      "src": "21a5c5b10a87",
+      "ja": "置く",
+      "status": "Machine"
+    },
+    {
+      "id": 396549463,
+      "src": "9f85e8169167",
+      "ja": "ウォーカーのいない時代。",
+      "status": "Machine"
+    },
+    {
+      "id": 396549464,
+      "src": "d485c1031708",
+      "ja": "昔みたいに。",
+      "status": "Machine"
+    },
+    {
+      "id": 396549465,
+      "src": "b3447cfa6807",
+      "ja": "あいつは親友だった。ほとんど兄弟みたいなもんさ。でも、あいつのやったことは？\u3000クソみたいにひどかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 396549470,
+      "src": "711c4d0dccde",
+      "ja": "今でも、あの旗に忠誠を誓う気にはなれないな。",
+      "status": "Machine"
+    },
+    {
+      "id": 396549473,
+      "src": "6b42d130d7ce",
+      "ja": "{body-StandA}{AngryA}いっそ言えよ。「しくじりやがって、ミッチ」ってな。",
+      "status": "Machine"
+    },
+    {
+      "id": 396549479,
+      "src": "e249e12d6e53",
+      "ja": "そんなところで何してるの、ロージー？",
+      "status": "Machine"
+    },
+    {
+      "id": 396549483,
+      "src": "4ef8ca886953",
+      "ja": "ブロディの墓",
+      "status": "Machine"
+    },
+    {
+      "id": 396549484,
+      "src": "fbbf5b92e267",
+      "ja": "マーロンの墓",
+      "status": "Machine"
+    },
+    {
+      "id": 396549485,
+      "src": "fa23d7227a5c",
+      "ja": "マーティン先生の墓",
+      "status": "Machine"
+    },
+    {
+      "id": 396549486,
+      "src": "2a36428839a3",
+      "ja": "ヴァイオレット",
+      "status": "Machine"
+    },
+    {
+      "id": 396549487,
+      "src": "9293e16b8e01",
+      "ja": "ルイ",
+      "status": "Machine"
+    },
+    {
+      "id": 396549489,
+      "src": "f89e8ad0c95d",
+      "ja": "AJとテン",
+      "status": "Machine"
+    },
+    {
+      "id": 396620508,
+      "src": "b9407a696df9",
+      "ja": "振り子の丸太なら、本当に痛手を与えられそう。",
+      "status": "Machine"
+    },
+    {
+      "id": 396620516,
+      "src": "4e925b98032b",
+      "ja": "やあ、クレム。",
+      "status": "Machine"
+    },
+    {
+      "id": 396620726,
+      "src": "e249e12d6e53",
+      "ja": "そんなところで何してるの、ロージー？",
+      "status": "Machine"
+    },
+    {
+      "id": 396620728,
+      "src": "2c8c8fe738ca",
+      "ja": "［ロージーをなでる］",
+      "status": "Machine"
+    },
+    {
+      "id": 396620729,
+      "src": "59c50c2082b4",
+      "ja": "おいで。",
+      "status": "Machine"
+    },
+    {
+      "id": 396620730,
+      "src": "6586bea8a934",
+      "ja": "［立ち去る］",
+      "status": "Machine"
+    },
+    {
+      "id": 396620733,
+      "src": "59c50c2082b4",
+      "ja": "おいで。",
+      "status": "Machine"
+    },
+    {
+      "id": 396620734,
+      "src": "3f36aad45ffe",
+      "ja": "いい子だね。マーロンはどうやってたっけ？",
+      "status": "Machine"
+    },
+    {
+      "id": 396620743,
+      "src": "2e03267a922f",
+      "ja": "マーロンがやってたあれ、何だっけ？",
+      "status": "Machine"
+    }
+  ]
+}

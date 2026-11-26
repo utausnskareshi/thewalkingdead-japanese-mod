@@ -1,0 +1,889 @@
+{
+  "schema": 1,
+  "set": "WalkingDead302",
+  "landb": "env_garciadominguezhouse_english.landb",
+  "entries": [
+    {
+      "id": 371368997,
+      "src": "5aa20eca475c",
+      "ja": "{HappyA}頼むから、皿洗いは俺にやらせてくれ。{ThinkA}せめてそれくらいはしないとな。",
+      "status": "Machine"
+    },
+    {
+      "id": 371368998,
+      "src": "356308718a9c",
+      "ja": "{WorryA}居候の身だからな。{SadA}居候は皿洗いって決まってるんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371368999,
+      "src": "a191759640fd",
+      "ja": "{HappyA}家族でしょ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371369000,
+      "src": "32df718755e8",
+      "ja": "{ThinkA}それに、ちゃんと洗えてないと、{HappyA}デヴィッドが駄々っ子みたいになるんだから。",
+      "status": "Machine"
+    },
+    {
+      "id": 371369006,
+      "src": "fad7ed48445b",
+      "ja": "{HappyB}大したことじゃないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371369007,
+      "src": "110cceb9ba39",
+      "ja": "{SternA}わかった、君がボスだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371369008,
+      "src": "f35ab3ea8b38",
+      "ja": "{HappyB}何を隠そう、俺はくつろぎの達人でね。",
+      "status": "Machine"
+    },
+    {
+      "id": 371369010,
+      "src": "760dbb023974",
+      "ja": "{WorryA}いやいやいや、いいからやらせてくれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371369012,
+      "src": "8e588dbd3682",
+      "ja": "{HappyA}このスポンジに手を出したら、それも食べてもらうからね。",
+      "status": "Machine"
+    },
+    {
+      "id": 371369013,
+      "src": "a52af17f69a5",
+      "ja": "{HappyB}大したことじゃないって。私がやるから。",
+      "status": "Machine"
+    },
+    {
+      "id": 371369014,
+      "src": "af3316148188",
+      "ja": "{ThinkA}君が気にしないのはわかってる。{SadA}でも、長居はしないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371369015,
+      "src": "6e0fdd6d98cb",
+      "ja": "{WorryA}ただ、その……{SternA}少し立ち直る時間が欲しいだけなんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371369016,
+      "src": "6bd64ef3f197",
+      "ja": "{ThinkA}そうだね。私は気にしない。",
+      "status": "Machine"
+    },
+    {
+      "id": 371369033,
+      "src": "49f4b741f4a8",
+      "ja": "{ThinkA}で、どこに行くつもり？",
+      "status": "Machine"
+    },
+    {
+      "id": 371369034,
+      "src": "dda5ccbf6934",
+      "ja": "{ThinkA}さあな。{SternA}あんなことがあった後じゃ、{ThinkB}ティーボールのコーチ補佐の仕事にありつけたら驚きだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371369035,
+      "src": "ec90f502e3ee",
+      "ja": "{SternA}あんたなら、きっと何とかなるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371369036,
+      "src": "d5d38f4cc6b2",
+      "ja": "{SternA}だといいけどな。俺には新しい出発が必要なんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371369037,
+      "src": "c0bc4e1ab26b",
+      "ja": "{HappyA}たぶん、あちこち旅して回るよ。ほら、世の中を見てみたいんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371369038,
+      "src": "45845fa54899",
+      "ja": "{SternA}私も連れてってくれる？",
+      "status": "Machine"
+    },
+    {
+      "id": 371369039,
+      "src": "96b684d7ba28",
+      "ja": "{ShockA}えっと……いいけど？",
+      "status": "Machine"
+    },
+    {
+      "id": 371369040,
+      "src": "1bb872076192",
+      "ja": "{HappyA}その皿を洗い終えたら、{SmugA}車を回してくるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371369041,
+      "src": "a13511d5cf74",
+      "ja": "{HappyA}でも、音楽は私が選ぶからね。",
+      "status": "Machine"
+    },
+    {
+      "id": 371369042,
+      "src": "02ab5f334e85",
+      "ja": "{SternA}ただ、新しい出発って言われると、断りにくくて。",
+      "status": "Machine"
+    },
+    {
+      "id": 371369043,
+      "src": "138136f52270",
+      "ja": "{ShockA}おいおい、デヴィッドはどうするんだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 371369045,
+      "src": "c2445106427c",
+      "ja": "{SadA}わかってる、わかってるって。{SadB}ふざけてるだけ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371369047,
+      "src": "48d6b596516c",
+      "ja": "{ThinkA}ケイト、よせって。",
+      "status": "Machine"
+    },
+    {
+      "id": 371369048,
+      "src": "560211419da2",
+      "ja": "{WorryA}まずいってわかってるだろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371369049,
+      "src": "6ae9545dadc5",
+      "ja": "{ShockA}もちろんわかってるよ。{SadA}ふざけてるだけ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371369053,
+      "src": "b630af469bdf",
+      "ja": "{SmugA}あー、じゃあやっぱりやめとこう。",
+      "status": "Machine"
+    },
+    {
+      "id": 371369054,
+      "src": "8739798461ce",
+      "ja": "{ThinkA}わかってるでしょ、{SternA}ふざけてるだけだって。{ThinkB}でも……新しい出発って、断りにくいんだよね。",
+      "status": "Machine"
+    },
+    {
+      "id": 371369055,
+      "src": "76fdbc00e026",
+      "ja": "{WorryA}ただ……ほら……ふざけてるだけ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371369056,
+      "src": "267b6aa3a6cc",
+      "ja": "{PainC}ちくしょう。",
+      "status": "Machine"
+    },
+    {
+      "id": 371369057,
+      "src": "82fc305b97c8",
+      "ja": "{ShockB}早く、水で流すんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371369058,
+      "src": "ab71f95d91af",
+      "ja": "{WorryB}クソッ。ああもう、クソッ、クソッ、デヴィッドの軍隊時代のグラスなのに。",
+      "status": "Machine"
+    },
+    {
+      "id": 371369059,
+      "src": "3107524a1520",
+      "ja": "{DisgustA}絶対ネチネチ言われる。もう声が聞こえてくるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371369061,
+      "src": "700a0949e1f6",
+      "ja": "{NormalB}グラスなんて割れるもんだ。兄貴もわかってくれるさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371369062,
+      "src": "5f49ef256508",
+      "ja": "{WorryB}このグラスは別だよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371369063,
+      "src": "0494de712ceb",
+      "ja": "{WorryA}兄貴は、君が手をざっくり切ったことのほうを心配すべきだろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371369064,
+      "src": "ad55748e3566",
+      "ja": "{WorryB}普通はそうだよね……",
+      "status": "Machine"
+    },
+    {
+      "id": 371369065,
+      "src": "cb16abbfa22e",
+      "ja": "{WorryA}俺のせいにしろよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371369066,
+      "src": "8e8cae0500f4",
+      "ja": "{NormalB}兄貴は信じるさ。俺はどうしようもないろくでなしだろ？",
+      "status": "Machine"
+    },
+    {
+      "id": 371369067,
+      "src": "fe298cd47513",
+      "ja": "{WorryA}確かにね。",
+      "status": "Machine"
+    },
+    {
+      "id": 371369068,
+      "src": "89e8d8c624e2",
+      "ja": "{HappyA}そういうこと。",
+      "status": "Machine"
+    },
+    {
+      "id": 371369069,
+      "src": "80d6a2bd8293",
+      "ja": "{HappyB}よし……ほらな？\u3000ずっとよくなった。",
+      "status": "Machine"
+    },
+    {
+      "id": 371369081,
+      "src": "46f89293c605",
+      "ja": "{SternA}デヴィッド、なあ、落ち着けよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371369082,
+      "src": "c5493ff4db42",
+      "ja": "{HappyA}わざとじゃないんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371369084,
+      "src": "7e76abc85572",
+      "ja": "{SternA}たかがグラスだろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371369086,
+      "src": "02f39cd0bed7",
+      "ja": "{AngryB}俺には大事な物だったんだ、ハビ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371369129,
+      "src": "02ab5f334e85",
+      "ja": "{SternA}ただ、新しい出発って言われると、断りにくくて。",
+      "status": "Machine"
+    },
+    {
+      "id": 371369131,
+      "src": "955f53190dab",
+      "ja": "{ShockB}デヴィッドはどうなの？",
+      "status": "Machine"
+    },
+    {
+      "id": 371369132,
+      "src": "d8ec30d0cee3",
+      "ja": "{WorryA}ケイト……",
+      "status": "Machine"
+    },
+    {
+      "id": 371369133,
+      "src": "7fdfa0665261",
+      "ja": "{ThinkA}まあ、ちょっとはね。{SternA}やっぱり、今のは忘れて。",
+      "status": "Machine"
+    },
+    {
+      "id": 371369134,
+      "src": "e82fddcc0fa6",
+      "ja": "なんで兄貴は口をきいてくれない？",
+      "status": "Machine"
+    },
+    {
+      "id": 371369135,
+      "src": "ab0ce7f02446",
+      "ja": "もう忘れた。",
+      "status": "Machine"
+    },
+    {
+      "id": 371369136,
+      "src": "492b58ce0493",
+      "ja": "{HappyA}じゃあ、その駄々っ子をここに呼んで、{HappyB}自分で洗わせろよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371369139,
+      "src": "618515c85b0a",
+      "ja": "兄貴には我慢してもらう。",
+      "status": "Machine"
+    },
+    {
+      "id": 371369140,
+      "src": "ad13d0990f20",
+      "ja": "{AngryA}兄貴は一体、俺の何が気に入らないんだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 371369141,
+      "src": "64ee5dabd20a",
+      "ja": "{ThinkB}兄貴はいつも、{SternA}俺が全然顔を見せないって言うくせに、いざ来てみれば、{ShockB}知らない奴みたいな態度をとるんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371369142,
+      "src": "27dab86a565c",
+      "ja": "{ShockA}え、何の話だっけ？",
+      "status": "Machine"
+    },
+    {
+      "id": 371369143,
+      "src": "13909d095acd",
+      "ja": "{HappyA}ありがと。",
+      "status": "Machine"
+    },
+    {
+      "id": 371369145,
+      "src": "c65aeb732c9a",
+      "ja": "{ThinkB}言ったでしょ、今のは忘れてって。",
+      "status": "Machine"
+    },
+    {
+      "id": 371369146,
+      "src": "060bab378055",
+      "ja": "{ThinkA}なら、兄貴には我慢してもらうさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371369148,
+      "src": "908bcffae07e",
+      "ja": "{SternA}あんたは家族なんだよ。{SternB}だから、ドアはいつでも開いてる。",
+      "status": "Machine"
+    },
+    {
+      "id": 371369149,
+      "src": "e784fa10eb95",
+      "ja": "{ThinkA}入ってくるのが、気に入らない相手でもね。",
+      "status": "Machine"
+    },
+    {
+      "id": 371369154,
+      "src": "eb8971841635",
+      "ja": "{AngryB}今の音は何だ？",
+      "status": "Machine"
+    },
+    {
+      "id": 371369161,
+      "src": "2eb1b1cc282f",
+      "ja": "{SadA}わかってる……",
+      "status": "Machine"
+    },
+    {
+      "id": 371369162,
+      "src": "7435a62e0891",
+      "ja": "{AngryB}上官にもらった物なんだぞ。{BodyAccent}クソッ、あの人の死体を墓から掘り返す気でもなきゃ、{FaceAccent}二つ目なんてもらえねえんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371369163,
+      "src": "89573a63e745",
+      "ja": "{AngryB}じゃあ、ちゃんとした食洗機を買えばいいでしょ？",
+      "status": "Machine"
+    },
+    {
+      "id": 371369164,
+      "src": "d96e5b6e246f",
+      "ja": "{SmugB}何だって？",
+      "status": "Machine"
+    },
+    {
+      "id": 371369165,
+      "src": "162c95559e7b",
+      "ja": "二人とも大げさだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371369166,
+      "src": "138158c89ee2",
+      "ja": "{SmugA}たかがグラスだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371369170,
+      "src": "42360a1b2fb1",
+      "ja": "やめろ、デヴィッド！",
+      "status": "Machine"
+    },
+    {
+      "id": 371369171,
+      "src": "d2ef68155559",
+      "ja": "たかがグラスだろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371369172,
+      "src": "f1490bf76050",
+      "ja": "デヴィッドにやらせろよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 371369173,
+      "src": "ff0d8109c976",
+      "ja": "{NormalB}ずっとノルウェーに行きたかったんだ。オーロラを見に……",
+      "status": "Machine"
+    },
+    {
+      "id": 371369174,
+      "src": "617f2c617181",
+      "ja": "{HappyA}あんたは世界中を飛び回って、私は相変わらずここにいるんだろうね。",
+      "status": "Machine"
+    },
+    {
+      "id": 371369177,
+      "src": "4377807443ab",
+      "ja": "{NormalA}わざとじゃないの。",
+      "status": "Machine"
+    },
+    {
+      "id": 371369178,
+      "src": "f28cb6fefdb6",
+      "ja": "{AngryCX}{BodyAccent}俺には大事な物だったんだ！",
+      "status": "Machine"
+    },
+    {
+      "id": 371369214,
+      "src": "d6e02eb4e6fb",
+      "ja": "{HappyA}これで、どうしようもないギャンブル狂じゃなきゃね。",
+      "status": "Machine"
+    },
+    {
+      "id": 371369217,
+      "src": "1d83cb41b92f",
+      "ja": "それって……最高だね、ほんとに。最高。でも悲しいかな……洗い物があるんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371369218,
+      "src": "0c37912ade4f",
+      "ja": "でまかせ言ってるだけだって、わかってるでしょ。でもさ……新しい出発。そそられる言葉だよね。",
+      "status": "Machine"
+    },
+    {
+      "id": 371369219,
+      "src": "339923c5e80d",
+      "ja": "それでも……新しい出発か。断りにくいね。",
+      "status": "Machine"
+    },
+    {
+      "id": 371369233,
+      "src": "7a6320899f13",
+      "ja": "君がボスだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371369234,
+      "src": "01ee8ea7ef31",
+      "ja": "いいから、やらせてくれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371369237,
+      "src": "c4931d0f41db",
+      "ja": "えっと……いいけど？",
+      "status": "Machine"
+    },
+    {
+      "id": 371369238,
+      "src": "8854832482ee",
+      "ja": "君は結婚してるだろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371369239,
+      "src": "de0d487947e3",
+      "ja": "冗談はよせ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371369240,
+      "src": "6fbaac910686",
+      "ja": "兄貴は君の手を心配すべきだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371369241,
+      "src": "984a80868c47",
+      "ja": "兄貴もわかってくれるさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371369242,
+      "src": "2ed0eec4af2d",
+      "ja": "俺のせいにしていい。",
+      "status": "Machine"
+    },
+    {
+      "id": 371369243,
+      "src": "b9334b798fb6",
+      "ja": "{HappyA}もうプロ級だからね。",
+      "status": "Machine"
+    },
+    {
+      "id": 371369245,
+      "src": "18239ba2c7e7",
+      "ja": "{SternA}もう忘れて。{SadA}ごめん。",
+      "status": "Machine"
+    },
+    {
+      "id": 371369247,
+      "src": "38a02bc61fca",
+      "ja": "{ShockA}で、どうなの？",
+      "status": "Machine"
+    },
+    {
+      "id": 371369249,
+      "src": "ff9b88b72a70",
+      "ja": "{AngryB}ああもう、ほんとイライラする。",
+      "status": "Machine"
+    },
+    {
+      "id": 371369251,
+      "src": "cad150673c9f",
+      "ja": "{AngryB}食洗機を買う余裕でもあればね……",
+      "status": "Machine"
+    },
+    {
+      "id": 371369252,
+      "src": "652bbdd88586",
+      "ja": "{SmugB}{FaceAccent}ほら、また始まった。",
+      "status": "Machine"
+    },
+    {
+      "id": 371369257,
+      "src": "8e194f6abd16",
+      "ja": "{HappyA}うっ……きついな、まだ笑えないって。",
+      "status": "Machine"
+    },
+    {
+      "id": 371369259,
+      "src": "760051b28121",
+      "ja": "{ThinkA}でも、デヴィッドは気にしてる。そういうことか？",
+      "status": "Machine"
+    },
+    {
+      "id": 371369260,
+      "src": "c889e20e535f",
+      "ja": "{ShockA}だ……大丈夫。君は大丈夫だよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371369261,
+      "src": "3da72c161311",
+      "ja": "{DisgustB}おい？",
+      "status": "Machine"
+    },
+    {
+      "id": 371369263,
+      "src": "118526a7d1c9",
+      "ja": "{AngryB}お前ら？",
+      "status": "Machine"
+    },
+    {
+      "id": 371369264,
+      "src": "126b81ec4b9e",
+      "ja": "{BodyAccent}そこで何してる？",
+      "status": "Machine"
+    },
+    {
+      "id": 371369265,
+      "src": "f2fc1295b28a",
+      "ja": "［手を離す］",
+      "status": "Machine"
+    },
+    {
+      "id": 371369266,
+      "src": "1cba0616f39c",
+      "ja": "［握ったままでいる］",
+      "status": "Machine"
+    },
+    {
+      "id": 371369269,
+      "src": "bbde94a2040b",
+      "ja": "{ThinkA}いろいろ……複雑なんだよ。{SternA}でも、あの人はあんたのことを大事に思ってる。{SternB}弟なんだから。",
+      "status": "Machine"
+    },
+    {
+      "id": 371369270,
+      "src": "3a62f889416f",
+      "ja": "{AngryA}そのわりには、ずいぶん変わった愛情表現だな。",
+      "status": "Machine"
+    },
+    {
+      "id": 371369276,
+      "src": "7341c1ba31f1",
+      "ja": "{WorryA}私が言うようなことじゃ……",
+      "status": "Machine"
+    },
+    {
+      "id": 371369277,
+      "src": "9a3a78fbe20e",
+      "ja": "{AngryA}どうせいつも、俺が顔を見せないってケチをつけてるんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371369279,
+      "src": "7746c8deee69",
+      "ja": "お願い……離さないで。",
+      "status": "Machine"
+    },
+    {
+      "id": 371369282,
+      "src": "fc4b06763177",
+      "ja": "［引き下がる］",
+      "status": "Machine"
+    },
+    {
+      "id": 371369283,
+      "src": "a9a7c2b06223",
+      "ja": "［言い返す］",
+      "status": "Machine"
+    },
+    {
+      "id": 371369284,
+      "src": "ab638ac7f670",
+      "ja": "{AngryB}お前は口を出すな、ハビ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371369285,
+      "src": "e8608e124437",
+      "ja": "{SmugB}グラスごときで？",
+      "status": "Machine"
+    },
+    {
+      "id": 371369288,
+      "src": "fc0c44605741",
+      "ja": "{SadB}グラスのことはごめん。本当に。",
+      "status": "Machine"
+    },
+    {
+      "id": 371369289,
+      "src": "8d759e91db36",
+      "ja": "{AngryA}もういい。{DisgustB}わざとじゃないんだしな。",
+      "status": "Machine"
+    },
+    {
+      "id": 371369290,
+      "src": "1e1b7bdf7084",
+      "ja": "{NormalB}もう寝る。",
+      "status": "Machine"
+    },
+    {
+      "id": 371369291,
+      "src": "f5839e6d6c75",
+      "ja": "{SadB}私もあとで行く。",
+      "status": "Machine"
+    },
+    {
+      "id": 371369294,
+      "src": "1dbe5a5979b8",
+      "ja": "{SternB}そうだな。あんたの言うとおりだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371369295,
+      "src": "0c198cc82ab5",
+      "ja": "俺には関係ないことだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371369297,
+      "src": "385ced7fa0a4",
+      "ja": "ああ、関係ない。",
+      "status": "Machine"
+    },
+    {
+      "id": 371369298,
+      "src": "226767c17671",
+      "ja": "{AngryC}一年もツラを見せなかったくせに。{FaceAccent}一年だぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371369299,
+      "src": "6b853191120f",
+      "ja": "{AngryCX}それが今になって、{FaceAccent}俺が自分の妻とどう話すかに口を出す気か？",
+      "status": "Machine"
+    },
+    {
+      "id": 371369300,
+      "src": "cee6b50a5897",
+      "ja": "{DisgustB}で、自分の人生が{BodyAccent}クソになったら、俺たちは何もかも放り出して、{FaceAccent}ハビ王子をレッドカーペットでお出迎えしろってわけだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371369301,
+      "src": "3649df3e1c3e",
+      "ja": "{WorryB}ハビは関係ないでしょ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371369302,
+      "src": "4b4c4571d9f2",
+      "ja": "{DisgustB}そうか？\u3000そこに突っ立って、{AngryB}何もわかってないくせに俺を責めてるのは、こいつだぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371369307,
+      "src": "50229a213275",
+      "ja": "{DisgustB}お前は、俺ほどこいつのことを知らない。",
+      "status": "Machine"
+    },
+    {
+      "id": 371369308,
+      "src": "a39f29cf0727",
+      "ja": "{AngryB}いつも自分のことは棚に上げて、人を責めてばかりだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371369309,
+      "src": "7e97d75613a9",
+      "ja": "{SternC}あんたが下がって頭を冷やすまでは、そうはいかない。",
+      "status": "Machine"
+    },
+    {
+      "id": 371369310,
+      "src": "22f06d986729",
+      "ja": "{WorryA}二人とも大げさだって、な？\u3000{DisgustA}そんな大ごとじゃないだろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371369311,
+      "src": "a9f724b2a86e",
+      "ja": "{AngryA}弟の前で、本気でこんなことする気？",
+      "status": "Machine"
+    },
+    {
+      "id": 371369312,
+      "src": "88d99a6ac404",
+      "ja": "{FaceAccent}{SternA}気にしてるのはそこか？",
+      "status": "Machine"
+    },
+    {
+      "id": 371369317,
+      "src": "c411100289d8",
+      "ja": "{DisgustB}で、自分の人生が{BodyAccent}クソになったら、俺たちに受け皿になれってか。{FaceAccent}一か月前は、生きてるのか死んでるのかもわからなかったってのに。",
+      "status": "Machine"
+    },
+    {
+      "id": 371369318,
+      "src": "ea946cbe8bd0",
+      "ja": "{AngryB}言わせてもらうぞ、デヴィッド。いいかげん目を覚ませ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371369319,
+      "src": "2a6f8475eb70",
+      "ja": "{ShockC}{FaceAccent}何だと！？",
+      "status": "Machine"
+    },
+    {
+      "id": 371369320,
+      "src": "f54716e67cde",
+      "ja": "{AngryB}ハビ！",
+      "status": "Machine"
+    },
+    {
+      "id": 371369321,
+      "src": "40c170eab4d4",
+      "ja": "{AngryCX}{BodyAccent}お前、そんなことを言ったのか！？",
+      "status": "Machine"
+    },
+    {
+      "id": 371369322,
+      "src": "c5b7ca57d8ef",
+      "ja": "{WorryC}クソッ、違うって！\u3000旅行の話をしてて、私はただ――",
+      "status": "Machine"
+    },
+    {
+      "id": 371369323,
+      "src": "348d32b04087",
+      "ja": "{SternB}違う、そんなこと絶対に言ってない。これっぽっちも。",
+      "status": "Machine"
+    },
+    {
+      "id": 371369324,
+      "src": "ccbea0a81f1a",
+      "ja": "{SternB}{FaceAccent}三日だ。それが過ぎたら、俺のソファからどいて出ていけ。{BodyAccent}{AngryB}わかったな？",
+      "status": "Machine"
+    },
+    {
+      "id": 371369325,
+      "src": "15dcfb38e3f2",
+      "ja": "{NormalB}わかったよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371369326,
+      "src": "c77534c06b36",
+      "ja": "{BodyAccent}ケイトはあんたを捨てる気だぞ。本人がそう言ってた。",
+      "status": "Machine"
+    },
+    {
+      "id": 371369327,
+      "src": "7e71421c3d95",
+      "ja": "{SadB}ハビ、あの人は私の夫なの。私たちは結婚してるんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371369328,
+      "src": "8086962fa945",
+      "ja": "忘れてるのかもしれないけど……{FaceAccent}それって一生のことなの。",
+      "status": "Machine"
+    },
+    {
+      "id": 371369329,
+      "src": "9f2bce91f905",
+      "ja": "{SadB}心配しないで。あの人のことは、私が何とかする。",
+      "status": "Machine"
+    },
+    {
+      "id": 371369330,
+      "src": "6a6a6d0e4a17",
+      "ja": "{NormalB}ちょっと虫の居所が悪いだけ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371369331,
+      "src": "c7dc1d09cecc",
+      "ja": "{FaceAccent}大丈夫……長くは続かないから。",
+      "status": "Machine"
+    },
+    {
+      "id": 371369334,
+      "src": "01c4c4c41cdd",
+      "ja": "{DisgustA}そしたら、フォークにちょっと汚れがあるたびに、ガミガミ言われずに済むでしょ。",
+      "status": "Machine"
+    }
+  ]
+}

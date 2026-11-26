@@ -1,0 +1,187 @@
+{
+  "schema": 1,
+  "set": "WalkingDead102",
+  "landb": "previouslyon_episode1_english.landb",
+  "entries": [
+    {
+      "id": 308617525,
+      "src": "7d9064f9ccce",
+      "ja": "{thinkingA}あなたが誰なのか、知ってるのよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308617526,
+      "src": "9a3739255af5",
+      "ja": "よし、カーリー、ダグが必要なときは見張りを代わってやってくれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308617527,
+      "src": "c2e099fa8860",
+      "ja": "{NormalA}で、私はカーリー。",
+      "status": "Machine"
+    },
+    {
+      "id": 308617528,
+      "src": "b8dcddc9d9f7",
+      "ja": "{NormalA}ダグだよ。{HappyA}了解。",
+      "status": "Machine"
+    },
+    {
+      "id": 308617529,
+      "src": "21cb6c06e26e",
+      "ja": "{THinkingA}それとお前。お前は正面のドアを見張ってろ。{NormalB}見張り役だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308617530,
+      "src": "42e16916be3d",
+      "ja": "{sadA}{body-handsopen}うん。{sadC}もうパパとママに帰ってきてほしい。",
+      "status": "Machine"
+    },
+    {
+      "id": 308617531,
+      "src": "9ac924a814c6",
+      "ja": "{sadA}{body-c2}こんなことになってから、ずっと一人だったのか？",
+      "status": "Machine"
+    },
+    {
+      "id": 308617532,
+      "src": "e3498debacb1",
+      "ja": "クソッ、一人噛まれてるじゃねえか！",
+      "status": "Machine"
+    },
+    {
+      "id": 308617533,
+      "src": "d046e409296e",
+      "ja": "{NormalC}了解、ボス。",
+      "status": "Machine"
+    },
+    {
+      "id": 308617534,
+      "src": "288d8537fca4",
+      "ja": "{AngryC}てめえが{DisgustA}どうなろうが、知ったこっちゃねえ。{AngryC}だが、うちの娘や、てめえが連れてるあのちびっ子に何かあったら、{DisgustA}へっ、ただじゃおかねえからな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308617535,
+      "src": "648046085087",
+      "ja": "{FearD}な、なんてこった……",
+      "status": "Machine"
+    },
+    {
+      "id": 308617537,
+      "src": "355231438417",
+      "ja": "{FearD}きゃあああああっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308617538,
+      "src": "2e2b5b4ea5dc",
+      "ja": "{FearB}ああ、なんてこと……",
+      "status": "Machine"
+    },
+    {
+      "id": 308617540,
+      "src": "9b6cba7ecc4f",
+      "ja": "{FearD}うわ、やめて！！\u3000こいつらを引きはがして！",
+      "status": "Machine"
+    },
+    {
+      "id": 308617541,
+      "src": "355231438417",
+      "ja": "{FearD}きゃあああああっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308617542,
+      "src": "72ad35b301ca",
+      "ja": "{FearD}うわあああああっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308617543,
+      "src": "88b7ad66472e",
+      "ja": "あいつか、あんたの息子か、どっちかだ。俺なら、あいつを追い出す。",
+      "status": "Machine"
+    },
+    {
+      "id": 308617544,
+      "src": "c2dda93ec808",
+      "ja": "当たり前だ。あの野郎を化け物どもの中に叩き出してやる。",
+      "status": "Machine"
+    },
+    {
+      "id": 308617545,
+      "src": "4f0da5715aec",
+      "ja": "説得しよう。",
+      "status": "Machine"
+    },
+    {
+      "id": 308617546,
+      "src": "33502562a361",
+      "ja": "説得なら、斧の柄で血まみれにしてやるさ！\u3000俺の息子を脅す奴は許さねえ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308617547,
+      "src": "387dc0a3803b",
+      "ja": "俺もそのつもりだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308617548,
+      "src": "cff01cce5e8e",
+      "ja": "ぶちのめそう。",
+      "status": "Machine"
+    },
+    {
+      "id": 308617549,
+      "src": "75e72e4cad99",
+      "ja": "あんたがいようがいまいが、俺は命がけで息子を守る。",
+      "status": "Machine"
+    },
+    {
+      "id": 308617550,
+      "src": "9026909f7e32",
+      "ja": "{surpriseC}{body-sitcuffed}危ない！",
+      "status": "Machine"
+    },
+    {
+      "id": 308617551,
+      "src": "fa146f18bbfb",
+      "ja": "そうだ、もう一ついい話があるぜ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308617553,
+      "src": "f2e2cc32c8ad",
+      "ja": "{fearD}{body-sitcuffed}クソッ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308617555,
+      "src": "5c0ff242982c",
+      "ja": "{surpriseC}{body-sitcuffed}道に人が！",
+      "status": "Machine"
+    },
+    {
+      "id": 308617557,
+      "src": "b56142fb7ee3",
+      "ja": "{fearD}{body-sitcuffed}前見ろ、クソッ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310710273,
+      "src": "7d9064f9ccce",
+      "ja": "{thinkingA}あなたが誰なのか、知ってるのよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310710274,
+      "src": "30f3fbcac932",
+      "ja": "これまでのウォーキング・デッドは……",
+      "status": "Machine"
+    }
+  ]
+}

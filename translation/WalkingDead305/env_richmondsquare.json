@@ -1,0 +1,901 @@
+{
+  "schema": 1,
+  "set": "WalkingDead305",
+  "landb": "env_richmondsquare_english.landb",
+  "entries": [
+    {
+      "id": 371642405,
+      "src": "27d58e5bf9fa",
+      "ja": "近道も役に立つ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371642700,
+      "src": "8ff34db9aa6c",
+      "ja": "{ShockA}行くのか？",
+      "status": "Machine"
+    },
+    {
+      "id": 371642701,
+      "src": "08a672b35d8c",
+      "ja": "{NormalA}ああ、そのとおり。",
+      "status": "Machine"
+    },
+    {
+      "id": 371642705,
+      "src": "6683dde440fe",
+      "ja": "{NormalA}君みたいな人には、なかなか会えないよ、ハビ。{HappyA}心から善良な人にはね。",
+      "status": "Machine"
+    },
+    {
+      "id": 371642707,
+      "src": "68e04608aa43",
+      "ja": "{HappyA}礼には及ばないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371642709,
+      "src": "a52313463cb7",
+      "ja": "{SternA}君のことが心配だったんだ、ハビ――{ShockA}本当はどんな人間なのかってね。",
+      "status": "Machine"
+    },
+    {
+      "id": 371642711,
+      "src": "7556afa88ae5",
+      "ja": "{ThinkA}でも、君はこの人たちを救う力になった。",
+      "status": "Machine"
+    },
+    {
+      "id": 371642712,
+      "src": "b606d3b05c4f",
+      "ja": "{HappyA}俺にとっては、それが何より大きい。",
+      "status": "Machine"
+    },
+    {
+      "id": 371642716,
+      "src": "fe01c92d83a8",
+      "ja": "{NormalA}このご時世、やり直す機会なんてめったにない。",
+      "status": "Machine"
+    },
+    {
+      "id": 371642717,
+      "src": "a03a16dbc088",
+      "ja": "{ThinkA}ここなら、それができる。君次第だけどね。",
+      "status": "Machine"
+    },
+    {
+      "id": 371642718,
+      "src": "63345510f56f",
+      "ja": "{ShockA}でも、言っておくよ。壁の中の暮らしは、{NormalA}旅暮らしとは大違いだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371642719,
+      "src": "aba1c78d020b",
+      "ja": "{SternA}ジョーンみたいに近道をしちゃだめだ。{HappyA}正しいことをしなきゃ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371642720,
+      "src": "96b10d31a4c4",
+      "ja": "{NormalA}いつだってね。",
+      "status": "Machine"
+    },
+    {
+      "id": 371642721,
+      "src": "25d27bdeb964",
+      "ja": "{ThinkA}いい日も、悪い日はなおさらね。",
+      "status": "Machine"
+    },
+    {
+      "id": 371642722,
+      "src": "da200b0ba603",
+      "ja": "{SternA}もちろんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371642724,
+      "src": "430a7f44d009",
+      "ja": "{HappyA}それを聞いて安心したよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 371642727,
+      "src": "84da4849f857",
+      "ja": "{NormalA}生き延びるためなら、何だってやる。",
+      "status": "Machine"
+    },
+    {
+      "id": 371642728,
+      "src": "f9ba1d8b9fe8",
+      "ja": "{SternA}それが何であれな。",
+      "status": "Machine"
+    },
+    {
+      "id": 371642729,
+      "src": "f2e4499ed42b",
+      "ja": "{SternB}ガソリンスタンドでポテトチップスをあさるのとは、わけが違うんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371642730,
+      "src": "b9fa4ca60882",
+      "ja": "{ThinkA}共同体ってのは、それ以上のものじゃなきゃいけない。ただ物をあさるだけの連中じゃだめなんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371642731,
+      "src": "6b87f60054e1",
+      "ja": "{ShockA}覚えておいてくれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371642733,
+      "src": "ec75e15e9acc",
+      "ja": "{NormalA}騒ぎが落ち着けば、人は周りを見回し始める。",
+      "status": "Machine"
+    },
+    {
+      "id": 371642734,
+      "src": "6b510e0bfb1e",
+      "ja": "{SternA}どうすればいいか、君に答えを求めるかもしれない。",
+      "status": "Machine"
+    },
+    {
+      "id": 371642737,
+      "src": "238343546e96",
+      "ja": "{ShockA}ここに残るかどうか、わからないんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371642739,
+      "src": "bbc031ea7c7a",
+      "ja": "{HappyA}なあ、えっと……ジーザス？",
+      "status": "Machine"
+    },
+    {
+      "id": 371642740,
+      "src": "7f36536b3919",
+      "ja": "{NormalA}なあ、えっと、ゲイブ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371642741,
+      "src": "3204789cea76",
+      "ja": "{HappyA}ありがとう……ほら、その……",
+      "status": "Machine"
+    },
+    {
+      "id": 371642744,
+      "src": "7ff9d7b672f1",
+      "ja": "{HappyA}その恩は、ほかの誰かに返してくれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371642746,
+      "src": "e0a2edeb9d7c",
+      "ja": "{SternA}トンネルで、あのムエルトスをやっつけた、すごい技とか……",
+      "status": "Machine"
+    },
+    {
+      "id": 371642748,
+      "src": "a362a6966c4d",
+      "ja": "{HappyA}ああ。あれは本当に助かったよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371642749,
+      "src": "b833b779bdd7",
+      "ja": "{ThinkA}俺を死なせないでくれて。",
+      "status": "Machine"
+    },
+    {
+      "id": 371642797,
+      "src": "c6f10b0c870e",
+      "ja": "{NormalA}「それでも、死は無視できるものではなかった。死には重みがあった。死を無視することを習いにしてはならない、と彼女には思えた。そうしようものなら、死は何らかの形で応えてくる――愛する者をまた一人奪い、死を敬うことを思い出させるのだ」",
+      "status": "Machine"
+    },
+    {
+      "id": 371642798,
+      "src": "65b6312529c2",
+      "ja": "{NormalA}何を読んでるんだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 371642799,
+      "src": "12730691f78a",
+      "ja": "{ShockA}ああ、フランシーンがいつも{HappyA}俺に読ませようとしてた古い本さ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371642800,
+      "src": "72f0095921af",
+      "ja": "{HappyA}カウボーイだの、そういうクソみてえな話だ。{SternA}俺の趣味じゃねえって言ってやったんだがな。",
+      "status": "Machine"
+    },
+    {
+      "id": 371642801,
+      "src": "e4b0f9b1909e",
+      "ja": "{ShockA}楽しんでるように見えるけどな。",
+      "status": "Machine"
+    },
+    {
+      "id": 371642802,
+      "src": "6cf10d80041b",
+      "ja": "{HappyA}フランシーンには内緒だぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371642915,
+      "src": "06b5a06fb5a3",
+      "ja": "生きてたのか。",
+      "status": "Machine"
+    },
+    {
+      "id": 371642916,
+      "src": "162f9b95482c",
+      "ja": "思い出させないでくれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371642917,
+      "src": "0c0f78473ec5",
+      "ja": "生かしてくれたことに、礼を言うつもりはない。",
+      "status": "Machine"
+    },
+    {
+      "id": 371642918,
+      "src": "c94adb794ddf",
+      "ja": "だが、外の世界で探してみるつもりだ。礼を言いたくなるような何かをな……いつか。",
+      "status": "Machine"
+    },
+    {
+      "id": 371642920,
+      "src": "d6a7646c0ece",
+      "ja": "今日にでも。",
+      "status": "Machine"
+    },
+    {
+      "id": 371642930,
+      "src": "38178a20b470",
+      "ja": "ううん。",
+      "status": "Machine"
+    },
+    {
+      "id": 371642932,
+      "src": "e8592923fb04",
+      "ja": "AJを見つけなきゃ、ハビ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371642933,
+      "src": "5682fc684a02",
+      "ja": "ずっと待ってたんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371642968,
+      "src": "d829ffe87583",
+      "ja": "{WorryA}それと、俺たちを助けに戻ってきてくれて。",
+      "status": "Machine"
+    },
+    {
+      "id": 371642969,
+      "src": "cd4b5e465cf4",
+      "ja": "フランシーンが正しかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 371642970,
+      "src": "9756fbcbe708",
+      "ja": "つまらなそうだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371642971,
+      "src": "ca94988b2f63",
+      "ja": "読ませてくれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371642972,
+      "src": "6920b1e6da3b",
+      "ja": "{ShockA}カウボーイ？",
+      "status": "Machine"
+    },
+    {
+      "id": 371642973,
+      "src": "f9140419342d",
+      "ja": "{ThinkA}うわ、つまらなそう！",
+      "status": "Machine"
+    },
+    {
+      "id": 371642974,
+      "src": "50c4a347a849",
+      "ja": "{HappyA}俺もそう言ったんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371642975,
+      "src": "80923c812904",
+      "ja": "{ThinkA}だが言っとくぞ……{HappyA}これが案外悪くねえんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371642976,
+      "src": "2e254b0b64d7",
+      "ja": "{SternA}ちょうど、いい本が読みたかったんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371642977,
+      "src": "205d4767f3cb",
+      "ja": "{ThinkA}読み終わったら、貸してもらえないか？",
+      "status": "Machine"
+    },
+    {
+      "id": 371642978,
+      "src": "56c1f23e47a8",
+      "ja": "{HappyA}しおりを使うならな。",
+      "status": "Machine"
+    },
+    {
+      "id": 371642979,
+      "src": "5f0bbb660936",
+      "ja": "{AngryA}ページの角を折られるのは我慢ならねえ。ふん！",
+      "status": "Machine"
+    },
+    {
+      "id": 371642980,
+      "src": "4e15f832e2c1",
+      "ja": "{SternA}認めたかねえが……あいつの言うことにも一理あった。",
+      "status": "Machine"
+    },
+    {
+      "id": 371642981,
+      "src": "41a7701cd29c",
+      "ja": "{NormalA}もっとも、あいつはしつこく勧めてきたがな。",
+      "status": "Machine"
+    },
+    {
+      "id": 371642982,
+      "src": "16d1d18b8e3e",
+      "ja": "{HappyA}へっ！\u3000で、俺は俺で、負けずに言い返してたもんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371642983,
+      "src": "508c82aeb338",
+      "ja": "{NormalA}俺がそう言ったって、あいつには言うなよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371643007,
+      "src": "6f2e884a381f",
+      "ja": "犠牲は大きかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 371643008,
+      "src": "71c8465b1dee",
+      "ja": "あんたが気に入ったよ、ジーザス。",
+      "status": "Machine"
+    },
+    {
+      "id": 371643009,
+      "src": "5a95381156cf",
+      "ja": "{HappyA}はっきりしてよかったよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371643011,
+      "src": "5aa4f74930d3",
+      "ja": "あんたがいると助かる。",
+      "status": "Machine"
+    },
+    {
+      "id": 371643012,
+      "src": "65ef356bcd58",
+      "ja": "{SternA}あんたがここにいてくれると助かるんだが。",
+      "status": "Machine"
+    },
+    {
+      "id": 371643013,
+      "src": "fec4f8452b6a",
+      "ja": "{WorryA}頼む、残ってくれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371643014,
+      "src": "fac6097b4b5c",
+      "ja": "{SternA}俺たちを頼りにしてる人たちが、ほかにもいるんだ、ハビ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371643015,
+      "src": "81f898a83f9e",
+      "ja": "{ShockA}そういうものなんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371643016,
+      "src": "afef704714ed",
+      "ja": "{NormalA}正直に言うとさ……",
+      "status": "Machine"
+    },
+    {
+      "id": 371643017,
+      "src": "b501e1783e82",
+      "ja": "{SternA}あんた、マジでクソかっこいいな！",
+      "status": "Machine"
+    },
+    {
+      "id": 371643018,
+      "src": "313940858791",
+      "ja": "{HappyA}まったく、口がうまいね。",
+      "status": "Machine"
+    },
+    {
+      "id": 371643110,
+      "src": "e42ed4f58128",
+      "ja": "俺たちに借りがあるだろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371643111,
+      "src": "bb5d45359275",
+      "ja": "クレメンタインのためだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371643112,
+      "src": "cd32b917ee90",
+      "ja": "今がそのチャンスだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371643113,
+      "src": "ce1386c3c3ca",
+      "ja": "あんたの命を救ってやったんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371643114,
+      "src": "60696715ffda",
+      "ja": "あんたの町を救ってやったんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371643115,
+      "src": "3cad8869e7fe",
+      "ja": "借りは情報で返してもらう。AJはどこだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 371643116,
+      "src": "06094a191441",
+      "ja": "ずいぶんとご丁寧なことだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371643120,
+      "src": "8569efc4ed5a",
+      "ja": "ありがとう。",
+      "status": "Machine"
+    },
+    {
+      "id": 371643122,
+      "src": "56e386eaa368",
+      "ja": "あの子はマッキャロル牧場にいる。ここからそう遠くない。",
+      "status": "Machine"
+    },
+    {
+      "id": 371643123,
+      "src": "c848affc1735",
+      "ja": "頼むよ、クレムのためなんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371643124,
+      "src": "1b7d44b08111",
+      "ja": "クレムがAJを見つけるまで諦めないのは、わかってるだろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371643125,
+      "src": "8fc319af298a",
+      "ja": "あの子はどこだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 371643130,
+      "src": "909f985bbfa4",
+      "ja": "マッキャロル牧場だ。ここからそう遠くない。",
+      "status": "Machine"
+    },
+    {
+      "id": 371643132,
+      "src": "6766f09fdc5e",
+      "ja": "お願い。",
+      "status": "Machine"
+    },
+    {
+      "id": 371643133,
+      "src": "f7fbe3ee836a",
+      "ja": "お願いだから。",
+      "status": "Machine"
+    },
+    {
+      "id": 371643134,
+      "src": "cf10959051d1",
+      "ja": "お願い！",
+      "status": "Machine"
+    },
+    {
+      "id": 371643135,
+      "src": "5af4517fde8f",
+      "ja": "魂を救うなら、今日から始めろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371643136,
+      "src": "9fe50ca0573f",
+      "ja": "AJの居場所を教えてくれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371643137,
+      "src": "4d556bc9b067",
+      "ja": "ええい、構うものか……",
+      "status": "Machine"
+    },
+    {
+      "id": 371643139,
+      "src": "344d0efd17ad",
+      "ja": "その魂とやらが、私にどれだけ残ってるかは知らんがね。",
+      "status": "Machine"
+    },
+    {
+      "id": 371643140,
+      "src": "6766f09fdc5e",
+      "ja": "頼む。",
+      "status": "Machine"
+    },
+    {
+      "id": 371643141,
+      "src": "acbccbf2a8a5",
+      "ja": "そこが……そこが、我々があの子を置いてきた場所だ。少なくともな。",
+      "status": "Machine"
+    },
+    {
+      "id": 371643171,
+      "src": "b3565c728d7e",
+      "ja": "{SternA}リッチモンドとは、その……いろいろあったからな。",
+      "status": "Machine"
+    },
+    {
+      "id": 371643172,
+      "src": "b1321e3bfed7",
+      "ja": "{ShockA}無理もない。{ThinkA}でも、もし残るなら……",
+      "status": "Machine"
+    },
+    {
+      "id": 371643183,
+      "src": "7796004bb666",
+      "ja": "{SternA}俺たちは略奪を終わらせに来た。{HappyA}どうやら、それも片づいたみたいだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371643184,
+      "src": "0dd75f03a1bf",
+      "ja": "で、AJはどこ？",
+      "status": "Machine"
+    },
+    {
+      "id": 371643185,
+      "src": "6a9a29404740",
+      "ja": "教えて。",
+      "status": "Machine"
+    },
+    {
+      "id": 371643186,
+      "src": "91f45115c34f",
+      "ja": "どこにいるの？",
+      "status": "Machine"
+    },
+    {
+      "id": 371643211,
+      "src": "161962a0187b",
+      "ja": "外でもうまくやってね、先生。",
+      "status": "Machine"
+    },
+    {
+      "id": 371643212,
+      "src": "4c19a650ecfd",
+      "ja": "君もな。君たち二人ともだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371643216,
+      "src": "5cc0be7393c6",
+      "ja": "必ずそうする。",
+      "status": "Machine"
+    },
+    {
+      "id": 371643217,
+      "src": "155a27a23f06",
+      "ja": "残ればの話だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371643244,
+      "src": "d47e4315b939",
+      "ja": "{SternB}厄介事ってのは、決して遠くへは行かないものさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371643245,
+      "src": "847a363fa896",
+      "ja": "{ShockA}油断するなよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371643267,
+      "src": "abca8892c945",
+      "ja": "{NormalA}フランシーンは趣味がよかったんだな。",
+      "status": "Machine"
+    },
+    {
+      "id": 371643300,
+      "src": "b3df09f036f7",
+      "ja": "正しいことをするなら、今日から始めろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371643590,
+      "src": "fd78c0515fbb",
+      "ja": "多くを失った。",
+      "status": "Machine"
+    },
+    {
+      "id": 371643592,
+      "src": "3d0caef0f453",
+      "ja": "事態を収める手助けはできたかもしれない。でも……そのぶん、代償もあった。",
+      "status": "Machine"
+    },
+    {
+      "id": 371643593,
+      "src": "c48984092042",
+      "ja": "残念だけど、たいていはあるものさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371643594,
+      "src": "719c534a88de",
+      "ja": "よく言うだろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371643595,
+      "src": "a6e0343be5ec",
+      "ja": "ほら、よく言うだろ……",
+      "status": "Machine"
+    },
+    {
+      "id": 371643596,
+      "src": "bab7f79e042d",
+      "ja": "類は友を呼ぶってな。",
+      "status": "Machine"
+    },
+    {
+      "id": 371643597,
+      "src": "98e525d135a9",
+      "ja": "正しいことをする。何があってもな。",
+      "status": "Machine"
+    },
+    {
+      "id": 371643598,
+      "src": "f1800eb96153",
+      "ja": "近道が役に立つこともあるさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371643599,
+      "src": "604f627f5f90",
+      "ja": "人を見る目には自信があるんだ。ちょっとした特技でね。",
+      "status": "Machine"
+    },
+    {
+      "id": 371643600,
+      "src": "e70ae71d2831",
+      "ja": "君は頼りになる男だよ、ハビ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371643601,
+      "src": "acd58924f449",
+      "ja": "この町には、変化の兆しがある。",
+      "status": "Machine"
+    },
+    {
+      "id": 371643602,
+      "src": "53f4fd322bc3",
+      "ja": "君ならその変化を導ける。そうするべきだと思う。",
+      "status": "Machine"
+    },
+    {
+      "id": 371643603,
+      "src": "d6c036aaa363",
+      "ja": "いいほうへね。",
+      "status": "Machine"
+    },
+    {
+      "id": 371643604,
+      "src": "e2e88a98d390",
+      "ja": "この町にそれが必要なのは、間違いない。",
+      "status": "Machine"
+    },
+    {
+      "id": 371643606,
+      "src": "85dc3c8017eb",
+      "ja": "引き受ける。",
+      "status": "Machine"
+    },
+    {
+      "id": 371643607,
+      "src": "454ef869e496",
+      "ja": "興味ない。",
+      "status": "Machine"
+    },
+    {
+      "id": 371643611,
+      "src": "3d4e94f7de4b",
+      "ja": "よし、決めた。",
+      "status": "Machine"
+    },
+    {
+      "id": 371643612,
+      "src": "dbc572bbbfcc",
+      "ja": "俺が引き受ける。この町を正しい方向に導くよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371643613,
+      "src": "50773a384349",
+      "ja": "なら、リッチモンドは前よりずっと頼もしい人に託されたってわけだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371643614,
+      "src": "19e415a96fa8",
+      "ja": "いや、遠慮しとく。",
+      "status": "Machine"
+    },
+    {
+      "id": 371643615,
+      "src": "d55f3b6bc531",
+      "ja": "この町は、自分たちでやっていけるさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371643616,
+      "src": "716bb410bc20",
+      "ja": "わかるよ。でも、一つ頼みがある……",
+      "status": "Machine"
+    },
+    {
+      "id": 371643617,
+      "src": "29cf246e338c",
+      "ja": "せめて、この騒ぎの後始末がつくまでは、残ってくれないか？",
+      "status": "Machine"
+    },
+    {
+      "id": 371643618,
+      "src": "f7fbba117ae1",
+      "ja": "君には一つ貸しがあるしね。",
+      "status": "Machine"
+    },
+    {
+      "id": 371643622,
+      "src": "48af75728558",
+      "ja": "ところで、その鎧、かっこいいじゃん！",
+      "status": "Machine"
+    },
+    {
+      "id": 371643776,
+      "src": "bdf366faf7c3",
+      "ja": "でも、行く前に、最後に一つだけお願いしてもいい？",
+      "status": "Machine"
+    },
+    {
+      "id": 371643778,
+      "src": "478231343cc8",
+      "ja": "まったくだね。",
+      "status": "Machine"
+    },
+    {
+      "id": 371643779,
+      "src": "4728a3e2c95a",
+      "ja": "わかってるかい？",
+      "status": "Machine"
+    },
+    {
+      "id": 371643780,
+      "src": "67a729cc107d",
+      "ja": "根っからのね。",
+      "status": "Machine"
+    },
+    {
+      "id": 371643781,
+      "src": "9fb487566a49",
+      "ja": "イカした鎧だな。",
+      "status": "Machine"
+    },
+    {
+      "id": 371643782,
+      "src": "f135a6b22d02",
+      "ja": "言おうと思ってたんだけど……",
+      "status": "Machine"
+    },
+    {
+      "id": 371643783,
+      "src": "8df762df4203",
+      "ja": "その、なんだ、あんたの鎧、最高だな。",
+      "status": "Machine"
+    },
+    {
+      "id": 371643784,
+      "src": "78dc254a3d43",
+      "ja": "ああ……ああ、えっと……うーん……まあ、その……ありがとう、うん……",
+      "status": "Machine"
+    },
+    {
+      "id": 371643785,
+      "src": "9531516979ea",
+      "ja": "役には立ってるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371643786,
+      "src": "1d37cacd86f1",
+      "ja": "なあ、残れよ……",
+      "status": "Machine"
+    },
+    {
+      "id": 371643787,
+      "src": "9f528ce2f6c4",
+      "ja": "本当に、残る気はないのか？",
+      "status": "Machine"
+    },
+    {
+      "id": 371643788,
+      "src": "d09d548137e1",
+      "ja": "場所ならあるぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371643789,
+      "src": "4a4389aba1f0",
+      "ja": "ああ、コホン……あるだろうね。でも……",
+      "status": "Machine"
+    },
+    {
+      "id": 371643816,
+      "src": "7fe821aa0bd5",
+      "ja": "もう行かないと。",
+      "status": "Machine"
+    },
+    {
+      "id": 371643861,
+      "src": "c2a54a5bd12a",
+      "ja": "お前も行っちまうんだな。",
+      "status": "Machine"
+    },
+    {
+      "id": 371643862,
+      "src": "344091b8de36",
+      "ja": "うん。もう行かなきゃ。",
+      "status": "Machine"
+    }
+  ]
+}

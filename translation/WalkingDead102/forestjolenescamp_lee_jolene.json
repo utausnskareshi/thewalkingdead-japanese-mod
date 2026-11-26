@@ -1,0 +1,415 @@
+{
+  "schema": 1,
+  "set": "WalkingDead102",
+  "landb": "forestjolenescamp_lee_jolene_english.landb",
+  "entries": [
+    {
+      "id": 310403082,
+      "src": "a9969183f226",
+      "ja": "リー、その女をキレさせんなよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310403087,
+      "src": "c6abf87dd9d1",
+      "ja": "{FearB}どこもかしこも殺しばっかり。{CrazyD}死人は好きなだけ持ってきな、いくらでも作ってやるからさ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310403088,
+      "src": "4b0b141fbf72",
+      "ja": "{body-Crossbow}{CrazyA}あんたにあたしが殺せるもんか。{CrazyB}あいつらにも殺せなかった。{CrazyD}やってはみたけどね。",
+      "status": "Machine"
+    },
+    {
+      "id": 310403109,
+      "src": "3a3b7c385b14",
+      "ja": "{body-B}{AngryB}もうたくさんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310403116,
+      "src": "50ab8e239ec9",
+      "ja": "{body-B}{AngryB}クロスボウを下ろすんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310403117,
+      "src": "4e275e3643a4",
+      "ja": "{body-Crossbow}{AngryC}お断りだね。こいつは要るんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310403120,
+      "src": "169a32f2d5f1",
+      "ja": "{body-B}{AngryD}いいかげんにしろ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310403166,
+      "src": "7cd5bba951ae",
+      "ja": "{body-A}{AngryB}ああもう、クソッ、やってられるか！",
+      "status": "Machine"
+    },
+    {
+      "id": 310403167,
+      "src": "0c8d445e886e",
+      "ja": "{body-Crossbow}{AngryD}あんたらは、クソったれの……{CrazyB}泥棒だよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310403168,
+      "src": "cbc2616987e9",
+      "ja": "{CrazyD}あたしのもんを盗んで。{AngryD}あたしから何もかも盗んでく！",
+      "status": "Machine"
+    },
+    {
+      "id": 310403169,
+      "src": "abf6d7670915",
+      "ja": "{body-Crossbow}{CrazyD}このクロスボウで、よーく尖った矢を{CrazyA}あんたの目玉にぶち込んでやる。{CrazyB}そのままクソったれな脳みそまでね。",
+      "status": "Machine"
+    },
+    {
+      "id": 310403171,
+      "src": "be7edd7690d1",
+      "ja": "{body-Crossbow}{CrazyA}それから、あの農場に下りてって、{CrazyB}目に入るクソったれを一人残らず撃ってやるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310403172,
+      "src": "7d7645abe245",
+      "ja": "{body-Crossbow}{CrazyC}そうだねえ、{CrazyD}気が変わった……この矢は、あんたのタマにぶち込んでやる。{HappyD}そうさ！\u3000ぶち抜いてやる。{CrazyD}そいつをあの木に吊るしてやるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310403173,
+      "src": "2d31e56c5f0f",
+      "ja": "{CrazyA}あんたらは人間なんかじゃない……{CrazyB}怪物だよ。{AngryB}男はみんな怪物さ。{FearB}欲しいものを奪って、何もかもぶち壊す。{SadB}豆の缶詰を奪うのも、{ThinkingA}小さな女の子を奪うのも……{CrazyB}あんたらにはクソほども変わりゃしないんだ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310403174,
+      "src": "0f7b9b282ddf",
+      "ja": "{body-Crossbow}{CrazyC}それとも脚にしようか。{HappyD}で、ウォーカーの餌にしてやる。{CrazyD}ああ、それがあんたらにはお似合いだ。二人ともね！",
+      "status": "Machine"
+    },
+    {
+      "id": 310403175,
+      "src": "c1b416800f46",
+      "ja": "{DisgustB}あんたのことは知ってるよ。{CrazyA}あんたが何者かも、{CrazyB}何をしてるのかもね。",
+      "status": "Machine"
+    },
+    {
+      "id": 310403176,
+      "src": "677ec28dff6f",
+      "ja": "{AngryD}あたしからもう十分奪ったろ？\u3000{CrazyB}ちくしょう、まだ奪い足りないってのかい？",
+      "status": "Machine"
+    },
+    {
+      "id": 310403191,
+      "src": "d38dc2b589ff",
+      "ja": "{ThinkingB}俺の何を知ってるってんだ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310403192,
+      "src": "483dcd988b30",
+      "ja": "{body-A}{AngryB}泥棒はてめえのほうだろ、{DisgustA}このアマ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310403199,
+      "src": "8e362284da11",
+      "ja": "{AngryD}お断りだね、こいつは要るんだ。{CrazyB}あんたらクソ野郎を殺すのにね。{CrazyD}",
+      "status": "Machine"
+    },
+    {
+      "id": 310403200,
+      "src": "0f0303ad1919",
+      "ja": "{body-B}{SurpriseB}あんた、一体何者なんだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 310403202,
+      "src": "75318be94150",
+      "ja": "{body-A}{ThinkingA}ほっとけ、リー。{AngryA}この女、クソみてえにイカれてる。",
+      "status": "Machine"
+    },
+    {
+      "id": 310403226,
+      "src": "68b6553c0b3b",
+      "ja": "{body-A}{SurprisedA}リー……{ThinkingB}こいつ、キレかけてるぞ……",
+      "status": "Machine"
+    },
+    {
+      "id": 310403227,
+      "src": "7b8953fe206e",
+      "ja": "{body-B}{AngryB}あんたがマークを撃ったんだな、{AngryC}このイカれたクソ女！",
+      "status": "Machine"
+    },
+    {
+      "id": 310403230,
+      "src": "6c936d96be3d",
+      "ja": "もうたくさんだ！［撃つ］",
+      "status": "Machine"
+    },
+    {
+      "id": 310403231,
+      "src": "226bf5040177",
+      "ja": "{body-Crossbow}{ThinkingA}あの小さな女の子からさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310403232,
+      "src": "763250183c36",
+      "ja": "{body-B}{AngryC}この帽子をどこで手に入れた？",
+      "status": "Machine"
+    },
+    {
+      "id": 310403233,
+      "src": "ef2b8eaa5bd6",
+      "ja": "{AngryD}あの子から盗んだんだな。",
+      "status": "Machine"
+    },
+    {
+      "id": 310403234,
+      "src": "ec74de0cece3",
+      "ja": "{CrazyC}だったら何だってのさ？\u3000{AngryB}あんたらこそ、あの子を{AngryC}あたしから盗んだくせに！！！",
+      "status": "Machine"
+    },
+    {
+      "id": 310403237,
+      "src": "abc0d87ae965",
+      "ja": "{ThinkingA}いいか。{SadB}この森の中は安全じゃない。{SurpriseA}一緒に酪農場へ戻ろう。",
+      "status": "Machine"
+    },
+    {
+      "id": 310403238,
+      "src": "3f16451882b4",
+      "ja": "{body-Crossbow}{CrazyD}はっはっ！\u3000ああ……ここのほうが、{CrazyB}あそこよりよっぽど安全だよ、{CrazyA}間違いなくね。",
+      "status": "Machine"
+    },
+    {
+      "id": 310403251,
+      "src": "a1adaa55114d",
+      "ja": "いいかげんにしろ！［撃つ］",
+      "status": "Machine"
+    },
+    {
+      "id": 310403258,
+      "src": "9ab8cb5d37da",
+      "ja": "{CrazyD}あいつらと一緒なら安全だって言われたんだ……{CrazyB}ここに住んでた男たちにね。",
+      "status": "Machine"
+    },
+    {
+      "id": 310403259,
+      "src": "838e803bbbda",
+      "ja": "{body-Crossbow}{CrazyA}そいつはまた大した質問だね、旦那。",
+      "status": "Machine"
+    },
+    {
+      "id": 310403260,
+      "src": "33605367fceb",
+      "ja": "{SadB}あいつら、あの子にひどいことをした。ほんとにひどいことを。{FearB}森の奥へ連れてっちまった。{CrazyC}どこへ連れてったかも教えてくれなかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 310403261,
+      "src": "f03c2b40ea73",
+      "ja": "{body-B}{FearC}なぜこんなところに一人でいる？\u3000{ThinkingB}何があったんだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 310403262,
+      "src": "393b29fdd90a",
+      "ja": "{CrazyB}だから、あの子があたしのとこへ戻ってくるまで、ここにいるんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310403263,
+      "src": "a8fa5628b3f4",
+      "ja": "でも、安全なんかじゃなかった。{AngryD}あたしにとっても、{CrazyE}あたしの娘にとってもね。",
+      "status": "Machine"
+    },
+    {
+      "id": 310403264,
+      "src": "3fd238e3d9b3",
+      "ja": "{SadB}だから頼んだよ。思いつく限りのやり方でね。{CrazyA}なのに、あいつらは笑うだけ……{CrazyD}だから殺してやったのさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310403292,
+      "src": "80495816f7f2",
+      "ja": "あんたは何者だ？",
+      "status": "Machine"
+    },
+    {
+      "id": 310403294,
+      "src": "e2873d1b580d",
+      "ja": "あんたがマークを撃ったんだな！",
+      "status": "Machine"
+    },
+    {
+      "id": 310403295,
+      "src": "3c2cd95212bf",
+      "ja": "クレメンタインの帽子をどこで手に入れた！？",
+      "status": "Machine"
+    },
+    {
+      "id": 310403308,
+      "src": "17b45bcde7fd",
+      "ja": "{CrazyD}あたしはもう二人殺してる。",
+      "status": "Machine"
+    },
+    {
+      "id": 310403309,
+      "src": "78f47bb0141a",
+      "ja": "で、そこでやめるつもりもないよ……",
+      "status": "Machine"
+    },
+    {
+      "id": 310403310,
+      "src": "5718527ccf3c",
+      "ja": "どうにかして……{CrazyE}あの子は戻ってくる。",
+      "status": "Machine"
+    },
+    {
+      "id": 310403312,
+      "src": "521c443b2e2f",
+      "ja": "{body-B}{ThinkingB}いいか、こっちは二人で、そっちは一人だ。{AngryB}何がどうなろうと、{AngryC}どっちかがあんたを殺すことになる。",
+      "status": "Machine"
+    },
+    {
+      "id": 310403313,
+      "src": "7af77f0f084a",
+      "ja": "{AngryB}取引したはずだ！\u3000{ThinkingB}先に破ったのはそっちだぞ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310403314,
+      "src": "fa7ae05e846d",
+      "ja": "{body-A}{FearC}おい！\u3000取引しただろ！\u3000{AngryA}食い物を渡す限り、撃たねえって約束だ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310403315,
+      "src": "42b99f04cbcc",
+      "ja": "{AngryB}何がどうなってやがんだ、クソが？",
+      "status": "Machine"
+    },
+    {
+      "id": 310403316,
+      "src": "5e239a3e6de8",
+      "ja": "{body-Crossbow}{AngryB}あんたらが取引したのは{AngryD}あいつらだろ。あたしはあいつらじゃない。",
+      "status": "Machine"
+    },
+    {
+      "id": 310403317,
+      "src": "02017456a9ce",
+      "ja": "{CrazyA}あたしが殺さないとでも思ってんのかい？",
+      "status": "Machine"
+    },
+    {
+      "id": 310403318,
+      "src": "c2ca6ffdc09f",
+      "ja": "{body-Crossbow}{AngryB}マークって誰だよ、クソが？\u3000{AngryD}マークなんて知らないね。",
+      "status": "Machine"
+    },
+    {
+      "id": 310403319,
+      "src": "41d1dade5545",
+      "ja": "{AngryC}酪農場で撃っただろう。",
+      "status": "Machine"
+    },
+    {
+      "id": 310403320,
+      "src": "473ab38fcec8",
+      "ja": "{CrazyA}撃つもんか、クソが。{CrazyB}そりゃ、別の連中だよ――{CrazyC}そこにいるあんたの彼氏の、大の仲良しさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310403321,
+      "src": "caf6733714ae",
+      "ja": "{CrazyD}もう会ったんだろ？\u3000いい人たちだよねえ？",
+      "status": "Machine"
+    },
+    {
+      "id": 310403322,
+      "src": "457d1cb0a336",
+      "ja": "{body-Crossbow}{FearB}奴らがどこにいるかなんて知らない。{AngryC}でも、ここにはいないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310403323,
+      "src": "2e96cf4a22ff",
+      "ja": "{CrazyB}だから、あたしのキャンプからとっとと失せやがれ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310403324,
+      "src": "5c4159269b95",
+      "ja": "{body-B}{AngryB}俺たちは、酪農場を襲って{AngryC}俺の仲間を撃った連中を探してるんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310403325,
+      "src": "04a915ec34d4",
+      "ja": "{body-A}{HappyC}嘘をついてるぜ、リー。",
+      "status": "Machine"
+    },
+    {
+      "id": 310403327,
+      "src": "4161bec1ff41",
+      "ja": "ここで何があった？",
+      "status": "Machine"
+    },
+    {
+      "id": 310403328,
+      "src": "3f1dd86b111c",
+      "ja": "酪農場を襲ったのは誰だ！？",
+      "status": "Machine"
+    },
+    {
+      "id": 310403329,
+      "src": "4adfeb947a98",
+      "ja": "クロスボウを下ろすんだ",
+      "status": "Machine"
+    },
+    {
+      "id": 310403330,
+      "src": "203c84042fe3",
+      "ja": "ばかな真似はよせ",
+      "status": "Machine"
+    },
+    {
+      "id": 310403331,
+      "src": "43795f9ffdf3",
+      "ja": "{body-Crossbow}{CrazyD}森のイカれ女が、{CrazyA}農場に新鮮な{CrazyB}肉を届けるってわけさ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310403332,
+      "src": "daa91ccf2d23",
+      "ja": "{AngryB}黙りやがれ！\u3000今すぐだ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310403333,
+      "src": "556fcb1059aa",
+      "ja": "{body-Crossbow}{HappyD}さっきは聞こえなかったのかもしれないねえ……{CrazyD}優しく頼んでやったのにさ……{AngryD}とっととその銃を下ろしな。",
+      "status": "Machine"
+    },
+    {
+      "id": 310403334,
+      "src": "f246faf98410",
+      "ja": "{ThinkingB}一体何の話をしてるんだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 310403335,
+      "src": "a33385cdf41f",
+      "ja": "{body-Crossbow}{CrazyB}ほら、言ってやんな、坊や！\u3000{CrazyD}何を企んでるのか言ってやんなよ、あの――",
+      "status": "Machine"
+    }
+  ]
+}

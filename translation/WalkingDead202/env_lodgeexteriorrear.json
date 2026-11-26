@@ -1,0 +1,511 @@
+{
+  "schema": 1,
+  "set": "WalkingDead202",
+  "landb": "env_lodgeexteriorrear_english.landb",
+  "entries": [
+    {
+      "id": 358780929,
+      "src": "29e5be2cc994",
+      "ja": "{thinkingB}私も一緒に行こう。",
+      "status": "Machine"
+    },
+    {
+      "id": 358780930,
+      "src": "fa906a449108",
+      "ja": "{thinkingB}クソッ。釘でがっちり打ちつけてやがる。",
+      "status": "Machine"
+    },
+    {
+      "id": 358780931,
+      "src": "cb5ef8fda4fd",
+      "ja": "{thinkingA}表のほうを見てくる。",
+      "status": "Machine"
+    },
+    {
+      "id": 358780932,
+      "src": "68663100f1a6",
+      "ja": "{happyA}てっぺんからなら、もっとよく見えるだろうな。登るのは、お前のほうが楽だろうし。ちょっと見てきてくれるか？",
+      "status": "Machine"
+    },
+    {
+      "id": 358780933,
+      "src": "9beccab90a5b",
+      "ja": "{thinkingB}まあ、本当に誰かが後ろから来てるのか、確かめときたいんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358780934,
+      "src": "edebe94b4bf6",
+      "ja": "{happyB}ほら、すっげえ背の高いツリーハウスみたいなもんさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358780935,
+      "src": "85820a590de7",
+      "ja": "{normal}鉄でできたやつな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358780936,
+      "src": "df4d90d5e701",
+      "ja": "{happyA}ツリーハウスに登るのと同じだって。",
+      "status": "Machine"
+    },
+    {
+      "id": 358780937,
+      "src": "4379e5b2f95a",
+      "ja": "{fearA}あいつらだって、どうやってわかるの？",
+      "status": "Machine"
+    },
+    {
+      "id": 358780939,
+      "src": "1032efce77ec",
+      "ja": "{disgustA}何を探せばいいの？",
+      "status": "Machine"
+    },
+    {
+      "id": 358780940,
+      "src": "7e7c969032f1",
+      "ja": "{thinkingB}俺たちのあとをつけてくる奴だよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358780943,
+      "src": "c6f912cdb434",
+      "ja": "{normal}{happyA}ゆっくりでいい。落ちたら俺が受け止めてやる。{fearA}たぶんな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358780944,
+      "src": "baba13d564a7",
+      "ja": "{fearA}しっかりつかまってるか？",
+      "status": "Machine"
+    },
+    {
+      "id": 358780947,
+      "src": "cc963c675a9f",
+      "ja": "{disgustA}見りゃわかるさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358780948,
+      "src": "ba88061aa164",
+      "ja": "{happyA}ほらな、ばっちりだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358780949,
+      "src": "075c091e8ea1",
+      "ja": "{fearA}前は、わたしにもツリーハウスがあったんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358780950,
+      "src": "6ea9cdb6e3c8",
+      "ja": "{angryA}大っ嫌いだった。",
+      "status": "Machine"
+    },
+    {
+      "id": 358780951,
+      "src": "433582c8a769",
+      "ja": "{fearA}そ、そうか。",
+      "status": "Machine"
+    },
+    {
+      "id": 358780952,
+      "src": "613f24e1e335",
+      "ja": "{normal}{thinkingB}わたしは猿か何か？{normal}",
+      "status": "Machine"
+    },
+    {
+      "id": 358780953,
+      "src": "c42ed957f51f",
+      "ja": "{normal}{fearA}おいおい、そう言ったのはお前だぞ。俺じゃねえ。{normal}",
+      "status": "Machine"
+    },
+    {
+      "id": 358780954,
+      "src": "0b875b1f9f02",
+      "ja": "{happyA}うん。",
+      "status": "Machine"
+    },
+    {
+      "id": 358780955,
+      "src": "807e918ec03b",
+      "ja": "{surpriseC}{fearC}うわあっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 358780956,
+      "src": "329f579e1d74",
+      "ja": "{fearA}おっと、おいおい。大丈夫だ。俺を見てろ、な？\u3000{fearB}大丈夫だから。",
+      "status": "Machine"
+    },
+    {
+      "id": 358780957,
+      "src": "c352d2373373",
+      "ja": "{sadA}それ、バカみたい。",
+      "status": "Machine"
+    },
+    {
+      "id": 358780958,
+      "src": "f05cde7f8a8c",
+      "ja": "{happyB}ああ、そうさ、バカだったよ。{happyA}でも、コツは下を見ないことだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358780959,
+      "src": "588b3fe50744",
+      "ja": "{happyA}ガキのころ、街なかで屋根から屋根へ飛び移って遊んだもんさ。ありゃ楽しかったな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358780960,
+      "src": "55754a2f44a7",
+      "ja": "{SadA}でも今、お前のほうが怒鳴ったじゃねえか！",
+      "status": "Machine"
+    },
+    {
+      "id": 358780961,
+      "src": "3a3a4fe6d9f1",
+      "ja": "{fearA}大きな声出さないで！",
+      "status": "Machine"
+    },
+    {
+      "id": 358780963,
+      "src": "be198371c9e6",
+      "ja": "{angryB}うるさい！",
+      "status": "Machine"
+    },
+    {
+      "id": 358780964,
+      "src": "1de7e6a6f1bc",
+      "ja": "{fearA}今、見るなって言ったじゃない！",
+      "status": "Machine"
+    },
+    {
+      "id": 358780965,
+      "src": "1afd3f668744",
+      "ja": "{fearA}大丈夫なのはわかってる！",
+      "status": "Machine"
+    },
+    {
+      "id": 358780966,
+      "src": "6e2af1dfb63a",
+      "ja": "{fearA}助けようとしてるだけだって。",
+      "status": "Machine"
+    },
+    {
+      "id": 358780967,
+      "src": "07b80dae4696",
+      "ja": "{fearA}そりゃそうだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358780968,
+      "src": "a719477a0626",
+      "ja": "{fearA}{fearB}わかった、ちょっと……ちょっと落ち着け。少しの間でいいから、な？{fearA}",
+      "status": "Machine"
+    },
+    {
+      "id": 358780969,
+      "src": "263f5501ae80",
+      "ja": "ちゃんとつかまってるか？",
+      "status": "Machine"
+    },
+    {
+      "id": 358780970,
+      "src": "0ac6242c998c",
+      "ja": "{angryA}間抜けに見えるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358780971,
+      "src": "93528dda1280",
+      "ja": "{fearA}いいから、さっさと登れって。",
+      "status": "Machine"
+    },
+    {
+      "id": 358780972,
+      "src": "e2c11829fe2b",
+      "ja": "{happyA}何か見えるか？",
+      "status": "Machine"
+    },
+    {
+      "id": 358780973,
+      "src": "232f86d2fe2a",
+      "ja": "{happyA}着いた！",
+      "status": "Machine"
+    },
+    {
+      "id": 358780975,
+      "src": "34e1645beb0c",
+      "ja": "{surpriseC}橋が見える！",
+      "status": "Machine"
+    },
+    {
+      "id": 358780976,
+      "src": "9cd1e6d38f65",
+      "ja": "{surpriseA}すごく暗いよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358780977,
+      "src": "ddd1d151610d",
+      "ja": "{surpriseC}待って、もう一つある。",
+      "status": "Machine"
+    },
+    {
+      "id": 358780978,
+      "src": "7aecc743bdd9",
+      "ja": "{fearA}何だ？",
+      "status": "Machine"
+    },
+    {
+      "id": 358780979,
+      "src": "f04388c38e9e",
+      "ja": "{surpriseB}待って、何か見える！",
+      "status": "Machine"
+    },
+    {
+      "id": 358780980,
+      "src": "5313bbbeb454",
+      "ja": "{surpriseA}明かりだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358780981,
+      "src": "451d892e2c4b",
+      "ja": "みんな、落ち着いてくれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358780982,
+      "src": "750e6d593750",
+      "ja": "あなたたち、誰なの！？\u3000盗みに来たの？",
+      "status": "Machine"
+    },
+    {
+      "id": 358780983,
+      "src": "198c947ca8fe",
+      "ja": "{fearA}いいか、みんな、とにかく落ち着こう。",
+      "status": "Machine"
+    },
+    {
+      "id": 358780984,
+      "src": "393b3ca9e2d3",
+      "ja": "{angryB}ちょっと、お言葉だけどさ、{angryC}あたしがクソ泥棒にでも見えるっての？",
+      "status": "Machine"
+    },
+    {
+      "id": 358780985,
+      "src": "f11f156ed0bb",
+      "ja": "{angryA}盗みに来たんじゃねえよ。{angryC}銃を下ろせって。",
+      "status": "Machine"
+    },
+    {
+      "id": 358780986,
+      "src": "9d69f612f415",
+      "ja": "サラ、私の後ろへ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358780987,
+      "src": "3f29c808d7b6",
+      "ja": "おい、てめえこそ落ち着きやがれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358780988,
+      "src": "6e05d6e45b86",
+      "ja": "とにかく、君たちが何者なのか教えてくれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358780989,
+      "src": "bc57f1b7432c",
+      "ja": "待て待て待て待て。",
+      "status": "Machine"
+    },
+    {
+      "id": 358780990,
+      "src": "2914e762c4af",
+      "ja": "{angryC}ふざけんじゃねえ！",
+      "status": "Machine"
+    },
+    {
+      "id": 358780991,
+      "src": "22b6c2bf00ca",
+      "ja": "お願い、この人の言うとおりにして。",
+      "status": "Machine"
+    },
+    {
+      "id": 358780992,
+      "src": "fab290977d57",
+      "ja": "{surpriseC}ケニー！？",
+      "status": "Machine"
+    },
+    {
+      "id": 358780993,
+      "src": "fbe58918928a",
+      "ja": "{surpriseC}嘘でしょ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358780994,
+      "src": "0b8dabfdc27c",
+      "ja": "{surpriseC}ど……どういうこと？",
+      "status": "Machine"
+    },
+    {
+      "id": 358780995,
+      "src": "82a80fc991e7",
+      "ja": "{surpriseA}待てよ、こいつと知り合いなのか？",
+      "status": "Machine"
+    },
+    {
+      "id": 358780997,
+      "src": "815ac7ef648b",
+      "ja": "{fearB}……クレメンタイン？",
+      "status": "Machine"
+    },
+    {
+      "id": 358781000,
+      "src": "d574bf1de156",
+      "ja": "{surpriseB}待って、何これ？\u3000{surpriseC}夢じゃないよね？",
+      "status": "Machine"
+    },
+    {
+      "id": 358781001,
+      "src": "944c0379b3b6",
+      "ja": "{fearA}{fearb}し……死んだと思ってた。",
+      "status": "Machine"
+    },
+    {
+      "id": 358781003,
+      "src": "674c5ff817b3",
+      "ja": "{normalA}話は中でしよう。",
+      "status": "Machine"
+    },
+    {
+      "id": 358781004,
+      "src": "286da33db54c",
+      "ja": "あなた？\u3000どう――",
+      "status": "Machine"
+    },
+    {
+      "id": 358781005,
+      "src": "e96c2a2eaded",
+      "ja": "つまり、そうだということだね。",
+      "status": "Machine"
+    },
+    {
+      "id": 358781006,
+      "src": "dc87a2662d11",
+      "ja": "{thinkingA}こいつら、お前の連れか？",
+      "status": "Machine"
+    },
+    {
+      "id": 358781009,
+      "src": "97c57491dda1",
+      "ja": "よかった。ちょうど夕食の支度を始めたところなんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358781011,
+      "src": "2ff5b3ebbe09",
+      "ja": "{ThinkingA}本当に構わないのか？",
+      "status": "Machine"
+    },
+    {
+      "id": 358781012,
+      "src": "65c89f3195f3",
+      "ja": "じきに嵐が来る。さあ、入ってくれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358781025,
+      "src": "0abd4e727f66",
+      "ja": "［ケニーに抱きつく］",
+      "status": "Machine"
+    },
+    {
+      "id": 358781026,
+      "src": "3892e10346fd",
+      "ja": "橋",
+      "status": "Machine"
+    },
+    {
+      "id": 358781027,
+      "src": "dbcd5e7bb7a0",
+      "ja": "明かり",
+      "status": "Machine"
+    },
+    {
+      "id": 358781028,
+      "src": "109d6f455ed8",
+      "ja": "木々",
+      "status": "Machine"
+    },
+    {
+      "id": 358781029,
+      "src": "3167e7656a26",
+      "ja": "ルーク？",
+      "status": "Machine"
+    },
+    {
+      "id": 358781035,
+      "src": "6a9dfa3cf6b7",
+      "ja": "［下を見る］",
+      "status": "Machine"
+    },
+    {
+      "id": 358781043,
+      "src": "d2525bb7b28f",
+      "ja": "本当にケニーなんだね。信じられない。",
+      "status": "Machine"
+    },
+    {
+      "id": 358781045,
+      "src": "7942be045c79",
+      "ja": "誰もいねえみたいだな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358781046,
+      "src": "045b943962b4",
+      "ja": "用心しなければならない。",
+      "status": "Machine"
+    },
+    {
+      "id": 358781047,
+      "src": "062e988b8cdd",
+      "ja": "で？\u3000何をぐずぐずしてんのさ？",
+      "status": "Machine"
+    },
+    {
+      "id": 358781048,
+      "src": "eb65ca2909a9",
+      "ja": "用心？\u3000もう五日も歩きどおしなんだよ。あたしの腰は、用心なんかもううんざりだってさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358781049,
+      "src": "a4949e2c96de",
+      "ja": "どういうこと？",
+      "status": "Machine"
+    },
+    {
+      "id": 358781050,
+      "src": "f081ca1a2984",
+      "ja": "死んだと思ってた。",
+      "status": "Machine"
+    },
+    {
+      "id": 358781051,
+      "src": "e9ebd61aa4e7",
+      "ja": "夢じゃないよね？",
+      "status": "Machine"
+    }
+  ]
+}

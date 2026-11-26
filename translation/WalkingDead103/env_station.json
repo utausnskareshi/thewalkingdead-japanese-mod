@@ -1,0 +1,1171 @@
+{
+  "schema": 1,
+  "set": "WalkingDead103",
+  "landb": "env_station_english.landb",
+  "entries": [
+    {
+      "id": 312681599,
+      "src": "9f7d79d9b6a2",
+      "ja": "ごめんなさい。",
+      "status": "Machine"
+    },
+    {
+      "id": 312681600,
+      "src": "d950d5ff2912",
+      "ja": "{normalc}{body-B}ドアを開ける前に、俺を待たないとだめだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312681601,
+      "src": "9d367e7c4132",
+      "ja": "{thinkinga}鍵がかかっててよかった。{happya}二人で協力するのも、だんだんうまくなるさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312681602,
+      "src": "958fa7b2b626",
+      "ja": "わたしが中をのぞいてみようか？",
+      "status": "Machine"
+    },
+    {
+      "id": 312681603,
+      "src": "d9472839331f",
+      "ja": "{thinkinga}{body-b}上の窓が開いてる。",
+      "status": "Machine"
+    },
+    {
+      "id": 312681604,
+      "src": "4b3ebf589153",
+      "ja": "いいね。",
+      "status": "Machine"
+    },
+    {
+      "id": 312681605,
+      "src": "a62d9d6dd457",
+      "ja": "{happya}{body-b}肩車してやるから、上の窓からのぞいてみてくれないか。",
+      "status": "Machine"
+    },
+    {
+      "id": 312681606,
+      "src": "b2314ec20b05",
+      "ja": "{normalb}{body-b}中に入る方法を見つけないとな。",
+      "status": "Machine"
+    },
+    {
+      "id": 312681607,
+      "src": "f03cc9e2826d",
+      "ja": "何が見える？",
+      "status": "Machine"
+    },
+    {
+      "id": 312681608,
+      "src": "718194a92f69",
+      "ja": "このドアを開けるのは骨が折れそうだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312681609,
+      "src": "78a9d7f8089d",
+      "ja": "行けそうなら中に飛び降りてくれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312681610,
+      "src": "faa94fc7d3ef",
+      "ja": "{sada}{body-B}何が見える？",
+      "status": "Machine"
+    },
+    {
+      "id": 312681611,
+      "src": "86524ce84bbc",
+      "ja": "箱とかがいっぱいある。",
+      "status": "Machine"
+    },
+    {
+      "id": 312681612,
+      "src": "6db3a06bcfaa",
+      "ja": "開けられたと思う。",
+      "status": "Machine"
+    },
+    {
+      "id": 312681613,
+      "src": "7799d61d200c",
+      "ja": "{surpriseb}{body-B}本当か？",
+      "status": "Machine"
+    },
+    {
+      "id": 312681614,
+      "src": "69c0bd5adac7",
+      "ja": "うん、たぶん。",
+      "status": "Machine"
+    },
+    {
+      "id": 312681615,
+      "src": "ae408d5281a3",
+      "ja": "{happyc}こいつは驚いた。",
+      "status": "Machine"
+    },
+    {
+      "id": 312681616,
+      "src": "bde080a43451",
+      "ja": "行こう。気をつけてね。",
+      "status": "Machine"
+    },
+    {
+      "id": 312681617,
+      "src": "181a691a3591",
+      "ja": "{happyb}{body-B}それは俺のセリフだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312681618,
+      "src": "ed36424ccfd2",
+      "ja": "{thinkinga}鍵を探すか、このドアを破る方法を考えるかだな。{normalb}ケニーなら、俺にピッキングさせるだろうな。{thinkinga}今なら時間もあるし、案外うまくいくかもしれない……{thinkingb}うーん……",
+      "status": "Machine"
+    },
+    {
+      "id": 312681619,
+      "src": "6950b0ea06ef",
+      "ja": "{angrya}{body-B}このドアを開けるのは骨が折れそうだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312681620,
+      "src": "e865aa4a69a1",
+      "ja": "そんなに難しくないかもよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312681621,
+      "src": "ed36424ccfd2",
+      "ja": "{thinkinga}鍵を探すか、このドアを破る方法を考えるかだな。{normalb}ケニーなら、俺にピッキングさせるだろうな。{thinkinga}今なら時間もあるし、案外うまくいくかもしれない……{thinkingb}うーん……",
+      "status": "Machine"
+    },
+    {
+      "id": 312681622,
+      "src": "c084067e7892",
+      "ja": "{normala}{body-B}行けそうなら中に飛び降りてくれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312681623,
+      "src": "0ba8db789d34",
+      "ja": "一緒にいるんじゃなかったの？",
+      "status": "Machine"
+    },
+    {
+      "id": 312681624,
+      "src": "4dc720f7d9dd",
+      "ja": "{angrya}中にウォーカーがいなけりゃ、{happya}大丈夫さ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312681625,
+      "src": "0da4be9d45ae",
+      "ja": "飛び降りるには高すぎるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312681626,
+      "src": "e8a1e8f059e7",
+      "ja": "{normald}じゃあ、どうすればいいと思う？",
+      "status": "Machine"
+    },
+    {
+      "id": 312681627,
+      "src": "bf9ae3d07fae",
+      "ja": "むう……わかった。もっと近くに寄せてくれる？",
+      "status": "Machine"
+    },
+    {
+      "id": 312681628,
+      "src": "b1123a6af9f4",
+      "ja": "よし、中が見えた。次はどうするの？",
+      "status": "Machine"
+    },
+    {
+      "id": 312681629,
+      "src": "f8e56d8865e1",
+      "ja": "わたしがドアを押さえておこうか？",
+      "status": "Machine"
+    },
+    {
+      "id": 312681630,
+      "src": "5f195757ed61",
+      "ja": "{angryb}それは感心しないな。{normalb}何かをつっかえにして開けておく。",
+      "status": "Machine"
+    },
+    {
+      "id": 312681631,
+      "src": "e88b8704eaca",
+      "ja": "{angrya}ちくしょう、中は真っ暗だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312681632,
+      "src": "e0097bbb31ae",
+      "ja": "暗すぎるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312681633,
+      "src": "d64875d55c94",
+      "ja": "{angrya}{body-B}ああ、そうだな。",
+      "status": "Machine"
+    },
+    {
+      "id": 312681634,
+      "src": "9104c6dfdde4",
+      "ja": "{sadb}身を守るものが銃しかないってのは、どうも気に入らない。",
+      "status": "Machine"
+    },
+    {
+      "id": 312681635,
+      "src": "480618356cef",
+      "ja": "音がするから、でしょ？",
+      "status": "Machine"
+    },
+    {
+      "id": 312681636,
+      "src": "c74c086b3e66",
+      "ja": "{happya}そのとおり。",
+      "status": "Machine"
+    },
+    {
+      "id": 312681639,
+      "src": "2dd31e20ff70",
+      "ja": "{sada}ああ、びくともしない。",
+      "status": "Machine"
+    },
+    {
+      "id": 312681640,
+      "src": "686553ee4045",
+      "ja": "{thinkinga}{body-b}中が見えない。",
+      "status": "Machine"
+    },
+    {
+      "id": 312681641,
+      "src": "1f92688a9cf0",
+      "ja": "{happyb}{body-b}どんな具合だ？",
+      "status": "Machine"
+    },
+    {
+      "id": 312681642,
+      "src": "cc7d56314e3b",
+      "ja": "大丈夫。何を探せばいいの？",
+      "status": "Machine"
+    },
+    {
+      "id": 312681643,
+      "src": "22ce41035ab7",
+      "ja": "{normalb}外のタンクローリーを何とかするのに使えるものだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312681644,
+      "src": "0f05216bb5ae",
+      "ja": "{sada}{body-b}このフェンスの上を越えていけるか？",
+      "status": "Machine"
+    },
+    {
+      "id": 312681645,
+      "src": "8a1c8abcb776",
+      "ja": "うん、平気。",
+      "status": "Machine"
+    },
+    {
+      "id": 312681646,
+      "src": "1ed64495c5b8",
+      "ja": "{normalb}{body-b}鍵は向かいの壁にある。{angrya}取ってきて、この扉を開けてくれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312681647,
+      "src": "7a75838cc158",
+      "ja": "{thinkinga}{body-b}しっかり鍵がかかってるが、{normalc}上にすき間がある。",
+      "status": "Machine"
+    },
+    {
+      "id": 312681648,
+      "src": "e7499cbab2c9",
+      "ja": "わたしがちっちゃくてよかったね。",
+      "status": "Machine"
+    },
+    {
+      "id": 312681649,
+      "src": "969fc406ad0d",
+      "ja": "{happyb}ああ、まったくだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312681650,
+      "src": "ed61f8032cd2",
+      "ja": "{angryb}{body-b}ちくしょう、鍵がかかってる！",
+      "status": "Machine"
+    },
+    {
+      "id": 312681651,
+      "src": "3e9326ab56b6",
+      "ja": "{angrya}{body-b}がっちり鍵がかかってる。",
+      "status": "Machine"
+    },
+    {
+      "id": 312681652,
+      "src": "d91e050d4aeb",
+      "ja": "{angryc}{body-b}クソッ、まだ開かない！",
+      "status": "Machine"
+    },
+    {
+      "id": 312681654,
+      "src": "972d1b2c2091",
+      "ja": "{angrya}あれこそ、{happya}俺たちに必要なものだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312681655,
+      "src": "8fb81c1f69e4",
+      "ja": "あそこ？",
+      "status": "Machine"
+    },
+    {
+      "id": 312681656,
+      "src": "57131e447420",
+      "ja": "{normalb}ああ。中に入って、あのバーナーを取ってこないと。",
+      "status": "Machine"
+    },
+    {
+      "id": 312681657,
+      "src": "0a4462cb336b",
+      "ja": "{happyb}{body-b}手に入れたぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312681658,
+      "src": "70dad5a1b5f6",
+      "ja": "もう外に出ようよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312681659,
+      "src": "ae6e6400e9b7",
+      "ja": "{normalb}今ので何を学んだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 312681660,
+      "src": "ffdb223801ca",
+      "ja": "わたし、まだ銃は無理。",
+      "status": "Machine"
+    },
+    {
+      "id": 312681661,
+      "src": "cb4d182dc0da",
+      "ja": "{angrya}違うよ、クレム。俺たちがやることは何もかも危険なんだって学んだんだ。{normalc}もっとうまく、賢く、素早くなっていこう。{happya}いいね？",
+      "status": "Machine"
+    },
+    {
+      "id": 312681662,
+      "src": "03b25bed61da",
+      "ja": "うん。",
+      "status": "Machine"
+    },
+    {
+      "id": 312681663,
+      "src": "40134564696b",
+      "ja": "{normalb}{body-b}あそこに鍵がある。",
+      "status": "Machine"
+    },
+    {
+      "id": 312681664,
+      "src": "d68b2a185b7c",
+      "ja": "扉の鍵？",
+      "status": "Machine"
+    },
+    {
+      "id": 312681665,
+      "src": "4b9e394c2082",
+      "ja": "{sada}だといいが。",
+      "status": "Machine"
+    },
+    {
+      "id": 312681666,
+      "src": "4206ee75f9d0",
+      "ja": "{angrya}{body-b}ここからじゃ届かない。",
+      "status": "Machine"
+    },
+    {
+      "id": 312681667,
+      "src": "6c7754a68060",
+      "ja": "{sada}{body-b}あんなところじゃなく、俺の手元にあればな。",
+      "status": "Machine"
+    },
+    {
+      "id": 312681668,
+      "src": "ac65522f84c7",
+      "ja": "そうしないと暗すぎるもんね。",
+      "status": "Machine"
+    },
+    {
+      "id": 312681669,
+      "src": "16b110b5a9a0",
+      "ja": "{happyb}{body-b}さあ、鍵を取っておいで、クレム。",
+      "status": "Machine"
+    },
+    {
+      "id": 312681670,
+      "src": "b24016d3d250",
+      "ja": "{normalb}ほら、急いで。",
+      "status": "Machine"
+    },
+    {
+      "id": 312681671,
+      "src": "3ac5d5e922f2",
+      "ja": "{fearb}{body-stand}後ろ！",
+      "status": "Machine"
+    },
+    {
+      "id": 312681672,
+      "src": "510975b6a59d",
+      "ja": "{surpriseB}クソッ！",
+      "status": "Machine"
+    },
+    {
+      "id": 312681674,
+      "src": "030fc3910b92",
+      "ja": "{sada}{body-b}大丈夫……大丈夫だ……何も問題ない。",
+      "status": "Machine"
+    },
+    {
+      "id": 312681675,
+      "src": "330a5d583370",
+      "ja": "{angryC}鍵だ！\u3000早く！",
+      "status": "Machine"
+    },
+    {
+      "id": 312681676,
+      "src": "70dd4259af41",
+      "ja": "{angryd}クソォォッ！",
+      "status": "Machine"
+    },
+    {
+      "id": 312681678,
+      "src": "f8a93c4892c0",
+      "ja": "{angryb}ちく……しょう……",
+      "status": "Machine"
+    },
+    {
+      "id": 312681679,
+      "src": "05b925ae7be4",
+      "ja": "あんまりうまくいかなかったね。",
+      "status": "Machine"
+    },
+    {
+      "id": 312681680,
+      "src": "50801e773fca",
+      "ja": "{sada}ああ、{surpriseb}うまくはいかなかったな。{normalb}でも、俺たちは無事だ。{happya}何も問題ない。",
+      "status": "Machine"
+    },
+    {
+      "id": 312681681,
+      "src": "385d3427abad",
+      "ja": "話す",
+      "status": "Machine"
+    },
+    {
+      "id": 312681682,
+      "src": "7d935f258918",
+      "ja": "つかむ",
+      "status": "Machine"
+    },
+    {
+      "id": 312681683,
+      "src": "0d791a0a6f01",
+      "ja": "持ち上げる",
+      "status": "Machine"
+    },
+    {
+      "id": 312681684,
+      "src": "385d3427abad",
+      "ja": "話す",
+      "status": "Machine"
+    },
+    {
+      "id": 312681685,
+      "src": "0d791a0a6f01",
+      "ja": "持ち上げる",
+      "status": "Machine"
+    },
+    {
+      "id": 312681686,
+      "src": "987da7150a9d",
+      "ja": "拾う",
+      "status": "Machine"
+    },
+    {
+      "id": 312681687,
+      "src": "0e71303b4bba",
+      "ja": "見る",
+      "status": "Machine"
+    },
+    {
+      "id": 312681689,
+      "src": "fbf247e43d37",
+      "ja": "ドア",
+      "status": "Machine"
+    },
+    {
+      "id": 312681690,
+      "src": "370b1416608d",
+      "ja": "撃つ",
+      "status": "Machine"
+    },
+    {
+      "id": 312681692,
+      "src": "f1bb5ec2a980",
+      "ja": "殴る",
+      "status": "Machine"
+    },
+    {
+      "id": 312681693,
+      "src": "8a043f55ef38",
+      "ja": "殴る",
+      "status": "Machine"
+    },
+    {
+      "id": 312681694,
+      "src": "8a043f55ef38",
+      "ja": "殴る",
+      "status": "Machine"
+    },
+    {
+      "id": 312681695,
+      "src": "8a043f55ef38",
+      "ja": "殴る",
+      "status": "Machine"
+    },
+    {
+      "id": 312681696,
+      "src": "8a043f55ef38",
+      "ja": "殴る",
+      "status": "Machine"
+    },
+    {
+      "id": 312681697,
+      "src": "8a043f55ef38",
+      "ja": "殴る",
+      "status": "Machine"
+    },
+    {
+      "id": 312681698,
+      "src": "8a043f55ef38",
+      "ja": "殴る",
+      "status": "Machine"
+    },
+    {
+      "id": 312681699,
+      "src": "504df616b15d",
+      "ja": "中は暗すぎるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312681700,
+      "src": "68e946671b23",
+      "ja": "ああ、何かをつっかえにしてドアを開けておこう。",
+      "status": "Machine"
+    },
+    {
+      "id": 312681701,
+      "src": "0e71303b4bba",
+      "ja": "見る",
+      "status": "Machine"
+    },
+    {
+      "id": 312681702,
+      "src": "0e71303b4bba",
+      "ja": "見る",
+      "status": "Machine"
+    },
+    {
+      "id": 312681703,
+      "src": "ed077f3d8125",
+      "ja": "開ける",
+      "status": "Machine"
+    },
+    {
+      "id": 312681704,
+      "src": "638b48bdb5bb",
+      "ja": "突き飛ばす",
+      "status": "Machine"
+    },
+    {
+      "id": 312681705,
+      "src": "ed077f3d8125",
+      "ja": "開ける",
+      "status": "Machine"
+    },
+    {
+      "id": 312681706,
+      "src": "57d968860fab",
+      "ja": "つっかえにする",
+      "status": "Machine"
+    },
+    {
+      "id": 312681707,
+      "src": "57d968860fab",
+      "ja": "つっかえにする",
+      "status": "Machine"
+    },
+    {
+      "id": 312681708,
+      "src": "57d968860fab",
+      "ja": "つっかえにする",
+      "status": "Machine"
+    },
+    {
+      "id": 312681709,
+      "src": "9104c6dfdde4",
+      "ja": "{sadb}身を守るものが銃しかないってのは、どうも気に入らない。",
+      "status": "Machine"
+    },
+    {
+      "id": 312681710,
+      "src": "480618356cef",
+      "ja": "音がするから、でしょ？",
+      "status": "Machine"
+    },
+    {
+      "id": 312681711,
+      "src": "c74c086b3e66",
+      "ja": "{happya}そのとおり。",
+      "status": "Machine"
+    },
+    {
+      "id": 312681712,
+      "src": "9104c6dfdde4",
+      "ja": "{sadb}身を守るものが銃しかないってのは、どうも気に入らない。",
+      "status": "Machine"
+    },
+    {
+      "id": 312681713,
+      "src": "c74c086b3e66",
+      "ja": "{happya}そのとおり。",
+      "status": "Machine"
+    },
+    {
+      "id": 312681714,
+      "src": "480618356cef",
+      "ja": "音がするから、でしょ？",
+      "status": "Machine"
+    },
+    {
+      "id": 312681715,
+      "src": "0e71303b4bba",
+      "ja": "見る",
+      "status": "Machine"
+    },
+    {
+      "id": 312681717,
+      "src": "ed077f3d8125",
+      "ja": "開ける",
+      "status": "Machine"
+    },
+    {
+      "id": 312681718,
+      "src": "4ac709aa58bc",
+      "ja": "鍵を開ける",
+      "status": "Machine"
+    },
+    {
+      "id": 312681720,
+      "src": "8b862ba45dce",
+      "ja": "取る",
+      "status": "Machine"
+    },
+    {
+      "id": 312681721,
+      "src": "987da7150a9d",
+      "ja": "拾う",
+      "status": "Machine"
+    },
+    {
+      "id": 312681722,
+      "src": "0e71303b4bba",
+      "ja": "見る",
+      "status": "Machine"
+    },
+    {
+      "id": 312681723,
+      "src": "0e71303b4bba",
+      "ja": "見る",
+      "status": "Machine"
+    },
+    {
+      "id": 312681724,
+      "src": "987da7150a9d",
+      "ja": "拾う",
+      "status": "Machine"
+    },
+    {
+      "id": 312681725,
+      "src": "0e71303b4bba",
+      "ja": "見る",
+      "status": "Machine"
+    },
+    {
+      "id": 312681726,
+      "src": "987da7150a9d",
+      "ja": "拾う",
+      "status": "Machine"
+    },
+    {
+      "id": 312681727,
+      "src": "91fdb85d389c",
+      "ja": "{angrya}何があったの？\u3000銃声が聞こえた気がしたけど。",
+      "status": "Machine"
+    },
+    {
+      "id": 312681728,
+      "src": "4e9b806d7f62",
+      "ja": "俺たちは大丈夫だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312681729,
+      "src": "b3dd193d31e4",
+      "ja": "ウォーカーに出くわしてな。",
+      "status": "Machine"
+    },
+    {
+      "id": 312681730,
+      "src": "4a26dafa88bb",
+      "ja": "{thinkinga}あんたと8歳の子で、三体を相手にしたってわけ？",
+      "status": "Machine"
+    },
+    {
+      "id": 312681731,
+      "src": "66c7f353980f",
+      "ja": "何とか片づけた。",
+      "status": "Machine"
+    },
+    {
+      "id": 312681732,
+      "src": "d4228c2099ed",
+      "ja": "余計なお世話だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312681733,
+      "src": "400aa137122a",
+      "ja": "ばかなことをした。",
+      "status": "Machine"
+    },
+    {
+      "id": 312681734,
+      "src": "e86a6aa87285",
+      "ja": "余計なお世話だ。手を貸してほしけりゃ、こっちから頼んでる。",
+      "status": "Machine"
+    },
+    {
+      "id": 312681735,
+      "src": "b14a55cfe074",
+      "ja": "{angrya}あんたたち二人がここで死んだら、死人が三人から五人に増える。そうなったら私にも関係あるんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312681736,
+      "src": "5f74e45345d6",
+      "ja": "なら、そうならなくてよかったな。",
+      "status": "Machine"
+    },
+    {
+      "id": 312681737,
+      "src": "c7a8353772ab",
+      "ja": "ばかなことをした。",
+      "status": "Machine"
+    },
+    {
+      "id": 312681738,
+      "src": "ae307c6ff7f3",
+      "ja": "{normalb}でしょうね。",
+      "status": "Machine"
+    },
+    {
+      "id": 312681739,
+      "src": "8d9802d9ac0f",
+      "ja": "何て言ってほしいんだ？\u3000自分の身を守る方法を教えようとしてるんだ。二人で協力するのに慣れようとしてるところさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312681740,
+      "src": "b805aa6dfa13",
+      "ja": "何とか片づけた。",
+      "status": "Machine"
+    },
+    {
+      "id": 312681741,
+      "src": "6eebf8133c06",
+      "ja": "{normalb}みたいだね。{angrya}でも、片づけられなかったら？",
+      "status": "Machine"
+    },
+    {
+      "id": 312681742,
+      "src": "2e28f07aaa6d",
+      "ja": "{thinkinga}……うまくいったみたいだね。{normalb}でも、銃を使うときはもう少し気をつけたほうがいいよ。音とかさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312681743,
+      "src": "ed71da0ba932",
+      "ja": "わかってる。",
+      "status": "Machine"
+    },
+    {
+      "id": 312681744,
+      "src": "f27bbe7c7960",
+      "ja": "{normalb}今の音で面倒なことになってないか、見てくるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312681745,
+      "src": "355fdc148c16",
+      "ja": "それがいいと思う。",
+      "status": "Machine"
+    },
+    {
+      "id": 312681746,
+      "src": "968da322730a",
+      "ja": "{angryA}その子のこと、ちゃんとわかってやってるんだといいけど。",
+      "status": "Machine"
+    },
+    {
+      "id": 312681747,
+      "src": "dad58364e3f6",
+      "ja": "現にまだ生きてるだろ？",
+      "status": "Machine"
+    },
+    {
+      "id": 312681748,
+      "src": "762c20b866b7",
+      "ja": "俺もそう願うよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312681749,
+      "src": "210da52db2db",
+      "ja": "わかってないさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312681750,
+      "src": "75ec140d77db",
+      "ja": "現にまだ生きてるだろ？",
+      "status": "Machine"
+    },
+    {
+      "id": 312681751,
+      "src": "9d83141321ac",
+      "ja": "{normala}ええ、そうだね。",
+      "status": "Machine"
+    },
+    {
+      "id": 312681752,
+      "src": "f95584da423f",
+      "ja": "俺もそう願うよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312681753,
+      "src": "9a4df61d6c49",
+      "ja": "{sada}あの子のためにもね。",
+      "status": "Machine"
+    },
+    {
+      "id": 312681754,
+      "src": "535f3ea98c8f",
+      "ja": "わかってないさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312681755,
+      "src": "1362ec7fd656",
+      "ja": "{thinkinga}だとしたら、あの子は思ってたより大したもんだね。",
+      "status": "Machine"
+    },
+    {
+      "id": 312681757,
+      "src": "19734a1b58ca",
+      "ja": "窓",
+      "status": "Machine"
+    },
+    {
+      "id": 312681758,
+      "src": "a403efc12728",
+      "ja": "ケージの扉",
+      "status": "Machine"
+    },
+    {
+      "id": 312681759,
+      "src": "d7a9d2a66c15",
+      "ja": "バーナー",
+      "status": "Machine"
+    },
+    {
+      "id": 312681760,
+      "src": "99a52df3ff3d",
+      "ja": "鍵",
+      "status": "Machine"
+    },
+    {
+      "id": 312681761,
+      "src": "120cfff42ddd",
+      "ja": "モンキーレンチ",
+      "status": "Machine"
+    },
+    {
+      "id": 312681762,
+      "src": "6894fc939e4e",
+      "ja": "スパナ",
+      "status": "Machine"
+    },
+    {
+      "id": 312681763,
+      "src": "f25138f730af",
+      "ja": "犬釘抜き",
+      "status": "Machine"
+    },
+    {
+      "id": 312681766,
+      "src": "f1bb5ec2a980",
+      "ja": "殴る",
+      "status": "Machine"
+    },
+    {
+      "id": 312681767,
+      "src": "688d27a6d971",
+      "ja": "何もかも危険だと学んだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312681768,
+      "src": "1f57606f241c",
+      "ja": "引き金を引けるようになれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312681769,
+      "src": "ecc2f9d28a2b",
+      "ja": "怖がるなと学んだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312681770,
+      "src": "895564c120ac",
+      "ja": "がんばってみる。",
+      "status": "Machine"
+    },
+    {
+      "id": 312681771,
+      "src": "dbe09573e24e",
+      "ja": "違う、引き金を引けるようになればいいだけだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312681772,
+      "src": "18ce5c64b6b4",
+      "ja": "すごく難しいよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312681773,
+      "src": "3cdfb8af3663",
+      "ja": "考えるな、とにかくやるんだ。どうなっても受け止めろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312681774,
+      "src": "42a5dc78e874",
+      "ja": "怖がるなってことを学んだんだ。やられててもおかしくなかったが、やっつけたのは俺たちのほうだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312681775,
+      "src": "d1d94747abe0",
+      "ja": "うん、そうだね。",
+      "status": "Machine"
+    },
+    {
+      "id": 312681776,
+      "src": "25c57364d36f",
+      "ja": "怖がることが命取りになるんだ。わかるね？",
+      "status": "Machine"
+    },
+    {
+      "id": 312681777,
+      "src": "52566d7ebee8",
+      "ja": "俺もだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312681778,
+      "src": "37a659600431",
+      "ja": "ごめんなさい。もっとがんばる。わたしたち、死にたくないもん。",
+      "status": "Machine"
+    },
+    {
+      "id": 312681779,
+      "src": "1febee01cb16",
+      "ja": "もう行けるかい？",
+      "status": "Machine"
+    },
+    {
+      "id": 312681780,
+      "src": "594ab9a6c64f",
+      "ja": "うん。",
+      "status": "Machine"
+    },
+    {
+      "id": 312681783,
+      "src": "61f00afa6161",
+      "ja": "本当に大丈夫か？",
+      "status": "Machine"
+    },
+    {
+      "id": 312681784,
+      "src": "54e779232c6e",
+      "ja": "うん。ちょっと震えてるけど。",
+      "status": "Machine"
+    },
+    {
+      "id": 312681785,
+      "src": "5063a88db2fb",
+      "ja": "すぐにおさまるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312681786,
+      "src": "7b98ae0a8d8c",
+      "ja": "{fearA}大丈夫か？",
+      "status": "Machine"
+    },
+    {
+      "id": 312681787,
+      "src": "87071eb505bb",
+      "ja": "誰かがペンキを塗ってたんだな。",
+      "status": "Machine"
+    },
+    {
+      "id": 312681788,
+      "src": "a27869e51de1",
+      "ja": "誰かがペンキを、それもずいぶん塗ってたんだな……",
+      "status": "Machine"
+    },
+    {
+      "id": 312681789,
+      "src": "a57ab45026fb",
+      "ja": "このペンキは乾いてから何か月も経ってる。",
+      "status": "Machine"
+    },
+    {
+      "id": 312681792,
+      "src": "6cf7cc26de08",
+      "ja": "あれはもう何年も動いてなさそうだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312681793,
+      "src": "dad5f8e8ed79",
+      "ja": "この中に何か使えるものがあるはずだ……",
+      "status": "Machine"
+    },
+    {
+      "id": 312681794,
+      "src": "7852ac5ef21f",
+      "ja": "当時から、大して商売になってなかったんだな。",
+      "status": "Machine"
+    },
+    {
+      "id": 312681795,
+      "src": "ba31f3fced07",
+      "ja": "誰かがよっぽど切羽詰まってたんだな……",
+      "status": "Machine"
+    },
+    {
+      "id": 312681796,
+      "src": "f5f2316bd402",
+      "ja": "上にすき間はあるが、あまり広くない。",
+      "status": "Machine"
+    },
+    {
+      "id": 312681797,
+      "src": "d722fdef2ce1",
+      "ja": "フォークリフト",
+      "status": "Machine"
+    },
+    {
+      "id": 312681798,
+      "src": "c15c0cbfddde",
+      "ja": "ペンキ缶",
+      "status": "Machine"
+    },
+    {
+      "id": 312681799,
+      "src": "2a93741388ef",
+      "ja": "生存者の看板",
+      "status": "Machine"
+    },
+    {
+      "id": 312681800,
+      "src": "cb129306bc6f",
+      "ja": "すき間",
+      "status": "Machine"
+    },
+    {
+      "id": 312681801,
+      "src": "0c9618e9849a",
+      "ja": "看板",
+      "status": "Machine"
+    },
+    {
+      "id": 312681802,
+      "src": "79e988ccfbbf",
+      "ja": "空の棚",
+      "status": "Machine"
+    },
+    {
+      "id": 312681803,
+      "src": "cbe56450b23d",
+      "ja": "陸橋",
+      "status": "Machine"
+    },
+    {
+      "id": 312681804,
+      "src": "82b493e72d43",
+      "ja": "{thinkingA}うーん。",
+      "status": "Machine"
+    },
+    {
+      "id": 312681805,
+      "src": "0c9618e9849a",
+      "ja": "看板",
+      "status": "Machine"
+    },
+    {
+      "id": 312681806,
+      "src": "0c9618e9849a",
+      "ja": "看板",
+      "status": "Machine"
+    },
+    {
+      "id": 312681807,
+      "src": "0c9618e9849a",
+      "ja": "看板",
+      "status": "Machine"
+    },
+    {
+      "id": 312681808,
+      "src": "0c9618e9849a",
+      "ja": "看板",
+      "status": "Machine"
+    }
+  ]
+}

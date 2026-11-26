@@ -1,0 +1,829 @@
+{
+  "schema": 1,
+  "set": "WalkingDead201",
+  "landb": "env_truckstopbathroom_english.landb",
+  "entries": [
+    {
+      "id": 358727682,
+      "src": "de7f00275953",
+      "ja": "{DisgustA}それだけは絶対にだめ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358727683,
+      "src": "db908993a425",
+      "ja": "{HappyA}{Body-A}どう思う？",
+      "status": "Machine"
+    },
+    {
+      "id": 358727684,
+      "src": "67932c1cf6d9",
+      "ja": "{ThinkingA}{Body-A}オミッド、冗談でしょ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358727685,
+      "src": "0972d0015fca",
+      "ja": "{HappyB}本気さ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358727686,
+      "src": "1dd1a4286834",
+      "ja": "{HappyA}うちの子をオミッドなんて呼ばないからね。あんたみたいなのは一人で十分。",
+      "status": "Machine"
+    },
+    {
+      "id": 358727687,
+      "src": "78a8392f6db0",
+      "ja": "{AngryA}なんでも！",
+      "status": "Machine"
+    },
+    {
+      "id": 358727688,
+      "src": "66f8cba9af14",
+      "ja": "{SurpriseA}なんでだよ？",
+      "status": "Machine"
+    },
+    {
+      "id": 358727689,
+      "src": "fb8a81ad8ecd",
+      "ja": "{SurpriseA}なあ、クリスタ。「オミッド」の何がいけないんだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 358727690,
+      "src": "2e3fd3e19e6c",
+      "ja": "{ThinkingA}認めろよ、いい響きだろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358727691,
+      "src": "50f3501c53d0",
+      "ja": "{HappyA}{Body-A}オミッド二世。",
+      "status": "Machine"
+    },
+    {
+      "id": 358727692,
+      "src": "7fcb712c8036",
+      "ja": "{HappyA}オミッド・ジュニア。",
+      "status": "Machine"
+    },
+    {
+      "id": 358727693,
+      "src": "14f0fbae09f2",
+      "ja": "{AngryA}{Body-A}だめ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358727694,
+      "src": "c55b6aec6f28",
+      "ja": "{AngryA}だめ！",
+      "status": "Machine"
+    },
+    {
+      "id": 358727695,
+      "src": "0b0aabadb1cb",
+      "ja": "{ThinkingA}そうだね、うぬぼれ屋の響きがする。",
+      "status": "Machine"
+    },
+    {
+      "id": 358727696,
+      "src": "34f5e89e84fe",
+      "ja": "{HappyA}{Body-A}俺がいつも正しいからさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358727697,
+      "src": "2f803e876dca",
+      "ja": "{HappyA}{Body-A}ありがとな、クレメンタイン。",
+      "status": "Machine"
+    },
+    {
+      "id": 358727698,
+      "src": "5af9df8e33b3",
+      "ja": "{AngryA}{Body-A}あんたはいつもオミッドの味方なんだから。",
+      "status": "Machine"
+    },
+    {
+      "id": 358727699,
+      "src": "0da85093a419",
+      "ja": "{HappyA}{Body-A}オミッドっていい名前だよ。わたしは好き。",
+      "status": "Machine"
+    },
+    {
+      "id": 358727700,
+      "src": "93a0fd9b6975",
+      "ja": "{AngryA}{Body-A}そりゃずるいだろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358727701,
+      "src": "d0d3a38bf58a",
+      "ja": "{SurpriseA}{Body-A}でも、票が割れてるんだよな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358727702,
+      "src": "0d8cd9f24164",
+      "ja": "{SadA}{Body-A}二人で決めたほうがいいよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358727703,
+      "src": "9c0c2edcdbab",
+      "ja": "{ThinkingA}{Body-A}そう。でも、私の票は二人分だからね。",
+      "status": "Machine"
+    },
+    {
+      "id": 358727704,
+      "src": "4936a7733bb2",
+      "ja": "{WorriedA}あんた、もうすぐ陣痛が来るの？\u3000来ない？\u3000{AngryA}だったら、ずるいなんて言わないで。",
+      "status": "Machine"
+    },
+    {
+      "id": 358727705,
+      "src": "02044440feb8",
+      "ja": "{THinkingA}{Body-A}女の子だったら？",
+      "status": "Machine"
+    },
+    {
+      "id": 358727706,
+      "src": "d73ea0e1764f",
+      "ja": "{THinkingA}{Body-A}でも、クリスタは私だよ。娘をクリスタって呼ぶのはいや。ややこしいだけでしょ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358727707,
+      "src": "eae36ed54be0",
+      "ja": "{HappyA}{Body-A}だったら、クリスタって名前にしよう。",
+      "status": "Machine"
+    },
+    {
+      "id": 358727708,
+      "src": "70836f6ac646",
+      "ja": "{AngryA}じゃあ、ジェネヴィーヴにすりゃいい。俺は何でもいいよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 358727709,
+      "src": "b1e1b594d2d2",
+      "ja": "{AngryA}何でもいいって、どういうこと！？",
+      "status": "Machine"
+    },
+    {
+      "id": 358727710,
+      "src": "08a40df83ed1",
+      "ja": "{HappyA}{Body-A}おいおい、お前だってこの子とは何年も付き合っていくんだぞ。お前にも一票ある。",
+      "status": "Machine"
+    },
+    {
+      "id": 358727711,
+      "src": "14e71c3e0390",
+      "ja": "{HappyA}あれはベガス旅行の週末だったろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358727712,
+      "src": "c35a4c14ed3e",
+      "ja": "{AngryA}{Body-A}真面目に考えてないでしょ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358727713,
+      "src": "598cfb45694c",
+      "ja": "{HappyA}{Body-A}それ以上言ったら、今夜は雨の中で寝てもらうよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358727714,
+      "src": "94816c655bc4",
+      "ja": "{SadA}{Body-A}俺はいつだって大真面目だよ。{SurpriseA}{Body-A}特に、ちびオミッドの将来についてはな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358727715,
+      "src": "f3ff87f7e1b8",
+      "ja": "{HappyA}バーストーでのこと、覚えてる？",
+      "status": "Machine"
+    },
+    {
+      "id": 358727717,
+      "src": "c917ce9ef81b",
+      "ja": "{HappyA}うん。",
+      "status": "Machine"
+    },
+    {
+      "id": 358727718,
+      "src": "b09396bcf747",
+      "ja": "{SurpriseA}なあ、その……女子トイレでさっぱりしてきたらどうだ、クレム。",
+      "status": "Machine"
+    },
+    {
+      "id": 358727720,
+      "src": "82ff4086d03a",
+      "ja": "{ThinkingA}あんまり期待しないほうがいいぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358727721,
+      "src": "4c393abfaa1c",
+      "ja": "{angryA}見えてるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358727725,
+      "src": "725b75d65a7b",
+      "ja": "{AngryB}そこから出な。",
+      "status": "Machine"
+    },
+    {
+      "id": 358727726,
+      "src": "8e6352d21435",
+      "ja": "{AngryA}ねえ、隠れたって無駄だよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358727727,
+      "src": "88f3f1200891",
+      "ja": "{AngryB}ほら、出てきな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358727728,
+      "src": "f948a81d5747",
+      "ja": "{FearA}誰なの？",
+      "status": "Machine"
+    },
+    {
+      "id": 358727729,
+      "src": "5b8e30028449",
+      "ja": "{AngryA}あんたには関係ない。",
+      "status": "Machine"
+    },
+    {
+      "id": 358727730,
+      "src": "dd23979c25ad",
+      "ja": "{AngryA}あんたがばかな真似したらね。",
+      "status": "Machine"
+    },
+    {
+      "id": 358727731,
+      "src": "526808cf8886",
+      "ja": "{FearA}わたしに、ひどいことするの？",
+      "status": "Machine"
+    },
+    {
+      "id": 358727732,
+      "src": "87f6bdf29495",
+      "ja": "{AngryB}あんた、バカなの？",
+      "status": "Machine"
+    },
+    {
+      "id": 358727733,
+      "src": "b63fdaeaa1fc",
+      "ja": "{AngryA}そうはいかないね。",
+      "status": "Machine"
+    },
+    {
+      "id": 358727734,
+      "src": "6aa624ca61be",
+      "ja": "{AngryA}ほっといて。",
+      "status": "Machine"
+    },
+    {
+      "id": 358727735,
+      "src": "58fffb19148b",
+      "ja": "{FearA}どうして？",
+      "status": "Machine"
+    },
+    {
+      "id": 358727736,
+      "src": "226149df93ce",
+      "ja": "{AngryA}もうあたしのもんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358727737,
+      "src": "128d8f13834c",
+      "ja": "{FearA}それ、わたしの銃。",
+      "status": "Machine"
+    },
+    {
+      "id": 358727738,
+      "src": "e2792f78f548",
+      "ja": "{AngryA}なんで返さなきゃなんないの？",
+      "status": "Machine"
+    },
+    {
+      "id": 358727739,
+      "src": "ce9355d6031a",
+      "ja": "{AngryA}返して。",
+      "status": "Machine"
+    },
+    {
+      "id": 358727742,
+      "src": "e0a072cb4486",
+      "ja": "{AngryB}二度は言わないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358727743,
+      "src": "2283828f1859",
+      "ja": "{AngryB}ほら、見せな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358727744,
+      "src": "6faf55fd8253",
+      "ja": "{SadA}ううん、それで全部だよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358727745,
+      "src": "ce6a73648282",
+      "ja": "{SurpriseA}それだけ？\u3000よく今まで生き延びてこれたね。",
+      "status": "Machine"
+    },
+    {
+      "id": 358727746,
+      "src": "e7ae91759b0e",
+      "ja": "{SadA}た……ただ、気になっただけ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358727747,
+      "src": "4fb763e6fdb8",
+      "ja": "{FearA}名前はなんていうの？",
+      "status": "Machine"
+    },
+    {
+      "id": 358727748,
+      "src": "30fb01ec163b",
+      "ja": "{AngryA}名前？\u3000なんでそんなこと気にすんの？",
+      "status": "Machine"
+    },
+    {
+      "id": 358727749,
+      "src": "79f0429c7825",
+      "ja": "{AngryB}バカ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358727750,
+      "src": "297d247715b0",
+      "ja": "{AngryA}こんなことしなくていいでしょ。意地悪だよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358727751,
+      "src": "7e703b644395",
+      "ja": "{AngryA}外で生きてくには、意地悪じゃなきゃやってけないんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358727752,
+      "src": "70f68a9928ea",
+      "ja": "{AngryA}わたしは意地悪なんかじゃない。",
+      "status": "Machine"
+    },
+    {
+      "id": 358727753,
+      "src": "c29f99d05e9b",
+      "ja": "{AngryB}へえ？\u3000で、あんたの銃は今、誰が持ってんの？",
+      "status": "Machine"
+    },
+    {
+      "id": 358727754,
+      "src": "5a9bbc8d6857",
+      "ja": "{AngryA}その帽子、よこしな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358727755,
+      "src": "6e15ad741c5e",
+      "ja": "{FearA}……やだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358727756,
+      "src": "eee37d9b4911",
+      "ja": "{AngryB}本気だよ！\u3000ほかに何持ってんの？",
+      "status": "Machine"
+    },
+    {
+      "id": 358727757,
+      "src": "c7b60630cb6e",
+      "ja": "{SadA}それだけ……",
+      "status": "Machine"
+    },
+    {
+      "id": 358727758,
+      "src": "f9449562779a",
+      "ja": "{AngryB}嘘つくんじゃないよ。撃つからね。",
+      "status": "Machine"
+    },
+    {
+      "id": 358727760,
+      "src": "728194a6c8ec",
+      "ja": "{AngryC}持ってるもん、よこしな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358727761,
+      "src": "a4949e2c96de",
+      "ja": "何だ？",
+      "status": "Machine"
+    },
+    {
+      "id": 358727762,
+      "src": "405a2de4b1cb",
+      "ja": "クレメンタイン？",
+      "status": "Machine"
+    },
+    {
+      "id": 358727763,
+      "src": "5b04f497e66f",
+      "ja": "そんなつもりじゃなかった。そんなつもりじゃなかったんだよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 358727764,
+      "src": "f7936f53e62e",
+      "ja": "そんなつもりじゃ――",
+      "status": "Machine"
+    },
+    {
+      "id": 358727765,
+      "src": "64708d2fa2f6",
+      "ja": "{AngryA}何してんの？",
+      "status": "Machine"
+    },
+    {
+      "id": 358727766,
+      "src": "61d9179b7853",
+      "ja": "{angryB}出てきな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358727767,
+      "src": "66b3891cd678",
+      "ja": "{AngryA}何か持ってんの？",
+      "status": "Machine"
+    },
+    {
+      "id": 358727768,
+      "src": "7e6064f3efc2",
+      "ja": "{AngryB}それ、どこで手に入れたの？",
+      "status": "Machine"
+    },
+    {
+      "id": 358727769,
+      "src": "a2ee39d24aab",
+      "ja": "{SadA}パパがくれたの。",
+      "status": "Machine"
+    },
+    {
+      "id": 358727770,
+      "src": "86bca636c9ef",
+      "ja": "{AngryA}関係ないでしょ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358727771,
+      "src": "5a587b7cb03e",
+      "ja": "{AngryA}あっそ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358727772,
+      "src": "d9f6babc9f3d",
+      "ja": "{AngryA}人を殺して手に入れたの。",
+      "status": "Machine"
+    },
+    {
+      "id": 358727774,
+      "src": "645dc03765e2",
+      "ja": "{HappyA}あんたが？\u3000殺した？",
+      "status": "Machine"
+    },
+    {
+      "id": 358727775,
+      "src": "b79a5c641b1f",
+      "ja": "{AngryA}もういい、とにかくよこしな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358727776,
+      "src": "0df694575e44",
+      "ja": "{AngryB}聞いてんだけど。",
+      "status": "Machine"
+    },
+    {
+      "id": 358727779,
+      "src": "2c6cf2c3b2f6",
+      "ja": "{SadA}お願い、やめて……",
+      "status": "Machine"
+    },
+    {
+      "id": 358727780,
+      "src": "b0236b0651d5",
+      "ja": "{AngryA}何も持ってないってば！",
+      "status": "Machine"
+    },
+    {
+      "id": 358727783,
+      "src": "b86f2d89596a",
+      "ja": "あっ、しまった！",
+      "status": "Machine"
+    },
+    {
+      "id": 358727786,
+      "src": "bc3353fec6aa",
+      "ja": "うっ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358727787,
+      "src": "5dd4cf1bee1b",
+      "ja": "ちょっとましになった。",
+      "status": "Machine"
+    },
+    {
+      "id": 358727788,
+      "src": "7f8f413af7e8",
+      "ja": "お願い、水が出て。",
+      "status": "Machine"
+    },
+    {
+      "id": 358727789,
+      "src": "74a47b045969",
+      "ja": "やっぱりね。",
+      "status": "Machine"
+    },
+    {
+      "id": 358727791,
+      "src": "1dba5b168079",
+      "ja": "うわ、気持ち悪い。",
+      "status": "Machine"
+    },
+    {
+      "id": 358727792,
+      "src": "98ca8178bc8a",
+      "ja": "ふう。",
+      "status": "Machine"
+    },
+    {
+      "id": 358727793,
+      "src": "7aa243c735d8",
+      "ja": "あれ、何？",
+      "status": "Machine"
+    },
+    {
+      "id": 358727794,
+      "src": "0bb30f0729b0",
+      "ja": "うえっ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358727795,
+      "src": "49e56d29b268",
+      "ja": "{HappyA}気をつけるんだぞ。自分の荷物から目を離すなよ。{HappyA}俺たちはすぐ隣にいるからな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358727796,
+      "src": "d59b37651ec7",
+      "ja": "{FearA}{Body-A}中の洗面台、水が出るといいな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358727797,
+      "src": "f15fa89cbdc4",
+      "ja": "{FearA}……誰かいる？",
+      "status": "Machine"
+    },
+    {
+      "id": 358727799,
+      "src": "ac378fe7d361",
+      "ja": "これ、わたし？",
+      "status": "Machine"
+    },
+    {
+      "id": 358727800,
+      "src": "38a6de77fce1",
+      "ja": "あっ、クソッ！",
+      "status": "Machine"
+    },
+    {
+      "id": 358727801,
+      "src": "31fd57427a6a",
+      "ja": "こんなことしなくていいでしょ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358727802,
+      "src": "1b4b8e48f44f",
+      "ja": "{AngryB}ふざけてないんだよ！\u3000ほら！",
+      "status": "Machine"
+    },
+    {
+      "id": 358727804,
+      "src": "c5ab99fcb16a",
+      "ja": "……ああ、そんな……オミッド。オミッド、聞こえる？\u3000……オミッド。",
+      "status": "Machine"
+    },
+    {
+      "id": 358727805,
+      "src": "518421b4c850",
+      "ja": "……ああ、なんてこと……オミッド。",
+      "status": "Machine"
+    },
+    {
+      "id": 358727806,
+      "src": "534bead68fe2",
+      "ja": "{HappyA}{Body-A}よかった、誰もいない。",
+      "status": "Machine"
+    },
+    {
+      "id": 358727807,
+      "src": "5d784d631329",
+      "ja": "{HappyA}{Body-A}これなら、安心してさっぱりできそう。",
+      "status": "Machine"
+    },
+    {
+      "id": 358727808,
+      "src": "b91bd9a9a0b1",
+      "ja": "オミッドっていい名前だよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358727809,
+      "src": "3136fae8ecf7",
+      "ja": "二人で決めたほうがいいよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358727810,
+      "src": "e000893d8fac",
+      "ja": "女の子だったら？",
+      "status": "Machine"
+    },
+    {
+      "id": 358727811,
+      "src": "51acfacf09a7",
+      "ja": "{AngryA}動くな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358727812,
+      "src": "5062aae1bb6f",
+      "ja": "{SadA}このまま行って。",
+      "status": "Machine"
+    },
+    {
+      "id": 358727813,
+      "src": "e8ef96bdeaa6",
+      "ja": "このまま行って。",
+      "status": "Machine"
+    },
+    {
+      "id": 358727814,
+      "src": "419fdc88a0de",
+      "ja": "{AngryA}いいから、よこしな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358727818,
+      "src": "22ddee488cda",
+      "ja": "個室",
+      "status": "Machine"
+    },
+    {
+      "id": 358727819,
+      "src": "fd6e1a5b108f",
+      "ja": "落書き",
+      "status": "Machine"
+    },
+    {
+      "id": 358727820,
+      "src": "35d866910e25",
+      "ja": "洗面台",
+      "status": "Machine"
+    },
+    {
+      "id": 358727821,
+      "src": "31243659e27e",
+      "ja": "水のボトル",
+      "status": "Machine"
+    },
+    {
+      "id": 358727822,
+      "src": "e00246bf2593",
+      "ja": "蛇口",
+      "status": "Machine"
+    },
+    {
+      "id": 358727823,
+      "src": "b951177feffc",
+      "ja": "［帽子を渡す］",
+      "status": "Machine"
+    },
+    {
+      "id": 358727824,
+      "src": "df96faba2a4a",
+      "ja": "大丈夫か――",
+      "status": "Machine"
+    },
+    {
+      "id": 358727825,
+      "src": "c8b656c58597",
+      "ja": "がらくた。がらくた。がらくた。",
+      "status": "Machine"
+    },
+    {
+      "id": 358727826,
+      "src": "a2f589ce22e3",
+      "ja": "がらくたばっかじゃん。",
+      "status": "Machine"
+    },
+    {
+      "id": 358727827,
+      "src": "0be9fc5858c6",
+      "ja": "クソ。クソ。どれもこれもクソ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358727828,
+      "src": "259f140def30",
+      "ja": "なんでいいもん、何一つ持ってないわけ？",
+      "status": "Machine"
+    },
+    {
+      "id": 358727829,
+      "src": "7b9fb3620942",
+      "ja": "前に捕まえた奴らとは大違い。",
+      "status": "Machine"
+    },
+    {
+      "id": 358727830,
+      "src": "0a7e5137c7cf",
+      "ja": "これ、あんたのパパ？",
+      "status": "Machine"
+    },
+    {
+      "id": 358727831,
+      "src": "8d0c0befdd80",
+      "ja": "マヌケ面。",
+      "status": "Machine"
+    },
+    {
+      "id": 358727832,
+      "src": "2534e70e37ff",
+      "ja": "いかにも腰抜けって顔。あんたが何も持ってないわけだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358727838,
+      "src": "d489f67dd320",
+      "ja": "あいつら、いいもんをどっさり持ってたのにさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358727839,
+      "src": "df0254168569",
+      "ja": "あれは大物だった。",
+      "status": "Machine"
+    },
+    {
+      "id": 358727840,
+      "src": "90d8437b9bd1",
+      "ja": "あんたなんか、ただのザコ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358727841,
+      "src": "23b9ec34ebe1",
+      "ja": "泣くの、ザコ？",
+      "status": "Machine"
+    },
+    {
+      "id": 358727842,
+      "src": "45c23087f51e",
+      "ja": "いいもん、何も持ってないじゃん。",
+      "status": "Machine"
+    },
+    {
+      "id": 358727844,
+      "src": "ece692b0345b",
+      "ja": "クレメンタイン？\u3000ちょっと手を貸して？",
+      "status": "Machine"
+    },
+    {
+      "id": 358727846,
+      "src": "9056b3a4132a",
+      "ja": "それで全部だよ。",
+      "status": "Machine"
+    }
+  ]
+}

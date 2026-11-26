@@ -1,0 +1,1873 @@
+{
+  "schema": 1,
+  "set": "WalkingDeadM103",
+  "landb": "env_johnshouseinteriorupstairs_freewalk_english.landb",
+  "entries": [
+    {
+      "id": 373751454,
+      "src": "8da5fadeebb3",
+      "ja": "2班と3班から連絡あり。今、道に出るところ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373752019,
+      "src": "51314b94c042",
+      "ja": "{SadB}ここはね、えっと、{HappyA}ぼくのとりでなんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373752020,
+      "src": "818481e8131c",
+      "ja": "{AngryA}悪いものは、全部入ってこられないんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373752022,
+      "src": "39419ee5f0bf",
+      "ja": "{HappyA}枕と毛布を、{HappyB}壁に立てかけたんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373752031,
+      "src": "178873621438",
+      "ja": "{InquireA}すごく頑丈そうだね。",
+      "status": "Machine"
+    },
+    {
+      "id": 373752048,
+      "src": "1c6d953db51c",
+      "ja": "{SadB}あいつら、{ThinkingA}怖いよね？",
+      "status": "Machine"
+    },
+    {
+      "id": 373752055,
+      "src": "02360faaed31",
+      "ja": "{SternB}怪物なんか怖くない。",
+      "status": "Machine"
+    },
+    {
+      "id": 373752056,
+      "src": "f92af6916fe7",
+      "ja": "{SmugA}怪物のほうが私を怖がるんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373752059,
+      "src": "12aa2dc3d5af",
+      "ja": "{InquireA}怖がるのは{HappyA}普通のことだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373752060,
+      "src": "18f0ea444eb2",
+      "ja": "{WorryA}誰だって、{SadA}怖くなるときはある。",
+      "status": "Machine"
+    },
+    {
+      "id": 373752396,
+      "src": "5c8aa9ba535a",
+      "ja": "{AngryA}人が……{FearC}ほかの人を食べると、そうなっちゃうんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373752400,
+      "src": "87e05746bd47",
+      "ja": "{FearB}おばあちゃんが{SadB}教えてくれたの。",
+      "status": "Machine"
+    },
+    {
+      "id": 373752547,
+      "src": "0e71303b4bba",
+      "ja": "見る",
+      "status": "Machine"
+    },
+    {
+      "id": 373752560,
+      "src": "0e71303b4bba",
+      "ja": "見る",
+      "status": "Machine"
+    },
+    {
+      "id": 373752563,
+      "src": "0e71303b4bba",
+      "ja": "見る",
+      "status": "Machine"
+    },
+    {
+      "id": 373752610,
+      "src": "eb40cc16ca01",
+      "ja": "{SchemeA}ジェームズ・フェアバンクス……{InquireA}アレックス・フェアバンクス……",
+      "status": "Machine"
+    },
+    {
+      "id": 373752654,
+      "src": "d0e0aa103db6",
+      "ja": "{SadB}あいつら、すごくうるさいの。{ThinkingA}夜になっても。",
+      "status": "Machine"
+    },
+    {
+      "id": 373752752,
+      "src": "136af968c0c3",
+      "ja": "{ThinkingA}本当？",
+      "status": "Machine"
+    },
+    {
+      "id": 373752843,
+      "src": "fbf247e43d37",
+      "ja": "ドア",
+      "status": "Machine"
+    },
+    {
+      "id": 373752852,
+      "src": "a56350b4daf1",
+      "ja": "背比べの印",
+      "status": "Machine"
+    },
+    {
+      "id": 373752855,
+      "src": "903795258a5c",
+      "ja": "たんす",
+      "status": "Machine"
+    },
+    {
+      "id": 373752860,
+      "src": "f75c31fd359e",
+      "ja": "ジョンの部屋",
+      "status": "Machine"
+    },
+    {
+      "id": 373752862,
+      "src": "2c89aa425ed6",
+      "ja": "グレッグの部屋",
+      "status": "Machine"
+    },
+    {
+      "id": 373752864,
+      "src": "0e71303b4bba",
+      "ja": "見る",
+      "status": "Machine"
+    },
+    {
+      "id": 373752869,
+      "src": "042188e77f86",
+      "ja": "ドリームキャッチャー",
+      "status": "Machine"
+    },
+    {
+      "id": 373752870,
+      "src": "2c89aa425ed6",
+      "ja": "グレッグの部屋",
+      "status": "Machine"
+    },
+    {
+      "id": 373752879,
+      "src": "aa8f3790a6a1",
+      "ja": "階段",
+      "status": "Machine"
+    },
+    {
+      "id": 373752880,
+      "src": "9c3f76cc46e9",
+      "ja": "1階へ行く",
+      "status": "Machine"
+    },
+    {
+      "id": 373752943,
+      "src": "adef9610303d",
+      "ja": "サムにはあんたが必要だよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373752950,
+      "src": "bff522a8a7ce",
+      "ja": "サムを説得して連れ出して。",
+      "status": "Machine"
+    },
+    {
+      "id": 373752952,
+      "src": "c5916083496e",
+      "ja": "{WorryA}サムを説得して{WorryB}ここから連れ出せるのは、あんただけだよ。{AngryA}話してみて。",
+      "status": "Machine"
+    },
+    {
+      "id": 373753128,
+      "src": "9ea5035bbed6",
+      "ja": "{HappyA}だいぶ前にサムがくれたんだ。{SadB}あたしを元気づけようと思ったみたい。",
+      "status": "Machine"
+    },
+    {
+      "id": 373753129,
+      "src": "77a119966406",
+      "ja": "{DisgustA}クソダサい。{HappyA}でしょ？",
+      "status": "Machine"
+    },
+    {
+      "id": 373753135,
+      "src": "e23eefc3dd90",
+      "ja": "確かに、かなりダサい。",
+      "status": "Machine"
+    },
+    {
+      "id": 373753136,
+      "src": "7de12770f101",
+      "ja": "けっこう好き。",
+      "status": "Machine"
+    },
+    {
+      "id": 373753137,
+      "src": "bb7f7f50130a",
+      "ja": "元気づけるって、何かあったの？",
+      "status": "Machine"
+    },
+    {
+      "id": 373753140,
+      "src": "0891c931e2f5",
+      "ja": "{DoubtA}こういう変てこなガラクタ、{SmugB}けっこう好きなんだよね。",
+      "status": "Machine"
+    },
+    {
+      "id": 373753141,
+      "src": "1900aac0aecc",
+      "ja": "{HappyA}そんなふうには見えなかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 373753142,
+      "src": "0e648dd50a6b",
+      "ja": "{HappyB}うわ、クソ意外。",
+      "status": "Machine"
+    },
+    {
+      "id": 373753143,
+      "src": "96b1a9a34dc0",
+      "ja": "{SchemeA}相当ダサいね。",
+      "status": "Machine"
+    },
+    {
+      "id": 373753144,
+      "src": "43f9aab676e3",
+      "ja": "{DisgustA}だよね。",
+      "status": "Machine"
+    },
+    {
+      "id": 373753152,
+      "src": "d598da369aab",
+      "ja": "{HappyB}だってさ……ありえないでしょ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373753153,
+      "src": "d3d3e9ba56ab",
+      "ja": "{DisgustA}このダジャレ、ひどすぎ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373753195,
+      "src": "d2f1e6534478",
+      "ja": "{FearA}出ていったら、後悔することになる。{AngryA}私にはわかる。",
+      "status": "Machine"
+    },
+    {
+      "id": 373753198,
+      "src": "36fa7e1051f1",
+      "ja": "{ThinkingA}あたしもサムにそう言ったよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373753200,
+      "src": "0bf684569775",
+      "ja": "{HappyA}うん、{ThinkingA}あたしもこれには言葉が出ない。",
+      "status": "Machine"
+    },
+    {
+      "id": 373753217,
+      "src": "0748bdca3b6d",
+      "ja": "{WorriedA}もう言ってみたよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373753222,
+      "src": "680eb0661892",
+      "ja": "{SadA}あたしが同じように{SadB}守ってあげられるかは、わかんない。",
+      "status": "Machine"
+    },
+    {
+      "id": 373753223,
+      "src": "e58710e5f5cd",
+      "ja": "{WorriedA}フェアバンクス家はあたしを守ってくれた。{ThinkingA}でも……",
+      "status": "Machine"
+    },
+    {
+      "id": 373753438,
+      "src": "1a41516a8258",
+      "ja": "へえ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373753440,
+      "src": "c317fc8c6488",
+      "ja": "{ThinkingA}なんで{AngryA}サムは、ここで{AngryB}弟たちを守れるなんて思ってるんだろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373753578,
+      "src": "b7498661f208",
+      "ja": "{SadA}でも……{HappyA}気持ちはうれしかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 373753611,
+      "src": "4a1c8481b760",
+      "ja": "すごく頑丈そう。",
+      "status": "Machine"
+    },
+    {
+      "id": 373753612,
+      "src": "bf5c33fc8e0b",
+      "ja": "残念だけど、これじゃ守れない。",
+      "status": "Machine"
+    },
+    {
+      "id": 373753614,
+      "src": "600bdcc047c9",
+      "ja": "守ってくれなきゃだめなの。あいつらがいるから。",
+      "status": "Machine"
+    },
+    {
+      "id": 373753615,
+      "src": "298f84265630",
+      "ja": "きっと、ずっとちゃんと守ってくれてたんだね。よかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 373753616,
+      "src": "0cc26a4cbed1",
+      "ja": "すてきだね。でも……外にいるものからは守ってくれない。",
+      "status": "Machine"
+    },
+    {
+      "id": 373753622,
+      "src": "1f15c85a8680",
+      "ja": "ここにいれば、何にもやられないんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373753623,
+      "src": "5008b94994fc",
+      "ja": "あいつらにだって。",
+      "status": "Machine"
+    },
+    {
+      "id": 373753624,
+      "src": "69ac6056c98f",
+      "ja": "そうなの？\u3000それは初めて聞いた。",
+      "status": "Machine"
+    },
+    {
+      "id": 373753625,
+      "src": "6222bd7ceaea",
+      "ja": "あいつらのほうが私を怖がってる。",
+      "status": "Machine"
+    },
+    {
+      "id": 373753626,
+      "src": "32988c8fd772",
+      "ja": "誰だって怖くなる。",
+      "status": "Machine"
+    },
+    {
+      "id": 373753627,
+      "src": "07b5f1a80d2c",
+      "ja": "うん、私も怖い。",
+      "status": "Machine"
+    },
+    {
+      "id": 373753628,
+      "src": "4750693e608d",
+      "ja": "秘密を教えてあげる。私もときどき、あいつらが怖くなるんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373753629,
+      "src": "1b6b3a152cca",
+      "ja": "本当？",
+      "status": "Machine"
+    },
+    {
+      "id": 373753632,
+      "src": "8fc319af298a",
+      "ja": "パパはどこ？",
+      "status": "Machine"
+    },
+    {
+      "id": 373753638,
+      "src": "6afb9130a0f0",
+      "ja": "お父さんは……死んだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373753639,
+      "src": "f16b74750f2d",
+      "ja": "悪い人がお父さんを傷つけた。",
+      "status": "Machine"
+    },
+    {
+      "id": 373753640,
+      "src": "ccfec707b159",
+      "ja": "お父さんは今、来られないんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373753641,
+      "src": "65e16dc795e6",
+      "ja": "お父さんは来ない。お父さんは……死んだんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373753642,
+      "src": "2514bf5ff1e2",
+      "ja": "えっ！？",
+      "status": "Machine"
+    },
+    {
+      "id": 373753643,
+      "src": "ce6d63704eed",
+      "ja": "外で撃たれたんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373753644,
+      "src": "8bf99da93871",
+      "ja": "ときどき……ひどいことが起きる。それは、どうすることもできないんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373753648,
+      "src": "c7bb00df0b31",
+      "ja": "本当にごめんね、アレックス……ひどいことが起きたんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373753651,
+      "src": "2514bf5ff1e2",
+      "ja": "えっ！？",
+      "status": "Machine"
+    },
+    {
+      "id": 373753652,
+      "src": "1d65ee3ab03d",
+      "ja": "それをやった悪い人は、私たちが捕まえた。",
+      "status": "Machine"
+    },
+    {
+      "id": 373753655,
+      "src": "41b2a99b3b6f",
+      "ja": "嘘だ！！\u3000信じない。",
+      "status": "Machine"
+    },
+    {
+      "id": 373753656,
+      "src": "223091ace850",
+      "ja": "パパに会いたい！",
+      "status": "Machine"
+    },
+    {
+      "id": 373753658,
+      "src": "90970a438943",
+      "ja": "お父さんは何も感じなかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 373753659,
+      "src": "f93de59e3b10",
+      "ja": "やった人は捕まえた。",
+      "status": "Machine"
+    },
+    {
+      "id": 373753661,
+      "src": "41a43510c84b",
+      "ja": "あっという間だった。本当だよ、お父さんは何も感じなかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 373753667,
+      "src": "fbeb29e563e6",
+      "ja": "なんで何も言ってくれないの？",
+      "status": "Machine"
+    },
+    {
+      "id": 373753688,
+      "src": "41b2a99b3b6f",
+      "ja": "嘘だ！！\u3000信じない。",
+      "status": "Machine"
+    },
+    {
+      "id": 373753689,
+      "src": "706bb3a7858d",
+      "ja": "どうすることもできない。",
+      "status": "Machine"
+    },
+    {
+      "id": 373753708,
+      "src": "8be0cc2bf938",
+      "ja": "私が守る。",
+      "status": "Machine"
+    },
+    {
+      "id": 373753709,
+      "src": "9dd3cc437ed8",
+      "ja": "ずっと先の話だよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373753710,
+      "src": "3e2cefcdce48",
+      "ja": "残念だけど、そうだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373753711,
+      "src": "77f8343dbc4e",
+      "ja": "ううん。私が守る。外にいる何にも、傷つけさせない。",
+      "status": "Machine"
+    },
+    {
+      "id": 373753714,
+      "src": "97d5f5a579e7",
+      "ja": "ずっと、ずっと先の話だよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373753718,
+      "src": "8c306f5681ff",
+      "ja": "この世界がどうなってるか、知っておかなきゃいけない。いい？",
+      "status": "Machine"
+    },
+    {
+      "id": 373753720,
+      "src": "35e6d0bcc09d",
+      "ja": "ぼくも、なっちゃうんだね？",
+      "status": "Machine"
+    },
+    {
+      "id": 373753742,
+      "src": "c753620cf351",
+      "ja": "なんでパパ、まだ迎えに来てくれないの？",
+      "status": "Machine"
+    },
+    {
+      "id": 373753848,
+      "src": "9f3cafee976b",
+      "ja": "きれいな曲だね。",
+      "status": "Machine"
+    },
+    {
+      "id": 373753850,
+      "src": "3a63bbd1e07a",
+      "ja": "隠れてちゃだめ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373753851,
+      "src": "de13da0e2332",
+      "ja": "その曲、好きだな。きれいだね。",
+      "status": "Machine"
+    },
+    {
+      "id": 373753852,
+      "src": "977a6053801d",
+      "ja": "パパがくれたの。外の……化け物の声を聞かなくていいように。",
+      "status": "Machine"
+    },
+    {
+      "id": 373753853,
+      "src": "8652db7f511a",
+      "ja": "とりでの中にいれば、ぼくは安全なんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373753854,
+      "src": "c82d32e4cd76",
+      "ja": "怖いのはわかる。でも、隠れてちゃだめ。そのほうが、悪いものがもっと怖く思えるから。",
+      "status": "Machine"
+    },
+    {
+      "id": 373753862,
+      "src": "e7f28e90c686",
+      "ja": "悪い人が来て、お父さんを傷つけた。その人が……お父さんを撃ったんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373753882,
+      "src": "bc74e59ddd3c",
+      "ja": "パパは……あいつらになっちゃったの？",
+      "status": "Machine"
+    },
+    {
+      "id": 373753883,
+      "src": "dbec2963b2d8",
+      "ja": "そうなるんでしょ？",
+      "status": "Machine"
+    },
+    {
+      "id": 373753884,
+      "src": "8ecd978c1f46",
+      "ja": "なっちゃったんだよね？",
+      "status": "Machine"
+    },
+    {
+      "id": 373753886,
+      "src": "1f6874dd7ccb",
+      "ja": "ううん。頭を撃たれたんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373753887,
+      "src": "0c20907af886",
+      "ja": "お父さんはお父さんのまま。",
+      "status": "Machine"
+    },
+    {
+      "id": 373753888,
+      "src": "dfd1c59d63e9",
+      "ja": "そんなこと考えないで。",
+      "status": "Machine"
+    },
+    {
+      "id": 373753889,
+      "src": "3bb015aa43dc",
+      "ja": "人が死んだら、ここに弾を撃ち込むか、尖った物を刺すんだ。そうすれば、ウォーカーにならない。わかった？",
+      "status": "Machine"
+    },
+    {
+      "id": 373753891,
+      "src": "43125e7c2569",
+      "ja": "ううん。頭を撃たれたんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373753893,
+      "src": "bec45facd92e",
+      "ja": "ううん、お父さんはあいつらになってない。お父さんは、お父さんのままだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373753894,
+      "src": "c18faf1df2f0",
+      "ja": "とにかく、前に進み続けるしかない。やるべきことは、それだけ。ほかのことはどうでもいいんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373753895,
+      "src": "2c92091b9d19",
+      "ja": "ううん、そんなこと考えないで。",
+      "status": "Machine"
+    },
+    {
+      "id": 373753903,
+      "src": "16f5266eb4d7",
+      "ja": "守ってくれないの？",
+      "status": "Machine"
+    },
+    {
+      "id": 373753905,
+      "src": "8c2b6406f08b",
+      "ja": "ぼくも、そうなっちゃうの？",
+      "status": "Machine"
+    },
+    {
+      "id": 373753906,
+      "src": "0ef74675bc9c",
+      "ja": "ぼくも死んで……あいつらになっちゃうの？",
+      "status": "Machine"
+    },
+    {
+      "id": 373753911,
+      "src": "ea5645a8fb9b",
+      "ja": "本当……？",
+      "status": "Machine"
+    },
+    {
+      "id": 373753916,
+      "src": "af30385c220a",
+      "ja": "パパはどこにいるの？",
+      "status": "Machine"
+    },
+    {
+      "id": 373753918,
+      "src": "ee3a0ca0f7f7",
+      "ja": "外にいる怪物の正体、ぼく知ってるんだ……ウェンディゴだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373753919,
+      "src": "85fec70372b0",
+      "ja": "うん。",
+      "status": "Machine"
+    },
+    {
+      "id": 373753921,
+      "src": "79b07798138f",
+      "ja": "でも、パパはあいつらなんか怖くないんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373753923,
+      "src": "2d4b83d4888a",
+      "ja": "パパがいい！",
+      "status": "Machine"
+    },
+    {
+      "id": 373753924,
+      "src": "6b63ed663095",
+      "ja": "アレックス……",
+      "status": "Machine"
+    },
+    {
+      "id": 373753925,
+      "src": "d2408849d3d5",
+      "ja": "ぼく……パパに会いたい……グレッグに帰ってきてほしい……全部、元どおりになってほしいよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373753926,
+      "src": "d2408849d3d5",
+      "ja": "ぼく……パパに会いたい……グレッグに帰ってきてほしい……全部、元どおりになってほしいよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373753928,
+      "src": "58cae2f44280",
+      "ja": "元に戻せたらいいのに。",
+      "status": "Machine"
+    },
+    {
+      "id": 373753930,
+      "src": "1e5dece7aaf4",
+      "ja": "元には戻らない。",
+      "status": "Machine"
+    },
+    {
+      "id": 373753933,
+      "src": "26d1dde88677",
+      "ja": "グレッグは……あのとき、グレッグは……あいつらになっちゃったの？",
+      "status": "Machine"
+    },
+    {
+      "id": 373753935,
+      "src": "d8c2d92a8eb9",
+      "ja": "グレッグはグレッグのまま。",
+      "status": "Machine"
+    },
+    {
+      "id": 373753938,
+      "src": "1f2c4cf00224",
+      "ja": "ううん。お兄ちゃんはあいつらになってない。グレッグはグレッグのままだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373753939,
+      "src": "c18faf1df2f0",
+      "ja": "とにかく、前に進み続けるしかない。やるべきことは、それだけ。ほかのことはどうでもいいんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373753940,
+      "src": "2c92091b9d19",
+      "ja": "ううん、そんなこと考えないで。",
+      "status": "Machine"
+    },
+    {
+      "id": 373753941,
+      "src": "dfd1c59d63e9",
+      "ja": "そんなこと考えないで。",
+      "status": "Machine"
+    },
+    {
+      "id": 373753943,
+      "src": "36e5e7041f5e",
+      "ja": "この部屋、お父さんが考えたの？",
+      "status": "Machine"
+    },
+    {
+      "id": 373753944,
+      "src": "371ea90f39c1",
+      "ja": "これ、お父さんが考えたの？",
+      "status": "Machine"
+    },
+    {
+      "id": 373753945,
+      "src": "201f22cdc363",
+      "ja": "大丈夫？",
+      "status": "Machine"
+    },
+    {
+      "id": 373753946,
+      "src": "b074db7e9fd8",
+      "ja": "ここにいて、大丈夫？",
+      "status": "Machine"
+    },
+    {
+      "id": 373753947,
+      "src": "779444815f5d",
+      "ja": "さっきは怖かったよね。お姉ちゃんをあんなふうに連れてきて。でも、もう大丈夫だから――",
+      "status": "Machine"
+    },
+    {
+      "id": 373753948,
+      "src": "01093cc51fba",
+      "ja": "ここにいれば、何にもやられないもん。",
+      "status": "Machine"
+    },
+    {
+      "id": 373753949,
+      "src": "a965d1033a29",
+      "ja": "うん、パパがいつもぼくを守ってくれるの。だから、ぼくには絶対に何も起きないんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373753954,
+      "src": "736af8b6963a",
+      "ja": "こんなの、ひどいよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373753955,
+      "src": "2887af555a2e",
+      "ja": "私も、元に戻せたらって思う。いつも思ってるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373753956,
+      "src": "22668141fa91",
+      "ja": "お兄ちゃんを連れて帰れなくて、ごめんね。",
+      "status": "Machine"
+    },
+    {
+      "id": 373753957,
+      "src": "5eb1b9e6416e",
+      "ja": "お兄ちゃんのこと、ごめんね。",
+      "status": "Machine"
+    },
+    {
+      "id": 373753958,
+      "src": "b834bd500ec6",
+      "ja": "ごめんね……",
+      "status": "Machine"
+    },
+    {
+      "id": 373753960,
+      "src": "22668141fa91",
+      "ja": "お兄ちゃんを連れて帰れなくて、ごめんね。",
+      "status": "Machine"
+    },
+    {
+      "id": 373753961,
+      "src": "a8466cfafc7a",
+      "ja": "わかってる、わかってる。でも、そういうふうにはいかないんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373753962,
+      "src": "b762aaf54d1a",
+      "ja": "グレッグに起きたことは、変えられない。",
+      "status": "Machine"
+    },
+    {
+      "id": 373753964,
+      "src": "dbec2963b2d8",
+      "ja": "そうなるんでしょ？",
+      "status": "Machine"
+    },
+    {
+      "id": 373753965,
+      "src": "8ecd978c1f46",
+      "ja": "なっちゃったんだよね？",
+      "status": "Machine"
+    },
+    {
+      "id": 373753966,
+      "src": "93778c1d8c09",
+      "ja": "うん、なった。でも……そのままにはさせなかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 373753972,
+      "src": "c59a74204cda",
+      "ja": "うん。でも、もう違う。",
+      "status": "Machine"
+    },
+    {
+      "id": 373753990,
+      "src": "be30585be2e2",
+      "ja": "人はみんな、死んだらウォーカーになるんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373754001,
+      "src": "1401d8bed542",
+      "ja": "{SadB}あの子たちを{FearA}傷つけたいわけじゃない。",
+      "status": "Machine"
+    },
+    {
+      "id": 373754004,
+      "src": "bc3cdcc4746d",
+      "ja": "{AngryA}ジェームズとアレックスを{WorryA}置いていっちゃだめ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373754005,
+      "src": "1bc489fd06e1",
+      "ja": "{AngryB}あの子たちは今日、{AngryA}もう十分すぎるほど失った。",
+      "status": "Machine"
+    },
+    {
+      "id": 373754006,
+      "src": "2b17ebb814d1",
+      "ja": "{SadA}わかってる、{SadB}わかってるよ……",
+      "status": "Machine"
+    },
+    {
+      "id": 373754007,
+      "src": "85e118753a35",
+      "ja": "{SadA}じゃあ、残って。{SternB}サムにはあんたが必要だよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373754008,
+      "src": "6a6b97191e51",
+      "ja": "{AngryB}もう一度話して。{RageA}サムはすぐ逃げられるようにしておかないと。{AngryA}子どもたちもね。",
+      "status": "Machine"
+    },
+    {
+      "id": 373754009,
+      "src": "b7498661f208",
+      "ja": "{SadA}でも……{HappyA}気持ちはうれしかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 373754016,
+      "src": "52858613b6f3",
+      "ja": "その人は、もう誰も傷つけられない。",
+      "status": "Machine"
+    },
+    {
+      "id": 373754019,
+      "src": "6120d3b92e42",
+      "ja": "［アレックスを抱きしめる］",
+      "status": "Machine"
+    },
+    {
+      "id": 373754024,
+      "src": "45cb7ad88683",
+      "ja": "{DoubtA}サムが元気づけようとしたのは、{SadA}何があったから？",
+      "status": "Machine"
+    },
+    {
+      "id": 373754037,
+      "src": "767efee8501c",
+      "ja": "ぼく、ここから出ないもん。",
+      "status": "Machine"
+    },
+    {
+      "id": 373754039,
+      "src": "d1f7a5286c1a",
+      "ja": "とりでを見せてくれて、ありがとう。",
+      "status": "Machine"
+    },
+    {
+      "id": 373754041,
+      "src": "ff993fa97f34",
+      "ja": "父さんを送る言葉を言うとき、あの子にもそばにいてほしいんだ……",
+      "status": "Machine"
+    },
+    {
+      "id": 373754045,
+      "src": "9802a36dd057",
+      "ja": "クローゼットの中にいる。",
+      "status": "Machine"
+    },
+    {
+      "id": 373754048,
+      "src": "24066b6782ca",
+      "ja": "ノーマがこっちに向かってる――いつ何が起きてもおかしくない。",
+      "status": "Machine"
+    },
+    {
+      "id": 373754070,
+      "src": "6c5400bbf52d",
+      "ja": "ジョンのことを話した。",
+      "status": "Machine"
+    },
+    {
+      "id": 373754074,
+      "src": "f6f6e6eec36a",
+      "ja": "ありがと、迎えに行ってくる。",
+      "status": "Machine"
+    },
+    {
+      "id": 373754077,
+      "src": "e255d0ccad3e",
+      "ja": "クローゼットに隠れてるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373754078,
+      "src": "3a2a7354af3c",
+      "ja": "私……じゃあ、様子を見てこなきゃ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373754079,
+      "src": "64a0bbd6d856",
+      "ja": "あの子なら「とりで」の中にいるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373754081,
+      "src": "db94ce9a7041",
+      "ja": "アレックスがお父さんのことを聞いてきた。",
+      "status": "Machine"
+    },
+    {
+      "id": 373754082,
+      "src": "e1bbfd2a696c",
+      "ja": "えっ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373754084,
+      "src": "8aba39e9045b",
+      "ja": "だから……何があったか話した。",
+      "status": "Machine"
+    },
+    {
+      "id": 373754085,
+      "src": "59dd612d3c7c",
+      "ja": "何て言えばいいか、わからなかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 373754086,
+      "src": "db94ce9a7041",
+      "ja": "アレックスがお父さんのことを聞いてきた。",
+      "status": "Machine"
+    },
+    {
+      "id": 373754090,
+      "src": "64a0bbd6d856",
+      "ja": "あの子なら「とりで」の中にいるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373754092,
+      "src": "f1a9d1a23587",
+      "ja": "外で合流でいい？",
+      "status": "Machine"
+    },
+    {
+      "id": 373754095,
+      "src": "2dee24e3b962",
+      "ja": "人が死んだら、ここに弾を撃ち込むか、尖った物を刺すんだ。そうすれば、もうウェンディゴじゃなくなる。わかった？",
+      "status": "Machine"
+    },
+    {
+      "id": 373754096,
+      "src": "81eeddd90855",
+      "ja": "ねえ、ペイジ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373754102,
+      "src": "c6a666b76609",
+      "ja": "特に、あの……化け物なんかには。",
+      "status": "Machine"
+    },
+    {
+      "id": 373754103,
+      "src": "b59fe91f2252",
+      "ja": "でも、パパが……パパが言ったもん。ここにいれば、あの化け物にはやられないって。",
+      "status": "Machine"
+    },
+    {
+      "id": 373754114,
+      "src": "3731bd145224",
+      "ja": "二人とも、本当に幸せそう。",
+      "status": "Machine"
+    },
+    {
+      "id": 373754146,
+      "src": "f58c63d069e7",
+      "ja": "{AngryA}どうせ、もともとここの人間じゃないし。{WorriedA}あんたと同じで。",
+      "status": "Machine"
+    },
+    {
+      "id": 373754149,
+      "src": "3c7394697831",
+      "ja": "ジェームズとアレックスを置いていっちゃだめ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373754172,
+      "src": "c8ac7dce03b1",
+      "ja": "どういう意味？",
+      "status": "Machine"
+    },
+    {
+      "id": 373754179,
+      "src": "a2ed3a40e472",
+      "ja": "出ていく理由は、それじゃない。",
+      "status": "Machine"
+    },
+    {
+      "id": 373754181,
+      "src": "566f38bbf15f",
+      "ja": "{AngryB}他人の人生に転がり込んだ居候ってこと。",
+      "status": "Machine"
+    },
+    {
+      "id": 373754182,
+      "src": "7fa85565b67c",
+      "ja": "ここはあんたの家だよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373754183,
+      "src": "3a7ff328796a",
+      "ja": "{AngryA}そこは、あたしたちの共通点だね。",
+      "status": "Machine"
+    },
+    {
+      "id": 373754184,
+      "src": "002e98841bad",
+      "ja": "{WorriedA}気を悪くさせるつもりはなかったんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373754186,
+      "src": "1f11d219d27d",
+      "ja": "{InquireA}ここはあんたの家だよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373754187,
+      "src": "6311ed2caef2",
+      "ja": "{AngryA}ここが{AngryB}あたしの家だったことなんて、一度もない。",
+      "status": "Machine"
+    },
+    {
+      "id": 373754189,
+      "src": "501a8cd4c776",
+      "ja": "{SchemeB}どういう意味？\u3000私と同じって。",
+      "status": "Machine"
+    },
+    {
+      "id": 373754192,
+      "src": "8a2df0d372d2",
+      "ja": "{SchemeB}でも、出ていく理由はそれじゃないでしょ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373754193,
+      "src": "66d94e6d9e26",
+      "ja": "{FearA}まあ、{AngryB}それも理由の一つ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373754209,
+      "src": "f762f466d111",
+      "ja": "{DisgustA}あの人たちは、あたしをここにいさせてくれて、{ThinkingA}ごっこ遊びに付き合ってくれた……",
+      "status": "Machine"
+    },
+    {
+      "id": 373754210,
+      "src": "be3ae6af9d30",
+      "ja": "{FearA}本当の人生なんて、{SadC}とっくの昔に捨ててきた。",
+      "status": "Machine"
+    },
+    {
+      "id": 373754211,
+      "src": "6f4d266e1497",
+      "ja": "{SadB}逃げ続けるのがどういうことか、わかってる。{ThinkingA}何からだろうとね。{AngryB}人生のほとんどを、{SadA}そうやって過ごしてきたから。",
+      "status": "Machine"
+    },
+    {
+      "id": 373754212,
+      "src": "5cbea3b7a456",
+      "ja": "ただうつむいて……何もないふりをするんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373754214,
+      "src": "e6e8a00a2b56",
+      "ja": "手が届かない。",
+      "status": "Machine"
+    },
+    {
+      "id": 373754215,
+      "src": "9cef5641ca46",
+      "ja": "こっちだよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 373754216,
+      "src": "7fec909b661b",
+      "ja": "戻ってきて。",
+      "status": "Machine"
+    },
+    {
+      "id": 373754217,
+      "src": "6a377897229e",
+      "ja": "{SadC}手が届かない！",
+      "status": "Machine"
+    },
+    {
+      "id": 373754218,
+      "src": "a657452c24b2",
+      "ja": "{SadB}ここだよ！\u3000{SadC}こっち！",
+      "status": "Machine"
+    },
+    {
+      "id": 373754219,
+      "src": "a1b1acf2b033",
+      "ja": "{SadB}戻ってきて！\u3000{FearA}ママのところに戻ってきて。",
+      "status": "Machine"
+    },
+    {
+      "id": 373754220,
+      "src": "8faf22e5b81f",
+      "ja": "私と同じ？",
+      "status": "Machine"
+    },
+    {
+      "id": 373754227,
+      "src": "c19a76de6297",
+      "ja": "{AngryA}すぐに{AngryB}目の前から消えるから。",
+      "status": "Machine"
+    },
+    {
+      "id": 373754229,
+      "src": "835538373e69",
+      "ja": "もう一つは、ここで死にたくないから。",
+      "status": "Machine"
+    },
+    {
+      "id": 373754232,
+      "src": "9a521dda87e0",
+      "ja": "{WorriedA}自己防衛って言われればそれまでだけど、{AngryB}もうすっかり慣れてるんだ。{AngryA}さっさと逃げ出す{AngryB}潮時を見極めるのには。",
+      "status": "Machine"
+    },
+    {
+      "id": 373754233,
+      "src": "d593ac05110c",
+      "ja": "{SadB}あたしは、ただ……",
+      "status": "Machine"
+    },
+    {
+      "id": 373754234,
+      "src": "6f4d266e1497",
+      "ja": "{SadB}逃げ続けるのがどういうことか、わかってる。{ThinkingA}何からだろうとね。{AngryB}人生のほとんどを、{SadA}そうやって過ごしてきたから。",
+      "status": "Machine"
+    },
+    {
+      "id": 373754237,
+      "src": "4697cc26677e",
+      "ja": "{WorriedA}まあ、あたしに言わせりゃ、{NormalB}「いい」ダジャレなんてないけどね。",
+      "status": "Machine"
+    },
+    {
+      "id": 373754238,
+      "src": "1fad3c2c4ed9",
+      "ja": "今度、サムのクローゼットをあさってみなよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373754239,
+      "src": "0b1a15a65f21",
+      "ja": "{FearA}親がひどいけんかをしてさ……{DisgustA}あたしが知ってる中で、{WorriedA}一番ひどいやつ。{ThinkingA}警察が来て――{SadA}あたしは、とにかくあそこから逃げ出した。",
+      "status": "Machine"
+    },
+    {
+      "id": 373754240,
+      "src": "b3862342032c",
+      "ja": "{ThinkingA}とにかく、サムと話したら、{SadA}必要ならうちにいていいって言ってくれたんだ。{SadB}好きなだけいていいって。",
+      "status": "Machine"
+    },
+    {
+      "id": 373754245,
+      "src": "803d8196ce59",
+      "ja": "{AngryA}今度ばかりは、{WorriedA}それでサムが死ななきゃいいけど。",
+      "status": "Machine"
+    },
+    {
+      "id": 373754246,
+      "src": "a847f092b373",
+      "ja": "{WorriedA}でも、あの子は本当に……{AngryA}頑固だから。",
+      "status": "Machine"
+    },
+    {
+      "id": 373754256,
+      "src": "3eac49138be0",
+      "ja": "ペイジ",
+      "status": "Machine"
+    },
+    {
+      "id": 373754257,
+      "src": "aa6e6fe93b8e",
+      "ja": "卒業証書",
+      "status": "Machine"
+    },
+    {
+      "id": 373754264,
+      "src": "7fec909b661b",
+      "ja": "戻ってきて。",
+      "status": "Machine"
+    },
+    {
+      "id": 373754265,
+      "src": "9cef5641ca46",
+      "ja": "こっちだよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 373754266,
+      "src": "e6e8a00a2b56",
+      "ja": "手が届かない。",
+      "status": "Machine"
+    },
+    {
+      "id": 373754267,
+      "src": "a1b1acf2b033",
+      "ja": "{SadB}戻ってきて！\u3000{FearA}ママのところに戻ってきて。",
+      "status": "Machine"
+    },
+    {
+      "id": 373754268,
+      "src": "6a377897229e",
+      "ja": "{SadC}手が届かない！",
+      "status": "Machine"
+    },
+    {
+      "id": 373754269,
+      "src": "a657452c24b2",
+      "ja": "{SadB}ここだよ！\u3000{SadC}こっち！",
+      "status": "Machine"
+    },
+    {
+      "id": 373754270,
+      "src": "874efaacbebe",
+      "ja": "これって……音楽？",
+      "status": "Machine"
+    },
+    {
+      "id": 373754271,
+      "src": "85499bbe5342",
+      "ja": "何の音楽？",
+      "status": "Machine"
+    },
+    {
+      "id": 373754272,
+      "src": "cc52bd0153f6",
+      "ja": "あっ、いたんだ。入ってきたの、気づかなかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 373754273,
+      "src": "86246d386aa3",
+      "ja": "たいていの人は気づかない。",
+      "status": "Machine"
+    },
+    {
+      "id": 373754274,
+      "src": "d7c42600ea1c",
+      "ja": "ほら。",
+      "status": "Machine"
+    },
+    {
+      "id": 373754275,
+      "src": "51e6205df925",
+      "ja": "本当にいいの？",
+      "status": "Machine"
+    },
+    {
+      "id": 373754276,
+      "src": "94478c188507",
+      "ja": "いらない。",
+      "status": "Machine"
+    },
+    {
+      "id": 373754277,
+      "src": "6356bf8e94ce",
+      "ja": "法学の学位を取ったときのこと、覚えてる……今じゃ、大した意味もないけど。",
+      "status": "Machine"
+    },
+    {
+      "id": 373754278,
+      "src": "0ac7da550d7c",
+      "ja": "法務博士……今じゃ、何の役にも立たない。",
+      "status": "Machine"
+    },
+    {
+      "id": 373754280,
+      "src": "fa396fde6f8f",
+      "ja": "手紙を読む",
+      "status": "Machine"
+    },
+    {
+      "id": 373754281,
+      "src": "eacbe5df7fea",
+      "ja": "お父さんは今、来られないんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373754282,
+      "src": "c717105bc2a9",
+      "ja": "強くならなきゃ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373754283,
+      "src": "e6cfb64f040f",
+      "ja": "大丈夫だよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373754292,
+      "src": "d4753b71e21a",
+      "ja": "本当のことを知る権利がある。",
+      "status": "Machine"
+    },
+    {
+      "id": 373754294,
+      "src": "63197ad2566f",
+      "ja": "{HappyA}ありがと。",
+      "status": "Machine"
+    },
+    {
+      "id": 373754295,
+      "src": "4713c1e39099",
+      "ja": "{CryingA}誰も、ぼくには{CryingB}何も教えてくれないんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373754296,
+      "src": "55b44744b6f3",
+      "ja": "{CryingB}できないよ……",
+      "status": "Machine"
+    },
+    {
+      "id": 373754297,
+      "src": "335c6bc40e53",
+      "ja": "{SadA}アレックス、強くならなきゃだめだよ。いいね。",
+      "status": "Machine"
+    },
+    {
+      "id": 373754298,
+      "src": "e1090a596c13",
+      "ja": "{SadA}世界が厳しくなったんだから、私たちも強くならなきゃ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373754299,
+      "src": "0e3a45ff2c8e",
+      "ja": "{CryingB}パパ……",
+      "status": "Machine"
+    },
+    {
+      "id": 373754300,
+      "src": "256b361d6018",
+      "ja": "{SadA}大丈夫だよ、アレックス……",
+      "status": "Machine"
+    },
+    {
+      "id": 373754302,
+      "src": "7c876b87f4fb",
+      "ja": "{SadA}本当のことを知る権利があるから。",
+      "status": "Machine"
+    },
+    {
+      "id": 373754303,
+      "src": "f9c54e9383dc",
+      "ja": "{SadA}お父さんに何があったか、嘘はつきたくなかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 373754312,
+      "src": "273a1a9f53f3",
+      "ja": "入ってもいい？",
+      "status": "Machine"
+    },
+    {
+      "id": 373754313,
+      "src": "944427fb8fde",
+      "ja": "ぼく、パパを待ってるの。",
+      "status": "Machine"
+    },
+    {
+      "id": 373754314,
+      "src": "e95e21a06f99",
+      "ja": "パパも、あいつらを追い払ってくれるんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373754317,
+      "src": "cd56dce3aa87",
+      "ja": "ここでパパを待ってたい。",
+      "status": "Machine"
+    },
+    {
+      "id": 373754321,
+      "src": "b3352e0f3e13",
+      "ja": "お願い。",
+      "status": "Machine"
+    },
+    {
+      "id": 373754326,
+      "src": "5385da6573d7",
+      "ja": "お願い、教えて。",
+      "status": "Machine"
+    },
+    {
+      "id": 373754327,
+      "src": "5385da6573d7",
+      "ja": "お願い、教えて。",
+      "status": "Machine"
+    },
+    {
+      "id": 373754332,
+      "src": "f358d0a76225",
+      "ja": "いつまでも続くなんて、思ってなかったし。",
+      "status": "Machine"
+    },
+    {
+      "id": 373754333,
+      "src": "f662af7ff62b",
+      "ja": "ノーマはもうすぐ来る。準備ができてなかったら……",
+      "status": "Machine"
+    },
+    {
+      "id": 373754334,
+      "src": "5359ae6a648b",
+      "ja": "全部がめちゃくちゃになるのを、ここで見てるつもりはないから。",
+      "status": "Machine"
+    },
+    {
+      "id": 373754335,
+      "src": "6624b800baa6",
+      "ja": "かわいそうに、グレッグ……",
+      "status": "Machine"
+    },
+    {
+      "id": 373754337,
+      "src": "8da5fadeebb3",
+      "ja": "2班と3班から連絡あり。今、道に出るところ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373754338,
+      "src": "f743d8b3cbfb",
+      "ja": "{HappyA}お姉ちゃんも……ジェームズも……ちゃんと見ててくれるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373754339,
+      "src": "9592cfb0fcf2",
+      "ja": "{HappyA}約束する。",
+      "status": "Machine"
+    },
+    {
+      "id": 373754342,
+      "src": "e7d5c34b264a",
+      "ja": "一人にしてあげたほうがいいな。",
+      "status": "Machine"
+    },
+    {
+      "id": 373754345,
+      "src": "a1b4995ba44b",
+      "ja": "「ジョン……",
+      "status": "Machine"
+    },
+    {
+      "id": 373754346,
+      "src": "b3e15fcc88c1",
+      "ja": "子どもたちをお願い。それから、自分のことも大切にして。",
+      "status": "Machine"
+    },
+    {
+      "id": 373754347,
+      "src": "4c967cd0abcb",
+      "ja": "ごめんなさい。こんな言葉じゃ何の助けにも説明にもならないのはわかってる。でも、本当の気持ちなの。この先、私がどうなるのか……何になってしまうのかを知りながら、あなたと子どもたちが苦しむのを見ているなんて、耐えられない。",
+      "status": "Machine"
+    },
+    {
+      "id": 373754348,
+      "src": "7f3e10ec62d3",
+      "ja": "そんな思いをさせずに済むほうがいい。",
+      "status": "Machine"
+    },
+    {
+      "id": 373754349,
+      "src": "c494e90a74a1",
+      "ja": "何よりも愛してる。ソフィーより」",
+      "status": "Machine"
+    },
+    {
+      "id": 373754356,
+      "src": "87ca37cb21b6",
+      "ja": "ペイジの部屋のドア",
+      "status": "Machine"
+    },
+    {
+      "id": 373754357,
+      "src": "712285f8aea6",
+      "ja": "ドアを開ける",
+      "status": "Machine"
+    },
+    {
+      "id": 373754393,
+      "src": "143adf2d952d",
+      "ja": "弾を渡す",
+      "status": "Machine"
+    },
+    {
+      "id": 373754394,
+      "src": "385d3427abad",
+      "ja": "話す",
+      "status": "Machine"
+    },
+    {
+      "id": 373754395,
+      "src": "86246d386aa3",
+      "ja": "たいていの人は気づかない。",
+      "status": "Machine"
+    },
+    {
+      "id": 373754396,
+      "src": "cc52bd0153f6",
+      "ja": "あっ、いたんだ。入ってきたの、気づかなかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 373754397,
+      "src": "fa1862906104",
+      "ja": "サムにはやめさせた。",
+      "status": "Machine"
+    },
+    {
+      "id": 373754398,
+      "src": "7d5d48dd5665",
+      "ja": "サムは戦う気だよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373754399,
+      "src": "98315316949c",
+      "ja": "止めるつもりはない。",
+      "status": "Machine"
+    },
+    {
+      "id": 373754400,
+      "src": "4c85265658fe",
+      "ja": "そっとしておいて。",
+      "status": "Machine"
+    },
+    {
+      "id": 373754401,
+      "src": "162c16552ae6",
+      "ja": "{ThinkingA}サムを説得できた？",
+      "status": "Machine"
+    },
+    {
+      "id": 373754402,
+      "src": "b1d00fa2fef1",
+      "ja": "{ThinkingA}あんなサム、見たことない。",
+      "status": "Machine"
+    },
+    {
+      "id": 373754403,
+      "src": "ded8d58147c9",
+      "ja": "{WorriedA}あの子……{AngryA}まともに頭が回ってないんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373754409,
+      "src": "dfac9fb605ee",
+      "ja": "{NormalA}残りの荷物、まとめちゃうね。",
+      "status": "Machine"
+    },
+    {
+      "id": 373754411,
+      "src": "031cbbc2a486",
+      "ja": "{AngryA}少しそっとしておいてあげて。{SternA}悲しんでるんだから。",
+      "status": "Machine"
+    },
+    {
+      "id": 373754412,
+      "src": "186834bde5b6",
+      "ja": "{WorriedA}わかってるよ。{AngryA}できるならそうさせてあげたい。{NormalA}でもノーマは、サムがお父さんの死から立ち直るのを待ってくれない。",
+      "status": "Machine"
+    },
+    {
+      "id": 373754413,
+      "src": "42e494189179",
+      "ja": "{AngryB}このクソみたいな嵐は、{AngryA}こっちの準備ができてようがいまいが来るんだから。",
+      "status": "Machine"
+    },
+    {
+      "id": 373754414,
+      "src": "bf61a8c962f7",
+      "ja": "{WorryA}サムは家を守りたいって。{FearA}戦うつもりだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373754415,
+      "src": "a1f052bb9464",
+      "ja": "{DisgustA}嘘でしょ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373754416,
+      "src": "9f06856908c2",
+      "ja": "{WorriedA}ノーマのほうが人も多いし、銃も多い……{AngryA}そんな戦いで勝てるわけないじゃん。",
+      "status": "Machine"
+    },
+    {
+      "id": 373754417,
+      "src": "390aa7ddf1b9",
+      "ja": "{AngryA}サムがお父さんを埋めるのを、{SternA}止める気はない。",
+      "status": "Machine"
+    },
+    {
+      "id": 373754418,
+      "src": "6f0b257a98d6",
+      "ja": "{ThinkingA}あたしが意地悪で言ってるみたいに思ってるでしょ。{SadA}サムがそうしたい気持ちはわかるよ。{NormalA}でも、無理なものは無理。{AngryA}ノーマが向かってきてるんだから。",
+      "status": "Machine"
+    },
+    {
+      "id": 373754419,
+      "src": "b0a8df73139c",
+      "ja": "{WorryA}落ち着いて。{NeutralA}サムにはやめさせた。",
+      "status": "Machine"
+    },
+    {
+      "id": 373754420,
+      "src": "9478665a6f65",
+      "ja": "{ThinkingA}じゃあ、なんでまだ外にいんの？",
+      "status": "Machine"
+    },
+    {
+      "id": 373754421,
+      "src": "ba80d759e87c",
+      "ja": "{FearA}荷造りして、{WorriedA}あの子たちに支度させてなきゃいけないのに……",
+      "status": "Machine"
+    },
+    {
+      "id": 373754422,
+      "src": "5a587b7cb03e",
+      "ja": "{AngryA}勝手にすれば。",
+      "status": "Machine"
+    },
+    {
+      "id": 373754423,
+      "src": "215e2f657084",
+      "ja": "{AngryA}それとも、まだ外で地面に穴を掘ってんの？",
+      "status": "Machine"
+    },
+    {
+      "id": 373754424,
+      "src": "829e67137a36",
+      "ja": "{AngryA}それとも、サムが穴掘りに時間を使うのがいいって、まだ思ってんの？",
+      "status": "Machine"
+    },
+    {
+      "id": 373754425,
+      "src": "8652db7f511a",
+      "ja": "とりでの中にいれば、ぼくは安全なんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373754426,
+      "src": "8652db7f511a",
+      "ja": "とりでの中にいれば、ぼくは安全なんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373754427,
+      "src": "79b07798138f",
+      "ja": "でも、パパはあいつらなんか怖くないんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373754428,
+      "src": "79b07798138f",
+      "ja": "でも、パパはあいつらなんか怖くないんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373754456,
+      "src": "580684f8909e",
+      "ja": "ねえ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373754457,
+      "src": "caf1031f6450",
+      "ja": "引き出しを開ける",
+      "status": "Machine"
+    },
+    {
+      "id": 373754459,
+      "src": "82ec142e5cc5",
+      "ja": "［読むのをやめる］",
+      "status": "Machine"
+    },
+    {
+      "id": 373754460,
+      "src": "52800bf1321a",
+      "ja": "［読み続ける］",
+      "status": "Machine"
+    },
+    {
+      "id": 373754465,
+      "src": "12774552868f",
+      "ja": "ママ？",
+      "status": "Machine"
+    },
+    {
+      "id": 373754466,
+      "src": "0e71303b4bba",
+      "ja": "見る",
+      "status": "Machine"
+    },
+    {
+      "id": 373754467,
+      "src": "0e738ceca3ce",
+      "ja": "無駄口は控えな。お友達が聞いてるからね。",
+      "status": "Machine"
+    },
+    {
+      "id": 373754468,
+      "src": "0e738ceca3ce",
+      "ja": "無駄口は控えな。お友達が聞いてるからね。",
+      "status": "Machine"
+    },
+    {
+      "id": 373754471,
+      "src": "1ba76ea7e3d9",
+      "ja": "ポスター",
+      "status": "Machine"
+    },
+    {
+      "id": 373754472,
+      "src": "0384c5ccf3f0",
+      "ja": "ごまかさずに話すよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373754473,
+      "src": "d84eebada93e",
+      "ja": "写真",
+      "status": "Machine"
+    }
+  ]
+}

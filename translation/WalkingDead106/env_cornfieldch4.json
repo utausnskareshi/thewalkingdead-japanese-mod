@@ -1,0 +1,1303 @@
+{
+  "schema": 1,
+  "set": "WalkingDead106",
+  "landb": "env_cornfieldch4_english.landb",
+  "entries": [
+    {
+      "id": 354492417,
+      "src": "229eff767af6",
+      "ja": "{painA}ボ……ボニー……",
+      "status": "Machine"
+    },
+    {
+      "id": 354492418,
+      "src": "9162a142e0b4",
+      "ja": "{fearC}ディー、ああ神様、{fearB}ディー……{angryD}ごめん――本当にごめん、{sadC}ああ、神様……",
+      "status": "Machine"
+    },
+    {
+      "id": 354492420,
+      "src": "8bb5fcc8d724",
+      "ja": "{angryB}な……なんで？",
+      "status": "Machine"
+    },
+    {
+      "id": 354492421,
+      "src": "a3efaadf0c9f",
+      "ja": "{fearC}暗かったの、{sadC}すごく暗くて、{fearB}見えなかったんだよ！\u3000{sadB}あんただとは知らなかった！\u3000{fearC}あんただなんて、わかるわけないでしょ！？",
+      "status": "Machine"
+    },
+    {
+      "id": 354492422,
+      "src": "d574616ac4da",
+      "ja": "{sadB}な――なんで{fearB}何も言わなかったの？\u3000{fearC}何か言ってくれればよかったのに！",
+      "status": "Machine"
+    },
+    {
+      "id": 354492424,
+      "src": "53d42f1e11a0",
+      "ja": "{sadB}な――なんでリーランドと一緒じゃなかったの？\u3000{fearB}あの人はどこ？",
+      "status": "Machine"
+    },
+    {
+      "id": 354492425,
+      "src": "d636330374c0",
+      "ja": "{disgustA}あ、あんたなんか……{fearA}し、信じるんじゃなかった……",
+      "status": "Machine"
+    },
+    {
+      "id": 354492426,
+      "src": "79580f3be150",
+      "ja": "リーランド、{painA}この女が……あたしをこんな目に……",
+      "status": "Machine"
+    },
+    {
+      "id": 354492443,
+      "src": "0fdcf2ffca66",
+      "ja": "んんんっ……！",
+      "status": "Machine"
+    },
+    {
+      "id": 354492444,
+      "src": "f24352e8b265",
+      "ja": "ディー？\u3000ディー、ボニーは見つかったか？",
+      "status": "Machine"
+    },
+    {
+      "id": 354492446,
+      "src": "43b1ebf61807",
+      "ja": "{fearA}リーランド！\u3000{painA}リーランド……この女に{fearB}殺された……{sadB}殺されたんだよ……",
+      "status": "Machine"
+    },
+    {
+      "id": 354492447,
+      "src": "16a7ae917d05",
+      "ja": "{sadB}こんなつもりじゃ{fearB}なかったの、ディー！\u3000{sadC}神に誓って、{fearC}わざとじゃない。",
+      "status": "Machine"
+    },
+    {
+      "id": 354492448,
+      "src": "709403cb8be9",
+      "ja": "{fearC}大丈夫だよ、{sadC}ディー。{sadB}きっと大丈夫だから。",
+      "status": "Machine"
+    },
+    {
+      "id": 354492449,
+      "src": "dc71a9dffaf4",
+      "ja": "{fearB}あたし……ああ、{sadC}本当にごめん、本当に……{fearC}もう……ああ{fearD}神様、神様……",
+      "status": "Machine"
+    },
+    {
+      "id": 354492455,
+      "src": "bf1b26a3707f",
+      "ja": "{painA}リーランド、お願い……",
+      "status": "Machine"
+    },
+    {
+      "id": 354492459,
+      "src": "580fa3925867",
+      "ja": "{happyA}ボニー、さっき{fearA}奴らにやられたかと思ったぞ！\u3000{fearB}なんてこった、撃たれたのか？",
+      "status": "Machine"
+    },
+    {
+      "id": 354492460,
+      "src": "7ce045f09459",
+      "ja": "{fearC}ディー、ああ神様！\u3000{surprisedA}何があった？\u3000{fearB}ああ、主よ……{sadB}ボニー、何があったんだ！？",
+      "status": "Machine"
+    },
+    {
+      "id": 354492540,
+      "src": "82e9f8b82650",
+      "ja": "{fearC}わかんない！\u3000あたし……{fearB}見つけたときには、こうなってた……",
+      "status": "Machine"
+    },
+    {
+      "id": 354492541,
+      "src": "95e2fea756fd",
+      "ja": "{fearB}あたし……{fearC}やるしかなかった……あたし……{sadC}あんたなら、きっと……",
+      "status": "Machine"
+    },
+    {
+      "id": 354492542,
+      "src": "501f13dd9d4b",
+      "ja": "{disgustA}何……？\u3000{sadA}どういう{fearB}意味だ？",
+      "status": "Machine"
+    },
+    {
+      "id": 354492543,
+      "src": "912a2104889e",
+      "ja": "{sadB}今はどうでもいいよ、リーランド。{sadC}ディーは死んだの。{fearC}先へ行かなきゃ、ここにはいられない！",
+      "status": "Machine"
+    },
+    {
+      "id": 354492551,
+      "src": "d994d272fbee",
+      "ja": "{fearB}わ……わかってる、でも……{disgustA}ちょっと……ちょっとだけ{sadB}時間をくれ……",
+      "status": "Machine"
+    },
+    {
+      "id": 354492552,
+      "src": "7e0b7e919cfc",
+      "ja": "{sadB}ちゃんと……{disgustA}ちゃんと埋葬してやらなきゃ。{angryD}こんなクソったれな……{fearC}トウモロコシ畑に置いていけるか！",
+      "status": "Machine"
+    },
+    {
+      "id": 354492553,
+      "src": "4d460dc9b310",
+      "ja": "{disgustA}あいつは……{sadB}そんなふうにはならない……",
+      "status": "Machine"
+    },
+    {
+      "id": 354492554,
+      "src": "2e1c3ace99f5",
+      "ja": "{sadA}連れてはいけないよ。{fearA}もし、あの{fearB}化け物になったらどうすんの？",
+      "status": "Machine"
+    },
+    {
+      "id": 354492555,
+      "src": "feb5583a3fd4",
+      "ja": "{sadB}リーランド……",
+      "status": "Machine"
+    },
+    {
+      "id": 354492565,
+      "src": "1168b164d679",
+      "ja": "{sadB}重すぎるよ。{fearB}ここから{fearC}走って逃げなきゃ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354492567,
+      "src": "47afd6a6d07b",
+      "ja": "{sadA}少しだけ時間をあげるから、言いたいことを言って……{fearB}でも、急いで。{fearA}ごめん。",
+      "status": "Machine"
+    },
+    {
+      "id": 354492569,
+      "src": "626870e83337",
+      "ja": "{sadA}……わかった。{fearB}ああ、神様、わかった……{fearA}じゃあ……俺は……",
+      "status": "Machine"
+    },
+    {
+      "id": 354492570,
+      "src": "fcf9f08ac7a6",
+      "ja": "{sadA}あんたも、何か言ってやることはあるか？",
+      "status": "Machine"
+    },
+    {
+      "id": 354492572,
+      "src": "fb016e16f30a",
+      "ja": "{fearA}ご……ごめんね、ディー。{sadB}本当に、心からそう思ってる。",
+      "status": "Machine"
+    },
+    {
+      "id": 354492578,
+      "src": "bc963fbe3a3a",
+      "ja": "{sadA}あたしが{sadB}やったって言ったの。あたしがやった。あたしが。",
+      "status": "Machine"
+    },
+    {
+      "id": 354492579,
+      "src": "6cbdc218df9f",
+      "ja": "{disgustA}とても何でもないようには{sadA}聞こえなかったぞ。{fearB}あんたが{angryB}やったって言ったように聞こえた。",
+      "status": "Machine"
+    },
+    {
+      "id": 354492580,
+      "src": "1265867381d5",
+      "ja": "{fearB}何でもない。{disgustA}気にしないで。",
+      "status": "Machine"
+    },
+    {
+      "id": 354492581,
+      "src": "a6e6abbe714b",
+      "ja": "{disgustA}本当に{fearB}事故だったんだよ、リーランド、{sadB}本当に――",
+      "status": "Machine"
+    },
+    {
+      "id": 354492582,
+      "src": "69831130a6f8",
+      "ja": "{disgustA}あんたが{sadB}やったのか？\u3000{fearB}あんたが俺のディーを{angryB}こんな目に？",
+      "status": "Machine"
+    },
+    {
+      "id": 354492585,
+      "src": "69831130a6f8",
+      "ja": "{disgustA}あんたが{sadB}やったのか？\u3000{fearB}あんたが俺のディーを{angryB}こんな目に？",
+      "status": "Machine"
+    },
+    {
+      "id": 354492589,
+      "src": "1d59c96ae7d7",
+      "ja": "{fearA}ボニー、{fearB}なあ、何とか言ってくれ！\u3000{disgustA}何か{sadB}言えよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 354492594,
+      "src": "0e2de084c757",
+      "ja": "こっちで何か聞こえた気がする！",
+      "status": "Machine"
+    },
+    {
+      "id": 354492595,
+      "src": "ded68be91783",
+      "ja": "どっちだ！？",
+      "status": "Machine"
+    },
+    {
+      "id": 354492596,
+      "src": "bf4828bd4170",
+      "ja": "こっちだ、案内する！",
+      "status": "Machine"
+    },
+    {
+      "id": 354492597,
+      "src": "8b025d8bad6f",
+      "ja": "みんな、一体どこにいるの？",
+      "status": "Machine"
+    },
+    {
+      "id": 354492598,
+      "src": "af39ac1d488a",
+      "ja": "こっちに戻って！\u3000違う、そっちは――そこよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 354492600,
+      "src": "d9703573e06c",
+      "ja": "{sadB}お……俺、吐きそうだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354492608,
+      "src": "a297076d328d",
+      "ja": "{disgustA}リーランド、{fearC}早く！",
+      "status": "Machine"
+    },
+    {
+      "id": 354492639,
+      "src": "60af65d61f85",
+      "ja": "{thinkingA}あんたが必要なの、{fearB}リーランド！\u3000{sadB}あたしにはあんたしかいない……",
+      "status": "Machine"
+    },
+    {
+      "id": 354492640,
+      "src": "e1d349a752ae",
+      "ja": "{disgustA}身のためを思うなら、置いていけ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354492641,
+      "src": "e301ee2ef0b8",
+      "ja": "{thinkingA}あんたを置いてなんか{sadB}行かないよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 354492644,
+      "src": "821b9e110518",
+      "ja": "{disgustA}あいつを置いてはいけない。",
+      "status": "Machine"
+    },
+    {
+      "id": 354492645,
+      "src": "0b5a84dc5001",
+      "ja": "{thinkingA}奴らに{fearB}殺されちゃうよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354492648,
+      "src": "b6d8c29e71a2",
+      "ja": "{fearB}すまない……{sadB}こんなことになって。",
+      "status": "Machine"
+    },
+    {
+      "id": 354492653,
+      "src": "e967422a0c49",
+      "ja": "{thinkingA}つらいのは{sadB}わかる。でも、{fearC}あんたが必要なの、リーランド！",
+      "status": "Machine"
+    },
+    {
+      "id": 354492654,
+      "src": "5c94af6bc069",
+      "ja": "{sadA}このかばんのために{fearA}あいつが死ぬってんなら、{disgustA}こいつは何があっても{sadA}置いていかない。",
+      "status": "Machine"
+    },
+    {
+      "id": 354492655,
+      "src": "19c880d43ac5",
+      "ja": "あんたが必要なの、リーランド！",
+      "status": "Machine"
+    },
+    {
+      "id": 354492656,
+      "src": "947f998f7b33",
+      "ja": "もう諦めて！",
+      "status": "Machine"
+    },
+    {
+      "id": 354492657,
+      "src": "aa10406f45af",
+      "ja": "いつまでもここにはいられないよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 354492658,
+      "src": "dad493da3af1",
+      "ja": "{thinkingA}リーランド、{sadB}ディーのことは{fearC}もう諦めて！",
+      "status": "Machine"
+    },
+    {
+      "id": 354492659,
+      "src": "10b47de27b2e",
+      "ja": "{fearB}いつまでも{thinkingA}ここにはいられないよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 354492660,
+      "src": "5abff00c28a3",
+      "ja": "何してるの？",
+      "status": "Machine"
+    },
+    {
+      "id": 354492661,
+      "src": "271f0f906693",
+      "ja": "戻って！",
+      "status": "Machine"
+    },
+    {
+      "id": 354492662,
+      "src": "a7c0fb77a817",
+      "ja": "リーランド！\u3000もう死んでるんだよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 354492667,
+      "src": "88d93a49cb1d",
+      "ja": "{sadB}あの人……{painA}あたしを置いてった……",
+      "status": "Machine"
+    },
+    {
+      "id": 354492668,
+      "src": "55803d5de721",
+      "ja": "{sadB}ど――どこにいるの？\u3000{painA}リ……リーランド？\u3000{disgustB}どこ？",
+      "status": "Machine"
+    },
+    {
+      "id": 354492669,
+      "src": "2f13388287d7",
+      "ja": "{disgustA}何も……なかった……",
+      "status": "Machine"
+    },
+    {
+      "id": 354492670,
+      "src": "ab29ab4d3537",
+      "ja": "……{sadA}あんたが……見えた気がして……",
+      "status": "Machine"
+    },
+    {
+      "id": 354492671,
+      "src": "5f94c23eb461",
+      "ja": "{angryC}……ただの……ただのジャンキーのくせに……",
+      "status": "Machine"
+    },
+    {
+      "id": 354492672,
+      "src": "d92238778ca9",
+      "ja": "{fearA}あんた……あの人が好きなんでしょ……{angryD}あの人が……{painA}あんたを見る目……見てたよ……",
+      "status": "Machine"
+    },
+    {
+      "id": 354492673,
+      "src": "fe2fc74b35a2",
+      "ja": "あんたが……あの人を……どんな目で……見てるか……見てたよ……",
+      "status": "Machine"
+    },
+    {
+      "id": 354492674,
+      "src": "da7ecbe0aeb6",
+      "ja": "{disgustB}どうせまた{angryC}クソみたいなヘマをやらかすと思ってた……{painA}あの人を……奪えばいい……",
+      "status": "Machine"
+    },
+    {
+      "id": 354492675,
+      "src": "84c7e0f21003",
+      "ja": "{disgustA}……こんなふうに{sadB}置いていくなんて。",
+      "status": "Machine"
+    },
+    {
+      "id": 354492679,
+      "src": "3e9bc0214885",
+      "ja": "{thinkingA}一体{fearB}何してんの！？",
+      "status": "Machine"
+    },
+    {
+      "id": 354492680,
+      "src": "80a7886afc49",
+      "ja": "{fearC}リーランド！\u3000{angryD}戻って！",
+      "status": "Machine"
+    },
+    {
+      "id": 354492681,
+      "src": "fb1b31644e13",
+      "ja": "{disgustA}もう死んでるんだよ！\u3000{fearB}連れては{sadB}いけない！",
+      "status": "Machine"
+    },
+    {
+      "id": 354492693,
+      "src": "86934fd45e16",
+      "ja": "{fearB}ディー！\u3000リーランド！",
+      "status": "Machine"
+    },
+    {
+      "id": 354492695,
+      "src": "df1812c81d64",
+      "ja": "こっちだ、見ろ！",
+      "status": "Machine"
+    },
+    {
+      "id": 354492696,
+      "src": "b7bbedc02f3a",
+      "ja": "きゃあああっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 354492697,
+      "src": "82e02d7d9ef1",
+      "ja": "ディー！",
+      "status": "Machine"
+    },
+    {
+      "id": 354492698,
+      "src": "e9be94b5c986",
+      "ja": "ぐっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 354492699,
+      "src": "753df7893a5c",
+      "ja": "ふんっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 354492701,
+      "src": "15c28503bfd2",
+      "ja": "ぎゃあああああっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 354492710,
+      "src": "8a411ad0874e",
+      "ja": "事故だったんだよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 354492711,
+      "src": "7860f311c006",
+      "ja": "あたしがやった。",
+      "status": "Machine"
+    },
+    {
+      "id": 354492712,
+      "src": "9b1c7f6b1f1a",
+      "ja": "何でもない。気にしないで。［嘘］",
+      "status": "Machine"
+    },
+    {
+      "id": 354492716,
+      "src": "dd8371788cba",
+      "ja": "見つけたときには、こうなってた。［嘘］",
+      "status": "Machine"
+    },
+    {
+      "id": 354492717,
+      "src": "dde61906f7b2",
+      "ja": "やるしかなかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 354492718,
+      "src": "fc3b4ba310f8",
+      "ja": "今はどうでもいい。",
+      "status": "Machine"
+    },
+    {
+      "id": 354492722,
+      "src": "25eb3a595120",
+      "ja": "化け物になるかもしれない。",
+      "status": "Machine"
+    },
+    {
+      "id": 354492723,
+      "src": "981088a9c617",
+      "ja": "重すぎるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354492724,
+      "src": "89bcd0997863",
+      "ja": "少しだけ時間をあげる。",
+      "status": "Machine"
+    },
+    {
+      "id": 354492725,
+      "src": "38178a20b470",
+      "ja": "いや。",
+      "status": "Machine"
+    },
+    {
+      "id": 354492726,
+      "src": "57bbe5964e46",
+      "ja": "ごめんね、ディー。",
+      "status": "Machine"
+    },
+    {
+      "id": 354492727,
+      "src": "d8b5dff7e0b8",
+      "ja": "リーランド、あたしがついてるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354492728,
+      "src": "19c880d43ac5",
+      "ja": "あんたが必要なの、リーランド！",
+      "status": "Machine"
+    },
+    {
+      "id": 354492729,
+      "src": "d2a92737b045",
+      "ja": "あんたを置いてなんか行かないよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 354492730,
+      "src": "1f5aa35110e1",
+      "ja": "奴らに殺されちゃうよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354492731,
+      "src": "ce5e14c8b4bc",
+      "ja": "あんただとは知らなかった！",
+      "status": "Machine"
+    },
+    {
+      "id": 354492732,
+      "src": "ef6c68df32c1",
+      "ja": "なんで何も言わなかったの？",
+      "status": "Machine"
+    },
+    {
+      "id": 354492733,
+      "src": "ff61ef1fe47e",
+      "ja": "リーランドはどこ？",
+      "status": "Machine"
+    },
+    {
+      "id": 354492734,
+      "src": "a07bdf2fe713",
+      "ja": "こんなつもりじゃなかった……",
+      "status": "Machine"
+    },
+    {
+      "id": 354492735,
+      "src": "8197692aefb0",
+      "ja": "大丈夫だよ……",
+      "status": "Machine"
+    },
+    {
+      "id": 354492736,
+      "src": "8d5470efddf4",
+      "ja": "本当にごめん……",
+      "status": "Machine"
+    },
+    {
+      "id": 354492759,
+      "src": "e58ec16b062f",
+      "ja": "{fearA}ママ、{sadA}見守ってて……",
+      "status": "Machine"
+    },
+    {
+      "id": 354492760,
+      "src": "95372dbdbc6b",
+      "ja": "何か見えるか？",
+      "status": "Machine"
+    },
+    {
+      "id": 354492761,
+      "src": "0d4ec6e23afd",
+      "ja": "ちくしょう、何も見えやしない！\u3000誰か何か見つけたか？",
+      "status": "Machine"
+    },
+    {
+      "id": 354492763,
+      "src": "0763c1add655",
+      "ja": "散らばれ、遠くには行ってないはずだ！",
+      "status": "Machine"
+    },
+    {
+      "id": 354492764,
+      "src": "6a450618ed33",
+      "ja": "止まるな！\u3000もうすぐ追いつくはずだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354492765,
+      "src": "0326c1e8bdfe",
+      "ja": "見つけたら声を上げろ！",
+      "status": "Machine"
+    },
+    {
+      "id": 354492766,
+      "src": "f08ce6fee4ae",
+      "ja": "こっちに行ったよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 354492767,
+      "src": "f00885eb8fa4",
+      "ja": "見えた気がする！\u3000こっちよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 354492768,
+      "src": "3c6a28958ae2",
+      "ja": "こっちよ！\u3000早く！",
+      "status": "Machine"
+    },
+    {
+      "id": 354492769,
+      "src": "58599084a728",
+      "ja": "リーランドはただの友達だよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354492770,
+      "src": "f654f489a6fe",
+      "ja": "そうだよ。あの人が好き。",
+      "status": "Machine"
+    },
+    {
+      "id": 354492771,
+      "src": "8a411ad0874e",
+      "ja": "事故だったんだよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 354492772,
+      "src": "78f7199e79b6",
+      "ja": "{fearB}リーランドはただの友達だよ。{fearC}こんなつもりじゃなかったの、ディー、{sadC}神に誓って！",
+      "status": "Machine"
+    },
+    {
+      "id": 354492773,
+      "src": "d7672f527c45",
+      "ja": "{sadC}確かに、あたしたちの間には{sadB}何かある。でも、{fearC}こんなことを望んでたわけじゃない……神に誓って。",
+      "status": "Machine"
+    },
+    {
+      "id": 354492774,
+      "src": "00ca898659f4",
+      "ja": "{fearB}ディー、あたしは絶対そんな……{sadC}誓って、あの人とは何の関係もない。{fearC}事故だったんだよ……",
+      "status": "Machine"
+    },
+    {
+      "id": 354492775,
+      "src": "fe2fc74b35a2",
+      "ja": "あんたが……あの人を……どんな目で……見てるか……見てたよ……",
+      "status": "Machine"
+    },
+    {
+      "id": 354492781,
+      "src": "a1b335b8d1a1",
+      "ja": "{angryD}この……{painA}クソ女……",
+      "status": "Machine"
+    },
+    {
+      "id": 354492782,
+      "src": "b4135076ca90",
+      "ja": "{fearA}あ……{fearB}あたし……違う、{fearC}ああ、ごめん。{sadC}あの人が必要なの。{fearC}二人とも必要なんだよ……",
+      "status": "Machine"
+    },
+    {
+      "id": 354492783,
+      "src": "72a5456ea245",
+      "ja": "{disgustB}あ……あたし、どう見える……{painA}どのくらいひどいの……？",
+      "status": "Machine"
+    },
+    {
+      "id": 354492784,
+      "src": "1eb7eb5f3e06",
+      "ja": "{sadB}あんた……なんで……？",
+      "status": "Machine"
+    },
+    {
+      "id": 354492785,
+      "src": "a3beb27ad73e",
+      "ja": "{fearB}ボニー……？",
+      "status": "Machine"
+    },
+    {
+      "id": 354492786,
+      "src": "20a67a0eaa08",
+      "ja": "{painA}あんたが……やったの……？\u3000あんたが……{angryD}あたしを殺した……{angryB}あたしを殺したんだ……",
+      "status": "Machine"
+    },
+    {
+      "id": 354492787,
+      "src": "76b59c434d58",
+      "ja": "{angryB}嘘つき……{disgustB}あの人のために……{fearA}やったんでしょ……",
+      "status": "Machine"
+    },
+    {
+      "id": 354492788,
+      "src": "8f6713dd23d7",
+      "ja": "{painA}……あの人を狙ってたのは、わかってた……",
+      "status": "Machine"
+    },
+    {
+      "id": 354492789,
+      "src": "fdd878a7c4aa",
+      "ja": "{disgustB}……そんな度胸があるとは思わなかった……",
+      "status": "Machine"
+    },
+    {
+      "id": 354492790,
+      "src": "439e7150bd42",
+      "ja": "{angryC}……呪ってやる……",
+      "status": "Machine"
+    },
+    {
+      "id": 354492791,
+      "src": "3f6015be20cb",
+      "ja": "{sadA}ああ、なんてことだ、ディー……{sadB}お前……{fearB}一体どうしたんだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 354492792,
+      "src": "d8e1264203a7",
+      "ja": "{surprisedA}顔が……{sadB}こいつの顔が……ボニー……？",
+      "status": "Machine"
+    },
+    {
+      "id": 354492793,
+      "src": "b7a5dff53676",
+      "ja": "{fearB}このままにしては{disgustA}おけない……",
+      "status": "Machine"
+    },
+    {
+      "id": 354492794,
+      "src": "83c981bde585",
+      "ja": "{fearC}運ぶのを手伝ってくれ、{disgustA}ボニー……{sadB}頼む……",
+      "status": "Machine"
+    },
+    {
+      "id": 354492795,
+      "src": "a0ef61131e3d",
+      "ja": "やったのはあたし。",
+      "status": "Machine"
+    },
+    {
+      "id": 354492800,
+      "src": "0de6ea63eab0",
+      "ja": "{fearB}でも……{disgustA}こんなふうに{sadB}置いてはいけない。",
+      "status": "Machine"
+    },
+    {
+      "id": 354492807,
+      "src": "508554d3eeda",
+      "ja": "{fearB}いきなり出てきたの。{disgustA}奴らの一人だと思った。{sadB}目の前に来るまで{fearC}見えなかったんだよ……",
+      "status": "Machine"
+    },
+    {
+      "id": 354492808,
+      "src": "28a482a37112",
+      "ja": "{sadA}違う、見つけたときにはこうなってたの。{fearA}そばにいてあげればよかったって意味。ごめん、リーランド……",
+      "status": "Machine"
+    },
+    {
+      "id": 354492809,
+      "src": "e9552d94a3be",
+      "ja": "{fearA}済んだことは{disgustB}済んだことだよ……{thinkingA}もう行かなきゃ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354492812,
+      "src": "1141b9a6144b",
+      "ja": "来たときには、もうこうだった。［嘘］",
+      "status": "Machine"
+    },
+    {
+      "id": 354492814,
+      "src": "69831130a6f8",
+      "ja": "{disgustA}あんたが{sadB}やったのか？\u3000{fearB}あんたが俺のディーを{angryB}こんな目に？",
+      "status": "Machine"
+    },
+    {
+      "id": 354492815,
+      "src": "d4bd8e172160",
+      "ja": "済んだことは済んだことだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354492816,
+      "src": "4730a7310500",
+      "ja": "{disgustA}ボニー……{sadA}今、何て言った？",
+      "status": "Machine"
+    },
+    {
+      "id": 354492817,
+      "src": "59da45bfb9f9",
+      "ja": "{angryB}何があったのか、{disgustA}話してくれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354492818,
+      "src": "252dfa426768",
+      "ja": "{fearB}ボニー。{sadB}ちくしょう。",
+      "status": "Machine"
+    },
+    {
+      "id": 354492819,
+      "src": "4c422e8dfc9d",
+      "ja": "{sadA}ディー？\u3000{sadB}なんてこった……ディー、{fearC}しっかりしろ……",
+      "status": "Machine"
+    },
+    {
+      "id": 354492829,
+      "src": "e45eb195083c",
+      "ja": "{fearA}何があった？\u3000{sadB}ディー？\u3000{fearB}聞こえるか！？",
+      "status": "Machine"
+    },
+    {
+      "id": 354492831,
+      "src": "be897a05d465",
+      "ja": "{disgustA}どうして{fearB}こんなことに……？\u3000なんで{sadB}俺を待たなかったんだ……？",
+      "status": "Machine"
+    },
+    {
+      "id": 354492832,
+      "src": "be897a05d465",
+      "ja": "{disgustA}どうして{fearB}こんなことに……？\u3000なんで{sadB}俺を待たなかったんだ……？",
+      "status": "Machine"
+    },
+    {
+      "id": 354492841,
+      "src": "55762dec3349",
+      "ja": "{fearC}リーランド……！？",
+      "status": "Machine"
+    },
+    {
+      "id": 354492842,
+      "src": "55762dec3349",
+      "ja": "{fearC}リーランド……！？",
+      "status": "Machine"
+    },
+    {
+      "id": 354492843,
+      "src": "55762dec3349",
+      "ja": "{fearC}リーランド……！？",
+      "status": "Machine"
+    },
+    {
+      "id": 354492844,
+      "src": "6516ce33aaf0",
+      "ja": "{sadB}ちくしょう……{fearC}時間がないのはわかってる、{fearB}でも……",
+      "status": "Machine"
+    },
+    {
+      "id": 354492845,
+      "src": "3b894d4b4666",
+      "ja": "{sadB}リーランド、{sadC}あたしがついてるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354492846,
+      "src": "5a14ecfdfd28",
+      "ja": "{sadB}……い……いや。",
+      "status": "Machine"
+    },
+    {
+      "id": 354492847,
+      "src": "5a14ecfdfd28",
+      "ja": "{sadB}……い……いや。",
+      "status": "Machine"
+    },
+    {
+      "id": 354492848,
+      "src": "fb016e16f30a",
+      "ja": "{fearA}ご……ごめんね、ディー。{sadB}本当に、心からそう思ってる。",
+      "status": "Machine"
+    },
+    {
+      "id": 354492849,
+      "src": "fb016e16f30a",
+      "ja": "{fearA}ご……ごめんね、ディー。{sadB}本当に、心からそう思ってる。",
+      "status": "Machine"
+    },
+    {
+      "id": 354492850,
+      "src": "3b894d4b4666",
+      "ja": "{sadB}リーランド、{sadC}あたしがついてるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354492851,
+      "src": "9999af194074",
+      "ja": "{sadA}いいんだ。{fearB}あんたの気持ちは、{sadB}あいつもわかってたよ……",
+      "status": "Machine"
+    },
+    {
+      "id": 354492852,
+      "src": "f66a38a298ce",
+      "ja": "{sadA}ああ、{disgustA}そうだろうと思ったよ……",
+      "status": "Machine"
+    },
+    {
+      "id": 354492853,
+      "src": "63123fcd9ddf",
+      "ja": "{fearB}あいつはあんたのことが好きだったんだ、{sadB}ボニー。",
+      "status": "Machine"
+    },
+    {
+      "id": 354492854,
+      "src": "73e5330037bd",
+      "ja": "{sadB}あいつは、{disgustA}こんな扱いを受けていい奴じゃなかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 354492855,
+      "src": "95ce0290d444",
+      "ja": "{sadA}あいつを愛してたんだ、ボニー。{disgustA}こんな最期は{fearA}あんまりだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354492856,
+      "src": "13298824fe70",
+      "ja": "{sadB}そうか……そのうち{fearA}何か思いつくだろ。{sadA}あとでな。",
+      "status": "Machine"
+    },
+    {
+      "id": 354492858,
+      "src": "4cd636ef9be5",
+      "ja": "{fearB}よせ。{angryB}今はやめてくれ……",
+      "status": "Machine"
+    },
+    {
+      "id": 354492874,
+      "src": "bc3617e7bea3",
+      "ja": "{sadB}何だって？\u3000{disgustA}「済んだことは{angryB}済んだこと」？\u3000{angryC}言うことはそれだけか？",
+      "status": "Machine"
+    },
+    {
+      "id": 354492875,
+      "src": "6138c026acd3",
+      "ja": "{angryB}そんな話、信じないぞ、{disgustA}ボニー……{fearA}これっぽっちもな。",
+      "status": "Machine"
+    },
+    {
+      "id": 354492876,
+      "src": "2ec629b31c73",
+      "ja": "{fearB}こんな……{sadB}こんなこと、信じられない。",
+      "status": "Machine"
+    },
+    {
+      "id": 354492885,
+      "src": "59955b2b4742",
+      "ja": "{fearC}ひっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 354492893,
+      "src": "b02d0c013d55",
+      "ja": "誰か何か見えた？",
+      "status": "Machine"
+    },
+    {
+      "id": 354492894,
+      "src": "34d5175cabc8",
+      "ja": "クソッ、何も見えん！",
+      "status": "Machine"
+    },
+    {
+      "id": 354492895,
+      "src": "7f5252390e58",
+      "ja": "ステフ、何か見えるか？",
+      "status": "Machine"
+    },
+    {
+      "id": 354492896,
+      "src": "40c9103a3520",
+      "ja": "暗すぎて話にならん！",
+      "status": "Machine"
+    },
+    {
+      "id": 354492897,
+      "src": "6a9543f67123",
+      "ja": "こっちで何か見えた気がする！",
+      "status": "Machine"
+    },
+    {
+      "id": 354492898,
+      "src": "0fdcf2ffca66",
+      "ja": "んんんっ……！",
+      "status": "Machine"
+    },
+    {
+      "id": 354492899,
+      "src": "3e21b6da3302",
+      "ja": "ドライバー",
+      "status": "Machine"
+    },
+    {
+      "id": 354492900,
+      "src": "8613c5e00ad9",
+      "ja": "クソッ！",
+      "status": "Machine"
+    },
+    {
+      "id": 354492901,
+      "src": "20005c95050e",
+      "ja": "ちくしょう！",
+      "status": "Machine"
+    },
+    {
+      "id": 354492902,
+      "src": "a4ab75f8e86d",
+      "ja": "しっかり、ボニー……しっかりして……",
+      "status": "Machine"
+    },
+    {
+      "id": 354492903,
+      "src": "876e421eaaf0",
+      "ja": "一体どこにいるの？",
+      "status": "Machine"
+    },
+    {
+      "id": 354492904,
+      "src": "0c25139df117",
+      "ja": "一体どこに……",
+      "status": "Machine"
+    },
+    {
+      "id": 354492905,
+      "src": "4cd548f3cc29",
+      "ja": "攻撃する",
+      "status": "Machine"
+    },
+    {
+      "id": 354492908,
+      "src": "243acae2aede",
+      "ja": "鉄筋",
+      "status": "Machine"
+    },
+    {
+      "id": 354492909,
+      "src": "9110eba91f52",
+      "ja": "追っ手",
+      "status": "Machine"
+    },
+    {
+      "id": 354492910,
+      "src": "6755fb53dec9",
+      "ja": "引き抜く",
+      "status": "Machine"
+    },
+    {
+      "id": 354492916,
+      "src": "4c422e8dfc9d",
+      "ja": "{sadA}ディー？\u3000{sadB}なんてこった……ディー、{fearC}しっかりしろ……",
+      "status": "Machine"
+    },
+    {
+      "id": 354492917,
+      "src": "e45eb195083c",
+      "ja": "{fearA}何があった？\u3000{sadB}ディー？\u3000{fearB}聞こえるか！？",
+      "status": "Machine"
+    },
+    {
+      "id": 354492931,
+      "src": "07b6dc3585cf",
+      "ja": "縦の蝶番",
+      "status": "Machine"
+    },
+    {
+      "id": 354492932,
+      "src": "6418c290e90c",
+      "ja": "横の蝶番",
+      "status": "Machine"
+    },
+    {
+      "id": 354492933,
+      "src": "37ca3cfb5d85",
+      "ja": "蹴る",
+      "status": "Machine"
+    },
+    {
+      "id": 354492936,
+      "src": "eeb4f7a3d932",
+      "ja": "クソッ。どこにいる？",
+      "status": "Machine"
+    },
+    {
+      "id": 354492937,
+      "src": "eeb4f7a3d932",
+      "ja": "クソッ。どこにいる？",
+      "status": "Machine"
+    },
+    {
+      "id": 354492940,
+      "src": "e7327515893b",
+      "ja": "何かあったか？",
+      "status": "Machine"
+    },
+    {
+      "id": 354492941,
+      "src": "cb32734497a7",
+      "ja": "ううん。ここじゃ全然何も見えない。",
+      "status": "Machine"
+    },
+    {
+      "id": 354492942,
+      "src": "6c243d1833a8",
+      "ja": "どうしようもなかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 354492943,
+      "src": "c57caf579968",
+      "ja": "ディーのせいだよ。［嘘］",
+      "status": "Machine"
+    },
+    {
+      "id": 354492944,
+      "src": "8d5470efddf4",
+      "ja": "本当にごめん……",
+      "status": "Machine"
+    },
+    {
+      "id": 354492945,
+      "src": "d1e8d7b269f6",
+      "ja": "どうしようもなかったんだよ……暗くて、ディーが……いきなり出てきたの、リーランド……",
+      "status": "Machine"
+    },
+    {
+      "id": 354492946,
+      "src": "ab03dfcc12de",
+      "ja": "なんてこった……あんたを信じるよ。でも……ああ、神様……",
+      "status": "Machine"
+    },
+    {
+      "id": 354492947,
+      "src": "3a5c39102f87",
+      "ja": "ごめん……本当にごめん、リーランド……",
+      "status": "Machine"
+    },
+    {
+      "id": 354492949,
+      "src": "6b31c990ade7",
+      "ja": "ディーのせいだよ、リーランド……暗がりで向かってきたんだ……ディーだって同じことをしたはず。絶対そう。",
+      "status": "Machine"
+    },
+    {
+      "id": 354492950,
+      "src": "80d6bb8dbe67",
+      "ja": "黙れ。黙ってくれ……",
+      "status": "Machine"
+    },
+    {
+      "id": 354492952,
+      "src": "451cc5897d6b",
+      "ja": "わけがわからない……",
+      "status": "Machine"
+    },
+    {
+      "id": 354492953,
+      "src": "93dfb2e53f72",
+      "ja": "どうしてこんなことに……？",
+      "status": "Machine"
+    },
+    {
+      "id": 354492954,
+      "src": "9affc7cb8183",
+      "ja": "ボニー……",
+      "status": "Machine"
+    },
+    {
+      "id": 354492955,
+      "src": "fa997db71bfe",
+      "ja": "信じられない……あんたが……こんなことを……",
+      "status": "Machine"
+    },
+    {
+      "id": 354492956,
+      "src": "a29927995a96",
+      "ja": "俺には、ただ……ボニー？\u3000なんでだ……？",
+      "status": "Machine"
+    },
+    {
+      "id": 354492957,
+      "src": "6381b13da914",
+      "ja": "このクソったれの……ジャンキー……",
+      "status": "Machine"
+    },
+    {
+      "id": 354492958,
+      "src": "5429d16bd345",
+      "ja": "よし、ボニー、落ち着いて……武器を探すんだ……",
+      "status": "Machine"
+    },
+    {
+      "id": 354492959,
+      "src": "09e0883ea894",
+      "ja": "この辺に何かあるはず……",
+      "status": "Machine"
+    },
+    {
+      "id": 354492967,
+      "src": "6138c026acd3",
+      "ja": "{angryB}そんな話、信じないぞ、{disgustA}ボニー……{fearA}これっぽっちもな。",
+      "status": "Machine"
+    },
+    {
+      "id": 354492968,
+      "src": "1ea90df21f14",
+      "ja": "見つけたときには、こうなってた。そばにいてあげればよかった。ごめん、リーランド……",
+      "status": "Machine"
+    },
+    {
+      "id": 354492973,
+      "src": "2ec629b31c73",
+      "ja": "{fearB}こんな……{sadB}こんなこと、信じられない。",
+      "status": "Machine"
+    },
+    {
+      "id": 354492974,
+      "src": "508554d3eeda",
+      "ja": "{fearB}いきなり出てきたの。{disgustA}奴らの一人だと思った。{sadB}目の前に来るまで{fearC}見えなかったんだよ……",
+      "status": "Machine"
+    },
+    {
+      "id": 354492975,
+      "src": "69831130a6f8",
+      "ja": "{disgustA}あんたが{sadB}やったのか？\u3000{fearB}あんたが俺のディーを{angryB}こんな目に？",
+      "status": "Machine"
+    },
+    {
+      "id": 354492976,
+      "src": "59da45bfb9f9",
+      "ja": "{angryB}何があったのか、{disgustA}話してくれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354492978,
+      "src": "868df35680e0",
+      "ja": "何があったのか、話してくれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354492979,
+      "src": "868df35680e0",
+      "ja": "何があったのか、話してくれ。",
+      "status": "Machine"
+    }
+  ]
+}

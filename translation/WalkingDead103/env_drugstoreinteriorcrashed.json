@@ -1,0 +1,337 @@
+{
+  "schema": 1,
+  "set": "WalkingDead103",
+  "landb": "env_drugstoreinteriorcrashed_english.landb",
+  "entries": [
+    {
+      "id": 312492069,
+      "src": "441332ca568c",
+      "ja": "まだ大丈夫だ、急ごうぜ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312492074,
+      "src": "8305122fc353",
+      "ja": "助け――",
+      "status": "Machine"
+    },
+    {
+      "id": 312492075,
+      "src": "cf82f10da11b",
+      "ja": "{sadB}あの子はもうだめだ。もう時間がねえぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312492076,
+      "src": "6fa760df2328",
+      "ja": "{fearC}クソッ！\u3000来やがった！\u3000{angryA}行くぞ、リー！",
+      "status": "Machine"
+    },
+    {
+      "id": 312492090,
+      "src": "7ac342e515e7",
+      "ja": "{disgustA}こいつはやたら頑丈だが、そう時間はねえぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312492091,
+      "src": "987164773142",
+      "ja": "{disgustA}ここのもんは根こそぎいただけそうだが、{fearB}のんびりしてる暇はねえぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312492092,
+      "src": "a0778fc4ec69",
+      "ja": "{angryA}この棚から取れるもんは全部取れ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312492093,
+      "src": "1da503c43309",
+      "ja": "{angryA}今度はカウンターの下も忘れるなよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 312492094,
+      "src": "de687833384d",
+      "ja": "{disgustA}こっちは俺が片づける。{angryB}そしたらずらかるぞ！",
+      "status": "Machine"
+    },
+    {
+      "id": 312492095,
+      "src": "76d3c57c2994",
+      "ja": "{angryA}しゃべってる暇はねえ！",
+      "status": "Machine"
+    },
+    {
+      "id": 312492096,
+      "src": "530164c0de1e",
+      "ja": "{angryA}ほら、さっさとそいつをかき集めろ！",
+      "status": "Machine"
+    },
+    {
+      "id": 312492097,
+      "src": "0db7cfc920ed",
+      "ja": "{angryC}ケニー！",
+      "status": "Machine"
+    },
+    {
+      "id": 312492098,
+      "src": "80924d5bad57",
+      "ja": "{angryA}何だよ？\u3000{angryC}とにかくさっさと済ませるぞ！",
+      "status": "Machine"
+    },
+    {
+      "id": 312492099,
+      "src": "e07c61e532b9",
+      "ja": "{angryC}いいから片づけろ！",
+      "status": "Machine"
+    },
+    {
+      "id": 312492105,
+      "src": "8305122fc353",
+      "ja": "助け――",
+      "status": "Machine"
+    },
+    {
+      "id": 312492106,
+      "src": "cf82f10da11b",
+      "ja": "{sadB}あの子はもうだめだ。もう時間がねえぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312492107,
+      "src": "74a47e3cb622",
+      "ja": "{FearA}これで全部だと思う！",
+      "status": "Machine"
+    },
+    {
+      "id": 312492108,
+      "src": "16f01bdc29a8",
+      "ja": "{sadA}なら、あの子の死も無駄じゃなかったな。",
+      "status": "Machine"
+    },
+    {
+      "id": 312492109,
+      "src": "7cd4b781d559",
+      "ja": "{fearA}乗り越えろ！",
+      "status": "Machine"
+    },
+    {
+      "id": 312492110,
+      "src": "66aec3720e07",
+      "ja": "{fearD}うぐっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 312492111,
+      "src": "5369b8321584",
+      "ja": "{fearC}ケニー！\u3000助けてくれ！",
+      "status": "Machine"
+    },
+    {
+      "id": 312492115,
+      "src": "1096e2f57bd5",
+      "ja": "{fearC}ああっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 312492117,
+      "src": "447e660e4453",
+      "ja": "{angryC}うおおっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 312492118,
+      "src": "6953916c6792",
+      "ja": "{angryB}外だ！\u3000さっさとずらかるぞ、クソッ！",
+      "status": "Machine"
+    },
+    {
+      "id": 312492119,
+      "src": "94c3e6b19a3e",
+      "ja": "{angryC}うらあっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 312492120,
+      "src": "68d212abf5ad",
+      "ja": "{angryC}仕留めたぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312492121,
+      "src": "1a08e0478ce8",
+      "ja": "{angryC}おらあっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 312492122,
+      "src": "97a6a211b4bc",
+      "ja": "{fearD}ぐ、ああっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 312492123,
+      "src": "1acb7c79b2b2",
+      "ja": "{angryC}はあっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 312492124,
+      "src": "6bf7ffe8483c",
+      "ja": "{angryC}ふんっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 312492125,
+      "src": "522437878daf",
+      "ja": "うおっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 312492127,
+      "src": "3f9c12713ef1",
+      "ja": "{angryB}行くぞ！！！",
+      "status": "Machine"
+    },
+    {
+      "id": 312492128,
+      "src": "9c3fdfc6d518",
+      "ja": "{thinkingA}行くぞ、相棒。",
+      "status": "Machine"
+    },
+    {
+      "id": 312492129,
+      "src": "a4b2f7123b29",
+      "ja": "{angryB}そこら中にいやがったんだ。けど、自分で何とかできたろ？",
+      "status": "Machine"
+    },
+    {
+      "id": 312492130,
+      "src": "22b6de08b04b",
+      "ja": "{angryC}クソッ、今のは何のつもりだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 312492134,
+      "src": "ffb45102177a",
+      "ja": "叩きつぶす",
+      "status": "Machine"
+    },
+    {
+      "id": 312492135,
+      "src": "33d69951b742",
+      "ja": "薬瓶",
+      "status": "Machine"
+    },
+    {
+      "id": 312492136,
+      "src": "82995c0d6fb3",
+      "ja": "薬の箱",
+      "status": "Machine"
+    },
+    {
+      "id": 312492137,
+      "src": "55380e8b00d2",
+      "ja": "栄養バー",
+      "status": "Machine"
+    },
+    {
+      "id": 312492138,
+      "src": "a78cfdf4acfc",
+      "ja": "カウンター",
+      "status": "Machine"
+    },
+    {
+      "id": 312492140,
+      "src": "338c8ac89226",
+      "ja": "棚",
+      "status": "Machine"
+    },
+    {
+      "id": 312492141,
+      "src": "7cd4b781d559",
+      "ja": "{fearA}乗り越えろ！",
+      "status": "Machine"
+    },
+    {
+      "id": 312492143,
+      "src": "1096e2f57bd5",
+      "ja": "{fearC}ああっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 312492144,
+      "src": "95a7f307cea8",
+      "ja": "冷蔵庫だ！",
+      "status": "Machine"
+    },
+    {
+      "id": 312492145,
+      "src": "95a7f307cea8",
+      "ja": "冷蔵庫だ！",
+      "status": "Machine"
+    },
+    {
+      "id": 312492146,
+      "src": "3e50e0303f41",
+      "ja": "飛び越える",
+      "status": "Machine"
+    },
+    {
+      "id": 312492147,
+      "src": "5d413a9de7d7",
+      "ja": "倒す",
+      "status": "Machine"
+    },
+    {
+      "id": 312492148,
+      "src": "a0778fc4ec69",
+      "ja": "{angryA}この棚から取れるもんは全部取れ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312492149,
+      "src": "1da503c43309",
+      "ja": "{angryA}今度はカウンターの下も忘れるなよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 312492150,
+      "src": "de687833384d",
+      "ja": "{disgustA}こっちは俺が片づける。{angryB}そしたらずらかるぞ！",
+      "status": "Machine"
+    },
+    {
+      "id": 312492151,
+      "src": "6be75605dc98",
+      "ja": "物資",
+      "status": "Machine"
+    },
+    {
+      "id": 312492152,
+      "src": "123cf5bddaca",
+      "ja": "冷蔵庫",
+      "status": "Machine"
+    },
+    {
+      "id": 312492153,
+      "src": "a0778fc4ec69",
+      "ja": "{angryA}この棚から取れるもんは全部取れ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312492154,
+      "src": "1da503c43309",
+      "ja": "{angryA}今度はカウンターの下も忘れるなよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 312492155,
+      "src": "de687833384d",
+      "ja": "{disgustA}こっちは俺が片づける。{angryB}そしたらずらかるぞ！",
+      "status": "Machine"
+    }
+  ]
+}

@@ -1,0 +1,1135 @@
+{
+  "schema": 1,
+  "set": "WalkingDead205",
+  "landb": "env_stashhouseinterior_english.landb",
+  "entries": [
+    {
+      "id": 359034884,
+      "src": "6658dc5ff484",
+      "ja": "{disgustA}この野郎が。",
+      "status": "Machine"
+    },
+    {
+      "id": 359034885,
+      "src": "e37a6bbd4562",
+      "ja": "{ThinkingA}ケニー。よせって。",
+      "status": "Machine"
+    },
+    {
+      "id": 359034886,
+      "src": "b1844c7c6b33",
+      "ja": "{AngryB}誰のせいでもねえだろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359034887,
+      "src": "8c702dcdcd57",
+      "ja": "{AngryC}何をよせってんだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 359034888,
+      "src": "c15e106f89cb",
+      "ja": "{AngryD}そんなわけあるか！",
+      "status": "Machine"
+    },
+    {
+      "id": 359034891,
+      "src": "de60fec571ee",
+      "ja": "{AngryC}じゃあ、ルークが撃たれたのは誰のせいだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 359034892,
+      "src": "afb0f88a99a5",
+      "ja": "{AngryA}アルヴォのせいじゃない。ルークは撃たれてたんだから。",
+      "status": "Machine"
+    },
+    {
+      "id": 359034893,
+      "src": "32ddbfd3610a",
+      "ja": "{DisgustA}なんでだ？\u3000そこのお友達が、結局クズ野郎だったってわかったからか？",
+      "status": "Machine"
+    },
+    {
+      "id": 359034894,
+      "src": "7eca08657a51",
+      "ja": "{DisgustB}ケニーの言うことにも一理ある。",
+      "status": "Machine"
+    },
+    {
+      "id": 359034895,
+      "src": "6c4b8972c064",
+      "ja": "{DisgustB}どうかしてるぜ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359034896,
+      "src": "38bdfb0547d0",
+      "ja": "{AngryA}こいつはただの、怯えた坊主だ。こいつのせいじゃねえよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359034899,
+      "src": "4894d49cb726",
+      "ja": "{DisgustA}この家を見てみろ。{AngryB}クソみてえな爪楊枝の山じゃねえか。",
+      "status": "Machine"
+    },
+    {
+      "id": 359034900,
+      "src": "8030686a31c4",
+      "ja": "{AngryD}このクソったれのアカ野郎が。",
+      "status": "Machine"
+    },
+    {
+      "id": 359034903,
+      "src": "df02f41c578d",
+      "ja": "くたばれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359034904,
+      "src": "07e29fe5f51f",
+      "ja": "{SurpriseCX}ケニー！",
+      "status": "Machine"
+    },
+    {
+      "id": 359034905,
+      "src": "4c87638270c1",
+      "ja": "{AngryD}このクズ――",
+      "status": "Machine"
+    },
+    {
+      "id": 359034906,
+      "src": "580025eee58f",
+      "ja": "{AngryD}てめえ、この――",
+      "status": "Machine"
+    },
+    {
+      "id": 359034908,
+      "src": "de3612dc540e",
+      "ja": "{AngryD}クソったれが……",
+      "status": "Machine"
+    },
+    {
+      "id": 359034909,
+      "src": "c87f3eef8d96",
+      "ja": "{AngryD}クソッ！",
+      "status": "Machine"
+    },
+    {
+      "id": 359034910,
+      "src": "6085f022e28b",
+      "ja": "{SurpriseCX}ケニー、やめて！\u3000今すぐ！",
+      "status": "Machine"
+    },
+    {
+      "id": 359034912,
+      "src": "8b150139b362",
+      "ja": "{AngryC}とっとと放しやがれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359034913,
+      "src": "65ec45689fa8",
+      "ja": "{AngryC}そいつに何をしたんだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 359034914,
+      "src": "58c61d5dc9c2",
+      "ja": "{AngryA}同じようなのが、あと二つある。そいつは嘘なんかついてなかったんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359034918,
+      "src": "362b92b67a03",
+      "ja": "{DisgustB}ああ。ああ、わかったよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359034919,
+      "src": "29d2288d21f5",
+      "ja": "{AngryA}マイク、火を起こすのを手伝って。",
+      "status": "Machine"
+    },
+    {
+      "id": 359034922,
+      "src": "c38c462485fb",
+      "ja": "{AngryA}なあ、教えてくれよ。クソったれのチリの缶詰が、赤ん坊の何の役に立つってんだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 359034923,
+      "src": "f84c7faa7e92",
+      "ja": "{AngryC}もういいよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359034925,
+      "src": "148ee8074ce8",
+      "ja": "{AngryB}こいつは縛っとくぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359034931,
+      "src": "0ecccb21206a",
+      "ja": "{SadA}うん。",
+      "status": "Machine"
+    },
+    {
+      "id": 359034940,
+      "src": "e19df8dddffd",
+      "ja": "{NormalA}私が見とくよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359034944,
+      "src": "8e2fe82ab7b3",
+      "ja": "{ThinkingA}クレム。",
+      "status": "Machine"
+    },
+    {
+      "id": 359034945,
+      "src": "bf3113839f3d",
+      "ja": "{SadA}とにかく……気をつけな。",
+      "status": "Machine"
+    },
+    {
+      "id": 359034946,
+      "src": "6ea87939e733",
+      "ja": "{SadA}やあ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359034947,
+      "src": "ae6c51ab97ce",
+      "ja": "{HappyC}前にもやったことあるみたいだね。",
+      "status": "Machine"
+    },
+    {
+      "id": 359034952,
+      "src": "81beb65d7bb7",
+      "ja": "{ThinkingB}別に難しくないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359034953,
+      "src": "3335c4a2d0fd",
+      "ja": "{FearA}私だと、こいつを落っことしそう。",
+      "status": "Machine"
+    },
+    {
+      "id": 359034954,
+      "src": "5c11f52ad171",
+      "ja": "{DisgustA}はいはい、抱っこ係はわたしね。",
+      "status": "Machine"
+    },
+    {
+      "id": 359034955,
+      "src": "59da02ed525a",
+      "ja": "{HappyA}抱いてみる？",
+      "status": "Machine"
+    },
+    {
+      "id": 359034956,
+      "src": "d83b51e3e476",
+      "ja": "{FearC}無理。こいつ、絶対吐くって。",
+      "status": "Machine"
+    },
+    {
+      "id": 359034957,
+      "src": "a389688c0a6f",
+      "ja": "{FearD}クレム、やめてって。",
+      "status": "Machine"
+    },
+    {
+      "id": 359034958,
+      "src": "d9c4bf2a6252",
+      "ja": "{HappyB}こうやって抱くの。",
+      "status": "Machine"
+    },
+    {
+      "id": 359034959,
+      "src": "e84e66d7357c",
+      "ja": "{FearB}やあ。{SadA}こんにちは。{HappyC}私はジェーンだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359034960,
+      "src": "94f291992e1a",
+      "ja": "{FearC}こいつ、吐きそうな気がする。",
+      "status": "Machine"
+    },
+    {
+      "id": 359034964,
+      "src": "017f20037446",
+      "ja": "{FearC}こいつ、食べ物が要るんじゃないかな。それか……何か。",
+      "status": "Machine"
+    },
+    {
+      "id": 359034979,
+      "src": "196e79a7b19d",
+      "ja": "{SadA}もう、あんまり残ってないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359034981,
+      "src": "3718713628c5",
+      "ja": "{AngryA}ああいう目は、前にも見たことがある。",
+      "status": "Machine"
+    },
+    {
+      "id": 359034982,
+      "src": "65b65adb60a6",
+      "ja": "{FearA}わたしも見たことある。",
+      "status": "Machine"
+    },
+    {
+      "id": 359034983,
+      "src": "f63d7d431cfc",
+      "ja": "{DisgustB}ケニーなら大丈夫だよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359034984,
+      "src": "62c63f582e5c",
+      "ja": "{SadB}アルヴォにあんなことするなんて、信じられない。",
+      "status": "Machine"
+    },
+    {
+      "id": 359034990,
+      "src": "ae63ec952952",
+      "ja": "{SadA}カーヴァーだって、昔はいい人だったんだろうね。",
+      "status": "Machine"
+    },
+    {
+      "id": 359034991,
+      "src": "fc0c96cfceed",
+      "ja": "{NormalB}たぶん、ちゃんとした仕事があって、きれいで優しい奥さんもいてさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359034993,
+      "src": "295f2907c31c",
+      "ja": "{NormalA}そこへ、こんなことになった。",
+      "status": "Machine"
+    },
+    {
+      "id": 359034998,
+      "src": "312d40051484",
+      "ja": "{NormalC}私が言いたいのは、自分が間違ってたらどうなるか、考えときなってこと。",
+      "status": "Machine"
+    },
+    {
+      "id": 359034999,
+      "src": "ce8af74ecf10",
+      "ja": "{FearA}そうかもしれない。",
+      "status": "Machine"
+    },
+    {
+      "id": 359035002,
+      "src": "3531089794dc",
+      "ja": "{NormalB}ずっと前、ワシントンDCの近くで、何人かとつるんでたんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359035003,
+      "src": "ab897ed533b7",
+      "ja": "{NormalC}ある男が、横断歩道の真ん中で身動きが取れなくなった。",
+      "status": "Machine"
+    },
+    {
+      "id": 359035004,
+      "src": "da39f67a25bf",
+      "ja": "{DisgustA}そいつを助けようとして、一人、また一人と向かっていった。",
+      "status": "Machine"
+    },
+    {
+      "id": 359035007,
+      "src": "f2bb7baab3c9",
+      "ja": "{PainA}あのばあさんの顔は……{SadB}ただ空を見上げてたんだ。{DisgustA}鳥でも眺めてるみたいに。",
+      "status": "Machine"
+    },
+    {
+      "id": 359035008,
+      "src": "5d15f8ea74f4",
+      "ja": "{SadA}いい、クレム……",
+      "status": "Machine"
+    },
+    {
+      "id": 359035009,
+      "src": "882903363f1e",
+      "ja": "{AngryA}名前は思い出せない。私のことを、メアリー・ジェーンって呼んでた。{AngryC}いけ好かない野郎だったよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359035010,
+      "src": "69bb11c627e7",
+      "ja": "{AngryE}とにかく、そのアホは十何体ものウォーカーから隠れようとして、車の下で動けなくなった。",
+      "status": "Machine"
+    },
+    {
+      "id": 359035013,
+      "src": "379d86a4825c",
+      "ja": "{NormalB}マイクとアルヴォがうるさくてさ。だから、こっちに移したんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359035018,
+      "src": "a0dc9a510370",
+      "ja": "{SadB}そいつがもう噛まれてたってわかったのは、あとになってからだよ。{ThinkingA}ウォーカーになって、そばにいたばあさんの首を食いちぎった。",
+      "status": "Machine"
+    },
+    {
+      "id": 359035019,
+      "src": "21ef87f20c54",
+      "ja": "{FearA}じゃあ、その人は助かったの？",
+      "status": "Machine"
+    },
+    {
+      "id": 359035020,
+      "src": "69ba52bdbe15",
+      "ja": "{FearA}たった一人のために、そこまで？",
+      "status": "Machine"
+    },
+    {
+      "id": 359035021,
+      "src": "60c395a53af8",
+      "ja": "{SadA}でも、助けようとするしかなかったんだよね？",
+      "status": "Machine"
+    },
+    {
+      "id": 359035023,
+      "src": "6f79c8648adb",
+      "ja": "{AngryD}うえっ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359035024,
+      "src": "1eccbff7718b",
+      "ja": "{FearD}吐いた。こいつ、吐いたよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 359035025,
+      "src": "1e9a6c880603",
+      "ja": "{ThinkingA}吐いたりしないって。",
+      "status": "Machine"
+    },
+    {
+      "id": 359035026,
+      "src": "569957369d3d",
+      "ja": "{ThinkingA}ケニーがいい人なのはわかってるよ、クレム。",
+      "status": "Machine"
+    },
+    {
+      "id": 359035030,
+      "src": "33a342773249",
+      "ja": "{AngryE}あんたのせいだよ。自分でもよくわかってるくせに。",
+      "status": "Machine"
+    },
+    {
+      "id": 359035031,
+      "src": "e6bfff5e6c34",
+      "ja": "{AngryB}マイク！？",
+      "status": "Machine"
+    },
+    {
+      "id": 359035032,
+      "src": "7ca3c23e4bc2",
+      "ja": "{FearA}もうやめて！",
+      "status": "Machine"
+    },
+    {
+      "id": 359035033,
+      "src": "8c0dafa3f18b",
+      "ja": "{DisgustA}何だ？\u3000こういうのは、もうお気に召さねえってか？",
+      "status": "Machine"
+    },
+    {
+      "id": 359035036,
+      "src": "fb75607098af",
+      "ja": "{SurpriseCX}ケニー、直せたんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359035037,
+      "src": "50648e1ece58",
+      "ja": "{DisgustA}だから言ってるんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359035038,
+      "src": "26be4efe2b45",
+      "ja": "{NormalA}あんたたちは長い付き合いだ。{ThinkingA}遅かれ早かれ、それにどれだけの価値があるか、決めなきゃならなくなるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359035042,
+      "src": "109a529ac520",
+      "ja": "{FearA}まだ、何とかやっていけるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359035043,
+      "src": "192cc94289f6",
+      "ja": "{AngryD}一体何やってんだよ、ケニー？",
+      "status": "Machine"
+    },
+    {
+      "id": 359035044,
+      "src": "6d693efba7d4",
+      "ja": "{AngryA}放してあげて、マイク。",
+      "status": "Machine"
+    },
+    {
+      "id": 359035049,
+      "src": "b1438616fbcf",
+      "ja": "{ThinkingA}この子を温めないと。凍え死んじまう！",
+      "status": "Machine"
+    },
+    {
+      "id": 359035050,
+      "src": "9faa9dd5c82f",
+      "ja": "{ThinkingA}二人を温めないと。凍え死んじまう！",
+      "status": "Machine"
+    },
+    {
+      "id": 359035051,
+      "src": "0be031eb0242",
+      "ja": "{AngryB}暖炉がある！",
+      "status": "Machine"
+    },
+    {
+      "id": 359035056,
+      "src": "7f1cd3bf2d49",
+      "ja": "{DisgustA}どうせ、その魔法の「物資」とやらも、でたらめなんだろ。何だ？\u3000エーゴ、ワカリマセーンってか？",
+      "status": "Machine"
+    },
+    {
+      "id": 359035057,
+      "src": "61a6997c9a39",
+      "ja": "くたばれ……",
+      "status": "Machine"
+    },
+    {
+      "id": 359035062,
+      "src": "90456cbab2cf",
+      "ja": "{SadA}凍えそう。とにかく、火を起こせない？",
+      "status": "Machine"
+    },
+    {
+      "id": 359035065,
+      "src": "e4f14af7b827",
+      "ja": "{DisgustA}そしてある日、どこかの子の顔をぶっ潰して、それでも夜は眠れるって気づいたんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359035067,
+      "src": "582e697baf4f",
+      "ja": "{NormalA}少しはましになったか？",
+      "status": "Machine"
+    },
+    {
+      "id": 359035089,
+      "src": "d63d86e282af",
+      "ja": "{DisgustA}てめえのせいだぞ、ちくしょう！",
+      "status": "Machine"
+    },
+    {
+      "id": 359035090,
+      "src": "884e2209b439",
+      "ja": "アルヴォのせいじゃない。",
+      "status": "Machine"
+    },
+    {
+      "id": 359035093,
+      "src": "ae6ef1c81bc3",
+      "ja": "ケニー！\u3000やめて！",
+      "status": "Machine"
+    },
+    {
+      "id": 359035095,
+      "src": "9e569c59802a",
+      "ja": "凍えそう、火に当たりたい。",
+      "status": "Machine"
+    },
+    {
+      "id": 359035096,
+      "src": "4fc08e187ff4",
+      "ja": "お願い、けんかはやめて！",
+      "status": "Machine"
+    },
+    {
+      "id": 359035098,
+      "src": "650d66ce4ad6",
+      "ja": "戻ってきてくれてよかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 359035099,
+      "src": "8a1e0d6061d1",
+      "ja": "わたしたちなら大丈夫。",
+      "status": "Machine"
+    },
+    {
+      "id": 359035101,
+      "src": "9929f25fd34d",
+      "ja": "{AngryA}アルヴォのせいじゃない。ルークは撃たれてたんだから。",
+      "status": "Machine"
+    },
+    {
+      "id": 359035103,
+      "src": "578e9bf75570",
+      "ja": "{DisgustB}ケニーの言うことにも一理ある。",
+      "status": "Machine"
+    },
+    {
+      "id": 359035107,
+      "src": "03905a89ca5a",
+      "ja": "{FearCX}ケニー、やめて！",
+      "status": "Machine"
+    },
+    {
+      "id": 359035108,
+      "src": "e23d44e00e76",
+      "ja": "{AngryA}放してあげて、マイク。",
+      "status": "Machine"
+    },
+    {
+      "id": 359035111,
+      "src": "d39ef427d2bb",
+      "ja": "{FearA}もうやめて。",
+      "status": "Machine"
+    },
+    {
+      "id": 359035114,
+      "src": "ba5adf464361",
+      "ja": "ケニーはカーヴァーとは違う。",
+      "status": "Machine"
+    },
+    {
+      "id": 359035119,
+      "src": "5c8ae97e29a0",
+      "ja": "アルヴォにあんなことするなんて、信じられない。",
+      "status": "Machine"
+    },
+    {
+      "id": 359035124,
+      "src": "44bffbace3aa",
+      "ja": "{PainA}お願い、けんかはやめて！",
+      "status": "Machine"
+    },
+    {
+      "id": 359035126,
+      "src": "ea50b0b1719c",
+      "ja": "ケニーはカーヴァーとは違う。ちょっと間違えただけだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359035129,
+      "src": "638311cd0780",
+      "ja": "［アルヴォを助ける］",
+      "status": "Machine"
+    },
+    {
+      "id": 359035132,
+      "src": "f88e7c2c6839",
+      "ja": "ケニーの言うことにも一理ある。",
+      "status": "Machine"
+    },
+    {
+      "id": 359035141,
+      "src": "6539b47d4316",
+      "ja": "こうなるってわかってた。わかってたんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359035146,
+      "src": "76772ef05011",
+      "ja": "なら、この先どうなるかもわかるだろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359035147,
+      "src": "2f84bd703888",
+      "ja": "何度か……",
+      "status": "Machine"
+    },
+    {
+      "id": 359035148,
+      "src": "0412c82bf06e",
+      "ja": "クレム、あいつはあのガキを死ぬ寸前まで殴ったんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359035149,
+      "src": "57b9ff302e64",
+      "ja": "もう、大丈夫どころの話じゃないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359035150,
+      "src": "a9e5c1a45a5c",
+      "ja": "そのとき、本当にそばにいたい？",
+      "status": "Machine"
+    },
+    {
+      "id": 359035151,
+      "src": "e6835faea633",
+      "ja": "あいつ、次はあのガキを殺すよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359035153,
+      "src": "8c5323ce6db1",
+      "ja": "そいつを助け出すまでに、四人死んだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359035154,
+      "src": "11efc9a21a06",
+      "ja": "なんてこった……",
+      "status": "Machine"
+    },
+    {
+      "id": 359035155,
+      "src": "829073f6a8b3",
+      "ja": "あんたなら……あんたなら、助けられたのに……",
+      "status": "Machine"
+    },
+    {
+      "id": 359035157,
+      "src": "02592d5b8b60",
+      "ja": "クレムは、助けようとしたのに……",
+      "status": "Machine"
+    },
+    {
+      "id": 359035160,
+      "src": "3339087c4d0d",
+      "ja": "クソッ、なんであんなことになっちまったんだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 359035162,
+      "src": "eb973d474a43",
+      "ja": "ちくしょう……",
+      "status": "Machine"
+    },
+    {
+      "id": 359035163,
+      "src": "c36dc307f7e0",
+      "ja": "回り道すりゃよかったんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359035165,
+      "src": "0986bde7a036",
+      "ja": "クソッ、おとなしく回り道してりゃよかったんだ……",
+      "status": "Machine"
+    },
+    {
+      "id": 359035171,
+      "src": "2e8eea18e1c5",
+      "ja": "ほら。何か食べときな。",
+      "status": "Machine"
+    },
+    {
+      "id": 359035172,
+      "src": "1cf69afdcbbc",
+      "ja": "起きたんだね。",
+      "status": "Machine"
+    },
+    {
+      "id": 359035176,
+      "src": "b3827474f811",
+      "ja": "ただ、こんなに……こんなにクソみたいな気分は、久しぶりなんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359035177,
+      "src": "06c9d99e3132",
+      "ja": "いつだってそうだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359035180,
+      "src": "9d646314c0c7",
+      "ja": "戻ってくるんじゃなかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 359035183,
+      "src": "90130db920b6",
+      "ja": "ルークだって、ジェーンを大事に思ってたよ。わたしにはわかる。",
+      "status": "Machine"
+    },
+    {
+      "id": 359035185,
+      "src": "0e2862d3d4d1",
+      "ja": "あいつがもういないなんて、信じられない。",
+      "status": "Machine"
+    },
+    {
+      "id": 359035191,
+      "src": "ddfc37517ba0",
+      "ja": "氷が薄すぎて……手が届かなかった……",
+      "status": "Machine"
+    },
+    {
+      "id": 359035192,
+      "src": "e94b1f8d392b",
+      "ja": "わたしのせいだよ……ルークのそばを離れなきゃよかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 359035193,
+      "src": "b1502d54cf8f",
+      "ja": "本当に、あっという間だった……",
+      "status": "Machine"
+    },
+    {
+      "id": 359035199,
+      "src": "19d373bad6b6",
+      "ja": "前にも仲間を亡くしたことはあるけど……",
+      "status": "Machine"
+    },
+    {
+      "id": 359035201,
+      "src": "503ce6874679",
+      "ja": "ケニーなら裏にいるよ。ポンコツのトラックを動かそうとしてる。",
+      "status": "Machine"
+    },
+    {
+      "id": 359035202,
+      "src": "2b45c4c7ac30",
+      "ja": "助けようとしたの……でも……",
+      "status": "Machine"
+    },
+    {
+      "id": 359035203,
+      "src": "23e7e9bd351b",
+      "ja": "氷が……薄すぎて……わたし……",
+      "status": "Machine"
+    },
+    {
+      "id": 359035204,
+      "src": "eb4fb0be7de0",
+      "ja": "わたしのせいだよ……ルークのそばを離れなきゃよかった……",
+      "status": "Machine"
+    },
+    {
+      "id": 359035205,
+      "src": "424ddb1a46e8",
+      "ja": "あっという間だった……",
+      "status": "Machine"
+    },
+    {
+      "id": 359035206,
+      "src": "6ec1988f5c30",
+      "ja": "ちくしょうめ……",
+      "status": "Machine"
+    },
+    {
+      "id": 359035207,
+      "src": "30702ede680e",
+      "ja": "いなくなっちまった……ルークが、クソッ、いなくなっちまった。",
+      "status": "Machine"
+    },
+    {
+      "id": 359035208,
+      "src": "42550e4c4345",
+      "ja": "ボニーもルークも……いなくなっちまった、クソッ……なんてこった。",
+      "status": "Machine"
+    },
+    {
+      "id": 359035211,
+      "src": "d60083de7878",
+      "ja": "もう、前に進まなきゃ……",
+      "status": "Machine"
+    },
+    {
+      "id": 359035212,
+      "src": "b3964bbfe12e",
+      "ja": "ルークは、すごくいい人だった。",
+      "status": "Machine"
+    },
+    {
+      "id": 359035214,
+      "src": "d3327d19c0e2",
+      "ja": "わかってる。わかってるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359035216,
+      "src": "8ea724a0b32c",
+      "ja": "ガキを殴り殺して、誰が助かるってんだよ！？",
+      "status": "Machine"
+    },
+    {
+      "id": 359035217,
+      "src": "c5ffcc3c670c",
+      "ja": "大丈夫か？",
+      "status": "Machine"
+    },
+    {
+      "id": 359035219,
+      "src": "e2d038080bac",
+      "ja": "ひでえケガだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359035223,
+      "src": "85d5e4dd6c1c",
+      "ja": "でも、戻ってきてくれてよかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 359035224,
+      "src": "78ee3b40a4d1",
+      "ja": "わたしたちなら大丈夫。信じて。",
+      "status": "Machine"
+    },
+    {
+      "id": 359035225,
+      "src": "f7ba13eb768a",
+      "ja": "そうかもね。",
+      "status": "Machine"
+    },
+    {
+      "id": 359035226,
+      "src": "066cf817e232",
+      "ja": "ありがとう……ありがとう……",
+      "status": "Machine"
+    },
+    {
+      "id": 359035227,
+      "src": "0ab334aa58ca",
+      "ja": "傷を拭くもんを探してくる。",
+      "status": "Machine"
+    },
+    {
+      "id": 359035229,
+      "src": "27f2b305496a",
+      "ja": "大丈夫か？",
+      "status": "Machine"
+    },
+    {
+      "id": 359035230,
+      "src": "1ffc6c867238",
+      "ja": "ありがとう。",
+      "status": "Machine"
+    },
+    {
+      "id": 359035232,
+      "src": "4a3437a176c8",
+      "ja": "氷が割れだしたら、もう誰にもどうしようもなかった……",
+      "status": "Machine"
+    },
+    {
+      "id": 359035234,
+      "src": "433c14a99bc4",
+      "ja": "ちくしょう……",
+      "status": "Machine"
+    },
+    {
+      "id": 359035235,
+      "src": "dd772c6ffe0c",
+      "ja": "あいつの言うことなんか気にすんな、クレム。お前のせいじゃねえ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359035236,
+      "src": "0ab966d84ab0",
+      "ja": "もし動けそうなら、裏でトラックを直すのを手伝ってくれねえか。",
+      "status": "Machine"
+    },
+    {
+      "id": 359035240,
+      "src": "5d68b677187a",
+      "ja": "ちくしょう……",
+      "status": "Machine"
+    },
+    {
+      "id": 359035244,
+      "src": "5da78896b713",
+      "ja": "あんたがそう言うなら。",
+      "status": "Machine"
+    },
+    {
+      "id": 359035245,
+      "src": "4a468b26480b",
+      "ja": "とんでもねえ一日だったな。",
+      "status": "Machine"
+    },
+    {
+      "id": 359035246,
+      "src": "97f0ff97471d",
+      "ja": "近づいてはいるんだよね。",
+      "status": "Machine"
+    },
+    {
+      "id": 359035247,
+      "src": "b2afb58099af",
+      "ja": "だが、先を急がねえとな。",
+      "status": "Machine"
+    },
+    {
+      "id": 359035248,
+      "src": "30e02251d000",
+      "ja": "火をつけるものを探してくる。",
+      "status": "Machine"
+    },
+    {
+      "id": 359035250,
+      "src": "ce8b1e04d2c5",
+      "ja": "ルークは……ただ……",
+      "status": "Machine"
+    },
+    {
+      "id": 359035252,
+      "src": "30ef4b50adad",
+      "ja": "それが心配なんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359035253,
+      "src": "db8faf23b4e6",
+      "ja": "ああ、そんな……",
+      "status": "Machine"
+    },
+    {
+      "id": 359035254,
+      "src": "c86316170b13",
+      "ja": "わたしのせいだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359035255,
+      "src": "37b98e3d7674",
+      "ja": "氷が薄すぎて……",
+      "status": "Machine"
+    },
+    {
+      "id": 359035256,
+      "src": "5a8edec5faf3",
+      "ja": "助けようとしたの……",
+      "status": "Machine"
+    },
+    {
+      "id": 359035257,
+      "src": "61f25325c2ab",
+      "ja": "あっという間だった……",
+      "status": "Machine"
+    },
+    {
+      "id": 359035258,
+      "src": "0a4ae9451ef6",
+      "ja": "ルークだって、ジェーンを大事に思ってた。",
+      "status": "Machine"
+    },
+    {
+      "id": 359035262,
+      "src": "28599c0e8d12",
+      "ja": "同じようなのが、もう一つある。そいつは嘘なんかついてなかったんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359035263,
+      "src": "dca0a480a622",
+      "ja": "まだ持ってたんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359035264,
+      "src": "6151dc21cf40",
+      "ja": "マッチ、持ってたと思ったのに……",
+      "status": "Machine"
+    },
+    {
+      "id": 359035265,
+      "src": "65c527b7b823",
+      "ja": "火、持ってるか？",
+      "status": "Machine"
+    },
+    {
+      "id": 359035266,
+      "src": "38648a1557d2",
+      "ja": "こんなクソみてえなこと、もうたくさんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359035267,
+      "src": "1dbb44974dde",
+      "ja": "ちょっと見せてみな、坊主。",
+      "status": "Machine"
+    },
+    {
+      "id": 359035268,
+      "src": "e38652becbd8",
+      "ja": "ひでえ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359035269,
+      "src": "17f1780946d8",
+      "ja": "あいつ、一体どうなってやがんだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 359035270,
+      "src": "58d05cd000eb",
+      "ja": "殺されてたかもしれねえんだぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359035273,
+      "src": "e77de941f497",
+      "ja": "この家はクソの役にも立たねえが、車のほうはそう悪くねえ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359035274,
+      "src": "06d49c16cfc9",
+      "ja": "運がよけりゃ、一台直して、日暮れまでにはここを出られる。",
+      "status": "Machine"
+    },
+    {
+      "id": 359035275,
+      "src": "10e3c6bd6ee2",
+      "ja": "なあ、クレム、みんなつらいのはわかってる。だが、お前の手を貸してほしいんだ。いいな？",
+      "status": "Machine"
+    },
+    {
+      "id": 359035276,
+      "src": "a867d05f8f00",
+      "ja": "本気？\u3000今？",
+      "status": "Machine"
+    },
+    {
+      "id": 359035277,
+      "src": "4235fa93ade7",
+      "ja": "うん、いいよ、ケニー。",
+      "status": "Machine"
+    },
+    {
+      "id": 359035278,
+      "src": "b6318655bcef",
+      "ja": "ちょっと……少しだけ待って。",
+      "status": "Machine"
+    },
+    {
+      "id": 359035279,
+      "src": "72ca5d6e3269",
+      "ja": "裏で待ってるぜ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359035283,
+      "src": "477490c52d60",
+      "ja": "その意気だ。",
+      "status": "Machine"
+    }
+  ]
+}

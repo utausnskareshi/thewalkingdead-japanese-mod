@@ -1,0 +1,757 @@
+{
+  "schema": 1,
+  "set": "WalkingDead201",
+  "landb": "env_cabinexterior_sarah_english.landb",
+  "entries": [
+    {
+      "id": 358645765,
+      "src": "a0669f2beae8",
+      "ja": "{HappyA}こんばんは。",
+      "status": "Machine"
+    },
+    {
+      "id": 358645768,
+      "src": "d138713e5996",
+      "ja": "{FearA}な……えっと……何か用？",
+      "status": "Machine"
+    },
+    {
+      "id": 358645769,
+      "src": "1b833c92f2c2",
+      "ja": "助けてほしいの。",
+      "status": "Machine"
+    },
+    {
+      "id": 358645772,
+      "src": "f34917cdc984",
+      "ja": "助けてくれる？",
+      "status": "Machine"
+    },
+    {
+      "id": 358645775,
+      "src": "037dfdf77606",
+      "ja": "{SadA}あなたと話しちゃいけないことになってるの。{ThinkingA}パパに知られたら困るよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358645776,
+      "src": "3d3de9979d9b",
+      "ja": "{Normal}こんばんは。{FearA}お願い、助けてくれる？",
+      "status": "Machine"
+    },
+    {
+      "id": 358645779,
+      "src": "9859ad9c40ee",
+      "ja": "{ThinkingA}本が読めるくらい明るいのは、ここだけなんだもん。{SadA}お願い、パパには言わないで。",
+      "status": "Machine"
+    },
+    {
+      "id": 358645780,
+      "src": "57f45d44392d",
+      "ja": "{SurpriseA}もう寝る時間でしょ。{ThinkingA}そう思わない？",
+      "status": "Machine"
+    },
+    {
+      "id": 358645781,
+      "src": "ac4bf953a061",
+      "ja": "{FearA}わ……わたし……{SadA}わかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 358645782,
+      "src": "5e8652f80061",
+      "ja": "{ThinkingA}わたしがどこにいようと勝手でしょ。{AngryA}あっち行って、誰にも言わないで。{AngryB}さもないと……{AngryA}わかった？",
+      "status": "Machine"
+    },
+    {
+      "id": 358645783,
+      "src": "bf7f75176f77",
+      "ja": "{SadA}ごめんなさい、{SurpriseA}誰にも言わないから、{SadA}ごめんなさい。",
+      "status": "Machine"
+    },
+    {
+      "id": 358645784,
+      "src": "79c94890415f",
+      "ja": "{SadA}ただ、友達になれるかもって思っただけなの。{FearA}お願い、わたしと話したこと、パパには言わないで。",
+      "status": "Machine"
+    },
+    {
+      "id": 358645787,
+      "src": "ff098864f7db",
+      "ja": "助けてくれたら、お父さんには言わない。",
+      "status": "Machine"
+    },
+    {
+      "id": 358645788,
+      "src": "7cceaf730b36",
+      "ja": "どうして？\u3000何をされるの……？",
+      "status": "Machine"
+    },
+    {
+      "id": 358645789,
+      "src": "4e375ac3d676",
+      "ja": "何を読んでるの？",
+      "status": "Machine"
+    },
+    {
+      "id": 358645790,
+      "src": "08423ffb2788",
+      "ja": "{SadB}わたし……",
+      "status": "Machine"
+    },
+    {
+      "id": 358645791,
+      "src": "b508147ef7f7",
+      "ja": "{ThinkingA}助けてくれたら、{SadA}お父さんには言わない。",
+      "status": "Machine"
+    },
+    {
+      "id": 358645792,
+      "src": "c184922dcd9d",
+      "ja": "{ThinkingA}ケガしてるの。{SadA}お願い、助けて。",
+      "status": "Machine"
+    },
+    {
+      "id": 358645793,
+      "src": "f3dc51c0b299",
+      "ja": "{SadB}で……でも、だめだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358645794,
+      "src": "d8ebd078697a",
+      "ja": "{FearA}わかってる……",
+      "status": "Machine"
+    },
+    {
+      "id": 358645795,
+      "src": "95b99551cead",
+      "ja": "{ThinkingB}こっそり起きてたら、お父さんに怒られるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358645796,
+      "src": "fb5ccc401176",
+      "ja": "{FearA}怒って、{SadA}わたしにはがっかりだって言うの。わたしのことが大好きで、無事でいてほしいだけなんだって。",
+      "status": "Machine"
+    },
+    {
+      "id": 358645797,
+      "src": "fe5d5b2c22ed",
+      "ja": "{ThinkingA}どうして？\u3000{FearA}何をされるの……？",
+      "status": "Machine"
+    },
+    {
+      "id": 358645798,
+      "src": "3eecf08a4283",
+      "ja": "{DisgustA}それだけ？\u3000{ThinkingB}ほかには何もないの？",
+      "status": "Machine"
+    },
+    {
+      "id": 358645799,
+      "src": "7125cb23967c",
+      "ja": "{ThinkingB}怒ったら、どうなるの？",
+      "status": "Machine"
+    },
+    {
+      "id": 358645800,
+      "src": "a513a43d2296",
+      "ja": "{FearA}わたしに怒るの。",
+      "status": "Machine"
+    },
+    {
+      "id": 358645801,
+      "src": "b42e89ba9622",
+      "ja": "{SadA}うん。{FearA}それが最悪なの。",
+      "status": "Machine"
+    },
+    {
+      "id": 358645802,
+      "src": "d083cfaa7b28",
+      "ja": "{ThinkingB}何を読んでるの？",
+      "status": "Machine"
+    },
+    {
+      "id": 358645803,
+      "src": "850c2e54f1fa",
+      "ja": "{ThinkingB}本。",
+      "status": "Machine"
+    },
+    {
+      "id": 358645804,
+      "src": "54c81b8f9618",
+      "ja": "{Normal}何の本？\u3000{HappyA}わたし、本好きだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358645805,
+      "src": "2511d65bf0d3",
+      "ja": "{ThinkingA}『ガーグルズ』っていうの。{ThinkingB}次元を超えてやってきて、{HappyA}人の体を乗っ取る怪物の話なんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358645806,
+      "src": "2e724aabfc4a",
+      "ja": "{Normal}……へえ、いいね。",
+      "status": "Machine"
+    },
+    {
+      "id": 358645807,
+      "src": "a5edf4ee557d",
+      "ja": "{FearB}怖そう……{SadA}痛いでしょ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358645808,
+      "src": "d4452fc19fed",
+      "ja": "{SadB}何があったの？",
+      "status": "Machine"
+    },
+    {
+      "id": 358645809,
+      "src": "48a62283ad91",
+      "ja": "{SadA}犬に噛まれたの。",
+      "status": "Machine"
+    },
+    {
+      "id": 358645810,
+      "src": "e4551f781d7b",
+      "ja": "手当てしないと、死ぬかもしれない。",
+      "status": "Machine"
+    },
+    {
+      "id": 358645811,
+      "src": "e9a3a44cfd00",
+      "ja": "お父さんは気にもしなかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 358645812,
+      "src": "58a24854afeb",
+      "ja": "見てみる？",
+      "status": "Machine"
+    },
+    {
+      "id": 358645813,
+      "src": "324e22b7fd7c",
+      "ja": "{SadA}手当てしないと、死ぬかもしれない。{SadB}わかる？",
+      "status": "Machine"
+    },
+    {
+      "id": 358645814,
+      "src": "c4db4206d4a1",
+      "ja": "{Normal}何が要るの？",
+      "status": "Machine"
+    },
+    {
+      "id": 358645815,
+      "src": "ceb25d936e59",
+      "ja": "{Normal}助けてくれたって、いいんだよ……",
+      "status": "Machine"
+    },
+    {
+      "id": 358645816,
+      "src": "ebaf24a5d5a6",
+      "ja": "{AngryA}お父さんは、わたしが痛がってても気にもしなかった。{ThinkingA}わたしを見殺しにする気なんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358645817,
+      "src": "2baeeee6f86b",
+      "ja": "{ThinkingB}前にも、誰かを見殺しにしたことあるの？",
+      "status": "Machine"
+    },
+    {
+      "id": 358645818,
+      "src": "8821ecbde057",
+      "ja": "{SurpriseA}そんなことないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358645819,
+      "src": "d6658b785f0e",
+      "ja": "{SadA}えっと……わ……わかんない。{SadB}わざとじゃないもん。{FearA}わかんないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358645820,
+      "src": "081a53a891f4",
+      "ja": "{SadA}何が要るの？",
+      "status": "Machine"
+    },
+    {
+      "id": 358645821,
+      "src": "db9ce9ca12dc",
+      "ja": "{ThinkingA}うん、わかってる。{FearA}手伝って。",
+      "status": "Machine"
+    },
+    {
+      "id": 358645822,
+      "src": "608d3e4f0c21",
+      "ja": "{SadA}わかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 358645823,
+      "src": "910f66cd5586",
+      "ja": "{SadB}えっと……本当に、あいつらに噛まれたんじゃないの？",
+      "status": "Machine"
+    },
+    {
+      "id": 358645824,
+      "src": "eb8cbfe80ed2",
+      "ja": "{ThinkingB}見てみる？",
+      "status": "Machine"
+    },
+    {
+      "id": 358645825,
+      "src": "61e548a22407",
+      "ja": "{Normal}本当に違うよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358645826,
+      "src": "eb1e3a6db55d",
+      "ja": "{FearA}包帯を巻かなきゃ。パパがやってるみたいに。",
+      "status": "Machine"
+    },
+    {
+      "id": 358645827,
+      "src": "2e2865a2cf55",
+      "ja": "{SadA}でしょ？",
+      "status": "Machine"
+    },
+    {
+      "id": 358645828,
+      "src": "315a3dddd32a",
+      "ja": "{DisgustB}うえー、気持ち悪い。",
+      "status": "Machine"
+    },
+    {
+      "id": 358645829,
+      "src": "62cf802e30c0",
+      "ja": "{Normal}な……何を持ってくればいい？",
+      "status": "Machine"
+    },
+    {
+      "id": 358645830,
+      "src": "0915c4617752",
+      "ja": "{ThinkingA}傷を消毒するものと、包帯が要るの。{ThinkingB}あと、少し縫わなきゃ。{SadA}深すぎるから。",
+      "status": "Machine"
+    },
+    {
+      "id": 358645831,
+      "src": "8a1fdeec34b8",
+      "ja": "{SadB}ちゃんとした包帯は、もうないってパパが言ってた。{HappyA}でも、消毒するものならどこにあるか知ってるよ。{ThinkingA}パパの医療品と一緒にあるの。",
+      "status": "Machine"
+    },
+    {
+      "id": 358645832,
+      "src": "aac14b339632",
+      "ja": "{SadA}傷を消毒するものが要るの。{ThinkingB}それと、縫うための針と糸も。{ThinkingA}どこにあるか知ってる？",
+      "status": "Machine"
+    },
+    {
+      "id": 358645833,
+      "src": "3fbdaf6c7920",
+      "ja": "{ThinkingA}消毒するのなら、パパの医療品の中にあるよ。{SadA}ちょっとしみるけど。{ThinkingB}でも、縫う道具を持ってるかは{SadA}わかんない。",
+      "status": "Machine"
+    },
+    {
+      "id": 358645834,
+      "src": "a524ccf43031",
+      "ja": "{SadA}本当？\u3000{ThinkingA}持ってそうなのに……",
+      "status": "Machine"
+    },
+    {
+      "id": 358645835,
+      "src": "bd43b98cc931",
+      "ja": "{SadB}うち、あんまり物がないの。{Normal}引っ越してから、パパはまだ集め直してるところなんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358645836,
+      "src": "33fb3aeec005",
+      "ja": "{ThinkingA}傷を消毒するものと、{FearA}巻くものが要るの――{Normal}きれいな包帯。",
+      "status": "Machine"
+    },
+    {
+      "id": 358645838,
+      "src": "09ba45ad1dd7",
+      "ja": "{ThinkingA}傷を消毒するものさえあればいいの。{ThinkingB}きっと、ほかの医療品と一緒にあるよね。",
+      "status": "Machine"
+    },
+    {
+      "id": 358645839,
+      "src": "c8487157f39a",
+      "ja": "{Normal}うん、そうだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358645840,
+      "src": "59ac12660827",
+      "ja": "{Normal}手伝ってあげる。",
+      "status": "Machine"
+    },
+    {
+      "id": 358645841,
+      "src": "4d6ea2319809",
+      "ja": "{ThinkingA}よかった。{HappyA}ありがとう。",
+      "status": "Machine"
+    },
+    {
+      "id": 358645842,
+      "src": "956004c91751",
+      "ja": "{HappyC}わたしたち、友達だね。",
+      "status": "Machine"
+    },
+    {
+      "id": 358645843,
+      "src": "17cc49b989d2",
+      "ja": "{Normal}ね？\u3000{HappyC}親友になれるよ――{HappyA}同い年の女の子に会うなんて、{Normal}ずーっと前からなかったんだもん。",
+      "status": "Machine"
+    },
+    {
+      "id": 358645844,
+      "src": "14ace3a89d8c",
+      "ja": "うん、友達だよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358645845,
+      "src": "8aecd6af4302",
+      "ja": "同い年じゃないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358645846,
+      "src": "40d59799d9b2",
+      "ja": "会ったばかりだし、友達じゃない。",
+      "status": "Machine"
+    },
+    {
+      "id": 358645847,
+      "src": "c4ee41e7a131",
+      "ja": "{ThinkingA}女の子が一人だけって、つらいんだよ。わかるでしょ？",
+      "status": "Machine"
+    },
+    {
+      "id": 358645848,
+      "src": "6410fcc2a1a9",
+      "ja": "{Normal}レベッカはいい人だけど、{ThinkingB}おばさんだし。{Normal}ほかには誰もいないの。",
+      "status": "Machine"
+    },
+    {
+      "id": 358645849,
+      "src": "eb7cfa5f1f8a",
+      "ja": "{Normal}それに、赤ちゃんが女の子だったとしても、{ThinkingA}なんていうか、わたしの友達になれるくらい大きくなるまで{SadA}ずーーっとかかるでしょ。{SadA}そのころには、わたし、超おばさんになっちゃってる。",
+      "status": "Machine"
+    },
+    {
+      "id": 358645850,
+      "src": "c8a50bbeae75",
+      "ja": "{ThinkingA}うん、友達だよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358645851,
+      "src": "c1acc7ecee0a",
+      "ja": "{HappyB}約束してくれる？",
+      "status": "Machine"
+    },
+    {
+      "id": 358645852,
+      "src": "e08bc35df407",
+      "ja": "{Normal}同い年じゃないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358645853,
+      "src": "544a09d3697d",
+      "ja": "{SadA}え？",
+      "status": "Machine"
+    },
+    {
+      "id": 358645854,
+      "src": "4ce96357b120",
+      "ja": "{Normal}同い年じゃないよ。{ThinkingA}同い年って言ってたけど、違うよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358645855,
+      "src": "550ed1dd41e8",
+      "ja": "{ThinkingB}何歳なの？\u3000{Normal}わたしは15歳。",
+      "status": "Machine"
+    },
+    {
+      "id": 358645856,
+      "src": "afffaf70b530",
+      "ja": "{Normal}わたしのほうが年下。{FearA}ずっとね。",
+      "status": "Machine"
+    },
+    {
+      "id": 358645857,
+      "src": "bda1e5f37110",
+      "ja": "{ThinkingB}そうは見えないけど。",
+      "status": "Machine"
+    },
+    {
+      "id": 358645858,
+      "src": "188504eab014",
+      "ja": "{SadA}そういうものなんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358645859,
+      "src": "8d442c52dfa3",
+      "ja": "{HappyA}じゃあ、友達になれる？",
+      "status": "Machine"
+    },
+    {
+      "id": 358645863,
+      "src": "f591df6de068",
+      "ja": "約束してくれる？",
+      "status": "Machine"
+    },
+    {
+      "id": 358645864,
+      "src": "b26b5470cacf",
+      "ja": "{normal}うん。",
+      "status": "Machine"
+    },
+    {
+      "id": 358645865,
+      "src": "5cee34c34381",
+      "ja": "{SadA}ううん。",
+      "status": "Machine"
+    },
+    {
+      "id": 358645866,
+      "src": "53f7e9570086",
+      "ja": "{SadA}え？\u3000{SadB}どうして？",
+      "status": "Machine"
+    },
+    {
+      "id": 358645867,
+      "src": "53c0edf13617",
+      "ja": "{SadB}とにかく、無理なの。",
+      "status": "Machine"
+    },
+    {
+      "id": 358645868,
+      "src": "148bace4f6d8",
+      "ja": "{ThinkingA}じゃあ、手伝ってあげない。{SadA}外に出てることはパパに言わないけど、{AngryA}もうほっといて。",
+      "status": "Machine"
+    },
+    {
+      "id": 358645869,
+      "src": "7a6f3b98c516",
+      "ja": "{SadA}待って。",
+      "status": "Machine"
+    },
+    {
+      "id": 358645870,
+      "src": "528ed29b18f1",
+      "ja": "{SadA}まだ、よく知らないから。",
+      "status": "Machine"
+    },
+    {
+      "id": 358645872,
+      "src": "c31024517660",
+      "ja": "{ThinkingB}どっちなの？",
+      "status": "Machine"
+    },
+    {
+      "id": 358645873,
+      "src": "7372cd05d396",
+      "ja": "{ThinkingB}そのうちね。",
+      "status": "Machine"
+    },
+    {
+      "id": 358645874,
+      "src": "5a4bebe0153b",
+      "ja": "{ThinkingB}それ、答えになってないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358645879,
+      "src": "6ad365cc4666",
+      "ja": "{AngryA}じゃあ、もういい。",
+      "status": "Machine"
+    },
+    {
+      "id": 358645884,
+      "src": "744af00a0e0f",
+      "ja": "約束はできない。",
+      "status": "Machine"
+    },
+    {
+      "id": 358645886,
+      "src": "ad8d542d5f41",
+      "ja": "{Normal}大事なことなの。",
+      "status": "Machine"
+    },
+    {
+      "id": 358645887,
+      "src": "01779f4df9b0",
+      "ja": "もうほっといて。",
+      "status": "Machine"
+    },
+    {
+      "id": 358645888,
+      "src": "15a8fe0936c3",
+      "ja": "{AngryA}わかった、もういいよ。{SadA}そういうことね。",
+      "status": "Machine"
+    },
+    {
+      "id": 358645889,
+      "src": "eb237a024749",
+      "ja": "{ThinkingA}約束するの？\u3000しないの？",
+      "status": "Machine"
+    },
+    {
+      "id": 358645890,
+      "src": "e396e69e5e82",
+      "ja": "{ThinkingA}友達はね、{ThinkingB}何があっても信じ合わなきゃいけないの。",
+      "status": "Machine"
+    },
+    {
+      "id": 358645891,
+      "src": "29ebf6a3dffa",
+      "ja": "{Normal}約束する。",
+      "status": "Machine"
+    },
+    {
+      "id": 358645892,
+      "src": "68beddbbd555",
+      "ja": "{Normal}わたしも。{HappyC}友達だね。",
+      "status": "Machine"
+    },
+    {
+      "id": 358645893,
+      "src": "8a786cf77d67",
+      "ja": "{ThinkingB}約束はできない。{AngryA}無理。{SadA}ごめん。",
+      "status": "Machine"
+    },
+    {
+      "id": 358645896,
+      "src": "525df886262d",
+      "ja": "{Normal}約束。{ThinkingB}するの？\u3000しないの？",
+      "status": "Machine"
+    },
+    {
+      "id": 358645897,
+      "src": "4bfa1e702586",
+      "ja": "{ThinkingA}それとこれとは違うの。",
+      "status": "Machine"
+    },
+    {
+      "id": 358645898,
+      "src": "4b537ebe2376",
+      "ja": "{ThinkingB}ちょっと、{Normal}うんって言ったでしょ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358645911,
+      "src": "5ca097c5ddc8",
+      "ja": "{ThinkingA}会ったばかりだし……{SadA}友達じゃないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358645912,
+      "src": "29fa72d85333",
+      "ja": "{Normal}でも、{HappyA}これからなれるかもしれないでしょ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358645913,
+      "src": "ce7e15d147a0",
+      "ja": "{SadA}信じられる友達って、なかなかいないんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358645914,
+      "src": "06c7b14f4e78",
+      "ja": "{HappyA}だからこそ、友達になろうよ！\u3000{ThinkingA}ねえ。{SadA}いいでしょ？",
+      "status": "Machine"
+    },
+    {
+      "id": 358645915,
+      "src": "1b38647d5770",
+      "ja": "傷つけられるのが心配なわけじゃないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358645916,
+      "src": "5f864bee03a5",
+      "ja": "じゃあ、何が問題なの？",
+      "status": "Machine"
+    },
+    {
+      "id": 358645917,
+      "src": "3ce36157e644",
+      "ja": "友達になるって言っておいて、友達らしくないことをしなきゃいけなくなるのが心配なの。",
+      "status": "Machine"
+    },
+    {
+      "id": 358645918,
+      "src": "436de1175c18",
+      "ja": "ねえ。いいでしょ？",
+      "status": "Machine"
+    },
+    {
+      "id": 358645919,
+      "src": "431b0840f703",
+      "ja": "わかった、友達ね。",
+      "status": "Machine"
+    },
+    {
+      "id": 358645920,
+      "src": "b34eca44cc96",
+      "ja": "ううん。ごめん。",
+      "status": "Machine"
+    },
+    {
+      "id": 358645921,
+      "src": "c643dbe3376e",
+      "ja": "いいよ。でも、言っておいたからね。",
+      "status": "Machine"
+    },
+    {
+      "id": 358645922,
+      "src": "3fa594385d71",
+      "ja": "{Normal}わかった、友達ね。",
+      "status": "Machine"
+    },
+    {
+      "id": 358645923,
+      "src": "c756178ead88",
+      "ja": "{HappyC}友達だね。",
+      "status": "Machine"
+    },
+    {
+      "id": 358645927,
+      "src": "bfd7df65033e",
+      "ja": "{ThinkingB}ううん。{SadA}ううん、ごめん。{Normal}それじゃ、嘘をつくことになるから。",
+      "status": "Machine"
+    },
+    {
+      "id": 358645928,
+      "src": "460e7d7f4bb6",
+      "ja": "{HappyA}わたし、サラ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358645929,
+      "src": "0eb25b08233a",
+      "ja": "{Normal}わたしはクレメンタイン。",
+      "status": "Machine"
+    },
+    {
+      "id": 358645937,
+      "src": "3d5676aba0fa",
+      "ja": "{ThinkingA}いいよ。{SadA}でも、言っておいたからね。",
+      "status": "Machine"
+    }
+  ]
+}

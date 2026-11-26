@@ -1,0 +1,661 @@
+{
+  "schema": 1,
+  "set": "WalkingDead203",
+  "landb": "env_comicstoreinterior_english.landb",
+  "entries": [
+    {
+      "id": 358965249,
+      "src": "dec116dbcd83",
+      "ja": "んんーっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 358965250,
+      "src": "64e31bdef019",
+      "ja": "{Normal}これが――これが、俺への歓迎かよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358965251,
+      "src": "0c344d63e604",
+      "ja": "{Body-Kneel}{ThinkingA}血が出たかもな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358965254,
+      "src": "6db8d9cc0040",
+      "ja": "{FearA}カーヴァーもその話をしてた。群れが{FearB}通り過ぎて{FearA}くれればいいって。",
+      "status": "Machine"
+    },
+    {
+      "id": 358965257,
+      "src": "37263b6466dc",
+      "ja": "{SadA}すぐ南に、ラーカーの群れがいるんだ。このあたりじゃ見たこともねえほど、でけえ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358965259,
+      "src": "8b2865f4bb63",
+      "ja": "{Body-Kneel}{ThinkingA}その、ずっと探してたんだ……みんなを{FearA}逃がせる場所を……{ThinkingA}",
+      "status": "Machine"
+    },
+    {
+      "id": 358965264,
+      "src": "6dca28e51e23",
+      "ja": "{Body-Kneel}{Normal}とにかく……{ThinkingA}とにかく作戦が要るんだ……{SadA}ほら、お前と……{FearA}みんなを助け出す方法がな……",
+      "status": "Machine"
+    },
+    {
+      "id": 358965265,
+      "src": "08510ecd90b6",
+      "ja": "{FearA}{Body-A}ルーク……",
+      "status": "Machine"
+    },
+    {
+      "id": 358965266,
+      "src": "7c17d97b840c",
+      "ja": "{ThinkingA}ああ、悪い、悪い。{SadA}クソッ……わかった。{Normal}遅れたら、トロイが黙っちゃいねえよな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358965273,
+      "src": "cba8ad53537e",
+      "ja": "{SadA}ほら、行け！\u3000ここから出ろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358965274,
+      "src": "33dbc017af10",
+      "ja": "また俺をそっちまで行かせんじゃねえぞ！",
+      "status": "Machine"
+    },
+    {
+      "id": 358965275,
+      "src": "0de4a79a6e99",
+      "ja": "クレメンタイン！\u3000見えるところに出てこい！",
+      "status": "Machine"
+    },
+    {
+      "id": 358965277,
+      "src": "bf140e646f0f",
+      "ja": "できるかわからない……",
+      "status": "Machine"
+    },
+    {
+      "id": 358965279,
+      "src": "880ef7b0bec6",
+      "ja": "{Body-Kneel}{ThinkingA}やってみてくれよ、クレム。な？\u3000{FearA}あれを一台手に入れるのが、{ThinkingA}すごく大事なんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358965281,
+      "src": "6613a8983479",
+      "ja": "{Body-A}{FearB}できるかわからない……{Body-X}{FearA}そういうの、すごく厳しそうだし。",
+      "status": "Machine"
+    },
+    {
+      "id": 358965286,
+      "src": "da9f285d4748",
+      "ja": "{Normal}{Body-A}どこで手に入るの？",
+      "status": "Machine"
+    },
+    {
+      "id": 358965287,
+      "src": "bad513578a8c",
+      "ja": "わたしが持ってくる。",
+      "status": "Machine"
+    },
+    {
+      "id": 358965288,
+      "src": "91c09522a4e1",
+      "ja": "{Body-A}{FearA}わ……わかった。わ、わたしが持ってくる。",
+      "status": "Machine"
+    },
+    {
+      "id": 358965289,
+      "src": "14afa0c1adb3",
+      "ja": "{HappyA}{Body-Kneel}ありがとな、クレム。お前を頼れて、本当によかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 358965290,
+      "src": "e0324ed7e719",
+      "ja": "群れはいつ来るの？",
+      "status": "Machine"
+    },
+    {
+      "id": 358965291,
+      "src": "cde3478a7d91",
+      "ja": "{SadA}まあ、{HappyA}何もかも{SadA}危ねえんだけどな。でも、{normal}まあ、{SadA}もう首を突っ込んじまってる……{ThinkingA}これでやるしかねえんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358965293,
+      "src": "9808a6c5a7e7",
+      "ja": "{FearA}{Body-A}群れは、いつここに来ると思う？",
+      "status": "Machine"
+    },
+    {
+      "id": 358965295,
+      "src": "73829c0941af",
+      "ja": "{FearA}なんだか{FearB}危なそう。{FearA}",
+      "status": "Machine"
+    },
+    {
+      "id": 358965297,
+      "src": "4301efff500e",
+      "ja": "{Body-A}{FearA}体、大丈夫？",
+      "status": "Machine"
+    },
+    {
+      "id": 358965301,
+      "src": "932b33245edd",
+      "ja": "もう行かなきゃ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358965306,
+      "src": "754cae671535",
+      "ja": "{Body-A}{FearA}もう行かなきゃ。トロイが探しに来ちゃう。",
+      "status": "Machine"
+    },
+    {
+      "id": 358965307,
+      "src": "99e62685308a",
+      "ja": "{Body-Kneel}{SadA}えっ、{ThinkingA}何だって？",
+      "status": "Machine"
+    },
+    {
+      "id": 358965308,
+      "src": "9b5cb74b2459",
+      "ja": "{Body-Kneel}{ThinkingA}頭がさ、ほら、ぐるぐる回ってんだ。{HappyA}ちょっと……ちょっと{sadA}二、三時間ばかり寝たいとこだな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358965310,
+      "src": "e0567ee8f2b7",
+      "ja": "{FearA}{Body-A}ここで何してるの？",
+      "status": "Machine"
+    },
+    {
+      "id": 358965312,
+      "src": "d5d4e866cc6b",
+      "ja": "{HappyA}{Body-A}会えてうれしい。",
+      "status": "Machine"
+    },
+    {
+      "id": 358965313,
+      "src": "c668af83fd4c",
+      "ja": "{FearA}心配してたんだよ。{Normal}みんなも。",
+      "status": "Machine"
+    },
+    {
+      "id": 358965314,
+      "src": "6c19ad7f7f24",
+      "ja": "{Body-Kneel}{Normal}ああ、俺も{HappyB}会えてうれしいよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358965315,
+      "src": "7e6cb89132f2",
+      "ja": "［殴る］",
+      "status": "Machine"
+    },
+    {
+      "id": 358965316,
+      "src": "8d151d703371",
+      "ja": "{FearB}{Body-A}びっくりしたじゃない……",
+      "status": "Machine"
+    },
+    {
+      "id": 358965317,
+      "src": "c17775a7566c",
+      "ja": "{SadA}そりゃ、{HappyA}悪かったな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358965318,
+      "src": "0ccc881504eb",
+      "ja": "{AngryB}{Body-X}それに、来るのが遅いよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 358965319,
+      "src": "98beb01b87e2",
+      "ja": "{body-Kneel}{SurpriseA}おい！\u3000{SadB}おい、何すんだよ？",
+      "status": "Machine"
+    },
+    {
+      "id": 358965320,
+      "src": "71f6a067cc9e",
+      "ja": "{ThinkingA}これがどんだけ大変だったか、わかってんのか？",
+      "status": "Machine"
+    },
+    {
+      "id": 358965321,
+      "src": "a392ab1bd823",
+      "ja": "［抱きつく］",
+      "status": "Machine"
+    },
+    {
+      "id": 358965324,
+      "src": "3167e7656a26",
+      "ja": "ルーク？",
+      "status": "Machine"
+    },
+    {
+      "id": 358965326,
+      "src": "0d9b24c872f6",
+      "ja": "いってえ！\u3000やめろ！\u3000おい！\u3000俺だよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 358965327,
+      "src": "5a52970bbcb5",
+      "ja": "そうだよ！\u3000ったく……思いっきり噛みやがって。",
+      "status": "Machine"
+    },
+    {
+      "id": 358965328,
+      "src": "5f9dd630f0b2",
+      "ja": "おい！\u3000おい！\u3000俺だ！\u3000ルークだよ。な？\u3000落ち着けって。",
+      "status": "Machine"
+    },
+    {
+      "id": 358965329,
+      "src": "2686f71ef4d7",
+      "ja": "いや！\u3000やめて！",
+      "status": "Machine"
+    },
+    {
+      "id": 358965330,
+      "src": "8b239ceffd68",
+      "ja": "ルーク？",
+      "status": "Machine"
+    },
+    {
+      "id": 358965332,
+      "src": "c7e055a69560",
+      "ja": "大丈夫？",
+      "status": "Machine"
+    },
+    {
+      "id": 358965334,
+      "src": "46d6b13d9881",
+      "ja": "ルーク？\u3000大丈夫？",
+      "status": "Machine"
+    },
+    {
+      "id": 358965336,
+      "src": "6674bef1a4a4",
+      "ja": "ルーク！",
+      "status": "Machine"
+    },
+    {
+      "id": 358965337,
+      "src": "c676625cd838",
+      "ja": "クレメンタインだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358965338,
+      "src": "cb59458f52b1",
+      "ja": "出てきても大丈夫だよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358965339,
+      "src": "a9fd3b37d69c",
+      "ja": "ルーク？\u3000わたし……クレメンタインだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358965360,
+      "src": "af6948ac4eae",
+      "ja": "クソッ、絶対に後悔させてやるからな！",
+      "status": "Machine"
+    },
+    {
+      "id": 358965375,
+      "src": "bf19814bce0a",
+      "ja": "{SadA}{body-A}ルーク、ここで寝てたのかな？",
+      "status": "Machine"
+    },
+    {
+      "id": 358965379,
+      "src": "1605d43a112a",
+      "ja": "{SadA}{body-A}これ、すごく古そう。ルークは……たぶん大丈夫。",
+      "status": "Machine"
+    },
+    {
+      "id": 358965382,
+      "src": "758c9301aad6",
+      "ja": "お前らクソどものお守りなんざ、まっぴらだぜ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358965383,
+      "src": "4e41114507dc",
+      "ja": "お前ら、そのクソ仕事、さっさと片づけやがれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358965405,
+      "src": "f1c20dbbda6e",
+      "ja": "{Body-Back}{FearA}わたしは――",
+      "status": "Machine"
+    },
+    {
+      "id": 358965422,
+      "src": "8b733f094bf7",
+      "ja": "しーっ！\u3000静かに！",
+      "status": "Machine"
+    },
+    {
+      "id": 358965423,
+      "src": "70a05714ad32",
+      "ja": "{ThinkingB}はるばる来たってのに……",
+      "status": "Machine"
+    },
+    {
+      "id": 358965424,
+      "src": "655efa0da1d4",
+      "ja": "奴ら、そこらじゅうにいるんだ、な？\u3000見張りがいて、{ThinkingA}何もかもに目を光らせてる。",
+      "status": "Machine"
+    },
+    {
+      "id": 358965425,
+      "src": "29601dc73bc6",
+      "ja": "{FearA}しっ……しっ。しーっ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358965426,
+      "src": "c44606d92933",
+      "ja": "{FearA}{Body-Kneel}待て……",
+      "status": "Machine"
+    },
+    {
+      "id": 358965427,
+      "src": "6df79230e2c0",
+      "ja": "{Sada}ああ、みんながそう話してるのは聞いた。\nでも、そうはいかねえよ、な？\u3000群れはここを襲う。{FearA}間違いねえ……いつかはわからねえが、{SadA}必ず来る。それも近いうちにな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358965428,
+      "src": "83288ae1bf84",
+      "ja": "……けど、{SadA}まだ何も見つかってねえ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358965429,
+      "src": "075db2ea3e39",
+      "ja": "{ThinkingB}俺たちが逃げ出したときに使った穴は、全部ふさがれちまった。",
+      "status": "Machine"
+    },
+    {
+      "id": 358965430,
+      "src": "2ebb7c0a8256",
+      "ja": "{Body-Kneel}{ThinkingA}いや……{Normal}いや、そうじゃなくて……{HappyA}ああ、うん、悪い。{SadA}お、俺はただ、ちょっと寝たいだけなんだ、わかるだろ？\u3000{HappyA}ラーカーが今にも襲いかかってくるんじゃねえかって、{FearA}いつ、いつ来るかって思ってると、なかなか休めねえ。{HappyA}でも、ああ。ああ。俺は大丈夫だ、な？\u3000{SadA}俺のことは心配すんな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358965431,
+      "src": "caa86c7d5254",
+      "ja": "{FearA}{Body-Kneel}わからねえ……{Normal}正直、何とも言えねえ。{FearA}けど、来たら、この場所を丸ごと飲み込むと思う。{ThinkingA}カーヴァーの奴？\u3000ああ、あいつはこんなもん、相手にしたことねえよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358965432,
+      "src": "cc1085ac60da",
+      "ja": "{SurpriseA}トロイが……{FearA}わたしが戻るのを待ってるの。",
+      "status": "Machine"
+    },
+    {
+      "id": 358965433,
+      "src": "c29e7f0f7aea",
+      "ja": "{ThinkingA}ああ。ああ、そうだな……そうだった。{SadA}わかった。{Normal}ちょっと……ちょっとだけ待ってくれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358965434,
+      "src": "49ea4274d658",
+      "ja": "{Body-Kneel}{ThinkingA}たぶん、倉庫に置いてあると思う。{Normal}絶対とは言えねえけどな。{ThinkingA}とにかく……充電台を探してくれ。夜には、ほとんどそこに戻してあるはずだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358965438,
+      "src": "039986e51a64",
+      "ja": "{Body-Kneel}{Normal}いいな、明日ここで会うんだぞ。{Thinkinga}このくらいの時間に来るようにするけど、もし俺がいなかったら……できるだけ待っててくれ。{FearA}どうしてもトランシーバーが要るんだ。{SadA}みんなには、俺は無事だって伝えてくれ、な？\u3000{ThinkingA}心配なんだよ、みんなが、その――",
+      "status": "Machine"
+    },
+    {
+      "id": 358965441,
+      "src": "9ab31dcb2ffd",
+      "ja": "暗がり",
+      "status": "Machine"
+    },
+    {
+      "id": 358965442,
+      "src": "a78cfdf4acfc",
+      "ja": "カウンター",
+      "status": "Machine"
+    },
+    {
+      "id": 358965443,
+      "src": "ecf9aadba437",
+      "ja": "血の跡",
+      "status": "Machine"
+    },
+    {
+      "id": 358965444,
+      "src": "ca45c336e801",
+      "ja": "寝具",
+      "status": "Machine"
+    },
+    {
+      "id": 358965446,
+      "src": "e4bea6c04589",
+      "ja": "ルーク？\u3000隠れてるなら出てきて！",
+      "status": "Machine"
+    },
+    {
+      "id": 358965447,
+      "src": "cef63e5e25ab",
+      "ja": "出てきても大丈夫だよ。わたしだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358965448,
+      "src": "10a53fe7bd84",
+      "ja": "ルーク、お願い、いるなら……",
+      "status": "Machine"
+    },
+    {
+      "id": 358965450,
+      "src": "0d4c9f3a4c50",
+      "ja": "ルーク！\u3000どこにいるの……？",
+      "status": "Machine"
+    },
+    {
+      "id": 358965451,
+      "src": "2c0517abdff3",
+      "ja": "ルーク、ねえ、あんまり時間がないの！",
+      "status": "Machine"
+    },
+    {
+      "id": 358965452,
+      "src": "a416fede99c5",
+      "ja": "ここにいるの？",
+      "status": "Machine"
+    },
+    {
+      "id": 358965453,
+      "src": "fefef3c698fa",
+      "ja": "ルーク、無事だといいけど。",
+      "status": "Machine"
+    },
+    {
+      "id": 358965456,
+      "src": "a1fee9d682f7",
+      "ja": "わたし、ここにいちゃいけないの。出てきて！",
+      "status": "Machine"
+    },
+    {
+      "id": 358965457,
+      "src": "1426cbbada3c",
+      "ja": "ルーク？",
+      "status": "Machine"
+    },
+    {
+      "id": 358965458,
+      "src": "34ccd3996271",
+      "ja": "おい！",
+      "status": "Machine"
+    },
+    {
+      "id": 358965459,
+      "src": "da152fe73636",
+      "ja": "ここはお前の来ていい場所じゃねえ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358965461,
+      "src": "3d60659fde79",
+      "ja": "お前ら、ここに来てたったの一日で、もうクソみてえなへまをしやがって。どうなるか、見てやがれ。さっさと歩け。",
+      "status": "Machine"
+    },
+    {
+      "id": 358965462,
+      "src": "5834e3de2530",
+      "ja": "トイレ",
+      "status": "Machine"
+    },
+    {
+      "id": 358965463,
+      "src": "913f317108e4",
+      "ja": "本棚",
+      "status": "Machine"
+    },
+    {
+      "id": 358965464,
+      "src": "51ad829eae32",
+      "ja": "コミックの箱",
+      "status": "Machine"
+    },
+    {
+      "id": 358965465,
+      "src": "29e0bdfdc321",
+      "ja": "箱の山",
+      "status": "Machine"
+    },
+    {
+      "id": 358965467,
+      "src": "834d088354d8",
+      "ja": "そのためには、トランシーバーが欠かせねえんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358965468,
+      "src": "cb2562769ce9",
+      "ja": "う――うまくやらなきゃならねえ、な？\u3000作戦を立てなきゃ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358965469,
+      "src": "5de2d5e79f76",
+      "ja": "いいか、ここから撃ちまくって逃げ出すなんて無理だ。だから慎重にいかなきゃな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358965470,
+      "src": "8c21c91a4e57",
+      "ja": "{SadA}いいか、よく聞け。時間がねえんだ、な？\u3000{ThinkingA}できる限り、みんなの後を追ってきた。{FearA}みんなが捕まってから、一晩もまともに寝てねえし……まあ、誰かと話せるチャンスは、これが{HappyA}初めてなんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358965471,
+      "src": "7e277afd732b",
+      "ja": "{ThinkingA}いいか、クレム、{SadA}明日のこのくらいの時間に、ここでまた会ってくれ。お前に、あのトランシーバーを一台持ってきてほしいんだ、な？\u3000{ThinkingA}できそうか？\u3000{Normal}一台だけでいい、あのトランシーバーを。見張りの様子を、みんなに伝えられるようにしたいんだ……ほら、奴らの見回りの時間割を突き止めてやる。奴ら、そこらじゅうにいるけど、外からなら、俺がみんなの代わりに見張っててやれる。",
+      "status": "Machine"
+    },
+    {
+      "id": 358965472,
+      "src": "11f7090f72b7",
+      "ja": "近くを確かめる",
+      "status": "Machine"
+    },
+    {
+      "id": 358965474,
+      "src": "11f7090f72b7",
+      "ja": "近くを確かめる",
+      "status": "Machine"
+    },
+    {
+      "id": 358965475,
+      "src": "11f7090f72b7",
+      "ja": "近くを確かめる",
+      "status": "Machine"
+    },
+    {
+      "id": 358965476,
+      "src": "11f7090f72b7",
+      "ja": "近くを確かめる",
+      "status": "Machine"
+    },
+    {
+      "id": 358965480,
+      "src": "a78cfdf4acfc",
+      "ja": "カウンター",
+      "status": "Machine"
+    },
+    {
+      "id": 358965481,
+      "src": "e63af8e9b2a7",
+      "ja": "倒れたテーブル",
+      "status": "Machine"
+    },
+    {
+      "id": 358965482,
+      "src": "dfc0c15480ad",
+      "ja": "通気口",
+      "status": "Machine"
+    },
+    {
+      "id": 358965483,
+      "src": "4295f6e42f3f",
+      "ja": "戸棚",
+      "status": "Machine"
+    },
+    {
+      "id": 358965486,
+      "src": "dfc0c15480ad",
+      "ja": "通気口",
+      "status": "Machine"
+    },
+    {
+      "id": 358965487,
+      "src": "af6948ac4eae",
+      "ja": "クソッ、絶対に後悔させてやるからな！",
+      "status": "Machine"
+    },
+    {
+      "id": 358965489,
+      "src": "11f7090f72b7",
+      "ja": "近くを確かめる",
+      "status": "Machine"
+    },
+    {
+      "id": 358965490,
+      "src": "11f7090f72b7",
+      "ja": "近くを確かめる",
+      "status": "Machine"
+    },
+    {
+      "id": 358965491,
+      "src": "34ccd3996271",
+      "ja": "おい！",
+      "status": "Machine"
+    }
+  ]
+}

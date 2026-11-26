@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "set": "WalkingDead105",
+  "landb": "ui_death_english.landb",
+  "entries": [
+    {
+      "id": 308543489,
+      "src": "628db0c75988",
+      "ja": "続きから",
+      "status": "Machine"
+    },
+    {
+      "id": 308543490,
+      "src": "77a852cfc873",
+      "ja": "クリックして続ける",
+      "status": "Machine"
+    },
+    {
+      "id": 308543491,
+      "src": "2ce4b891ef96",
+      "ja": "タップして続ける",
+      "status": "Machine"
+    },
+    {
+      "id": 316878849,
+      "src": "82cc3c96cd97",
+      "ja": "OKを押して続ける",
+      "status": "Machine"
+    }
+  ]
+}

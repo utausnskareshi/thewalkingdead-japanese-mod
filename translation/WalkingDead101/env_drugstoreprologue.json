@@ -1,0 +1,3385 @@
+{
+  "schema": 1,
+  "set": "WalkingDead101",
+  "landb": "env_drugstoreprologue_english.landb",
+  "entries": [
+    {
+      "id": 308285441,
+      "src": "7763d6252524",
+      "ja": "{AngryA}この警報が{ThinkingA}鳴りっぱなしじゃ、{DisgustA}メイコン中のゾンビが{AngryA}押しかけてくるまで、もう時間がねえ。{NormalA}俺はトラックを裏に回してくる。",
+      "status": "Machine"
+    },
+    {
+      "id": 308285442,
+      "src": "5aff59e98ae3",
+      "ja": "{AngryB}急いで。{FearA}父さんをここから連れ出さなきゃならないの。",
+      "status": "Machine"
+    },
+    {
+      "id": 308285443,
+      "src": "7c2f40c1708c",
+      "ja": "{HappyB}ちんたらやる気はねえよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308285444,
+      "src": "a8c24b5c9b21",
+      "ja": "{NormalB}お前はダックを連れて事務所に入ってろ。{AngryB}俺が出たら、ドアをこれでもかってくらいふさいどけ。{ThinkingA}グレン、路地からクラクションが聞こえたら、{NormalB}みんなをここから出しはじめてくれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308285445,
+      "src": "ed01a0224ebe",
+      "ja": "{FearA}了解。",
+      "status": "Machine"
+    },
+    {
+      "id": 308285446,
+      "src": "95324050517c",
+      "ja": "{HappyA}ダグ、カーリー、リー、{NormalB}お前らはそれまで{NormalC}守りを崩さねえように頼むぜ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308285447,
+      "src": "85acaa2d2d57",
+      "ja": "{ThinkingA}あんたのとこのお嬢ちゃんは大丈夫か？",
+      "status": "Machine"
+    },
+    {
+      "id": 308285448,
+      "src": "a322bd013cd6",
+      "ja": "{HappyA}もちろんだ。{HappyC}クレメンタインならうまくやれる。",
+      "status": "Machine"
+    },
+    {
+      "id": 308285449,
+      "src": "49a40648de2f",
+      "ja": "{DisgustA}クソッ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308285450,
+      "src": "2ba3e328cec4",
+      "ja": "{FearB}ドア、鍵がかかってないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308285451,
+      "src": "e31cb93bb782",
+      "ja": "{AngryA}何とかしろ！\u3000{NormalB}できるだけ早く戻る。",
+      "status": "Machine"
+    },
+    {
+      "id": 308285473,
+      "src": "82a161427d10",
+      "ja": "{SadA}それとリー、{NormalA}その斧は俺が持ってったほうがいいな。{FearB}トラックまでの途中で、あいつらに出くわすかもしれねえ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308285474,
+      "src": "d89826f0187a",
+      "ja": "{SadA}ほら、持っていけ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457473,
+      "src": "5aff59e98ae3",
+      "ja": "{AngryB}急いで。{FearA}父さんをここから連れ出さなきゃならないの。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457474,
+      "src": "a8c24b5c9b21",
+      "ja": "{NormalB}お前はダックを連れて事務所に入ってろ。{AngryB}俺が出たら、ドアをこれでもかってくらいふさいどけ。{ThinkingA}グレン、路地からクラクションが聞こえたら、{NormalB}みんなをここから出しはじめてくれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457475,
+      "src": "49a40648de2f",
+      "ja": "{DisgustA}クソッ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457476,
+      "src": "82a161427d10",
+      "ja": "{SadA}それとリー、{NormalA}その斧は俺が持ってったほうがいいな。{FearB}トラックまでの途中で、あいつらに出くわすかもしれねえ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457477,
+      "src": "2ba3e328cec4",
+      "ja": "{FearB}ドア、鍵がかかってないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457478,
+      "src": "7763d6252524",
+      "ja": "{AngryA}この警報が{ThinkingA}鳴りっぱなしじゃ、{DisgustA}メイコン中のゾンビが{AngryA}押しかけてくるまで、もう時間がねえ。{NormalA}俺はトラックを裏に回してくる。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457479,
+      "src": "e31cb93bb782",
+      "ja": "{AngryA}何とかしろ！\u3000{NormalB}できるだけ早く戻る。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457480,
+      "src": "a322bd013cd6",
+      "ja": "{HappyA}もちろんだ。{HappyC}クレメンタインならうまくやれる。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457481,
+      "src": "ed01a0224ebe",
+      "ja": "{FearA}了解。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457482,
+      "src": "95324050517c",
+      "ja": "{HappyA}ダグ、カーリー、リー、{NormalB}お前らはそれまで{NormalC}守りを崩さねえように頼むぜ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457483,
+      "src": "7c2f40c1708c",
+      "ja": "{HappyB}ちんたらやる気はねえよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457484,
+      "src": "85acaa2d2d57",
+      "ja": "{ThinkingA}あんたのとこのお嬢ちゃんは大丈夫か？",
+      "status": "Machine"
+    },
+    {
+      "id": 308457485,
+      "src": "d89826f0187a",
+      "ja": "{SadA}ほら、持っていけ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457486,
+      "src": "69fd0223f04b",
+      "ja": "{FearC}あの板、そんなに長くはもたないかもしれないよ……",
+      "status": "Machine"
+    },
+    {
+      "id": 308457487,
+      "src": "b61920897359",
+      "ja": "{NormalC}ドアは私たちで押さえられる。{AngryC}あっちに行って、{AngryD}あいつらを通さないようにして！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457488,
+      "src": "33211ab2f9df",
+      "ja": "{ThinkingA}わかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457489,
+      "src": "de41329cf317",
+      "ja": "わかった、じゃあ……",
+      "status": "Machine"
+    },
+    {
+      "id": 308457490,
+      "src": "f0762c4f3bfc",
+      "ja": "本当に大丈夫か？",
+      "status": "Machine"
+    },
+    {
+      "id": 308457491,
+      "src": "f508f16d3dd4",
+      "ja": "{AngryB}任せて。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457492,
+      "src": "29073188ab67",
+      "ja": "グレン……グレン、助けて！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457493,
+      "src": "ef16d31108e6",
+      "ja": "ああ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457494,
+      "src": "09b8643d1d41",
+      "ja": "何があったか見てくる。そっちは平気か？",
+      "status": "Machine"
+    },
+    {
+      "id": 308457495,
+      "src": "6d387781ad35",
+      "ja": "きゃああああっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457496,
+      "src": "243fa5df4c18",
+      "ja": "グレン！\u3000グレン、助けて！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457497,
+      "src": "e3ce92252439",
+      "ja": "{FearB}クソ、クソ、クソッ！\u3000お、俺……{FearC}行かなきゃ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457498,
+      "src": "4d7b590e64c9",
+      "ja": "{FearD}僕らだけじゃもたないよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457499,
+      "src": "acc62eb38d27",
+      "ja": "{FearC}リー、{FearD}僕たちだけじゃ押さえきれないよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457500,
+      "src": "b8d6d8160392",
+      "ja": "悪い、みんな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457501,
+      "src": "a2ffe5f2963f",
+      "ja": "リー……弾が切れそう！\u3000マガジンが床にあるの！\u3000助けて！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457502,
+      "src": "4554e50cc445",
+      "ja": "{FearC}破られる！\u3000{FearD}破られちゃうよ、リー！\u3000助けて！\u3000頼むよ、手を貸して！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457504,
+      "src": "7779d675615d",
+      "ja": "{FearD}きゃああっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457505,
+      "src": "72ad35b301ca",
+      "ja": "{FearD}うわあああああっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457506,
+      "src": "9b6cba7ecc4f",
+      "ja": "{FearD}うわ、やめて！！\u3000こいつらを引きはがして！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457507,
+      "src": "0220ffa72cff",
+      "ja": "{HappyD}ありがと。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457508,
+      "src": "2e2b5b4ea5dc",
+      "ja": "{FearB}ああ、なんてこと……",
+      "status": "Machine"
+    },
+    {
+      "id": 308457509,
+      "src": "9f0410dc7d42",
+      "ja": "{SadA}ああ、助かったよ。ありがとう。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457510,
+      "src": "648046085087",
+      "ja": "{FearD}な、なんてこった……",
+      "status": "Machine"
+    },
+    {
+      "id": 308457511,
+      "src": "355231438417",
+      "ja": "{FearD}きゃあああああっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457512,
+      "src": "b29506350307",
+      "ja": "{FearD}うわっ、クソッ、クソッ、クソッ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457513,
+      "src": "0b99c0ab5cb1",
+      "ja": "{AngryD}クソッ！\u3000弾切れ！\u3000{FearD}数が多すぎる――",
+      "status": "Machine"
+    },
+    {
+      "id": 308457515,
+      "src": "e015b540d44f",
+      "ja": "{AngryB}行くぞ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457516,
+      "src": "5acae2d7c399",
+      "ja": "{SadA}ダグがやられた……{FearB}あいつらに……あいつらに……",
+      "status": "Machine"
+    },
+    {
+      "id": 308457517,
+      "src": "678fa680ce31",
+      "ja": "{AngryA}構ってる暇はねえ、{AngryB}とっとと動け。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457518,
+      "src": "678fa680ce31",
+      "ja": "{AngryA}構ってる暇はねえ、{AngryB}とっとと動け。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457519,
+      "src": "2c7c31294790",
+      "ja": "{FearC}カーリーがやられた！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457520,
+      "src": "8dc20aeccfbe",
+      "ja": "このクソ野郎は連れていかねえ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457521,
+      "src": "be75de0499fa",
+      "ja": "やめて！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457522,
+      "src": "b0eda22a417c",
+      "ja": "{DisgustA}てめえは連れていかねえぞ、{AngryD}このクソ野郎！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457523,
+      "src": "78431060757a",
+      "ja": "{FearA}ドアに使って！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457524,
+      "src": "4907ee25d9f6",
+      "ja": "早く！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457525,
+      "src": "f1690a2e05e4",
+      "ja": "ケンが戻るまで、このドアを押さえてないと！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457529,
+      "src": "2e2fd114db59",
+      "ja": "ぐずぐずしないで、こっちに来て！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457530,
+      "src": "7146834670f3",
+      "ja": "ちょっと手を貸して！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457534,
+      "src": "dbb5d68800f0",
+      "ja": "リー、ドアを押さえてくれ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457535,
+      "src": "78a0f4a32534",
+      "ja": "あいつらを入れちゃだめだ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457539,
+      "src": "124a8dce34cc",
+      "ja": "クレメンタイン！\u3000取っ手のあいだに差し込めるものを探してくれるか！\u3000すごく頑丈なやつだ、いいね！？",
+      "status": "Machine"
+    },
+    {
+      "id": 308457540,
+      "src": "cb817c39edb5",
+      "ja": "{FearB}うん！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457541,
+      "src": "0910f80dd31f",
+      "ja": "何か見つかったか？",
+      "status": "Machine"
+    },
+    {
+      "id": 308457542,
+      "src": "abb530cf94e0",
+      "ja": "{FearB}今探してる！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457543,
+      "src": "a65855308e0f",
+      "ja": "{HappyB}何か見つけたよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457544,
+      "src": "0f7707da12c1",
+      "ja": "こっちに持ってきてくれ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457545,
+      "src": "600c95158ad9",
+      "ja": "{NormalD}窓には近づくなよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457546,
+      "src": "d2a39b0d5dc7",
+      "ja": "{FearA}うん。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457547,
+      "src": "f5aabf921a98",
+      "ja": "大丈夫か？",
+      "status": "Machine"
+    },
+    {
+      "id": 308457548,
+      "src": "57fe4c322606",
+      "ja": "{FearB}みんなを助けてあげて！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457549,
+      "src": "6c6d4706eb68",
+      "ja": "100体はいるぞ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457550,
+      "src": "7907cb6e88f4",
+      "ja": "「任せとけ」って言ってたよな？",
+      "status": "Machine"
+    },
+    {
+      "id": 308457551,
+      "src": "07b6bed516cf",
+      "ja": "気をつけろ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457552,
+      "src": "fa4d6a211432",
+      "ja": "{AngryA}リー、ドアを押さえてくれ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457553,
+      "src": "762fc19c9c8a",
+      "ja": "{FearB}あいつらを入れちゃだめだ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457554,
+      "src": "1abcbf7f5601",
+      "ja": "{FearB}こいつら、きりがない……",
+      "status": "Machine"
+    },
+    {
+      "id": 308457555,
+      "src": "c76544afa4b6",
+      "ja": "{AngryB}ケニーには急いでもらわないと。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457556,
+      "src": "414bea2f4591",
+      "ja": "平気か？",
+      "status": "Machine"
+    },
+    {
+      "id": 308457557,
+      "src": "19020db178f1",
+      "ja": "{NormalB}弾があるうちはね。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457558,
+      "src": "7cd5501c2946",
+      "ja": "{AngryD}リー、弾だっていつまでもはもたないの！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457559,
+      "src": "bae89b9b02ce",
+      "ja": "{FearC}マガジンに手が届かない！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457560,
+      "src": "7c1ffe940587",
+      "ja": "{AngryC}ちょっと手を貸して！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457561,
+      "src": "225ebcb220ad",
+      "ja": "{AngryD}ぐずぐずしないで、こっちに来て！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457562,
+      "src": "b3cc3d2af2fc",
+      "ja": "{FearB}まずい、まずいよ……",
+      "status": "Machine"
+    },
+    {
+      "id": 308457564,
+      "src": "41a8cac55c36",
+      "ja": "{FearB}板が外れかけてる、{FearC}もう無理だよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457565,
+      "src": "9456e423463a",
+      "ja": "{AngryA}早く！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457566,
+      "src": "b72af8fa6ace",
+      "ja": "{AngryA}手を貸して！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457568,
+      "src": "025b57f2d6ba",
+      "ja": "{FearB}このドア、何かで閉め切れるかもしれない！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457569,
+      "src": "344eb5ff6bb8",
+      "ja": "{FearB}この取っ手のあいだに差し込めるものを探してくれ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457570,
+      "src": "53d00ec395ed",
+      "ja": "{NormalD}これだけ重けりゃ、化け物どもを食い止められるはずだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457571,
+      "src": "c83e34aae6e6",
+      "ja": "{AngryA}あの窓の板は、どのくらいしっかり打ちつけてある？",
+      "status": "Machine"
+    },
+    {
+      "id": 308457572,
+      "src": "0cf21160231c",
+      "ja": "{FearB}えっと、まあ……わかるでしょ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457573,
+      "src": "73a831c8967a",
+      "ja": "{AngryC}いや。あいにく、わからないな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457574,
+      "src": "9b3df132309b",
+      "ja": "この警報が鳴りっぱなしじゃ、メイコン中のゾンビが押しかけてくるまで、もう時間がねえ。俺はトラックを裏に回してくる。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457575,
+      "src": "eeb14eec0eb7",
+      "ja": "急いで。父さんをここから連れ出さなきゃならないの。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457576,
+      "src": "41e83f664b07",
+      "ja": "ちんたらやる気はねえよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457577,
+      "src": "20571bed5633",
+      "ja": "お前はダックを連れて事務所に入ってろ。俺が出たら、ドアをこれでもかってくらいふさいどけ。グレン、路地からクラクションが聞こえたら、みんなをここから出しはじめてくれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457578,
+      "src": "afca25be7433",
+      "ja": "了解。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457579,
+      "src": "156e0c766c1f",
+      "ja": "ダグ、カーリー、リー、お前らはそれまで守りを崩さねえように頼むぜ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457580,
+      "src": "bb3515bbafbd",
+      "ja": "それとリー、その斧は俺が持ってったほうがいいな。車までの途中で、あいつらに出くわすかもしれねえ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457581,
+      "src": "01ded3fbc9ba",
+      "ja": "ほら、持っていけ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457582,
+      "src": "404dd82a178a",
+      "ja": "あんたのとこのお嬢ちゃんは大丈夫か？",
+      "status": "Machine"
+    },
+    {
+      "id": 308457583,
+      "src": "d80c727ef92f",
+      "ja": "もちろんだ。クレメンタインならうまくやれる。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457584,
+      "src": "02078a65bc16",
+      "ja": "クソッ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457585,
+      "src": "b31c14e864c6",
+      "ja": "ドア、鍵がかかってないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457586,
+      "src": "96b8344fb4e1",
+      "ja": "何とかしろ！\u3000できるだけ早く戻る。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457587,
+      "src": "02ccf61f4652",
+      "ja": "僕の打ちつけた板、そんなに長くはもたないかもしれないよ……",
+      "status": "Machine"
+    },
+    {
+      "id": 308457588,
+      "src": "16b10be9d246",
+      "ja": "ドアは私たちで押さえられる。あっちに行って、あいつらを通さないようにして。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457589,
+      "src": "ce035f6fdd7a",
+      "ja": "わかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457590,
+      "src": "f0762c4f3bfc",
+      "ja": "本当に大丈夫か？",
+      "status": "Machine"
+    },
+    {
+      "id": 308457591,
+      "src": "ae88072a1d7c",
+      "ja": "任せて。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457592,
+      "src": "de41329cf317",
+      "ja": "わかった、じゃあ……",
+      "status": "Machine"
+    },
+    {
+      "id": 308457593,
+      "src": "9ba8ea27d466",
+      "ja": "グレン！\u3000助けて！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457594,
+      "src": "fe566a4b303f",
+      "ja": "ケニーが来た！\u3000何があったか見てくる。そっちは平気か？",
+      "status": "Machine"
+    },
+    {
+      "id": 308457595,
+      "src": "ef16d31108e6",
+      "ja": "ああ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457596,
+      "src": "4b1d6b21b749",
+      "ja": "リー！\u3000僕たちだけじゃ押さえきれないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457597,
+      "src": "7d51b9b9d6d1",
+      "ja": "僕らだけじゃもたないよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457598,
+      "src": "838549e89ac4",
+      "ja": "クソ、クソ、クソッ！\u3000お、俺……行かなきゃ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457599,
+      "src": "6d387781ad35",
+      "ja": "きゃああああっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457600,
+      "src": "bbcc11e2b588",
+      "ja": "グレン！\u3000助けて！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457601,
+      "src": "359f1a3af22b",
+      "ja": "悪い、みんな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457602,
+      "src": "f780e781ebe5",
+      "ja": "破られる！\u3000破られちゃうよ！\u3000助けて！\u3000リー、手を貸して！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457603,
+      "src": "a2ffe5f2963f",
+      "ja": "リー……弾が切れそう！\u3000マガジンが床にあるの！\u3000助けて！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457604,
+      "src": "c1cb1b1ec2c3",
+      "ja": "うわあああああっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457605,
+      "src": "a3d636a0636a",
+      "ja": "ありがと。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457606,
+      "src": "5189d98d4168",
+      "ja": "ああ、なんてこと……",
+      "status": "Machine"
+    },
+    {
+      "id": 308457607,
+      "src": "d46dd69282e3",
+      "ja": "きゃああっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457608,
+      "src": "257aff34ba45",
+      "ja": "うわ、やめて！！\u3000こいつらを引きはがして！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457611,
+      "src": "ab5da23de22f",
+      "ja": "きゃあああああっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457612,
+      "src": "0c3018b909d6",
+      "ja": "ああ、助かったよ。ありがとう。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457613,
+      "src": "4af413203dd7",
+      "ja": "な、なんてこった……",
+      "status": "Machine"
+    },
+    {
+      "id": 308457614,
+      "src": "f54be51aad44",
+      "ja": "うわっ、クソッ、クソッ、クソッ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457615,
+      "src": "34d3a3628984",
+      "ja": "クソッ！\u3000弾切れ！\u3000数が多すぎる――",
+      "status": "Machine"
+    },
+    {
+      "id": 308457616,
+      "src": "18f938a33368",
+      "ja": "行くぞ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457617,
+      "src": "17da0dd47e8d",
+      "ja": "ダグがやられた……あいつらに……あいつらに……",
+      "status": "Machine"
+    },
+    {
+      "id": 308457618,
+      "src": "5017cac2c6f5",
+      "ja": "構ってる暇はねえ、とっとと動け。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457619,
+      "src": "4366ce36f912",
+      "ja": "カーリーがやられた！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457620,
+      "src": "5017cac2c6f5",
+      "ja": "構ってる暇はねえ、とっとと動け。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457621,
+      "src": "be75de0499fa",
+      "ja": "やめて！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457622,
+      "src": "7476b884d935",
+      "ja": "てめえは連れていかねえぞ、このクソ野郎。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457623,
+      "src": "8dc20aeccfbe",
+      "ja": "このクソ野郎は連れていかねえ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457624,
+      "src": "12965b8fc849",
+      "ja": "ドアに使って！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457625,
+      "src": "4907ee25d9f6",
+      "ja": "早く！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457626,
+      "src": "f1690a2e05e4",
+      "ja": "ケンが戻るまで、このドアを押さえてないと！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457630,
+      "src": "2e2fd114db59",
+      "ja": "ぐずぐずしないで、こっちに来て！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457631,
+      "src": "7146834670f3",
+      "ja": "ちょっと手を貸して！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457635,
+      "src": "dbb5d68800f0",
+      "ja": "リー、ドアを押さえてくれ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457636,
+      "src": "ad7f5a3a9a73",
+      "ja": "あいつらを入れちゃだめだ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457640,
+      "src": "e75c71553035",
+      "ja": "うん！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457641,
+      "src": "1b3a0f35837c",
+      "ja": "クレメンタイン！\u3000取っ手のあいだに差し込めるものを探してくれるか！\u3000すごく頑丈なやつだ、いいね！？",
+      "status": "Machine"
+    },
+    {
+      "id": 308457642,
+      "src": "0910f80dd31f",
+      "ja": "何か見つかったか？",
+      "status": "Machine"
+    },
+    {
+      "id": 308457643,
+      "src": "325e4f5f97cc",
+      "ja": "今探してる！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457644,
+      "src": "283894658276",
+      "ja": "何か見つけたよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457645,
+      "src": "0f7707da12c1",
+      "ja": "こっちに持ってきてくれ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457646,
+      "src": "7884e672a100",
+      "ja": "窓には近づくなよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457647,
+      "src": "843ac01149cc",
+      "ja": "うん。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457648,
+      "src": "f5aabf921a98",
+      "ja": "大丈夫か？",
+      "status": "Machine"
+    },
+    {
+      "id": 308457649,
+      "src": "c84c08f06f58",
+      "ja": "みんなを助けてあげて。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457650,
+      "src": "5e6d23e7b906",
+      "ja": "100体はいるぞ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457651,
+      "src": "7907cb6e88f4",
+      "ja": "「任せとけ」って言ってたよな？",
+      "status": "Machine"
+    },
+    {
+      "id": 308457652,
+      "src": "07b6bed516cf",
+      "ja": "気をつけろ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457653,
+      "src": "dbb5d68800f0",
+      "ja": "リー、ドアを押さえてくれ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457654,
+      "src": "ad7f5a3a9a73",
+      "ja": "あいつらを入れちゃだめだ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457655,
+      "src": "1f477a66a8c2",
+      "ja": "こいつら、きりがない……",
+      "status": "Machine"
+    },
+    {
+      "id": 308457656,
+      "src": "e38da1d4bd60",
+      "ja": "ケニーには急いでもらわないと。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457657,
+      "src": "e19b689a66a3",
+      "ja": "弾があるうちはね。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457658,
+      "src": "414bea2f4591",
+      "ja": "平気か？",
+      "status": "Machine"
+    },
+    {
+      "id": 308457659,
+      "src": "97da8b7ddc88",
+      "ja": "リー、弾だっていつまでもはもたないの！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457660,
+      "src": "0a394b82bee3",
+      "ja": "マガジンに手が届かない！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457661,
+      "src": "7146834670f3",
+      "ja": "ちょっと手を貸して！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457662,
+      "src": "2e2fd114db59",
+      "ja": "ぐずぐずしないで、こっちに来て！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457663,
+      "src": "cbe2e9877bec",
+      "ja": "まずい、まずいよ……",
+      "status": "Machine"
+    },
+    {
+      "id": 308457665,
+      "src": "9e46ce820987",
+      "ja": "板が外れかけてる、もう無理だよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457666,
+      "src": "4907ee25d9f6",
+      "ja": "早く！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457667,
+      "src": "59b569e7184e",
+      "ja": "手を貸して！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457669,
+      "src": "3e4077a2e69f",
+      "ja": "このドア、何かで閉め切れるかもしれない！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457670,
+      "src": "0ebdd20c4241",
+      "ja": "この取っ手のあいだに差し込めるものを探してくれ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457671,
+      "src": "43e17545dcea",
+      "ja": "これだけ重けりゃ、化け物どもを食い止められるはずだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457672,
+      "src": "6683f7aaa335",
+      "ja": "えっと、まあ……わかるでしょ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457673,
+      "src": "bab9a6e68355",
+      "ja": "いや。あいにく、わからないな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457674,
+      "src": "d29d6076d1af",
+      "ja": "あの窓の板は、どのくらいしっかり打ちつけてある？",
+      "status": "Machine"
+    },
+    {
+      "id": 308457676,
+      "src": "9e46ce820987",
+      "ja": "板が外れかけてる、もう無理だよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457677,
+      "src": "78431060757a",
+      "ja": "{FearA}ドアに使って！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457678,
+      "src": "1abcbf7f5601",
+      "ja": "{FearB}こいつら、きりがない……",
+      "status": "Machine"
+    },
+    {
+      "id": 308457679,
+      "src": "c76544afa4b6",
+      "ja": "{AngryB}ケニーには急いでもらわないと。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457680,
+      "src": "19020db178f1",
+      "ja": "{NormalB}弾があるうちはね。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457681,
+      "src": "414bea2f4591",
+      "ja": "平気か？",
+      "status": "Machine"
+    },
+    {
+      "id": 308457682,
+      "src": "7cd5501c2946",
+      "ja": "{AngryD}リー、弾だっていつまでもはもたないの！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457683,
+      "src": "bae89b9b02ce",
+      "ja": "{FearC}マガジンに手が届かない！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457684,
+      "src": "7c1ffe940587",
+      "ja": "{AngryC}ちょっと手を貸して！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457685,
+      "src": "225ebcb220ad",
+      "ja": "{AngryD}ぐずぐずしないで、こっちに来て！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457686,
+      "src": "c83e34aae6e6",
+      "ja": "{AngryA}あの窓の板は、どのくらいしっかり打ちつけてある？",
+      "status": "Machine"
+    },
+    {
+      "id": 308457687,
+      "src": "73a831c8967a",
+      "ja": "{AngryC}いや。あいにく、わからないな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457688,
+      "src": "0cf21160231c",
+      "ja": "{FearB}えっと、まあ……わかるでしょ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457689,
+      "src": "de41329cf317",
+      "ja": "わかった、じゃあ……",
+      "status": "Machine"
+    },
+    {
+      "id": 308457690,
+      "src": "f508f16d3dd4",
+      "ja": "{AngryB}任せて。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457691,
+      "src": "f0762c4f3bfc",
+      "ja": "本当に大丈夫か？",
+      "status": "Machine"
+    },
+    {
+      "id": 308457692,
+      "src": "e015b540d44f",
+      "ja": "{AngryB}行くぞ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457693,
+      "src": "678fa680ce31",
+      "ja": "{AngryA}構ってる暇はねえ、{AngryB}とっとと動け。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457694,
+      "src": "5acae2d7c399",
+      "ja": "{SadA}ダグがやられた……{FearB}あいつらに……あいつらに……",
+      "status": "Machine"
+    },
+    {
+      "id": 308457695,
+      "src": "678fa680ce31",
+      "ja": "{AngryA}構ってる暇はねえ、{AngryB}とっとと動け。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457696,
+      "src": "2c7c31294790",
+      "ja": "{FearC}カーリーがやられた！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457700,
+      "src": "be75de0499fa",
+      "ja": "やめて！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457701,
+      "src": "b0eda22a417c",
+      "ja": "{DisgustA}てめえは連れていかねえぞ、{AngryD}このクソ野郎！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457702,
+      "src": "8dc20aeccfbe",
+      "ja": "このクソ野郎は連れていかねえ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457703,
+      "src": "53d00ec395ed",
+      "ja": "{NormalD}これだけ重けりゃ、化け物どもを食い止められるはずだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457707,
+      "src": "ef16d31108e6",
+      "ja": "ああ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457708,
+      "src": "29073188ab67",
+      "ja": "グレン……グレン、助けて！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457709,
+      "src": "09b8643d1d41",
+      "ja": "何があったか見てくる。そっちは平気か？",
+      "status": "Machine"
+    },
+    {
+      "id": 308457710,
+      "src": "6d387781ad35",
+      "ja": "きゃああああっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457711,
+      "src": "e3ce92252439",
+      "ja": "{FearB}クソ、クソ、クソッ！\u3000お、俺……{FearC}行かなきゃ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457712,
+      "src": "acc62eb38d27",
+      "ja": "{FearC}リー、{FearD}僕たちだけじゃ押さえきれないよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457713,
+      "src": "4d7b590e64c9",
+      "ja": "{FearD}僕らだけじゃもたないよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457714,
+      "src": "243fa5df4c18",
+      "ja": "グレン！\u3000グレン、助けて！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457715,
+      "src": "b8d6d8160392",
+      "ja": "悪い、みんな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457717,
+      "src": "9b6cba7ecc4f",
+      "ja": "{FearD}うわ、やめて！！\u3000こいつらを引きはがして！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457718,
+      "src": "2e2b5b4ea5dc",
+      "ja": "{FearB}ああ、なんてこと……",
+      "status": "Machine"
+    },
+    {
+      "id": 308457719,
+      "src": "0220ffa72cff",
+      "ja": "{HappyD}ありがと。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457720,
+      "src": "72ad35b301ca",
+      "ja": "{FearD}うわあああああっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457721,
+      "src": "7779d675615d",
+      "ja": "{FearD}きゃああっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457722,
+      "src": "dbb5d68800f0",
+      "ja": "リー、ドアを押さえてくれ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457723,
+      "src": "78a0f4a32534",
+      "ja": "あいつらを入れちゃだめだ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457724,
+      "src": "7907cb6e88f4",
+      "ja": "「任せとけ」って言ってたよな？",
+      "status": "Machine"
+    },
+    {
+      "id": 308457725,
+      "src": "6c6d4706eb68",
+      "ja": "100体はいるぞ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457726,
+      "src": "07b6bed516cf",
+      "ja": "気をつけろ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457727,
+      "src": "fa4d6a211432",
+      "ja": "{AngryA}リー、ドアを押さえてくれ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457728,
+      "src": "762fc19c9c8a",
+      "ja": "{FearB}あいつらを入れちゃだめだ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457729,
+      "src": "4907ee25d9f6",
+      "ja": "早く！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457730,
+      "src": "f1690a2e05e4",
+      "ja": "ケンが戻るまで、このドアを押さえてないと！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457731,
+      "src": "124a8dce34cc",
+      "ja": "クレメンタイン！\u3000取っ手のあいだに差し込めるものを探してくれるか！\u3000すごく頑丈なやつだ、いいね！？",
+      "status": "Machine"
+    },
+    {
+      "id": 308457732,
+      "src": "cb817c39edb5",
+      "ja": "{FearB}うん！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457733,
+      "src": "abb530cf94e0",
+      "ja": "{FearB}今探してる！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457734,
+      "src": "0910f80dd31f",
+      "ja": "何か見つかったか？",
+      "status": "Machine"
+    },
+    {
+      "id": 308457735,
+      "src": "0f7707da12c1",
+      "ja": "こっちに持ってきてくれ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457736,
+      "src": "a65855308e0f",
+      "ja": "{HappyB}何か見つけたよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457737,
+      "src": "600c95158ad9",
+      "ja": "{NormalD}窓には近づくなよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457738,
+      "src": "d2a39b0d5dc7",
+      "ja": "{FearA}うん。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457739,
+      "src": "f5aabf921a98",
+      "ja": "大丈夫か？",
+      "status": "Machine"
+    },
+    {
+      "id": 308457740,
+      "src": "57fe4c322606",
+      "ja": "{FearB}みんなを助けてあげて！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457741,
+      "src": "2e2fd114db59",
+      "ja": "ぐずぐずしないで、こっちに来て！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457742,
+      "src": "7146834670f3",
+      "ja": "ちょっと手を貸して！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457743,
+      "src": "a2ffe5f2963f",
+      "ja": "リー……弾が切れそう！\u3000マガジンが床にあるの！\u3000助けて！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457744,
+      "src": "4554e50cc445",
+      "ja": "{FearC}破られる！\u3000{FearD}破られちゃうよ、リー！\u3000助けて！\u3000頼むよ、手を貸して！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457745,
+      "src": "b3cc3d2af2fc",
+      "ja": "{FearB}まずい、まずいよ……",
+      "status": "Machine"
+    },
+    {
+      "id": 308457747,
+      "src": "41a8cac55c36",
+      "ja": "{FearB}板が外れかけてる、{FearC}もう無理だよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457748,
+      "src": "9456e423463a",
+      "ja": "{AngryA}早く！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457749,
+      "src": "b72af8fa6ace",
+      "ja": "{AngryA}手を貸して！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457753,
+      "src": "ed01a0224ebe",
+      "ja": "{FearA}了解。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457754,
+      "src": "a322bd013cd6",
+      "ja": "{HappyA}もちろんだ。{HappyC}クレメンタインならうまくやれる。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457755,
+      "src": "2ba3e328cec4",
+      "ja": "{FearB}ドア、鍵がかかってないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457756,
+      "src": "a8c24b5c9b21",
+      "ja": "{NormalB}お前はダックを連れて事務所に入ってろ。{AngryB}俺が出たら、ドアをこれでもかってくらいふさいどけ。{ThinkingA}グレン、路地からクラクションが聞こえたら、{NormalB}みんなをここから出しはじめてくれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457757,
+      "src": "e31cb93bb782",
+      "ja": "{AngryA}何とかしろ！\u3000{NormalB}できるだけ早く戻る。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457758,
+      "src": "82a161427d10",
+      "ja": "{SadA}それとリー、{NormalA}その斧は俺が持ってったほうがいいな。{FearB}トラックまでの途中で、あいつらに出くわすかもしれねえ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457759,
+      "src": "d89826f0187a",
+      "ja": "{SadA}ほら、持っていけ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457760,
+      "src": "5aff59e98ae3",
+      "ja": "{AngryB}急いで。{FearA}父さんをここから連れ出さなきゃならないの。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457761,
+      "src": "b69d99a1415b",
+      "ja": "{AngryA}この警報が{ThinkingA}鳴りっぱなしじゃ、{DisgustA}メイコン中のゾンビが{AngryA}押しかけてくるまで、もう時間がねえ。{NormalA}俺はトラックを裏に回してくる。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457762,
+      "src": "7c2f40c1708c",
+      "ja": "{HappyB}ちんたらやる気はねえよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457763,
+      "src": "49a40648de2f",
+      "ja": "{DisgustA}クソッ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457764,
+      "src": "95324050517c",
+      "ja": "{HappyA}ダグ、カーリー、リー、{NormalB}お前らはそれまで{NormalC}守りを崩さねえように頼むぜ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457765,
+      "src": "85acaa2d2d57",
+      "ja": "{ThinkingA}あんたのとこのお嬢ちゃんは大丈夫か？",
+      "status": "Machine"
+    },
+    {
+      "id": 308457766,
+      "src": "33211ab2f9df",
+      "ja": "{ThinkingA}わかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457767,
+      "src": "b61920897359",
+      "ja": "{NormalC}ドアは私たちで押さえられる。{AngryC}あっちに行って、{AngryD}あいつらを通さないようにして！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457768,
+      "src": "69fd0223f04b",
+      "ja": "{FearC}あの板、そんなに長くはもたないかもしれないよ……",
+      "status": "Machine"
+    },
+    {
+      "id": 308457769,
+      "src": "025b57f2d6ba",
+      "ja": "{FearB}このドア、何かで閉め切れるかもしれない！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457770,
+      "src": "344eb5ff6bb8",
+      "ja": "{FearB}この取っ手のあいだに差し込めるものを探してくれ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457772,
+      "src": "355231438417",
+      "ja": "{FearD}きゃあああああっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457773,
+      "src": "0b99c0ab5cb1",
+      "ja": "{AngryD}クソッ！\u3000弾切れ！\u3000{FearD}数が多すぎる――",
+      "status": "Machine"
+    },
+    {
+      "id": 308457775,
+      "src": "9f0410dc7d42",
+      "ja": "{SadA}ああ、助かったよ。ありがとう。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457776,
+      "src": "b29506350307",
+      "ja": "{FearD}うわっ、クソッ、クソッ、クソッ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457777,
+      "src": "648046085087",
+      "ja": "{FearD}な、なんてこった……",
+      "status": "Machine"
+    },
+    {
+      "id": 308457778,
+      "src": "2a956dd79050",
+      "ja": "外側を閉めるためのゲートだな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457779,
+      "src": "559cb131568d",
+      "ja": "{HappyA}はは、まだ死に急ぐつもりはないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457780,
+      "src": "016e25950110",
+      "ja": "{AngryA}いや、外のゲートは閉まってるんだ。{HappyA}店の前をぶらつくくらいなら平気だよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457781,
+      "src": "31db992c0192",
+      "ja": "{NormalA}ああ、{ThinkingA}なるほどな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457782,
+      "src": "cf19aed604a9",
+      "ja": "何か見たり聞いたりしたか？",
+      "status": "Machine"
+    },
+    {
+      "id": 308457783,
+      "src": "e163f18c2087",
+      "ja": "{NormalA}幸い、何もないよ。{HappyA}外に出て、ちょっと見て回る？",
+      "status": "Machine"
+    },
+    {
+      "id": 308457784,
+      "src": "5ae01e6e4ee3",
+      "ja": "見て回ろう。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457785,
+      "src": "3ce1034a5e56",
+      "ja": "{NormalB}ああ、見て回りに行こう。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457786,
+      "src": "b19466c44fa7",
+      "ja": "{AngryA}同感だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457787,
+      "src": "6b20f25cefba",
+      "ja": "{HappyA}よかった。{AngryB}それと……静かにね。余計な物音を立てて、奴らをこっちに呼び戻したくないから。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457788,
+      "src": "23c8827ce5be",
+      "ja": "今はいい。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457789,
+      "src": "c063f1622cd1",
+      "ja": "{ThinkingA}わかった。行きたくなったら言ってよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457790,
+      "src": "52b6d018e297",
+      "ja": "{ThinkingB}いや、今はやめておくよ……",
+      "status": "Machine"
+    },
+    {
+      "id": 308457791,
+      "src": "0dd37dea07eb",
+      "ja": "{HappyB}いいね。また外に出てみる？",
+      "status": "Machine"
+    },
+    {
+      "id": 308457792,
+      "src": "e9587426ded7",
+      "ja": "{NormalC}なあ、斧を見つけたよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457793,
+      "src": "5ae01e6e4ee3",
+      "ja": "見て回ろう。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457794,
+      "src": "3906e4d365e4",
+      "ja": "{AngryA}見て回ろう。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457795,
+      "src": "f12ddd808657",
+      "ja": "{HappyA}わかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457796,
+      "src": "23c8827ce5be",
+      "ja": "今はいい。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457797,
+      "src": "a9d1e49d5fe1",
+      "ja": "{AngryA}わかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457798,
+      "src": "234101cafb9c",
+      "ja": "{ThinkingB}今はいい。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457799,
+      "src": "b9a123ef7a14",
+      "ja": "{NormalB}大丈夫だよ。{HappyA}外を見て回りに行く？",
+      "status": "Machine"
+    },
+    {
+      "id": 308457800,
+      "src": "08ee03e38a6b",
+      "ja": "{thinkingA}状況はどうだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 308457801,
+      "src": "5ae01e6e4ee3",
+      "ja": "見て回ろう。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457802,
+      "src": "3906e4d365e4",
+      "ja": "{AngryA}見て回ろう。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457803,
+      "src": "f12ddd808657",
+      "ja": "{HappyA}わかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457804,
+      "src": "23c8827ce5be",
+      "ja": "今はいい。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457805,
+      "src": "234101cafb9c",
+      "ja": "{ThinkingB}今はいい。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457806,
+      "src": "a9d1e49d5fe1",
+      "ja": "{AngryA}わかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457807,
+      "src": "6d72341d69c1",
+      "ja": "父さんは、いい物はいつも一番上の棚に置いてたっけな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457808,
+      "src": "11b8af1d6cc7",
+      "ja": "{ThinkingB}{body-b}これ以上は頑丈にしようがなさそうだな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457809,
+      "src": "ef4b33703d93",
+      "ja": "うわっ！\u3000また外に出るのはなしだよ。ゲートに鍵をかけてないんだから。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457810,
+      "src": "cd5592e5e314",
+      "ja": "そうだったな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457811,
+      "src": "5510031613bd",
+      "ja": "{ThinkingA}{body-b}この棚はとんでもなく重い。{DisgustA}{body-b}しばらくは持ちこたえてくれるはずだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457812,
+      "src": "19734a1b58ca",
+      "ja": "窓",
+      "status": "Machine"
+    },
+    {
+      "id": 308457813,
+      "src": "913f317108e4",
+      "ja": "本棚",
+      "status": "Machine"
+    },
+    {
+      "id": 308457814,
+      "src": "15b2f1832650",
+      "ja": "正面のドア",
+      "status": "Machine"
+    },
+    {
+      "id": 308457815,
+      "src": "9e380d9991e6",
+      "ja": "事務所",
+      "status": "Machine"
+    },
+    {
+      "id": 308457816,
+      "src": "dfcb7c1619d5",
+      "ja": "電池",
+      "status": "Machine"
+    },
+    {
+      "id": 308457817,
+      "src": "98b1e42f9fe8",
+      "ja": "タオル",
+      "status": "Machine"
+    },
+    {
+      "id": 308457818,
+      "src": "7ca7dea90680",
+      "ja": "水",
+      "status": "Machine"
+    },
+    {
+      "id": 308457819,
+      "src": "a089ce46a177",
+      "ja": "壊れたつまみ",
+      "status": "Machine"
+    },
+    {
+      "id": 308457820,
+      "src": "7b2e6c058944",
+      "ja": "アンテナ",
+      "status": "Machine"
+    },
+    {
+      "id": 308457821,
+      "src": "b10fb966d720",
+      "ja": "音量",
+      "status": "Machine"
+    },
+    {
+      "id": 308457822,
+      "src": "fc1d2038a62c",
+      "ja": "チューナー",
+      "status": "Machine"
+    },
+    {
+      "id": 308457823,
+      "src": "bc3cf30c0726",
+      "ja": "電池",
+      "status": "Machine"
+    },
+    {
+      "id": 308457824,
+      "src": "a8876c9d3b7e",
+      "ja": "電池のふた",
+      "status": "Machine"
+    },
+    {
+      "id": 308457825,
+      "src": "da2be7b5b8de",
+      "ja": "電源",
+      "status": "Machine"
+    },
+    {
+      "id": 308457826,
+      "src": "b36548cadb57",
+      "ja": "引き出し",
+      "status": "Machine"
+    },
+    {
+      "id": 308457827,
+      "src": "45f7859648d9",
+      "ja": "散らかった跡",
+      "status": "Machine"
+    },
+    {
+      "id": 308457828,
+      "src": "fa77a5252d38",
+      "ja": "ゲート",
+      "status": "Machine"
+    },
+    {
+      "id": 308457829,
+      "src": "78431060757a",
+      "ja": "{FearA}ドアに使って！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457830,
+      "src": "1abcbf7f5601",
+      "ja": "{FearB}こいつら、きりがない……",
+      "status": "Machine"
+    },
+    {
+      "id": 308457831,
+      "src": "c76544afa4b6",
+      "ja": "{AngryB}ケニーには急いでもらわないと。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457832,
+      "src": "19020db178f1",
+      "ja": "{NormalB}弾があるうちはね。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457833,
+      "src": "414bea2f4591",
+      "ja": "平気か？",
+      "status": "Machine"
+    },
+    {
+      "id": 308457834,
+      "src": "7cd5501c2946",
+      "ja": "{AngryD}リー、弾だっていつまでもはもたないの！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457835,
+      "src": "bae89b9b02ce",
+      "ja": "{FearC}マガジンに手が届かない！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457836,
+      "src": "7c1ffe940587",
+      "ja": "{AngryC}ちょっと手を貸して！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457837,
+      "src": "225ebcb220ad",
+      "ja": "{AngryD}ぐずぐずしないで、こっちに来て！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457838,
+      "src": "c83e34aae6e6",
+      "ja": "{AngryA}あの窓の板は、どのくらいしっかり打ちつけてある？",
+      "status": "Machine"
+    },
+    {
+      "id": 308457839,
+      "src": "0cf21160231c",
+      "ja": "{FearB}えっと、まあ……わかるでしょ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457840,
+      "src": "73a831c8967a",
+      "ja": "{AngryC}いや。あいにく、わからないな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457841,
+      "src": "de41329cf317",
+      "ja": "わかった、じゃあ……",
+      "status": "Machine"
+    },
+    {
+      "id": 308457842,
+      "src": "f0762c4f3bfc",
+      "ja": "本当に大丈夫か？",
+      "status": "Machine"
+    },
+    {
+      "id": 308457843,
+      "src": "f508f16d3dd4",
+      "ja": "{AngryB}任せて。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457844,
+      "src": "e015b540d44f",
+      "ja": "{AngryB}行くぞ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457845,
+      "src": "678fa680ce31",
+      "ja": "{AngryA}構ってる暇はねえ、{AngryB}とっとと動け。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457846,
+      "src": "5acae2d7c399",
+      "ja": "{SadA}ダグがやられた……{FearB}あいつらに……あいつらに……",
+      "status": "Machine"
+    },
+    {
+      "id": 308457847,
+      "src": "2c7c31294790",
+      "ja": "{FearC}カーリーがやられた！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457848,
+      "src": "678fa680ce31",
+      "ja": "{AngryA}構ってる暇はねえ、{AngryB}とっとと動け。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457852,
+      "src": "8dc20aeccfbe",
+      "ja": "このクソ野郎は連れていかねえ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457853,
+      "src": "b0eda22a417c",
+      "ja": "{DisgustA}てめえは連れていかねえぞ、{AngryD}このクソ野郎！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457854,
+      "src": "be75de0499fa",
+      "ja": "やめて！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457855,
+      "src": "53d00ec395ed",
+      "ja": "{NormalD}これだけ重けりゃ、化け物どもを食い止められるはずだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457859,
+      "src": "ef16d31108e6",
+      "ja": "ああ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457860,
+      "src": "29073188ab67",
+      "ja": "グレン……グレン、助けて！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457861,
+      "src": "1e1600056f17",
+      "ja": "クソッ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457862,
+      "src": "b8d6d8160392",
+      "ja": "悪い、みんな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457863,
+      "src": "4d7b590e64c9",
+      "ja": "{FearD}僕らだけじゃもたないよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457864,
+      "src": "acc62eb38d27",
+      "ja": "{FearC}リー、{FearD}僕たちだけじゃ押さえきれないよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457865,
+      "src": "6d387781ad35",
+      "ja": "きゃああああっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457866,
+      "src": "243fa5df4c18",
+      "ja": "グレン！\u3000グレン、助けて！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457867,
+      "src": "e3ce92252439",
+      "ja": "{FearB}クソ、クソ、クソッ！\u3000お、俺……{FearC}行かなきゃ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457869,
+      "src": "2e2b5b4ea5dc",
+      "ja": "{FearB}ああ、なんてこと……",
+      "status": "Machine"
+    },
+    {
+      "id": 308457870,
+      "src": "9b6cba7ecc4f",
+      "ja": "{FearD}うわ、やめて！！\u3000こいつらを引きはがして！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457871,
+      "src": "72ad35b301ca",
+      "ja": "{FearD}うわあああああっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457872,
+      "src": "7779d675615d",
+      "ja": "{FearD}きゃああっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457873,
+      "src": "0220ffa72cff",
+      "ja": "{HappyD}ありがと。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457874,
+      "src": "fc3110bd52ae",
+      "ja": "リー、早く！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457875,
+      "src": "54805ada8b9f",
+      "ja": "リー！\u3000頼むよ、カーチャが俺を呼んでるんだ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457876,
+      "src": "7907cb6e88f4",
+      "ja": "「任せとけ」って言ってたよな？",
+      "status": "Machine"
+    },
+    {
+      "id": 308457877,
+      "src": "6c6d4706eb68",
+      "ja": "100体はいるぞ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457878,
+      "src": "07b6bed516cf",
+      "ja": "気をつけろ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457879,
+      "src": "fa4d6a211432",
+      "ja": "{AngryA}リー、ドアを押さえてくれ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457880,
+      "src": "762fc19c9c8a",
+      "ja": "{FearB}あいつらを入れちゃだめだ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457881,
+      "src": "4907ee25d9f6",
+      "ja": "早く！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457882,
+      "src": "f1690a2e05e4",
+      "ja": "ケンが戻るまで、このドアを押さえてないと！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457883,
+      "src": "124a8dce34cc",
+      "ja": "クレメンタイン！\u3000取っ手のあいだに差し込めるものを探してくれるか！\u3000すごく頑丈なやつだ、いいね！？",
+      "status": "Machine"
+    },
+    {
+      "id": 308457884,
+      "src": "cb817c39edb5",
+      "ja": "{FearB}うん！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457885,
+      "src": "abb530cf94e0",
+      "ja": "{FearB}今探してる！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457886,
+      "src": "0910f80dd31f",
+      "ja": "何か見つかったか？",
+      "status": "Machine"
+    },
+    {
+      "id": 308457887,
+      "src": "0f7707da12c1",
+      "ja": "こっちに持ってきてくれ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457888,
+      "src": "a65855308e0f",
+      "ja": "{HappyB}何か見つけたよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457889,
+      "src": "d2a39b0d5dc7",
+      "ja": "{FearA}うん。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457890,
+      "src": "600c95158ad9",
+      "ja": "{NormalD}窓には近づくなよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457891,
+      "src": "57fe4c322606",
+      "ja": "{FearB}みんなを助けてあげて！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457892,
+      "src": "f5aabf921a98",
+      "ja": "大丈夫か？",
+      "status": "Machine"
+    },
+    {
+      "id": 308457893,
+      "src": "2e2fd114db59",
+      "ja": "ぐずぐずしないで、こっちに来て！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457894,
+      "src": "7146834670f3",
+      "ja": "ちょっと手を貸して！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457895,
+      "src": "a2ffe5f2963f",
+      "ja": "リー……弾が切れそう！\u3000マガジンが床にあるの！\u3000助けて！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457896,
+      "src": "072a87e015f9",
+      "ja": "うわああっ！\u3000離れろ、離れろって！\u3000リー、助けて！\u3000ああ神様、たす――！\u3000ああ、こいつらをどけて、どけてくれ！\u3000早く引きはがしてくれよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457897,
+      "src": "b3cc3d2af2fc",
+      "ja": "{FearB}まずい、まずいよ……",
+      "status": "Machine"
+    },
+    {
+      "id": 308457899,
+      "src": "41a8cac55c36",
+      "ja": "{FearB}板が外れかけてる、{FearC}もう無理だよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457900,
+      "src": "9456e423463a",
+      "ja": "{AngryA}早く！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457901,
+      "src": "b72af8fa6ace",
+      "ja": "{AngryA}手を貸して！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457905,
+      "src": "b69d99a1415b",
+      "ja": "{AngryA}この警報が{ThinkingA}鳴りっぱなしじゃ、{DisgustA}メイコン中のゾンビが{AngryA}押しかけてくるまで、もう時間がねえ。{NormalA}俺はトラックを裏に回してくる。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457906,
+      "src": "49a40648de2f",
+      "ja": "{DisgustA}クソッ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457907,
+      "src": "e31cb93bb782",
+      "ja": "{AngryA}何とかしろ！\u3000{NormalB}できるだけ早く戻る。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457908,
+      "src": "82a161427d10",
+      "ja": "{SadA}それとリー、{NormalA}その斧は俺が持ってったほうがいいな。{FearB}トラックまでの途中で、あいつらに出くわすかもしれねえ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457909,
+      "src": "5aff59e98ae3",
+      "ja": "{AngryB}急いで。{FearA}父さんをここから連れ出さなきゃならないの。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457910,
+      "src": "ed01a0224ebe",
+      "ja": "{FearA}了解。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457911,
+      "src": "2ba3e328cec4",
+      "ja": "{FearB}ドア、鍵がかかってないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457912,
+      "src": "a8c24b5c9b21",
+      "ja": "{NormalB}お前はダックを連れて事務所に入ってろ。{AngryB}俺が出たら、ドアをこれでもかってくらいふさいどけ。{ThinkingA}グレン、路地からクラクションが聞こえたら、{NormalB}みんなをここから出しはじめてくれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457913,
+      "src": "7c2f40c1708c",
+      "ja": "{HappyB}ちんたらやる気はねえよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457914,
+      "src": "95324050517c",
+      "ja": "{HappyA}ダグ、カーリー、リー、{NormalB}お前らはそれまで{NormalC}守りを崩さねえように頼むぜ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457915,
+      "src": "85acaa2d2d57",
+      "ja": "{ThinkingA}あんたのとこのお嬢ちゃんは大丈夫か？",
+      "status": "Machine"
+    },
+    {
+      "id": 308457916,
+      "src": "a322bd013cd6",
+      "ja": "{HappyA}もちろんだ。{HappyC}クレメンタインならうまくやれる。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457917,
+      "src": "d89826f0187a",
+      "ja": "{SadA}ほら、持っていけ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457918,
+      "src": "69fd0223f04b",
+      "ja": "{FearC}あの板、そんなに長くはもたないかもしれないよ……",
+      "status": "Machine"
+    },
+    {
+      "id": 308457919,
+      "src": "b61920897359",
+      "ja": "{NormalC}ドアは私たちで押さえられる。{AngryC}あっちに行って、{AngryD}あいつらを通さないようにして！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457920,
+      "src": "33211ab2f9df",
+      "ja": "{ThinkingA}わかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457921,
+      "src": "025b57f2d6ba",
+      "ja": "{FearB}このドア、何かで閉め切れるかもしれない！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457922,
+      "src": "344eb5ff6bb8",
+      "ja": "{FearB}この取っ手のあいだに差し込めるものを探してくれ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457924,
+      "src": "9f0410dc7d42",
+      "ja": "{SadA}ああ、助かったよ。ありがとう。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457925,
+      "src": "0b99c0ab5cb1",
+      "ja": "{AngryD}クソッ！\u3000弾切れ！\u3000{FearD}数が多すぎる――",
+      "status": "Machine"
+    },
+    {
+      "id": 308457926,
+      "src": "355231438417",
+      "ja": "{FearD}きゃあああああっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457927,
+      "src": "b29506350307",
+      "ja": "{FearD}うわっ、クソッ、クソッ、クソッ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457929,
+      "src": "648046085087",
+      "ja": "{FearD}な、なんてこった……",
+      "status": "Machine"
+    },
+    {
+      "id": 308457930,
+      "src": "2a956dd79050",
+      "ja": "外側を閉めるためのゲートだな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457931,
+      "src": "31db992c0192",
+      "ja": "{NormalA}ああ、{ThinkingA}なるほどな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457932,
+      "src": "e163f18c2087",
+      "ja": "{NormalA}幸い、何もないよ。{HappyA}外に出て、ちょっと見て回る？",
+      "status": "Machine"
+    },
+    {
+      "id": 308457933,
+      "src": "cf19aed604a9",
+      "ja": "何か見たり聞いたりしたか？",
+      "status": "Machine"
+    },
+    {
+      "id": 308457934,
+      "src": "016e25950110",
+      "ja": "{AngryA}いや、外のゲートは閉まってるんだ。{HappyA}店の前をぶらつくくらいなら平気だよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457935,
+      "src": "559cb131568d",
+      "ja": "{HappyA}はは、まだ死に急ぐつもりはないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457936,
+      "src": "5ae01e6e4ee3",
+      "ja": "見て回ろう。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457937,
+      "src": "6b20f25cefba",
+      "ja": "{HappyA}よかった。{AngryB}それと……静かにね。余計な物音を立てて、奴らをこっちに呼び戻したくないから。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457938,
+      "src": "b19466c44fa7",
+      "ja": "{AngryA}同感だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457939,
+      "src": "3ce1034a5e56",
+      "ja": "{NormalB}ああ、見て回りに行こう。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457940,
+      "src": "23c8827ce5be",
+      "ja": "今はいい。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457941,
+      "src": "c063f1622cd1",
+      "ja": "{ThinkingA}わかった。行きたくなったら言ってよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457942,
+      "src": "52b6d018e297",
+      "ja": "{ThinkingB}いや、今はやめておくよ……",
+      "status": "Machine"
+    },
+    {
+      "id": 308457943,
+      "src": "e9587426ded7",
+      "ja": "{NormalC}なあ、斧を見つけたよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457944,
+      "src": "0dd37dea07eb",
+      "ja": "{HappyB}いいね。また外に出てみる？",
+      "status": "Machine"
+    },
+    {
+      "id": 308457945,
+      "src": "5ae01e6e4ee3",
+      "ja": "見て回ろう。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457946,
+      "src": "f12ddd808657",
+      "ja": "{HappyA}わかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457947,
+      "src": "3906e4d365e4",
+      "ja": "{AngryA}見て回ろう。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457948,
+      "src": "23c8827ce5be",
+      "ja": "今はいい。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457949,
+      "src": "a9d1e49d5fe1",
+      "ja": "{AngryA}わかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457950,
+      "src": "234101cafb9c",
+      "ja": "{ThinkingB}今はいい。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457951,
+      "src": "b9a123ef7a14",
+      "ja": "{NormalB}大丈夫だよ。{HappyA}外を見て回りに行く？",
+      "status": "Machine"
+    },
+    {
+      "id": 308457952,
+      "src": "08ee03e38a6b",
+      "ja": "{thinkingA}状況はどうだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 308457953,
+      "src": "5ae01e6e4ee3",
+      "ja": "見て回ろう。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457954,
+      "src": "3906e4d365e4",
+      "ja": "{AngryA}見て回ろう。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457955,
+      "src": "f12ddd808657",
+      "ja": "{HappyA}わかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457956,
+      "src": "23c8827ce5be",
+      "ja": "今はいい。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457957,
+      "src": "a9d1e49d5fe1",
+      "ja": "{AngryA}わかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457958,
+      "src": "234101cafb9c",
+      "ja": "{ThinkingB}今はいい。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457959,
+      "src": "6d72341d69c1",
+      "ja": "父さんは、いい物はいつも一番上の棚に置いてたっけな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457960,
+      "src": "11b8af1d6cc7",
+      "ja": "{ThinkingB}{body-b}これ以上は頑丈にしようがなさそうだな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457961,
+      "src": "ef4b33703d93",
+      "ja": "うわっ！\u3000また外に出るのはなしだよ。ゲートに鍵をかけてないんだから。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457962,
+      "src": "cd5592e5e314",
+      "ja": "そうだったな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457963,
+      "src": "5510031613bd",
+      "ja": "{ThinkingA}{body-b}この棚はとんでもなく重い。{DisgustA}{body-b}しばらくは持ちこたえてくれるはずだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457965,
+      "src": "3e4077a2e69f",
+      "ja": "このドア、何かで閉め切れるかもしれない！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457966,
+      "src": "0ebdd20c4241",
+      "ja": "この取っ手のあいだに差し込めるものを探してくれ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457967,
+      "src": "d49ceaa75ead",
+      "ja": "ドアを閉め切る",
+      "status": "Machine"
+    },
+    {
+      "id": 308457968,
+      "src": "817241088f40",
+      "ja": "ドアに向かう",
+      "status": "Machine"
+    },
+    {
+      "id": 308457969,
+      "src": "a2ffe5f2963f",
+      "ja": "リー……弾が切れそう！\u3000マガジンが床にあるの！\u3000助けて！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457970,
+      "src": "0acc1d6372cd",
+      "ja": "あの窓はもうだめだ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457971,
+      "src": "1edd28eabd51",
+      "ja": "リー！\u3000助けて！\u3000弾！\u3000バッグの中！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457972,
+      "src": "ce39b6018995",
+      "ja": "あっ、クソッ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457973,
+      "src": "8acac0af4518",
+      "ja": "な……？\u3000うわっ、クソッ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457974,
+      "src": "c22d0689f3b1",
+      "ja": "なんてこった……",
+      "status": "Machine"
+    },
+    {
+      "id": 308457975,
+      "src": "b98716f82ac8",
+      "ja": "うわあ……",
+      "status": "Machine"
+    },
+    {
+      "id": 308457976,
+      "src": "8b816c492705",
+      "ja": "グレン、手を貸して！\u3000お願い、急いで！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457977,
+      "src": "d6d6d1174976",
+      "ja": "グレン、来て、早く来て！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457978,
+      "src": "7ef1a27cfea5",
+      "ja": "カーチャの呼びかけ3！！！！！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457979,
+      "src": "2347d8d5bfd4",
+      "ja": "ちくしょう、そんなんじゃうまくいかねえって！",
+      "status": "Machine"
+    },
+    {
+      "id": 308457980,
+      "src": "d682bee70c70",
+      "ja": "いや、俺はただ、もし俺たちが――",
+      "status": "Machine"
+    },
+    {
+      "id": 308457981,
+      "src": "66db15a75b13",
+      "ja": "頼むぜ、グレン！\u3000俺が正しいってわかってんだろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457982,
+      "src": "f513a896b928",
+      "ja": "まあ、願うだけじゃクソの役にも立たねえってこった……",
+      "status": "Machine"
+    },
+    {
+      "id": 308457983,
+      "src": "8a868055cbb7",
+      "ja": "まあ、そうだな。今さら選んでる余裕もないし。ただ、ばらばらになるのは避けたいんだよ、わかるだろ？",
+      "status": "Machine"
+    },
+    {
+      "id": 308457984,
+      "src": "920bbaf8483b",
+      "ja": "……ああ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457985,
+      "src": "8a596d34b249",
+      "ja": "あんたはどうなんだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 308457986,
+      "src": "fa17db1de07b",
+      "ja": "ま、そのうちわかるさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457987,
+      "src": "cf6aefb208d1",
+      "ja": "俺を見てみろ。どう思う？",
+      "status": "Machine"
+    },
+    {
+      "id": 308457988,
+      "src": "0cdc25c3e1c6",
+      "ja": "最善を尽くすよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457989,
+      "src": "c26974301c62",
+      "ja": "冗談じゃない。外を死人がうようよ歩いてるんだぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457990,
+      "src": "135b0af4600b",
+      "ja": "俺を見てみろ。どう思う？",
+      "status": "Machine"
+    },
+    {
+      "id": 308457991,
+      "src": "4131146f3dee",
+      "ja": "わかったよ、タフガイ。そうだといいがな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457992,
+      "src": "b0232d1f2cee",
+      "ja": "最善を尽くすよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457993,
+      "src": "03ea0eb4f146",
+      "ja": "それで足りるといいがな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457994,
+      "src": "9154fa46fe1b",
+      "ja": "じゃあ、あんたのほうがあの子に守ってもらうんだな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457995,
+      "src": "73d5d55f62a1",
+      "ja": "冗談じゃない！\u3000外を死人がうようよ歩いてるんだぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457996,
+      "src": "2e7b9710eb3f",
+      "ja": "ダック、ほら、おいで。もう行くわよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457997,
+      "src": "d50a8173729f",
+      "ja": "この警報が鳴ってちゃ、化け物どもが一匹残らず押しかけてくるのも時間の問題だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457998,
+      "src": "a7ffe6e3a388",
+      "ja": "トラックを裏に回してくる。",
+      "status": "Machine"
+    },
+    {
+      "id": 308457999,
+      "src": "d069102ee32f",
+      "ja": "俺のそばを離れなければ大丈夫だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308458000,
+      "src": "70f73a7386ff",
+      "ja": "こいつの言うことをよく聞くんだぞ、いいな？",
+      "status": "Machine"
+    },
+    {
+      "id": 308458001,
+      "src": "ade7392e7717",
+      "ja": "グレン！\u3000ダグ！\u3000取りかかるわよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308458002,
+      "src": "4141ea67db4a",
+      "ja": "できるだけ早く戻る！",
+      "status": "Machine"
+    },
+    {
+      "id": 308458003,
+      "src": "9ecf4c27a76e",
+      "ja": "リー！\u3000棚を！\u3000ドアは三人で押さえられる！",
+      "status": "Machine"
+    },
+    {
+      "id": 308458008,
+      "src": "d2e664b5c872",
+      "ja": "だめだ！\u3000あの窓の板が外れかけてる！",
+      "status": "Machine"
+    },
+    {
+      "id": 308458009,
+      "src": "538799336609",
+      "ja": "先にそっちを直して！",
+      "status": "Machine"
+    },
+    {
+      "id": 308458010,
+      "src": "890cb5a9bc39",
+      "ja": "おい！",
+      "status": "Machine"
+    },
+    {
+      "id": 308458011,
+      "src": "c63c389036f6",
+      "ja": "よくやったわ！\u3000こっちのドアにも腕っぷしの強い人が要るの！",
+      "status": "Machine"
+    },
+    {
+      "id": 308458012,
+      "src": "8f977c467a0b",
+      "ja": "やったね！",
+      "status": "Machine"
+    },
+    {
+      "id": 308458013,
+      "src": "eed53ab4bc88",
+      "ja": "こっちは大丈夫だ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308458014,
+      "src": "08da4ba16ef2",
+      "ja": "こっちを手伝って！",
+      "status": "Machine"
+    },
+    {
+      "id": 308458015,
+      "src": "66c21f379498",
+      "ja": "クソッ！\u3000リー、代わってくれ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308458016,
+      "src": "f4692a0f0fbf",
+      "ja": "「頼れる男」ですって？",
+      "status": "Machine"
+    },
+    {
+      "id": 308458017,
+      "src": "5cb6928afc5e",
+      "ja": "黙れ、ダグ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308458018,
+      "src": "3f6be5cea3ac",
+      "ja": "なあ、リー……もしここを切り抜けられなかったら、知っておいてほしいんだ……君はすごくいい奴だと思う。",
+      "status": "Machine"
+    },
+    {
+      "id": 308458019,
+      "src": "161110ee0e2f",
+      "ja": "ダグ、もしここを切り抜けられなかったら、知っておいてほしいの――",
+      "status": "Machine"
+    },
+    {
+      "id": 308458020,
+      "src": "3da4e176956a",
+      "ja": "えっ！？",
+      "status": "Machine"
+    },
+    {
+      "id": 308458021,
+      "src": "e1bfcd84cd2b",
+      "ja": "知っておいてほしいって、何を？",
+      "status": "Machine"
+    },
+    {
+      "id": 308458022,
+      "src": "38a2de9b87a6",
+      "ja": "知っておいてほしいって言ったよね――",
+      "status": "Machine"
+    },
+    {
+      "id": 308458023,
+      "src": "78057aca6c1a",
+      "ja": "クソッ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308458028,
+      "src": "44cbff5eff11",
+      "ja": "クレメンタイン！\u3000何か見つかったか！？",
+      "status": "Machine"
+    },
+    {
+      "id": 308458031,
+      "src": "f1e254be84ba",
+      "ja": "何もない！\u3000あ、待って！",
+      "status": "Machine"
+    },
+    {
+      "id": 308458033,
+      "src": "a1c22d55be59",
+      "ja": "うわっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308458034,
+      "src": "a1c22d55be59",
+      "ja": "あっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308458035,
+      "src": "a1c22d55be59",
+      "ja": "うおっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308458036,
+      "src": "b2b66b615060",
+      "ja": "みんな、あのドア、もう鍵がかかってない！",
+      "status": "Machine"
+    },
+    {
+      "id": 308458037,
+      "src": "3daca792f59c",
+      "ja": "クソッ！\u3000弾切れ！\u3000弾切れよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308458038,
+      "src": "efc94f4a3cac",
+      "ja": "本棚を窓の前に戻す",
+      "status": "Machine"
+    },
+    {
+      "id": 308458039,
+      "src": "3f23000ada3c",
+      "ja": "窓に板を戻す",
+      "status": "Machine"
+    },
+    {
+      "id": 308458041,
+      "src": "b87b8de8280f",
+      "ja": "ゾンビからクレメンタインを助ける",
+      "status": "Machine"
+    },
+    {
+      "id": 308458042,
+      "src": "54cee2eab34e",
+      "ja": "薬局から脱出する",
+      "status": "Machine"
+    },
+    {
+      "id": 308458043,
+      "src": "90b30d4a8b1e",
+      "ja": "スティックで、ドアから振り落とされないようにしよう。",
+      "status": "Machine"
+    },
+    {
+      "id": 308458044,
+      "src": "f63296acb49c",
+      "ja": "発動！11！1！！",
+      "status": "Machine"
+    },
+    {
+      "id": 308458045,
+      "src": "088876614e68",
+      "ja": "ちくしょう、グレン、だめ！\u3000戻ってきて！",
+      "status": "Machine"
+    },
+    {
+      "id": 308458046,
+      "src": "29073188ab67",
+      "ja": "グレン……グレン、助けて！",
+      "status": "Machine"
+    },
+    {
+      "id": 308458047,
+      "src": "a1c22d55be59",
+      "ja": "うおっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308458048,
+      "src": "a1c22d55be59",
+      "ja": "うわっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308458049,
+      "src": "eed53ab4bc88",
+      "ja": "こっちは大丈夫だ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308458050,
+      "src": "a1c22d55be59",
+      "ja": "あっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308458051,
+      "src": "66c21f379498",
+      "ja": "クソッ！\u3000リー、代わってくれ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308458052,
+      "src": "8f977c467a0b",
+      "ja": "やったね！",
+      "status": "Machine"
+    },
+    {
+      "id": 308458053,
+      "src": "c157cbf647f5",
+      "ja": "ハンマー",
+      "status": "Machine"
+    },
+    {
+      "id": 308458054,
+      "src": "4816cbfd74aa",
+      "ja": "板",
+      "status": "Machine"
+    },
+    {
+      "id": 308458055,
+      "src": "72d668b8bf77",
+      "ja": "成功！",
+      "status": "Machine"
+    },
+    {
+      "id": 308458056,
+      "src": "e1b9f6a870e4",
+      "ja": "Aボタンを押して、ドアを勢いよく閉めよう。",
+      "status": "Machine"
+    },
+    {
+      "id": 308458057,
+      "src": "5bfa8e88d7b4",
+      "ja": "ドアから振り落とされた！",
+      "status": "Machine"
+    },
+    {
+      "id": 308458058,
+      "src": "cb817c39edb5",
+      "ja": "{FearB}うん！",
+      "status": "Machine"
+    },
+    {
+      "id": 308458059,
+      "src": "124a8dce34cc",
+      "ja": "クレメンタイン！\u3000取っ手のあいだに差し込めるものを探してくれるか！\u3000すごく頑丈なやつだ、いいね！？",
+      "status": "Machine"
+    },
+    {
+      "id": 308458060,
+      "src": "0deaf3a373d0",
+      "ja": "バッグ",
+      "status": "Machine"
+    },
+    {
+      "id": 308458061,
+      "src": "a7ffe6e3a388",
+      "ja": "トラックを裏に回してくる。",
+      "status": "Machine"
+    },
+    {
+      "id": 308458062,
+      "src": "416ad15d8291",
+      "ja": "ここから出ないと！\u3000急いで！",
+      "status": "Machine"
+    },
+    {
+      "id": 308458063,
+      "src": "5ae8095b948a",
+      "ja": "ちんたらやる気はねえよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308458064,
+      "src": "a8c24b5c9b21",
+      "ja": "{NormalB}お前はダックを連れて事務所に入ってろ。{AngryB}俺が出たら、ドアをこれでもかってくらいふさいどけ。{ThinkingA}グレン、路地からクラクションが聞こえたら、{NormalB}みんなをここから出しはじめてくれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308458065,
+      "src": "ed01a0224ebe",
+      "ja": "{FearA}了解。",
+      "status": "Machine"
+    },
+    {
+      "id": 308458066,
+      "src": "95324050517c",
+      "ja": "{HappyA}ダグ、カーリー、リー、{NormalB}お前らはそれまで{NormalC}守りを崩さねえように頼むぜ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308458067,
+      "src": "82a161427d10",
+      "ja": "{SadA}それとリー、{NormalA}その斧は俺が持ってったほうがいいな。{FearB}トラックまでの途中で、あいつらに出くわすかもしれねえ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308458068,
+      "src": "d89826f0187a",
+      "ja": "{SadA}ほら、持っていけ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308458069,
+      "src": "3376e4ae6be4",
+      "ja": "お前ら三人で頼むぞ！\u3000できるだけ早く戻ってくる！",
+      "status": "Machine"
+    },
+    {
+      "id": 308458070,
+      "src": "01464ebcd287",
+      "ja": "ラリー！\u3000ダグがやられた！\u3000あいつらに……あいつらに……",
+      "status": "Machine"
+    },
+    {
+      "id": 308458071,
+      "src": "65d0a41410c6",
+      "ja": "ラリー！\u3000カーリーがやられた！",
+      "status": "Machine"
+    },
+    {
+      "id": 308458073,
+      "src": "015a4d0fb291",
+      "ja": "行け！",
+      "status": "Machine"
+    },
+    {
+      "id": 308458074,
+      "src": "20ace04fac63",
+      "ja": "［黙っている］",
+      "status": "Machine"
+    },
+    {
+      "id": 308458075,
+      "src": "efd80012aee7",
+      "ja": "黙れ、ダグ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308458076,
+      "src": "729950918510",
+      "ja": "切り抜けられるさ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308458077,
+      "src": "90cfc938c731",
+      "ja": "あ、ありがとう。",
+      "status": "Machine"
+    },
+    {
+      "id": 308458078,
+      "src": "8597d2c94927",
+      "ja": "そりゃどうも、ダグ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308458079,
+      "src": "a2b1add9f113",
+      "ja": "俺たちは絶対に切り抜けるんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308458080,
+      "src": "88c1965b1f21",
+      "ja": "たとえクソ野郎でもな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308458081,
+      "src": "57872e275a40",
+      "ja": "いい友達ならなおさらだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308458082,
+      "src": "84fdf5acb24c",
+      "ja": "ケニーの手",
+      "status": "Machine"
+    },
+    {
+      "id": 308458083,
+      "src": "8b862ba45dce",
+      "ja": "取る",
+      "status": "Machine"
+    },
+    {
+      "id": 308458084,
+      "src": "8b862ba45dce",
+      "ja": "取る",
+      "status": "Machine"
+    },
+    {
+      "id": 308458085,
+      "src": "4f8a6b22383e",
+      "ja": "杖",
+      "status": "Machine"
+    },
+    {
+      "id": 308458086,
+      "src": "95d64cacce0f",
+      "ja": "差し込む",
+      "status": "Machine"
+    },
+    {
+      "id": 308458087,
+      "src": "731ce7ed8089",
+      "ja": "押す",
+      "status": "Machine"
+    },
+    {
+      "id": 308458088,
+      "src": "95d64cacce0f",
+      "ja": "差し込む",
+      "status": "Machine"
+    },
+    {
+      "id": 308458089,
+      "src": "b79cac926e0b",
+      "ja": "助ける",
+      "status": "Machine"
+    }
+  ]
+}

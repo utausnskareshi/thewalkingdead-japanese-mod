@@ -1,0 +1,1087 @@
+{
+  "schema": 1,
+  "set": "WalkingDead104",
+  "landb": "env_crawfordschoolclassroom_act3_english.landb",
+  "entries": [
+    {
+      "id": 314650625,
+      "src": "43317dc32d0f",
+      "ja": "前は、クロフォードの連中は頭が切れて、銃も持ってた。今じゃ脳みそは空っぽで、銃も持ってない。なあ、前向きに考えようとしてるだけだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314650626,
+      "src": "8b1f10ca2812",
+      "ja": "見られてないと思う。少なくとも、今のところは大丈夫だろう。",
+      "status": "Machine"
+    },
+    {
+      "id": 314650627,
+      "src": "771343bdcf60",
+      "ja": "何だって？\u3000クソッ、これのどこが好都合なんだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 314650628,
+      "src": "542d1242fa5b",
+      "ja": "いつもと同じことが起きたんでしょ。結局、最後は死人が勝つんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314650629,
+      "src": "cb7ea7e5dfe0",
+      "ja": "知らないよ。頭数でも数えたいわけ？\u3000それとも、必要な物を手に入れて、とっととここを出たい？",
+      "status": "Machine"
+    },
+    {
+      "id": 314650630,
+      "src": "55433fe29537",
+      "ja": "嫌な予感がする。",
+      "status": "Machine"
+    },
+    {
+      "id": 314650631,
+      "src": "26a3c96c858e",
+      "ja": "ここで一体何があったの？\u3000安全な場所のはずだったでしょ！",
+      "status": "Machine"
+    },
+    {
+      "id": 314650632,
+      "src": "377a44c059e6",
+      "ja": "いや、これは好都合だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314650633,
+      "src": "a27f160c1984",
+      "ja": "クソッ。クソッ！\u3000見られたと思うか？",
+      "status": "Machine"
+    },
+    {
+      "id": 314650634,
+      "src": "d7ae06baa482",
+      "ja": "計画は変わらないって？\u3000ウォーカーが出てくるたびに計画は変わってるじゃないか！\u3000外にどれだけいるか、わかってるの？",
+      "status": "Machine"
+    },
+    {
+      "id": 314650635,
+      "src": "87cfd13a3fe5",
+      "ja": "ああ、もう、おしまいだ。僕たち、完全におしまいだよ……",
+      "status": "Machine"
+    },
+    {
+      "id": 314650636,
+      "src": "919a9bb629aa",
+      "ja": "同感だ。囲まれさえしなきゃ、まだやれる。計画は変わらねえ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314650637,
+      "src": "132cef86b9b9",
+      "ja": "こっちよ。行く道はわかると思う。",
+      "status": "Machine"
+    },
+    {
+      "id": 314650638,
+      "src": "d556540a85e4",
+      "ja": "とにかく進んで。",
+      "status": "Machine"
+    },
+    {
+      "id": 314650639,
+      "src": "1ea6602a6c29",
+      "ja": "大丈夫そうだ。みんな入れ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314650640,
+      "src": "2e25cc8c6bc7",
+      "ja": "ここよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314650641,
+      "src": "6815da15cebd",
+      "ja": "{angrya}薬はどうするの？",
+      "status": "Machine"
+    },
+    {
+      "id": 314650642,
+      "src": "31b56ef89e4e",
+      "ja": "{normala}私が薬を取りに行く。",
+      "status": "Machine"
+    },
+    {
+      "id": 314650643,
+      "src": "e1e46bd1e12d",
+      "ja": "{angrya}いや、二人で十分だ。お前はここに残って、持ってきた道具で武器庫のドアを開けられないかやってみろ。{normalb}撃ちまくってここを抜け出すことになるかもしれねえからな。",
+      "status": "Machine"
+    },
+    {
+      "id": 314650644,
+      "src": "1699f43aaf41",
+      "ja": "{angrya}で、どうすんの？\u3000どこから探す？",
+      "status": "Machine"
+    },
+    {
+      "id": 314650645,
+      "src": "2800bc627e44",
+      "ja": "{normala}ここよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314650646,
+      "src": "fd57e3876747",
+      "ja": "{disgusta}だろうな。",
+      "status": "Machine"
+    },
+    {
+      "id": 314650647,
+      "src": "dcab9fe31fc0",
+      "ja": "{happya}僕も行くよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314650648,
+      "src": "fd382b80bdbb",
+      "ja": "{normalc}よし、計画は決まった。みんな気をつけて、互いに離れるな。全員、ここで落ち合おう。{normala}幸運を祈る。",
+      "status": "Machine"
+    },
+    {
+      "id": 314650649,
+      "src": "a879b1ca083c",
+      "ja": "{thinkinga}この部屋を司令室か何かに使ってたみてえだな。",
+      "status": "Machine"
+    },
+    {
+      "id": 314650650,
+      "src": "55abcab698d9",
+      "ja": "{feara}普通に考えればそうでしょ？",
+      "status": "Machine"
+    },
+    {
+      "id": 314650651,
+      "src": "89164e81c77d",
+      "ja": "{disgusta}なんでそんなこと知ってるの？",
+      "status": "Machine"
+    },
+    {
+      "id": 314650652,
+      "src": "b945fb8e0418",
+      "ja": "{normala}ここ、校庭の向かいに用具小屋があるの。燃料を保管してたなら、たぶんそこね。",
+      "status": "Machine"
+    },
+    {
+      "id": 314650653,
+      "src": "f410d525918e",
+      "ja": "{normala}ここだよ。医務室。診療所代わりに使ってたの。",
+      "status": "Machine"
+    },
+    {
+      "id": 314650654,
+      "src": "dd8fba968ed2",
+      "ja": "{angrya}よし、俺が用具小屋まで燃料を取りに行く。",
+      "status": "Machine"
+    },
+    {
+      "id": 314650655,
+      "src": "098e2e45958b",
+      "ja": "{normala}ええ、ハーマンズっていうお店よ。すぐわかるわ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314650656,
+      "src": "bd13c46cc36e",
+      "ja": "{thinkinga}となると、あとはバッテリーだな。{normala}この自動車修理店は、すぐ隣か？",
+      "status": "Machine"
+    },
+    {
+      "id": 314650657,
+      "src": "e7eeb31aded7",
+      "ja": "俺も一緒に行こう。何を持ってくればいいかはわかる。",
+      "status": "Machine"
+    },
+    {
+      "id": 314650658,
+      "src": "55fd5089419e",
+      "ja": "{normala}私も一緒に行ったほうが早いわ。まっすぐ案内できるから。",
+      "status": "Machine"
+    },
+    {
+      "id": 314650659,
+      "src": "d0ccd4713955",
+      "ja": "{normalA}あたしも行くよ。背中は守ってあげる。",
+      "status": "Machine"
+    },
+    {
+      "id": 314650660,
+      "src": "0fdf3926f199",
+      "ja": "{thinkinga}わたしも一緒に行っちゃだめ？",
+      "status": "Machine"
+    },
+    {
+      "id": 314650661,
+      "src": "457c4a3e1297",
+      "ja": "{sadb}わかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 314650662,
+      "src": "c55334b5e1d2",
+      "ja": "{happya}ベンをここに一人で置いていきたくはないだろ？\u3000ベンはあのドアにかかりっきりになるから、誰かが背中を守ってやらないと。{normala}それが君の役目だよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314650663,
+      "src": "d91926079abc",
+      "ja": "{Happya}ここでベンと一緒に、俺たちの司令室を見張っててほしいんだ。{normala}君に任せるよ。いいね？",
+      "status": "Machine"
+    },
+    {
+      "id": 314650664,
+      "src": "10c83a0046af",
+      "ja": "{happya}わたしは？\u3000わたしは何をすればいいの？",
+      "status": "Machine"
+    },
+    {
+      "id": 314650665,
+      "src": "618cd6dd4020",
+      "ja": "{feara}だから、これを持っててほしい。",
+      "status": "Machine"
+    },
+    {
+      "id": 314650666,
+      "src": "9b6d8785c9c6",
+      "ja": "{happya}大丈夫だから、受け取って。",
+      "status": "Machine"
+    },
+    {
+      "id": 314650667,
+      "src": "2386938aa750",
+      "ja": "{normala}使い方は覚えてるね？\u3000教えたとおりにやればいい。",
+      "status": "Machine"
+    },
+    {
+      "id": 314650668,
+      "src": "1b793a032c21",
+      "ja": "{feara}覚えてる。",
+      "status": "Machine"
+    },
+    {
+      "id": 314650669,
+      "src": "21264eeb4b91",
+      "ja": "{angrya}だから、もし俺たち以外の誰かがこの部屋に入ってこようとしたら……",
+      "status": "Machine"
+    },
+    {
+      "id": 314650670,
+      "src": "190f956ef7f0",
+      "ja": "{disgusta}わかってる。",
+      "status": "Machine"
+    },
+    {
+      "id": 314650671,
+      "src": "349aa68f8989",
+      "ja": "{happya}なあ。心配いらない。きっと何もかもうまくいく。",
+      "status": "Machine"
+    },
+    {
+      "id": 314650672,
+      "src": "a388e5f7a2e2",
+      "ja": "{happya}すぐに戻ってくるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314650673,
+      "src": "7fe57f44a502",
+      "ja": "{normala}ここじゃ、ずいぶんな仕組みができあがってたらしい。クロフォード版の最終的解決ってわけか。",
+      "status": "Machine"
+    },
+    {
+      "id": 314650674,
+      "src": "939f72c0a2e1",
+      "ja": "{normala}ブリーの話じゃ、燃料は用具小屋、薬はたぶん医務室、バッテリーはここから出た先の自動車修理店にありそうだ、と。",
+      "status": "Machine"
+    },
+    {
+      "id": 314650675,
+      "src": "e40eb9b30822",
+      "ja": "{happyc}おかえり！",
+      "status": "Machine"
+    },
+    {
+      "id": 314650676,
+      "src": "87db1a255997",
+      "ja": "{happyb}戻るって言っただろ？",
+      "status": "Machine"
+    },
+    {
+      "id": 314650677,
+      "src": "11c74b22fd8e",
+      "ja": "{happya}バッテリーはあった？",
+      "status": "Machine"
+    },
+    {
+      "id": 314650678,
+      "src": "7f19571f1fe0",
+      "ja": "{happya}ああ、あったよ。モリーが持ってる。",
+      "status": "Machine"
+    },
+    {
+      "id": 314650679,
+      "src": "7b38ee4ed10e",
+      "ja": "{happyb}やった！\u3000{normala}モリーはどこ？",
+      "status": "Machine"
+    },
+    {
+      "id": 314650680,
+      "src": "89de5ceff024",
+      "ja": "{happya}モリーは大丈夫だ。もうすぐ戻ってくるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314650681,
+      "src": "2c660dabbb45",
+      "ja": "{normalc}ドアのほうはどうだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 314650682,
+      "src": "e9cc3e5906b7",
+      "ja": "{sadb}なかなか進まないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314650683,
+      "src": "c828638ad53a",
+      "ja": "{thinkingb}ほかのみんなは、もう戻ったか？",
+      "status": "Machine"
+    },
+    {
+      "id": 314650684,
+      "src": "f282b4669d87",
+      "ja": "{sadb}ううん、リーが最初だよ。{thinkinga}様子を見に行ったほうがいいかもね。手助けが要るかもしれないし。",
+      "status": "Machine"
+    },
+    {
+      "id": 314650685,
+      "src": "d9401acba3cd",
+      "ja": "{normala}わかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 314650686,
+      "src": "aef76cefb62f",
+      "ja": "{Happya}あれ、早かったね。どうだった？",
+      "status": "Machine"
+    },
+    {
+      "id": 314650687,
+      "src": "d3e76c6665c9",
+      "ja": "{normala}バッテリーを見つけたよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314650688,
+      "src": "b6f49b5750c9",
+      "ja": "{happyb}やった！\u3000どこにあるの？",
+      "status": "Machine"
+    },
+    {
+      "id": 314650689,
+      "src": "cd611151fd44",
+      "ja": "{normala}モリーが持ってる。",
+      "status": "Machine"
+    },
+    {
+      "id": 314650690,
+      "src": "895b2b8fc460",
+      "ja": "{thinkinga}で……モリーは？",
+      "status": "Machine"
+    },
+    {
+      "id": 314650691,
+      "src": "5fc713237903",
+      "ja": "{disgusta}何の用だか知らないが、一人でどっかへ行っちまった。あの娘は完全にイカレてるよ。{thinkingb}戻るとは言ってたがな。ドアのほうはどうだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 314650692,
+      "src": "f63af0805f45",
+      "ja": "なかなか進まないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314650693,
+      "src": "5123c6c70fe3",
+      "ja": "ほかのみんなは、もう戻ったか？",
+      "status": "Machine"
+    },
+    {
+      "id": 314650694,
+      "src": "56e9c38105eb",
+      "ja": "ううん、リーが最初だよ。様子を見に行ったほうがいいかもね。手助けが要るかもしれないし。",
+      "status": "Machine"
+    },
+    {
+      "id": 314650695,
+      "src": "d4662c161d46",
+      "ja": "わかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 314650696,
+      "src": "d9401acba3cd",
+      "ja": "{normala}わかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 314650697,
+      "src": "e40eb9b30822",
+      "ja": "{happyc}おかえり！",
+      "status": "Machine"
+    },
+    {
+      "id": 314650698,
+      "src": "87db1a255997",
+      "ja": "{happyb}戻るって言っただろ？",
+      "status": "Machine"
+    },
+    {
+      "id": 314650699,
+      "src": "11c74b22fd8e",
+      "ja": "{happya}バッテリーはあった？",
+      "status": "Machine"
+    },
+    {
+      "id": 314650700,
+      "src": "7f19571f1fe0",
+      "ja": "{happya}ああ、あったよ。モリーが持ってる。",
+      "status": "Machine"
+    },
+    {
+      "id": 314650701,
+      "src": "7b38ee4ed10e",
+      "ja": "{happyb}やった！\u3000{normala}モリーはどこ？",
+      "status": "Machine"
+    },
+    {
+      "id": 314650702,
+      "src": "89de5ceff024",
+      "ja": "{happya}モリーは大丈夫だ。もうすぐ戻ってくるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314650703,
+      "src": "2c660dabbb45",
+      "ja": "{normalc}ドアのほうはどうだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 314650704,
+      "src": "e9cc3e5906b7",
+      "ja": "{sadb}なかなか進まないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314650705,
+      "src": "c828638ad53a",
+      "ja": "{thinkingb}ほかのみんなは、もう戻ったか？",
+      "status": "Machine"
+    },
+    {
+      "id": 314650706,
+      "src": "f282b4669d87",
+      "ja": "{sadb}ううん、リーが最初だよ。{thinkinga}様子を見に行ったほうがいいかもね。手助けが要るかもしれないし。",
+      "status": "Machine"
+    },
+    {
+      "id": 314650707,
+      "src": "aef76cefb62f",
+      "ja": "{Happya}あれ、早かったね。どうだった？",
+      "status": "Machine"
+    },
+    {
+      "id": 314650708,
+      "src": "d3e76c6665c9",
+      "ja": "{normala}バッテリーを見つけたよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314650709,
+      "src": "b6f49b5750c9",
+      "ja": "{happyb}やった！\u3000どこにあるの？",
+      "status": "Machine"
+    },
+    {
+      "id": 314650710,
+      "src": "cd611151fd44",
+      "ja": "{normala}モリーが持ってる。",
+      "status": "Machine"
+    },
+    {
+      "id": 314650711,
+      "src": "895b2b8fc460",
+      "ja": "{thinkinga}で……モリーは？",
+      "status": "Machine"
+    },
+    {
+      "id": 314650712,
+      "src": "5fc713237903",
+      "ja": "{disgusta}何の用だか知らないが、一人でどっかへ行っちまった。あの娘は完全にイカレてるよ。{thinkingb}戻るとは言ってたがな。ドアのほうはどうだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 314650713,
+      "src": "f63af0805f45",
+      "ja": "なかなか進まないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314650714,
+      "src": "5123c6c70fe3",
+      "ja": "ほかのみんなは、もう戻ったか？",
+      "status": "Machine"
+    },
+    {
+      "id": 314650715,
+      "src": "56e9c38105eb",
+      "ja": "ううん、リーが最初だよ。様子を見に行ったほうがいいかもね。手助けが要るかもしれないし。",
+      "status": "Machine"
+    },
+    {
+      "id": 314650716,
+      "src": "d4662c161d46",
+      "ja": "わかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 314650717,
+      "src": "e40eb9b30822",
+      "ja": "{happyc}おかえり！",
+      "status": "Machine"
+    },
+    {
+      "id": 314650718,
+      "src": "756b7ad1982f",
+      "ja": "{Happya}ああ、しかも収穫もばっちりだぜ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314650719,
+      "src": "0cb2dbbb2498",
+      "ja": "{happyb}すごいよ、ケニー！",
+      "status": "Machine"
+    },
+    {
+      "id": 314650720,
+      "src": "ea007963958e",
+      "ja": "{Normalb}ドアのほうはどうだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 314650721,
+      "src": "1e4fa6e6042d",
+      "ja": "{sadb}あんまりうまくいってない。",
+      "status": "Machine"
+    },
+    {
+      "id": 314650722,
+      "src": "926b894f2a8d",
+      "ja": "{thinkinga}よし、手を貸してやる。",
+      "status": "Machine"
+    },
+    {
+      "id": 314650723,
+      "src": "09c3471e3eaa",
+      "ja": "{angrya}バッテリーはもう手に入れたのか？",
+      "status": "Machine"
+    },
+    {
+      "id": 314650724,
+      "src": "f2f9183c17d8",
+      "ja": "{normalb}ああ、モリーが持ってる。もうすぐ戻ってくるはずだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314650725,
+      "src": "22fcac053017",
+      "ja": "{disgusta}戻ってこなきゃ承知しねえぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314650726,
+      "src": "69c9ce510db5",
+      "ja": "{sada}いや、まだだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314650727,
+      "src": "2084e2d2146f",
+      "ja": "{disgusta}じゃあ、なんでまだこんなとこにいるんだよ？\u3000さっさと行け！",
+      "status": "Machine"
+    },
+    {
+      "id": 314650728,
+      "src": "bad47126db19",
+      "ja": "{happyc}すごい！\u3000よくやったね、二人とも。",
+      "status": "Machine"
+    },
+    {
+      "id": 314650729,
+      "src": "6389d8e26e1a",
+      "ja": "{happyb}おかえり！\u3000どうだった？",
+      "status": "Machine"
+    },
+    {
+      "id": 314650730,
+      "src": "8ed398c04df7",
+      "ja": "{happya}燃料を手に入れたぜ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314650731,
+      "src": "e8d940efb7b7",
+      "ja": "{thinkinga}クリスタとヴァーノンから何か連絡は？",
+      "status": "Machine"
+    },
+    {
+      "id": 314650732,
+      "src": "0945c90e917b",
+      "ja": "{sade}何も。まだ医務室にいるんだと思う。",
+      "status": "Machine"
+    },
+    {
+      "id": 314650733,
+      "src": "d32817a731d8",
+      "ja": "じゃあ、様子を見に行ったほうがよさそうだな。",
+      "status": "Machine"
+    },
+    {
+      "id": 314650734,
+      "src": "a27f160c1984",
+      "ja": "クソッ。クソッ！\u3000見られたと思うか？",
+      "status": "Machine"
+    },
+    {
+      "id": 314650735,
+      "src": "99b73aefbb38",
+      "ja": "見られてないと思う。",
+      "status": "Machine"
+    },
+    {
+      "id": 314650736,
+      "src": "99c7bc44ee20",
+      "ja": "間違いない。",
+      "status": "Machine"
+    },
+    {
+      "id": 314650737,
+      "src": "02990af08d8b",
+      "ja": "間違いない。",
+      "status": "Machine"
+    },
+    {
+      "id": 314650738,
+      "src": "6f8efe191f75",
+      "ja": "クソッ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314650739,
+      "src": "99c7bc44ee20",
+      "ja": "間違いない。",
+      "status": "Machine"
+    },
+    {
+      "id": 314650740,
+      "src": "e1e220040fe8",
+      "ja": "見当もつかない。",
+      "status": "Machine"
+    },
+    {
+      "id": 314650741,
+      "src": "452d16e65ab3",
+      "ja": "俺にだって見当もつかない。",
+      "status": "Machine"
+    },
+    {
+      "id": 314650742,
+      "src": "6f8efe191f75",
+      "ja": "クソッ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314650743,
+      "src": "e1e220040fe8",
+      "ja": "見当もつかない。",
+      "status": "Machine"
+    },
+    {
+      "id": 314650744,
+      "src": "50c87795404f",
+      "ja": "じゃあ、「見られた」ってことだな？",
+      "status": "Machine"
+    },
+    {
+      "id": 314650745,
+      "src": "50c87795404f",
+      "ja": "じゃあ、「見られた」ってことだな？",
+      "status": "Machine"
+    },
+    {
+      "id": 314650746,
+      "src": "af37888e1357",
+      "ja": "これのどこが好都合なんだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 314650747,
+      "src": "df0578ff43b8",
+      "ja": "ヴァーノンの言うとおりだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314650748,
+      "src": "68fd9ac4b7a4",
+      "ja": "ヴァーノンの言うとおりだ。ウォーカーのほうが、武装した見張りより相手にしやすい。",
+      "status": "Machine"
+    },
+    {
+      "id": 314650749,
+      "src": "e7028ab4c0e3",
+      "ja": "ここを出るべきだ。今すぐ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314650750,
+      "src": "7837e837cd67",
+      "ja": "もう終わりだ。ここを出るべきだ。今すぐに。",
+      "status": "Machine"
+    },
+    {
+      "id": 314650751,
+      "src": "56fb35fa24d8",
+      "ja": "いや、聞いてくれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314650752,
+      "src": "43317dc32d0f",
+      "ja": "前は、クロフォードの連中は頭が切れて、銃も持ってた。今じゃ脳みそは空っぽで、銃も持ってない。なあ、前向きに考えようとしてるだけだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314650754,
+      "src": "32e56459b270",
+      "ja": "今、これが好都合だって言った？",
+      "status": "Machine"
+    },
+    {
+      "id": 314650755,
+      "src": "43317dc32d0f",
+      "ja": "前は、クロフォードの連中は頭が切れて、銃も持ってた。今じゃ脳みそは空っぽで、銃も持ってない。なあ、前向きに考えようとしてるだけだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314650756,
+      "src": "611558d50d45",
+      "ja": "こう考えてみろ……",
+      "status": "Machine"
+    },
+    {
+      "id": 314650757,
+      "src": "43317dc32d0f",
+      "ja": "前は、クロフォードの連中は頭が切れて、銃も持ってた。今じゃ脳みそは空っぽで、銃も持ってない。なあ、前向きに考えようとしてるだけだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314650758,
+      "src": "611558d50d45",
+      "ja": "こう考えてみろ……",
+      "status": "Machine"
+    },
+    {
+      "id": 314650759,
+      "src": "32e56459b270",
+      "ja": "今、これが好都合だって言った？",
+      "status": "Machine"
+    },
+    {
+      "id": 314650760,
+      "src": "f875d86bdd43",
+      "ja": "燃料は？",
+      "status": "Machine"
+    },
+    {
+      "id": 314650761,
+      "src": "a6a4042f9ddf",
+      "ja": "{thinkinga}ちょっと待ってね……",
+      "status": "Machine"
+    },
+    {
+      "id": 314650762,
+      "src": "d7eadc1a7c26",
+      "ja": "{thinkinga}船の燃料はどこで手に入る？",
+      "status": "Machine"
+    },
+    {
+      "id": 314650763,
+      "src": "544ec8c906cf",
+      "ja": "薬は？",
+      "status": "Machine"
+    },
+    {
+      "id": 314650764,
+      "src": "0daba9521ec6",
+      "ja": "バッテリーは？",
+      "status": "Machine"
+    },
+    {
+      "id": 314650765,
+      "src": "5b148dbb3e62",
+      "ja": "{thinkinga}薬を探すなら、どこが一番いい？",
+      "status": "Machine"
+    },
+    {
+      "id": 314650766,
+      "src": "24dd70a974bf",
+      "ja": "{normala}自動車修理店じゃないか？\u3000非常階段の外の路地に、一軒あったはずだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314650767,
+      "src": "ac303a55987c",
+      "ja": "{thinkinga}バッテリーがありそうな場所に心当たりは？",
+      "status": "Machine"
+    },
+    {
+      "id": 314650768,
+      "src": "713d442ccd1a",
+      "ja": "{angrya}で、バッテリーはどうする？",
+      "status": "Machine"
+    },
+    {
+      "id": 314650769,
+      "src": "d6bb415812d7",
+      "ja": "{angrya}燃料はどうなんだ？\u3000どこから探しゃいい？",
+      "status": "Machine"
+    },
+    {
+      "id": 314650770,
+      "src": "6815da15cebd",
+      "ja": "{angrya}薬はどうするの？",
+      "status": "Machine"
+    },
+    {
+      "id": 314650771,
+      "src": "d6bb415812d7",
+      "ja": "{angrya}燃料はどうなんだ？\u3000どこから探しゃいい？",
+      "status": "Machine"
+    },
+    {
+      "id": 314650772,
+      "src": "9270cd9ce43f",
+      "ja": "{normala}よし、じゃあバッテリーは俺が探しに行くことになるな。",
+      "status": "Machine"
+    },
+    {
+      "id": 314650773,
+      "src": "fbf247e43d37",
+      "ja": "ドア",
+      "status": "Machine"
+    },
+    {
+      "id": 314650774,
+      "src": "cfde76a52bdd",
+      "ja": "パンフレット",
+      "status": "Machine"
+    },
+    {
+      "id": 314650775,
+      "src": "442a6fc8e3e5",
+      "ja": "非常口の表示",
+      "status": "Machine"
+    },
+    {
+      "id": 314650776,
+      "src": "2084e2d2146f",
+      "ja": "{disgusta}じゃあ、なんでまだこんなとこにいるんだよ？\u3000さっさと行け！",
+      "status": "Machine"
+    },
+    {
+      "id": 314650777,
+      "src": "0110c8592971",
+      "ja": "クレヨンと画用紙しかないな。",
+      "status": "Machine"
+    },
+    {
+      "id": 314650778,
+      "src": "db150104c4a2",
+      "ja": "ジョージア州の州旗か。いろいろと歴史のある旗なんだが……今となっちゃ、大して意味もないか。",
+      "status": "Machine"
+    },
+    {
+      "id": 314650779,
+      "src": "2aa7f589ba20",
+      "ja": "あとで取りに来るかもな。船に乗ったら、読む物があるとありがたい。",
+      "status": "Machine"
+    },
+    {
+      "id": 314650780,
+      "src": "77603e468867",
+      "ja": "不気味だな。",
+      "status": "Machine"
+    },
+    {
+      "id": 314650781,
+      "src": "ec87efba0c06",
+      "ja": "電気がなけりゃ、テレビもなしか。",
+      "status": "Machine"
+    },
+    {
+      "id": 314650782,
+      "src": "af2056c4160f",
+      "ja": "糊ばっかりだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314650783,
+      "src": "3d460a254a5d",
+      "ja": "世界のほかの場所はどうなってるんだろうな。",
+      "status": "Machine"
+    },
+    {
+      "id": 314650784,
+      "src": "fb061780ecd6",
+      "ja": "けんけんぱか……",
+      "status": "Machine"
+    },
+    {
+      "id": 314650785,
+      "src": "27e297ae8472",
+      "ja": "ラグ",
+      "status": "Machine"
+    },
+    {
+      "id": 314650786,
+      "src": "f38d9950af4f",
+      "ja": "旗",
+      "status": "Machine"
+    },
+    {
+      "id": 314650787,
+      "src": "ca62d5e073f5",
+      "ja": "テレビ",
+      "status": "Machine"
+    },
+    {
+      "id": 314650788,
+      "src": "9da7f76bc81d",
+      "ja": "本",
+      "status": "Machine"
+    },
+    {
+      "id": 314650789,
+      "src": "b565e65f5df7",
+      "ja": "地球儀",
+      "status": "Machine"
+    },
+    {
+      "id": 314650790,
+      "src": "f3380f7b44bd",
+      "ja": "糊",
+      "status": "Machine"
+    },
+    {
+      "id": 314650791,
+      "src": "0f48480482aa",
+      "ja": "人形",
+      "status": "Machine"
+    },
+    {
+      "id": 314650792,
+      "src": "338c8ac89226",
+      "ja": "棚",
+      "status": "Machine"
+    },
+    {
+      "id": 314650793,
+      "src": "a686ae5eeedb",
+      "ja": "君をベンに預けるんじゃない。ベンを君に預けるんだ。わかるね？",
+      "status": "Machine"
+    },
+    {
+      "id": 314650794,
+      "src": "67b2bedaf7c4",
+      "ja": "ここでベンと一緒に、俺たちの司令室を見張っててほしいんだ。君に任せるよ。いいね？",
+      "status": "Machine"
+    },
+    {
+      "id": 314650795,
+      "src": "f9f43d367c8f",
+      "ja": "わたしをベンに預けるの？",
+      "status": "Machine"
+    },
+    {
+      "id": 314650796,
+      "src": "074402d1631a",
+      "ja": "あ、そっか。わかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 314650797,
+      "src": "ce73b1b9c342",
+      "ja": "何かの洗脳用のパンフレットだな。ここの連中は、何から何まできっちり仕切ってたわけだ……すべてがクソみたいになるまではな。",
+      "status": "Machine"
+    },
+    {
+      "id": 314650798,
+      "src": "24dd70a974bf",
+      "ja": "{normala}自動車修理店じゃないか？\u3000非常階段の外の路地に、一軒あったはずだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314650799,
+      "src": "f041eeca042a",
+      "ja": "ブリーの話じゃ、自動車修理店の入り口は、この非常階段のそばの路地にあるそうだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314650800,
+      "src": "15bd1d8ec81d",
+      "ja": "燃料は校庭の向かいの小屋にある。階段を出てすぐだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314650801,
+      "src": "41ac95c9a7e9",
+      "ja": "薬が見つかるとしたら、あそこだろう。",
+      "status": "Machine"
+    },
+    {
+      "id": 314650802,
+      "src": "276f19f395e5",
+      "ja": "非常階段",
+      "status": "Machine"
+    },
+    {
+      "id": 314650803,
+      "src": "1327287f8138",
+      "ja": "校庭へのドア",
+      "status": "Machine"
+    },
+    {
+      "id": 314650804,
+      "src": "2385655b01b1",
+      "ja": "医務室",
+      "status": "Machine"
+    },
+    {
+      "id": 314650806,
+      "src": "8ad1a4d020cf",
+      "ja": "学校の地図",
+      "status": "Machine"
+    }
+  ]
+}

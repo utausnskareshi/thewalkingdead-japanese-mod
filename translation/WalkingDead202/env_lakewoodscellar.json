@@ -1,0 +1,889 @@
+{
+  "schema": 1,
+  "set": "WalkingDead202",
+  "landb": "env_lakewoodscellar_english.landb",
+  "entries": [
+    {
+      "id": 358834193,
+      "src": "26c327bf8364",
+      "ja": "{ThinkingB}何だ、それ？\u3000見せてみろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358834200,
+      "src": "6c934f92bd04",
+      "ja": "{SadA}いいかぁ。誰も助けになんか来ねえよ。{AngryA}お前は行け。逃げちまえ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358834215,
+      "src": "420f2e6ed1af",
+      "ja": "{AngryA}もういい。死にたいなら勝手にすれば？\u3000そこに座ってなよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358834216,
+      "src": "6286c54bb143",
+      "ja": "{SadA}一緒に来て。",
+      "status": "Machine"
+    },
+    {
+      "id": 358834217,
+      "src": "ca900360b2f1",
+      "ja": "{AngryA}酔っ払ってるだけでしょ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358834218,
+      "src": "35b0290de733",
+      "ja": "{AngryA}あったりめえだろぉ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358834219,
+      "src": "31064fa33905",
+      "ja": "{SadA}きっと助かるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358834220,
+      "src": "6caae982b4a7",
+      "ja": "{SadA}そうだね。",
+      "status": "Machine"
+    },
+    {
+      "id": 358834222,
+      "src": "7633e8de6346",
+      "ja": "{SadA}まだルークも、ほかのみんなもいるじゃない。家族でしょ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358834223,
+      "src": "ab4830813bad",
+      "ja": "{HappyA}冗談だろ？\u3000この天国から出てけってのか？",
+      "status": "Machine"
+    },
+    {
+      "id": 358834224,
+      "src": "1e7062d1ee72",
+      "ja": "{FearB}ど……どうするつもり？",
+      "status": "Machine"
+    },
+    {
+      "id": 358834225,
+      "src": "d3568f825fba",
+      "ja": "{SadC}ここにいる。もう疲れたんだよぉ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358834227,
+      "src": "802f18579bdc",
+      "ja": "{AngryB}んなわけあるかよぉ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358834229,
+      "src": "8e0f855d836f",
+      "ja": "{AngryA}へまだと？\u3000こんなこと、頼んだ覚えはねえよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358834230,
+      "src": "e885979021db",
+      "ja": "{AngryA}ニックみたいな人を知ってた。その人も、いつもへまばかりしてた。",
+      "status": "Machine"
+    },
+    {
+      "id": 358834232,
+      "src": "2c31714358be",
+      "ja": "{AngryA}誰だってそうだよ。でも、だから何？",
+      "status": "Machine"
+    },
+    {
+      "id": 358834241,
+      "src": "2bbf1499bb90",
+      "ja": "{SadB}俺たちゃみんな、クソみてえに終わってんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358834242,
+      "src": "29747d018937",
+      "ja": "{AngryA}この世界まるごと、クソったれだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358834244,
+      "src": "fe8aa676d331",
+      "ja": "{FearA}いらない。",
+      "status": "Machine"
+    },
+    {
+      "id": 358834245,
+      "src": "95038a2c34d4",
+      "ja": "{AngryA}ピーター・ジョセフ・ランダルに。俺が知る中で最高に優しい、意地悪なクソじじいに。",
+      "status": "Machine"
+    },
+    {
+      "id": 358834246,
+      "src": "abab2fb66342",
+      "ja": "{ThinkingB}知るかよ、クソッ。待つしかねえんじゃねえの。",
+      "status": "Machine"
+    },
+    {
+      "id": 358834247,
+      "src": "778945cb3d43",
+      "ja": "{Normal}これからどうするの？",
+      "status": "Machine"
+    },
+    {
+      "id": 358834249,
+      "src": "cb7395cbfff3",
+      "ja": "{Normal}こいつがお前の最初の一杯で、{HappyA}最後の一杯だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358834250,
+      "src": "6707f9f92338",
+      "ja": "{ThinkingA}一杯付き合えよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358834258,
+      "src": "c3e269408558",
+      "ja": "{ThinkingB}母さんを殺すしかなかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 358834259,
+      "src": "6560ebc819ef",
+      "ja": "{ThinkingB}一緒に育った奴らも、みんなだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358834260,
+      "src": "9c4eb519ec2f",
+      "ja": "{AngryC}何してるの！？\u3000{FearC}ニック！？",
+      "status": "Machine"
+    },
+    {
+      "id": 358834261,
+      "src": "039ba5586fce",
+      "ja": "{ThinkingB}かもな……",
+      "status": "Machine"
+    },
+    {
+      "id": 358834262,
+      "src": "0c043292b3b5",
+      "ja": "{AngryC}どうかしてるんじゃないの！？",
+      "status": "Machine"
+    },
+    {
+      "id": 358834263,
+      "src": "561f4fa4d0f8",
+      "ja": "{FearA}ピートのこと、残念だったね。",
+      "status": "Machine"
+    },
+    {
+      "id": 358834264,
+      "src": "9055a0f083e2",
+      "ja": "{AngryB}どうでもいいよ……",
+      "status": "Machine"
+    },
+    {
+      "id": 358834265,
+      "src": "4ed55fa32feb",
+      "ja": "{FearB}ルークたち、見つけてくれるかな？",
+      "status": "Machine"
+    },
+    {
+      "id": 358834266,
+      "src": "e16cb6fea21f",
+      "ja": "{ThinkingB}さあな……",
+      "status": "Machine"
+    },
+    {
+      "id": 358834269,
+      "src": "dd781d3fe0e1",
+      "ja": "{FearB}どうするの、ニック！？",
+      "status": "Machine"
+    },
+    {
+      "id": 358834270,
+      "src": "5d613f36ea02",
+      "ja": "{FearB}ニック！\u3000助けて！",
+      "status": "Machine"
+    },
+    {
+      "id": 358834271,
+      "src": "9c05982cff57",
+      "ja": "{FearB}ニック！\u3000何か探して！",
+      "status": "Machine"
+    },
+    {
+      "id": 358834286,
+      "src": "545711c266b0",
+      "ja": "{SadA}悪夢だ。{SadB}俺たちゃ、クソみてえな悪夢の中で生きてんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358834289,
+      "src": "742389699fd2",
+      "ja": "{ThinkingB}知ったこっちゃねえ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358834290,
+      "src": "fd30ba254eaf",
+      "ja": "{SadA}これから、どうしよう？",
+      "status": "Machine"
+    },
+    {
+      "id": 358834293,
+      "src": "2d7f40bd1dcb",
+      "ja": "{Normal}なんてこった。",
+      "status": "Machine"
+    },
+    {
+      "id": 358834294,
+      "src": "6065c13af958",
+      "ja": "{AngryA}なんでだよ？\u3000それで何か変わるのか？",
+      "status": "Machine"
+    },
+    {
+      "id": 358834295,
+      "src": "a8d5b3188333",
+      "ja": "{FearB}ここに座ったまま死ぬなんて、だめだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358834304,
+      "src": "62d5fd22585f",
+      "ja": "{SadA}ここの食べ物、全部腐ってる。",
+      "status": "Machine"
+    },
+    {
+      "id": 358834308,
+      "src": "036d016c5622",
+      "ja": "{Normal}蒸留器だよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358834323,
+      "src": "5303a5646654",
+      "ja": "{SadA}あいつら、あの窓を破ってくると思う？",
+      "status": "Machine"
+    },
+    {
+      "id": 358834326,
+      "src": "cc00fa59bbf8",
+      "ja": "{AngryA}じゃあ、そしたらどうするの？",
+      "status": "Machine"
+    },
+    {
+      "id": 358834327,
+      "src": "bb2033a105bf",
+      "ja": "{AngryA}知ってるわけねえだろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358834329,
+      "src": "03fb54ce6a74",
+      "ja": "{AngryA}それが何かくらい知ってる。",
+      "status": "Machine"
+    },
+    {
+      "id": 358834330,
+      "src": "779c54e83f25",
+      "ja": "{AngryB}やめて！",
+      "status": "Machine"
+    },
+    {
+      "id": 358834331,
+      "src": "f3c0a704a3b9",
+      "ja": "{FearB}やめてよ！\u3000怖いよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 358834332,
+      "src": "84b974301c61",
+      "ja": "{AngryA}一体何なの！？",
+      "status": "Machine"
+    },
+    {
+      "id": 358834333,
+      "src": "a6d59706dd85",
+      "ja": "{AngryA}酒を造る道具さ。{ThinkingB}けど、あのポンコツじゃ、小便器にもなりゃしねえ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358834334,
+      "src": "a90fc05a8276",
+      "ja": "{AngryA}ニック！",
+      "status": "Machine"
+    },
+    {
+      "id": 358834350,
+      "src": "dde8dc34664c",
+      "ja": "{AngryA}だから、ここの食べ物、腐ってるってば。",
+      "status": "Machine"
+    },
+    {
+      "id": 358834354,
+      "src": "cdc068b7e73b",
+      "ja": "{HappyA}もう、クソくらえだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358834355,
+      "src": "7d9c4071260f",
+      "ja": "{SurpriseA}何だ、クソ――",
+      "status": "Machine"
+    },
+    {
+      "id": 358834356,
+      "src": "5dd6809544fa",
+      "ja": "{SurpriseA}ああ、クソッ……",
+      "status": "Machine"
+    },
+    {
+      "id": 358834357,
+      "src": "d78a6170133a",
+      "ja": "{HappyA}はっ！\u3000くたばれ、クソ野郎！",
+      "status": "Machine"
+    },
+    {
+      "id": 358834358,
+      "src": "558428b4610e",
+      "ja": "{AngryA}おい！\u3000こっちだ！",
+      "status": "Machine"
+    },
+    {
+      "id": 358834360,
+      "src": "6caae982b4a7",
+      "ja": "{SadA}お前の言うとおりだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358834361,
+      "src": "29ce91963b7b",
+      "ja": "{AngryB}とっとと逃げろ、クソッ！",
+      "status": "Machine"
+    },
+    {
+      "id": 358834362,
+      "src": "a6208cf4d3df",
+      "ja": "{AngryC}とっとと逃げろって言ってんだよ、クソが！",
+      "status": "Machine"
+    },
+    {
+      "id": 358834368,
+      "src": "dad74166236f",
+      "ja": "{Normal}準備はいいか？",
+      "status": "Machine"
+    },
+    {
+      "id": 358834369,
+      "src": "6ef6968dda3e",
+      "ja": "{AngryA}来いよ、クソども！\u3000こっちを見ろ！",
+      "status": "Machine"
+    },
+    {
+      "id": 358834370,
+      "src": "b3b35a2738ea",
+      "ja": "{AngryA}行くんなら、さっさと行け。",
+      "status": "Machine"
+    },
+    {
+      "id": 358834372,
+      "src": "9c2868b004e3",
+      "ja": "［一口飲む］",
+      "status": "Machine"
+    },
+    {
+      "id": 358834376,
+      "src": "020808b6bffd",
+      "ja": "［ニックのところへ行く］",
+      "status": "Machine"
+    },
+    {
+      "id": 358834377,
+      "src": "f98901f45f7d",
+      "ja": "［逃げる］",
+      "status": "Machine"
+    },
+    {
+      "id": 358834386,
+      "src": "aad8016dca29",
+      "ja": "{ThinkingA}それ、何が入ってんだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 358834387,
+      "src": "f62e1c4d912d",
+      "ja": "{Normal}水。",
+      "status": "Machine"
+    },
+    {
+      "id": 358834390,
+      "src": "b610d4d60c92",
+      "ja": "{SadB}ここに来て丸一日だなんて、信じらんねえ。{FearA}丸一日だぞ！\u3000{ThinkingA}一日経ったんだよな？",
+      "status": "Machine"
+    },
+    {
+      "id": 358834391,
+      "src": "9753fdf74322",
+      "ja": "{Normal}なあ、お前。",
+      "status": "Machine"
+    },
+    {
+      "id": 358834392,
+      "src": "5118f76d9067",
+      "ja": "リュック",
+      "status": "Machine"
+    },
+    {
+      "id": 358834394,
+      "src": "ef90fcddc4f0",
+      "ja": "木箱",
+      "status": "Machine"
+    },
+    {
+      "id": 358834395,
+      "src": "fbf247e43d37",
+      "ja": "ドア",
+      "status": "Machine"
+    },
+    {
+      "id": 358834396,
+      "src": "7aaa37a14e76",
+      "ja": "ベニヤ板",
+      "status": "Machine"
+    },
+    {
+      "id": 358834397,
+      "src": "70bcb5a44e57",
+      "ja": "蒸留器",
+      "status": "Machine"
+    },
+    {
+      "id": 358834398,
+      "src": "19734a1b58ca",
+      "ja": "窓",
+      "status": "Machine"
+    },
+    {
+      "id": 358834399,
+      "src": "bb8b4c33ff1d",
+      "ja": "銃",
+      "status": "Machine"
+    },
+    {
+      "id": 358834400,
+      "src": "e27e3cb00ef8",
+      "ja": "瓶",
+      "status": "Machine"
+    },
+    {
+      "id": 358834401,
+      "src": "95038a2c34d4",
+      "ja": "{AngryA}ピーター・ジョセフ・ランダルに。俺が知る中で最高に優しい、意地悪なクソじじいに。",
+      "status": "Machine"
+    },
+    {
+      "id": 358834425,
+      "src": "ca668a212406",
+      "ja": "ルークたち、見つけてくれるかな？",
+      "status": "Machine"
+    },
+    {
+      "id": 358834435,
+      "src": "779c54e83f25",
+      "ja": "{AngryB}やめて！",
+      "status": "Machine"
+    },
+    {
+      "id": 358834436,
+      "src": "f3c0a704a3b9",
+      "ja": "{FearB}やめてよ！\u3000怖いよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 358834437,
+      "src": "84b974301c61",
+      "ja": "{AngryA}一体何なの！？",
+      "status": "Machine"
+    },
+    {
+      "id": 358834439,
+      "src": "ef439148aa2e",
+      "ja": "もういい。そこにいれば。",
+      "status": "Machine"
+    },
+    {
+      "id": 358834445,
+      "src": "a71e75732446",
+      "ja": "腕時計",
+      "status": "Machine"
+    },
+    {
+      "id": 358834446,
+      "src": "979e3ac5de48",
+      "ja": "助けて！",
+      "status": "Machine"
+    },
+    {
+      "id": 358834447,
+      "src": "f93c48f231a1",
+      "ja": "どうするの？",
+      "status": "Machine"
+    },
+    {
+      "id": 358834448,
+      "src": "986b368e1601",
+      "ja": "何か探して！",
+      "status": "Machine"
+    },
+    {
+      "id": 358834453,
+      "src": "b3414d3294cf",
+      "ja": "ここから出られないなら、せめて中を見て回ろうよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358834454,
+      "src": "4439a396f11e",
+      "ja": "ここから出るのに役立つ物が、何か見つかるかも。",
+      "status": "Machine"
+    },
+    {
+      "id": 358834455,
+      "src": "b895244d7495",
+      "ja": "好きにしろよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358834456,
+      "src": "54c2273c871d",
+      "ja": "山小屋は、ここから半マイルくらいだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358834457,
+      "src": "e23291298400",
+      "ja": "迷いっこねえよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358834458,
+      "src": "42bf230f9b49",
+      "ja": "もし、はぐれちまったら……",
+      "status": "Machine"
+    },
+    {
+      "id": 358834459,
+      "src": "e23291298400",
+      "ja": "迷いっこねえよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358834460,
+      "src": "54c2273c871d",
+      "ja": "山小屋は、ここから半マイルくらいだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358834474,
+      "src": "b68595050e27",
+      "ja": "ここだろうが、よそだろうが、何が違うってんだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 358834475,
+      "src": "2d80e0e87037",
+      "ja": "でも、ここにいたら死んじゃうよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358834478,
+      "src": "7b85687a6036",
+      "ja": "きっと助かる。やってみなきゃ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358834479,
+      "src": "77e0c4f6f4cf",
+      "ja": "やらなきゃならねえことなんか、俺には何もねえよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358834481,
+      "src": "6ddb98eb20e6",
+      "ja": "ほら、何ぐずぐずしてんだよぉ？",
+      "status": "Machine"
+    },
+    {
+      "id": 358834503,
+      "src": "2e6d1181f790",
+      "ja": "なんで、おじさんを置いてったんだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 358834504,
+      "src": "edfc1d25a8c6",
+      "ja": "なんで、俺についてきたんだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 358834505,
+      "src": "5c92aac55bcd",
+      "ja": "ピートは噛まれてた。",
+      "status": "Machine"
+    },
+    {
+      "id": 358834506,
+      "src": "905de8e68692",
+      "ja": "ピートは噛まれてた。",
+      "status": "Machine"
+    },
+    {
+      "id": 358834507,
+      "src": "c609da378b5f",
+      "ja": "ピートは噛まれてたの。もう助からなかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 358834508,
+      "src": "81d5d69cf886",
+      "ja": "何だって？",
+      "status": "Machine"
+    },
+    {
+      "id": 358834509,
+      "src": "ffdcfa82374a",
+      "ja": "ただ、そうしただけ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358834510,
+      "src": "69010a873094",
+      "ja": "ただ、そうしただけ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358834512,
+      "src": "fb100a716722",
+      "ja": "ニックを信じてたから。",
+      "status": "Machine"
+    },
+    {
+      "id": 358834513,
+      "src": "057822106c1b",
+      "ja": "ニックを信じてたから。",
+      "status": "Machine"
+    },
+    {
+      "id": 358834516,
+      "src": "a1728aedf14e",
+      "ja": "気にかけたりすんじゃねえ。それを忘れんな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358834517,
+      "src": "5800b8ddd71c",
+      "ja": "あの小川で。",
+      "status": "Machine"
+    },
+    {
+      "id": 358834519,
+      "src": "f7adf4776792",
+      "ja": "そりゃ、ばかなことをしたな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358834520,
+      "src": "f7adf4776792",
+      "ja": "そりゃ、ばかなことをしたな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358834522,
+      "src": "db95e6d233b2",
+      "ja": "もういい。そこに座ってなよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358834523,
+      "src": "bc3c2bb7b9e5",
+      "ja": "ねえ、聞いてるの？",
+      "status": "Machine"
+    },
+    {
+      "id": 358834524,
+      "src": "3dbb21a39443",
+      "ja": "ニック、ちょっとは手伝ってくれない？",
+      "status": "Machine"
+    },
+    {
+      "id": 358834525,
+      "src": "4e58b0523549",
+      "ja": "ニックみたいな人を知ってた。",
+      "status": "Machine"
+    },
+    {
+      "id": 358834526,
+      "src": "705c52639588",
+      "ja": "きっと助かる。",
+      "status": "Machine"
+    },
+    {
+      "id": 358834527,
+      "src": "ddb19c6950a0",
+      "ja": "いらない。",
+      "status": "Machine"
+    },
+    {
+      "id": 358834528,
+      "src": "abf0d4a5b906",
+      "ja": "でも、俺は……そういうふうにはできてねえんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358834529,
+      "src": "f44a874d0493",
+      "ja": "口に出して言うと、変な感じだな？",
+      "status": "Machine"
+    },
+    {
+      "id": 358834532,
+      "src": "f84ec8a31819",
+      "ja": "ルークには、いつも尻を叩かれてたよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358834533,
+      "src": "b6e64f245c85",
+      "ja": "どっか新しい場所まで歩いてって、また誰かが死ぬんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358834534,
+      "src": "6c1948901eea",
+      "ja": "で、そのうち俺たちの番が来る。",
+      "status": "Machine"
+    },
+    {
+      "id": 358834535,
+      "src": "c93a57a7ee5d",
+      "ja": "つまりさ、何の意味があるんだよ？",
+      "status": "Machine"
+    },
+    {
+      "id": 358834536,
+      "src": "15c6cf8a22be",
+      "ja": "終わりなんか来やしねえ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358834537,
+      "src": "ef7a891c3cac",
+      "ja": "あいつらが、お前の面倒を見てくれる。",
+      "status": "Machine"
+    },
+    {
+      "id": 358834538,
+      "src": "3dccc1160b75",
+      "ja": "俺なんかより、ずっとうまくな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358834539,
+      "src": "a1af308b327d",
+      "ja": "いい奴らだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358834540,
+      "src": "caaa5b4a0aba",
+      "ja": "ルークを探しに行け。ほかのみんなもな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358834541,
+      "src": "c5304cc7ee15",
+      "ja": "おじさんみたいになれたらな。いつだって前に進み続けられたらいいのに。",
+      "status": "Machine"
+    },
+    {
+      "id": 358834542,
+      "src": "49257992234d",
+      "ja": "おじさんに丸め込まれたときのこと、覚えてるよ。でっかい計画だとか言ってさ。とんだクソ計画だったぜ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358834543,
+      "src": "d70437114339",
+      "ja": "ビールを一ケース空けたところで、おじさんが言ったんだ。「ニック、日が暮れちまうぞ」ってな。それで決まりさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358834544,
+      "src": "ba0e74437a38",
+      "ja": "おじさんと商売なんて、最初からやりたくなかったんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358834545,
+      "src": "33343b821310",
+      "ja": "半年で、すっからかんになった。でも、気にしちゃいなかった。楽しかったからな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358834546,
+      "src": "0c62cafbd0ff",
+      "ja": "じゃあ、ここに突っ立って……独り言でも言ってるね……",
+      "status": "Machine"
+    },
+    {
+      "id": 358834547,
+      "src": "a809ba085f15",
+      "ja": "ウイスキーだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358834548,
+      "src": "968f7d0f3673",
+      "ja": "みんな……ああなっちまった。",
+      "status": "Machine"
+    },
+    {
+      "id": 358834549,
+      "src": "61f39af2a993",
+      "ja": "で、今度は俺たちがそうなるんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358834550,
+      "src": "ebc50b00a17e",
+      "ja": "怖いよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358834551,
+      "src": "0f91ea451e72",
+      "ja": "ニック。手を貸して。お願い。",
+      "status": "Machine"
+    },
+    {
+      "id": 358834552,
+      "src": "ea5a066ce46d",
+      "ja": "そうだね……",
+      "status": "Machine"
+    },
+    {
+      "id": 358834553,
+      "src": "970527ee677b",
+      "ja": "一緒に来て。",
+      "status": "Machine"
+    }
+  ]
+}

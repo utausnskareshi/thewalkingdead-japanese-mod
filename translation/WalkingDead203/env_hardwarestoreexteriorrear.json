@@ -1,0 +1,979 @@
+{
+  "schema": 1,
+  "set": "WalkingDead203",
+  "landb": "env_hardwarestoreexteriorrear_english.landb",
+  "entries": [
+    {
+      "id": 358907905,
+      "src": "8634d62b81e2",
+      "ja": "{fearCX}あああああああああっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 358907906,
+      "src": "b53af32e1640",
+      "ja": "{FearC}きゃああああああっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 358907908,
+      "src": "b53ea9a4e029",
+      "ja": "{sadA}いや、いいんだ、俺は――俺は――俺は大丈夫だ。ほら……心配事なら、ほかに山ほどあるだろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358907911,
+      "src": "f4eed2d468c7",
+      "ja": "{sadC}あの中にいるのは、私の知っているケニーじゃない……{sadCX}できることなら……私なら……{sadC}あの人を救えると思っていたのに。",
+      "status": "Machine"
+    },
+    {
+      "id": 358907922,
+      "src": "154a44da9f7e",
+      "ja": "{sadA}ありがとう。",
+      "status": "Machine"
+    },
+    {
+      "id": 358907923,
+      "src": "5c7ababa0399",
+      "ja": "{sadA}ほら。何か持ってないとな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358907925,
+      "src": "df6e70e757c0",
+      "ja": "{sadB}怖いの、クレメンタイン。{sadC}ケニーと出会ってから、こんなに怖いと思ったことはない……それも、心配なのは自分のことじゃないの。",
+      "status": "Machine"
+    },
+    {
+      "id": 358907926,
+      "src": "5b60297bf2be",
+      "ja": "さっさとやりな。ほかの奴らが寄ってくる前に体に塗っとかないと、私たちはおしまいだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358907927,
+      "src": "f58bc109f86c",
+      "ja": "パパ！！！",
+      "status": "Machine"
+    },
+    {
+      "id": 358907928,
+      "src": "99190de68991",
+      "ja": "{fearCX}ぐああああっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 358907929,
+      "src": "24274c383b05",
+      "ja": "{sadA}後ろを向いて。",
+      "status": "Machine"
+    },
+    {
+      "id": 358907930,
+      "src": "08789414c665",
+      "ja": "{DisgustB}やだ、すっごくくさい。",
+      "status": "Machine"
+    },
+    {
+      "id": 358907932,
+      "src": "e17c62ced135",
+      "ja": "{sadB}大丈夫だ。じっとしていなさい。",
+      "status": "Machine"
+    },
+    {
+      "id": 358907935,
+      "src": "6d203711a8ca",
+      "ja": "{DisgustB}うえっ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358907936,
+      "src": "bd32437724dd",
+      "ja": "{fearB}ほ……本当に？",
+      "status": "Machine"
+    },
+    {
+      "id": 358907937,
+      "src": "c69f6fa24a84",
+      "ja": "{sadA}ああ、本当だとも。",
+      "status": "Machine"
+    },
+    {
+      "id": 358907938,
+      "src": "73b948d32516",
+      "ja": "{sadB}落ち着いていれば、何も怖いことはない。",
+      "status": "Machine"
+    },
+    {
+      "id": 358907939,
+      "src": "6fecfd9bdde7",
+      "ja": "{AngryA}とにかく、{sadB}私についてきなさい。いいね？",
+      "status": "Machine"
+    },
+    {
+      "id": 358907941,
+      "src": "a05cd221c53a",
+      "ja": "{ThinkingA}ぐずぐずしてる暇はねえぞ。みんな、準備はいいか？\u3000奴らがもうそこまで来てる。",
+      "status": "Machine"
+    },
+    {
+      "id": 358907942,
+      "src": "de395860543d",
+      "ja": "音を立てるんじゃないよ、わかった？\u3000奴らに気に食わない音を聞かれたらまずい。それと、頼むから、絶対に歩け。群れの一員みたいにふるまえば、一員になれる。",
+      "status": "Machine"
+    },
+    {
+      "id": 358907943,
+      "src": "cf1c79695c27",
+      "ja": "言われなくてもわかってるって。",
+      "status": "Machine"
+    },
+    {
+      "id": 358907945,
+      "src": "c77cc51278c6",
+      "ja": "みんな、黙れってんだよ。さっさと塗りな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358907946,
+      "src": "8b26fec2b8a2",
+      "ja": "{fearCX}パパ！！\u3000パパーーッ！！",
+      "status": "Machine"
+    },
+    {
+      "id": 358907948,
+      "src": "eecc9e2c1dcb",
+      "ja": "{FearC}クレメンタイン、君は――",
+      "status": "Machine"
+    },
+    {
+      "id": 358907956,
+      "src": "7ab1e77d35f6",
+      "ja": "{ThinkingA}わたしが先にやる。",
+      "status": "Machine"
+    },
+    {
+      "id": 358907957,
+      "src": "fa3a080e330d",
+      "ja": "{ThinkingB}やるしかないんだよ、サラ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358907958,
+      "src": "e4bdf200b149",
+      "ja": "{DisgustA}それ、自分の体に塗るの？",
+      "status": "Machine"
+    },
+    {
+      "id": 358907959,
+      "src": "a34f6ca10694",
+      "ja": "{sadA}よし、次はサラの番。",
+      "status": "Machine"
+    },
+    {
+      "id": 358907960,
+      "src": "73f5443c41a9",
+      "ja": "{THinkingA}後ろを向きなさい。背中は私が塗ってやろう。",
+      "status": "Machine"
+    },
+    {
+      "id": 358907961,
+      "src": "d0670f36705e",
+      "ja": "とっとと急げってんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358907966,
+      "src": "078ec8d8349e",
+      "ja": "{ThinkingA}奴ら、南から来るんじゃなかったのか。",
+      "status": "Machine"
+    },
+    {
+      "id": 358907972,
+      "src": "52f88e4bee8b",
+      "ja": "あんたたち、生きたけりゃ、さっさと塗りはじめな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358907977,
+      "src": "36cf58119aa7",
+      "ja": "{fearB}あの子を落ち着かせてくれ。頼む。{sadB}何か言ってやってくれ。君はあの子の友達だろう。",
+      "status": "Machine"
+    },
+    {
+      "id": 358907979,
+      "src": "9efbb7af890d",
+      "ja": "{sadC}しーっ。静かに。",
+      "status": "Machine"
+    },
+    {
+      "id": 358907981,
+      "src": "5b14f19a8684",
+      "ja": "何て言えばいいの？",
+      "status": "Machine"
+    },
+    {
+      "id": 358907982,
+      "src": "e6cfb64f040f",
+      "ja": "大丈夫だよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358907983,
+      "src": "dfc341ad5585",
+      "ja": "しーっ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358907985,
+      "src": "cd6317b82607",
+      "ja": "走って！",
+      "status": "Machine"
+    },
+    {
+      "id": 358907986,
+      "src": "ef5479f6da89",
+      "ja": "しっかりして！",
+      "status": "Machine"
+    },
+    {
+      "id": 358907987,
+      "src": "8a7e275308f3",
+      "ja": "それか、ここで死ぬかだね……私はどっちでもいい。",
+      "status": "Machine"
+    },
+    {
+      "id": 358907988,
+      "src": "18ed6280b0ea",
+      "ja": "{happyA}こいつはすげえ。やるじゃねえか、リー。",
+      "status": "Machine"
+    },
+    {
+      "id": 358907989,
+      "src": "4b1fac0eb058",
+      "ja": "{sadB}マーシュ・ハウスから出たときも、この方法だった。{sadC}リーがわたしの体に塗ってくれて、{sadB}そのまま歩いて抜けたんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358907992,
+      "src": "f8808978fbf5",
+      "ja": "{SurpriseA}本当か？",
+      "status": "Machine"
+    },
+    {
+      "id": 358908010,
+      "src": "0c8d858f08b1",
+      "ja": "{sadC}お願い、パパ……いや……",
+      "status": "Machine"
+    },
+    {
+      "id": 358908011,
+      "src": "3152316fb9fb",
+      "ja": "{sadC}パパ、起きて……起きて……起きてよ……",
+      "status": "Machine"
+    },
+    {
+      "id": 358908012,
+      "src": "0d3fc5971cc4",
+      "ja": "{sadC}パパ……パパ……",
+      "status": "Machine"
+    },
+    {
+      "id": 358908013,
+      "src": "02505c14d223",
+      "ja": "{FearC}サラ、しっかりして！",
+      "status": "Machine"
+    },
+    {
+      "id": 358908014,
+      "src": "19d14da2839b",
+      "ja": "{FearC}走って、サラ！",
+      "status": "Machine"
+    },
+    {
+      "id": 358908015,
+      "src": "8a39d0ac1e96",
+      "ja": "{fearC}サラ、黙って！",
+      "status": "Machine"
+    },
+    {
+      "id": 358908016,
+      "src": "cf52041a14a4",
+      "ja": "{fearC}サラ、聞こえてる――",
+      "status": "Machine"
+    },
+    {
+      "id": 358908017,
+      "src": "45f5b33ff770",
+      "ja": "{fearC}サラ！",
+      "status": "Machine"
+    },
+    {
+      "id": 358908018,
+      "src": "f38eae5147d9",
+      "ja": "ああ、ちくしょう！",
+      "status": "Machine"
+    },
+    {
+      "id": 358908019,
+      "src": "6ec1de1b3d13",
+      "ja": "{fearC}クソッ！",
+      "status": "Machine"
+    },
+    {
+      "id": 358908020,
+      "src": "9b0190e03807",
+      "ja": "{FearC}テイヴィア、やめて！",
+      "status": "Machine"
+    },
+    {
+      "id": 358908021,
+      "src": "1a3683fcc8c3",
+      "ja": "{SurpriseA}こっちを撃ってきてる！",
+      "status": "Machine"
+    },
+    {
+      "id": 358908022,
+      "src": "d0d7dcfe22c7",
+      "ja": "{fearC}ケニー！",
+      "status": "Machine"
+    },
+    {
+      "id": 358908023,
+      "src": "da5551ac4186",
+      "ja": "{fearC}お前のとこまで行けねえ！",
+      "status": "Machine"
+    },
+    {
+      "id": 358908064,
+      "src": "7fa47e212a08",
+      "ja": "{fearA}南から来たよ……どうやら今、あたしたちは群れのど真ん中にいるみたい。",
+      "status": "Machine"
+    },
+    {
+      "id": 358908065,
+      "src": "c2476b256c8b",
+      "ja": "ここを離れて……一緒に……",
+      "status": "Machine"
+    },
+    {
+      "id": 358908066,
+      "src": "11ec607abdbe",
+      "ja": "{AngryC}こりゃ一体、どうなってやがんだ、クソが！？",
+      "status": "Machine"
+    },
+    {
+      "id": 358908067,
+      "src": "718d6d426825",
+      "ja": "{AngryB}何だ、このイカれたクソみてえな真似は？\u3000誰か何とか言え。でなきゃ――",
+      "status": "Machine"
+    },
+    {
+      "id": 358908068,
+      "src": "21e2b7e5afd5",
+      "ja": "{AngryC}おい、おい、おい、おい！\u3000妙な気を起こすんじゃねえぞ、クソ野郎。{AngryCX}ぶっ殺すぞ！\u3000{AngryC}聞こえてんのか！？",
+      "status": "Machine"
+    },
+    {
+      "id": 358908069,
+      "src": "0bee08103545",
+      "ja": "ほら、行くよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358908070,
+      "src": "69bf7a8c2057",
+      "ja": "ここを出たいって言っただろ。あんたは手を貸すって言った。そしたら、私も手を貸すって。",
+      "status": "Machine"
+    },
+    {
+      "id": 358908071,
+      "src": "e4ed77dd0185",
+      "ja": "{happyA}にしても、お前、ひでえにおいだな。その前に風呂に入らねえと――",
+      "status": "Machine"
+    },
+    {
+      "id": 358908072,
+      "src": "cbf31bfa8015",
+      "ja": "{sadA}けどよ……俺たち、どこへ行くんだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 358908073,
+      "src": "ea4780205bf5",
+      "ja": "{SurpriseA}囲いから出るって意味だと思ったんだよ！\u3000こんなわけのわからねえクソみてえな真似じゃなくてな！",
+      "status": "Machine"
+    },
+    {
+      "id": 358908074,
+      "src": "15b43f92df5e",
+      "ja": "トロイ、この話はしただろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358908075,
+      "src": "b380f34e3b5c",
+      "ja": "トロイ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358908076,
+      "src": "c7cfbb016160",
+      "ja": "{DisgustA}何だと？\u3000何の話をしてやがる？",
+      "status": "Machine"
+    },
+    {
+      "id": 358908077,
+      "src": "5b87c5f7e892",
+      "ja": "そのつもりだったよ。でも、今ならここを出ていける。トロイ……あんたも一緒に来ればいい。",
+      "status": "Machine"
+    },
+    {
+      "id": 358908078,
+      "src": "faca34516e55",
+      "ja": "{SurpriseB}何だって？",
+      "status": "Machine"
+    },
+    {
+      "id": 358908079,
+      "src": "b0ad2d087ade",
+      "ja": "{fearB}クレメンタイン、手を貸してくれ！",
+      "status": "Machine"
+    },
+    {
+      "id": 358908080,
+      "src": "4d279a95a8f6",
+      "ja": "{sadA}お前は私が守る。",
+      "status": "Machine"
+    },
+    {
+      "id": 358908089,
+      "src": "4d9f21aa1ead",
+      "ja": "ウォーカーの死体",
+      "status": "Machine"
+    },
+    {
+      "id": 358908090,
+      "src": "6d9ba285db20",
+      "ja": "内臓",
+      "status": "Machine"
+    },
+    {
+      "id": 358908096,
+      "src": "bcbd9fed76a5",
+      "ja": "サリタの腕",
+      "status": "Machine"
+    },
+    {
+      "id": 358908099,
+      "src": "fdbf7381ec63",
+      "ja": "内臓を塗る",
+      "status": "Machine"
+    },
+    {
+      "id": 358908100,
+      "src": "fdbf7381ec63",
+      "ja": "内臓を塗る",
+      "status": "Machine"
+    },
+    {
+      "id": 358908101,
+      "src": "0005fa9aad2a",
+      "ja": "ウォーカーの頭",
+      "status": "Machine"
+    },
+    {
+      "id": 358908102,
+      "src": "f4034e7eb42b",
+      "ja": "ウォーカー",
+      "status": "Machine"
+    },
+    {
+      "id": 358908103,
+      "src": "6ac8c6ca8b30",
+      "ja": "叩き切る",
+      "status": "Machine"
+    },
+    {
+      "id": 358908104,
+      "src": "e946abd159c3",
+      "ja": "叩き割る",
+      "status": "Machine"
+    },
+    {
+      "id": 358908105,
+      "src": "f35ac42c0b82",
+      "ja": "切り落とす",
+      "status": "Machine"
+    },
+    {
+      "id": 358908106,
+      "src": "2ed541eaa831",
+      "ja": "なあ、こんなとこ、抜けられっこねえよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358908107,
+      "src": "6c31b76f6ab8",
+      "ja": "何言ってんだ？\u3000クレムにできるんなら、お前にもできるさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358908109,
+      "src": "5fae653e9493",
+      "ja": "クソッ！",
+      "status": "Machine"
+    },
+    {
+      "id": 358908110,
+      "src": "ba7089f5b3de",
+      "ja": "撃ってきたぞ！",
+      "status": "Machine"
+    },
+    {
+      "id": 358908111,
+      "src": "bb77dfdd75eb",
+      "ja": "あそこだ！",
+      "status": "Machine"
+    },
+    {
+      "id": 358908112,
+      "src": "5c71dc617fc8",
+      "ja": "ルーク、助けてくれ！",
+      "status": "Machine"
+    },
+    {
+      "id": 358908113,
+      "src": "821367ce0ed0",
+      "ja": "うわっ、クソッ、嘘だろ！",
+      "status": "Machine"
+    },
+    {
+      "id": 358908114,
+      "src": "987fc011d575",
+      "ja": "マイク！",
+      "status": "Machine"
+    },
+    {
+      "id": 358908115,
+      "src": "3d3084bb5387",
+      "ja": "後ろだ！",
+      "status": "Machine"
+    },
+    {
+      "id": 358908116,
+      "src": "6fb030d58b45",
+      "ja": "ケニー！",
+      "status": "Machine"
+    },
+    {
+      "id": 358908117,
+      "src": "cc74982c07a0",
+      "ja": "ちくしょう！",
+      "status": "Machine"
+    },
+    {
+      "id": 358908118,
+      "src": "1c0887e3570b",
+      "ja": "レベッカ！",
+      "status": "Machine"
+    },
+    {
+      "id": 358908119,
+      "src": "f898bfbf78c8",
+      "ja": "落ち着いて……",
+      "status": "Machine"
+    },
+    {
+      "id": 358908120,
+      "src": "ab76dd11e6ae",
+      "ja": "奴らの仲間のふりをしな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358908121,
+      "src": "a3b70088134e",
+      "ja": "行け！\u3000行け！\u3000行け！",
+      "status": "Machine"
+    },
+    {
+      "id": 358908122,
+      "src": "b2005edc2af8",
+      "ja": "もうすぐだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358908123,
+      "src": "41d39fa33d4a",
+      "ja": "左に気をつけな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358908124,
+      "src": "f76361e6cc8f",
+      "ja": "クソッ、こっちを撃ってきてる！",
+      "status": "Machine"
+    },
+    {
+      "id": 358908125,
+      "src": "544c3a7a314b",
+      "ja": "右だよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358908126,
+      "src": "b4f93f1ff60f",
+      "ja": "サラを捕まえな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358908127,
+      "src": "af8e8a873081",
+      "ja": "走るな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358908128,
+      "src": "ac76b7a08344",
+      "ja": "サラから目を離すんじゃないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358908129,
+      "src": "10c5e2141805",
+      "ja": "林まで走れ！",
+      "status": "Machine"
+    },
+    {
+      "id": 358908130,
+      "src": "c9c4062b7941",
+      "ja": "あいつのことはほっときな！",
+      "status": "Machine"
+    },
+    {
+      "id": 358908131,
+      "src": "1f4e315617dd",
+      "ja": "走れ！",
+      "status": "Machine"
+    },
+    {
+      "id": 358908132,
+      "src": "da4109c307a2",
+      "ja": "あの子を黙らせな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358908133,
+      "src": "57df52b7c81d",
+      "ja": "あの子を落ち着かせな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358908134,
+      "src": "f2590979447e",
+      "ja": "しーっ……今はだめ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358908135,
+      "src": "8644bbb45c8d",
+      "ja": "サラを見てろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358908136,
+      "src": "2439997d2f1e",
+      "ja": "俺たちならやれる……",
+      "status": "Machine"
+    },
+    {
+      "id": 358908137,
+      "src": "ad018e20e698",
+      "ja": "後ろに気をつけろ、ケニー。",
+      "status": "Machine"
+    },
+    {
+      "id": 358908138,
+      "src": "1ab1dd1497d2",
+      "ja": "さあ……",
+      "status": "Machine"
+    },
+    {
+      "id": 358908139,
+      "src": "0211bd61c8e7",
+      "ja": "クソッ……最悪じゃねえか。",
+      "status": "Machine"
+    },
+    {
+      "id": 358908140,
+      "src": "2d590437debf",
+      "ja": "あと少しだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358908141,
+      "src": "50bd7c900e0c",
+      "ja": "もっとゆっくり動け。",
+      "status": "Machine"
+    },
+    {
+      "id": 358908142,
+      "src": "d22e4fc3c37b",
+      "ja": "クソッ！\u3000カルロスがやられた！",
+      "status": "Machine"
+    },
+    {
+      "id": 358908143,
+      "src": "1ff1e7e04747",
+      "ja": "もうすぐそこだ……",
+      "status": "Machine"
+    },
+    {
+      "id": 358908144,
+      "src": "3e0eed5f233f",
+      "ja": "早く行かねえと！",
+      "status": "Machine"
+    },
+    {
+      "id": 358908145,
+      "src": "2e283fa364c0",
+      "ja": "ぶつかるなよ。ぶつかるな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358908146,
+      "src": "fadc8a466ef1",
+      "ja": "後ろに一体いるぞ……",
+      "status": "Machine"
+    },
+    {
+      "id": 358908147,
+      "src": "8493592bc971",
+      "ja": "落ち着け。落ち着けって！",
+      "status": "Machine"
+    },
+    {
+      "id": 358908148,
+      "src": "8a3efbc86845",
+      "ja": "そんな暇はねえ！",
+      "status": "Machine"
+    },
+    {
+      "id": 358908149,
+      "src": "110159bf381e",
+      "ja": "早く！",
+      "status": "Machine"
+    },
+    {
+      "id": 358908150,
+      "src": "d28459eb201d",
+      "ja": "とにかく走れ！",
+      "status": "Machine"
+    },
+    {
+      "id": 358908151,
+      "src": "8bcf0d8229f0",
+      "ja": "しーっ……大丈夫だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358908152,
+      "src": "713af4d676ec",
+      "ja": "みんな、いけるぞ……",
+      "status": "Machine"
+    },
+    {
+      "id": 358908153,
+      "src": "e47897fd13aa",
+      "ja": "クレム……ゆっくりだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358908154,
+      "src": "96caab698c77",
+      "ja": "前を見てろ、ニック。",
+      "status": "Machine"
+    },
+    {
+      "id": 358908155,
+      "src": "50f71f04da3a",
+      "ja": "力を抜け……",
+      "status": "Machine"
+    },
+    {
+      "id": 358908156,
+      "src": "dcb023360125",
+      "ja": "落ち着いてりゃいいんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358908157,
+      "src": "d48cce0aaf15",
+      "ja": "クレム、あの子を捕まえろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358908158,
+      "src": "977b974a0bab",
+      "ja": "そんなことしたら、奴らに気づかれるぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358908159,
+      "src": "7d4369050cf1",
+      "ja": "あれ、テイヴィアか？",
+      "status": "Machine"
+    },
+    {
+      "id": 358908160,
+      "src": "d8a5ca60eb99",
+      "ja": "すぐそこだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358908161,
+      "src": "6999ca7af066",
+      "ja": "狙ってるのは俺たちか？\u3000それともゾンビか？",
+      "status": "Machine"
+    },
+    {
+      "id": 358908162,
+      "src": "feca3fc207a3",
+      "ja": "クソッ、走れ！\u3000走るしかねえ！",
+      "status": "Machine"
+    },
+    {
+      "id": 358908163,
+      "src": "0b40ef5eb50d",
+      "ja": "サラを捕まえろ！",
+      "status": "Machine"
+    },
+    {
+      "id": 358908164,
+      "src": "e758a563d6bd",
+      "ja": "あの子を放すな！",
+      "status": "Machine"
+    },
+    {
+      "id": 358908165,
+      "src": "a165bc9ca1d0",
+      "ja": "サラ！",
+      "status": "Machine"
+    },
+    {
+      "id": 358908166,
+      "src": "cc8f261dc209",
+      "ja": "振り返るな！",
+      "status": "Machine"
+    },
+    {
+      "id": 358908167,
+      "src": "c35be3b5fc31",
+      "ja": "あいつ、一体何やってんの？",
+      "status": "Machine"
+    },
+    {
+      "id": 358908168,
+      "src": "f40a81b5f5bf",
+      "ja": "やめられるもんなら、とっくにやめてるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358908169,
+      "src": "3e83103e32ed",
+      "ja": "うん。",
+      "status": "Machine"
+    },
+    {
+      "id": 358908170,
+      "src": "5fc52429253d",
+      "ja": "あの子を追って！",
+      "status": "Machine"
+    },
+    {
+      "id": 358908171,
+      "src": "093d9fe7de78",
+      "ja": "カルロス！\u3000そんな！",
+      "status": "Machine"
+    },
+    {
+      "id": 358908172,
+      "src": "ce0bb2da9191",
+      "ja": "あの女、どうやってあたしたちを見分けてんの？",
+      "status": "Machine"
+    },
+    {
+      "id": 358908173,
+      "src": "a165bc9ca1d0",
+      "ja": "サラ！",
+      "status": "Machine"
+    },
+    {
+      "id": 358908174,
+      "src": "31b4dd49ac17",
+      "ja": "止まらないで！",
+      "status": "Machine"
+    },
+    {
+      "id": 358908175,
+      "src": "5a250b9db119",
+      "ja": "走って！\u3000とにかく走って！",
+      "status": "Machine"
+    },
+    {
+      "id": 358908176,
+      "src": "81c41893b222",
+      "ja": "あたしには無理だよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358908177,
+      "src": "c8f9eb769170",
+      "ja": "ああ、神様……",
+      "status": "Machine"
+    },
+    {
+      "id": 358908178,
+      "src": "d6b4fb8802e8",
+      "ja": "主よ、どうか……",
+      "status": "Machine"
+    },
+    {
+      "id": 358908179,
+      "src": "c0f8a3c1fe19",
+      "ja": "うまくいきっこない……",
+      "status": "Machine"
+    },
+    {
+      "id": 358908180,
+      "src": "84210a3cc919",
+      "ja": "お願い、待って。",
+      "status": "Machine"
+    },
+    {
+      "id": 358908181,
+      "src": "5a5b4ab0fb38",
+      "ja": "わかってる……わかったよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358908182,
+      "src": "35073773b621",
+      "ja": "なんであの女の言うことなんか聞いてんだろ……",
+      "status": "Machine"
+    },
+    {
+      "id": 358908183,
+      "src": "a34f6ca10694",
+      "ja": "{sadA}よし、次はサラの番。",
+      "status": "Machine"
+    },
+    {
+      "id": 358908184,
+      "src": "667707613371",
+      "ja": "クソッ。",
+      "status": "Machine"
+    }
+  ]
+}

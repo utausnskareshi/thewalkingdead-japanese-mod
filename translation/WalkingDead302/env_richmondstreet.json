@@ -1,0 +1,757 @@
+{
+  "schema": 1,
+  "set": "WalkingDead302",
+  "landb": "env_richmondstreet_english.landb",
+  "entries": [
+    {
+      "id": 371331256,
+      "src": "0805df22c953",
+      "ja": "あれは何だ？",
+      "status": "Machine"
+    },
+    {
+      "id": 371402058,
+      "src": "cb8332ac84a9",
+      "ja": "笑えない冗談だな。",
+      "status": "Machine"
+    },
+    {
+      "id": 371402059,
+      "src": "63ef923da9a2",
+      "ja": "驚かすなよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 371402110,
+      "src": "8b0787bde068",
+      "ja": "クソッ{AngryA}！\u3000奴らに{SternA}見られたか？",
+      "status": "Machine"
+    },
+    {
+      "id": 371402113,
+      "src": "663cb71c72e9",
+      "ja": "何か{ThinkA}見えるか{SternA}、ハビ？\u3000{SternA}奴ら、何を{ThinkA}してる？",
+      "status": "Machine"
+    },
+    {
+      "id": 371402125,
+      "src": "43190b3834e4",
+      "ja": "{ThinkA}見られては{SternA}いないと思う。",
+      "status": "Machine"
+    },
+    {
+      "id": 371402144,
+      "src": "949b6031d472",
+      "ja": "ケイト{PainA}！\u3000ケイト！\u3000{FearA}俺の声が{SadA}聞こえるか？",
+      "status": "Machine"
+    },
+    {
+      "id": 371402145,
+      "src": "30e88884476a",
+      "ja": "ケイト！\u3000{PainA}返事を{FearA}してくれ。{SadA}何か言ってくれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371402146,
+      "src": "cc58fedb2193",
+      "ja": "{WorryA}ハビ……",
+      "status": "Machine"
+    },
+    {
+      "id": 371402147,
+      "src": "b6a34b1446e7",
+      "ja": "{HappyA}ああ、何だ？",
+      "status": "Machine"
+    },
+    {
+      "id": 371402151,
+      "src": "3b418d42497a",
+      "ja": "笑えない{HappyA}冗談だな。",
+      "status": "Machine"
+    },
+    {
+      "id": 371402152,
+      "src": "523132d0b8e9",
+      "ja": "{ThinkA}しばらく{HappyA}温めてた{HappyB}ネタなんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371402153,
+      "src": "f7be6754f533",
+      "ja": "まったく。{SternA}心臓が{HappyA}止まるかと{ThinkA}思ったぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371402157,
+      "src": "2e4c760120d5",
+      "ja": "ケイト！\u3000{HappyA}大丈夫{WorryA}……{ThinkA}大丈夫か？",
+      "status": "Machine"
+    },
+    {
+      "id": 371402158,
+      "src": "9c0ece20b2c9",
+      "ja": "{SternA}おいで。",
+      "status": "Machine"
+    },
+    {
+      "id": 371402370,
+      "src": "12676cf0e757",
+      "ja": "{ThinkA}コンラッドはどこだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 371402374,
+      "src": "96cc82f0731e",
+      "ja": "コンラッドがキレたんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371402375,
+      "src": "672417de8569",
+      "ja": "助からなかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 371402376,
+      "src": "38a38df04a69",
+      "ja": "さっぱりわからない。",
+      "status": "Machine"
+    },
+    {
+      "id": 371402377,
+      "src": "941250222c87",
+      "ja": "{ThinkB}あいつは……{WorryA}置いてくるしか{WorryB}なかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 371402380,
+      "src": "bafddf10b4a7",
+      "ja": "{ShockA}ああ、クソッ。{AngryA}マジかよ？",
+      "status": "Machine"
+    },
+    {
+      "id": 371402383,
+      "src": "dcf218b70502",
+      "ja": "なるべく{WorryA}静かに。",
+      "status": "Machine"
+    },
+    {
+      "id": 371402384,
+      "src": "c7dccd80c9f3",
+      "ja": "ちくしょう{AngryA}、なんてこった{SternA}。",
+      "status": "Machine"
+    },
+    {
+      "id": 371402391,
+      "src": "0eecdd70cce1",
+      "ja": "{ShockA}どういう意味だ！？",
+      "status": "Machine"
+    },
+    {
+      "id": 371402393,
+      "src": "0fea7f782008",
+      "ja": "{SternB}引き返すわけには{SadB}いかない。",
+      "status": "Machine"
+    },
+    {
+      "id": 371402405,
+      "src": "dd5b609a972d",
+      "ja": "ああ、{ShockA}クソッ！\u3000{SternB}ちくしょう！",
+      "status": "Machine"
+    },
+    {
+      "id": 371402412,
+      "src": "2d656c915b27",
+      "ja": "{SternB}何があった！？",
+      "status": "Machine"
+    },
+    {
+      "id": 371402424,
+      "src": "2bdfd049944c",
+      "ja": "行っちまった。",
+      "status": "Machine"
+    },
+    {
+      "id": 371402426,
+      "src": "1233f65303d3",
+      "ja": "あいつのことは気にするな。",
+      "status": "Machine"
+    },
+    {
+      "id": 371402427,
+      "src": "76e3e3e5c992",
+      "ja": "あいつは……{ThinkA}行っちまった。",
+      "status": "Machine"
+    },
+    {
+      "id": 371402431,
+      "src": "3dfb9fac2455",
+      "ja": "{ShockA}何だと！？\u3000{SternA}あいつが！？",
+      "status": "Machine"
+    },
+    {
+      "id": 371402435,
+      "src": "ad4b63bc1036",
+      "ja": "{SternA}あいつのことは{SternB}もう、俺たちには{ThinkA}関係ない。",
+      "status": "Machine"
+    },
+    {
+      "id": 371402441,
+      "src": "8c734ca8c133",
+      "ja": "{SternA}あいつら、どこかにいるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371402463,
+      "src": "6d0d65f2583f",
+      "ja": "{SternA}あいつ、{AngryA}助からなかったのか！？",
+      "status": "Machine"
+    },
+    {
+      "id": 371402566,
+      "src": "56d758381518",
+      "ja": "なんで{SternA}こんなに静かなんだ？\u3000{ThinkA}てっきり{SternA}ニュー・フロンティアの{SternB}連中が{ThinkA}通りを{SternA}行進でも{ThinkA}してるかと思ったぜ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371402611,
+      "src": "c2f9b3d848ba",
+      "ja": "あいつはニュー・フロンティアの人間だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371402616,
+      "src": "7bd12cac9677",
+      "ja": "逃げないようにだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371402617,
+      "src": "597b0daeec50",
+      "ja": "コンラッドが騒ぎすぎなんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371402618,
+      "src": "e34e14b7c423",
+      "ja": "あいつはニュー・フロンティアの仲間だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371402622,
+      "src": "a296107b5190",
+      "ja": "あいつは{WorryA}――もういない。",
+      "status": "Machine"
+    },
+    {
+      "id": 371402625,
+      "src": "d79ed87a416f",
+      "ja": "{WorryA}トンネルでキレて――{SadA}俺たちを襲ってきた。",
+      "status": "Machine"
+    },
+    {
+      "id": 371402627,
+      "src": "0ad5d2bd3565",
+      "ja": "俺は――{WorryA}あいつはお前らと一緒だと思ってた。",
+      "status": "Machine"
+    },
+    {
+      "id": 371402628,
+      "src": "c02e1b880076",
+      "ja": "{SternA}いや、一緒じゃねえよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371402629,
+      "src": "e85ea723fed2",
+      "ja": "いや――{WorryA}その……",
+      "status": "Machine"
+    },
+    {
+      "id": 371402630,
+      "src": "3dd4cb73c923",
+      "ja": "{ThinkA}それと、あの子は――どこにいる？",
+      "status": "Machine"
+    },
+    {
+      "id": 371402631,
+      "src": "132aa569cb65",
+      "ja": "あいつは{ThinkA}前に、{ThinkB}ニュー・フロンティアの一員だった。",
+      "status": "Machine"
+    },
+    {
+      "id": 371402632,
+      "src": "e7a6e6674b23",
+      "ja": "行っちゃった{SternA}。いきなり――いなくなったんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371402633,
+      "src": "1554982967ba",
+      "ja": "{AngryA}なんで{SternA}コンラッドが{ThinkA}クレメンタインに銃を向けてんだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 371402634,
+      "src": "84bf691a6c0a",
+      "ja": "{SternA}逃げないように{ThinkA}だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371402635,
+      "src": "a34fd8ac10d6",
+      "ja": "{ThinkA}で――{SternA}どうして逃げようとするんだい？",
+      "status": "Machine"
+    },
+    {
+      "id": 371402636,
+      "src": "2c1202df6093",
+      "ja": "{SternA}なぜか{ThinkA}知りてえか？\u3000こいつが{AngryA}奴らの仲間だからだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371402638,
+      "src": "d42baa7fc4b3",
+      "ja": "{SternA}理由なんかない。{AngryA}こいつが騒ぎすぎてるだけだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371402639,
+      "src": "282805e0d071",
+      "ja": "{AngryA}騒ぎすぎなもんか。",
+      "status": "Machine"
+    },
+    {
+      "id": 371402640,
+      "src": "96fdd7a5b7a2",
+      "ja": "{SternA}ちょっと{SternA}深呼吸でもしてくれりゃ――",
+      "status": "Machine"
+    },
+    {
+      "id": 371402643,
+      "src": "361660f23717",
+      "ja": "「だった」だと？\u3000{AngryA}ふざけんな。こいつの腕には{ThinkA}奴らの焼き印があるんだぞ！",
+      "status": "Machine"
+    },
+    {
+      "id": 371402646,
+      "src": "f4a9762c985f",
+      "ja": "{AngryA}さっさと言え！\u3000なんで{SternA}あの子の背中に銃が突きつけられてんだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 371402648,
+      "src": "a316aedfd220",
+      "ja": "{AngryA}お前が言うか、それとも俺が言うか？",
+      "status": "Machine"
+    },
+    {
+      "id": 371402661,
+      "src": "e39e2e618ac1",
+      "ja": "{ShockA}あれ、二人の車だ！",
+      "status": "Machine"
+    },
+    {
+      "id": 371402663,
+      "src": "d48d0838f42d",
+      "ja": "ちくしょう、{AngryA}コンラッド……",
+      "status": "Machine"
+    },
+    {
+      "id": 371402667,
+      "src": "2895b10e0507",
+      "ja": "{ThinkA}ここが町に入る大通りだ。君たちの仲間がここに来たなら、{SternA}この道を通った{ThinkA}はずだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371402674,
+      "src": "4659199c5cac",
+      "ja": "おい、{SternA}声を落とせ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371402677,
+      "src": "95cbc3351aef",
+      "ja": "{ThinkA}今、{SternA}痛みを紛らわせるものが{ThinkA}すごく欲しいとこだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371402682,
+      "src": "e65d9f42e05e",
+      "ja": "{AngryA}エレノアはどこだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 371402683,
+      "src": "c931976ee727",
+      "ja": "{ThinkA}エレノアは――{ThinkB}助けを呼びに先へ行った。{SternA}まだ戻ってこない。",
+      "status": "Machine"
+    },
+    {
+      "id": 371402687,
+      "src": "3dfa7acf23ea",
+      "ja": "ゲイブ、ケイトを抱え上げるのを手伝ってくれ。{AngryA}",
+      "status": "Machine"
+    },
+    {
+      "id": 371402692,
+      "src": "a0b1dedddaf5",
+      "ja": "{ThinkA}なら、いよいよだな。",
+      "status": "Machine"
+    },
+    {
+      "id": 371402697,
+      "src": "90be3b92cd75",
+      "ja": "全部切らしてる。",
+      "status": "Machine"
+    },
+    {
+      "id": 371402699,
+      "src": "efbe4d86b552",
+      "ja": "{ThinkA}そろそろ、奴らの玄関先まで{SternA}出向いて、挨拶してやるときだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371402703,
+      "src": "0e5bc140109b",
+      "ja": "それで終わりかよ？\u3000{ShockA}あいつは、ただ……？",
+      "status": "Machine"
+    },
+    {
+      "id": 371402704,
+      "src": "b01b2515d95f",
+      "ja": "ああ、{SadA}なんてこった……コンラッド……",
+      "status": "Machine"
+    },
+    {
+      "id": 371402705,
+      "src": "61b06074d5d8",
+      "ja": "あいつとクレムが{WorryA}言い争いになって、それで――",
+      "status": "Machine"
+    },
+    {
+      "id": 371402706,
+      "src": "d970e7466bb3",
+      "ja": "あいつは{PainA}助からなかった。{SadA}すまない。",
+      "status": "Machine"
+    },
+    {
+      "id": 371402709,
+      "src": "f61492f99e45",
+      "ja": "{ThinkA}クソみてえな話だぜ。{AngryA}",
+      "status": "Machine"
+    },
+    {
+      "id": 371402710,
+      "src": "0b2e0edfe198",
+      "ja": "信じらんねえ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371402711,
+      "src": "9add060339b1",
+      "ja": "{SternA}あいつもいなくなったのか？",
+      "status": "Machine"
+    },
+    {
+      "id": 371402716,
+      "src": "2175dba6ec34",
+      "ja": "もう{SternA}何が{ThinkA}どうなってんだか、さっぱりわからねえ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371402718,
+      "src": "998e28df38ee",
+      "ja": "それとも――{ThinkA}最悪の事態を{SternA}覚悟したほうがいいかな？",
+      "status": "Machine"
+    },
+    {
+      "id": 371402720,
+      "src": "b5efdbecb351",
+      "ja": "{ThinkA}誰も{ThinkB}こんなことは望んでなかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 371402722,
+      "src": "79654e0f2d9b",
+      "ja": "でも{ThinkB}今は、{ThinkA}ケイトとエレノアを見つけないと。",
+      "status": "Machine"
+    },
+    {
+      "id": 371402723,
+      "src": "68a945fac325",
+      "ja": "{SternA}お前の言うとおりだ。ただ、せめて……",
+      "status": "Machine"
+    },
+    {
+      "id": 371402727,
+      "src": "4987ec074aa8",
+      "ja": "こいつは{AngryA}ニュー・フロンティアの人間だ。{SternA}最初からずっとな。",
+      "status": "Machine"
+    },
+    {
+      "id": 371402739,
+      "src": "ca5a38b8c84d",
+      "ja": "奴らはこいつにまた会えて{AngryA}大喜びするだろうよ――{AngryB}賭けてもいい。",
+      "status": "Machine"
+    },
+    {
+      "id": 371402742,
+      "src": "74037f15eb53",
+      "ja": "{ThinkA}一理あるね――{NormalA}役に立つかもしれない。",
+      "status": "Machine"
+    },
+    {
+      "id": 371402746,
+      "src": "3948fd589706",
+      "ja": "{SternA}お前の言うとおりだ。{SternB}行くぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371402747,
+      "src": "3df685eda101",
+      "ja": "{ThinkA}ウォーカー相手に訓練でもしてるとか――",
+      "status": "Machine"
+    },
+    {
+      "id": 371402748,
+      "src": "0c7607e3d826",
+      "ja": "{SternA}奴らが何をしてんだか知らねえけどよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371402749,
+      "src": "0db8365cb88d",
+      "ja": "{ThinkA}みんな{SmugA}昼休みなのかもな。",
+      "status": "Machine"
+    },
+    {
+      "id": 371402750,
+      "src": "d3bba8de8e5c",
+      "ja": "ああ、確かに妙だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371402751,
+      "src": "87700eb44043",
+      "ja": "{ThinkA}確かに、妙に静かだな。",
+      "status": "Machine"
+    },
+    {
+      "id": 371402752,
+      "src": "1771b19eece3",
+      "ja": "調子に乗るな。",
+      "status": "Machine"
+    },
+    {
+      "id": 371402753,
+      "src": "c58847c4773b",
+      "ja": "{SternA}調子に乗るなよ――{ThinkA}見張られてるかもしれない。",
+      "status": "Machine"
+    },
+    {
+      "id": 371402754,
+      "src": "6ce4a2470a52",
+      "ja": "{SternA}了解……",
+      "status": "Machine"
+    },
+    {
+      "id": 371402755,
+      "src": "49e5c9d10a91",
+      "ja": "{SternA}運がよかっただけかもな……",
+      "status": "Machine"
+    },
+    {
+      "id": 371402758,
+      "src": "cd0ddb6b5328",
+      "ja": "{SternA}君が全部吸っちまったんじゃないか。",
+      "status": "Machine"
+    },
+    {
+      "id": 371402760,
+      "src": "bdd2c3d61163",
+      "ja": "ちくしょう――{SternA}奴らに捕まったに違いねえ！",
+      "status": "Machine"
+    },
+    {
+      "id": 371402761,
+      "src": "8823e30af390",
+      "ja": "ジーザス、{SternA}奴らの{ThinkA}拠点まではあとどれくらいだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 371402762,
+      "src": "4c1d1a6c223f",
+      "ja": "{ThinkA}もうそんなに遠くない――{SternA}せいぜい二、三ブロックだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371402764,
+      "src": "aa33dbdbb66f",
+      "ja": "{ThinkA}てことは、俺のやり方でいくってことか？",
+      "status": "Machine"
+    },
+    {
+      "id": 371402765,
+      "src": "2f5b71e0cd47",
+      "ja": "{SternA}かもな。",
+      "status": "Machine"
+    },
+    {
+      "id": 371402766,
+      "src": "887a79d658b6",
+      "ja": "だが、{ThinkA}はっきりさせておく――{SternA}仲間の無事がわかるまでは、俺の指示に従え。",
+      "status": "Machine"
+    },
+    {
+      "id": 371402768,
+      "src": "98b26660c10b",
+      "ja": "{ThinkA}いいだろう。",
+      "status": "Machine"
+    },
+    {
+      "id": 371402769,
+      "src": "a28f11402160",
+      "ja": "{ThinkA}わかったよ、いいだろう。",
+      "status": "Machine"
+    },
+    {
+      "id": 371402773,
+      "src": "ec515fbffaeb",
+      "ja": "{SadA}何もかもおかしくなっちまった。",
+      "status": "Machine"
+    },
+    {
+      "id": 371402775,
+      "src": "79094347b89b",
+      "ja": "{ThinkA}リッチモンドに来るのは、{ThinkB}自分には危なすぎるって言ってた。",
+      "status": "Machine"
+    },
+    {
+      "id": 371402777,
+      "src": "0883986755d4",
+      "ja": "{SternA}ニュー・フロンティアだよ。あいつは{ThinkA}その一員だった。",
+      "status": "Machine"
+    },
+    {
+      "id": 371402778,
+      "src": "222562ea6dbd",
+      "ja": "{SternA}信じて……",
+      "status": "Machine"
+    },
+    {
+      "id": 371402779,
+      "src": "1ed7fb598915",
+      "ja": "{SternA}わかったな？",
+      "status": "Machine"
+    },
+    {
+      "id": 371402782,
+      "src": "2b15ab4bd7fa",
+      "ja": "ケイトは死なせない。",
+      "status": "Machine"
+    },
+    {
+      "id": 371402785,
+      "src": "ffcbff27faf7",
+      "ja": "もう十分失った。",
+      "status": "Machine"
+    },
+    {
+      "id": 371402786,
+      "src": "10cf422a5fd7",
+      "ja": "クレムがいれば中に入れる。",
+      "status": "Machine"
+    },
+    {
+      "id": 371402788,
+      "src": "8793501cba9c",
+      "ja": "{SternA}ケイトは{SternB}もう長くはもたないと思う。",
+      "status": "Machine"
+    },
+    {
+      "id": 371402790,
+      "src": "88812cf68801",
+      "ja": "{ThinkA}クレメンタインがいて助かったと思う。",
+      "status": "Machine"
+    },
+    {
+      "id": 371402791,
+      "src": "1cd1074bacab",
+      "ja": "{SternA}奴らの玄関先まで出向いて、挨拶してやるときだからな。",
+      "status": "Machine"
+    },
+    {
+      "id": 371402792,
+      "src": "bfe0e1dc42bd",
+      "ja": "{ThinkA}奴らの玄関先まで行って、いざとなったら頭を下げて頼むしかないと思う。",
+      "status": "Machine"
+    },
+    {
+      "id": 371402795,
+      "src": "555fd276d1c2",
+      "ja": "{ThinkA}奴らの玄関先まで{SternA}行って、うまくいくよう祈るしかないと思う。",
+      "status": "Machine"
+    },
+    {
+      "id": 371402799,
+      "src": "548972c7bb00",
+      "ja": "{ThinkA}やるべきことは、はっきりしてると思うがな。",
+      "status": "Machine"
+    },
+    {
+      "id": 371402800,
+      "src": "a546bf401db5",
+      "ja": "{ThinkA}奴らの門まで行って話す以外に、何ができる？",
+      "status": "Machine"
+    },
+    {
+      "id": 371402801,
+      "src": "64aff6d5da23",
+      "ja": "{SternA}たぶん、そのとおりだね。",
+      "status": "Machine"
+    },
+    {
+      "id": 371402802,
+      "src": "3689f45d7153",
+      "ja": "{ThinkA}じゃあ、そうするしかねえな。",
+      "status": "Machine"
+    },
+    {
+      "id": 371402803,
+      "src": "1b6d9c6cf2a8",
+      "ja": "{ThinkA}わかった、いいだろう。だが、俺たちやエレノアを危ない目にあわせるような真似はするなよ。{SternA}いいな？",
+      "status": "Machine"
+    },
+    {
+      "id": 371402808,
+      "src": "43a389e33213",
+      "ja": "{SternA}門はこっちだ。君たちの仲間がここにいるなら、{ThinkA}行き着く先は{ThinkB}あそこのはずだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371402809,
+      "src": "10096605a2ea",
+      "ja": "さあな。",
+      "status": "Machine"
+    },
+    {
+      "id": 371402813,
+      "src": "7c4e39f84c98",
+      "ja": "さあ、行くぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371402814,
+      "src": "6458e3985aab",
+      "ja": "気に入らねえ。何もかも気に入らねえ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371402815,
+      "src": "8591878d25bf",
+      "ja": "俺が話をつける。",
+      "status": "Machine"
+    }
+  ]
+}

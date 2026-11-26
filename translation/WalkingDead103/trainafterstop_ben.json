@@ -1,0 +1,409 @@
+{
+  "schema": 1,
+  "set": "WalkingDead103",
+  "landb": "trainafterstop_ben_english.landb",
+  "entries": [
+    {
+      "id": 312660086,
+      "src": "c865e2a05473",
+      "ja": "カーリーは死ぬ必要なんてなかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 312660087,
+      "src": "ab882dda56ec",
+      "ja": "ダグは君の命を救ったんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312660088,
+      "src": "789cba304a55",
+      "ja": "ほかに何か言うことは？",
+      "status": "Machine"
+    },
+    {
+      "id": 312660089,
+      "src": "0c737856c682",
+      "ja": "俺たちも、ずいぶん減ったな。",
+      "status": "Machine"
+    },
+    {
+      "id": 312660090,
+      "src": "24a3b7335322",
+      "ja": "{thinkingA}こんなところで何してるんだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 312660092,
+      "src": "ce8fe3117409",
+      "ja": "{thinkingB}ほかには？",
+      "status": "Machine"
+    },
+    {
+      "id": 312660093,
+      "src": "e6926130a6cd",
+      "ja": "{fearA}……ない、かな。",
+      "status": "Machine"
+    },
+    {
+      "id": 312660094,
+      "src": "3813d50b1dbc",
+      "ja": "{fearA}そ、その、あそこにはもういられなくて。{sadB}外の空気が吸いたかったんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312660095,
+      "src": "a1d6d8bf6e26",
+      "ja": "{sadC}ケニーと話そうかと思ってたんだ……",
+      "status": "Machine"
+    },
+    {
+      "id": 312660096,
+      "src": "d100053c69f5",
+      "ja": "{sadA}うん……{thinkingA}リーと、僕と、ケニー。それにクレメンタイン。{fearB}あとは、あのホームレスのおっさんも。残ってくれればだけど。",
+      "status": "Machine"
+    },
+    {
+      "id": 312660097,
+      "src": "bfeae8a95313",
+      "ja": "{sadA}俺たちも、ずいぶん減ったな。",
+      "status": "Machine"
+    },
+    {
+      "id": 312660098,
+      "src": "a168ca503f4c",
+      "ja": "俺たちだって、みんなホームレスだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312660099,
+      "src": "2804ea0b6d41",
+      "ja": "ケニーを当てにできるかはわからない。",
+      "status": "Machine"
+    },
+    {
+      "id": 312660100,
+      "src": "fd14cbaeda0f",
+      "ja": "君はしっかりやれるのか？",
+      "status": "Machine"
+    },
+    {
+      "id": 312660101,
+      "src": "6c2fc71399bd",
+      "ja": "{sadA}うん……そうだね。",
+      "status": "Machine"
+    },
+    {
+      "id": 312660102,
+      "src": "356535ad3ed0",
+      "ja": "{sadB}昔の肩書きで人を呼んでも、もう意味はないさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312660103,
+      "src": "6f9a741b3b14",
+      "ja": "{sadA}俺たちだって、みんなホームレスだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312660104,
+      "src": "7ab9a9b207ec",
+      "ja": "{disgustA}言いたいこと、わかるでしょ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312660106,
+      "src": "29b7405e3e56",
+      "ja": "{sadC}それはわからないさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312660107,
+      "src": "21429df286b9",
+      "ja": "{thinkingA}どうして探しに行かなかったんだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 312660108,
+      "src": "7ad73145bd1f",
+      "ja": "{thinkingA}まあ、そうかもね。",
+      "status": "Machine"
+    },
+    {
+      "id": 312660109,
+      "src": "2680b1926d43",
+      "ja": "{angryA}だが、ケニーの身に起きたことはわけが違う。",
+      "status": "Machine"
+    },
+    {
+      "id": 312660110,
+      "src": "fff7227375b7",
+      "ja": "{fearA}僕……{fearB}誰も一緒に行ってくれなかったんだ。{sadB}もうずいぶん前の話だよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312660111,
+      "src": "211e98a5fba0",
+      "ja": "{thinkingA}列車はちゃんと運転してるじゃない。",
+      "status": "Machine"
+    },
+    {
+      "id": 312660112,
+      "src": "31bae7834e33",
+      "ja": "{sadB}ケニーを当てにできるかはわからない。",
+      "status": "Machine"
+    },
+    {
+      "id": 312660113,
+      "src": "4d8c933d5bc5",
+      "ja": "{sadA}こんなことになって、知ってる人はみんないなくなっちゃった。{sadB}家にも帰れなかったし。{sadC}親がどうなってるかもわからない。",
+      "status": "Machine"
+    },
+    {
+      "id": 312660114,
+      "src": "2b1cf5a83bce",
+      "ja": "{thinkingB}君はしっかりやれるのか？",
+      "status": "Machine"
+    },
+    {
+      "id": 312660115,
+      "src": "00d0adbbf28b",
+      "ja": "{angryA}ならいい。そうであってほしいもんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312660116,
+      "src": "5c670667c2d3",
+      "ja": "{thinkingA}僕だって、ほかのみんなと同じくらいはやれるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312660117,
+      "src": "04e750d0fc2e",
+      "ja": "{sadA}……もっといればよかったのに。{fearA}僕たち男と、クレメンタインだけなんて。{sadB}いい状況とは言えないよね。",
+      "status": "Machine"
+    },
+    {
+      "id": 312660118,
+      "src": "1c09b61584f0",
+      "ja": "{sadA}うん。",
+      "status": "Machine"
+    },
+    {
+      "id": 312660119,
+      "src": "0a4a6ab9d23e",
+      "ja": "{thinkingA}じゃあな。",
+      "status": "Machine"
+    },
+    {
+      "id": 312660120,
+      "src": "efe6257e2425",
+      "ja": "{thinkingA}やあ、ベン。",
+      "status": "Machine"
+    },
+    {
+      "id": 312660121,
+      "src": "03d57b626379",
+      "ja": "{fearA}あ……やあ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312660124,
+      "src": "f90734180110",
+      "ja": "{angryA}ほかに言っておきたいことはあるか？",
+      "status": "Machine"
+    },
+    {
+      "id": 312660125,
+      "src": "33d717b04bbe",
+      "ja": "{sadB}……ないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312660126,
+      "src": "78bba01f59d0",
+      "ja": "{angryB}ならいい。ケニーには絶対に話すな。わかったな？",
+      "status": "Machine"
+    },
+    {
+      "id": 312660127,
+      "src": "762e098c7a0c",
+      "ja": "{fearB}でも――",
+      "status": "Machine"
+    },
+    {
+      "id": 312660128,
+      "src": "724bf6eaa959",
+      "ja": "{angryC}絶対にだめだ。君が俺たちを略奪者に売らなけりゃ、奴らは襲ってこなかったし、ダックも噛まれずに済んだ。あいつに殺されるぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312660129,
+      "src": "70a8d5dccc47",
+      "ja": "{sadC}僕はただ……ケニーに知ってほしくて――",
+      "status": "Machine"
+    },
+    {
+      "id": 312660130,
+      "src": "1dac66ace8c5",
+      "ja": "{angryB}ふざけるな。自分が楽になりたいだけだろう。",
+      "status": "Machine"
+    },
+    {
+      "id": 312660131,
+      "src": "bf073c5d4a43",
+      "ja": "{angryB}ダグは君の命を救ったんだぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312660132,
+      "src": "84418d791d3c",
+      "ja": "{sadB}あいつが本当に心配してたのは、クレメンタインのほうだったとしてもな。",
+      "status": "Machine"
+    },
+    {
+      "id": 312660133,
+      "src": "913f79c78642",
+      "ja": "{sadC}わかってる、わかってるよ……{sadD}このままやっていけるかどうか、わからないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312660134,
+      "src": "da8de07aee71",
+      "ja": "{angryA}それでも、やっていくんだ。そういうもんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312660135,
+      "src": "2e176c7c72d2",
+      "ja": "{angryB}カーリーは死ぬ必要なんてなかったんだぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312660136,
+      "src": "97affdcc07ec",
+      "ja": "{fearB}そうじゃなきゃ、僕が殺されてたよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312660137,
+      "src": "a56f7d8269c4",
+      "ja": "{sadB}ああ、かもな。",
+      "status": "Machine"
+    },
+    {
+      "id": 312660138,
+      "src": "d8eedc0797f3",
+      "ja": "{fearA}……まだ僕と話す気、ある？",
+      "status": "Machine"
+    },
+    {
+      "id": 312660139,
+      "src": "0c90431c216e",
+      "ja": "いや、あまり。",
+      "status": "Machine"
+    },
+    {
+      "id": 312660140,
+      "src": "7311a0fdf3ea",
+      "ja": "選択の余地はない。",
+      "status": "Machine"
+    },
+    {
+      "id": 312660141,
+      "src": "85fec70372b0",
+      "ja": "ああ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312660142,
+      "src": "39bbf44a143c",
+      "ja": "{angryA}いや、あまり。",
+      "status": "Machine"
+    },
+    {
+      "id": 312660143,
+      "src": "6172de7ba416",
+      "ja": "{sadC}だよね。",
+      "status": "Machine"
+    },
+    {
+      "id": 312660144,
+      "src": "e41c14c4adc4",
+      "ja": "{angryA}ほかに選びようがないだろう。君がどこかへ行くってんなら別だが。",
+      "status": "Machine"
+    },
+    {
+      "id": 312660145,
+      "src": "cb0aeb4e4bb3",
+      "ja": "{fearA}ぼ、僕は……どこにも行かない、と思う。",
+      "status": "Machine"
+    },
+    {
+      "id": 312660146,
+      "src": "9f283690f84a",
+      "ja": "{angryA}ああ、あるさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312660147,
+      "src": "7e3d74e81624",
+      "ja": "{sadC}本当にごめん。",
+      "status": "Machine"
+    },
+    {
+      "id": 312660148,
+      "src": "c5ec56ffc04d",
+      "ja": "{sadB}今はその話はやめよう、いいな？",
+      "status": "Machine"
+    },
+    {
+      "id": 312660150,
+      "src": "d58f1aeaa8ad",
+      "ja": "ケニーと話そうかなって、考えてただけ……",
+      "status": "Machine"
+    },
+    {
+      "id": 312660151,
+      "src": "d8aad8df6b81",
+      "ja": "こんなところで何してるんだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 312660152,
+      "src": "2d951318dc7e",
+      "ja": "ヘマのことは黙っとけ。本気だぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312660153,
+      "src": "8924a196a6a9",
+      "ja": "{angryB}自分のしくじりは胸にしまっておけ。冗談で言ってるんじゃないぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312660154,
+      "src": "620c243da83e",
+      "ja": "{sadB}うん、わかるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312660155,
+      "src": "01fea6cd7522",
+      "ja": "{angryA}なぜだかわかるな？",
+      "status": "Machine"
+    },
+    {
+      "id": 312660156,
+      "src": "2a50cf0cd9b0",
+      "ja": "{sadC}……たぶん。",
+      "status": "Machine"
+    },
+    {
+      "id": 312660157,
+      "src": "a24b26f3fd91",
+      "ja": "{angryB}わかってなきゃ困る。",
+      "status": "Machine"
+    }
+  ]
+}

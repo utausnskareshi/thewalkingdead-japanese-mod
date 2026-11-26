@@ -1,0 +1,655 @@
+{
+  "schema": 1,
+  "set": "WalkingDead303",
+  "landb": "env_richmondfactoryexteriorback_english.landb",
+  "entries": [
+    {
+      "id": 371572749,
+      "src": "3f68ddf12a2b",
+      "ja": "ケイトのためにやる。",
+      "status": "Machine"
+    },
+    {
+      "id": 371572750,
+      "src": "5f0ec7dc43fa",
+      "ja": "任せろ、兄貴。",
+      "status": "Machine"
+    },
+    {
+      "id": 371572752,
+      "src": "298810f1dbb5",
+      "ja": "貸しだからな。",
+      "status": "Machine"
+    },
+    {
+      "id": 371572753,
+      "src": "7a4b0fb40df4",
+      "ja": "ありがとう、ジーザス。",
+      "status": "Machine"
+    },
+    {
+      "id": 371572754,
+      "src": "b07bd520fea8",
+      "ja": "一人で行くのか？",
+      "status": "Machine"
+    },
+    {
+      "id": 371572755,
+      "src": "083ebf9091e6",
+      "ja": "行かないでくれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371572758,
+      "src": "3bf3588582a0",
+      "ja": "{ThinkA}行方不明の仲間はどうするんだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 371572761,
+      "src": "d0b17f7291e6",
+      "ja": "{ThinkA}君が気にかけるとは意外だな。",
+      "status": "Machine"
+    },
+    {
+      "id": 371572762,
+      "src": "8d7453522398",
+      "ja": "君にとって人の命は、{SternA}大して大事じゃないようだからな。",
+      "status": "Machine"
+    },
+    {
+      "id": 371572765,
+      "src": "e3df5809e9c3",
+      "ja": "{ThinkA}外はクソみてえな修羅場だぜ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371572769,
+      "src": "3459edfbb098",
+      "ja": "{ThinkA}だから、そうするつもりだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371572780,
+      "src": "6e9ac9a68a1f",
+      "ja": "あんたの{ThinkA}助けが要るんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371572781,
+      "src": "f0dc1ede2431",
+      "ja": "{ThinkA}ほかにも助けを待ってる人たちがいる。",
+      "status": "Machine"
+    },
+    {
+      "id": 371572784,
+      "src": "b6e529eb2456",
+      "ja": "{SternA}早いほうがいい。",
+      "status": "Machine"
+    },
+    {
+      "id": 371572793,
+      "src": "2c3afa888bb3",
+      "ja": "{ThinkA}一歩{SmugA}ずつだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371572807,
+      "src": "ff6f41826599",
+      "ja": "裏手に、{ThinkA}見張りを避けて入れる道がある。",
+      "status": "Machine"
+    },
+    {
+      "id": 371572810,
+      "src": "48a996533134",
+      "ja": "{SternA}バジャーのトラックを使えばいい。",
+      "status": "Machine"
+    },
+    {
+      "id": 371572811,
+      "src": "aca270506d10",
+      "ja": "{SmugA}あいつも文句は言わないだろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371572827,
+      "src": "9ee018e6a4f2",
+      "ja": "{SternA}俺たち二人ともな。",
+      "status": "Machine"
+    },
+    {
+      "id": 371572828,
+      "src": "578edb5e329d",
+      "ja": "みんな{SternA}同じだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371572839,
+      "src": "cd9780f191e4",
+      "ja": "{ThinkA}{FaceAccent}{BodyAccent}ロニーはどこだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 371572841,
+      "src": "e5543235aeae",
+      "ja": "{AngryA}あの野郎。もし{AngryB}ジョーンに知らせたら……",
+      "status": "Machine"
+    },
+    {
+      "id": 371572852,
+      "src": "ddb3a3fe0f09",
+      "ja": "あんたが{ThinkB}無事に切り抜けられるとは思えねえな。",
+      "status": "Machine"
+    },
+    {
+      "id": 371572855,
+      "src": "ea7d01cdfb23",
+      "ja": "{ThinkA}あんたはいい奴だな、ジーザス。",
+      "status": "Machine"
+    },
+    {
+      "id": 371572856,
+      "src": "61e9a906e4fc",
+      "ja": "{SmugA}今どき珍しいよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371572862,
+      "src": "d8848865aecd",
+      "ja": "{SternB}さあ、急いで動くぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371572863,
+      "src": "0095decb5b14",
+      "ja": "{SternA}群れが迫ってる。",
+      "status": "Machine"
+    },
+    {
+      "id": 371572864,
+      "src": "926c245a8eef",
+      "ja": "{SternA}ロニーが知らせたら、{FaceAccent}{BodyAccent}門で待ち伏せされる。",
+      "status": "Machine"
+    },
+    {
+      "id": 371572865,
+      "src": "b0838bcb3ac5",
+      "ja": "あんたがいなくても平気だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371572868,
+      "src": "945c2d24c9d1",
+      "ja": "{AngryA}リッチモンドのほうへ逃げていった。",
+      "status": "Machine"
+    },
+    {
+      "id": 371572869,
+      "src": "c1f2e2f49753",
+      "ja": "{AngryA}{BodyAccent}まんまと逃げられた。",
+      "status": "Machine"
+    },
+    {
+      "id": 371572931,
+      "src": "433ae89381f3",
+      "ja": "すっきりすると思ったが……",
+      "status": "Machine"
+    },
+    {
+      "id": 371572932,
+      "src": "1f63aa862731",
+      "ja": "ああ、クソほどすっきりした。",
+      "status": "Machine"
+    },
+    {
+      "id": 371572933,
+      "src": "ecd6ab748aeb",
+      "ja": "説教はやめろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371572938,
+      "src": "2ccfc7dc1332",
+      "ja": "{SternB}あそこには大事な人たちがいる……",
+      "status": "Machine"
+    },
+    {
+      "id": 371572942,
+      "src": "f78a1489e73c",
+      "ja": "{SternB}あとの二人は？",
+      "status": "Machine"
+    },
+    {
+      "id": 371572943,
+      "src": "cb57a317d6b4",
+      "ja": "{SternA}{BodyAccent}もう一人いなかった？",
+      "status": "Machine"
+    },
+    {
+      "id": 371572944,
+      "src": "93272228be81",
+      "ja": "{ThinkA}ああ……",
+      "status": "Machine"
+    },
+    {
+      "id": 371572945,
+      "src": "6257cba37e3e",
+      "ja": "{SternA}{BodyAccent}もう誰も傷つけやしない。",
+      "status": "Machine"
+    },
+    {
+      "id": 371572946,
+      "src": "4c57ded79c67",
+      "ja": "なんてことだ……",
+      "status": "Machine"
+    },
+    {
+      "id": 371572950,
+      "src": "24f9ea8f5f16",
+      "ja": "{DisgustA}俺なら、{BodyAccent}涙なんか流さないがな。",
+      "status": "Machine"
+    },
+    {
+      "id": 371572951,
+      "src": "a291a7625c67",
+      "ja": "{ThinkA}「あれ」ですっきりしたか？",
+      "status": "Machine"
+    },
+    {
+      "id": 371572952,
+      "src": "bb263dfb88ba",
+      "ja": "{DisgustA}ああ、すっきりしたとも！\u3000{BodyAccent}あの野郎には{AngryA}当然の報いだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371572954,
+      "src": "41407bed91c1",
+      "ja": "{ThinkA}気をつけろよ、ハビ……",
+      "status": "Machine"
+    },
+    {
+      "id": 371572958,
+      "src": "7edada6944b0",
+      "ja": "{ThinkA}ああするしか、けじめのつけようがないときだってある。",
+      "status": "Machine"
+    },
+    {
+      "id": 371572959,
+      "src": "65f3dac4e806",
+      "ja": "{ThinkA}あのときはそう思った。でも今は――{WorryA}{FaceAccent}今は、{BodyAccent}よくわからない。",
+      "status": "Machine"
+    },
+    {
+      "id": 371572960,
+      "src": "06cbcb4bf9d6",
+      "ja": "{SternA}わたしの友達も、前にバールで人をめった打ちにしたことがある。",
+      "status": "Machine"
+    },
+    {
+      "id": 371572961,
+      "src": "343211bb077e",
+      "ja": "{SternA}見られたもんじゃなかった――{SternB}でも、筋は通ってた。",
+      "status": "Machine"
+    },
+    {
+      "id": 371572962,
+      "src": "31d0024f539d",
+      "ja": "{SternA}その迷いを忘れるな。",
+      "status": "Machine"
+    },
+    {
+      "id": 371572964,
+      "src": "528cf02b933e",
+      "ja": "{SternA}おい、黙ってすっこんでろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371572965,
+      "src": "2b9e04fc639e",
+      "ja": "{AngryA}あんたの説教なんか要らない。",
+      "status": "Machine"
+    },
+    {
+      "id": 371572966,
+      "src": "df3197ef398b",
+      "ja": "{ThinkA}誰かが言ってやらないとな。",
+      "status": "Machine"
+    },
+    {
+      "id": 371572968,
+      "src": "0de0af5f64ea",
+      "ja": "{SternA}流すとしたら、君の弟のためだろうな。",
+      "status": "Machine"
+    },
+    {
+      "id": 371572971,
+      "src": "586928370ad0",
+      "ja": "{ThinkA}自分が憎んでいるものにはなるな。",
+      "status": "Machine"
+    },
+    {
+      "id": 371572972,
+      "src": "718206628aa7",
+      "ja": "{SternA}あまり期待はしてない。",
+      "status": "Machine"
+    },
+    {
+      "id": 371572975,
+      "src": "a99fc6e30173",
+      "ja": "{SternA}ここで見つけたものを、{WorryA}仲間に知らせないと。",
+      "status": "Machine"
+    },
+    {
+      "id": 371572976,
+      "src": "6eecaf73bf26",
+      "ja": "{WorryA}本当に一人で大丈夫か？",
+      "status": "Machine"
+    },
+    {
+      "id": 371572977,
+      "src": "6ceebe15899d",
+      "ja": "{ThinkA}正直なところ、{SternA}君たちより俺のほうが分がいいと思う。",
+      "status": "Machine"
+    },
+    {
+      "id": 371572978,
+      "src": "a25f0a79e532",
+      "ja": "{SternA}{BodyAccent}探し続ける時間はない。",
+      "status": "Machine"
+    },
+    {
+      "id": 371572980,
+      "src": "ca3d31714ef8",
+      "ja": "{ThinkA}あいつらなら、帰って{SternA}みんなに知らせろと言うはずだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371572981,
+      "src": "b2f99eac9ac3",
+      "ja": "{SmugA}それは君も同じだろう。",
+      "status": "Machine"
+    },
+    {
+      "id": 371572982,
+      "src": "c8f6428c63aa",
+      "ja": "{ThinkA}わかった。{SternA}好きにしろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371572983,
+      "src": "09c9e9361eef",
+      "ja": "{ThinkA}俺たちだけで大丈夫だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371572984,
+      "src": "ed33cca11eab",
+      "ja": "{DisgustA}「大丈夫」の意味によるな。",
+      "status": "Machine"
+    },
+    {
+      "id": 371572985,
+      "src": "f8df679c7ad1",
+      "ja": "{WorryA}本当に残らないのか？",
+      "status": "Machine"
+    },
+    {
+      "id": 371572987,
+      "src": "ee9a9e971814",
+      "ja": "{SternA}リッチモンドで味方が必要になる。",
+      "status": "Machine"
+    },
+    {
+      "id": 371572988,
+      "src": "2bcc993fc748",
+      "ja": "{ThinkA}さっきは別れを告げるつもりだったが、{SternA}{BodyAccent}お前抜きじゃ、これはやれない。",
+      "status": "Machine"
+    },
+    {
+      "id": 371572989,
+      "src": "7f24301bc4fa",
+      "ja": "{SternA}君たちのことは忘れない。{FaceAccent}{BodyAccent}約束する。",
+      "status": "Machine"
+    },
+    {
+      "id": 371572990,
+      "src": "7227b38b1dff",
+      "ja": "{SternA}急いで{BodyAccent}リッチモンドに戻らないと。",
+      "status": "Machine"
+    },
+    {
+      "id": 371572993,
+      "src": "13326b6eba21",
+      "ja": "{WorryA}エレノアをあそこから連れ出さねえと。",
+      "status": "Machine"
+    },
+    {
+      "id": 371572995,
+      "src": "2920d77fa9b6",
+      "ja": "{ThinkA}お前が言ったんだぜ。ややこしくなきゃ、{SternA}大事なことじゃねえってな？",
+      "status": "Machine"
+    },
+    {
+      "id": 371572996,
+      "src": "e56a6070fb27",
+      "ja": "{ThinkA}あいつを無事に助け出したら、俺……{HappyA}気持ちを伝えるつもりだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371572998,
+      "src": "981b6855eb03",
+      "ja": "{SternA}おい、お前が言ったんだぜ。ややこしくなるかどうかは自分次第だってな。",
+      "status": "Machine"
+    },
+    {
+      "id": 371572999,
+      "src": "1c8a1001530a",
+      "ja": "{WorryA}なあ、どうせ泥がきれいに落ちねえなら、{SternA}首までどっぷり浸かっちまえばいい。",
+      "status": "Machine"
+    },
+    {
+      "id": 371573000,
+      "src": "e0057aa68dd5",
+      "ja": "{SternA}真実はいつまでも隠れちゃいねえ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371573001,
+      "src": "706b345cb752",
+      "ja": "{ThinkA}手を貸すよ――{SternA}でも、あんたのためじゃない。ケイトのためだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371573002,
+      "src": "5a804f90728d",
+      "ja": "{ThinkA}いいだろう{BodyAccent}。{SternA}やり遂げられるならな。",
+      "status": "Machine"
+    },
+    {
+      "id": 371573003,
+      "src": "5b9b4c288021",
+      "ja": "{ThinkA}お前を{BodyAccent}頼りにしていいか？",
+      "status": "Machine"
+    },
+    {
+      "id": 371573004,
+      "src": "c96fcac89495",
+      "ja": "{HappyA}もちろんだ、デヴィッド。",
+      "status": "Machine"
+    },
+    {
+      "id": 371573005,
+      "src": "908b4803c488",
+      "ja": "{SmugA}そう言ってくれてうれしいよ、ハビ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371573006,
+      "src": "bb09e13d58da",
+      "ja": "{SternA}いいさ――{ThinkA}ただし、片づいたら{BodyAccent}特別待遇で頼むぜ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371573007,
+      "src": "3e56cc11f817",
+      "ja": "{SternA}俺にも仲間にも、もう隔離はなしだ。クソ豪華なレッドカーペットでお出迎えしてもらう。",
+      "status": "Machine"
+    },
+    {
+      "id": 371573008,
+      "src": "9a498ca31da2",
+      "ja": "{SternA}もちろんだ、何でも用意する。{SternB}{BodyAccent}{FaceAccent}とにかく片をつけよう。",
+      "status": "Machine"
+    },
+    {
+      "id": 371573009,
+      "src": "5a2802d4d33c",
+      "ja": "{ThinkA}お前と俺――{SternA}これが片づいたら、話をしよう。",
+      "status": "Machine"
+    },
+    {
+      "id": 371573010,
+      "src": "28d7f6439370",
+      "ja": "{SternA}俺のためにやる気がないなら、{WorryA}ケイトとゲイブのためにやってくれ。{SternB}{FaceAccent}二人を危険にさらすわけにはいかない。",
+      "status": "Machine"
+    },
+    {
+      "id": 371573011,
+      "src": "0f2843bdeef2",
+      "ja": "{AngryA}俺一人じゃ、やり遂げられない。",
+      "status": "Machine"
+    },
+    {
+      "id": 371573013,
+      "src": "8bbe6746095c",
+      "ja": "{SternA}獣のように振る舞えば、{BodyAccent}人間らしさを失いかねない。",
+      "status": "Machine"
+    },
+    {
+      "id": 371573014,
+      "src": "de8f9b3b32b3",
+      "ja": "{DisgustA}何だ？\u3000いなくなってせいせいした……{AngryA}あのクソ野郎はマリアナを殺したんだぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371573015,
+      "src": "3808ca94f6ce",
+      "ja": "{SternB}{BodyAccent}君がまだ人間だってことだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371573016,
+      "src": "f347174f85af",
+      "ja": "{SternA}あんたは俺の兄貴だ。{FaceAccent}あんたが忘れても、俺は忘れなかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 371573018,
+      "src": "343b25c74a03",
+      "ja": "{ThinkA}家に帰らないと。{ThinkB}みんなに知らせるんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371573019,
+      "src": "71468fceef8b",
+      "ja": "{SternB}ジョーンより先にあの二人に会えれば、勝ち目はあるかもしれない。",
+      "status": "Machine"
+    },
+    {
+      "id": 371573020,
+      "src": "0a2d88bce087",
+      "ja": "{ThinkA}リンガードとクリント――あの二人が頼みの綱だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371573021,
+      "src": "d46525bdcf41",
+      "ja": "{SternB}けりをつけるときだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371573022,
+      "src": "28c806904c62",
+      "ja": "{ThinkB}自分が憎んでいるものに{BodyAccent}なりたくはないだろう。",
+      "status": "Machine"
+    },
+    {
+      "id": 371573024,
+      "src": "48047cbd6f68",
+      "ja": "{AngryA}その友達の目をつぶした、悪い奴。",
+      "status": "Machine"
+    },
+    {
+      "id": 371573026,
+      "src": "2a782f5a38b8",
+      "ja": "{DisgustA}あいつはハビの姪を撃ったんだよ！\u3000{AngryA}{BodyAccent}ハビの目の前で！",
+      "status": "Machine"
+    },
+    {
+      "id": 371573027,
+      "src": "14ced24f2b50",
+      "ja": "{DisgustA}わたしだって同じことをしたよ、ハビ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371573028,
+      "src": "bb78ab59500e",
+      "ja": "{SternA}もっと強ければ、まだ生きてたはず。",
+      "status": "Machine"
+    },
+    {
+      "id": 371573029,
+      "src": "859dc6d1ca4e",
+      "ja": "{SternA}強くなかったから、{SternB}死んだ。それだけのこと。",
+      "status": "Machine"
+    },
+    {
+      "id": 371573030,
+      "src": "63b4c3dc5e40",
+      "ja": "{ThinkA}強くなかったから、もういない。{SternA}それだけのこと。",
+      "status": "Machine"
+    },
+    {
+      "id": 371573031,
+      "src": "e9df36265c8d",
+      "ja": "{SternA}あんたはあの場にいなかった。{AngryA}ハビがどんな目に{BodyAccent}あったか知らないくせに！",
+      "status": "Machine"
+    },
+    {
+      "id": 371573032,
+      "src": "a092e0bb5848",
+      "ja": "{ThinkA}感情は相手を選ばない。{SternA}誰だっていつかは{BodyAccent}\n感情に負けるんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371573034,
+      "src": "e94a2677ab21",
+      "ja": "{SternA}バジャーなら覚えてる。{DisgustA}あいつがいなくなって悲しむ人なんか、ほとんどいないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371573035,
+      "src": "7271a13244ee",
+      "ja": "{SternA}あいつがいないほうが、世の中はましだよ。{SternB}{FaceAccent}本当に。",
+      "status": "Machine"
+    },
+    {
+      "id": 371573036,
+      "src": "f9a6a421da7f",
+      "ja": "{SternA}ハビは信用できる。{SternB}あんたたちも少しは頭があるなら、同じことを言うはずだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371573037,
+      "src": "44facb83d076",
+      "ja": "{SternA}{FaceAccent}ハビは正しいことをしたんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371573038,
+      "src": "8069edb4847f",
+      "ja": "{ThinkA}誰だっていつかは{BodyAccent}感情に負けるんだよ。",
+      "status": "Machine"
+    }
+  ]
+}

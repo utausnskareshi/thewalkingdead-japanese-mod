@@ -1,0 +1,619 @@
+{
+  "schema": 1,
+  "set": "WalkingDead202",
+  "landb": "env_lodgemainroom_photo_english.landb",
+  "entries": [
+    {
+      "id": 358842370,
+      "src": "46922ca1d7f8",
+      "ja": "{FearA}なくなってる……",
+      "status": "Machine"
+    },
+    {
+      "id": 358842371,
+      "src": "d84be84f8530",
+      "ja": "{SurpriseA}しーっ。静かに。",
+      "status": "Machine"
+    },
+    {
+      "id": 358842372,
+      "src": "0bca8b39fa27",
+      "ja": "{Normal}俺だよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358842373,
+      "src": "dcff7cc29e4d",
+      "ja": "{FearA}騒ぐなって。",
+      "status": "Machine"
+    },
+    {
+      "id": 358842374,
+      "src": "7ced3306ea98",
+      "ja": "{Normal}いいか、聞いてくれ。話しておかなきゃならないことがあるんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358842375,
+      "src": "b4af6551f8f8",
+      "ja": "{FearA}で、その人がまだ戻らないって、みんな心配してる。",
+      "status": "Machine"
+    },
+    {
+      "id": 358842376,
+      "src": "47b2e310462f",
+      "ja": "{ThinkingA}ほら、何かおかしいと思ってさ、{Normal}サリタに、あの人たちの友達のことを聞いてみたんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358842379,
+      "src": "ffc006b2fa83",
+      "ja": "{Normal}ウォルターはまだ知らないと思う。{SadA}だから、このことは黙っておかなきゃならねえ。だってさ、{FearA}知ったら何をしでかすか、わかったもんじゃねえだろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358842380,
+      "src": "b255aae743e2",
+      "ja": "{ThinkingA}ここにいるよ。{ThinkingB}どうした？",
+      "status": "Machine"
+    },
+    {
+      "id": 358842381,
+      "src": "29fcc3de0f1e",
+      "ja": "{FearA}ほかの武器と一緒に置いてある。",
+      "status": "Machine"
+    },
+    {
+      "id": 358842382,
+      "src": "9df593f7cf65",
+      "ja": "{Normal}それで、あのナイフはまだ持ってるか？\u3000{ThinkingA}もしあれがマシューのもので、ウォルターが見たら、{FearA}すぐにピンとくるぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358842383,
+      "src": "7f69270d3054",
+      "ja": "{Normal}よし、じゃあ、処分してきてくれ。俺はウォルターを探して、気をそらしとく。ああ、それと、{FearA}その……ニックのことも気にかけといてくれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358842384,
+      "src": "590b03ab8b30",
+      "ja": "{HappyA}ああ、まあ、そんなとこだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358842385,
+      "src": "f89b3f295e3a",
+      "ja": "{SurpriseA}ああ、いや、{ThinkingB}何でもねえよ。ちょっと、{SadA}お前が大丈夫か見に来ただけだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358842386,
+      "src": "5e20dd9d225e",
+      "ja": "{ThinkingB}寝かしつけに来てくれたのか？",
+      "status": "Machine"
+    },
+    {
+      "id": 358842387,
+      "src": "94ab236fe953",
+      "ja": "{SadA}なあ、何かあるんなら、{ThinkingA}俺も知りたい。",
+      "status": "Machine"
+    },
+    {
+      "id": 358842388,
+      "src": "8182ee5844d9",
+      "ja": "{ThinkingB}いや、いいから……{SadA}もう寝てろよ、ニック。",
+      "status": "Machine"
+    },
+    {
+      "id": 358842389,
+      "src": "957590d49e54",
+      "ja": "{Normal}わかってる。",
+      "status": "Machine"
+    },
+    {
+      "id": 358842390,
+      "src": "220377dcc2eb",
+      "ja": "{ThinkingB}マジでさ。{Normal}俺に話してくれていいんだぜ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358842391,
+      "src": "c76a0158fd9a",
+      "ja": "{ThinkingB}何だよ、もう俺を信用してねえのか？",
+      "status": "Machine"
+    },
+    {
+      "id": 358842392,
+      "src": "a1487bce0536",
+      "ja": "{ThinkingB}いいか、クレム、とにかく……{SadA}あれを頼む。いいな？\u3000{ThinkingB}行こうぜ、ニック。{ThinkingA}ビールか何か探しに行こう。",
+      "status": "Machine"
+    },
+    {
+      "id": 358842393,
+      "src": "48685e2482ae",
+      "ja": "{ThinkingA}何でもない。本当に。忘れて。",
+      "status": "Machine"
+    },
+    {
+      "id": 358842394,
+      "src": "3b69fade05bc",
+      "ja": "{SadA}何でもない……",
+      "status": "Machine"
+    },
+    {
+      "id": 358842395,
+      "src": "ef8ff9f4eb23",
+      "ja": "{FearA}話さなきゃいけないことがあるの。",
+      "status": "Machine"
+    },
+    {
+      "id": 358842397,
+      "src": "288dece6d1b3",
+      "ja": "{FearA}ルーク？",
+      "status": "Machine"
+    },
+    {
+      "id": 358842398,
+      "src": "ae217588ff3f",
+      "ja": "{SadA}ウォルターに話すべきだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358842399,
+      "src": "6b8110d71155",
+      "ja": "{SadA}それが正しいことだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358842400,
+      "src": "a76d67e888b5",
+      "ja": "{ThinkingA}誰がやったのか聞かれるぞ。{ThinkingB}お前、それも言うのか？",
+      "status": "Machine"
+    },
+    {
+      "id": 358842401,
+      "src": "8995f3b343fd",
+      "ja": "{FearA}ニックを殺させるのが正しいことか？\u3000{SadA}そうなるに決まってるんだぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358842402,
+      "src": "cc58ce01288d",
+      "ja": "{FearB}よし。{FearA}よし、それでいい。",
+      "status": "Machine"
+    },
+    {
+      "id": 358842403,
+      "src": "3e3044b119f8",
+      "ja": "{FearA}何も言わない。",
+      "status": "Machine"
+    },
+    {
+      "id": 358842404,
+      "src": "4e072229e589",
+      "ja": "{FearA}それでもウォルターにばれたら？",
+      "status": "Machine"
+    },
+    {
+      "id": 358842405,
+      "src": "6271f96b3dea",
+      "ja": "{ThinkingB}そのときは、{FearA}俺たち、おしまいだな。{SadA}けど、まあ、{ThinkingB}そのときは……{FearA}そのときで、何とかするさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358842406,
+      "src": "aa263c28015e",
+      "ja": "{ThinkingA}なあ、クソみたいなやり方だってのはわかってる。{SadA}でも……これしかねえんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358842407,
+      "src": "efd65b0e98f6",
+      "ja": "{FearA}クソッ。……{AngryA}クソッ、ニックの奴。",
+      "status": "Machine"
+    },
+    {
+      "id": 358842408,
+      "src": "e1021c52d394",
+      "ja": "{FearA}うん、そうだよ。{FearB}間違いない。",
+      "status": "Machine"
+    },
+    {
+      "id": 358842409,
+      "src": "b7c22b0064ea",
+      "ja": "{FearB}どうしよう？",
+      "status": "Machine"
+    },
+    {
+      "id": 358842410,
+      "src": "25eb426e6e87",
+      "ja": "{FearA}わかんねえよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358842411,
+      "src": "25eb426e6e87",
+      "ja": "{FearA}わかんねえよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358842412,
+      "src": "3e46e3555b9c",
+      "ja": "{FearB}ニックはどこ？",
+      "status": "Machine"
+    },
+    {
+      "id": 358842413,
+      "src": "059edc0b7dfe",
+      "ja": "{AngryA}ちくしょう。クソッ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358842422,
+      "src": "02c1e25cf2ee",
+      "ja": "{ThinkingA}レベッカ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358842426,
+      "src": "aabe3e2d9817",
+      "ja": "{AngryA}あたし、自分の面倒だってろくに見られないのに。{SadA}どうやって子どもを育てろっていうのさ？",
+      "status": "Machine"
+    },
+    {
+      "id": 358842430,
+      "src": "e7a447ee1400",
+      "ja": "{SadA}っていうか、今どき{SadB}誰にそんなことができるっていうの？",
+      "status": "Machine"
+    },
+    {
+      "id": 358842431,
+      "src": "63ab7fb50dca",
+      "ja": "{SadA}何もかも、クソみたいにめちゃくちゃなのに。",
+      "status": "Machine"
+    },
+    {
+      "id": 358842432,
+      "src": "c7ef8ca11ab3",
+      "ja": "{ThinkingA}……あの人の子じゃないんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358842434,
+      "src": "dd92d519c3aa",
+      "ja": "{SadC}ばれたら、{SadCX}あたし、殺される。",
+      "status": "Machine"
+    },
+    {
+      "id": 358842435,
+      "src": "feccfc7b37fc",
+      "ja": "{ThinkingA}こんな小さな子に相談してるなんて、信じらんないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358842436,
+      "src": "e5ef4c30f6fa",
+      "ja": "{SadA}でも、もう何があっても変じゃないか。",
+      "status": "Machine"
+    },
+    {
+      "id": 358842440,
+      "src": "948b128f4be4",
+      "ja": "{ThinkingA}あの人は、殺したりなんかしないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358842441,
+      "src": "5c391bbe4589",
+      "ja": "{FearA}わたしなら、何も言わない。",
+      "status": "Machine"
+    },
+    {
+      "id": 358842442,
+      "src": "ef442b398e21",
+      "ja": "{FearA}わからない……",
+      "status": "Machine"
+    },
+    {
+      "id": 358842443,
+      "src": "1e88aadb1c77",
+      "ja": "わかるんだよ。{SadA}ずっと子どもを作ろうとしてたのに。それで――それから……",
+      "status": "Machine"
+    },
+    {
+      "id": 358842444,
+      "src": "a6a25b248c31",
+      "ja": "{ThinkingA}でも、ど――どうしてわかるの？",
+      "status": "Machine"
+    },
+    {
+      "id": 358842445,
+      "src": "84d7f799742f",
+      "ja": "{ThinkingA}じゃあ、誰の子なの？",
+      "status": "Machine"
+    },
+    {
+      "id": 358842446,
+      "src": "82ea749ad511",
+      "ja": "{ThinkingB}どうしてわたしに話すの？",
+      "status": "Machine"
+    },
+    {
+      "id": 358842447,
+      "src": "2d8a2e2f3cbe",
+      "ja": "{SadA}あんたを信じてるから。{SadB}なんでだかね。{SadA}それに、あんたも秘密をいくつか抱えてきたんだろうって、わかるし。",
+      "status": "Machine"
+    },
+    {
+      "id": 358842448,
+      "src": "23ab30b63065",
+      "ja": "{SadB}だよね。あたしもだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358842449,
+      "src": "5a2538dfc2d6",
+      "ja": "{SadA}わからない。",
+      "status": "Machine"
+    },
+    {
+      "id": 358842454,
+      "src": "a0ec4ef7f4f3",
+      "ja": "{SadA}できると思うよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358842455,
+      "src": "f2143da24e52",
+      "ja": "{ThinkingA}なんでわかるのさ？",
+      "status": "Machine"
+    },
+    {
+      "id": 358842456,
+      "src": "0379458720a0",
+      "ja": "{Normal}だって、わたしはこうして生きてるでしょ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358842457,
+      "src": "bb73f3913f7e",
+      "ja": "{SadA}ごめん。",
+      "status": "Machine"
+    },
+    {
+      "id": 358842461,
+      "src": "933f1073f3c3",
+      "ja": "{FearA}ああ、そんな。{FearC}なんてこった。",
+      "status": "Machine"
+    },
+    {
+      "id": 358842462,
+      "src": "9b29abd0af49",
+      "ja": "{FearB}ちくしょう……おい、{ThinkingB}ニック、{AngryA}黙れって言ってんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358842463,
+      "src": "7ef87f8a1ff1",
+      "ja": "{FearC}無理だよ。{FearB}無理なんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358842464,
+      "src": "a06bb8dd057e",
+      "ja": "{AngryA}頼むから、{ThinkingA}全部台無しにすんじゃねえぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358842465,
+      "src": "edaf49b464a4",
+      "ja": "{FearB}台無し？\u3000{SadCX}もう終わってんだよ。{SadC}ウォルターに話さなきゃ、ルーク。",
+      "status": "Machine"
+    },
+    {
+      "id": 358842466,
+      "src": "de78c65e7113",
+      "ja": "{SurpriseB}何だって？\u3000{AngryA}だめだ！\u3000お前……{ThinkingB}おい、ニック、それだけはだめだ。{AngryA}頭がイカれちまったのか？",
+      "status": "Machine"
+    },
+    {
+      "id": 358842467,
+      "src": "224b9594dff7",
+      "ja": "{FearA}話さなきゃだめなんだ。{SadA}こんなこと抱えたまま生きていけねえよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358842468,
+      "src": "4510958150bc",
+      "ja": "{FearA}わかった、{SurpriseA}言いたいことはわかる。{SadA}でも……{FearB}クソッ、なあ、{FearA}あの人が何をするかわかってんのか？",
+      "status": "Machine"
+    },
+    {
+      "id": 358842469,
+      "src": "812032991fbc",
+      "ja": "{ThinkingB}何かするなんて、{ThinkingA}わかんねえだろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358842470,
+      "src": "5f5ce5924a00",
+      "ja": "{AngryA}冗談だろ？\u3000{ThinkingB}ニック、お前は{AngryA}あの人の友達を{SurpriseA}撃ったんだぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358842471,
+      "src": "a1487bce0536",
+      "ja": "{ThinkingB}いいか、クレム、とにかく……{SadA}あれを頼む。いいな？\u3000{ThinkingB}行こうぜ、ニック。{ThinkingA}ビールか何か探しに行こう。",
+      "status": "Machine"
+    },
+    {
+      "id": 358842472,
+      "src": "c8ec0d107bc9",
+      "ja": "{SadA}ウォルターに話したほうがいいよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358842473,
+      "src": "41af8495f667",
+      "ja": "{SadB}ああ。そうだよな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358842474,
+      "src": "5cf6a768141b",
+      "ja": "{ThinkingB}ニック、{FearB}警告しとくぞ。こんなの{FearA}自殺行為もいいとこだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358842475,
+      "src": "912934c0160d",
+      "ja": "{ThinkingA}覚悟の上だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358842476,
+      "src": "874989f642ad",
+      "ja": "{AngryA}まったく、{SadA}勘弁してくれよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358842477,
+      "src": "979410bc5e37",
+      "ja": "{SadB}ルークの言うとおりだよ。{SadA}話しちゃだめ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358842478,
+      "src": "28c7745a60e0",
+      "ja": "{SadA}この子の言うことを聞けよ、な？\u3000{ThinkingB}正気の沙汰じゃねえって。",
+      "status": "Machine"
+    },
+    {
+      "id": 358842479,
+      "src": "f0547228d332",
+      "ja": "{FearA}どっちにしても危ないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358842480,
+      "src": "347e88c9c4c6",
+      "ja": "{ThinkingB}そのとおりだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358842481,
+      "src": "efcc285a9164",
+      "ja": "{ThinkingA}やらなきゃならねえんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358842487,
+      "src": "69730725def2",
+      "ja": "［写真を見せる］",
+      "status": "Machine"
+    },
+    {
+      "id": 358842530,
+      "src": "47b2e310462f",
+      "ja": "{ThinkingA}ほら、何かおかしいと思ってさ、{Normal}サリタに、あの人たちの友達のことを聞いてみたんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358842531,
+      "src": "b4af6551f8f8",
+      "ja": "{FearA}で、その人がまだ戻らないって、みんな心配してる。",
+      "status": "Machine"
+    },
+    {
+      "id": 358842533,
+      "src": "b7c22b0064ea",
+      "ja": "{FearB}どうしよう？",
+      "status": "Machine"
+    },
+    {
+      "id": 358842534,
+      "src": "25eb426e6e87",
+      "ja": "{FearA}わかんねえよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358842536,
+      "src": "efd65b0e98f6",
+      "ja": "{FearA}クソッ。……{AngryA}クソッ、ニックの奴。",
+      "status": "Machine"
+    },
+    {
+      "id": 358842537,
+      "src": "3e46e3555b9c",
+      "ja": "{FearB}ニックはどこ？",
+      "status": "Machine"
+    },
+    {
+      "id": 358842538,
+      "src": "25eb426e6e87",
+      "ja": "{FearA}わかんねえよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358842551,
+      "src": "fecfebc9c689",
+      "ja": "うん、とっくに気づいてた。",
+      "status": "Machine"
+    },
+    {
+      "id": 358842552,
+      "src": "6f41e1dc0f55",
+      "ja": "{FearA}橋の上にいたあの男は、ウォルターの友達だったんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358842553,
+      "src": "409979ee9835",
+      "ja": "なんてこった。もう耐えられねえ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358842554,
+      "src": "aae31cb0e78d",
+      "ja": "何も言わないで。",
+      "status": "Machine"
+    },
+    {
+      "id": 358842557,
+      "src": "9a1c15d2bfa4",
+      "ja": "もう気づいてた。",
+      "status": "Machine"
+    },
+    {
+      "id": 358842558,
+      "src": "d469b0da39f9",
+      "ja": "ウォルターに話したほうがいい。",
+      "status": "Machine"
+    },
+    {
+      "id": 358842559,
+      "src": "0bcc9c5539ce",
+      "ja": "何でもない。忘れて。",
+      "status": "Machine"
+    },
+    {
+      "id": 358842560,
+      "src": "347a0c7a776d",
+      "ja": "いいか、クレム、とにかく……{SadA}あれを頼む。いいな？",
+      "status": "Machine"
+    },
+    {
+      "id": 358842562,
+      "src": "2186cfdd8d5e",
+      "ja": "クレメンタイン。",
+      "status": "Machine"
+    },
+    {
+      "id": 358842563,
+      "src": "255db62f76f8",
+      "ja": "ルーク……？",
+      "status": "Machine"
+    }
+  ]
+}

@@ -1,0 +1,1123 @@
+{
+  "schema": 1,
+  "set": "WalkingDead202",
+  "landb": "env_lakebridgeapproach_english.landb",
+  "entries": [
+    {
+      "id": 358760449,
+      "src": "352cc6a1310d",
+      "ja": "{Normal}とにかく、{SadA}レベッカに聞いてみな、な？\u3000俺は{HappyB}その話に{SadA}巻き込まれたくねえんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358760450,
+      "src": "d6c8591aed48",
+      "ja": "{Normal}もう{ThinkingA}五日だよ。なんで{ThinkingB}カーヴァーは、まだ追いかけてくるの？",
+      "status": "Machine"
+    },
+    {
+      "id": 358760451,
+      "src": "baed53ccf0ad",
+      "ja": "{ThinkingA}この世で一番{Normal}大事なものって何だと思う？",
+      "status": "Machine"
+    },
+    {
+      "id": 358760452,
+      "src": "4a9ff5335bf1",
+      "ja": "ならず者の連中だってそうさ。{ThinkingA}あいつらが欲しがってるものは何だと思う？",
+      "status": "Machine"
+    },
+    {
+      "id": 358760453,
+      "src": "d80c07e69b96",
+      "ja": "{Normal}誰もが欲しがるものは何だ？",
+      "status": "Machine"
+    },
+    {
+      "id": 358760454,
+      "src": "c048009a635e",
+      "ja": "{ThinkingB}信じられる人間がいなきゃ、外の世界は厳しいからな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358760455,
+      "src": "842242a2f687",
+      "ja": "{SadA}家族。",
+      "status": "Machine"
+    },
+    {
+      "id": 358760456,
+      "src": "c8d081c7b624",
+      "ja": "{ThinkingA}惜しいな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358760457,
+      "src": "06734880fd51",
+      "ja": "{ThinkingB}安全？",
+      "status": "Machine"
+    },
+    {
+      "id": 358760460,
+      "src": "a65e902afcce",
+      "ja": "{ThinkingB}いいか、男が{Normal}何百マイル歩いてでも取り戻したいものって、何だ？",
+      "status": "Machine"
+    },
+    {
+      "id": 358760461,
+      "src": "ede5170eb188",
+      "ja": "{ThinkingA}そこらで簡単に見つかるもんじゃねえ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358760462,
+      "src": "a65e902afcce",
+      "ja": "{ThinkingB}いいか、男が{Normal}何百マイル歩いてでも取り戻したいものって、何だ？",
+      "status": "Machine"
+    },
+    {
+      "id": 358760463,
+      "src": "ede5170eb188",
+      "ja": "{ThinkingA}そこらで簡単に見つかるもんじゃねえ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358760464,
+      "src": "acc2f882049e",
+      "ja": "レベッカは{SadB}カーヴァーのこと、信用してないみたいだけど。",
+      "status": "Machine"
+    },
+    {
+      "id": 358760465,
+      "src": "c048009a635e",
+      "ja": "{ThinkingB}信じられる人間がいなきゃ、外の世界は厳しいからな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358760466,
+      "src": "842242a2f687",
+      "ja": "{SadA}家族。",
+      "status": "Machine"
+    },
+    {
+      "id": 358760467,
+      "src": "acc2f882049e",
+      "ja": "レベッカは{SadB}カーヴァーのこと、信用してないみたいだけど。",
+      "status": "Machine"
+    },
+    {
+      "id": 358760488,
+      "src": "c8d081c7b624",
+      "ja": "{ThinkingA}惜しいな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358760504,
+      "src": "06734880fd51",
+      "ja": "{ThinkingB}安全？",
+      "status": "Machine"
+    },
+    {
+      "id": 358760505,
+      "src": "2cb23e898a0c",
+      "ja": "{AngryA}もう{SadA}降参。",
+      "status": "Machine"
+    },
+    {
+      "id": 358760521,
+      "src": "c676b6eefee2",
+      "ja": "{Body-tense}{ThinkingB}うーん。",
+      "status": "Machine"
+    },
+    {
+      "id": 358760522,
+      "src": "de5ccb3c34fb",
+      "ja": "{AngryA}大きいほうは、わたしがやる。",
+      "status": "Machine"
+    },
+    {
+      "id": 358760523,
+      "src": "1d452dcd32e1",
+      "ja": "{SadB}おいおい、お前に度胸があるのは知ってるけどさ、{SurpriseB}正気か？",
+      "status": "Machine"
+    },
+    {
+      "id": 358760525,
+      "src": "019e32ecfa8e",
+      "ja": "{DisgustB}とにかく、作戦どおりにいこう、な？",
+      "status": "Machine"
+    },
+    {
+      "id": 358760526,
+      "src": "d42392388587",
+      "ja": "{ThinkingA}そうかもね。",
+      "status": "Machine"
+    },
+    {
+      "id": 358760527,
+      "src": "153821cebe54",
+      "ja": "{ThinkingA}わかった。小さいほうをやる。",
+      "status": "Machine"
+    },
+    {
+      "id": 358760528,
+      "src": "a154a9232fad",
+      "ja": "{Body-tense}{ThinkingA}でかいのは俺がやる。{ThinkingB}お前はチビのほうだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358760529,
+      "src": "dabb910f21b8",
+      "ja": "{SadB}銃が使えりゃいいんだけどな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358760531,
+      "src": "fb0653e8ce45",
+      "ja": "{ThinkingB}どうだろうな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358760532,
+      "src": "da706d6dac51",
+      "ja": "{Body-tense}{ThinkingB}撃つわけにはいかねえ。音がでかすぎる。",
+      "status": "Machine"
+    },
+    {
+      "id": 358760533,
+      "src": "b6d1a40a0908",
+      "ja": "{ThinkingA}でも、二体だけだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358760538,
+      "src": "59ea99f140f8",
+      "ja": "{Body-tense}{FearA}みんなを呼んだほうがいいよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358760539,
+      "src": "bf70cfb61a14",
+      "ja": "{Body-tense}{Normal}言いたいことはわかる。けど、{SadB}どっちにしろ、この橋は渡らなきゃならねえんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358760540,
+      "src": "afa212c9f9a2",
+      "ja": "{FearA}大丈夫かな、これ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358760541,
+      "src": "be2970695022",
+      "ja": "{SadB}おいおい、平気だって。{HappyB}楽しいぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358760542,
+      "src": "5c2a0c2b619e",
+      "ja": "{FearB}楽しい？\u3000{AngryB}これのどこが楽しいの？",
+      "status": "Machine"
+    },
+    {
+      "id": 358760543,
+      "src": "b8835a857707",
+      "ja": "{Normal}よし。{HappyA}やろう。",
+      "status": "Machine"
+    },
+    {
+      "id": 358760544,
+      "src": "dba2cd661759",
+      "ja": "{ThinkingB}頼むよ、ここは協力してくれって。",
+      "status": "Machine"
+    },
+    {
+      "id": 358760545,
+      "src": "7ea1d6342355",
+      "ja": "{Body-tense}{HappyA}俺たちならやれると思う。",
+      "status": "Machine"
+    },
+    {
+      "id": 358760546,
+      "src": "50640be2ffbf",
+      "ja": "{Body-tense}{FearA}どう思う？",
+      "status": "Machine"
+    },
+    {
+      "id": 358760547,
+      "src": "192ab8ccd6a5",
+      "ja": "{Body-tense}{HappyB}やっつけよう。",
+      "status": "Machine"
+    },
+    {
+      "id": 358760548,
+      "src": "b4242e7a9989",
+      "ja": "{Body-tense}{HappyA}そうこなくっちゃ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358760552,
+      "src": "9697840b8997",
+      "ja": "{Body-B}{ThinkingB}ちょっと待ってくれ。全員で{ThinkingA}あの橋を一気に駆け抜けるわけにはいかねえだろ？\u3000橋の上で{Body-C}{AngryB}見つかったら、逃げ場がなくなる。",
+      "status": "Machine"
+    },
+    {
+      "id": 358760553,
+      "src": "a9bb3bf9e641",
+      "ja": "{Body-C}{SadB}まあ、{Body-HandsUp}引き返せばいいさ。{Body-C}ヤバくなったらな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358760554,
+      "src": "4ea7e965fea2",
+      "ja": "{AngryA}{Body-leftHandHip}一行を{AngryB}分けるのが、いい考えだと思うのか？",
+      "status": "Machine"
+    },
+    {
+      "id": 358760555,
+      "src": "433abfef25a3",
+      "ja": "{Body-LeanRight}{HappyA}いい考えだなんて{Body-LeanBack}言ってねえよ。でも、{ThinkingA}全員をいっぺんに危険にさらすよりはましだろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358760556,
+      "src": "34de26daf37b",
+      "ja": "{Body-Pockets}{ThinkingA}ここからじゃ、援護するのはきついぜ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358760557,
+      "src": "39037a4c6bea",
+      "ja": "{Normal}{Body-X}クレメンタインはここに残るべきだ。{DisgustA}この子は……",
+      "status": "Machine"
+    },
+    {
+      "id": 358760558,
+      "src": "ac82173417a1",
+      "ja": "{SurpriseA}もう{DisgustB}巻き込まれてるみたいだけど。",
+      "status": "Machine"
+    },
+    {
+      "id": 358760559,
+      "src": "d83696153321",
+      "ja": "{SadA}レベッカを怒らせたくないし。",
+      "status": "Machine"
+    },
+    {
+      "id": 358760560,
+      "src": "00988f2f6ebd",
+      "ja": "{SadB}俺もだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358760561,
+      "src": "f568ef860306",
+      "ja": "{SadB}その気持ち、わかるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358760562,
+      "src": "82ba32835f40",
+      "ja": "{SadB}ああ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358760563,
+      "src": "ecb5a2605c06",
+      "ja": "{SadB}まったくだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358760564,
+      "src": "68e64abd5059",
+      "ja": "{SadA}後悔するようなこともしてきた。",
+      "status": "Machine"
+    },
+    {
+      "id": 358760565,
+      "src": "92f3c3edbe30",
+      "ja": "{SadB}誰だって過ちは犯してる。",
+      "status": "Machine"
+    },
+    {
+      "id": 358760566,
+      "src": "1f5a97aa778e",
+      "ja": "{Body-C}{DisgustA}この子が{Body-X}何だって？",
+      "status": "Machine"
+    },
+    {
+      "id": 358760567,
+      "src": "8d8ee8f5bd5d",
+      "ja": "{Body-X}{AngryA}まだ小さな女の子なんだぞ、ルーク。",
+      "status": "Machine"
+    },
+    {
+      "id": 358760568,
+      "src": "48a0d5d1987d",
+      "ja": "{Body-X}{DisgustA}頼りになる{AngryB}小さな女の子だよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358760569,
+      "src": "f9f539ebeadf",
+      "ja": "{Body-X}{AngryB}ほらな？\u3000{HappyA}問題なしだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358760570,
+      "src": "9e62a258fed3",
+      "ja": "{Body-A}{DisgustB}わたし、できるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358760572,
+      "src": "8f98eee220ec",
+      "ja": "{AngryC}君こそ、{AngryCX}私の娘でなくて{AngryC}運がよかったな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358760573,
+      "src": "b8c1c8f625a9",
+      "ja": "{Body-A}{AngryB}カルロスは{Body-fists}わたしのパパじゃないでしょ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358760574,
+      "src": "917ed0a47e7e",
+      "ja": "{Body-X}{Normal}頼むよ、{HappyB}ちょっとした偵察くらい、お前ならできるだろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358760575,
+      "src": "0fa5b63977d9",
+      "ja": "{Body-X}{ThinkingA}うーん……{ThinkingB}いや、それはねえな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358760576,
+      "src": "1cc8a7ccda8b",
+      "ja": "{Body-A}わたし、{Body-back}ここに残ったほうがいいかも。",
+      "status": "Machine"
+    },
+    {
+      "id": 358760577,
+      "src": "b62d5ecc0c4b",
+      "ja": "{Body-X}{AngryA}この子ならできる。{AngryB}いいな？",
+      "status": "Machine"
+    },
+    {
+      "id": 358760578,
+      "src": "ce5615eee9ad",
+      "ja": "{ThinkingB}さあ、行こう。",
+      "status": "Machine"
+    },
+    {
+      "id": 358760579,
+      "src": "48066fb52a78",
+      "ja": "{Body-HandsUp}{SurpriseA}ああ、そうかい。あんたが{DisgustA}{Body-C}何か気に入ったことなんて、あったっけな、カルロス？",
+      "status": "Machine"
+    },
+    {
+      "id": 358760580,
+      "src": "08e8f6a47158",
+      "ja": "俺も行けるぜ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358760581,
+      "src": "5b24a47d5eac",
+      "ja": "{ThinkingB}お前はみんなと残ってろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358760582,
+      "src": "7853053790bc",
+      "ja": "{Body-X}{AngryB}きっと{Body-HandsUp}うまくいく。な？\u300010分したら、{Body-LeanRight}みんなに合図を送る。{Normal}向こう岸の明かりを見ててくれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358760583,
+      "src": "cf261cbccb80",
+      "ja": "{AngryA}気に入らないな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358760586,
+      "src": "787c724d9546",
+      "ja": "{Normal}なあ、えっと、{SadA}さっきは悪かったな。ただ、{SadB}どうしてもお前の目が必要でさ。今のニックには、靴ひもを結ばせるのも不安なんだ。{ThinkingA}みんな、{ThinkingB}カーヴァーの件で、まだピリピリしてるだけさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358760593,
+      "src": "09ab6af34337",
+      "ja": "{SadA}おいおい。クレム、{ThinkingB}家族だよ。信じられる人間がいなきゃ、外の世界は厳しいからな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358760596,
+      "src": "00ff0c42b398",
+      "ja": "{Body-LeanRight}{Normal}何か見えるか？",
+      "status": "Machine"
+    },
+    {
+      "id": 358760597,
+      "src": "985c08967a8b",
+      "ja": "{ThinkingB}うん、たぶん。",
+      "status": "Machine"
+    },
+    {
+      "id": 358760598,
+      "src": "6a821d952b4a",
+      "ja": "{ThinkingA}橋がある。",
+      "status": "Machine"
+    },
+    {
+      "id": 358760599,
+      "src": "0460f2affd71",
+      "ja": "{ThinkingA}で、渡れそうか？",
+      "status": "Machine"
+    },
+    {
+      "id": 358760600,
+      "src": "f7e3ad952e37",
+      "ja": "{Normal}よし。",
+      "status": "Machine"
+    },
+    {
+      "id": 358760601,
+      "src": "80a6837b4774",
+      "ja": "{ThinkingB}どんな感じだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 358760602,
+      "src": "7fda3792baf1",
+      "ja": "{ThinkingA}山の上に{ThinkingB}建物がある。",
+      "status": "Machine"
+    },
+    {
+      "id": 358760603,
+      "src": "65e4939a1088",
+      "ja": "{ThinkingB}リフトみたいなのもある。",
+      "status": "Machine"
+    },
+    {
+      "id": 358760604,
+      "src": "99bfc91a35c0",
+      "ja": "{Body-LeanBack}{HappyA}クレムと俺で、低い姿勢でゆっくり渡って、{Body-C}{HappyB}向こう側で誰も待ち構えてないか確かめてくる。",
+      "status": "Machine"
+    },
+    {
+      "id": 358760605,
+      "src": "391c2ade6e5d",
+      "ja": "{Body-X}{Normal}あの橋を{DisgustA}渡るしかない。行こう。",
+      "status": "Machine"
+    },
+    {
+      "id": 358760606,
+      "src": "19670ee94d7b",
+      "ja": "{Body-leftHandPocket}{DisgustA}で、どうするつもりだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 358760626,
+      "src": "13f94bbc0d6d",
+      "ja": "{HappyA}食べ物。",
+      "status": "Machine"
+    },
+    {
+      "id": 358760627,
+      "src": "30b7e5a1e57d",
+      "ja": "{HappyA}ハズレ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358760628,
+      "src": "13f94bbc0d6d",
+      "ja": "{HappyA}食べ物。",
+      "status": "Machine"
+    },
+    {
+      "id": 358760629,
+      "src": "30b7e5a1e57d",
+      "ja": "{HappyA}ハズレ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358760632,
+      "src": "6aa5f3d4d44e",
+      "ja": "{SadB}他人の過去を、{Normal}俺がとやかく言う筋合いじゃねえだろ？",
+      "status": "Machine"
+    },
+    {
+      "id": 358760633,
+      "src": "02787911fe48",
+      "ja": "{ThinkingA}たぶんな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358760634,
+      "src": "25a9812d1fb0",
+      "ja": "{HappyA}大丈夫そうだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358760635,
+      "src": "57daf043cf48",
+      "ja": "{SurpriseA}大きいよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358760639,
+      "src": "dc40a8429058",
+      "ja": "{Body-C}{SurpriseA}チェアリフト？\u3000{Normal}{Body-leanRight}じゃあ、あのスキー場だな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358760641,
+      "src": "2d8164542890",
+      "ja": "{Normal}スキーって、{SadA}したことない。",
+      "status": "Machine"
+    },
+    {
+      "id": 358760642,
+      "src": "67b312d734b3",
+      "ja": "{AngryA}{Body-back}よかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 358760646,
+      "src": "5c8f8c6167c3",
+      "ja": "{Body-pockets}{HappyC}ベックと一度行ったことがあるぜ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358760647,
+      "src": "f3f25700cacd",
+      "ja": "{Body-straight}{HappyB}散々だったけどね。",
+      "status": "Machine"
+    },
+    {
+      "id": 358760650,
+      "src": "ada30824aa06",
+      "ja": "{ThinkingB}一晩過ごすには、{Normal}よさそうな場所だな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358760652,
+      "src": "597bc7c1cbe8",
+      "ja": "{Body-C}{HappyA}ああ。でも……なあ、{Body-leftHandHip}向こうに誰がいるか、{AngryB}全然わからねえだろ。よし、俺が{Body-LeanRight}{Normal}こっそり渡って、安全を確かめてくる。みんなを連れていくのは、それからだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358760653,
+      "src": "7c6f44f7eaea",
+      "ja": "{Normal}{Body-leanRight}湖を{AngryA}回り込んでいては、時間がかかりすぎる。",
+      "status": "Machine"
+    },
+    {
+      "id": 358760654,
+      "src": "dad74166236f",
+      "ja": "{Normal}準備はいいか？",
+      "status": "Machine"
+    },
+    {
+      "id": 358760655,
+      "src": "6173e24e41b8",
+      "ja": "{FearA}痛っ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358760656,
+      "src": "c8005e6a5bf9",
+      "ja": "{HappyB}よくやった。",
+      "status": "Machine"
+    },
+    {
+      "id": 358760657,
+      "src": "8405309ee077",
+      "ja": "{Body-leanBack}{SurpriseB}マジかよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358760658,
+      "src": "f187587c0f95",
+      "ja": "{Body-C}{ThinkingA}いいか……{ThinkingB}二度とあんな真似はするなよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358760659,
+      "src": "8b742c36f3da",
+      "ja": "うん……",
+      "status": "Machine"
+    },
+    {
+      "id": 358760665,
+      "src": "34662456583a",
+      "ja": "{SurpriseC}うおっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 358760666,
+      "src": "1821dc4fe069",
+      "ja": "クレメンタイン、危ない！",
+      "status": "Machine"
+    },
+    {
+      "id": 358760669,
+      "src": "18b000f26844",
+      "ja": "{Normal}ほら。思いきり引っぱれば、抜けるはずだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358760672,
+      "src": "968b77380470",
+      "ja": "{Body-C}{ThinkingA}よし、作戦変更だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358760673,
+      "src": "42bbfaed071d",
+      "ja": "{Body-tense}{SurpriseA}おい、何してんだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 358760678,
+      "src": "8467794c7557",
+      "ja": "ナイスショット！",
+      "status": "Machine"
+    },
+    {
+      "id": 358760679,
+      "src": "34662456583a",
+      "ja": "{SurpriseC}うおっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 358760680,
+      "src": "62e2532cb43e",
+      "ja": "{Body-tense}{FearA}クレム、気をつけろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358760693,
+      "src": "6d72da62c13a",
+      "ja": "{Body-X}{SurpriseA}だってさ、自分で腕を縫えるくらいなんだぜ。{Normal}橋を渡るくらい、わけねえよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358760694,
+      "src": "e74329b5a0cc",
+      "ja": "{Body-Pockets}{Normal}一理あるな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358760712,
+      "src": "3892e10346fd",
+      "ja": "橋",
+      "status": "Machine"
+    },
+    {
+      "id": 358760713,
+      "src": "871eee33f78a",
+      "ja": "リフト",
+      "status": "Machine"
+    },
+    {
+      "id": 358760714,
+      "src": "3aff330b7542",
+      "ja": "ロッジ",
+      "status": "Machine"
+    },
+    {
+      "id": 358760715,
+      "src": "2c263a57e460",
+      "ja": "ウォーカーの胴体",
+      "status": "Machine"
+    },
+    {
+      "id": 358760716,
+      "src": "923daa5d6056",
+      "ja": "背の高いウォーカーの頭",
+      "status": "Machine"
+    },
+    {
+      "id": 358760717,
+      "src": "7a86e81774d2",
+      "ja": "背の高いウォーカーの脚",
+      "status": "Machine"
+    },
+    {
+      "id": 358760719,
+      "src": "6755fb53dec9",
+      "ja": "引き抜く",
+      "status": "Machine"
+    },
+    {
+      "id": 358760721,
+      "src": "c157cbf647f5",
+      "ja": "ハンマー",
+      "status": "Machine"
+    },
+    {
+      "id": 358760722,
+      "src": "c157cbf647f5",
+      "ja": "ハンマー",
+      "status": "Machine"
+    },
+    {
+      "id": 358760723,
+      "src": "6755fb53dec9",
+      "ja": "引き抜く",
+      "status": "Machine"
+    },
+    {
+      "id": 358760724,
+      "src": "6755fb53dec9",
+      "ja": "引き抜く",
+      "status": "Machine"
+    },
+    {
+      "id": 358760725,
+      "src": "6755fb53dec9",
+      "ja": "引き抜く",
+      "status": "Machine"
+    },
+    {
+      "id": 358760726,
+      "src": "34662456583a",
+      "ja": "{SurpriseC}うおっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 358760727,
+      "src": "8467794c7557",
+      "ja": "ナイスショット！",
+      "status": "Machine"
+    },
+    {
+      "id": 358760733,
+      "src": "a65e902afcce",
+      "ja": "{ThinkingB}いいか、男が{Normal}何百マイル歩いてでも取り戻したいものって、何だ？",
+      "status": "Machine"
+    },
+    {
+      "id": 358760734,
+      "src": "ede5170eb188",
+      "ja": "{ThinkingA}そこらで簡単に見つかるもんじゃねえ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358760735,
+      "src": "2cb23e898a0c",
+      "ja": "{AngryA}もう{SadA}降参。",
+      "status": "Machine"
+    },
+    {
+      "id": 358760736,
+      "src": "09ab6af34337",
+      "ja": "{SadA}おいおい。クレム、{ThinkingB}家族だよ。信じられる人間がいなきゃ、外の世界は厳しいからな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358760737,
+      "src": "acc2f882049e",
+      "ja": "レベッカは{SadB}カーヴァーのこと、信用してないみたいだけど。",
+      "status": "Machine"
+    },
+    {
+      "id": 358760738,
+      "src": "09ab6af34337",
+      "ja": "{SadA}おいおい。クレム、{ThinkingB}家族だよ。信じられる人間がいなきゃ、外の世界は厳しいからな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358760739,
+      "src": "acc2f882049e",
+      "ja": "レベッカは{SadB}カーヴァーのこと、信用してないみたいだけど。",
+      "status": "Machine"
+    },
+    {
+      "id": 358760740,
+      "src": "2cb23e898a0c",
+      "ja": "{AngryA}もう{SadA}降参。",
+      "status": "Machine"
+    },
+    {
+      "id": 358760741,
+      "src": "09ab6af34337",
+      "ja": "{SadA}おいおい。クレム、{ThinkingB}家族だよ。信じられる人間がいなきゃ、外の世界は厳しいからな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358760742,
+      "src": "acc2f882049e",
+      "ja": "レベッカは{SadB}カーヴァーのこと、信用してないみたいだけど。",
+      "status": "Machine"
+    },
+    {
+      "id": 358760743,
+      "src": "842242a2f687",
+      "ja": "{SadA}家族。",
+      "status": "Machine"
+    },
+    {
+      "id": 358760744,
+      "src": "c048009a635e",
+      "ja": "{ThinkingB}信じられる人間がいなきゃ、外の世界は厳しいからな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358760745,
+      "src": "acc2f882049e",
+      "ja": "レベッカは{SadB}カーヴァーのこと、信用してないみたいだけど。",
+      "status": "Machine"
+    },
+    {
+      "id": 358760746,
+      "src": "acc2f882049e",
+      "ja": "レベッカは{SadB}カーヴァーのこと、信用してないみたいだけど。",
+      "status": "Machine"
+    },
+    {
+      "id": 358760747,
+      "src": "09ab6af34337",
+      "ja": "{SadA}おいおい。クレム、{ThinkingB}家族だよ。信じられる人間がいなきゃ、外の世界は厳しいからな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358760749,
+      "src": "09ab6af34337",
+      "ja": "{SadA}おいおい。クレム、{ThinkingB}家族だよ。信じられる人間がいなきゃ、外の世界は厳しいからな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358760751,
+      "src": "09ab6af34337",
+      "ja": "{SadA}おいおい。クレム、{ThinkingB}家族だよ。信じられる人間がいなきゃ、外の世界は厳しいからな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358760752,
+      "src": "09ab6af34337",
+      "ja": "{SadA}おいおい。クレム、{ThinkingB}家族だよ。信じられる人間がいなきゃ、外の世界は厳しいからな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358760753,
+      "src": "acc2f882049e",
+      "ja": "レベッカは{SadB}カーヴァーのこと、信用してないみたいだけど。",
+      "status": "Machine"
+    },
+    {
+      "id": 358760754,
+      "src": "c8d081c7b624",
+      "ja": "{ThinkingA}惜しいな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358760755,
+      "src": "06734880fd51",
+      "ja": "{ThinkingB}安全？",
+      "status": "Machine"
+    },
+    {
+      "id": 358760756,
+      "src": "acc2f882049e",
+      "ja": "レベッカは{SadB}カーヴァーのこと、信用してないみたいだけど。",
+      "status": "Machine"
+    },
+    {
+      "id": 358760757,
+      "src": "09ab6af34337",
+      "ja": "{SadA}おいおい。クレム、{ThinkingB}家族だよ。信じられる人間がいなきゃ、外の世界は厳しいからな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358760758,
+      "src": "30b7e5a1e57d",
+      "ja": "{HappyA}ハズレ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358760759,
+      "src": "13f94bbc0d6d",
+      "ja": "{HappyA}食べ物。",
+      "status": "Machine"
+    },
+    {
+      "id": 358760760,
+      "src": "842242a2f687",
+      "ja": "{SadA}家族。",
+      "status": "Machine"
+    },
+    {
+      "id": 358760761,
+      "src": "acc2f882049e",
+      "ja": "レベッカは{SadB}カーヴァーのこと、信用してないみたいだけど。",
+      "status": "Machine"
+    },
+    {
+      "id": 358760762,
+      "src": "c048009a635e",
+      "ja": "{ThinkingB}信じられる人間がいなきゃ、外の世界は厳しいからな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358760763,
+      "src": "09ab6af34337",
+      "ja": "{SadA}おいおい。クレム、{ThinkingB}家族だよ。信じられる人間がいなきゃ、外の世界は厳しいからな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358760767,
+      "src": "896e1b98b370",
+      "ja": "{AngryC}わかってる。{AngryB}前にもやったの、覚えてない？\u3000{AngryA}物置でさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358760777,
+      "src": "909acfe14a2f",
+      "ja": "何か見えてくれなきゃ困るぜ。ったく、もうまる一週間も歩きどおしだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358760779,
+      "src": "ee2462ece9ca",
+      "ja": "どこかで、雨風をしのげる場所を見つけなければ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358760780,
+      "src": "d30735b8901d",
+      "ja": "ほら、これを食え、ベック。",
+      "status": "Machine"
+    },
+    {
+      "id": 358760782,
+      "src": "faf88b87dd9a",
+      "ja": "体力をつけとかねえとな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358760783,
+      "src": "236a03856452",
+      "ja": "でも、食べ物はもうほとんどないんだよ。取っておかなきゃ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358760784,
+      "src": "d230eba07653",
+      "ja": "橋のそばに小さな家がある。",
+      "status": "Machine"
+    },
+    {
+      "id": 358760785,
+      "src": "138cfdfb34d3",
+      "ja": "どのくらいの大きさだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 358760786,
+      "src": "8501a720b6b9",
+      "ja": "かなり小さいよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358760788,
+      "src": "5a954308156b",
+      "ja": "俺は平気だって、ルーク。",
+      "status": "Machine"
+    },
+    {
+      "id": 358760789,
+      "src": "57a26181cecb",
+      "ja": "何かあったら、俺が援護してやるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358760790,
+      "src": "896e1b98b370",
+      "ja": "{AngryC}わかってる。{AngryB}前にもやったの、覚えてない？\u3000{AngryA}物置でさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358760791,
+      "src": "7b5c7a762323",
+      "ja": "管理小屋",
+      "status": "Machine"
+    },
+    {
+      "id": 358760792,
+      "src": "092494c0f91a",
+      "ja": "5日後",
+      "status": "Machine"
+    },
+    {
+      "id": 358760793,
+      "src": "c77ca5b12578",
+      "ja": "食べ物？",
+      "status": "Machine"
+    },
+    {
+      "id": 358760794,
+      "src": "ae1429fcd836",
+      "ja": "家族？",
+      "status": "Machine"
+    },
+    {
+      "id": 358760795,
+      "src": "c77ca5b12578",
+      "ja": "食べ物？",
+      "status": "Machine"
+    },
+    {
+      "id": 358760796,
+      "src": "ae1429fcd836",
+      "ja": "家族？",
+      "status": "Machine"
+    },
+    {
+      "id": 358760797,
+      "src": "ae1429fcd836",
+      "ja": "家族？",
+      "status": "Machine"
+    },
+    {
+      "id": 358760798,
+      "src": "c77ca5b12578",
+      "ja": "食べ物？",
+      "status": "Machine"
+    },
+    {
+      "id": 358760799,
+      "src": "ae1429fcd836",
+      "ja": "家族？",
+      "status": "Machine"
+    },
+    {
+      "id": 358760805,
+      "src": "e29a558d9343",
+      "ja": "もう巻き込まれてる。",
+      "status": "Machine"
+    },
+    {
+      "id": 358760806,
+      "src": "70c12427f34b",
+      "ja": "大きいほうをやる。",
+      "status": "Machine"
+    },
+    {
+      "id": 358760808,
+      "src": "330ccaae6ae8",
+      "ja": "どう思う？",
+      "status": "Machine"
+    },
+    {
+      "id": 358760809,
+      "src": "6df894ecdf18",
+      "ja": "小さいほうをやる。",
+      "status": "Machine"
+    }
+  ]
+}

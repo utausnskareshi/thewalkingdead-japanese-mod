@@ -1,0 +1,1195 @@
+{
+  "schema": 1,
+  "set": "WalkingDeadM103",
+  "landb": "env_johnshouseinteriormain_burial_english.landb",
+  "entries": [
+    {
+      "id": 374334158,
+      "src": "23dc042730d2",
+      "ja": "{ThinkingA}少なくとも歩けるし……",
+      "status": "Machine"
+    },
+    {
+      "id": 374334159,
+      "src": "003ecc2d9517",
+      "ja": "{WorriedA}でしょ？",
+      "status": "Machine"
+    },
+    {
+      "id": 374334161,
+      "src": "d98894a4b513",
+      "ja": "うまくいってもらわないと。",
+      "status": "Machine"
+    },
+    {
+      "id": 374334163,
+      "src": "c15818072d90",
+      "ja": "長くもたなくていい。",
+      "status": "Machine"
+    },
+    {
+      "id": 374334164,
+      "src": "7821dd89bcb2",
+      "ja": "袋があれば少しはましになる。",
+      "status": "Machine"
+    },
+    {
+      "id": 374334165,
+      "src": "148dc3e638d8",
+      "ja": "{SternA}うまく{SternB}いってもらわないと。",
+      "status": "Machine"
+    },
+    {
+      "id": 374334166,
+      "src": "3b1e77908a19",
+      "ja": "{WorriedA}じゃあ、見せなきゃいいじゃん。",
+      "status": "Machine"
+    },
+    {
+      "id": 374334168,
+      "src": "497fe4e12e9f",
+      "ja": "{AngryB}知らないよ。{AngryC}こんなことやったことないし。",
+      "status": "Machine"
+    },
+    {
+      "id": 374334169,
+      "src": "18736e917f3c",
+      "ja": "{FearA}引き渡したとたん、ノーマは{AngryA}あの袋を取るよ。{AngryB}そしたらどうすんの？",
+      "status": "Machine"
+    },
+    {
+      "id": 374334173,
+      "src": "ab5a9f3645e0",
+      "ja": "{FearA}ノーマは{AngryA}私たちを放っておかないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374334174,
+      "src": "16f187ab8c09",
+      "ja": "{SternA}仲間を取り戻すまで、{RageA}ノーマをだませればいい。",
+      "status": "Machine"
+    },
+    {
+      "id": 374334175,
+      "src": "bd82de98cc21",
+      "ja": "{SternA}私の仲間を取り戻すまで、{RageA}ノーマをだませればいい。",
+      "status": "Machine"
+    },
+    {
+      "id": 374334176,
+      "src": "5e2cea893505",
+      "ja": "{FearA}それで、そのあとは？",
+      "status": "Machine"
+    },
+    {
+      "id": 374334177,
+      "src": "5e2cea893505",
+      "ja": "{FearA}それで、そのあとは？",
+      "status": "Machine"
+    },
+    {
+      "id": 374334178,
+      "src": "bf702fb38e9f",
+      "ja": "{AngryA}袋があれば……{InquireA}少しはましになる。",
+      "status": "Machine"
+    },
+    {
+      "id": 374334183,
+      "src": "fcc52c328021",
+      "ja": "{HappyA}あれを歩くって言えるならね。",
+      "status": "Machine"
+    },
+    {
+      "id": 374334185,
+      "src": "55587d856507",
+      "ja": "{SadA}ノーマが俺の仲間に八つ当たりしないよう祈るしかないな。",
+      "status": "Machine"
+    },
+    {
+      "id": 374334186,
+      "src": "28b6b241aaf1",
+      "ja": "{WorriedA}ノーマは{AngryA}弟を返してほしいんだから……",
+      "status": "Machine"
+    },
+    {
+      "id": 374334187,
+      "src": "ee6777790082",
+      "ja": "ほかに{AngryB}手があるわけでもないし。",
+      "status": "Machine"
+    },
+    {
+      "id": 374334188,
+      "src": "fcc52c328021",
+      "ja": "{HappyA}あれを歩くって言えるならね。",
+      "status": "Machine"
+    },
+    {
+      "id": 374334189,
+      "src": "28b6b241aaf1",
+      "ja": "{WorriedA}ノーマは{AngryA}弟を返してほしいんだから……",
+      "status": "Machine"
+    },
+    {
+      "id": 374334190,
+      "src": "ee6777790082",
+      "ja": "ほかに{AngryB}手があるわけでもないし。",
+      "status": "Machine"
+    },
+    {
+      "id": 374334194,
+      "src": "362124468960",
+      "ja": "{SurpriseA}弟を返したくらいで、{AngryA}ノーマは引き下がらないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374334195,
+      "src": "e4698b2dbef7",
+      "ja": "{AngryA}こいつが生きてたって、{AngryB}私たちはあいつらのもんを全部燃やしちゃったんだし……",
+      "status": "Machine"
+    },
+    {
+      "id": 374334199,
+      "src": "3ca49be5bf46",
+      "ja": "{FearA}そりゃ、こいつは生かしといたけど、{AngryA}あいつらのもんは全部燃やしちゃったんだし……",
+      "status": "Machine"
+    },
+    {
+      "id": 374334201,
+      "src": "273e0e11f3f9",
+      "ja": "{SadA}でも、そしたら家を取られる。",
+      "status": "Machine"
+    },
+    {
+      "id": 374334202,
+      "src": "e2751b8555d1",
+      "ja": "そう簡単にはいかない。",
+      "status": "Machine"
+    },
+    {
+      "id": 374334203,
+      "src": "af47c0c0e45e",
+      "ja": "どこへ行くっていうの？",
+      "status": "Machine"
+    },
+    {
+      "id": 374334205,
+      "src": "9c7c883639c0",
+      "ja": "{FearA}あんたの仲間と交換したら、裏門までダッシュして、{AngryA}とっととここからずらかるの。",
+      "status": "Machine"
+    },
+    {
+      "id": 374334206,
+      "src": "deb0a74e995a",
+      "ja": "うまくいくかも。",
+      "status": "Machine"
+    },
+    {
+      "id": 374334207,
+      "src": "a36bc8e0980f",
+      "ja": "{FearA}もうノーマにここはばれてるんだし。",
+      "status": "Machine"
+    },
+    {
+      "id": 374334208,
+      "src": "3232572869ef",
+      "ja": "{FearA}隠れてるって手は{AngryA}ないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374334209,
+      "src": "40bf750325ef",
+      "ja": "{AngryB}だから、もう行こうよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374334211,
+      "src": "181b5190507a",
+      "ja": "{FearA}でも、逃げ切れるかもしれない。ここに残ったら、{WorriedA}生きて切り抜けられる見込みはゼロだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374334212,
+      "src": "6788ea922a8c",
+      "ja": "{AngryB}どこへ行こうっていうの？",
+      "status": "Machine"
+    },
+    {
+      "id": 374334213,
+      "src": "ea9c64cc370e",
+      "ja": "{FearA}わかんない。{ThinkingA}そんなの関係ある？\u3000{FearA}どこだってここよりましだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374334214,
+      "src": "01c13b25b324",
+      "ja": "{SternA}うまくいくかも。",
+      "status": "Machine"
+    },
+    {
+      "id": 374334215,
+      "src": "548574b10d57",
+      "ja": "{FearA}素早くやればいいの。{WorriedA}あんたの仲間が中に入ったら、{AngryA}すぐに逃げる。",
+      "status": "Machine"
+    },
+    {
+      "id": 374334216,
+      "src": "a36bc8e0980f",
+      "ja": "{FearA}もうノーマにここはばれてるんだし。",
+      "status": "Machine"
+    },
+    {
+      "id": 374334217,
+      "src": "3232572869ef",
+      "ja": "{FearA}隠れてるって手は{AngryA}ないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374334218,
+      "src": "40bf750325ef",
+      "ja": "{AngryB}だから、もう行こうよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374334219,
+      "src": "3513f7c73233",
+      "ja": "{AngryA}逃げるのは読まれてるんじゃないか？",
+      "status": "Machine"
+    },
+    {
+      "id": 374334220,
+      "src": "d45a10db4622",
+      "ja": "{AngryA}だから何？",
+      "status": "Machine"
+    },
+    {
+      "id": 374334226,
+      "src": "10748d077994",
+      "ja": "どこへ行くの？",
+      "status": "Machine"
+    },
+    {
+      "id": 374334227,
+      "src": "96da8bdc6ca8",
+      "ja": "サム、戻って。",
+      "status": "Machine"
+    },
+    {
+      "id": 374334229,
+      "src": "ac5ec4d4b9c4",
+      "ja": "{RageA}サム、どこへ行くの？",
+      "status": "Machine"
+    },
+    {
+      "id": 374334230,
+      "src": "30c42915a580",
+      "ja": "{RageA}サム、戻ってきて！",
+      "status": "Machine"
+    },
+    {
+      "id": 374334233,
+      "src": "8e32c81eaccb",
+      "ja": "{ThinkingA}あざはそんなにひどくないし……",
+      "status": "Machine"
+    },
+    {
+      "id": 374334234,
+      "src": "003ecc2d9517",
+      "ja": "{WorriedA}でしょ？",
+      "status": "Machine"
+    },
+    {
+      "id": 374334237,
+      "src": "317d5f8e04e7",
+      "ja": "袋で隠せる。",
+      "status": "Machine"
+    },
+    {
+      "id": 374334240,
+      "src": "f4379e9b7891",
+      "ja": "{SmugA}指を見りゃ、姉貴はすぐ気づくと思うぜ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374334241,
+      "src": "0bcb32d2ecd5",
+      "ja": "{AngryC}黙れ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374334244,
+      "src": "620ef686cfbe",
+      "ja": "ノーマは喜ばないだろうね。",
+      "status": "Machine"
+    },
+    {
+      "id": 374334245,
+      "src": "8701f06a0f5a",
+      "ja": "少なくとも生きてる。",
+      "status": "Machine"
+    },
+    {
+      "id": 374334246,
+      "src": "dec5ed9defab",
+      "ja": "{WorriedA}関係ないかもしれないじゃん。",
+      "status": "Machine"
+    },
+    {
+      "id": 374334250,
+      "src": "3e5e9ca44950",
+      "ja": "{SlyA}せいぜい期待してな。",
+      "status": "Machine"
+    },
+    {
+      "id": 374334251,
+      "src": "f823c406a991",
+      "ja": "{SternA}こんな姿を見たら、{AngryA}ノーマは喜ばないだろうね。",
+      "status": "Machine"
+    },
+    {
+      "id": 374334252,
+      "src": "3b1e77908a19",
+      "ja": "{WorriedA}じゃあ、見せなきゃいいじゃん。",
+      "status": "Machine"
+    },
+    {
+      "id": 374334254,
+      "src": "497fe4e12e9f",
+      "ja": "{AngryB}知らないよ。{AngryC}こんなことやったことないし。",
+      "status": "Machine"
+    },
+    {
+      "id": 374334257,
+      "src": "f4379e9b7891",
+      "ja": "{SmugA}指を見りゃ、姉貴はすぐ気づくと思うぜ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374334258,
+      "src": "0bcb32d2ecd5",
+      "ja": "{AngryC}黙れ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374334259,
+      "src": "dec5ed9defab",
+      "ja": "{WorriedA}関係ないかもしれないじゃん。",
+      "status": "Machine"
+    },
+    {
+      "id": 374334260,
+      "src": "3e5e9ca44950",
+      "ja": "{SlyA}せいぜい期待してな。",
+      "status": "Machine"
+    },
+    {
+      "id": 374334262,
+      "src": "e0ae6b600099",
+      "ja": "{AngryA}うまくいってくれないと困る。",
+      "status": "Machine"
+    },
+    {
+      "id": 374334263,
+      "src": "bdbca2a9df77",
+      "ja": "{AngryB}これでもまだましなほうだよ。{WorryA}少なくとも死んではいない。",
+      "status": "Machine"
+    },
+    {
+      "id": 374334264,
+      "src": "b353a8a4d140",
+      "ja": "{AngryA}仲間は{WorryA}生きて取り戻す。",
+      "status": "Machine"
+    },
+    {
+      "id": 374334265,
+      "src": "1334b533188b",
+      "ja": "{DisgustB}ノーマが{FearB}約束を{DisgustB}守ればね。",
+      "status": "Machine"
+    },
+    {
+      "id": 374334266,
+      "src": "a0c2f31c7954",
+      "ja": "{AngryA}私の仲間は{WorryA}生きて取り戻す。",
+      "status": "Machine"
+    },
+    {
+      "id": 374334267,
+      "src": "1334b533188b",
+      "ja": "{DisgustB}ノーマが{FearB}約束を{DisgustB}守ればね。",
+      "status": "Machine"
+    },
+    {
+      "id": 374334268,
+      "src": "c404f12b30be",
+      "ja": "{InquireA}袋をかぶせれば傷は隠せる。{SadB}少なくとも一部はね。",
+      "status": "Machine"
+    },
+    {
+      "id": 374334276,
+      "src": "339d950a78df",
+      "ja": "{SadB}言うとおりだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374334277,
+      "src": "d9d3534a7dbc",
+      "ja": "{AngryB}な、何――？",
+      "status": "Machine"
+    },
+    {
+      "id": 374334278,
+      "src": "dd371d9e464e",
+      "ja": "{DisgustB}こいつは俺が見張っとく。",
+      "status": "Machine"
+    },
+    {
+      "id": 374334282,
+      "src": "5fbd39cc0c0d",
+      "ja": "{WeakA}うっ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374334283,
+      "src": "076051e8074a",
+      "ja": "{AngryB}サム、やめて！",
+      "status": "Machine"
+    },
+    {
+      "id": 374334287,
+      "src": "937948b3d281",
+      "ja": "{WeakA}みんなは出ていく気でいるのかもしれないけど、{SadCX}私は父さんをこのままにしておけない！",
+      "status": "Machine"
+    },
+    {
+      "id": 374334296,
+      "src": "5518c1e144b0",
+      "ja": "時間がない。",
+      "status": "Machine"
+    },
+    {
+      "id": 374334297,
+      "src": "7f0271eac301",
+      "ja": "気持ちはわかる。",
+      "status": "Machine"
+    },
+    {
+      "id": 374334299,
+      "src": "dfa0c08182b5",
+      "ja": "埋葬はあとで。",
+      "status": "Machine"
+    },
+    {
+      "id": 374334300,
+      "src": "b8a11af8484f",
+      "ja": "{SternA}こんなことしてる時間はない。{AngryA}ノーマが来るんだから。",
+      "status": "Machine"
+    },
+    {
+      "id": 374334302,
+      "src": "815b31bd8e63",
+      "ja": "{SadA}気持ちはわかる。{SadB}お父さんはお母さんと一緒に眠るべきだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374334305,
+      "src": "4a00ffb83511",
+      "ja": "{SadA}埋葬はあとでもできる。{AngryA}今は{FearA}ノーマのことに集中しないと。",
+      "status": "Machine"
+    },
+    {
+      "id": 374334306,
+      "src": "9e9723084a90",
+      "ja": "{FearA}すぐ出られるようにしとかないと。",
+      "status": "Machine"
+    },
+    {
+      "id": 374334307,
+      "src": "bfc5ef2a7f6e",
+      "ja": "{WorriedA}でも、今は{AngryA}そんなことしてる場合じゃない。{AngryB}すぐ出られるようにしとかないと。",
+      "status": "Machine"
+    },
+    {
+      "id": 374334308,
+      "src": "9e9723084a90",
+      "ja": "{FearA}すぐ出られるようにしとかないと。",
+      "status": "Machine"
+    },
+    {
+      "id": 374334309,
+      "src": "03b16b903f29",
+      "ja": "サム、ねえってば。",
+      "status": "Machine"
+    },
+    {
+      "id": 374334310,
+      "src": "9e9723084a90",
+      "ja": "{FearA}すぐ出られるようにしとかないと。",
+      "status": "Machine"
+    },
+    {
+      "id": 374334311,
+      "src": "e251175a082b",
+      "ja": "{AngryB}母さんはここにいるんだよ、ペイジ！\u3000母さんの{WeakA}形見も全部ここにあるし、グレッグのだって……",
+      "status": "Machine"
+    },
+    {
+      "id": 374334359,
+      "src": "70f67eba9aef",
+      "ja": "{WeakB}ちくしょう！",
+      "status": "Machine"
+    },
+    {
+      "id": 374334360,
+      "src": "5d4759a004b4",
+      "ja": "{PainA}私は行かない。",
+      "status": "Machine"
+    },
+    {
+      "id": 374334361,
+      "src": "fe91ad2aba02",
+      "ja": "{AngryA}は？\u3000{FearA}サム、まさかまだ――",
+      "status": "Machine"
+    },
+    {
+      "id": 374334363,
+      "src": "387bd9e4e6cf",
+      "ja": "{SadD}母さんのちゃんとしたお葬式はできなかった。{WeakA}父さんと私で……{WeakB}ここに埋めるしかなかったんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374334366,
+      "src": "62ffb04a2875",
+      "ja": "父さんもきっとそう望んでる。",
+      "status": "Machine"
+    },
+    {
+      "id": 374334387,
+      "src": "5431bf4dd15f",
+      "ja": "{WeakA}ごめん……",
+      "status": "Machine"
+    },
+    {
+      "id": 374334389,
+      "src": "26f99fd9d514",
+      "ja": "ノーマはどうするの？",
+      "status": "Machine"
+    },
+    {
+      "id": 374334390,
+      "src": "99d80cbfb14a",
+      "ja": "無理に出ていけとは言わない。",
+      "status": "Machine"
+    },
+    {
+      "id": 374334391,
+      "src": "0eb1d40f0c13",
+      "ja": "ここには残れない。",
+      "status": "Machine"
+    },
+    {
+      "id": 374334392,
+      "src": "d4a69d1def83",
+      "ja": "{WeakB}この家を見捨てるなんてできない。",
+      "status": "Machine"
+    },
+    {
+      "id": 374334393,
+      "src": "40ff271635ca",
+      "ja": "この家は{SadC}父さんのすべてだったんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374334394,
+      "src": "2ef31a18c13d",
+      "ja": "{WeakA}私に残ってるのは、この家だけなんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374334395,
+      "src": "710dfe6cedea",
+      "ja": "{WorryA}じゃあ、ノーマが来たらどうするの？",
+      "status": "Machine"
+    },
+    {
+      "id": 374334396,
+      "src": "499c1825a71e",
+      "ja": "{PainA}戦う。",
+      "status": "Machine"
+    },
+    {
+      "id": 374334397,
+      "src": "76d601c7c41c",
+      "ja": "{WeakA}持てる力を全部使って。",
+      "status": "Machine"
+    },
+    {
+      "id": 374334398,
+      "src": "2a6791427dd0",
+      "ja": "{SternA}無理に出ていけとは言わない。{SadA}残りたいなら、それはあんたが決めること。",
+      "status": "Machine"
+    },
+    {
+      "id": 374334399,
+      "src": "9c10d4d8cb51",
+      "ja": "{AngryB}この家は守れる。あいつらを追い払える。",
+      "status": "Machine"
+    },
+    {
+      "id": 374334400,
+      "src": "e53b357675fe",
+      "ja": "{AngryA}あんたも出ていかなくていいんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374334401,
+      "src": "a62879555c8d",
+      "ja": "{WorryA}嫌なのはわかる。{SadA}でも、出ていくしかないかもしれない。{SadB}ここはもう安全じゃない。",
+      "status": "Machine"
+    },
+    {
+      "id": 374334402,
+      "src": "e41c98d02022",
+      "ja": "あ、諦めるなんてできない。",
+      "status": "Machine"
+    },
+    {
+      "id": 374334403,
+      "src": "5b6312eb5a47",
+      "ja": "戦えるよ。この家は守れる。",
+      "status": "Machine"
+    },
+    {
+      "id": 374334404,
+      "src": "031fde24c871",
+      "ja": "{AngryA}あんたも一緒に戦ってくれるといいんだけど。",
+      "status": "Machine"
+    },
+    {
+      "id": 374334405,
+      "src": "bbd9eb0a60d9",
+      "ja": "{SadB}だから、私は戦う。",
+      "status": "Machine"
+    },
+    {
+      "id": 374334407,
+      "src": "14bf25f42ea6",
+      "ja": "［サムを手伝う］",
+      "status": "Machine"
+    },
+    {
+      "id": 374334408,
+      "src": "91054db7f19d",
+      "ja": "［サムを止める］",
+      "status": "Machine"
+    },
+    {
+      "id": 374334410,
+      "src": "5a956bb70d6b",
+      "ja": "{NeutralA}サム、{SadA}やめて。",
+      "status": "Machine"
+    },
+    {
+      "id": 374334433,
+      "src": "4473fedda7c5",
+      "ja": "{AngryB}でも、これはやり遂げなきゃ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374334434,
+      "src": "9e9965c50279",
+      "ja": "{AngryB}でも、ノーマに残りの{AngryC}家族まで奪わせはしない。",
+      "status": "Machine"
+    },
+    {
+      "id": 374334435,
+      "src": "12c63d04c6f1",
+      "ja": "{SadC}クソッ、こんなの聞いてらんない。",
+      "status": "Machine"
+    },
+    {
+      "id": 374334436,
+      "src": "548574b10d57",
+      "ja": "{FearA}素早くやればいいの。{WorriedA}あんたの仲間が中に入ったら、{AngryA}すぐに逃げる。",
+      "status": "Machine"
+    },
+    {
+      "id": 374334437,
+      "src": "31044c20c03b",
+      "ja": "{AngryCX}やめて。",
+      "status": "Machine"
+    },
+    {
+      "id": 374334438,
+      "src": "31044c20c03b",
+      "ja": "{AngryCX}やめて。",
+      "status": "Machine"
+    },
+    {
+      "id": 374334441,
+      "src": "6d61f77f679b",
+      "ja": "{WeakA}クソッ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374334463,
+      "src": "b29f24df8939",
+      "ja": "{WeakA}父さんにしてあげられるのは、これくらいしかない。",
+      "status": "Machine"
+    },
+    {
+      "id": 374334464,
+      "src": "8309fd6e215a",
+      "ja": "そう{AngryA}簡単にはいかないよ、ペイジ。{SternA}逃げれば追ってくる。",
+      "status": "Machine"
+    },
+    {
+      "id": 374334466,
+      "src": "b1b363794980",
+      "ja": "{SadA}私の部屋に武器を隠してある。{SadB}古いダッフルバッグ……{AngryA}見覚えがあるはずだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374334468,
+      "src": "b1b363794980",
+      "ja": "{SadA}私の部屋に武器を隠してある。{SadB}古いダッフルバッグ……{AngryA}見覚えがあるはずだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374334474,
+      "src": "b1053cc953ee",
+      "ja": "うちの船じゃ、あんたが思うほど素早くは逃げられない。",
+      "status": "Machine"
+    },
+    {
+      "id": 374334477,
+      "src": "2ab5cbe15bdc",
+      "ja": "ピートのクルーを取り戻すまで、ノーマをだませればいい。",
+      "status": "Machine"
+    },
+    {
+      "id": 374334478,
+      "src": "b5d0c61bd5b4",
+      "ja": "{AngryB}サム……",
+      "status": "Machine"
+    },
+    {
+      "id": 374334482,
+      "src": "190736246ff8",
+      "ja": "話はまだ終わってない。",
+      "status": "Machine"
+    },
+    {
+      "id": 374334483,
+      "src": "17872e3a13fc",
+      "ja": "[{RageA}]話はまだ終わってない。",
+      "status": "Machine"
+    },
+    {
+      "id": 374334484,
+      "src": "5abff00c28a3",
+      "ja": "何してるの？",
+      "status": "Machine"
+    },
+    {
+      "id": 374334486,
+      "src": "53112481e500",
+      "ja": "どこへ運ぶの？",
+      "status": "Machine"
+    },
+    {
+      "id": 374334487,
+      "src": "33968b570bf1",
+      "ja": "ケガするよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374334489,
+      "src": "02bd6bb1650a",
+      "ja": "うまくいくよ……たぶん。",
+      "status": "Machine"
+    },
+    {
+      "id": 374334490,
+      "src": "e40580bbd432",
+      "ja": "{AngryB}くれてやればいいじゃん！",
+      "status": "Machine"
+    },
+    {
+      "id": 374334492,
+      "src": "b52a12508dde",
+      "ja": "{SadCX}ここは私の家なんだよ！\u3000{AngryCX}見捨てたりしない！",
+      "status": "Machine"
+    },
+    {
+      "id": 374334493,
+      "src": "df71764d8de8",
+      "ja": "{AngryA}サム！",
+      "status": "Machine"
+    },
+    {
+      "id": 374334495,
+      "src": "7c2c71bba22b",
+      "ja": "{AngryA}サム、一体{AngryB}何してるの？",
+      "status": "Machine"
+    },
+    {
+      "id": 374334496,
+      "src": "f9565570534a",
+      "ja": "{AngryA}サム、{AngryB}どこへ運ぶの？",
+      "status": "Machine"
+    },
+    {
+      "id": 374334497,
+      "src": "f8ecafc22f6d",
+      "ja": "{AngryA}サム、やめて！\u3000{AngryB}ケガするよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374334502,
+      "src": "eb9e35007c21",
+      "ja": "{WorriedA}サム、やめて！",
+      "status": "Machine"
+    },
+    {
+      "id": 374334508,
+      "src": "9443b243d2bc",
+      "ja": "{SadD}父さんは母さんのそばにいたいはずだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374334511,
+      "src": "e32ae2a502d5",
+      "ja": "ほら、もう少し。",
+      "status": "Machine"
+    },
+    {
+      "id": 374334514,
+      "src": "d744dfb74dad",
+      "ja": "{WeakA}お願い。",
+      "status": "Machine"
+    },
+    {
+      "id": 374334516,
+      "src": "6bb98444408c",
+      "ja": "{PainB}ああもう！",
+      "status": "Machine"
+    },
+    {
+      "id": 374334519,
+      "src": "1c4cbbb2fcfe",
+      "ja": "{SadC}バカみたいだってわかってる……",
+      "status": "Machine"
+    },
+    {
+      "id": 374334521,
+      "src": "184a5b5c2045",
+      "ja": "{SadC}父さんのためにできることなんて、ないのかもしれないけど……",
+      "status": "Machine"
+    },
+    {
+      "id": 374334528,
+      "src": "8a23da38895a",
+      "ja": "{AngryCX}出ていきたいなら勝手にすれば！\u3000でも、私は一緒に行かない！",
+      "status": "Machine"
+    },
+    {
+      "id": 374334529,
+      "src": "5e1caf880cc0",
+      "ja": "{SadC}でも、わ、私は行けない。",
+      "status": "Machine"
+    },
+    {
+      "id": 374334542,
+      "src": "8bdaa98abafb",
+      "ja": "{AngryB}血だらけなのを別にすりゃな。",
+      "status": "Machine"
+    },
+    {
+      "id": 374334543,
+      "src": "b55b36ebd844",
+      "ja": "{AngryB}俺の顔に何かついてるか？",
+      "status": "Machine"
+    },
+    {
+      "id": 374334544,
+      "src": "c3b82b31418d",
+      "ja": "{RageA}何だよ？",
+      "status": "Machine"
+    },
+    {
+      "id": 374334548,
+      "src": "ab5a9f3645e0",
+      "ja": "{FearA}ノーマは{AngryA}私たちを放っておかないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374334549,
+      "src": "362124468960",
+      "ja": "{SurpriseA}弟を返したくらいで、{AngryA}ノーマは引き下がらないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374334553,
+      "src": "df71764d8de8",
+      "ja": "{AngryA}サム！",
+      "status": "Machine"
+    },
+    {
+      "id": 374334556,
+      "src": "df71764d8de8",
+      "ja": "{AngryA}サム！",
+      "status": "Machine"
+    },
+    {
+      "id": 374334562,
+      "src": "f68a214301e7",
+      "ja": "みんな銃が要る……",
+      "status": "Machine"
+    },
+    {
+      "id": 374334564,
+      "src": "2f8436dacaee",
+      "ja": "こいつはどこにも行けないって。",
+      "status": "Machine"
+    },
+    {
+      "id": 374334567,
+      "src": "a425ed6b5379",
+      "ja": "危ない賭けだな。",
+      "status": "Machine"
+    },
+    {
+      "id": 374334568,
+      "src": "a162e93f74fc",
+      "ja": "俺に任せろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374334570,
+      "src": "9c9b35d82eab",
+      "ja": "うまくいったとして、そのあとは？",
+      "status": "Machine"
+    },
+    {
+      "id": 374334571,
+      "src": "9c9b35d82eab",
+      "ja": "うまくいったとして、そのあとは？",
+      "status": "Machine"
+    },
+    {
+      "id": 374334572,
+      "src": "3b01d53d765e",
+      "ja": "ノーマは弟の顔を見たがるだろう。",
+      "status": "Machine"
+    },
+    {
+      "id": 374334573,
+      "src": "fe5cef53485b",
+      "ja": "で、そのあとは？",
+      "status": "Machine"
+    },
+    {
+      "id": 374334574,
+      "src": "1541d5499d15",
+      "ja": "時間稼ぎはできるかも……",
+      "status": "Machine"
+    },
+    {
+      "id": 374334576,
+      "src": "d6ff74233e7c",
+      "ja": "時間稼ぎくらいにはなるかも……",
+      "status": "Machine"
+    },
+    {
+      "id": 374334577,
+      "src": "fe5cef53485b",
+      "ja": "で、そのあとは？",
+      "status": "Machine"
+    },
+    {
+      "id": 374334578,
+      "src": "9c9b35d82eab",
+      "ja": "うまくいったとして、そのあとは？",
+      "status": "Machine"
+    },
+    {
+      "id": 374334579,
+      "src": "698cc6feeed8",
+      "ja": "いつまでごまかせると思う？",
+      "status": "Machine"
+    },
+    {
+      "id": 374334580,
+      "src": "61f33672d5a4",
+      "ja": "それ、いつまでもつの？",
+      "status": "Machine"
+    },
+    {
+      "id": 374334581,
+      "src": "fe5cef53485b",
+      "ja": "で、そのあとは？",
+      "status": "Machine"
+    },
+    {
+      "id": 374334582,
+      "src": "3b01d53d765e",
+      "ja": "ノーマは弟の顔を見たがるだろう。",
+      "status": "Machine"
+    },
+    {
+      "id": 374334583,
+      "src": "1541d5499d15",
+      "ja": "時間稼ぎはできるかも……",
+      "status": "Machine"
+    },
+    {
+      "id": 374334584,
+      "src": "d6ff74233e7c",
+      "ja": "時間稼ぎくらいにはなるかも……",
+      "status": "Machine"
+    },
+    {
+      "id": 374334585,
+      "src": "fe5cef53485b",
+      "ja": "で、そのあとは？",
+      "status": "Machine"
+    },
+    {
+      "id": 374334586,
+      "src": "0a775f997402",
+      "ja": "お前ら、自分がどんな目にあうか、わかっちゃいねえな。",
+      "status": "Machine"
+    },
+    {
+      "id": 374334590,
+      "src": "530cb6fb8c36",
+      "ja": "こいつが生きてたって、私たちはあいつらの家をぶっ壊したんだし……",
+      "status": "Machine"
+    },
+    {
+      "id": 374334591,
+      "src": "6818b240c661",
+      "ja": "そりゃ、こいつは生かしといたけど、それだけじゃ足りないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374334592,
+      "src": "7f7add776b6a",
+      "ja": "だから逃げるの。",
+      "status": "Machine"
+    },
+    {
+      "id": 374334593,
+      "src": "60abb9b39fc1",
+      "ja": "父さんと私で……ここに埋めるしかなかった。二人きりで。",
+      "status": "Machine"
+    },
+    {
+      "id": 374334594,
+      "src": "03738e8d3c81",
+      "ja": "父さんをこのままにしておけない！",
+      "status": "Machine"
+    },
+    {
+      "id": 374334597,
+      "src": "8340aa7329b6",
+      "ja": "わかってる。でも……",
+      "status": "Machine"
+    },
+    {
+      "id": 374334598,
+      "src": "dd251882be09",
+      "ja": "この先どうなっても……ありがとう。",
+      "status": "Machine"
+    },
+    {
+      "id": 374334599,
+      "src": "100725b3a33a",
+      "ja": "言うのが遅くなってごめん。",
+      "status": "Machine"
+    },
+    {
+      "id": 374334600,
+      "src": "88807b35869d",
+      "ja": "あんたは命の恩人だよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374334601,
+      "src": "4d0a6a96b8d5",
+      "ja": "もう言えないかもしれないから……ありがとうって言っておきたくて。",
+      "status": "Machine"
+    },
+    {
+      "id": 374334602,
+      "src": "35c6fcbd4d9b",
+      "ja": "あんたには命を救われた……一度だけじゃなく。",
+      "status": "Machine"
+    },
+    {
+      "id": 374334604,
+      "src": "d3c271eb5268",
+      "ja": "それは忘れてないから。",
+      "status": "Machine"
+    },
+    {
+      "id": 374334616,
+      "src": "20c96ad668d6",
+      "ja": "{FearA}ノーマが来る前に、{WeakA}みんなに武器を{SadA}行き渡らせといたほうがいいよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374334618,
+      "src": "20c96ad668d6",
+      "ja": "{FearA}ノーマが来る前に、{WeakA}みんなに武器を{SadA}行き渡らせといたほうがいいよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374334619,
+      "src": "e40580bbd432",
+      "ja": "{AngryB}くれてやればいいじゃん！",
+      "status": "Machine"
+    },
+    {
+      "id": 374334620,
+      "src": "9c7c883639c0",
+      "ja": "{FearA}あんたの仲間と交換したら、裏門までダッシュして、{AngryA}とっととここからずらかるの。",
+      "status": "Machine"
+    },
+    {
+      "id": 374334621,
+      "src": "7f7add776b6a",
+      "ja": "だから逃げるの。",
+      "status": "Machine"
+    },
+    {
+      "id": 374334622,
+      "src": "273e0e11f3f9",
+      "ja": "{SadA}でも、そしたら家を取られる。",
+      "status": "Machine"
+    },
+    {
+      "id": 374334623,
+      "src": "71f705c5c88c",
+      "ja": "そうだね。",
+      "status": "Machine"
+    },
+    {
+      "id": 374334624,
+      "src": "71f705c5c88c",
+      "ja": "そうだね。",
+      "status": "Machine"
+    },
+    {
+      "id": 374334625,
+      "src": "13fa52aa3fe3",
+      "ja": "ノーマは弟を取り返しに来る。私たちがあいつに何をしたか見たら……",
+      "status": "Machine"
+    },
+    {
+      "id": 374334626,
+      "src": "8482ffe22e4a",
+      "ja": "二人きりで。",
+      "status": "Machine"
+    }
+  ]
+}

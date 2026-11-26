@@ -1,0 +1,811 @@
+{
+  "schema": 1,
+  "set": "WalkingDeadM101",
+  "landb": "env_ferryinterior_main_english.landb",
+  "entries": [
+    {
+      "id": 373354597,
+      "src": "71ec3c2afe03",
+      "ja": "{AngryD}ああ、なんてこった。{DisgustB}",
+      "status": "Machine"
+    },
+    {
+      "id": 373354947,
+      "src": "c2b9ae24e27c",
+      "ja": "人間はひどいことをする……",
+      "status": "Machine"
+    },
+    {
+      "id": 373354948,
+      "src": "e1455f0f26a0",
+      "ja": "受け止めきれない。",
+      "status": "Machine"
+    },
+    {
+      "id": 373354949,
+      "src": "f8870ed392a8",
+      "ja": "今はこういう世界だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373354956,
+      "src": "197006528edc",
+      "ja": "{AngryD}人間なんて、{AngryB}クソみたいに邪悪だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373354958,
+      "src": "691f6688c35a",
+      "ja": "{SternB}子どもも、大人も、{SternC}関係ない。{NeutralA}今はこういう世界なんだよ、ピート。",
+      "status": "Machine"
+    },
+    {
+      "id": 373354977,
+      "src": "6fd6cb9fb258",
+      "ja": "{SadC}哀れな奴だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373354983,
+      "src": "0b221d142faa",
+      "ja": "{FearA}わけが{SadA}わからない……",
+      "status": "Machine"
+    },
+    {
+      "id": 373354984,
+      "src": "ef7375f800cc",
+      "ja": "{SadB}関係あるに決まってるだろ。でなきゃ、俺たちだって奴らと同じだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373354999,
+      "src": "d80a028119ea",
+      "ja": "{SurpriseA}なんてことだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373355002,
+      "src": "80fd85ea3210",
+      "ja": "{SternA}下がって。",
+      "status": "Machine"
+    },
+    {
+      "id": 373355007,
+      "src": "dfb3c9dec518",
+      "ja": "{DisgustA}そりゃ、世の中が{AngryB}めちゃくちゃになったのはわかってる。",
+      "status": "Machine"
+    },
+    {
+      "id": 373355008,
+      "src": "558e54ce81c0",
+      "ja": "{SurpriseA}だからって、これか？",
+      "status": "Machine"
+    },
+    {
+      "id": 373355020,
+      "src": "bd68aa329600",
+      "ja": "{ThinkingB}見当たらないな……",
+      "status": "Machine"
+    },
+    {
+      "id": 373355028,
+      "src": "c4287376e6f1",
+      "ja": "{SternB}一人も起き上がってこないように、きっちり始末してある。",
+      "status": "Machine"
+    },
+    {
+      "id": 373355035,
+      "src": "5bd0a07998d5",
+      "ja": "{SternB}この{SchemeA}薬莢は全部、{SternA}アサルトライフルのものみたいだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373355036,
+      "src": "789dbb09ac92",
+      "ja": "{DisgustA}この人たちは、なすすべもなかったんだな。",
+      "status": "Machine"
+    },
+    {
+      "id": 373355065,
+      "src": "7676d4ebfa26",
+      "ja": "{SadA}この世界は、どんなにいい人間でも変えてしまう。{SternA}ときには、最悪の方向に。",
+      "status": "Machine"
+    },
+    {
+      "id": 373355135,
+      "src": "33d00e085c90",
+      "ja": "{SadB}下ろしてやろう。",
+      "status": "Machine"
+    },
+    {
+      "id": 373355141,
+      "src": "9ae7c09384df",
+      "ja": "案内板",
+      "status": "Machine"
+    },
+    {
+      "id": 373355143,
+      "src": "aa8f3790a6a1",
+      "ja": "階段",
+      "status": "Machine"
+    },
+    {
+      "id": 373355144,
+      "src": "59f90ecab44f",
+      "ja": "薬莢",
+      "status": "Machine"
+    },
+    {
+      "id": 373355145,
+      "src": "85af9760f5ea",
+      "ja": "軽食堂のドア",
+      "status": "Machine"
+    },
+    {
+      "id": 373355171,
+      "src": "dc363f36247d",
+      "ja": "うっ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373355172,
+      "src": "000a6303642e",
+      "ja": "ひどい臭いだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373355173,
+      "src": "f23ee37162ed",
+      "ja": "任せろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373355174,
+      "src": "f8797991bef8",
+      "ja": "おいおい、ミショーン。もっと素早くやらなきゃ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373355175,
+      "src": "8432fe4772d5",
+      "ja": "大丈夫か？",
+      "status": "Machine"
+    },
+    {
+      "id": 373355178,
+      "src": "5302752cfeff",
+      "ja": "まるでオークみたいなことを言うんだな。",
+      "status": "Machine"
+    },
+    {
+      "id": 373355179,
+      "src": "916c28eb4a92",
+      "ja": "私たちには関係ない争いだよ、ピート。",
+      "status": "Machine"
+    },
+    {
+      "id": 373355180,
+      "src": "ce3ce2c3a396",
+      "ja": "まずはあの子を探すことに集中しよう。誰がやったかは、そのあとで考えればいい。",
+      "status": "Machine"
+    },
+    {
+      "id": 373355181,
+      "src": "1e69093852bc",
+      "ja": "そうだな。",
+      "status": "Machine"
+    },
+    {
+      "id": 373355186,
+      "src": "658cbed1e6d6",
+      "ja": "こんなのは、ありえない。",
+      "status": "Machine"
+    },
+    {
+      "id": 373355189,
+      "src": "86ccfdbe7d7c",
+      "ja": "こんなことをする奴がいるなんて、信じられない。",
+      "status": "Machine"
+    },
+    {
+      "id": 373355190,
+      "src": "fb33a7540930",
+      "ja": "もう終わったことだ。私たちが何をしても、この人たちは戻ってこない。",
+      "status": "Machine"
+    },
+    {
+      "id": 373355194,
+      "src": "23f135b96962",
+      "ja": "ほかの何かがやったんじゃない。人間同士でやったんだ。前にも見たことがある。",
+      "status": "Machine"
+    },
+    {
+      "id": 373355195,
+      "src": "c11dbbd8c0cb",
+      "ja": "子どもにこんなことをするなんて、一体誰が？",
+      "status": "Machine"
+    },
+    {
+      "id": 373355196,
+      "src": "1503b05a1c0d",
+      "ja": "ああ、そうなんだろうな……",
+      "status": "Machine"
+    },
+    {
+      "id": 373355197,
+      "src": "8417fa701a0a",
+      "ja": "何も見当たらない……",
+      "status": "Machine"
+    },
+    {
+      "id": 373355205,
+      "src": "7cd1a5cdd9db",
+      "ja": "ひどいことになってるのはわかってた――だが、まさかここまでとは。",
+      "status": "Machine"
+    },
+    {
+      "id": 373355218,
+      "src": "50bbe9a8d999",
+      "ja": "私たちには関係ない。",
+      "status": "Machine"
+    },
+    {
+      "id": 373355219,
+      "src": "7a9e90687ddf",
+      "ja": "この世界は人を怪物に変える。",
+      "status": "Machine"
+    },
+    {
+      "id": 373355225,
+      "src": "ce3ce2c3a396",
+      "ja": "まずはあの子を探すことに集中しよう。誰がやったかは、そのあとで考えればいい。",
+      "status": "Machine"
+    },
+    {
+      "id": 373355226,
+      "src": "1e69093852bc",
+      "ja": "そうだな。",
+      "status": "Machine"
+    },
+    {
+      "id": 373355236,
+      "src": "1059ada8876e",
+      "ja": "誰かが{FearA}この人を吊るして、{FearB}食われるままに{SadB}放っていったんだ……",
+      "status": "Machine"
+    },
+    {
+      "id": 373355237,
+      "src": "c4fbaa2815c0",
+      "ja": "下ろす",
+      "status": "Machine"
+    },
+    {
+      "id": 373355238,
+      "src": "b6337bdcf05e",
+      "ja": "ロープ",
+      "status": "Machine"
+    },
+    {
+      "id": 373355260,
+      "src": "a18b158427d1",
+      "ja": "死体の山",
+      "status": "Machine"
+    },
+    {
+      "id": 373355263,
+      "src": "19cc8e19edd2",
+      "ja": "ウォーカーを殺す",
+      "status": "Machine"
+    },
+    {
+      "id": 373355283,
+      "src": "618b9defa981",
+      "ja": "{FearA}ここで{SadA}何があったの？",
+      "status": "Machine"
+    },
+    {
+      "id": 373355286,
+      "src": "63b3d21281f9",
+      "ja": "この人たちはウォーカーになってなかった。処刑されたんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373355287,
+      "src": "51f51c6acfe5",
+      "ja": "わたしたちも一緒に行きたい！",
+      "status": "Machine"
+    },
+    {
+      "id": 373355288,
+      "src": "7c776f38a5dc",
+      "ja": "ママと一緒には行けないの。いい？",
+      "status": "Machine"
+    },
+    {
+      "id": 373355289,
+      "src": "a7ab7da5a024",
+      "ja": "わ――私には受け止めきれない。今はまだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373355290,
+      "src": "7a6736ab92bf",
+      "ja": "ああ。わかるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373355292,
+      "src": "3370dfefea02",
+      "ja": "この人たちはウォーカーじゃなかった。処刑されたんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373355294,
+      "src": "e0e7c13f630b",
+      "ja": "まさか……そんな……",
+      "status": "Machine"
+    },
+    {
+      "id": 373355309,
+      "src": "e628013315bc",
+      "ja": "弾はたくさんある。でも、銃がない。",
+      "status": "Machine"
+    },
+    {
+      "id": 373355312,
+      "src": "de1f071f1e9b",
+      "ja": "{SadA}こんなのは{FearA}見たことがない。",
+      "status": "Machine"
+    },
+    {
+      "id": 373355315,
+      "src": "c225e641cb0e",
+      "ja": "ここにいなきゃだめ。ママ、すぐ戻ってくるから。",
+      "status": "Machine"
+    },
+    {
+      "id": 373355316,
+      "src": "a879a710a215",
+      "ja": "いつ？",
+      "status": "Machine"
+    },
+    {
+      "id": 373355317,
+      "src": "d0e6917b0706",
+      "ja": "ママ、いつ帰ってくるの？",
+      "status": "Machine"
+    },
+    {
+      "id": 373355318,
+      "src": "6d7970aa3d1a",
+      "ja": "わたしたちを置いていかないで！",
+      "status": "Machine"
+    },
+    {
+      "id": 373355319,
+      "src": "525391c6c9b5",
+      "ja": "どうしてこんなことするの？",
+      "status": "Machine"
+    },
+    {
+      "id": 373355320,
+      "src": "c649dc8ea090",
+      "ja": "今はただ、こういう世界なんだ。理由なんて関係ない。",
+      "status": "Machine"
+    },
+    {
+      "id": 373355321,
+      "src": "a879a710a215",
+      "ja": "いつ？",
+      "status": "Machine"
+    },
+    {
+      "id": 373355322,
+      "src": "6d7970aa3d1a",
+      "ja": "わたしたちを置いていかないで！",
+      "status": "Machine"
+    },
+    {
+      "id": 373355324,
+      "src": "c225e641cb0e",
+      "ja": "ここにいなきゃだめ。ママ、すぐ戻ってくるから。",
+      "status": "Machine"
+    },
+    {
+      "id": 373355326,
+      "src": "51f51c6acfe5",
+      "ja": "わたしたちも一緒に行きたい！",
+      "status": "Machine"
+    },
+    {
+      "id": 373355327,
+      "src": "d0e6917b0706",
+      "ja": "ママ、いつ帰ってくるの？",
+      "status": "Machine"
+    },
+    {
+      "id": 373355328,
+      "src": "525391c6c9b5",
+      "ja": "どうしてこんなことするの？",
+      "status": "Machine"
+    },
+    {
+      "id": 373355329,
+      "src": "7c776f38a5dc",
+      "ja": "ママと一緒には行けないの。いい？",
+      "status": "Machine"
+    },
+    {
+      "id": 373355334,
+      "src": "77500493cb8f",
+      "ja": "{FearA}この人たちは、{SadA}あんたの友達じゃないよね？",
+      "status": "Machine"
+    },
+    {
+      "id": 373355335,
+      "src": "3ded5f8200eb",
+      "ja": "{SurpriseA}ああ。{SadA}違う。",
+      "status": "Machine"
+    },
+    {
+      "id": 373355339,
+      "src": "7ab83c7364a0",
+      "ja": "本当にひどい……",
+      "status": "Machine"
+    },
+    {
+      "id": 373355341,
+      "src": "872de5f32885",
+      "ja": "こんなことになって残念だ",
+      "status": "Machine"
+    },
+    {
+      "id": 373355342,
+      "src": "f13b00739ee6",
+      "ja": "少なくとも、あんたの友達じゃない……",
+      "status": "Machine"
+    },
+    {
+      "id": 373355347,
+      "src": "703d72c45adb",
+      "ja": "人を探し続けよう。",
+      "status": "Machine"
+    },
+    {
+      "id": 373355348,
+      "src": "e7715a51e170",
+      "ja": "ひどい。何もかも。でも、子どもまで？",
+      "status": "Machine"
+    },
+    {
+      "id": 373355349,
+      "src": "90edae6d1076",
+      "ja": "ああ、わかってる。",
+      "status": "Machine"
+    },
+    {
+      "id": 373355352,
+      "src": "cc84d207f5a9",
+      "ja": "こんなことになって残念だよ、ピート。",
+      "status": "Machine"
+    },
+    {
+      "id": 373355354,
+      "src": "d23524ab9ad4",
+      "ja": "少なくとも、あんたの友達じゃない。",
+      "status": "Machine"
+    },
+    {
+      "id": 373355355,
+      "src": "796a77fe605e",
+      "ja": "俺が気にかけてるのは、友達だけじゃないんだぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373355356,
+      "src": "7a5c21894675",
+      "ja": "世界中の人を悼んではいられないよ、ピート。",
+      "status": "Machine"
+    },
+    {
+      "id": 373355358,
+      "src": "3dde2f0dca52",
+      "ja": "後ろ手に結束バンド。警察がやってたみたいに。",
+      "status": "Machine"
+    },
+    {
+      "id": 373355360,
+      "src": "e349292b9606",
+      "ja": "ずいぶん使い込まれてるみたいだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373355362,
+      "src": "4b0e2789e838",
+      "ja": "これが要るほど、長居しないといいけど。",
+      "status": "Machine"
+    },
+    {
+      "id": 373355363,
+      "src": "6b43f599d1b9",
+      "ja": "どのみち、燃料が入ってない。",
+      "status": "Machine"
+    },
+    {
+      "id": 373355364,
+      "src": "107676d5f181",
+      "ja": "血だ。ちくしょう、血の海だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373355384,
+      "src": "330ccaae6ae8",
+      "ja": "どう見える？",
+      "status": "Machine"
+    },
+    {
+      "id": 373355385,
+      "src": "8d8947bb5436",
+      "ja": "大丈夫……",
+      "status": "Edited"
+    },
+    {
+      "id": 373355388,
+      "src": "a7ab7da5a024",
+      "ja": "わ――私には受け止めきれない。今はまだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373355389,
+      "src": "7a6736ab92bf",
+      "ja": "ああ。わかるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373355390,
+      "src": "e1455f0f26a0",
+      "ja": "受け止めきれない。",
+      "status": "Machine"
+    },
+    {
+      "id": 373355391,
+      "src": "a5f6f4e15b34",
+      "ja": "{ThinkingB}ウォーカーには{ThinkingA}見えないな。{SurpriseA}一体{SadA}何があったんだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 373355392,
+      "src": "dff9c8d25c4e",
+      "ja": "やった奴は、一人も起き上がってこないようにしたんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373355394,
+      "src": "2378da4edb53",
+      "ja": "手首を結束バンドで縛られてる。",
+      "status": "Machine"
+    },
+    {
+      "id": 373355395,
+      "src": "b67f0e719947",
+      "ja": "抵抗できなかったんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373355396,
+      "src": "41920ad522e0",
+      "ja": "嘘だろ……",
+      "status": "Machine"
+    },
+    {
+      "id": 373355397,
+      "src": "96b779b70768",
+      "ja": "ミショーン？",
+      "status": "Machine"
+    },
+    {
+      "id": 373355398,
+      "src": "0e82029d3f8c",
+      "ja": "大丈夫か？",
+      "status": "Machine"
+    },
+    {
+      "id": 373355399,
+      "src": "0d4abe523725",
+      "ja": "この写真――あいつらの子どもたちだ！\u3000ヴァネッサとラシードはここにいたんだ！",
+      "status": "Machine"
+    },
+    {
+      "id": 373355401,
+      "src": "8b7bbc70f49b",
+      "ja": "なんてことだ……",
+      "status": "Machine"
+    },
+    {
+      "id": 373355402,
+      "src": "8b1d46fde5a8",
+      "ja": "大丈夫。",
+      "status": "Machine"
+    },
+    {
+      "id": 373355403,
+      "src": "f2b20fc53ed6",
+      "ja": "大丈夫そうには見えないぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373355404,
+      "src": "0cc0704a5ccb",
+      "ja": "わかったよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373355405,
+      "src": "344bb460aacd",
+      "ja": "大丈夫そうに見える？",
+      "status": "Machine"
+    },
+    {
+      "id": 373355409,
+      "src": "0bd74a6d7c9c",
+      "ja": "わかった、無理には聞かないよ……",
+      "status": "Machine"
+    },
+    {
+      "id": 373355410,
+      "src": "eb373fe9ad5c",
+      "ja": "お前、あの顔をしてる――",
+      "status": "Machine"
+    },
+    {
+      "id": 373355411,
+      "src": "280721d1b775",
+      "ja": "しばらく見てなかったがな。",
+      "status": "Machine"
+    },
+    {
+      "id": 373355417,
+      "src": "e2e9a0dde819",
+      "ja": "{AngryA}一体どこのクソ野郎が{AngryB}あんなことを？",
+      "status": "Machine"
+    },
+    {
+      "id": 373355418,
+      "src": "cbc367c09e7b",
+      "ja": "{FearB}あれだけの人が……{FearA}皆殺しにされて。",
+      "status": "Machine"
+    },
+    {
+      "id": 373355419,
+      "src": "6021fa71638c",
+      "ja": "それか、船に戻るのを手伝ってくれる人をね。",
+      "status": "Machine"
+    },
+    {
+      "id": 373355421,
+      "src": "cf2525c1edf4",
+      "ja": "これを置いていったってことは――",
+      "status": "Machine"
+    },
+    {
+      "id": 373355422,
+      "src": "e893bca50d6d",
+      "ja": "あのときと同じ顔だ。お前が……",
+      "status": "Machine"
+    },
+    {
+      "id": 373355424,
+      "src": "55a820cf4e2f",
+      "ja": "いや……悪かった。",
+      "status": "Machine"
+    },
+    {
+      "id": 373355426,
+      "src": "41ebd0ff7c33",
+      "ja": "わざとこれを置いていくはずがない。でも……まだ生きてると信じたい。この船から逃げ出せたって。",
+      "status": "Machine"
+    },
+    {
+      "id": 373355428,
+      "src": "05fefa801fff",
+      "ja": "{DisgustA}上で見た{DisgustB}あれは……",
+      "status": "Machine"
+    },
+    {
+      "id": 373355429,
+      "src": "e5502b6e154d",
+      "ja": "あの人たちの処刑……{FearB}あの{FearA}気の毒な男にされたこと……",
+      "status": "Machine"
+    },
+    {
+      "id": 373355430,
+      "src": "e2e9a0dde819",
+      "ja": "{AngryA}一体どこのクソ野郎が{AngryB}あんなことを？",
+      "status": "Machine"
+    },
+    {
+      "id": 373355432,
+      "src": "7a7bef3a951b",
+      "ja": "戦争じゃない。正当防衛ですらない。",
+      "status": "Machine"
+    },
+    {
+      "id": 373355433,
+      "src": "237b56ec9a86",
+      "ja": "狂ってるとしか言えない……",
+      "status": "Machine"
+    },
+    {
+      "id": 373355434,
+      "src": "0aeb4cfbabd9",
+      "ja": "今はそのことを考えてる場合じゃない。あんたの友達を探し続けないと。",
+      "status": "Machine"
+    },
+    {
+      "id": 373355435,
+      "src": "b6c343a7f6ff",
+      "ja": "私たちが気にすることじゃないよ、ピート。",
+      "status": "Machine"
+    },
+    {
+      "id": 373355436,
+      "src": "439ba8a19dec",
+      "ja": "銃創",
+      "status": "Machine"
+    },
+    {
+      "id": 373355437,
+      "src": "6c0217267605",
+      "ja": "結束バンド",
+      "status": "Machine"
+    },
+    {
+      "id": 373355438,
+      "src": "cfb14ce4d578",
+      "ja": "体のほかの部分",
+      "status": "Machine"
+    },
+    {
+      "id": 373355439,
+      "src": "cc0902ada1bd",
+      "ja": "キャンプ用コンロ",
+      "status": "Machine"
+    },
+    {
+      "id": 373355440,
+      "src": "180aca3484f5",
+      "ja": "テント",
+      "status": "Machine"
+    },
+    {
+      "id": 373355441,
+      "src": "ecf9aadba437",
+      "ja": "血の跡",
+      "status": "Machine"
+    },
+    {
+      "id": 373355444,
+      "src": "6c0217267605",
+      "ja": "結束バンド",
+      "status": "Machine"
+    },
+    {
+      "id": 373355448,
+      "src": "f4034e7eb42b",
+      "ja": "ウォーカー",
+      "status": "Machine"
+    },
+    {
+      "id": 373355449,
+      "src": "e26194639b60",
+      "ja": "{SurpriseC}なんてこった。",
+      "status": "Machine"
+    },
+    {
+      "id": 373355450,
+      "src": "22c44d102c7a",
+      "ja": "この船で何か見つかるとしたら、ここだね。",
+      "status": "Machine"
+    }
+  ]
+}

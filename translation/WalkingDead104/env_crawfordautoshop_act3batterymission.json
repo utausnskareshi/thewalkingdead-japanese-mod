@@ -1,0 +1,523 @@
+{
+  "schema": 1,
+  "set": "WalkingDead104",
+  "landb": "env_crawfordautoshop_act3batterymission_english.landb",
+  "entries": [
+    {
+      "id": 314695681,
+      "src": "d288e41e92b2",
+      "ja": "{thinkingA}その辺を見て回って。はぐれた奴らがこのドアの下から入ってこないように、あたしが見張っとくから。",
+      "status": "Machine"
+    },
+    {
+      "id": 314695682,
+      "src": "06dcb531622a",
+      "ja": "{normalD}鍵がかかってる。入れないな。",
+      "status": "Machine"
+    },
+    {
+      "id": 314695683,
+      "src": "d3db960f94ec",
+      "ja": "{angryA}またクロフォードの規則か。よくこんなところで暮らせたもんだ。{thinkingB}俺なら、外で運を試すほうを選ぶね。",
+      "status": "Machine"
+    },
+    {
+      "id": 314695684,
+      "src": "113e67d1f60b",
+      "ja": "{happyA}あの車なら、使えるバッテリーが載ってる見込みは十分ある……{thinkingA}あそこまで上がる方法があればな。",
+      "status": "Machine"
+    },
+    {
+      "id": 314695685,
+      "src": "0e71303b4bba",
+      "ja": "見る",
+      "status": "Machine"
+    },
+    {
+      "id": 314695686,
+      "src": "49c266baaaa7",
+      "ja": "探る",
+      "status": "Machine"
+    },
+    {
+      "id": 314695687,
+      "src": "ae6b53aec95f",
+      "ja": "{sadA}あそこまでは手が届かない。",
+      "status": "Machine"
+    },
+    {
+      "id": 314695688,
+      "src": "6db44ac862e7",
+      "ja": "{sadA}電気が来てない。",
+      "status": "Machine"
+    },
+    {
+      "id": 314695689,
+      "src": "0e71303b4bba",
+      "ja": "見る",
+      "status": "Machine"
+    },
+    {
+      "id": 314695690,
+      "src": "2e0bb7325927",
+      "ja": "{thinkingB}リフトの油圧ホースみたいだな。",
+      "status": "Machine"
+    },
+    {
+      "id": 314695691,
+      "src": "07442bf5d909",
+      "ja": "こじ開ける",
+      "status": "Machine"
+    },
+    {
+      "id": 314695692,
+      "src": "590da667164f",
+      "ja": "{sadA}素手でこのホースを引きちぎるのは無理そうだ。{thinkingA}何か切れるものがあればな。",
+      "status": "Machine"
+    },
+    {
+      "id": 314695693,
+      "src": "f70638b9e688",
+      "ja": "それ、もらっとく。役に立つかもしれないし。",
+      "status": "Machine"
+    },
+    {
+      "id": 314695694,
+      "src": "a92d016e44d1",
+      "ja": "空っぽだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314695695,
+      "src": "05212142c48a",
+      "ja": "{thinkingB}あの点滅……盗難防止装置だな。",
+      "status": "Machine"
+    },
+    {
+      "id": 314695696,
+      "src": "d240ed1ddd93",
+      "ja": "穴を開ける",
+      "status": "Machine"
+    },
+    {
+      "id": 314695697,
+      "src": "f75f5c013275",
+      "ja": "{fearC}おい、おい、おいっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 314695698,
+      "src": "9e718ff9e219",
+      "ja": "{fearB}これ、たぶんまずいやつだよね！",
+      "status": "Machine"
+    },
+    {
+      "id": 314695699,
+      "src": "ac3b2ee310af",
+      "ja": "{angryC}わかってるよ、クソッ！",
+      "status": "Machine"
+    },
+    {
+      "id": 314695700,
+      "src": "7776eb45367d",
+      "ja": "{happyA}よし、やったぞ！",
+      "status": "Machine"
+    },
+    {
+      "id": 314695701,
+      "src": "cbeaf32ad16a",
+      "ja": "{fearB}あたしが食い止める！\u3000急いで！",
+      "status": "Machine"
+    },
+    {
+      "id": 314695702,
+      "src": "33f81689bc88",
+      "ja": "{fearC}このドアじゃ、長くはもたないよ。何とかして！",
+      "status": "Machine"
+    },
+    {
+      "id": 314695703,
+      "src": "fbb9aa1304f7",
+      "ja": "{thinkingA}バッテリーがあった！\u3000やっと一つうまくいったぞ！",
+      "status": "Machine"
+    },
+    {
+      "id": 314695704,
+      "src": "71f785443fe1",
+      "ja": "{angryC}そっちで何やってるか知らないけど、さっさとして！",
+      "status": "Machine"
+    },
+    {
+      "id": 314695705,
+      "src": "1aa12f92209a",
+      "ja": "左に回す",
+      "status": "Machine"
+    },
+    {
+      "id": 314695706,
+      "src": "f00ba3f3067d",
+      "ja": "右に回す",
+      "status": "Machine"
+    },
+    {
+      "id": 314695707,
+      "src": "5ebca9996958",
+      "ja": "これじゃ締まるだけだ！",
+      "status": "Machine"
+    },
+    {
+      "id": 314695708,
+      "src": "ef6e1549b099",
+      "ja": "{happyA}外れた！",
+      "status": "Machine"
+    },
+    {
+      "id": 314695709,
+      "src": "1aa12f92209a",
+      "ja": "左に回す",
+      "status": "Machine"
+    },
+    {
+      "id": 314695710,
+      "src": "ef6e1549b099",
+      "ja": "{happyA}外れた！",
+      "status": "Machine"
+    },
+    {
+      "id": 314695711,
+      "src": "f00ba3f3067d",
+      "ja": "右に回す",
+      "status": "Machine"
+    },
+    {
+      "id": 314695712,
+      "src": "5ebca9996958",
+      "ja": "これじゃ締まるだけだ！",
+      "status": "Machine"
+    },
+    {
+      "id": 314695713,
+      "src": "895253c72154",
+      "ja": "{thinkingA}そっちは外れた！",
+      "status": "Machine"
+    },
+    {
+      "id": 314695714,
+      "src": "937ed869ecb9",
+      "ja": "{fearA}まだ端子につながってる！",
+      "status": "Machine"
+    },
+    {
+      "id": 314695715,
+      "src": "937ed869ecb9",
+      "ja": "{fearA}まだ端子につながってる！",
+      "status": "Machine"
+    },
+    {
+      "id": 314695716,
+      "src": "eba338b2dab1",
+      "ja": "{fearA}マイナス端子がまだ留まってる！",
+      "status": "Machine"
+    },
+    {
+      "id": 314695717,
+      "src": "eba338b2dab1",
+      "ja": "{fearA}マイナス端子がまだ留まってる！",
+      "status": "Machine"
+    },
+    {
+      "id": 314695718,
+      "src": "77189b8a0420",
+      "ja": "{fearA}プラス端子がまだボルトで留まってる！",
+      "status": "Machine"
+    },
+    {
+      "id": 314695719,
+      "src": "abadc279c2ba",
+      "ja": "{angryA}よし、ついてきて。",
+      "status": "Machine"
+    },
+    {
+      "id": 314695720,
+      "src": "c3958cd714ca",
+      "ja": "{angryB}さっさとケツを動かしな！",
+      "status": "Machine"
+    },
+    {
+      "id": 314695721,
+      "src": "a4b41d94b516",
+      "ja": "{fearB}ここに入れて、あたしが運ぶ！",
+      "status": "Machine"
+    },
+    {
+      "id": 314695722,
+      "src": "798cfc0821c7",
+      "ja": "{happyA}取れた！",
+      "status": "Machine"
+    },
+    {
+      "id": 314695723,
+      "src": "69b81788549c",
+      "ja": "{fearC}うん、でもまだ問題が残ってるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314695724,
+      "src": "dfbc78434b37",
+      "ja": "{thinkingA}クロフォードは自前の大型トラックまで持ってたのか。",
+      "status": "Machine"
+    },
+    {
+      "id": 314695725,
+      "src": "c2c309b2563f",
+      "ja": "{fearB}天窓。",
+      "status": "Machine"
+    },
+    {
+      "id": 314695726,
+      "src": "ab0b898e6cc1",
+      "ja": "{fearC}最高だな。で、どうする？",
+      "status": "Machine"
+    },
+    {
+      "id": 314695727,
+      "src": "7d935f258918",
+      "ja": "つかむ",
+      "status": "Machine"
+    },
+    {
+      "id": 314695728,
+      "src": "f22d204f90ba",
+      "ja": "{angryA}撃って割りな！",
+      "status": "Machine"
+    },
+    {
+      "id": 314695729,
+      "src": "e97163bd633a",
+      "ja": "{fearB}閉まってる！",
+      "status": "Machine"
+    },
+    {
+      "id": 314695730,
+      "src": "370b1416608d",
+      "ja": "撃つ",
+      "status": "Machine"
+    },
+    {
+      "id": 314695731,
+      "src": "b642d3174ad0",
+      "ja": "ほら、何なの、腰抜けなの？\u3000跳びなって！",
+      "status": "Machine"
+    },
+    {
+      "id": 314695732,
+      "src": "4dbf23d98e26",
+      "ja": "なるほど、今度は屋根の上か。",
+      "status": "Machine"
+    },
+    {
+      "id": 314695733,
+      "src": "3f22fb63798c",
+      "ja": "文句ばっかりだね。ほら、行くよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314695734,
+      "src": "eb0139479ff8",
+      "ja": "わからないよ、そんなの……",
+      "status": "Machine"
+    },
+    {
+      "id": 314695735,
+      "src": "3d61dfe9cede",
+      "ja": "やれやれ。待ってて。",
+      "status": "Machine"
+    },
+    {
+      "id": 314695736,
+      "src": "0eb269058f41",
+      "ja": "それならあんたでもできそう？",
+      "status": "Machine"
+    },
+    {
+      "id": 314695737,
+      "src": "f24350757ce9",
+      "ja": "あんた、ほんとにタマなしなんだね。そうでしょ？",
+      "status": "Machine"
+    },
+    {
+      "id": 314695738,
+      "src": "ed077f3d8125",
+      "ja": "開ける",
+      "status": "Machine"
+    },
+    {
+      "id": 314695739,
+      "src": "0e71303b4bba",
+      "ja": "見る",
+      "status": "Machine"
+    },
+    {
+      "id": 314695740,
+      "src": "3ca390264237",
+      "ja": "{thinkingA}あの中に、船に使える車のバッテリーがあるかもしれない。",
+      "status": "Machine"
+    },
+    {
+      "id": 314695741,
+      "src": "025219c8b98a",
+      "ja": "{disgustA}最高。",
+      "status": "Machine"
+    },
+    {
+      "id": 314695742,
+      "src": "56e3ddeb0f83",
+      "ja": "{thinkingB}バッテリーが「あるはずの」場所はわかる。{angryA}だが、ない。",
+      "status": "Machine"
+    },
+    {
+      "id": 314695743,
+      "src": "81e4a5e226a3",
+      "ja": "{angryA}クロフォードがもう別のことに使っちまったらしい。",
+      "status": "Machine"
+    },
+    {
+      "id": 314695744,
+      "src": "9257ae8b5091",
+      "ja": "{fearD}モリー！",
+      "status": "Machine"
+    },
+    {
+      "id": 314695745,
+      "src": "a5cdf07dbbc1",
+      "ja": "車",
+      "status": "Machine"
+    },
+    {
+      "id": 314695746,
+      "src": "58f65d41b2d8",
+      "ja": "油圧ホース",
+      "status": "Machine"
+    },
+    {
+      "id": 314695747,
+      "src": "52f5563d4033",
+      "ja": "リフトの操作盤",
+      "status": "Machine"
+    },
+    {
+      "id": 314695748,
+      "src": "5118f76d9067",
+      "ja": "リュック",
+      "status": "Machine"
+    },
+    {
+      "id": 314695749,
+      "src": "bcb671c41a8a",
+      "ja": "大型トラック",
+      "status": "Machine"
+    },
+    {
+      "id": 314695750,
+      "src": "b9c44d8100b8",
+      "ja": "トラックのボンネット",
+      "status": "Machine"
+    },
+    {
+      "id": 314695751,
+      "src": "dfcb7c1619d5",
+      "ja": "バッテリー",
+      "status": "Machine"
+    },
+    {
+      "id": 314695752,
+      "src": "4e1fb9dd0e61",
+      "ja": "プラス端子",
+      "status": "Machine"
+    },
+    {
+      "id": 314695753,
+      "src": "fa3b0e4fc1b9",
+      "ja": "マイナス端子",
+      "status": "Machine"
+    },
+    {
+      "id": 314695754,
+      "src": "9a0641f806f4",
+      "ja": "ネジを外す",
+      "status": "Machine"
+    },
+    {
+      "id": 314695755,
+      "src": "23fb466fb2ad",
+      "ja": "天窓",
+      "status": "Machine"
+    },
+    {
+      "id": 314695756,
+      "src": "74bc11743543",
+      "ja": "外す",
+      "status": "Machine"
+    },
+    {
+      "id": 314695757,
+      "src": "98ca5f27d964",
+      "ja": "登る",
+      "status": "Machine"
+    },
+    {
+      "id": 314695758,
+      "src": "f6db456e8d14",
+      "ja": "警告の看板",
+      "status": "Machine"
+    },
+    {
+      "id": 314695759,
+      "src": "ccfa757cd5b1",
+      "ja": "{angryA}クロフォードは本気だったんだな。",
+      "status": "Machine"
+    },
+    {
+      "id": 314695760,
+      "src": "32e22f3a4e21",
+      "ja": "{angryA}何、あたしが冗談言ってたとでも思った？",
+      "status": "Machine"
+    },
+    {
+      "id": 314695761,
+      "src": "0e71303b4bba",
+      "ja": "見る",
+      "status": "Machine"
+    },
+    {
+      "id": 314695762,
+      "src": "c36d819e7bc6",
+      "ja": "使う",
+      "status": "Machine"
+    },
+    {
+      "id": 314695763,
+      "src": "fa4d227c475a",
+      "ja": "{thinkingA}あそこの油圧リフトを動かす操作盤だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314695764,
+      "src": "f6db456e8d14",
+      "ja": "警告の看板",
+      "status": "Machine"
+    },
+    {
+      "id": 314695765,
+      "src": "7190438ffbbc",
+      "ja": "事務所のドア",
+      "status": "Machine"
+    },
+    {
+      "id": 314695766,
+      "src": "fa18c06733fb",
+      "ja": "手",
+      "status": "Machine"
+    }
+  ]
+}

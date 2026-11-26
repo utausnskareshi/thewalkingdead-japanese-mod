@@ -1,0 +1,1021 @@
+{
+  "schema": 1,
+  "set": "WalkingDead104",
+  "landb": "env_manorexterior_act1ending_english.landb",
+  "entries": [
+    {
+      "id": 314605569,
+      "src": "0e71303b4bba",
+      "ja": "見る",
+      "status": "Machine"
+    },
+    {
+      "id": 314605570,
+      "src": "ab00d5f013e4",
+      "ja": "埋める",
+      "status": "Machine"
+    },
+    {
+      "id": 314605573,
+      "src": "4930042c3970",
+      "ja": "{WorriedA}リー？\u3000どうしたの？",
+      "status": "Machine"
+    },
+    {
+      "id": 314605575,
+      "src": "cdbe18eb5b78",
+      "ja": "{AngryB}二度と俺たちに近づくな、わかったか？",
+      "status": "Machine"
+    },
+    {
+      "id": 314605576,
+      "src": "0afea4a19588",
+      "ja": "何でもない、ただの野良犬だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314605577,
+      "src": "292a0a7c03ac",
+      "ja": "誰かが俺たちを見てた。",
+      "status": "Machine"
+    },
+    {
+      "id": 314605578,
+      "src": "28cbcee849f1",
+      "ja": "何か見えた気がした。",
+      "status": "Machine"
+    },
+    {
+      "id": 314605579,
+      "src": "6c61fe498281",
+      "ja": "黙っている",
+      "status": "Machine"
+    },
+    {
+      "id": 314605581,
+      "src": "837547f4024d",
+      "ja": "{AngryA}何でもないって感じじゃなかったけど。{ThinkingA}何を怒鳴ってたの？",
+      "status": "Machine"
+    },
+    {
+      "id": 314605582,
+      "src": "63910cf9478b",
+      "ja": "{NormalC}何でもない。",
+      "status": "Machine"
+    },
+    {
+      "id": 314605583,
+      "src": "faca9036b0f1",
+      "ja": "野良犬が門のあたりを嗅ぎ回ってたから、追い払っただけだ。{NormalB}中に戻っててくれ、こっちはもうすぐ終わる。",
+      "status": "Machine"
+    },
+    {
+      "id": 314605584,
+      "src": "1bf370f8b79e",
+      "ja": "{ThinkingA}犬相手にしては、{AngryA}ずいぶん話すことがあったみたいだけど。",
+      "status": "Machine"
+    },
+    {
+      "id": 314605585,
+      "src": "70014f8dab6b",
+      "ja": "{NormalC}フェンスのそばに誰かが立ってた。{AngryA}俺たちを見てたんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314605586,
+      "src": "3da5848bac70",
+      "ja": "{FearB}ウォーカー？",
+      "status": "Machine"
+    },
+    {
+      "id": 314605587,
+      "src": "ad8a56388378",
+      "ja": "{ThinkingA}いや、速すぎる。{AngryB}俺が気づいたとたん、一目散に逃げていった。",
+      "status": "Machine"
+    },
+    {
+      "id": 314605588,
+      "src": "ad9d1af6df75",
+      "ja": "{ThinkingA}男？\u3000それとも女？",
+      "status": "Machine"
+    },
+    {
+      "id": 314605589,
+      "src": "fa0ce51ea48d",
+      "ja": "{ThinkingA}よく見えなかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 314605590,
+      "src": "379b668173a8",
+      "ja": "{FearA}それが何か関係あるの？",
+      "status": "Machine"
+    },
+    {
+      "id": 314605591,
+      "src": "fad872836f4f",
+      "ja": "{AngryA}私たちの後をつけてる奴と同じなんじゃないかと思って。{NormalB}トランシーバーの男だよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314605592,
+      "src": "5c5a3c9aa8cd",
+      "ja": "{NormalD}フェンスの外に何か見えた気がしたんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314605593,
+      "src": "b7099a8b1740",
+      "ja": "{ThinkingA}何か？\u3000{AngryA}それとも誰か？",
+      "status": "Machine"
+    },
+    {
+      "id": 314605594,
+      "src": "deb96ecf15b1",
+      "ja": "{ThinkingA}よく見えなかった。{NormalB}でも、あの動きは{NormalC}ウォーカーにしちゃ速すぎる。",
+      "status": "Machine"
+    },
+    {
+      "id": 314605595,
+      "src": "4955f69069e9",
+      "ja": "{FearA}私たちの後をつけてる奴だったのかも？\u3000トランシーバーの声の？",
+      "status": "Machine"
+    },
+    {
+      "id": 314605596,
+      "src": "18fc6aedde20",
+      "ja": "{ThinkingA}わからない、何も言わなかったからな。ただそこに突っ立って、{ThinkingB}こっちを見てた。{AngryA}気味が悪いったらない。",
+      "status": "Machine"
+    },
+    {
+      "id": 314605597,
+      "src": "5813a6929354",
+      "ja": "{FearA}何なの、リー？\u3000{AngryA}一体何に向かって怒鳴ってたの？",
+      "status": "Machine"
+    },
+    {
+      "id": 314605598,
+      "src": "42841e51183d",
+      "ja": "{FearA}リー？",
+      "status": "Machine"
+    },
+    {
+      "id": 314605603,
+      "src": "9c7d1317f016",
+      "ja": "{ThinkingA}何の騒ぎだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 314605619,
+      "src": "ea08c4026df9",
+      "ja": "{AngryA}だったら、さっさと準備させとけ。{NormalC}俺は今からリバー・ストリートに行って{AngryB}船を見つけてくる。船の準備ができ次第、{AngryA}ここを出るぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314605621,
+      "src": "324b35be741d",
+      "ja": "{AngryA}どうやらリーは、犬とおしゃべりするようになったみたい。{ThinkingA}心配したほうがいいのかな？",
+      "status": "Machine"
+    },
+    {
+      "id": 314605623,
+      "src": "1e8d1c4585d8",
+      "ja": "野良犬が外を嗅ぎ回ってただけだ、何でもない。",
+      "status": "Machine"
+    },
+    {
+      "id": 314605624,
+      "src": "a82462b2922f",
+      "ja": "{NormalC}何だったにせよ、ずいぶんビビってたみたいだけど。",
+      "status": "Machine"
+    },
+    {
+      "id": 314605625,
+      "src": "c83add2c62fb",
+      "ja": "{SadA}オミッドがもう動けるかどうか、わからないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314605626,
+      "src": "844bb74bd583",
+      "ja": "{ThinkingA}みんな少しビビってるのさ。{AngryA}だからこそ、川へ行って船を見つけて、{AngryB}とっととここからおさらばしなきゃな。",
+      "status": "Machine"
+    },
+    {
+      "id": 314605629,
+      "src": "fae4f2c2cb50",
+      "ja": "{AngryB}よし、もうたくさんだ。{AngryA}ここには十分長くいた。そろそろ本来の目的に戻る時間だ。{ThinkingA}川へ行って、船を見つけるぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314605630,
+      "src": "934f0b0fad81",
+      "ja": "{FearB}こういうの、ほんとに嫌だよ。ほんとに。",
+      "status": "Machine"
+    },
+    {
+      "id": 314605631,
+      "src": "a3031e73842a",
+      "ja": "{FearA}何だと？\u3000{ThinkingA}誰だ？",
+      "status": "Machine"
+    },
+    {
+      "id": 314605632,
+      "src": "cfccf923a480",
+      "ja": "{FearA}私も。{NormalB}ウォーカーならまだしも、{AngryA}誰かに本気でつけ回されてるなんて考えると……",
+      "status": "Machine"
+    },
+    {
+      "id": 314605633,
+      "src": "e6a5b48371c7",
+      "ja": "{ThinkingA}はっきりとは言えない。よく見る前に逃げられた。",
+      "status": "Machine"
+    },
+    {
+      "id": 314605634,
+      "src": "eb9e81f60a43",
+      "ja": "{FearA}リーが、門の外から誰かがこっちを見てたって。",
+      "status": "Machine"
+    },
+    {
+      "id": 314605635,
+      "src": "735e1b7b3a42",
+      "ja": "{FearA}外で誰かが僕たちを見張ってたかもしれないって、リーが。",
+      "status": "Machine"
+    },
+    {
+      "id": 314605636,
+      "src": "bd9c382bf02a",
+      "ja": "ただのウォーカーじゃなかったのか？",
+      "status": "Machine"
+    },
+    {
+      "id": 314605637,
+      "src": "c2424d7a590f",
+      "ja": "速すぎた。",
+      "status": "Machine"
+    },
+    {
+      "id": 314605638,
+      "src": "3461c6a21cb8",
+      "ja": "{ThinkingA}もしかすると、あのクソったれな鐘鳴らしの野郎か……",
+      "status": "Machine"
+    },
+    {
+      "id": 314605640,
+      "src": "851b9cff4a06",
+      "ja": "{FearA}ねえ、ウォーカーが一番怖かったころを覚えてる？\u3000{SadA}あのころが古き良き時代に思えてきたよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314605641,
+      "src": "5e2cf26c7015",
+      "ja": "{AngryA}ったく、やってられねえ。{AngryB}外にいるのが誰だろうと、船を手に入れるのを邪魔させてたまるか。{ThinkingA}ここにこもってるのはもう十分だ。{AngryB}俺はリバー・ストリートに行くぜ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314605646,
+      "src": "fd111c1f3959",
+      "ja": "さあな、疲れてるんだ。気のせいだよ、それだけだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314605647,
+      "src": "51bb6266a187",
+      "ja": "{NormalB}自分が何を見たかはわかってるくせに、{AngryA}私たちに言いたくないだけでしょ。{AngryB}リー、{FearA}ここで一体何があったの？",
+      "status": "Machine"
+    },
+    {
+      "id": 314605649,
+      "src": "810d7c3ca6aa",
+      "ja": "わからない。",
+      "status": "Machine"
+    },
+    {
+      "id": 314605650,
+      "src": "67ba0c64eb0e",
+      "ja": "{AngryA}よし、もうたくさんだ。ここにこもって一時間もたたねえのに、もうみんなおかしくなりかけてる。{AngryB}本来の目的に戻る時間だ。{ThinkingA}船を手に入れに行くぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314605653,
+      "src": "af71e666ba68",
+      "ja": "{NormalC}聞こえたか？\u3000{AngryA}何だろうと、誰だろうとだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314605654,
+      "src": "8d5c431b777e",
+      "ja": "{HappyA}荷物を取ってくるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314605655,
+      "src": "b16ee7dcd3a1",
+      "ja": "{ThinkingA}だったらよ、{AngryA}何をぐずぐずしてんだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 314605656,
+      "src": "17c75fc3155f",
+      "ja": "{NormalB}そういうことじゃない。俺に言わせれば、君には誰よりも大事な仕事がある。クレメンタインを君に預けるんだ。{NormalC}それがどういう意味か、わかるか？",
+      "status": "Machine"
+    },
+    {
+      "id": 314605657,
+      "src": "29721458ebca",
+      "ja": "{NormalC}だめだ。ベン、お前は足手まといになるだけだ。リーと俺で川を偵察してくるから、残りの連中は出発の準備をしとけ。{AngryA}お前はクリスタとオミッドと一緒に残れ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314605659,
+      "src": "433ea7404081",
+      "ja": "{NormalB}ケニーに賛成だ。{NormalD}早くここから出ていくに越したことはない。",
+      "status": "Machine"
+    },
+    {
+      "id": 314605660,
+      "src": "2ae38836e176",
+      "ja": "{Body-F}{NormalD}クレム、いいかい。君はベンとここに残ったほうがいいと思う。{NormalB}オミッドとクリスタを見ててあげて、出発の準備を手伝ってほしいんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314605662,
+      "src": "9cc4b7b11d71",
+      "ja": "リーのそばを{SadB}ずっと離れちゃだめだって言ったのに。",
+      "status": "Machine"
+    },
+    {
+      "id": 314605663,
+      "src": "4671bb61a532",
+      "ja": "{NormalD}わかってる。{NormalB}今回だけだ。みんなのために、自分のしたいことを我慢しなきゃならないときもあるんだよ。{HappyA}なあ、心配いらない。すぐに戻ってくるから。いいね？",
+      "status": "Machine"
+    },
+    {
+      "id": 314605666,
+      "src": "da35715a37f5",
+      "ja": "{ThinkingA}日が暮れちまう。{NormalC}道具を取ってきたら出発するぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314605667,
+      "src": "3677b4015a83",
+      "ja": "{NormalB}待って、わたしも行っちゃだめ？\u3000{ThinkingA}パパとママはもう近くにいるはずだよ。{NormalB}川に行く途中で探せるかもしれないし。",
+      "status": "Machine"
+    },
+    {
+      "id": 314605668,
+      "src": "422a68ca9355",
+      "ja": "それで、私たちをここに置いていくわけ？\u3000トランシーバーの奴が……まだ外にいるってのに？",
+      "status": "Machine"
+    },
+    {
+      "id": 314605669,
+      "src": "3dac9ab93a28",
+      "ja": "ほかに手はないんだ、クリスタ。ここにはいられない。船にたどり着くのが最初からの計画だ。それは何も変わってない。俺たちが戻るまで、ここにいれば安全だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314605670,
+      "src": "ea09a26e8735",
+      "ja": "{NormalC}よし。",
+      "status": "Machine"
+    },
+    {
+      "id": 314605671,
+      "src": "051ad3201eaf",
+      "ja": "{NormalB}おいで、クレム。オミッドに何か要るものがないか見に行こう。",
+      "status": "Machine"
+    },
+    {
+      "id": 314605672,
+      "src": "ab5ee72af6ff",
+      "ja": "それじゃ、僕はここで補欠扱いってこと？",
+      "status": "Machine"
+    },
+    {
+      "id": 314605673,
+      "src": "5a167d66769a",
+      "ja": "{FearA}たぶん……わかると思う。",
+      "status": "Machine"
+    },
+    {
+      "id": 314605674,
+      "src": "f36cf6c58439",
+      "ja": "{NormalC}じゃあ、はっきり言っておく。俺がいない間に、何だろうと誰だろうと、この家に入ってこようとしたら、{AngryA}撃て。迷うんじゃない。{AngryB}わかったか？",
+      "status": "Machine"
+    },
+    {
+      "id": 314605675,
+      "src": "e6daa21f8a45",
+      "ja": "{AngryA}ウォーカーを撃つのは平気だよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314605676,
+      "src": "0f448af0c27d",
+      "ja": "早く出るに越したことはない。",
+      "status": "Machine"
+    },
+    {
+      "id": 314605677,
+      "src": "f39bdc91a703",
+      "ja": "まだ安全じゃない。",
+      "status": "Machine"
+    },
+    {
+      "id": 314605678,
+      "src": "b224bc6b218a",
+      "ja": "{NormalD}まだ出ていくのは危ないかもしれない。",
+      "status": "Machine"
+    },
+    {
+      "id": 314605679,
+      "src": "f9f59f3b8d11",
+      "ja": "{AngryA}なんでだよ？\u3000{NormalC}ウォーカーどもはいなくなったみてえだぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314605680,
+      "src": "530d4cd7ccf4",
+      "ja": "{FearA}心配なのはそれだけじゃない。",
+      "status": "Machine"
+    },
+    {
+      "id": 314605681,
+      "src": "d554275f0cef",
+      "ja": "{AngryA}じゃあ、ここに縮こまって、外の誰かさんに閉じ込められたままでいろってのか？\u3000{ThinkingA}兵糧攻めにされるのを待つってのか？\u3000{NormalC}ごめんだね。",
+      "status": "Machine"
+    },
+    {
+      "id": 314605682,
+      "src": "a3e8b8df9e38",
+      "ja": "{AngryA}言いたくないけど、{NormalB}ケニーの言うとおりだよ。オミッドは動ける状態じゃないけど、{FearA}ここじゃ何もしてあげられない。{NormalB}薬も医者もなきゃ、{SadA}悪くなる一方だよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314605683,
+      "src": "767455cc4747",
+      "ja": "{NormalC}わかった、わかったよ。{NormalB}ケニーと川へ行って船を探してくる。その間に、オミッドが動けるように準備しておいてくれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314605684,
+      "src": "f142e6bf88b7",
+      "ja": "{AngryB}じゃあ、ほかに何があるってんだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 314605685,
+      "src": "84e53bff8e66",
+      "ja": "{ThinkingA}これといって何かあるわけじゃない。{NormalD}ただ嫌な予感がするんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314605686,
+      "src": "21f72b97e548",
+      "ja": "{HappyA}まったく、嫌な予感なら{FearA}死人が起き上がって人を食い始めてから、ずっとしてるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314605687,
+      "src": "b27a426550d7",
+      "ja": "{NormalC}ここまで来て、今さらやめられるか。{ThinkingA}俺は川へ行って、船を確保してくる。{AngryA}で、一緒に来るのか？\u3000それともここに残って、{ThinkingA}その嫌な予感とやらを大事に温めてるか？",
+      "status": "Machine"
+    },
+    {
+      "id": 314605688,
+      "src": "5aa6805ef849",
+      "ja": "{NormalC}わかった、わかったよ。行くさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314605689,
+      "src": "b029eb1b4227",
+      "ja": "ここで物資を探そう。",
+      "status": "Machine"
+    },
+    {
+      "id": 314605690,
+      "src": "795432db3697",
+      "ja": "ここを出る前に、家の中を探ったほうがいいんじゃないか。",
+      "status": "Machine"
+    },
+    {
+      "id": 314605691,
+      "src": "a78d4aab016f",
+      "ja": "もう調べただろうが。俺たちより前にいた奴が、根こそぎ持っていっちまってる。",
+      "status": "Machine"
+    },
+    {
+      "id": 314605692,
+      "src": "6b4c0c1bbdc5",
+      "ja": "{NormalD}安全かどうか確かめただけで、{NormalC}ちゃんと家捜ししたわけじゃない。食料も水も薬も弾も足りないんだ……{ThinkingA}出ていく前に、使えるものがないか確かめておくべきだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314605693,
+      "src": "45fcdda70044",
+      "ja": "{NormalC}探したきゃ勝手にしな。この家にはもう用はねえ。{ThinkingA}俺たちは船を見つけにこの街に来たんだ。俺はそれをやるだけだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314605694,
+      "src": "a49c536992a6",
+      "ja": "{FearA}もう一回ぐらい調べてみるのも、悪くないんじゃ――",
+      "status": "Machine"
+    },
+    {
+      "id": 314605695,
+      "src": "07e02d25259a",
+      "ja": "{AngryC}この家にはもう用はねえって言ったんだ！",
+      "status": "Machine"
+    },
+    {
+      "id": 314605696,
+      "src": "fc6ac3e924b4",
+      "ja": "{NormalD}両方やればいい。{NormalB}ベン、君は最後にもう一度家の中を見て回って、使えそうなものを集めてくれ。その間に俺とケニーは川へ行って、船を手に入れてくる。",
+      "status": "Machine"
+    },
+    {
+      "id": 314605699,
+      "src": "ac2beb776b6c",
+      "ja": "{HappyA}僕もだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314605700,
+      "src": "29721458ebca",
+      "ja": "{NormalC}だめだ。ベン、お前は足手まといになるだけだ。リーと俺で川を偵察してくるから、残りの連中は出発の準備をしとけ。{AngryA}お前はクリスタとオミッドと一緒に残れ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314605701,
+      "src": "0656a574d0d6",
+      "ja": "{FearA}僕は？",
+      "status": "Machine"
+    },
+    {
+      "id": 314605702,
+      "src": "bbcf67cd6963",
+      "ja": "{NormalC}お前はここでみんなと残れ。{ThinkingA}足手まといになるだけだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314605703,
+      "src": "6c61fe498281",
+      "ja": "黙っている",
+      "status": "Machine"
+    },
+    {
+      "id": 314605704,
+      "src": "521c9c627e9d",
+      "ja": "{AngryA}リー！\u3000{FearA}何か言ってよ！\u3000まだ出発できる状態じゃないって、言ってやって！\u3000{SadA}オミッドはろくに歩けもしないんだから！",
+      "status": "Machine"
+    },
+    {
+      "id": 314605705,
+      "src": "13410becde0f",
+      "ja": "{ThinkingA}あの傷がもう一日膿んだら、明日には出発できる状態になってるってのか？\u3000{AngryA}あいつにとって一番の望みは――{ThinkingA}俺たちにとっての一番の望みは――{NormalC}状況がこれ以上悪くなる前に、とっととここを出ることだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314605706,
+      "src": "d887d0e2bf45",
+      "ja": "{SadA}あんたは黙って見てるだけ？",
+      "status": "Machine"
+    },
+    {
+      "id": 314605707,
+      "src": "451c54973a32",
+      "ja": "{FearA}ケニーの言うとおりだよ、クリスタ。{NormalB}早くほかの場所を見つけたほうがいい。",
+      "status": "Machine"
+    },
+    {
+      "id": 314605708,
+      "src": "2d8052fc0ff4",
+      "ja": "大丈夫だ、クリスタ。リバー・ストリートはほんの数ブロック先だ。ケニーと俺で行って、船を確保してくる。ベンにはここに残って家を守ってもらう。その間に、あんたはオミッドが動けるように準備しておいてくれ。いざとなれば、川まで担いでいくさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314605709,
+      "src": "983bca97eecc",
+      "ja": "多数決に従うしかないな。ここより安全な場所へ連れていってくれる船を見つけるのが、最初からの計画だ。むしろ、今こそそれが必要なんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314605710,
+      "src": "7ccc2cb83523",
+      "ja": "{AngryA}結構だね、まったく。",
+      "status": "Machine"
+    },
+    {
+      "id": 314605711,
+      "src": "60123788dd9d",
+      "ja": "{AngryA}戻ってきてみろ、殺してやる！\u3000{FearA}わかったか？\u3000{AngryC}殺してやるからな！",
+      "status": "Machine"
+    },
+    {
+      "id": 314605712,
+      "src": "a001956b4159",
+      "ja": "{FearA}お前は何者だ？\u3000{AngryB}俺たちに一体何の用だ！？",
+      "status": "Machine"
+    },
+    {
+      "id": 314605713,
+      "src": "6a97eb97bd0f",
+      "ja": "殺してやる！",
+      "status": "Machine"
+    },
+    {
+      "id": 314605714,
+      "src": "88380bde8666",
+      "ja": "近寄るな！",
+      "status": "Machine"
+    },
+    {
+      "id": 314605715,
+      "src": "80495816f7f2",
+      "ja": "お前は何者だ？",
+      "status": "Machine"
+    },
+    {
+      "id": 314605716,
+      "src": "ddbcf0672648",
+      "ja": "黙っている",
+      "status": "Machine"
+    },
+    {
+      "id": 314605717,
+      "src": "4137900d53a1",
+      "ja": "ここに残って手伝ってくれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314605719,
+      "src": "ecdf82aad3a4",
+      "ja": "絶対にだめだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314605722,
+      "src": "051ad3201eaf",
+      "ja": "{NormalB}おいで、クレム。オミッドに何か要るものがないか見に行こう。",
+      "status": "Machine"
+    },
+    {
+      "id": 314605724,
+      "src": "601358f40f05",
+      "ja": "今は船に集中しないと。",
+      "status": "Machine"
+    },
+    {
+      "id": 314605725,
+      "src": "bd43703ada10",
+      "ja": "残ってクレメンタインを守ってくれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314605726,
+      "src": "2c2a6b81c6ea",
+      "ja": "悪いな、ベン。でも……",
+      "status": "Machine"
+    },
+    {
+      "id": 314605727,
+      "src": "ffc77ba3f4c3",
+      "ja": "オミッドを見ててくれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314605730,
+      "src": "56e3074b2d4a",
+      "ja": "{SurpriseA}おい。おい！",
+      "status": "Machine"
+    },
+    {
+      "id": 314605731,
+      "src": "943a9e9863d4",
+      "ja": "{Body-F}{NormalB}クレム、今は船を見つけることに集中しないと。{NormalD}列車で話したとおりにね。覚えてるだろう？",
+      "status": "Machine"
+    },
+    {
+      "id": 314605732,
+      "src": "3e80be1d83c5",
+      "ja": "{SadA}わかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 314605733,
+      "src": "a40a85abd589",
+      "ja": "みんなで一緒にいないと。",
+      "status": "Machine"
+    },
+    {
+      "id": 314605734,
+      "src": "d910edc67a3b",
+      "ja": "今は無理なんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314605735,
+      "src": "471cd08cc623",
+      "ja": "{Body-F}{NormalD}今は無理なんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314605736,
+      "src": "ac732852dce2",
+      "ja": "{Body-F}{NormalB}探すよ。でも、{ThinkingA}今はみんなで船を見つけることに集中しないと。",
+      "status": "Machine"
+    },
+    {
+      "id": 314605737,
+      "src": "beba39242c7f",
+      "ja": "{NormalD}ああ、約束したね、おちびさん。忘れてないよ。{NormalB}でも、サバンナは思ってたよりずっと危険なんだ。{ThinkingA}みんなで一緒にいないといけない。",
+      "status": "Machine"
+    },
+    {
+      "id": 314605738,
+      "src": "cf939b7fa702",
+      "ja": "{SadA}でも、約束はどうなるの？\u3000{NormalA}リーとわたしの二人だけでって言ったのに。",
+      "status": "Machine"
+    },
+    {
+      "id": 314605739,
+      "src": "3e80be1d83c5",
+      "ja": "{SadA}わかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 314605740,
+      "src": "3e80be1d83c5",
+      "ja": "{SadA}わかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 314605741,
+      "src": "beba39242c7f",
+      "ja": "{NormalD}ああ、約束したね、おちびさん。忘れてないよ。{NormalB}でも、サバンナは思ってたよりずっと危険なんだ。{ThinkingA}みんなで一緒にいないといけない。",
+      "status": "Machine"
+    },
+    {
+      "id": 314605742,
+      "src": "75d859e4532a",
+      "ja": "{SadB}でも、ここに着いたらパパとママを探しに行くって約束したよ。列車で、約束したもん。",
+      "status": "Machine"
+    },
+    {
+      "id": 314605743,
+      "src": "3e80be1d83c5",
+      "ja": "{SadA}わかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 314605744,
+      "src": "3e80be1d83c5",
+      "ja": "{SadA}わかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 314605745,
+      "src": "3e80be1d83c5",
+      "ja": "{SadA}わかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 314605746,
+      "src": "c5bb223929f2",
+      "ja": "{Body-F}{NormalC}君をまた外に出すなんて、とんでもない。",
+      "status": "Machine"
+    },
+    {
+      "id": 314605747,
+      "src": "e5e622a8c5d1",
+      "ja": "{HappyA}ケニーと俺なら大丈夫だ。{NormalB}君はこの安全な場所にいるんだ。{NormalC}文句はなしだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314605748,
+      "src": "146d4b5d9020",
+      "ja": "{AngryA}でも、わたしだって役に立てるかもしれないよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 314605749,
+      "src": "da35715a37f5",
+      "ja": "{ThinkingA}日が暮れちまう。{NormalC}道具を取ってきたら出発するぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314605750,
+      "src": "051ad3201eaf",
+      "ja": "{NormalB}おいで、クレム。オミッドに何か要るものがないか見に行こう。",
+      "status": "Machine"
+    },
+    {
+      "id": 314605751,
+      "src": "da35715a37f5",
+      "ja": "{ThinkingA}日が暮れちまう。{NormalC}道具を取ってきたら出発するぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314605752,
+      "src": "051ad3201eaf",
+      "ja": "{NormalB}おいで、クレム。オミッドに何か要るものがないか見に行こう。",
+      "status": "Machine"
+    },
+    {
+      "id": 314605753,
+      "src": "da35715a37f5",
+      "ja": "{ThinkingA}日が暮れちまう。{NormalC}道具を取ってきたら出発するぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314605754,
+      "src": "051ad3201eaf",
+      "ja": "{NormalB}おいで、クレム。オミッドに何か要るものがないか見に行こう。",
+      "status": "Machine"
+    },
+    {
+      "id": 314605755,
+      "src": "051ad3201eaf",
+      "ja": "{NormalB}おいで、クレム。オミッドに何か要るものがないか見に行こう。",
+      "status": "Machine"
+    },
+    {
+      "id": 314605756,
+      "src": "da35715a37f5",
+      "ja": "{ThinkingA}日が暮れちまう。{NormalC}道具を取ってきたら出発するぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314605757,
+      "src": "051ad3201eaf",
+      "ja": "{NormalB}おいで、クレム。オミッドに何か要るものがないか見に行こう。",
+      "status": "Machine"
+    },
+    {
+      "id": 314605758,
+      "src": "da35715a37f5",
+      "ja": "{ThinkingA}日が暮れちまう。{NormalC}道具を取ってきたら出発するぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314605759,
+      "src": "40a4b32367a8",
+      "ja": "{NormalC}悪いな、ベン。でも、君が残ってくれたほうが安心なんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314605760,
+      "src": "a40d77d84b07",
+      "ja": "{SadA}それで気を悪くするなってほうが無理だよ。{SadB}僕はお荷物ってこと？",
+      "status": "Machine"
+    },
+    {
+      "id": 314605761,
+      "src": "c08013e11005",
+      "ja": "{AngryB}そりゃどうも。ほんとにどうも。{AngryA}信頼してくれてありがとね。",
+      "status": "Machine"
+    },
+    {
+      "id": 314605762,
+      "src": "5a9cab3d7cdb",
+      "ja": "{NormalC}信頼は勝ち取るものだ、ベン。{NormalB}君がやらかしてきたことを考えたら、取り戻すまでの道のりはまだ長い。{NormalC}わかるか？",
+      "status": "Machine"
+    },
+    {
+      "id": 314605763,
+      "src": "bcf5bcb8172c",
+      "ja": "{SadA}うん。そうだよね。",
+      "status": "Machine"
+    },
+    {
+      "id": 314605764,
+      "src": "8fa9f9ea8849",
+      "ja": "それならクリスタがいるじゃないか。",
+      "status": "Machine"
+    },
+    {
+      "id": 314605765,
+      "src": "835ad339e782",
+      "ja": "{NormalC}いざってときに、やるべきことをクリスタに任せるわけにはいかない。{NormalD}クレメンタインが同じ家にいるんだぞ。{NormalC}俺の言ってること、わかるか？",
+      "status": "Machine"
+    },
+    {
+      "id": 314605766,
+      "src": "0e426568b59a",
+      "ja": "{NormalD}オミッドが心配だ。だいぶ具合が悪い。{NormalB}君にはここに残って、あいつを見ててほしいんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314605767,
+      "src": "ea09a26e8735",
+      "ja": "{NormalC}よし。",
+      "status": "Machine"
+    },
+    {
+      "id": 314605768,
+      "src": "040415acb203",
+      "ja": "{FearA}うん。任せて。",
+      "status": "Machine"
+    },
+    {
+      "id": 314605769,
+      "src": "c08013e11005",
+      "ja": "{AngryB}そりゃどうも。ほんとにどうも。{AngryA}信頼してくれてありがとね。",
+      "status": "Machine"
+    },
+    {
+      "id": 314605770,
+      "src": "72fddc2b9230",
+      "ja": "墓",
+      "status": "Machine"
+    },
+    {
+      "id": 314605771,
+      "src": "1e4706405c5e",
+      "ja": "シャベル",
+      "status": "Machine"
+    },
+    {
+      "id": 314605772,
+      "src": "f76b47e9465a",
+      "ja": "盛り土",
+      "status": "Machine"
+    },
+    {
+      "id": 314605773,
+      "src": "96c58bfd568d",
+      "ja": "男の子",
+      "status": "Machine"
+    },
+    {
+      "id": 314605774,
+      "src": "1e4706405c5e",
+      "ja": "シャベル",
+      "status": "Machine"
+    },
+    {
+      "id": 314605775,
+      "src": "a82462b2922f",
+      "ja": "{NormalC}何だったにせよ、ずいぶんビビってたみたいだけど。",
+      "status": "Machine"
+    },
+    {
+      "id": 314605776,
+      "src": "844bb74bd583",
+      "ja": "{ThinkingA}みんな少しビビってるのさ。{AngryA}だからこそ、川へ行って船を見つけて、{AngryB}とっととここからおさらばしなきゃな。",
+      "status": "Machine"
+    },
+    {
+      "id": 314605777,
+      "src": "39c36e10d242",
+      "ja": "大丈夫だ。ただ……大丈夫だ。何の騒ぎだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 314605778,
+      "src": "e3fc9427c44a",
+      "ja": "そういうことじゃないんだ、ベン。君にはここに残って、クレメンタインを見ててほしいんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314605779,
+      "src": "4e2208314abd",
+      "ja": "うん。ああ、わかってるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314605780,
+      "src": "70d1cfbd1d71",
+      "ja": "それで気を悪くするなってほうが無理だよ。僕はお荷物ってこと？",
+      "status": "Machine"
+    },
+    {
+      "id": 314605781,
+      "src": "1254c56a2560",
+      "ja": "それならできるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314605782,
+      "src": "a8bf7b91c471",
+      "ja": "{fearA}ケニー？",
+      "status": "Machine"
+    },
+    {
+      "id": 314605783,
+      "src": "3f8e35f3514f",
+      "ja": "柔らかい土",
+      "status": "Machine"
+    },
+    {
+      "id": 314605784,
+      "src": "04c2d89d17b1",
+      "ja": "男の子を穴に入れる",
+      "status": "Machine"
+    }
+  ]
+}

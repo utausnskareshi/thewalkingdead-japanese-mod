@@ -1,0 +1,607 @@
+{
+  "schema": 1,
+  "set": "WalkingDead102",
+  "landb": "dairyexterior_lee_andy_english.landb",
+  "entries": [
+    {
+      "id": 310485004,
+      "src": "957b3869981c",
+      "ja": "{normalC}{body-a}この発電機だけで、酪農場全体の電気をまかなえるのか？",
+      "status": "Machine"
+    },
+    {
+      "id": 310485006,
+      "src": "0ce283db4db9",
+      "ja": "{normalD}{body-c}ここにいるのは、あんたたち三人だけなのか？",
+      "status": "Machine"
+    },
+    {
+      "id": 310485007,
+      "src": "39f5c3a269d9",
+      "ja": "{normalA}{body-handships}残念ながらね。{sadA}親父は最初のひと月で死んじまった。",
+      "status": "Machine"
+    },
+    {
+      "id": 310485008,
+      "src": "0df2fc925f62",
+      "ja": "{angryA}{body-a}それから、ひと月半くらい前に、クソったれの略奪者どもとやり合ってね。{sadA}作業員が一人殺された。",
+      "status": "Machine"
+    },
+    {
+      "id": 310485009,
+      "src": "40e487422887",
+      "ja": "{angryA}{body-a}そしたら、そいつがよみがえって、止める間もなく残りの作業員を皆殺しにしちまった。",
+      "status": "Machine"
+    },
+    {
+      "id": 310485010,
+      "src": "6028f0d068a1",
+      "ja": "{thinkingB}{body-c}電気柵だけでウォーカーを防げるのか？",
+      "status": "Machine"
+    },
+    {
+      "id": 310485011,
+      "src": "992a5971d701",
+      "ja": "{happyC}{body-a}ウォーカー？\u3000{happyB}そう呼んでるのかい？\u3000いいね。{normalC}{body-handships}前のままじゃ無理だったろうけど、マックが――{body-a}うちの現場監督だった男さ――{happyA}発電機で電圧を上げる方法を考えついたんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310485012,
+      "src": "3c045ca24da9",
+      "ja": "{happyB}夜になると、ここに座って、近づきすぎたクソ野郎どもがジュージュー焼けて弾けるのを眺めたもんさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310485013,
+      "src": "e84073a2d7a3",
+      "ja": "{happyA}今どき、娯楽と呼べるのはそれくらいだな。",
+      "status": "Machine"
+    },
+    {
+      "id": 310485037,
+      "src": "e1b120f27b70",
+      "ja": "リー、本気で言ってるんだ。斧はここに置いていってくれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310485038,
+      "src": "8088cec78d71",
+      "ja": "武器をここに置いていく気はない。",
+      "status": "Machine"
+    },
+    {
+      "id": 310485039,
+      "src": "17d0a62e52bc",
+      "ja": "なあ、嫌な野郎になるつもりはないんだけどさ、それが母さんの決まりなんだ。食べたいなら、母さんの言うとおりにしてくれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310485040,
+      "src": "2720725175db",
+      "ja": "さっさとしろ、リー。腹が減って死にそうだ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310485041,
+      "src": "c1716d101e12",
+      "ja": "武器は手元に置いておけたほうが安心なんだが。",
+      "status": "Machine"
+    },
+    {
+      "id": 310485044,
+      "src": "346544d7762f",
+      "ja": "俺が決められるなら、それでも構わないんだけどね。でも母さんの決まりだから、食べたいなら母さんの言うとおりにしたほうがいいよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310485045,
+      "src": "a7747304bd59",
+      "ja": "中に入る前に、武器はどこに置けばいい？",
+      "status": "Machine"
+    },
+    {
+      "id": 310485046,
+      "src": "4270f5ad8299",
+      "ja": "そこに置いてくれればいいよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310485063,
+      "src": "d566f9fc8662",
+      "ja": "{normalb}{body-a}やあ、二人とも。",
+      "status": "Machine"
+    },
+    {
+      "id": 310485064,
+      "src": "b4a54841ef38",
+      "ja": "{sada}{body-a}あんたの友達のことは、本当に気の毒だった。{normalb}外で誰かがケガをするなんて、俺たちが一番望んでないことなんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310485066,
+      "src": "b93999f2126f",
+      "ja": "{sada}{body-a}具合はどうだい、リー？\u3000あそこで死にかけさせちまって、本当にすまなかった。{thinkinga}どれだけ危ないか、ちゃんと言っとくべきだったよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310485067,
+      "src": "a6840084010c",
+      "ja": "{normalc}{body-b}いまだに納得できないんだ。{angrya}なぜ柵の電気を入れた？",
+      "status": "Machine"
+    },
+    {
+      "id": 310485068,
+      "src": "367a5ce43bed",
+      "ja": "{normalb}{body-a}あれはただの行き違いだったんだ、嘘じゃない。{sada}心から悪かったと思ってるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310485069,
+      "src": "7bd931022a14",
+      "ja": "{normalb}{body-b}あの略奪者たちについて、ほかに知っておくことはあるか？",
+      "status": "Machine"
+    },
+    {
+      "id": 310485088,
+      "src": "259618c87239",
+      "ja": "{normalc}マークは生きてる。{angryb}あれ以上ひどくならなかっただけ、ましだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310485089,
+      "src": "651a0254192b",
+      "ja": "{happyb}心配いらないよ、母さんがちゃんと面倒を見てくれるさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310485090,
+      "src": "b99f57ce8bca",
+      "ja": "{angryb}{body-b}外に何がいるか、{angryc}あんたらが教えてくれてさえいたら、マークは死なずに済んだかもしれないんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310485091,
+      "src": "a1250ef22118",
+      "ja": "{thinkinga}{body-a}何も隠すつもりはなかったんだ、リー。{sada}本当だよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310485119,
+      "src": "46f4b5b41a71",
+      "ja": "{normalc}{body-a}事故ってのは起きるもんさ。{normalb}けど、こいつは見過ごせないぜ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310485123,
+      "src": "572559b1524a",
+      "ja": "{alias }{angryA}あいつらがあんたの仲間に何をしたか、見ただろ。{normalB}こっちから反撃しない限り、ここじゃ誰も安全じゃないぜ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310485124,
+      "src": "ec24b4ae57bc",
+      "ja": "{normalC}どうやって？",
+      "status": "Machine"
+    },
+    {
+      "id": 310485132,
+      "src": "049646be3acd",
+      "ja": "{normalC}いいって。{normalB}今すぐ決めなくていい。{normalA}だが、あんまりもたもたしてると、選ぶ余地がなくなるかもしれないぜ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310485133,
+      "src": "382c84184a9e",
+      "ja": "{normalb}{body-a}俺はここに残って留守を守るよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310485134,
+      "src": "c7bb8a1c2a3f",
+      "ja": "{normalC}いいか、今はあくまで偵察だ。死んじまったら元も子もねえ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310485135,
+      "src": "4cc334322d2b",
+      "ja": "{happyb}おう、やってやろうぜ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310485136,
+      "src": "c7d6bb971d5b",
+      "ja": "{normalc}まずは俺とあんたで偵察に出ようぜ。{happyc}そのあと全員で乗り込んで、仕返ししてやるんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310485137,
+      "src": "721f0ad5ff76",
+      "ja": "{normala}{body-a}略奪者どもを追いに行く気になったかい？",
+      "status": "Machine"
+    },
+    {
+      "id": 310485138,
+      "src": "79ceeae3a3b1",
+      "ja": "{angrya}{body-a}なあ、ここで責任をなすりつけ合ったって、しょうがないだろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310485142,
+      "src": "901c61cf9243",
+      "ja": "{normala}{body-a}やあ、リー。",
+      "status": "Machine"
+    },
+    {
+      "id": 310485143,
+      "src": "6a3093f02dbb",
+      "ja": "{angrya}当たり前だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310485144,
+      "src": "6bfba5283ff4",
+      "ja": "{normalb}{body-a}どうも。",
+      "status": "Machine"
+    },
+    {
+      "id": 310485145,
+      "src": "b33e0fd2dbd4",
+      "ja": "{normala}{body-b}どうも……",
+      "status": "Machine"
+    },
+    {
+      "id": 310485146,
+      "src": "99ef0d0891e0",
+      "ja": "{happyd}{body-handships}あんたたちが手を貸してくれることになって、うれしいよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310485147,
+      "src": "a9c55c084290",
+      "ja": "{normalb}{body-c}ちょっとこの辺を見て回ってくる。",
+      "status": "Machine"
+    },
+    {
+      "id": 310485148,
+      "src": "7e41953f373e",
+      "ja": "{thinkinga}{body-a}わかった。でも柵まわりを固めなきゃならないから、{normalb}あんまり時間をかけないでくれよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310485151,
+      "src": "9ae7c2fa4df9",
+      "ja": "{happya}{body-b}柵の件なら、今からマークと俺で手伝えるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310485152,
+      "src": "7b4337f438b4",
+      "ja": "{normalb}北西の区画の電気を切るから、{thinkinga}あんたたちで{normalc}引っかかってる死骸をはがして、弱くなってる箇所がないか見てくれたら、{happyb}すごく助かるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310485153,
+      "src": "5006d7ca8af4",
+      "ja": "{angrya}気を抜くなよ。何があるかわからないからな。",
+      "status": "Machine"
+    },
+    {
+      "id": 310485154,
+      "src": "b1f2aba60c3b",
+      "ja": "{normala}わかった……",
+      "status": "Machine"
+    },
+    {
+      "id": 310485155,
+      "src": "de9985de7d2f",
+      "ja": "ああ、よかった。柵はウォーカーを三、四秒で止めるんだけど、死骸を放っておくと過負荷になっちまうんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310485156,
+      "src": "7aa18bbda5b8",
+      "ja": "{happya}簡単そうだな。",
+      "status": "Machine"
+    },
+    {
+      "id": 310485159,
+      "src": "e6cdb5eeccba",
+      "ja": "{happyc}{body-a}たくさんあるんだ。{normalb}燃料はできるだけ取引で手に入れ続けなきゃならないけどね。{happya}でも、全部が力を合わせれば、ちゃんとうまくいく。{happyc}俺たちみたいにね。",
+      "status": "Machine"
+    },
+    {
+      "id": 310485160,
+      "src": "91e40650c388",
+      "ja": "柵でウォーカーを防げるのか？",
+      "status": "Machine"
+    },
+    {
+      "id": 310485162,
+      "src": "d35083c931ac",
+      "ja": "行こう。",
+      "status": "Machine"
+    },
+    {
+      "id": 310485163,
+      "src": "23c8827ce5be",
+      "ja": "今はいい。",
+      "status": "Machine"
+    },
+    {
+      "id": 310485164,
+      "src": "3cef3a2740d8",
+      "ja": "あの柵の作業は自殺行為だった。",
+      "status": "Machine"
+    },
+    {
+      "id": 310485165,
+      "src": "865cccf270f7",
+      "ja": "{sada}{body-a}本当に申し訳ない。",
+      "status": "Machine"
+    },
+    {
+      "id": 310485171,
+      "src": "7d8b26715cfa",
+      "ja": "{thinkinga}{body-a}わからない。何人かは、この先の大型スーパーで働いてた連中じゃないかと思うんだけど。",
+      "status": "Machine"
+    },
+    {
+      "id": 310485172,
+      "src": "128b35298220",
+      "ja": "{angryc}{body-b}森にいるあのクソどもは、一体何者なんだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 310485173,
+      "src": "e670ac9401ee",
+      "ja": "{normala}そうそう。とにかく、{angrya}あいつらはめちゃくちゃイカれてる。腹が減ると気が立つしな。",
+      "status": "Machine"
+    },
+    {
+      "id": 310485174,
+      "src": "adbd7f6ba066",
+      "ja": "{normala}{body-a}セーブ・ロッツさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310485175,
+      "src": "b419f9da24c7",
+      "ja": "{angryb}中にはうちの子がいるんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310485176,
+      "src": "ab018c4d6324",
+      "ja": "{thinkinga}{body-a}あのお医者さんと一緒なんだろ？\u3000{happya}あの子のことは心配いらないよ。{normalb}家ん中は散らかってるし、母さんの支度ができたら、{normalc}夕飯にみんなを呼ぶからさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310485177,
+      "src": "daf157994731",
+      "ja": "{happyc}{body-a}ションベンか何かか？\u3000{happya}茂みのほうに回りな。",
+      "status": "Machine"
+    },
+    {
+      "id": 310485178,
+      "src": "7f3856b2cb5d",
+      "ja": "{angrya}{body-b}中に入りたいんだが。",
+      "status": "Machine"
+    },
+    {
+      "id": 310485179,
+      "src": "2a5111bfc4b6",
+      "ja": "{sada}{body-a}気持ちはわかるけどさ、{thinkinga}今はあの中が一番安全だと思うよ。{surpriseda}矢が飛んでくるんだから。{normalc}だろ？",
+      "status": "Machine"
+    },
+    {
+      "id": 310485180,
+      "src": "87830568d174",
+      "ja": "{angryc}{body-b}あの子と離れて外にいるのは気に入らない。",
+      "status": "Machine"
+    },
+    {
+      "id": 310485181,
+      "src": "a51f482acd91",
+      "ja": "{angrya}{body-a}とにかく、早いとこ略奪者どもを追わないとな。{normalc}準備ができたら戻ってきな。",
+      "status": "Machine"
+    },
+    {
+      "id": 310485182,
+      "src": "da50f02b5c1a",
+      "ja": "{angrya}{body-b}ちょっと辺りを見てくる。",
+      "status": "Machine"
+    },
+    {
+      "id": 310485188,
+      "src": "50f6c478d37b",
+      "ja": "{normalC}あんたたちで中に入って直す方法を見つけてくれたら、すごく助かるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310485189,
+      "src": "cc4ec60a1e67",
+      "ja": "柵まわりを固める準備はできた。",
+      "status": "Machine"
+    },
+    {
+      "id": 310485190,
+      "src": "02e1a985c2d2",
+      "ja": "柵の手伝いが要るんだったか？",
+      "status": "Machine"
+    },
+    {
+      "id": 310485192,
+      "src": "1054aa5f8a76",
+      "ja": "で、あいつらのキャンプを探しに出かける準備はできたか？",
+      "status": "Machine"
+    },
+    {
+      "id": 310485193,
+      "src": "f15c1b33d81c",
+      "ja": "もう行っちゃうの？",
+      "status": "Machine"
+    },
+    {
+      "id": 310485194,
+      "src": "64fb7e840200",
+      "ja": "ああ。すぐ戻るよ、クレメンタイン。",
+      "status": "Machine"
+    },
+    {
+      "id": 310485195,
+      "src": "0f52f64601e0",
+      "ja": "どうか、運がよくありますように。",
+      "status": "Machine"
+    },
+    {
+      "id": 310485196,
+      "src": "3cea0e815937",
+      "ja": "ああ、きっとな。",
+      "status": "Machine"
+    },
+    {
+      "id": 310485197,
+      "src": "e1f1f38376bb",
+      "ja": "俺たちが初めての客か？",
+      "status": "Machine"
+    },
+    {
+      "id": 310485198,
+      "src": "0f1079ebccbd",
+      "ja": "酪農場に招いたのは、俺たちが初めてってわけじゃないだろう。",
+      "status": "Machine"
+    },
+    {
+      "id": 310485199,
+      "src": "5e0e3303da30",
+      "ja": "まあ、初めてではないね。ほかの人たちとも同じような取引をしたよ。ガソリンと食べ物を交換してさ。でも結局みんな、連絡の途絶えた人を探しに旅立っていったよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310485200,
+      "src": "430a9e42d1a5",
+      "ja": "なあ、ここに残って発電機の作業を済ませたいなら、柵の片づけはマークと俺でやっておくよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310485201,
+      "src": "62e3ce6f2b70",
+      "ja": "そりゃ助かるよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310485202,
+      "src": "8ffdd87889c5",
+      "ja": "柵を直しに行こう。",
+      "status": "Machine"
+    },
+    {
+      "id": 310485203,
+      "src": "41d84ef590bf",
+      "ja": "モーテルで気づいたんだけど、あんたたち、ずいぶん武器をそろえてるね。ため込んでたのかい？",
+      "status": "Machine"
+    },
+    {
+      "id": 310485204,
+      "src": "1dadf9ee6921",
+      "ja": "俺たちにナメた真似はさせない。",
+      "status": "Machine"
+    },
+    {
+      "id": 310485205,
+      "src": "06d2f25b0035",
+      "ja": "酪農場を守る手伝いができる。",
+      "status": "Machine"
+    },
+    {
+      "id": 310485206,
+      "src": "760215a3e3d2",
+      "ja": "そっちこそ、武器はどれだけある？",
+      "status": "Machine"
+    },
+    {
+      "id": 310485207,
+      "src": "a1078b40708d",
+      "ja": "ああ。俺たちにナメた真似をしようって奴は、後悔することになる！",
+      "status": "Machine"
+    },
+    {
+      "id": 310485208,
+      "src": "31460c3f9f7c",
+      "ja": "まあ、仲間を守るのは大事だけど、俺の経験じゃ、銃がそれだけあると、人ってのは物騒になるもんさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310485209,
+      "src": "5f7a11369baa",
+      "ja": "そんなことにならないといいけど、ありがとう。",
+      "status": "Machine"
+    },
+    {
+      "id": 310485210,
+      "src": "7ccda4224816",
+      "ja": "ああ、酪農場を守るのに人手が要るなら、俺たちを頼ってくれ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310485213,
+      "src": "5351bb44ed71",
+      "ja": "この数か月で、かなりの量をかき集めたんだ。そっちはどうだ？\u3000ここでは、どうやって身を守ってる？",
+      "status": "Machine"
+    },
+    {
+      "id": 310485214,
+      "src": "0a8502f4d3e6",
+      "ja": "身を守るために銃はいくつか集めたけど、使うのは敷地の外に出るときぐらいだね。柵の内側にいるなら、柵さえあれば安全だから。",
+      "status": "Machine"
+    },
+    {
+      "id": 310485215,
+      "src": "5063faeea355",
+      "ja": "ああ。相手のことを少しでも知るいい機会になる。やろう。",
+      "status": "Machine"
+    },
+    {
+      "id": 310485216,
+      "src": "95f494b96a0a",
+      "ja": "ああ。ここは協力しないとな。あの略奪者たちは、みんなにとって危険だ。やろう。",
+      "status": "Machine"
+    },
+    {
+      "id": 310485217,
+      "src": "9e58d86bf511",
+      "ja": "そうするよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310485218,
+      "src": "b9bd6dea6b9d",
+      "ja": "数分したら行く。出かける前に、いくつか確かめておきたいことがあるんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310485219,
+      "src": "6d48a755555f",
+      "ja": "ああ、もっともだ。仲間とよく話し合って、準備ができたら呼びに来てくれよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310485220,
+      "src": "b33e0fd2dbd4",
+      "ja": "{normala}{body-b}どうも……",
+      "status": "Machine"
+    },
+    {
+      "id": 310693891,
+      "src": "2326c708a6af",
+      "ja": "{alias }{angryA}あいつらがあんたの仲間に何をしたか、見ただろ。{normalB}こっちから反撃しない限り、ここじゃ誰も安全じゃないぜ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310693915,
+      "src": "99c768a7bd78",
+      "ja": "{normala}そうそう。とにかく、{angrya}あいつらはめちゃくちゃイカれてる。腹が減ると気が立つしな。",
+      "status": "Machine"
+    }
+  ]
+}

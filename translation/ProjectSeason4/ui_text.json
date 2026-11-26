@@ -1,0 +1,919 @@
+{
+  "schema": 1,
+  "set": "ProjectSeason4",
+  "landb": "ui_text_english.landb",
+  "entries": [
+    {
+      "id": 396365825,
+      "src": "1ea442a134b2",
+      "ja": "いいえ",
+      "status": "Machine"
+    },
+    {
+      "id": 396365826,
+      "src": "85a39ab345d6",
+      "ja": "はい",
+      "status": "Machine"
+    },
+    {
+      "id": 396365827,
+      "src": "16584052fd33",
+      "ja": "OK",
+      "status": "Machine"
+    },
+    {
+      "id": 396365828,
+      "src": "98ca5f27d964",
+      "ja": "登る",
+      "status": "Machine"
+    },
+    {
+      "id": 396365829,
+      "src": "7d9eb7acb13e",
+      "ja": "閉じる",
+      "status": "Machine"
+    },
+    {
+      "id": 396365830,
+      "src": "dc8659db6d41",
+      "ja": "入る",
+      "status": "Machine"
+    },
+    {
+      "id": 396365831,
+      "src": "8898b9f2350b",
+      "ja": "調べる",
+      "status": "Machine"
+    },
+    {
+      "id": 396365832,
+      "src": "d17d84a60499",
+      "ja": "終了",
+      "status": "Machine"
+    },
+    {
+      "id": 396365833,
+      "src": "7d935f258918",
+      "ja": "つかむ",
+      "status": "Machine"
+    },
+    {
+      "id": 396365834,
+      "src": "b79cac926e0b",
+      "ja": "助ける",
+      "status": "Machine"
+    },
+    {
+      "id": 396365835,
+      "src": "8a043f55ef38",
+      "ja": "殴る",
+      "status": "Machine"
+    },
+    {
+      "id": 396365836,
+      "src": "37ca3cfb5d85",
+      "ja": "蹴る",
+      "status": "Machine"
+    },
+    {
+      "id": 396365837,
+      "src": "ee72959b9b18",
+      "ja": "殺す",
+      "status": "Machine"
+    },
+    {
+      "id": 396365838,
+      "src": "0e71303b4bba",
+      "ja": "見る",
+      "status": "Machine"
+    },
+    {
+      "id": 396365839,
+      "src": "3e0a5b82534a",
+      "ja": "中を見る",
+      "status": "Machine"
+    },
+    {
+      "id": 396365840,
+      "src": "0e6f015f9847",
+      "ja": "のぞく",
+      "status": "Machine"
+    },
+    {
+      "id": 396365841,
+      "src": "841c9190792c",
+      "ja": "下を見る",
+      "status": "Machine"
+    },
+    {
+      "id": 396365842,
+      "src": "6ecc3df6bffd",
+      "ja": "動かす",
+      "status": "Machine"
+    },
+    {
+      "id": 396365843,
+      "src": "ed077f3d8125",
+      "ja": "開ける",
+      "status": "Machine"
+    },
+    {
+      "id": 396365844,
+      "src": "987da7150a9d",
+      "ja": "拾う",
+      "status": "Machine"
+    },
+    {
+      "id": 396365845,
+      "src": "b66d044181a0",
+      "ja": "引く",
+      "status": "Machine"
+    },
+    {
+      "id": 396365846,
+      "src": "f1bb5ec2a980",
+      "ja": "殴る",
+      "status": "Machine"
+    },
+    {
+      "id": 396365847,
+      "src": "731ce7ed8089",
+      "ja": "押す",
+      "status": "Machine"
+    },
+    {
+      "id": 396365848,
+      "src": "49c266baaaa7",
+      "ja": "探る",
+      "status": "Machine"
+    },
+    {
+      "id": 396365849,
+      "src": "370b1416608d",
+      "ja": "撃つ",
+      "status": "Machine"
+    },
+    {
+      "id": 396365850,
+      "src": "8b862ba45dce",
+      "ja": "取る",
+      "status": "Machine"
+    },
+    {
+      "id": 396365851,
+      "src": "385d3427abad",
+      "ja": "話す",
+      "status": "Machine"
+    },
+    {
+      "id": 396365852,
+      "src": "4ac709aa58bc",
+      "ja": "鍵を開ける",
+      "status": "Machine"
+    },
+    {
+      "id": 396365853,
+      "src": "c36d819e7bc6",
+      "ja": "使う",
+      "status": "Machine"
+    },
+    {
+      "id": 396365854,
+      "src": "5e8a37d53206",
+      "ja": "飛び移る",
+      "status": "Machine"
+    },
+    {
+      "id": 396365855,
+      "src": "e159b06187d3",
+      "ja": "一時停止中",
+      "status": "Machine"
+    },
+    {
+      "id": 396365856,
+      "src": "5d2cf954e7a0",
+      "ja": "歩いていく",
+      "status": "Machine"
+    },
+    {
+      "id": 396365857,
+      "src": "c78054582e89",
+      "ja": "投げる",
+      "status": "Machine"
+    },
+    {
+      "id": 396365858,
+      "src": "8adf97a49fe4",
+      "ja": "次回予告",
+      "status": "Machine"
+    },
+    {
+      "id": 396365859,
+      "src": "4cd548f3cc29",
+      "ja": "攻撃する",
+      "status": "Machine"
+    },
+    {
+      "id": 396365860,
+      "src": "c79e95506502",
+      "ja": "くぐり抜ける",
+      "status": "Machine"
+    },
+    {
+      "id": 396365861,
+      "src": "290550192120",
+      "ja": "エピソード1『もう逃げない』をプレイ中",
+      "status": "Machine"
+    },
+    {
+      "id": 396365862,
+      "src": "0ccaf69148f5",
+      "ja": "エピソード2『苦しむ子どもたち』をプレイ中",
+      "status": "Machine"
+    },
+    {
+      "id": 396365863,
+      "src": "9ee97757cfa4",
+      "ja": "エピソード3『壊れたおもちゃ』をプレイ中",
+      "status": "Machine"
+    },
+    {
+      "id": 396365864,
+      "src": "bae4fd26be9c",
+      "ja": "エピソード4『連れて帰って』をプレイ中",
+      "status": "Machine"
+    },
+    {
+      "id": 396365866,
+      "src": "9b4d994b7714",
+      "ja": "メニューを表示中",
+      "status": "Machine"
+    },
+    {
+      "id": 396365867,
+      "src": "07442bf5d909",
+      "ja": "こじ開ける",
+      "status": "Machine"
+    },
+    {
+      "id": 396365868,
+      "src": "dfc61b2ed3ae",
+      "ja": "ノックする",
+      "status": "Machine"
+    },
+    {
+      "id": 396365869,
+      "src": "289a9c9cffb7",
+      "ja": "刺す",
+      "status": "Machine"
+    },
+    {
+      "id": 396365870,
+      "src": "49134cae0f3c",
+      "ja": "走っていく",
+      "status": "Machine"
+    },
+    {
+      "id": 396365871,
+      "src": "f1d66c15b699",
+      "ja": "外を見る",
+      "status": "Machine"
+    },
+    {
+      "id": 396365872,
+      "src": "c2a6ed6cdb9b",
+      "ja": "揺する",
+      "status": "Machine"
+    },
+    {
+      "id": 396365873,
+      "src": "db022d03dc59",
+      "ja": "飛び乗る",
+      "status": "Machine"
+    },
+    {
+      "id": 396365874,
+      "src": "ea10b5ff4d3e",
+      "ja": "降りる",
+      "status": "Machine"
+    },
+    {
+      "id": 396365875,
+      "src": "b823d5f9d1ce",
+      "ja": "回す",
+      "status": "Machine"
+    },
+    {
+      "id": 396365876,
+      "src": "1f45f02561f4",
+      "ja": "切る",
+      "status": "Machine"
+    },
+    {
+      "id": 396365877,
+      "src": "ed33a4b2cc4d",
+      "ja": "向こうを見る",
+      "status": "Machine"
+    },
+    {
+      "id": 396365878,
+      "src": "5ffab3969fe4",
+      "ja": "スイッチを入れる",
+      "status": "Machine"
+    },
+    {
+      "id": 396365879,
+      "src": "ccc9303affa5",
+      "ja": "切り落とす",
+      "status": "Machine"
+    },
+    {
+      "id": 396365880,
+      "src": "5b4cd3a7f069",
+      "ja": "受け止める",
+      "status": "Machine"
+    },
+    {
+      "id": 396365881,
+      "src": "641d1ef657bd",
+      "ja": "ついていく",
+      "status": "Machine"
+    },
+    {
+      "id": 396365882,
+      "src": "95f9e19b2bf6",
+      "ja": "踏みつける",
+      "status": "Machine"
+    },
+    {
+      "id": 396365883,
+      "src": "13a5669d833a",
+      "ja": "抜け出る",
+      "status": "Machine"
+    },
+    {
+      "id": 396365884,
+      "src": "b6b243caef1e",
+      "ja": "近づく",
+      "status": "Machine"
+    },
+    {
+      "id": 396365885,
+      "src": "c3812fc4acb8",
+      "ja": "取り除く",
+      "status": "Machine"
+    },
+    {
+      "id": 396365886,
+      "src": "f71081fb0af4",
+      "ja": "壊す",
+      "status": "Machine"
+    },
+    {
+      "id": 396365887,
+      "src": "fa8d84566676",
+      "ja": "隠れる",
+      "status": "Machine"
+    },
+    {
+      "id": 396365888,
+      "src": "61d16d5af16f",
+      "ja": "休憩中",
+      "status": "Machine"
+    },
+    {
+      "id": 396365889,
+      "src": "d7f10e49af98",
+      "ja": "クレジットを視聴中",
+      "status": "Machine"
+    },
+    {
+      "id": 396365890,
+      "src": "18476fd9b885",
+      "ja": "選択を比較中",
+      "status": "Machine"
+    },
+    {
+      "id": 396365891,
+      "src": "5b34aaf8a54a",
+      "ja": "このゲームシリーズは、あなたの選択に応じて変化します。\n物語は、あなたのプレイに合わせて形づくられていきます。",
+      "status": "Machine"
+    },
+    {
+      "id": 396365892,
+      "src": "b67e5f05b8ab",
+      "ja": "前回までのあらすじ",
+      "status": "Machine"
+    },
+    {
+      "id": 396365893,
+      "src": "8241b912adcf",
+      "ja": "^imageScale:.8^\u003Cui_death_facebuttonDown.d3dtx:-20\u003Eを押して続ける",
+      "status": "Machine"
+    },
+    {
+      "id": 396365894,
+      "src": "f339da67838f",
+      "ja": "タップして続ける",
+      "status": "Machine"
+    },
+    {
+      "id": 396365895,
+      "src": "d5a436f27838",
+      "ja": "クリックして続ける",
+      "status": "Machine"
+    },
+    {
+      "id": 396365896,
+      "src": "0978c99a4af6",
+      "ja": "\u003Cui_station_backOut_mouse.d3dtx:-20\u003Eで戻る",
+      "status": "Machine"
+    },
+    {
+      "id": 396365897,
+      "src": "6aca464c65e5",
+      "ja": "\u003Cui_station_backOut.d3dtx:-20\u003Eで戻る",
+      "status": "Machine"
+    },
+    {
+      "id": 396365898,
+      "src": "251d2889e410",
+      "ja": "ここをタップして戻る",
+      "status": "Machine"
+    },
+    {
+      "id": 396365899,
+      "src": "dc380888c4e2",
+      "ja": "読み込み中",
+      "status": "Machine"
+    },
+    {
+      "id": 396365900,
+      "src": "95e154398a4b",
+      "ja": "戻す",
+      "status": "Machine"
+    },
+    {
+      "id": 396365901,
+      "src": "2631349bff4d",
+      "ja": "断る",
+      "status": "Machine"
+    },
+    {
+      "id": 396365902,
+      "src": "ebecb9cef8f2",
+      "ja": "食べる",
+      "status": "Machine"
+    },
+    {
+      "id": 396365903,
+      "src": "09b1798b2221",
+      "ja": "消す",
+      "status": "Machine"
+    },
+    {
+      "id": 396365904,
+      "src": "eaa13a5022d7",
+      "ja": "Telltale アカウント",
+      "status": "Machine"
+    },
+    {
+      "id": 396365905,
+      "src": "66d9c39e163d",
+      "ja": "この機能を利用するには、Telltale アカウントへのサインインが必要です。",
+      "status": "Machine"
+    },
+    {
+      "id": 396365906,
+      "src": "1e3359378b9f",
+      "ja": "ネットワーク接続が切れました",
+      "status": "Machine"
+    },
+    {
+      "id": 396365907,
+      "src": "cd5f977a6a5c",
+      "ja": "Telltale のサーバーとの通信に問題が発生しています。インターネット接続を確認するか、詳しくは help.skybound.com をご覧ください。",
+      "status": "Machine"
+    },
+    {
+      "id": 396365908,
+      "src": "c6ad1ea0948b",
+      "ja": "タッチ操作には対応していません",
+      "status": "Machine"
+    },
+    {
+      "id": 396365909,
+      "src": "c38ddf9e42d9",
+      "ja": "クラウドプレイはこの端末のタッチ操作に対応していません。クラウドプレイ中はタッチ操作が無効になります。マウスとキーボード、またはコントローラーで操作してください。",
+      "status": "Machine"
+    },
+    {
+      "id": 396365910,
+      "src": "c94d2fe05c17",
+      "ja": "保護者による使用制限のため、アカウントでオンラインサービスが無効になっています。",
+      "status": "Machine"
+    },
+    {
+      "id": 396365911,
+      "src": "ee67a7f8aaac",
+      "ja": "オンライン無効",
+      "status": "Machine"
+    },
+    {
+      "id": 396365912,
+      "src": "d028919323e0",
+      "ja": "保護者による使用制限のため、PlayStation™Network のアカウントでオンラインサービスが無効になっています。",
+      "status": "Machine"
+    },
+    {
+      "id": 396365913,
+      "src": "4cc46b806b5a",
+      "ja": "ネットワークを利用できません",
+      "status": "Machine"
+    },
+    {
+      "id": 396365914,
+      "src": "f2e62ea4c2ea",
+      "ja": "Xbox Live の機能を利用するには、Xbox Live にサインインする必要があります。",
+      "status": "Machine"
+    },
+    {
+      "id": 396365915,
+      "src": "6625e8a020fe",
+      "ja": "PlayStation®3 を PlayStation™Network に接続してください",
+      "status": "Machine"
+    },
+    {
+      "id": 396365916,
+      "src": "e3627854dfe4",
+      "ja": "PlayStation®4 を PlayStation™Network に接続してください",
+      "status": "Machine"
+    },
+    {
+      "id": 396365917,
+      "src": "9bd59ffc884c",
+      "ja": "端末をインターネットに接続してください",
+      "status": "Machine"
+    },
+    {
+      "id": 396365918,
+      "src": "1e6a6f9266e5",
+      "ja": "インターネットに接続してください",
+      "status": "Machine"
+    },
+    {
+      "id": 396365919,
+      "src": "942087cc2d41",
+      "ja": "再試行",
+      "status": "Machine"
+    },
+    {
+      "id": 396365920,
+      "src": "d99a235b033f",
+      "ja": "クラウドプレイなしで続ける",
+      "status": "Machine"
+    },
+    {
+      "id": 396365921,
+      "src": "2a78025de6aa",
+      "ja": "選択",
+      "status": "Machine"
+    },
+    {
+      "id": 396365922,
+      "src": "c714d5ac3c5c",
+      "ja": "あなたは死んだ！",
+      "status": "Machine"
+    },
+    {
+      "id": 396365923,
+      "src": "1196b6c538ec",
+      "ja": "修理する",
+      "status": "Machine"
+    },
+    {
+      "id": 396365924,
+      "src": "b8cf9eccda31",
+      "ja": "ガソリンを抜く",
+      "status": "Machine"
+    },
+    {
+      "id": 396365925,
+      "src": "1a2303ede074",
+      "ja": "つなぐ",
+      "status": "Machine"
+    },
+    {
+      "id": 396365926,
+      "src": "871eee33f78a",
+      "ja": "持ち上げる",
+      "status": "Machine"
+    },
+    {
+      "id": 396365927,
+      "src": "6ac8c6ca8b30",
+      "ja": "叩き切る",
+      "status": "Machine"
+    },
+    {
+      "id": 396365928,
+      "src": "436e61016e26",
+      "ja": "遊ぶ",
+      "status": "Machine"
+    },
+    {
+      "id": 396365929,
+      "src": "ac20a57bfde0",
+      "ja": "隠れる",
+      "status": "Machine"
+    },
+    {
+      "id": 396365930,
+      "src": "89dbdc7d27f4",
+      "ja": "身につける",
+      "status": "Machine"
+    },
+    {
+      "id": 396365931,
+      "src": "ed2f091e3f14",
+      "ja": "行く",
+      "status": "Machine"
+    },
+    {
+      "id": 396365932,
+      "src": "dbcd5e7bb7a0",
+      "ja": "火をつける",
+      "status": "Machine"
+    },
+    {
+      "id": 396365933,
+      "src": "0fce92d82006",
+      "ja": "聞く",
+      "status": "Machine"
+    },
+    {
+      "id": 396365934,
+      "src": "ffb45102177a",
+      "ja": "叩き壊す",
+      "status": "Machine"
+    },
+    {
+      "id": 396365935,
+      "src": "aca993ac7300",
+      "ja": "緩める",
+      "status": "Machine"
+    },
+    {
+      "id": 396365936,
+      "src": "e2e601dba2c5",
+      "ja": "吹き消す",
+      "status": "Machine"
+    },
+    {
+      "id": 396365937,
+      "src": "e4a060ef35b7",
+      "ja": "飲む",
+      "status": "Machine"
+    },
+    {
+      "id": 396365938,
+      "src": "fd8a7d7b3e7b",
+      "ja": "調整する",
+      "status": "Machine"
+    },
+    {
+      "id": 396365939,
+      "src": "c6402106c821",
+      "ja": "渡す",
+      "status": "Machine"
+    },
+    {
+      "id": 396365940,
+      "src": "b3f952e8b678",
+      "ja": "鳴らす",
+      "status": "Machine"
+    },
+    {
+      "id": 396365941,
+      "src": "e020e3c67bd0",
+      "ja": "解除する",
+      "status": "Machine"
+    },
+    {
+      "id": 396365942,
+      "src": "a25e0d0cec87",
+      "ja": "掛ける",
+      "status": "Machine"
+    },
+    {
+      "id": 396365943,
+      "src": "b62523141249",
+      "ja": "割って入る",
+      "status": "Machine"
+    },
+    {
+      "id": 396365944,
+      "src": "cb70f846a9c7",
+      "ja": "中に手を入れる",
+      "status": "Machine"
+    },
+    {
+      "id": 396365945,
+      "src": "01767d0ff6f7",
+      "ja": "尋ねる",
+      "status": "Machine"
+    },
+    {
+      "id": 396365946,
+      "src": "90463030ff2a",
+      "ja": "合図する",
+      "status": "Machine"
+    },
+    {
+      "id": 396365947,
+      "src": "e9463dccf054",
+      "ja": "置く",
+      "status": "Machine"
+    },
+    {
+      "id": 396365948,
+      "src": "2b1e6fbaf526",
+      "ja": "破る",
+      "status": "Machine"
+    },
+    {
+      "id": 396365949,
+      "src": "225d29f6201e",
+      "ja": "聞き耳を立てる",
+      "status": "Machine"
+    },
+    {
+      "id": 396365950,
+      "src": "521ff6a798ac",
+      "ja": "様子を見る",
+      "status": "Machine"
+    },
+    {
+      "id": 396365951,
+      "src": "9b9a8d05a7ec",
+      "ja": "読む",
+      "status": "Machine"
+    },
+    {
+      "id": 396365952,
+      "src": "570ddd8e23d8",
+      "ja": "こじ開ける",
+      "status": "Machine"
+    },
+    {
+      "id": 396365953,
+      "src": "e0723a86a5b9",
+      "ja": "よく見る",
+      "status": "Machine"
+    },
+    {
+      "id": 396365954,
+      "src": "2e544a292f69",
+      "ja": "切り替える",
+      "status": "Machine"
+    },
+    {
+      "id": 396365955,
+      "src": "cc0dcb270fad",
+      "ja": "引きはがす",
+      "status": "Machine"
+    },
+    {
+      "id": 396365956,
+      "src": "6cc8519b9158",
+      "ja": "行く",
+      "status": "Machine"
+    },
+    {
+      "id": 396365957,
+      "src": "fc6e4a408d56",
+      "ja": "出る",
+      "status": "Machine"
+    },
+    {
+      "id": 396365958,
+      "src": "9d60841e0a78",
+      "ja": "確かめる",
+      "status": "Machine"
+    },
+    {
+      "id": 396365959,
+      "src": "0ef9500a5a61",
+      "ja": "息を吹きかける",
+      "status": "Machine"
+    },
+    {
+      "id": 396365960,
+      "src": "f7d6ccf8ea8b",
+      "ja": "彫る",
+      "status": "Machine"
+    },
+    {
+      "id": 396365961,
+      "src": "61517c08b3bf",
+      "ja": "引く",
+      "status": "Machine"
+    },
+    {
+      "id": 396365962,
+      "src": "2cf1883867d6",
+      "ja": "味見する",
+      "status": "Machine"
+    },
+    {
+      "id": 396365963,
+      "src": "c7f937836f5d",
+      "ja": "選ぶ",
+      "status": "Machine"
+    },
+    {
+      "id": 396365964,
+      "src": "2449d137ea15",
+      "ja": "ひっくり返す",
+      "status": "Machine"
+    },
+    {
+      "id": 396365965,
+      "src": "9ed1273e9b5a",
+      "ja": "押す",
+      "status": "Machine"
+    },
+    {
+      "id": 396365966,
+      "src": "e2f877a64a18",
+      "ja": "つばを吐きかける",
+      "status": "Machine"
+    },
+    {
+      "id": 396365967,
+      "src": "69f689509987",
+      "ja": "触る",
+      "status": "Machine"
+    },
+    {
+      "id": 396365968,
+      "src": "3b0c28abe48c",
+      "ja": "一つ摘む",
+      "status": "Machine"
+    },
+    {
+      "id": 396365969,
+      "src": "d4fd03eee15d",
+      "ja": "あいさつする",
+      "status": "Machine"
+    },
+    {
+      "id": 396365970,
+      "src": "8f0d1b30eba5",
+      "ja": "なでる",
+      "status": "Machine"
+    },
+    {
+      "id": 396365971,
+      "src": "f2ba92ccb52d",
+      "ja": "覆いを取る",
+      "status": "Machine"
+    },
+    {
+      "id": 396365972,
+      "src": "db44b8db4f05",
+      "ja": "鍵をかける",
+      "status": "Machine"
+    },
+    {
+      "id": 396365973,
+      "src": "0bd287f6ce17",
+      "ja": "仕掛ける",
+      "status": "Machine"
+    },
+    {
+      "id": 396365975,
+      "src": "c0bf75bd78bf",
+      "ja": "変える",
+      "status": "Machine"
+    },
+    {
+      "id": 396365976,
+      "src": "46b20ec6fe26",
+      "ja": "問い詰める",
+      "status": "Machine"
+    },
+    {
+      "id": 396365977,
+      "src": "744ea732e226",
+      "ja": "観察する",
+      "status": "Machine"
+    },
+    {
+      "id": 396365978,
+      "src": "722389087c7a",
+      "ja": "削る",
+      "status": "Machine"
+    }
+  ]
+}

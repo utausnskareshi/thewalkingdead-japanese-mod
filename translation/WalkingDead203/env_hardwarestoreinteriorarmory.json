@@ -1,0 +1,793 @@
+{
+  "schema": 1,
+  "set": "WalkingDead203",
+  "landb": "env_hardwarestoreinteriorarmory_english.landb",
+  "entries": [
+    {
+      "id": 358866961,
+      "src": "f717b7f9203e",
+      "ja": "{NormalC}弾倉に弾を込めるんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358866962,
+      "src": "b251a055e578",
+      "ja": "{sadA}あたしも行くはずだったんだ……{angryE}ルークやカルロスたちが出ていったとき、{fearA}あたしも一緒に出ていくつもりだった。",
+      "status": "Machine"
+    },
+    {
+      "id": 358866963,
+      "src": "0e49f0415fa3",
+      "ja": "どうして出ていかなかったの？",
+      "status": "Machine"
+    },
+    {
+      "id": 358866968,
+      "src": "c274f5ae7131",
+      "ja": "{HappyA}そうそう、その調子。",
+      "status": "Machine"
+    },
+    {
+      "id": 358866974,
+      "src": "fbfe7bd7b42c",
+      "ja": "{disgustA}ルークにその話を持ちかけられたとき、あたし――{disgustA}どうかしてるって思ったんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358866975,
+      "src": "e03185605e86",
+      "ja": "だってさ、{fearA}ここは安全なんだよ。{thinkingA}電気もある。食べ物もある。",
+      "status": "Machine"
+    },
+    {
+      "id": 358866976,
+      "src": "1daebb9a9fd4",
+      "ja": "でも、みんなを襲ったよね。",
+      "status": "Machine"
+    },
+    {
+      "id": 358866977,
+      "src": "f0804cf5fd90",
+      "ja": "それにビルは、{fearA}あの人は……{disgustB}昔からああだったわけじゃない。",
+      "status": "Machine"
+    },
+    {
+      "id": 358866979,
+      "src": "6e013421838b",
+      "ja": "{disgustA}どうしてそうしなかったの？\u3000{sadA}つまり、出ていかなかったのは。",
+      "status": "Machine"
+    },
+    {
+      "id": 358866980,
+      "src": "345f490af34c",
+      "ja": "{disgustA}正直に言うとね……{sadB}怖じ気づいちゃったんだと思う。",
+      "status": "Machine"
+    },
+    {
+      "id": 358866981,
+      "src": "89e3d57cbd5a",
+      "ja": "{disgustB}行かなかった言い訳に、{sadA}自分に言い聞かせたんだ。一からやり直すより、{disgustA}壊れたものを直そうとするほうが楽だって。",
+      "status": "Machine"
+    },
+    {
+      "id": 358866982,
+      "src": "e9faf22d2a7a",
+      "ja": "{fearA}一度も？\u3000{sadB}ふうん。{sadA}ルークも？",
+      "status": "Machine"
+    },
+    {
+      "id": 358866983,
+      "src": "d5d99c0e7d74",
+      "ja": "まあ、あたし――{thinkingA}そりゃそうだよね。{happyC}あんた、あたしのこと知らないんだもん。{happyA}みんな何て言うっていうのさ？\u3000{surpriseA}「ボニーがいない」って？\u3000{disgustA}言われたって、あんたには何の話かわかんないよね。",
+      "status": "Machine"
+    },
+    {
+      "id": 358866984,
+      "src": "209f717a46d0",
+      "ja": "{disgustB}ボニーのことは、誰も言ってなかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 358866985,
+      "src": "4c3701b10e71",
+      "ja": "{angryA}なのに、一緒に行くどころか、{thinkingA}みんなを襲ったの？",
+      "status": "Machine"
+    },
+    {
+      "id": 358866986,
+      "src": "f5f3c2255b1e",
+      "ja": "{fearA}ちょっと、あたしは{angryE}誰も襲ってないよ。{sadA}全部ビルがやったんだ。{angryA}あたしは、そんなつもりじゃ……",
+      "status": "Machine"
+    },
+    {
+      "id": 358866991,
+      "src": "86040a3f8ee9",
+      "ja": "{sadA}ルークには、こうあるべきだっていう考えがあったんだけど、{disgustB}ビルの考えとは合わなくてね……二人は{disgustA}ぶつかって、そのうちレベッカのお腹が目立ち始めて、{angryE}それで余計にこじれたんだ……",
+      "status": "Machine"
+    },
+    {
+      "id": 358867023,
+      "src": "7b4e0ccfbed3",
+      "ja": "{sadA}あんなことになるなんて、思ってもみなかった。{fearA}あたしはただ、みんなに無事でいてほしかっただけ。{thinkingA}外の世界は、お花畑ってわけにはいかないからね。",
+      "status": "Machine"
+    },
+    {
+      "id": 358867033,
+      "src": "c0002e1c3183",
+      "ja": "ビルはね……こうなる前は、{disgustA}何かの技術者だったんだ。{fearA}電気も食べ物もあるのは、あの人のおかげ……{disgustA}あたしたちを守ってくれた。",
+      "status": "Machine"
+    },
+    {
+      "id": 358867034,
+      "src": "7fd0cd02d3c4",
+      "ja": "前にも群れが来たの？",
+      "status": "Machine"
+    },
+    {
+      "id": 358867036,
+      "src": "93b45e6f4926",
+      "ja": "カーヴァーは危険だよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358867037,
+      "src": "138d5342d35f",
+      "ja": "{sadA}何が変わったの？",
+      "status": "Machine"
+    },
+    {
+      "id": 358867039,
+      "src": "b9cdf24c97a6",
+      "ja": "{sadA}わかんない……{angryE}あたしも、それをずっと考えてるんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358867041,
+      "src": "998548464192",
+      "ja": "{disgustA}カーヴァーがいたら、{thinkingB}ここじゃ誰も安全じゃない。",
+      "status": "Machine"
+    },
+    {
+      "id": 358867042,
+      "src": "8642a4acca2c",
+      "ja": "{DisgustB}機嫌のいいときが{thinkingB}あるなら、そうするけど。",
+      "status": "Machine"
+    },
+    {
+      "id": 358867043,
+      "src": "19a20e01d946",
+      "ja": "{NormalA}あの人の機嫌を{disgustA}損ねなきゃ、安全だよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358867049,
+      "src": "8c2409799340",
+      "ja": "{angryE}わかんない……{disgustB}しばらく、居心地のいいところにいたかっただけなのかも。",
+      "status": "Machine"
+    },
+    {
+      "id": 358867050,
+      "src": "2043d33170f1",
+      "ja": "{thinkingA}あの人は秩序を保ってる……{disgustA}こういうことを、いろいろ心得てるんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358867053,
+      "src": "c18b1030945a",
+      "ja": "{fearA}無事だといいんだけど。",
+      "status": "Machine"
+    },
+    {
+      "id": 358867070,
+      "src": "89f5a0b97e53",
+      "ja": "{disgustA}庭での{fearA}最初の夜はどうだった？",
+      "status": "Machine"
+    },
+    {
+      "id": 358867072,
+      "src": "10c1898b9bb2",
+      "ja": "刑務所のこと？",
+      "status": "Machine"
+    },
+    {
+      "id": 358867073,
+      "src": "d62c3967bf38",
+      "ja": "おなかすいてた。",
+      "status": "Machine"
+    },
+    {
+      "id": 358867074,
+      "src": "0a5483e31726",
+      "ja": "{FearA}食べさせてもらえなかったの？\u3000{sadB}ビルは、毎晩食事が出るって言ってたのに。",
+      "status": "Machine"
+    },
+    {
+      "id": 358867075,
+      "src": "5a166ef81010",
+      "ja": "{fearA}昨日から{sadA}何も食べてない。",
+      "status": "Machine"
+    },
+    {
+      "id": 358867076,
+      "src": "debb2552cacd",
+      "ja": "{sadA}おなかすいてた。",
+      "status": "Machine"
+    },
+    {
+      "id": 358867080,
+      "src": "3ace4581168a",
+      "ja": "{disgustA}そりゃ、あんまり快適じゃないのはわかってるけど……",
+      "status": "Machine"
+    },
+    {
+      "id": 358867082,
+      "src": "81ca06bca8a1",
+      "ja": "{thinkingB}寒かった。",
+      "status": "Machine"
+    },
+    {
+      "id": 358867084,
+      "src": "51b83815fa7f",
+      "ja": "{disgustA}まあ、そんな細っこい腕して、{sadA}上着も着てないんだもんね……",
+      "status": "Machine"
+    },
+    {
+      "id": 358867087,
+      "src": "6eed5749972c",
+      "ja": "{angryE}刑務所なんかじゃないよ。{sadA}どっちかっていうと……{disgustA}更生プログラムってとこかな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358867088,
+      "src": "353e8e5c2b66",
+      "ja": "{thinkingB}それって、刑務所でやるものじゃないの？",
+      "status": "Machine"
+    },
+    {
+      "id": 358867089,
+      "src": "98ef8fbea554",
+      "ja": "{disgustB}刑務所での最初の夜ってこと？",
+      "status": "Machine"
+    },
+    {
+      "id": 358867090,
+      "src": "33b45386cce9",
+      "ja": "{angryA}えっと……{angryE}たぶんね。{sadA}わかんないよ……{normalC}刑務所なんか入ったことないし。",
+      "status": "Machine"
+    },
+    {
+      "id": 358867091,
+      "src": "3c8f761f2c1d",
+      "ja": "{disgustA}前にも、群れが{fearA}来たことがあるの？",
+      "status": "Machine"
+    },
+    {
+      "id": 358867093,
+      "src": "91019a2e4fca",
+      "ja": "{angryE}うん……{thinkingA}何度かあったよ。{fearA}いつも、どうにか無事に乗り切ってきた。",
+      "status": "Machine"
+    },
+    {
+      "id": 358867095,
+      "src": "8b32b8019f48",
+      "ja": "友達を殺したんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358867097,
+      "src": "11f78f21b8eb",
+      "ja": "{sadA}だってさ、これだけ大人数を食べさせて{thinkingA}守るなんて、簡単じゃないよ。あたしなら、あんな立場はごめんだね。{disgustA}誰だって、ちょっとはピリピリするだろうさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358867099,
+      "src": "75e087b79f55",
+      "ja": "尊敬してるんだね。",
+      "status": "Machine"
+    },
+    {
+      "id": 358867102,
+      "src": "1286db0de207",
+      "ja": "{fearB}あの人がしたことを、かばうつもりはないよ。{angryB}あれは……",
+      "status": "Machine"
+    },
+    {
+      "id": 358867103,
+      "src": "2e06802c3016",
+      "ja": "{angryA}……あたしが生きてるのは、あの人のおかげなんだ。{sadA}それは事実だよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358867104,
+      "src": "3bccc437a4c3",
+      "ja": "{fearB}自分の仲間を守るためだったんだよ。{angryB}ケニーがあたしたちを皆殺しにしてたかもしれないんだから。",
+      "status": "Machine"
+    },
+    {
+      "id": 358867105,
+      "src": "556039d37f3a",
+      "ja": "{sadB}ウォルターを殺したんだよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 358867106,
+      "src": "6e1728c76e13",
+      "ja": "{sadA}ビルはやりすぎた。{fearA}頭に血がのぼって、{thinkingA}やりすぎちゃったんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358867107,
+      "src": "f26e2deb587b",
+      "ja": "{AngryA}でも、ケニーは殺さなかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 358867111,
+      "src": "44b4c7a75e7a",
+      "ja": "{sadB}ウォルターを殺したんだよ。{angryA}アルヴィンも！",
+      "status": "Machine"
+    },
+    {
+      "id": 358867112,
+      "src": "d1c0101385f4",
+      "ja": "{fearA}あの人は……あの人は、{sadA}{disgustA}ストレスを抱えすぎてるんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358867113,
+      "src": "b3855824d960",
+      "ja": "{angryB}「どうかしてる」って{angryA}言っちゃえば早いのに。",
+      "status": "Machine"
+    },
+    {
+      "id": 358867114,
+      "src": "43d4d3a7a534",
+      "ja": "{fearB}あの人、どうかしてると思う。",
+      "status": "Machine"
+    },
+    {
+      "id": 358867119,
+      "src": "79ad3c8543bc",
+      "ja": "{thinkingB}あの人のこと、{disgustA}すごく尊敬してるみたい。",
+      "status": "Machine"
+    },
+    {
+      "id": 358867120,
+      "src": "ff1f30efb2f3",
+      "ja": "{fearA}そういうわけじゃないよ……{sadB}ただ、あの人に同情してるだけ……{disgustA}あの人のほうは、{thinkingA}なかなか同じようにはしてくれないけどね。",
+      "status": "Machine"
+    },
+    {
+      "id": 358867126,
+      "src": "6f6ff2d562f3",
+      "ja": "{angryB}アルヴィンは、逃げるときにジョージを殺したんだ。{angryA}わざとじゃなかったのかもしれないけど、{disgustA}ジョージが死んだことに変わりはない。",
+      "status": "Machine"
+    },
+    {
+      "id": 358867129,
+      "src": "b5d458a94614",
+      "ja": "{HappyA}ね？\u3000どう？",
+      "status": "Machine"
+    },
+    {
+      "id": 358867130,
+      "src": "3ca86e32ebcc",
+      "ja": "{HappyC}あんたたちがいたロッジで見つけたんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358867131,
+      "src": "77c61ed50224",
+      "ja": "{HappyB}スキー用じゃないかな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358867132,
+      "src": "0dfcbc30972b",
+      "ja": "{HappyB}誰もいないときを見計らって渡そうと思ってさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358867133,
+      "src": "78d8a40dfd92",
+      "ja": "かっこいい。",
+      "status": "Machine"
+    },
+    {
+      "id": 358867137,
+      "src": "bed9332af802",
+      "ja": "{HappyA}よかった。{HappyC}かわいいと思ったんだけど、あんたがどう思うか、わかんなくてさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358867138,
+      "src": "6d4f5e382626",
+      "ja": "{Normal}かっこいい。{HappyA}気に入った。",
+      "status": "Machine"
+    },
+    {
+      "id": 358867139,
+      "src": "5c9b290f2e87",
+      "ja": "{DisgustB}ちょっと、ダサい……",
+      "status": "Machine"
+    },
+    {
+      "id": 358867140,
+      "src": "136af968c0c3",
+      "ja": "{ThinkingA}そう？",
+      "status": "Machine"
+    },
+    {
+      "id": 358867141,
+      "src": "be72ed749771",
+      "ja": "{NormalA}まあ、ファッションショーじゃないんだしさ。あったかいよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358867142,
+      "src": "1186efe70ad6",
+      "ja": "{SadA}どうかな……",
+      "status": "Machine"
+    },
+    {
+      "id": 358867143,
+      "src": "6ec3ee4eab9e",
+      "ja": "{SadA}気に入らないんだね……",
+      "status": "Machine"
+    },
+    {
+      "id": 358867144,
+      "src": "8b7af52e5d3e",
+      "ja": "{Normal}そ――そういうわけじゃ……",
+      "status": "Machine"
+    },
+    {
+      "id": 358867145,
+      "src": "eb97cfe830ac",
+      "ja": "{NormalA}かわいいと思ったんだけどな……",
+      "status": "Machine"
+    },
+    {
+      "id": 358867167,
+      "src": "fed7c1484f23",
+      "ja": "{sadA}でも、安全だよ……",
+      "status": "Machine"
+    },
+    {
+      "id": 358867168,
+      "src": "1b94b40819c3",
+      "ja": "外じゃ、{disgustA}そうは言えない場所のほうが多いからね。",
+      "status": "Machine"
+    },
+    {
+      "id": 358867170,
+      "src": "943db524ee21",
+      "ja": "{angryE}誰にも言わないでよ。{happyC}こわもてで通してるんだから。",
+      "status": "Machine"
+    },
+    {
+      "id": 358867171,
+      "src": "892b6580f747",
+      "ja": "{sadA}そうなのかもね。",
+      "status": "Machine"
+    },
+    {
+      "id": 358867172,
+      "src": "af9fecb3947b",
+      "ja": "{NormalB}うまくいってたころのことは、今も覚えてる。{SadA}でも、そこから少しずつ{thinkingA}おかしくなっていったんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358867173,
+      "src": "4bb423f34b62",
+      "ja": "{disgustA}まあ、それも一理あるけどね。",
+      "status": "Machine"
+    },
+    {
+      "id": 358867175,
+      "src": "7b1c95a21c73",
+      "ja": "{thinkingA}この件に、聖人なんて一人もいないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358867177,
+      "src": "c93783f3c218",
+      "ja": "{fearB}ビルのこと、ルークの言うとおりだったのかもね……{sadA}ルークがいてくれたらいいんだけど……",
+      "status": "Machine"
+    },
+    {
+      "id": 358867179,
+      "src": "2d67984bf0bb",
+      "ja": "{disgustB}あ……あたし、何も持ってないんだ。{sadB}ごめんね。",
+      "status": "Machine"
+    },
+    {
+      "id": 358867181,
+      "src": "6a97a4f48e64",
+      "ja": "{disgustB}あんたには{sadB}謝らなきゃいけないね……ロッジであんたたちに会ったとき、{sadA}あたし、本当のことを言わなかった……なのに、{surpriseA}見ず知らずの人たちから、{disgustA}思ってもみなかったほど{sadA}親切にしてもらった。",
+      "status": "Machine"
+    },
+    {
+      "id": 358867182,
+      "src": "69ce33a9c916",
+      "ja": "{sadB}でも、{disgustA}誰も傷つかない計画だったんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358867183,
+      "src": "bb79303d4596",
+      "ja": "悪いのはカーヴァーだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358867184,
+      "src": "8bb52f5e0020",
+      "ja": "でも……{disgustA}人が死んだ……あたしのせいだって、{sadB}思わずにいられないんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358867186,
+      "src": "fc18e67153f4",
+      "ja": "少なくとも、{disgustB}あたしはそのつもりでいたんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358867187,
+      "src": "fe90fd5c9f17",
+      "ja": "{thinkingA}本当に、{sadA}そういうつもりだったと思ってる……",
+      "status": "Machine"
+    },
+    {
+      "id": 358867188,
+      "src": "cc13d214f0ec",
+      "ja": "ボニーのせいだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358867189,
+      "src": "9c01cf814a5c",
+      "ja": "悪いのは一人じゃない。",
+      "status": "Machine"
+    },
+    {
+      "id": 358867190,
+      "src": "454ea0614cdb",
+      "ja": "{disgustB}ごめんね……{fearA}謝ったところで大して意味はないけど、{SadB}今のあたしにはこれしかできない。",
+      "status": "Machine"
+    },
+    {
+      "id": 358867191,
+      "src": "894b51b54535",
+      "ja": "{fearB}あんたがあたしに怒ってるのは{fearA}わかるし、怒って当然だよ……",
+      "status": "Machine"
+    },
+    {
+      "id": 358867192,
+      "src": "e9c25dd02e99",
+      "ja": "{disgustA}そうだけど……{sadB}あたしが事態をこじらせたのは確かだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358867193,
+      "src": "2780f59ca051",
+      "ja": "{fearA}あたしがみんなを見つける役になれば、{fearB}どうにか{thinkingA}うまく収められると思ったんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358867194,
+      "src": "55db492aba1d",
+      "ja": "{DisgustB}引き金を引いたのはカーヴァーだよ……{AngryA}悪いのはあの人。",
+      "status": "Machine"
+    },
+    {
+      "id": 358867195,
+      "src": "ef5a28318467",
+      "ja": "みんなを守れるって……{angryE}でも、そうはいかなかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 358867196,
+      "src": "8fe67a3a8579",
+      "ja": "{Sadb}……でも、あたしが関わったことを{disgustB}後悔してるって、知っておいてほしかったんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358867201,
+      "src": "83d424770ad5",
+      "ja": "{thinkingB}それは、ボニーのせいだからだよ。{AngryA}あの人たちを連れてきたんだから。",
+      "status": "Machine"
+    },
+    {
+      "id": 358867202,
+      "src": "0a6de172106b",
+      "ja": "{fearA}変えられるものなら、変えたいよ。{sadB}本当だよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358867203,
+      "src": "a1cc7efbfb6c",
+      "ja": "{thinkingA}それを今さら信じろっていうの？\u3000{disgustA}ボニーについて知ってるのは、{angryA}嘘つきだってことだけだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358867205,
+      "src": "128f13bccbf7",
+      "ja": "{SadA}ただ、まずい状況が……{SadB}もっとまずくなっただけ。{thinkingB}悪いのは一人じゃないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358867206,
+      "src": "89ecab81be7c",
+      "ja": "{disgustA}そう言ってくれるのはありがたいけど……{sadB}自分のしたことは、わかってる。",
+      "status": "Machine"
+    },
+    {
+      "id": 358867212,
+      "src": "0921253cbe3c",
+      "ja": "出ていこうかって{disgustB}考えるたびに、{sadB}頭に浮かぶんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358867213,
+      "src": "a0cd68255726",
+      "ja": "{sadA}今回の群れのことだってそう……{angryE}ああいうのが、共同体をばらばらにしちゃうんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358867223,
+      "src": "19b1ab04945f",
+      "ja": "どうかしてる。",
+      "status": "Machine"
+    },
+    {
+      "id": 358867224,
+      "src": "4f85e1c83ecf",
+      "ja": "ちょっとダサい。",
+      "status": "Machine"
+    },
+    {
+      "id": 358867229,
+      "src": "894b51b54535",
+      "ja": "{fearB}あんたがあたしに怒ってるのは{fearA}わかるし、怒って当然だよ……",
+      "status": "Machine"
+    },
+    {
+      "id": 358867230,
+      "src": "8fe67a3a8579",
+      "ja": "{Sadb}……でも、あたしが関わったことを{disgustB}後悔してるって、知っておいてほしかったんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358867231,
+      "src": "8fe67a3a8579",
+      "ja": "{Sadb}……でも、あたしが関わったことを{disgustB}後悔してるって、知っておいてほしかったんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358867232,
+      "src": "3bccc437a4c3",
+      "ja": "{fearB}自分の仲間を守るためだったんだよ。{angryB}ケニーがあたしたちを皆殺しにしてたかもしれないんだから。",
+      "status": "Machine"
+    },
+    {
+      "id": 358867233,
+      "src": "f26e2deb587b",
+      "ja": "{AngryA}でも、ケニーは殺さなかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 358867234,
+      "src": "6e1728c76e13",
+      "ja": "{sadA}ビルはやりすぎた。{fearA}頭に血がのぼって、{thinkingA}やりすぎちゃったんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358867235,
+      "src": "d5140da2f899",
+      "ja": "やあ……今日は、あたしのところから始まるみたいだね。",
+      "status": "Machine"
+    },
+    {
+      "id": 358867237,
+      "src": "bcc70c1c88ff",
+      "ja": "きっと大丈夫だよ。あ、忘れるとこだった。これ、あんたに持ってきたんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358867238,
+      "src": "b7c985e45d9e",
+      "ja": "わかった、すぐ行く。",
+      "status": "Machine"
+    },
+    {
+      "id": 358867239,
+      "src": "085b3a5b6d64",
+      "ja": "ねえボニー、あの子、そっちにいる？\u3000迎えに行かなきゃならないの。",
+      "status": "Machine"
+    },
+    {
+      "id": 358867240,
+      "src": "886d873a8f15",
+      "ja": "うん、いるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358867241,
+      "src": "31098ea63670",
+      "ja": "テイヴィア！",
+      "status": "Machine"
+    },
+    {
+      "id": 358867242,
+      "src": "1fa9e063660a",
+      "ja": "ああ、いたいた。何、そのダサい上着？",
+      "status": "Machine"
+    },
+    {
+      "id": 358867243,
+      "src": "0779058ae2a3",
+      "ja": "気をつけなよ。あんたのそのかっこいい上着、うらやましがってる人がいるみたいだからさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358867244,
+      "src": "eedb9cc7ef0e",
+      "ja": "何？",
+      "status": "Machine"
+    },
+    {
+      "id": 358867245,
+      "src": "231650694961",
+      "ja": "何でもない。またあとでね、クレメンタイン。",
+      "status": "Machine"
+    },
+    {
+      "id": 358867246,
+      "src": "f49589c73bd4",
+      "ja": "行くよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358867247,
+      "src": "2ba50fec742b",
+      "ja": "中に入って。ボニーが待ってる。",
+      "status": "Machine"
+    },
+    {
+      "id": 358867251,
+      "src": "d4d4c85d6b75",
+      "ja": "ウォルターを殺したんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358867252,
+      "src": "c5f4a470eab9",
+      "ja": "あの子もつらい思いをしてきたのよ、ベッカ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358867253,
+      "src": "e79c4614266a",
+      "ja": "あたしたちだってそうじゃん。でも、赤ちゃんみたいに地べたに座り込んだりしてないし。",
+      "status": "Machine"
+    },
+    {
+      "id": 358867254,
+      "src": "049af33f0e03",
+      "ja": "げっ。サラ？\u3000あのまま戻ってこなきゃよかったのに。",
+      "status": "Machine"
+    },
+    {
+      "id": 358867255,
+      "src": "f707498bc9b0",
+      "ja": "この子、誰？",
+      "status": "Machine"
+    },
+    {
+      "id": 358867256,
+      "src": "a02e87ceea5a",
+      "ja": "新しく来た人の一人よ。カルロスやサラと一緒にいて――",
+      "status": "Machine"
+    }
+  ]
+}

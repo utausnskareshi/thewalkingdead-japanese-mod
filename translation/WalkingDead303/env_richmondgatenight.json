@@ -1,0 +1,811 @@
+{
+  "schema": 1,
+  "set": "WalkingDead303",
+  "landb": "env_richmondgatenight_english.landb",
+  "entries": [
+    {
+      "id": 371475085,
+      "src": "15e43115f8b5",
+      "ja": "{ThinkA}エレノアはどうなる？",
+      "status": "Machine"
+    },
+    {
+      "id": 371475086,
+      "src": "ef793cde42b1",
+      "ja": "{AngryA}歩け。",
+      "status": "Machine"
+    },
+    {
+      "id": 371475087,
+      "src": "3040e2281845",
+      "ja": "{AngryA}クソ食らえ。俺の質問に答えやがれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371475088,
+      "src": "517247d24053",
+      "ja": "{AngryA}ちくしょう、ハビ！",
+      "status": "Machine"
+    },
+    {
+      "id": 371475089,
+      "src": "1cb5199318f1",
+      "ja": "放せよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 371475090,
+      "src": "b1b78a33aef5",
+      "ja": "エイヴァのせいじゃない。",
+      "status": "Machine"
+    },
+    {
+      "id": 371475091,
+      "src": "a9355b232c18",
+      "ja": "俺たちまで殺される！",
+      "status": "Machine"
+    },
+    {
+      "id": 371475092,
+      "src": "7afd13a94e40",
+      "ja": "それじゃ逆効果だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371475093,
+      "src": "85535c33e787",
+      "ja": "{SternA}エイヴァのせいじゃない、トリップ！",
+      "status": "Machine"
+    },
+    {
+      "id": 371475094,
+      "src": "9cfc526eeeea",
+      "ja": "{WorryA}怒る相手が違うだろ！",
+      "status": "Machine"
+    },
+    {
+      "id": 371475108,
+      "src": "aed7edd254d0",
+      "ja": "{AngryA}放せ{WorryA}って！",
+      "status": "Machine"
+    },
+    {
+      "id": 371475114,
+      "src": "51cfd363f99a",
+      "ja": "{AngryA}中で誰かのオートミールに小便でも引っかけたのか？\u3000話を合わせるんじゃなかったのかよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371475115,
+      "src": "eb630d8b45bf",
+      "ja": "{SternA}「おとなしく従え」だとさ……",
+      "status": "Machine"
+    },
+    {
+      "id": 371475118,
+      "src": "167cc115d13e",
+      "ja": "少しは認めてくれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371475119,
+      "src": "7aaf8cf55912",
+      "ja": "計画どおりにいかなかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 371475120,
+      "src": "f0ca37cf8ced",
+      "ja": "黙ってろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371475121,
+      "src": "c1f8be6c57c7",
+      "ja": "{SternA}なあ、俺たちは死んでない。",
+      "status": "Machine"
+    },
+    {
+      "id": 371475122,
+      "src": "e4729bbca574",
+      "ja": "{WorryA}それだけでも上出来だろ？",
+      "status": "Machine"
+    },
+    {
+      "id": 371475123,
+      "src": "094f2c2c23f7",
+      "ja": "{SternA}今のところはな。",
+      "status": "Machine"
+    },
+    {
+      "id": 371475124,
+      "src": "a841951554dc",
+      "ja": "{ThinkA}うまくいってたんだ……{WorryA}最初はな。",
+      "status": "Machine"
+    },
+    {
+      "id": 371475125,
+      "src": "b78684a219ef",
+      "ja": "中で何があったのか、俺にもわからない。",
+      "status": "Machine"
+    },
+    {
+      "id": 371475126,
+      "src": "bec1515f7814",
+      "ja": "{SternA}ああ、そうかい。外で何が起きるかは、だいたい見当がつくがな。",
+      "status": "Machine"
+    },
+    {
+      "id": 371475127,
+      "src": "8913a2f61c82",
+      "ja": "まったく、勘弁してくれよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371475128,
+      "src": "3788e57fad42",
+      "ja": "お前、黙ることってないのか？",
+      "status": "Machine"
+    },
+    {
+      "id": 371475129,
+      "src": "00dbede99967",
+      "ja": "{ThinkA}たまにはな……",
+      "status": "Machine"
+    },
+    {
+      "id": 371475130,
+      "src": "9325ebd7bad1",
+      "ja": "{SternB}ここから西へ数マイル行けば、集落がある。",
+      "status": "Machine"
+    },
+    {
+      "id": 371475132,
+      "src": "d3cdd95bb3bc",
+      "ja": "{AngryB}戻ってくるな。",
+      "status": "Machine"
+    },
+    {
+      "id": 371475138,
+      "src": "b1e55f3c8dff",
+      "ja": "{SternA}ほかには何が入ってる？",
+      "status": "Machine"
+    },
+    {
+      "id": 371475141,
+      "src": "e613b77fac49",
+      "ja": "{SternA}トリップ、おい。{WorryA}どうしたんだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 371475142,
+      "src": "15ec3be779d5",
+      "ja": "{WorryA}もうこれ以上、誰かを失うのは無理だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371475147,
+      "src": "f626c2aa79f4",
+      "ja": "詫びだと思ってくれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371475168,
+      "src": "4b0876653a85",
+      "ja": "{ThinkA}あいつが、前に「追放」された野郎かね……",
+      "status": "Machine"
+    },
+    {
+      "id": 371475196,
+      "src": "39316ce36950",
+      "ja": "{DisgustA}おい、どういうことだ、{AngryA}クソったれ！\u3000俺たちは何もしてねえぞ！",
+      "status": "Machine"
+    },
+    {
+      "id": 371475197,
+      "src": "bc44bbd66fad",
+      "ja": "{AngryA}俺のほうは、今にも何かしでかしそうだがな……",
+      "status": "Machine"
+    },
+    {
+      "id": 371475198,
+      "src": "918c123f2ddb",
+      "ja": "{AngryA}親指でてめえのクソ目玉をえぐり出されねえだけ、ありがたく思え。",
+      "status": "Machine"
+    },
+    {
+      "id": 371475199,
+      "src": "de850e22c95e",
+      "ja": "{AngryB}聞いてんのか、クソ野郎！？",
+      "status": "Machine"
+    },
+    {
+      "id": 371475200,
+      "src": "cf1fc36b069b",
+      "ja": "{SternA}デヴィッドが詰めたものだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371475201,
+      "src": "a68df6d66904",
+      "ja": "{ShockA}デヴィッドが？\u3000でも、あいつらは――",
+      "status": "Machine"
+    },
+    {
+      "id": 371475202,
+      "src": "601bda3b4df0",
+      "ja": "{SternB}さっさと歩きな。",
+      "status": "Machine"
+    },
+    {
+      "id": 371475208,
+      "src": "8c6781ec9cfe",
+      "ja": "{SternB}絶対に{AngryB}しくじるなよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371475209,
+      "src": "22e39d945537",
+      "ja": "{WorryA}俺たちまで殺されちまうぞ！",
+      "status": "Machine"
+    },
+    {
+      "id": 371475211,
+      "src": "877bb5104aa6",
+      "ja": "{WorryA}こんなことしても、エレノアのためにならない！",
+      "status": "Machine"
+    },
+    {
+      "id": 371475212,
+      "src": "02386cf6662c",
+      "ja": "{SternA}エレノアの立場を悪くするな！",
+      "status": "Machine"
+    },
+    {
+      "id": 371475215,
+      "src": "664ccff4c362",
+      "ja": "{ThinkA}歩いたほうがいい。",
+      "status": "Machine"
+    },
+    {
+      "id": 371475217,
+      "src": "292b65a0f1bc",
+      "ja": "{SternA}信じてたのによ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371475218,
+      "src": "b9f335906ccc",
+      "ja": "{DoubtA}どういうことだよ、おい？",
+      "status": "Machine"
+    },
+    {
+      "id": 371475220,
+      "src": "b6b0f246c6b1",
+      "ja": "{SternB}とにかく、何をよこしたのか見てみよう。",
+      "status": "Machine"
+    },
+    {
+      "id": 371475221,
+      "src": "6d505f993915",
+      "ja": "{SternA}あいつらのことだ、どうせバターナイフとガム一枚ってとこだろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371475222,
+      "src": "04192ff3fedc",
+      "ja": "{ThinkA}撃ち殺されてもおかしくなかったんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371475223,
+      "src": "619209fed4b2",
+      "ja": "{SmugA}そりゃまた、クソご親切なこった。",
+      "status": "Machine"
+    },
+    {
+      "id": 371475242,
+      "src": "d537b04cd36a",
+      "ja": "何だ、それ？",
+      "status": "Machine"
+    },
+    {
+      "id": 371475243,
+      "src": "01cef20d22d3",
+      "ja": "地図みたいだな。誰にでも渡すもんじゃないだろう。エイヴァも、デヴィッドがかばんを詰めたって言ってたしな……",
+      "status": "Machine"
+    },
+    {
+      "id": 371475252,
+      "src": "4bd6d87d95d2",
+      "ja": "デヴィッドは、俺たちをここへ行かせたいんだろうな。",
+      "status": "Machine"
+    },
+    {
+      "id": 371475254,
+      "src": "e8d38904b3ac",
+      "ja": "連中、勢力を広げてるみたいだな。",
+      "status": "Machine"
+    },
+    {
+      "id": 371475262,
+      "src": "7cad8d4c73ee",
+      "ja": "よし、ここがリッチモンドだ。これは助かる。",
+      "status": "Machine"
+    },
+    {
+      "id": 371475263,
+      "src": "02cbe55dfb82",
+      "ja": "けど、あそこには戻れねえぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371475264,
+      "src": "4fcc4c2a9624",
+      "ja": "リッチモンドの場所がわかれば、今いる場所もわかる。",
+      "status": "Machine"
+    },
+    {
+      "id": 371475266,
+      "src": "37b15e2697fa",
+      "ja": "この地図じゃ、俺たちが一体どこにいるのかもわからねえんだぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371475268,
+      "src": "92c71103bc0f",
+      "ja": "北に向かえばいいだけだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371475269,
+      "src": "daff8b5450fe",
+      "ja": "俺たちがいるのは、ここだ……",
+      "status": "Machine"
+    },
+    {
+      "id": 371475270,
+      "src": "01aa7cbbe906",
+      "ja": "で、行かなきゃならないのは、ここだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371475281,
+      "src": "ee32b371f2b9",
+      "ja": "受け取れ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371475286,
+      "src": "f0f809dcfcd1",
+      "ja": "{ThinkB}銃はこいつに渡してやれ、ハビ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371475287,
+      "src": "0c4d9358999a",
+      "ja": "俺が持っておく。",
+      "status": "Machine"
+    },
+    {
+      "id": 371475288,
+      "src": "3011a8dc7600",
+      "ja": "銃はあんたが持て。",
+      "status": "Machine"
+    },
+    {
+      "id": 371475296,
+      "src": "69685c3a58b9",
+      "ja": "{SternA}俺は自分の身くらい守れる。",
+      "status": "Machine"
+    },
+    {
+      "id": 371475315,
+      "src": "fc8c2e417d21",
+      "ja": "{HappyA}よし。これで決まりだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371475328,
+      "src": "ce62b888d9c2",
+      "ja": "泣き言を言っても始まらない。",
+      "status": "Machine"
+    },
+    {
+      "id": 371475329,
+      "src": "0e078100b97d",
+      "ja": "そんなことはさせない。",
+      "status": "Machine"
+    },
+    {
+      "id": 371475330,
+      "src": "e58770c27dfc",
+      "ja": "しっかりしろ、トリップ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371475334,
+      "src": "beb8fadbc14b",
+      "ja": "{WorryA}もう誰も失わないさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371475335,
+      "src": "7f6b1999e72b",
+      "ja": "{SternA}そんなことはさせない。",
+      "status": "Machine"
+    },
+    {
+      "id": 371475336,
+      "src": "6b9d2a7aae87",
+      "ja": "{SternA}その言葉、忘れんなよ、ハビ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371475337,
+      "src": "232c0d33450c",
+      "ja": "{SternA}クソみたいな弱音はやめろ、トリップ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371475338,
+      "src": "a16b08434a45",
+      "ja": "{SadA}言ってるだろ……無理なんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371475339,
+      "src": "03ab8a612b44",
+      "ja": "お前はそんな奴じゃないだろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371475340,
+      "src": "afaed2afd088",
+      "ja": "{SmugA}へっ。{SternA}どうだかな。",
+      "status": "Machine"
+    },
+    {
+      "id": 371475341,
+      "src": "6cd6ad16dd39",
+      "ja": "{SadA}言ってみただけさ。{SadB}人間には限界ってもんがある。",
+      "status": "Machine"
+    },
+    {
+      "id": 371475342,
+      "src": "e8580282845f",
+      "ja": "{WorryA}プレスコットに、コンラッド。もしかしたら、エレノアも……",
+      "status": "Machine"
+    },
+    {
+      "id": 371475343,
+      "src": "25f603f6a158",
+      "ja": "もう、たくさんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371475344,
+      "src": "0ebb5ef13c10",
+      "ja": "{SadA}悪い……散々な一日でな。{WorryA}控えめに言ってもな。",
+      "status": "Machine"
+    },
+    {
+      "id": 371475345,
+      "src": "f23365c99969",
+      "ja": "わかってるさ……{HappyA}お前が俺の背中を守って、俺がお前の背中を守る。",
+      "status": "Machine"
+    },
+    {
+      "id": 371475346,
+      "src": "2305f6d2b02f",
+      "ja": "{WorryA}もちろんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371475347,
+      "src": "4f8af6faee14",
+      "ja": "{ThinkA}先に行きな。",
+      "status": "Machine"
+    },
+    {
+      "id": 371475354,
+      "src": "c53499d3f4d1",
+      "ja": "で、俺たちがここにいるとすれば……この道を行けばよさそうだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371475356,
+      "src": "92c71103bc0f",
+      "ja": "北に向かえばいいだけだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371475357,
+      "src": "f1bdd29d0047",
+      "ja": "一度や二度じゃないさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371475367,
+      "src": "bdc3b781849f",
+      "ja": "{SternA}中で誰かのオートミールに小便でも引っかけたのか？",
+      "status": "Machine"
+    },
+    {
+      "id": 371475368,
+      "src": "38d107f20db0",
+      "ja": "{AngryA}ああ、なんてこった。",
+      "status": "Machine"
+    },
+    {
+      "id": 371475369,
+      "src": "2e2ecd0bf60b",
+      "ja": "{SternA}かばんの中を見ときな。",
+      "status": "Machine"
+    },
+    {
+      "id": 371475372,
+      "src": "02b878b99fa6",
+      "ja": "なんで野球のバットなんかに縛りつけてあるんだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 371475374,
+      "src": "ad0d47cdefe4",
+      "ja": "{SternA}よせ！",
+      "status": "Machine"
+    },
+    {
+      "id": 371475375,
+      "src": "b06ef7d35213",
+      "ja": "それだけか？",
+      "status": "Machine"
+    },
+    {
+      "id": 371475393,
+      "src": "b175ec1c5e5e",
+      "ja": "頼む。受け取ってくれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371475394,
+      "src": "7cee40b9d36f",
+      "ja": "{NormalB}誰も一発だって撃つんじゃねえぞ。{AngryA}クソこんがり揚がっちまう寸前でもなきゃな。わかったか？",
+      "status": "Machine"
+    },
+    {
+      "id": 371475395,
+      "src": "f12afd38a8e4",
+      "ja": "{SternA}引き寄せたくねえからな{ThinkA}……外にいる、何だか知らねえもんを。",
+      "status": "Machine"
+    },
+    {
+      "id": 371475396,
+      "src": "4fa671f8fe36",
+      "ja": "ウォーカーやら……外にいるかもしれねえ、何だか知らねえもんを引き寄せたくねえからな。",
+      "status": "Machine"
+    },
+    {
+      "id": 371475401,
+      "src": "90fb6b302ac7",
+      "ja": "ダッフルバッグ",
+      "status": "Machine"
+    },
+    {
+      "id": 371475402,
+      "src": "da48ad09eb2b",
+      "ja": "星座",
+      "status": "Machine"
+    },
+    {
+      "id": 371475404,
+      "src": "618bc9d1d953",
+      "ja": "入植地",
+      "status": "Machine"
+    },
+    {
+      "id": 371475405,
+      "src": "87c5912f2cef",
+      "ja": "建物",
+      "status": "Machine"
+    },
+    {
+      "id": 371475406,
+      "src": "2a960f45d4f6",
+      "ja": "ニュー・リッチモンド",
+      "status": "Machine"
+    },
+    {
+      "id": 371475407,
+      "src": "d152b9538de6",
+      "ja": "お前の「デヴィッドと二人きりで話す」ってやつのせいで、俺たちはひどい目にあったみてえだな。",
+      "status": "Machine"
+    },
+    {
+      "id": 371475408,
+      "src": "e8551711bd43",
+      "ja": "昔、野球をやってたからな。",
+      "status": "Machine"
+    },
+    {
+      "id": 371475410,
+      "src": "35bb835fa231",
+      "ja": "デヴィッドの冗談は、昔から間が悪いんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371475411,
+      "src": "09300d77f0b1",
+      "ja": "いくつかの場所に「安全」って書いてある。",
+      "status": "Machine"
+    },
+    {
+      "id": 371475413,
+      "src": "5163303fe1b6",
+      "ja": "あれだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371475414,
+      "src": "da65af41d5c5",
+      "ja": "こっちへ行けばいい。",
+      "status": "Machine"
+    },
+    {
+      "id": 371475415,
+      "src": "bf327a7df76e",
+      "ja": "これで進む道が決まった。",
+      "status": "Machine"
+    },
+    {
+      "id": 371475419,
+      "src": "15877b923647",
+      "ja": "で、北を見つけるには……",
+      "status": "Machine"
+    },
+    {
+      "id": 371475420,
+      "src": "de7b2d87d371",
+      "ja": "あそこだ。こぐま座の端。",
+      "status": "Machine"
+    },
+    {
+      "id": 371475421,
+      "src": "32c3193335d7",
+      "ja": "いや、あれは北斗七星だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371475423,
+      "src": "4fd2a2f19d21",
+      "ja": "確か、そいつはこぐま座のほうを向いてるとか何とか……",
+      "status": "Machine"
+    },
+    {
+      "id": 371475424,
+      "src": "bc50c380669a",
+      "ja": "北極星を見つけないと。",
+      "status": "Machine"
+    },
+    {
+      "id": 371475426,
+      "src": "f95b796860d7",
+      "ja": "途中で何か見つけるさ。いつもそうしてきた。",
+      "status": "Machine"
+    },
+    {
+      "id": 371475427,
+      "src": "dd2bed4d716f",
+      "ja": "気に入らねえな。",
+      "status": "Machine"
+    },
+    {
+      "id": 371475428,
+      "src": "1f03d9bf9029",
+      "ja": "コンラッド、昔のことで常識を見失うんじゃねえ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371475429,
+      "src": "b6d1ac3c0fbf",
+      "ja": "銃を受け取れ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371475432,
+      "src": "60d720e6ce17",
+      "ja": "銃はあんたのだ、コンラッド。",
+      "status": "Machine"
+    },
+    {
+      "id": 371475433,
+      "src": "6abb5f2b46b7",
+      "ja": "決めるのはこいつだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371475434,
+      "src": "be59a6c9a996",
+      "ja": "俺が持っておく。",
+      "status": "Machine"
+    },
+    {
+      "id": 371475435,
+      "src": "88e14adcdeb5",
+      "ja": "なら、それでいい。",
+      "status": "Machine"
+    },
+    {
+      "id": 371475436,
+      "src": "f05f0beb7ed3",
+      "ja": "大したもんはねえな。懐中電灯に、武器は足りねえし……",
+      "status": "Machine"
+    },
+    {
+      "id": 371475437,
+      "src": "42e13e92cc3b",
+      "ja": "……食い物はなし。",
+      "status": "Machine"
+    },
+    {
+      "id": 371475438,
+      "src": "d5b180abb61a",
+      "ja": "お前の目的地とやらが、近いといいがな。",
+      "status": "Machine"
+    },
+    {
+      "id": 371475440,
+      "src": "6b52323f6549",
+      "ja": "なあ、気持ちはわかる。でも、嫌だろうが何だろうが、こういうクソみたいなことは起きるんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371475441,
+      "src": "6110c46cab73",
+      "ja": "そうだな。",
+      "status": "Machine"
+    },
+    {
+      "id": 371475442,
+      "src": "29291b411a7a",
+      "ja": "突っ立って涙を拭き合ってるか、先へ進むかだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371475443,
+      "src": "ed0c5d219847",
+      "ja": "ずいぶん大きく出たな。",
+      "status": "Machine"
+    },
+    {
+      "id": 371475444,
+      "src": "60a0bbd62f80",
+      "ja": "とにかく、諦めるなよ。いいな？",
+      "status": "Machine"
+    },
+    {
+      "id": 371475449,
+      "src": "77f55049a809",
+      "ja": "そんなこと、あいつらが気にすると思う？",
+      "status": "Machine"
+    },
+    {
+      "id": 371475450,
+      "src": "7bbcee37d270",
+      "ja": "あのトンネルでの俺は……本当の俺じゃねえ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371475451,
+      "src": "1be9f38c0b7d",
+      "ja": "自分で何とかしなよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371475454,
+      "src": "d520f8df5020",
+      "ja": "{SternA}行くぞ。",
+      "status": "Machine"
+    }
+  ]
+}

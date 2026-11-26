@@ -1,0 +1,4597 @@
+{
+  "schema": 1,
+  "set": "WalkingDead103",
+  "landb": "env_wreckedtrain_english.landb",
+  "entries": [
+    {
+      "id": 312590793,
+      "src": "e29356297939",
+      "ja": "{ThinkingA}どうにか迂回できないかな？",
+      "status": "Machine"
+    },
+    {
+      "id": 312590794,
+      "src": "d3afa94e897f",
+      "ja": "{ThinkingA}無理そうだな。歩きならいけるかもしれねえが。{AngryA}今はそんな余裕はねえ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312590795,
+      "src": "53dd0c20fce8",
+      "ja": "{NormalC}ここは安全そうだ。{ThinkingA}これだけ藪が茂ってれば、何かがこっそり近づいてくることもないだろう。",
+      "status": "Machine"
+    },
+    {
+      "id": 312590799,
+      "src": "6ec56d3c142e",
+      "ja": "{AngryA}それと、あの女以外は全員キャンピングカーから降りてくれ。{DisgustA}あいつと一緒に、あの中に閉じ込められちゃかなわねえからな。",
+      "status": "Machine"
+    },
+    {
+      "id": 312590800,
+      "src": "2e02e4494449",
+      "ja": "{FearA}中じゃ気をつけろよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312590801,
+      "src": "518dd321a392",
+      "ja": "{ThinkingA}何だ、打ち捨てられた機関車の中に危ないものがあるかもしれないって？\u3000{HappyA}考えもしなかったよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312590802,
+      "src": "bac4e83722ab",
+      "ja": "{NormalB}リー、何か飲み物が見つかったら――食堂車か何かがあればだけど――お願い。ダックが少し脱水気味みたいなの。",
+      "status": "Machine"
+    },
+    {
+      "id": 312590803,
+      "src": "a6dac118b1a6",
+      "ja": "{DisgustA}こいつは貨物列車だぞ、お前。",
+      "status": "Machine"
+    },
+    {
+      "id": 312590804,
+      "src": "6a20ebb1a1e6",
+      "ja": "{NormalB}僕とリーで、ちょっと見て回らない？",
+      "status": "Machine"
+    },
+    {
+      "id": 312590805,
+      "src": "c0161d2146d2",
+      "ja": "{NormalB}ああ。ほかのみんなは休んでてくれ。{HappyA}クレム、ケニーとカーチャのそばにいるんだよ、いいね？",
+      "status": "Machine"
+    },
+    {
+      "id": 312590806,
+      "src": "b6d1acb4c6b8",
+      "ja": "{ThinkingA}だといいが、最近使われた跡がある。{NormalC}周りに目を配って、油断するなよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312590807,
+      "src": "3e5f7622fb0a",
+      "ja": "{ThinkingA}誰かがここで暮らしてたんだな。",
+      "status": "Machine"
+    },
+    {
+      "id": 312590808,
+      "src": "a6cba368d95a",
+      "ja": "{NormalB}うん、だよね。{ThinkingA}クソッ。{FearB}もういないと思う？",
+      "status": "Machine"
+    },
+    {
+      "id": 312590809,
+      "src": "7f2bfa5b9128",
+      "ja": "{SurprisedA}うわっ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312590810,
+      "src": "84038c62974d",
+      "ja": "この線路は海岸まで続いてるかもしれない。27号線、サバンナ。ケニーが目指してる場所だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312590811,
+      "src": "a7e4a17ca952",
+      "ja": "この列車の路線図だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312590820,
+      "src": "555e65db9d5f",
+      "ja": "クリップボードか？",
+      "status": "Machine"
+    },
+    {
+      "id": 312590821,
+      "src": "65a566f5493c",
+      "ja": "書類の束だな。",
+      "status": "Machine"
+    },
+    {
+      "id": 312590822,
+      "src": "9878da5b208f",
+      "ja": "ジョージアの街の地図ばかりだ。列車のことは何もない。",
+      "status": "Machine"
+    },
+    {
+      "id": 312590823,
+      "src": "7f6baf599d21",
+      "ja": "列車のことは何もないな。",
+      "status": "Machine"
+    },
+    {
+      "id": 312590825,
+      "src": "422c61c6a9d5",
+      "ja": "クソ。ページがなくなってる。",
+      "status": "Machine"
+    },
+    {
+      "id": 312590826,
+      "src": "8515b1a9ae82",
+      "ja": "ほとんど残ってないな。",
+      "status": "Machine"
+    },
+    {
+      "id": 312590828,
+      "src": "6f2745f4401b",
+      "ja": "{DisgustA}うえっ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312590829,
+      "src": "bfcb94ec2aac",
+      "ja": "書いた跡のへこみが、うっすら見える気がする。",
+      "status": "Machine"
+    },
+    {
+      "id": 312590830,
+      "src": "3bb2f3f407e1",
+      "ja": "間違いなく、このメモ帳のページだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312590834,
+      "src": "682415252064",
+      "ja": "鉛筆だ。しかも削ってある。",
+      "status": "Machine"
+    },
+    {
+      "id": 312590835,
+      "src": "bc443925cde8",
+      "ja": "{ThinkingB}私は出ていく。",
+      "status": "Machine"
+    },
+    {
+      "id": 312590836,
+      "src": "8633ff49105e",
+      "ja": "行け。",
+      "status": "Machine"
+    },
+    {
+      "id": 312590837,
+      "src": "db0aa191932f",
+      "ja": "動くな。",
+      "status": "Machine"
+    },
+    {
+      "id": 312590838,
+      "src": "4aee72ed38aa",
+      "ja": "止めるぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312590840,
+      "src": "8dba51c1b4de",
+      "ja": "{NormalC}行け。{AngryA}今すぐだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312590841,
+      "src": "1aaf29401183",
+      "ja": "{ThinkingB}あなたを傷つけるつもりはない。",
+      "status": "Machine"
+    },
+    {
+      "id": 312590842,
+      "src": "de4651901dfe",
+      "ja": "{NormalC}動くな。{AngryC}動くんじゃねえぞ、クソッ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312590843,
+      "src": "223c6ffdad1a",
+      "ja": "{AngryC}止めるぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312590844,
+      "src": "4767e9b477b5",
+      "ja": "{AngryB}いいえ、あなたには無理よ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312590845,
+      "src": "1aaf29401183",
+      "ja": "{ThinkingB}あなたを傷つけるつもりはない。",
+      "status": "Machine"
+    },
+    {
+      "id": 312590846,
+      "src": "1aaf29401183",
+      "ja": "{ThinkingB}あなたを傷つけるつもりはない。",
+      "status": "Machine"
+    },
+    {
+      "id": 312590847,
+      "src": "2e821ef9c7c0",
+      "ja": "{FearA}一緒に来て。",
+      "status": "Machine"
+    },
+    {
+      "id": 312590848,
+      "src": "9dbc6c7353d2",
+      "ja": "{ThinkingA}今ならキャンピングカーを持っていける。あいつ、キーを挿しっぱなしにしてるのよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312590849,
+      "src": "03b25bed61da",
+      "ja": "わかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 312590850,
+      "src": "5f6bb166b079",
+      "ja": "冗談じゃない。",
+      "status": "Machine"
+    },
+    {
+      "id": 312590851,
+      "src": "ed8d48dc0d20",
+      "ja": "よしてくれ、リリー……",
+      "status": "Machine"
+    },
+    {
+      "id": 312590852,
+      "src": "e86d66cc776d",
+      "ja": "{ThinkingA}クレメンタインを連れてきて。",
+      "status": "Machine"
+    },
+    {
+      "id": 312590853,
+      "src": "c7018b9fdf66",
+      "ja": "{NormalD}わかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 312590854,
+      "src": "73b5c8ada52e",
+      "ja": "{AngryA}……わかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 312590855,
+      "src": "5a0e80b29591",
+      "ja": "{NormalC}ああ、本気だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312590856,
+      "src": "4988b935a096",
+      "ja": "{ThinkingA}あの子を連れて、すぐ戻る。",
+      "status": "Machine"
+    },
+    {
+      "id": 312590857,
+      "src": "44c58812ada7",
+      "ja": "{FearA}本気？",
+      "status": "Machine"
+    },
+    {
+      "id": 312590858,
+      "src": "f74f91468fd9",
+      "ja": "{ThinkingB}持っていかせてはくれないのね。",
+      "status": "Machine"
+    },
+    {
+      "id": 312590859,
+      "src": "82294c99bbcc",
+      "ja": "{SadA}うんと言ってくれるとは思わなかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 312590860,
+      "src": "712241c48b10",
+      "ja": "{NormalC}キャンピングカーは渡せない。{ThinkingB}ばかな真似はよせ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312590861,
+      "src": "05e1562d6cd1",
+      "ja": "{SadB}ごめんなさい、リー。本当に。",
+      "status": "Machine"
+    },
+    {
+      "id": 312590862,
+      "src": "1d7125d759c6",
+      "ja": "{AngryC}冗談じゃない。",
+      "status": "Machine"
+    },
+    {
+      "id": 312590863,
+      "src": "ee5a7f8e918b",
+      "ja": "{NormalD}よしてくれ、リリー……",
+      "status": "Machine"
+    },
+    {
+      "id": 312590872,
+      "src": "93bf16a93548",
+      "ja": "{AngryA}あなたが何か理由があってああしたのはわかってる。{SadA}心のどこかでは理解もしてる。{AngryA}でも、もう半分の私は、背中を向けてるあなたを見て思うの。{AngryB}殺そうと思えば殺せたって。",
+      "status": "Machine"
+    },
+    {
+      "id": 312590873,
+      "src": "eb27b0fac7cc",
+      "ja": "{ThinkingB}殺そうと思えば殺せた。あなたが前のほうで{AngryB}ごそごそ物を探してるあいだ、いつでもやれたのよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312590874,
+      "src": "724775cf6cd0",
+      "ja": "{ThinkingB}私は行かなきゃ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312590875,
+      "src": "8633ff49105e",
+      "ja": "行け。",
+      "status": "Machine"
+    },
+    {
+      "id": 312590876,
+      "src": "a1d3f523c21c",
+      "ja": "その前に俺が殺す。",
+      "status": "Machine"
+    },
+    {
+      "id": 312590877,
+      "src": "a792835ba3ee",
+      "ja": "頼む、やめてくれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312590878,
+      "src": "b129df1b5a0d",
+      "ja": "ちょうどいい。",
+      "status": "Machine"
+    },
+    {
+      "id": 312590882,
+      "src": "a3531a604cb4",
+      "ja": "錆びついて動かないが、ずっしり重いな。",
+      "status": "Machine"
+    },
+    {
+      "id": 312590883,
+      "src": "c8253732c257",
+      "ja": "いいね。",
+      "status": "Machine"
+    },
+    {
+      "id": 312590884,
+      "src": "5fcfc4119c08",
+      "ja": "これなら頭蓋骨も楽にかち割れる。",
+      "status": "Machine"
+    },
+    {
+      "id": 312590885,
+      "src": "1a43c9471453",
+      "ja": "押してみてよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 312590886,
+      "src": "d284fc16a3a7",
+      "ja": "マジかよ、おい？",
+      "status": "Machine"
+    },
+    {
+      "id": 312590887,
+      "src": "87994e74c7c3",
+      "ja": "このクソ機関車、動くのかよ？",
+      "status": "Machine"
+    },
+    {
+      "id": 312590888,
+      "src": "ca1d80478490",
+      "ja": "そうらしい。",
+      "status": "Machine"
+    },
+    {
+      "id": 312590889,
+      "src": "f171c511c403",
+      "ja": "ただのブレーキだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312590890,
+      "src": "fae1cd1b4494",
+      "ja": "なんで？\u3000いいじゃん。",
+      "status": "Machine"
+    },
+    {
+      "id": 312590891,
+      "src": "3f4e6c9ab732",
+      "ja": "さあな、そこのアムトラックさんに聞いてくれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312590892,
+      "src": "09e7c7139769",
+      "ja": "わかった、そこは認めるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312590893,
+      "src": "d0f7d8497776",
+      "ja": "ほら、見て。",
+      "status": "Machine"
+    },
+    {
+      "id": 312590894,
+      "src": "39e8cd17c65c",
+      "ja": "あのランプ、点滅してるな。",
+      "status": "Machine"
+    },
+    {
+      "id": 312590895,
+      "src": "129811cce2b1",
+      "ja": "押すのか？",
+      "status": "Machine"
+    },
+    {
+      "id": 312590896,
+      "src": "31524dcd002b",
+      "ja": "こいつは驚いた。一体どうやって動かすんだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 312590897,
+      "src": "740275f26d29",
+      "ja": "さっぱりだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312590898,
+      "src": "b873f01c5fb6",
+      "ja": "{HappyA}よし、ちょっと調べてみようぜ。俺たちの行きたい場所に行くかもしれねえ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312590899,
+      "src": "50f04aa260cd",
+      "ja": "{AngryA}じゃあ、どういうことなの？",
+      "status": "Machine"
+    },
+    {
+      "id": 312590900,
+      "src": "744d0f94e8b7",
+      "ja": "{SadA}あなたたちが私の処分を決めるあいだ、私はここで獣みたいに縛られてるのよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312590901,
+      "src": "178b3058183c",
+      "ja": "{NormalD}そういうことじゃない。",
+      "status": "Machine"
+    },
+    {
+      "id": 312590902,
+      "src": "02a88854a770",
+      "ja": "{NormalD}なあ、リリー。",
+      "status": "Machine"
+    },
+    {
+      "id": 312590903,
+      "src": "2322137fecba",
+      "ja": "{NormalC}リリー……",
+      "status": "Machine"
+    },
+    {
+      "id": 312590904,
+      "src": "5374e87e442f",
+      "ja": "{NormalD}リリー……",
+      "status": "Machine"
+    },
+    {
+      "id": 312590905,
+      "src": "c22d33f994b9",
+      "ja": "{angryb}俺の物に触ったか？",
+      "status": "Machine"
+    },
+    {
+      "id": 312590906,
+      "src": "be3154a76332",
+      "ja": "路線図をもらった。",
+      "status": "Machine"
+    },
+    {
+      "id": 312590907,
+      "src": "2c85e0501554",
+      "ja": "水を一本もらった。",
+      "status": "Machine"
+    },
+    {
+      "id": 312590908,
+      "src": "ea973c3f16cc",
+      "ja": "あんたの物なのか？",
+      "status": "Machine"
+    },
+    {
+      "id": 312590909,
+      "src": "ad292f1f4ec3",
+      "ja": "{normalC}ああ、路線なら全部頭に入ってる。",
+      "status": "Machine"
+    },
+    {
+      "id": 312590910,
+      "src": "e32e2ce19eab",
+      "ja": "{normalC}路線図をもらった。",
+      "status": "Machine"
+    },
+    {
+      "id": 312590911,
+      "src": "1e43079e50fa",
+      "ja": "{thinkingA}いいのか？",
+      "status": "Machine"
+    },
+    {
+      "id": 312590912,
+      "src": "ae6c5b43183a",
+      "ja": "{normalb}かまわんよ、持っていきな。",
+      "status": "Machine"
+    },
+    {
+      "id": 312590913,
+      "src": "1d2ba7366f82",
+      "ja": "{normalA}ああ、たっぷりあるし、あんたらも喉が渇いてるだろう。",
+      "status": "Machine"
+    },
+    {
+      "id": 312590914,
+      "src": "ae6c5b43183a",
+      "ja": "{normalb}かまわんよ、持っていきな。",
+      "status": "Machine"
+    },
+    {
+      "id": 312590915,
+      "src": "1e43079e50fa",
+      "ja": "{thinkingA}いいのか？",
+      "status": "Machine"
+    },
+    {
+      "id": 312590916,
+      "src": "2661b6622bb5",
+      "ja": "{angryA}そうとも。",
+      "status": "Machine"
+    },
+    {
+      "id": 312590917,
+      "src": "d9423b48c1dd",
+      "ja": "{thinkingA}あんたの物なのか？",
+      "status": "Machine"
+    },
+    {
+      "id": 312590918,
+      "src": "eb8d0d592976",
+      "ja": "何も取ってない。",
+      "status": "Machine"
+    },
+    {
+      "id": 312590919,
+      "src": "7e6d989d0531",
+      "ja": "{thinkingA}触ったかと聞いたんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312590920,
+      "src": "e5871d83a1d6",
+      "ja": "{normalC}何も取ってない。",
+      "status": "Machine"
+    },
+    {
+      "id": 312590921,
+      "src": "97e5a4e1f27e",
+      "ja": "{angryA}触ってない。",
+      "status": "Machine"
+    },
+    {
+      "id": 312590922,
+      "src": "80495816f7f2",
+      "ja": "あんたは何者だ？",
+      "status": "Machine"
+    },
+    {
+      "id": 312590923,
+      "src": "d4d36f0bced1",
+      "ja": "{thinkingA}その荷物の持ち主さ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312590924,
+      "src": "c415c3831177",
+      "ja": "{thinkingA}あんたは何者だ？",
+      "status": "Machine"
+    },
+    {
+      "id": 312590925,
+      "src": "1b261503557b",
+      "ja": "{thinkingA}だんまりかい？\u3000怖いもの知らずだな、若いの。",
+      "status": "Machine"
+    },
+    {
+      "id": 312590926,
+      "src": "87eb9b6133aa",
+      "ja": "{normalb}まあ、傷んじゃいないようだな。",
+      "status": "Machine"
+    },
+    {
+      "id": 312590927,
+      "src": "f7367be84e1d",
+      "ja": "{normalA}ああ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312590928,
+      "src": "81b59526e468",
+      "ja": "{normalC}チャックだ。気取って呼ぶならチャールズ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312590929,
+      "src": "34db7bf73ea0",
+      "ja": "{normalA}外にいるのは、あんたの連れか？",
+      "status": "Machine"
+    },
+    {
+      "id": 312590930,
+      "src": "92e3f1543698",
+      "ja": "{normalA}リーだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312590931,
+      "src": "1432b79f3ca3",
+      "ja": "{normalA}あいつもだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312590932,
+      "src": "34cd3298ff44",
+      "ja": "{normalA}運転室にいる男もかい？",
+      "status": "Machine"
+    },
+    {
+      "id": 312590933,
+      "src": "8a05de9ecd41",
+      "ja": "{thinkingA}何だって？",
+      "status": "Machine"
+    },
+    {
+      "id": 312590934,
+      "src": "f1f16cc3cca6",
+      "ja": "正直、あんたにはまだ少しビビってる。",
+      "status": "Machine"
+    },
+    {
+      "id": 312590935,
+      "src": "bf17662698d7",
+      "ja": "{normalC}あんたがここを通るのが見えたんで、腰を抜かすほど驚かせてやろうかと思ったんだがね。",
+      "status": "Machine"
+    },
+    {
+      "id": 312590936,
+      "src": "0883ef11925c",
+      "ja": "{happyA}どうにもその気になれなくてな。",
+      "status": "Machine"
+    },
+    {
+      "id": 312590937,
+      "src": "96b1e5c48c6a",
+      "ja": "{normalC}列車暮らしの人間ってのは、そういうもんさ。{happyA}外の連中にはもう会ったよ。お天道様の下じゃ、みんなすぐに打ち解けてくれた。",
+      "status": "Machine"
+    },
+    {
+      "id": 312590941,
+      "src": "c8253732c257",
+      "ja": "いいね。",
+      "status": "Machine"
+    },
+    {
+      "id": 312590942,
+      "src": "b6187966bab3",
+      "ja": "未開封みたいだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312590943,
+      "src": "a9b032abbb04",
+      "ja": "ダックのために、カーチャに持っていこう。",
+      "status": "Machine"
+    },
+    {
+      "id": 312590944,
+      "src": "f2d4714f6405",
+      "ja": "嘘だろ、あの女、キャンピングカーを盗んでいきやがる！",
+      "status": "Machine"
+    },
+    {
+      "id": 312590945,
+      "src": "0076ca2e35cb",
+      "ja": "戻ってこい、このイカれたクソ女！",
+      "status": "Machine"
+    },
+    {
+      "id": 312590946,
+      "src": "cac22ceeb138",
+      "ja": "クソったれ！\u3000止まれ！",
+      "status": "Machine"
+    },
+    {
+      "id": 312590947,
+      "src": "5e4026c511c6",
+      "ja": "いなくなってせいせいした。",
+      "status": "Machine"
+    },
+    {
+      "id": 312590948,
+      "src": "57da528478c4",
+      "ja": "クソッ、もうおしまいだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312590949,
+      "src": "d4af00de1197",
+      "ja": "列車に集中しよう。",
+      "status": "Machine"
+    },
+    {
+      "id": 312590950,
+      "src": "af926985acb2",
+      "ja": "{AngryB}俺たちの唯一まともな車ごとな！",
+      "status": "Machine"
+    },
+    {
+      "id": 312590951,
+      "src": "cef6a753cd20",
+      "ja": "{AngryB}いなくなってせいせいした。",
+      "status": "Machine"
+    },
+    {
+      "id": 312590952,
+      "src": "72e7fb6f7cd9",
+      "ja": "{ThinkingB}かもな。ああ……かもな。",
+      "status": "Machine"
+    },
+    {
+      "id": 312590953,
+      "src": "c84a84239c95",
+      "ja": "{AngryB}クソッ、もうおしまいだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312590954,
+      "src": "7bace2897382",
+      "ja": "{AngryB}ああ、おしまいだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312590956,
+      "src": "ec7a38c87181",
+      "ja": "{ThinkingA}列車に集中しよう。",
+      "status": "Machine"
+    },
+    {
+      "id": 312590958,
+      "src": "d6d7241b4186",
+      "ja": "{SadA}これからどうすりゃいいんだ！？",
+      "status": "Machine"
+    },
+    {
+      "id": 312590959,
+      "src": "67c41a1bc52c",
+      "ja": "{AngryA}ダックはまだ具合が悪いんだぞ。街に行かなきゃならねえ。海岸にな。",
+      "status": "Machine"
+    },
+    {
+      "id": 312590960,
+      "src": "75ae9970c8c7",
+      "ja": "{AngryB}ああ、こいつの動かし方がわからなきゃ、俺たちはおしまいだ。{SadA}こんなところで夜を明かすわけにはいかねえ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312590961,
+      "src": "0076ca2e35cb",
+      "ja": "戻ってこい、このイカれたクソ女！",
+      "status": "Machine"
+    },
+    {
+      "id": 312590962,
+      "src": "cac22ceeb138",
+      "ja": "クソったれ！\u3000止まれ！",
+      "status": "Machine"
+    },
+    {
+      "id": 312590963,
+      "src": "f2d4714f6405",
+      "ja": "嘘だろ、あの女、キャンピングカーを盗んでいきやがる！",
+      "status": "Machine"
+    },
+    {
+      "id": 312590964,
+      "src": "1bdb23c29c79",
+      "ja": "{HappyC}すげえ、こりゃ最高だぜ！",
+      "status": "Machine"
+    },
+    {
+      "id": 312590965,
+      "src": "79dc78aa630d",
+      "ja": "でも、ダックが……",
+      "status": "Machine"
+    },
+    {
+      "id": 312590966,
+      "src": "d1fa72c19641",
+      "ja": "ああ、最高だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312590967,
+      "src": "3682de0e7a03",
+      "ja": "こいつは音がでかいな。",
+      "status": "Machine"
+    },
+    {
+      "id": 312590968,
+      "src": "44a3dd5f32f7",
+      "ja": "{SadB}なあ、ケニー、いずれ{ThinkingA}向き合わなきゃならないことだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312590969,
+      "src": "92cd05da893d",
+      "ja": "{AngryA}ダックがどうした？",
+      "status": "Machine"
+    },
+    {
+      "id": 312590970,
+      "src": "20f3c55b6b3d",
+      "ja": "{HappyA}思いっきり楽しもうじゃねえか。",
+      "status": "Machine"
+    },
+    {
+      "id": 312590971,
+      "src": "f9bad4e636f4",
+      "ja": "{ThinkingA}カーチャの話を聞いてなかったのか？\u3000{AngryB}まだ何一つわかっちゃいねえんだよ、リー。",
+      "status": "Machine"
+    },
+    {
+      "id": 312590972,
+      "src": "801f373b9cec",
+      "ja": "{SadA}ダックのことはどうする？",
+      "status": "Machine"
+    },
+    {
+      "id": 312590973,
+      "src": "c55ad41f0171",
+      "ja": "{HappyC}ああ、最高だ。文句なしだ。{HappyB}いやあ、気分がいいな。",
+      "status": "Machine"
+    },
+    {
+      "id": 312590975,
+      "src": "3228a0fefdf4",
+      "ja": "{FearA}こいつは音がでかいな。",
+      "status": "Machine"
+    },
+    {
+      "id": 312590976,
+      "src": "aa5e34f7b520",
+      "ja": "{ThinkingA}だから何だ？\u3000{AngryA}時速40マイルで線路を突っ走ってるんだぜ。{HappyA}音なんか知ったこっちゃねえ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312590978,
+      "src": "70c0cd824cd9",
+      "ja": "{HappyB}ようやくだ。{SadA}ようやく、まともなことが起きた。",
+      "status": "Machine"
+    },
+    {
+      "id": 312590980,
+      "src": "d2ea3c055d33",
+      "ja": "このデカブツなら、サバンナまで一直線だ。100トンの鋼鉄だぞ。海までのあいだにウォーカーが千体いようが屁でもねえ！",
+      "status": "Machine"
+    },
+    {
+      "id": 312590981,
+      "src": "d4c705d5ccda",
+      "ja": "{HappyA}たぶんな。",
+      "status": "Machine"
+    },
+    {
+      "id": 312590982,
+      "src": "8619aa4de4fc",
+      "ja": "{SurprisedA}おい、{HappyA}こいつは俺が思ってるとおりのもんか？",
+      "status": "Machine"
+    },
+    {
+      "id": 312590983,
+      "src": "3ab0a202c90c",
+      "ja": "{NormalB}後ろの貨車で見つけたんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312590984,
+      "src": "fb871f85c673",
+      "ja": "{ThinkingA}信じられねえ……",
+      "status": "Machine"
+    },
+    {
+      "id": 312590988,
+      "src": "8c26fb762652",
+      "ja": "{ThinkingA}この線路、サバンナまでまっすぐ続いてやがる……",
+      "status": "Machine"
+    },
+    {
+      "id": 312590989,
+      "src": "6b692f4966ab",
+      "ja": "{NormalA}たまげたな……{ThinkingA}お前ら、あれを動かせないか見てくれねえか？\u3000{HappyB}こいつはいけるかもしれねえぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312590990,
+      "src": "fd079e1410b2",
+      "ja": "{NormalB}ああ、任せてくれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312590991,
+      "src": "c68c70a2848c",
+      "ja": "君だったのか？",
+      "status": "Machine"
+    },
+    {
+      "id": 312590992,
+      "src": "b8fadbf247d0",
+      "ja": "{AngryA}違うってば。",
+      "status": "Machine"
+    },
+    {
+      "id": 312590993,
+      "src": "a289a52ea72d",
+      "ja": "{NormalC}そうか、ならいい。",
+      "status": "Machine"
+    },
+    {
+      "id": 312590994,
+      "src": "a53892f77c95",
+      "ja": "{AngryB}どうなんだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 312590995,
+      "src": "973a240118ae",
+      "ja": "{NormalC}君だったのか？",
+      "status": "Machine"
+    },
+    {
+      "id": 312590996,
+      "src": "80baa37de8ab",
+      "ja": "{ThinkingB}またその話……",
+      "status": "Machine"
+    },
+    {
+      "id": 312590997,
+      "src": "4a4b30f2d17d",
+      "ja": "君ならリリーをどうしてた？",
+      "status": "Machine"
+    },
+    {
+      "id": 312590998,
+      "src": "391d5ee088f1",
+      "ja": "{ThinkingA}うん、でも、あんなのはなかったよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312590999,
+      "src": "fa58478cb7e1",
+      "ja": "{FearA}わからない。置いていったかな。{SadA}人があんなふうに人を殺すところなんて、見たことなかったから。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591000,
+      "src": "d1e01dfa290e",
+      "ja": "{SadA}君ならリリーをどうしてた？",
+      "status": "Machine"
+    },
+    {
+      "id": 312591001,
+      "src": "6940b696a142",
+      "ja": "{ThinkingA}もう、ほかにもいろいろ見てきただろう。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591002,
+      "src": "a3511ab43595",
+      "ja": "ずっと一緒にいてよかったか？",
+      "status": "Machine"
+    },
+    {
+      "id": 312591003,
+      "src": "ff88a029390f",
+      "ja": "{FearA}みんなと一緒にいるか、死ぬかだもん。{ThinkingA}あの森で死んでたはずだよ、{SadA}同級生たちと同じように。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591004,
+      "src": "37c9cdb334f4",
+      "ja": "{ThinkingB}こっちのほうがましだと思うか？",
+      "status": "Machine"
+    },
+    {
+      "id": 312591005,
+      "src": "a8c362963a3d",
+      "ja": "{NormalB}ずっと一緒にいてよかったか？",
+      "status": "Machine"
+    },
+    {
+      "id": 312591006,
+      "src": "e2626c42cde1",
+      "ja": "{FearB}う、うん、もちろん。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591007,
+      "src": "80e4f5d49c82",
+      "ja": "{ThinkingA}本当か？",
+      "status": "Machine"
+    },
+    {
+      "id": 312591008,
+      "src": "21fde7094006",
+      "ja": "{NormalC}うん。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591009,
+      "src": "ab49bb1ab7f5",
+      "ja": "{NormalC}声を落とせ。子どもたちを怖がらせたくない。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591010,
+      "src": "ecbe1b25f893",
+      "ja": "{ThinkingA}この辺で何か見たり聞いたりしたか？",
+      "status": "Machine"
+    },
+    {
+      "id": 312591011,
+      "src": "7d956c068af3",
+      "ja": "{FearA}列車に住みついてる何かの気配はないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591012,
+      "src": "c93b89840ca1",
+      "ja": "{AngryA}僕はカーチャたちのお守りで、{NormalB}超かっこいい列車をいじらせてもらえない。{ThinkingB}どうだと思う？",
+      "status": "Machine"
+    },
+    {
+      "id": 312591013,
+      "src": "5905ab9e1dde",
+      "ja": "{NormalB}調子はどうだ、ベン？",
+      "status": "Machine"
+    },
+    {
+      "id": 312591014,
+      "src": "1549bbd27aec",
+      "ja": "{NormalD}見つけたけど、だめになってた。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591015,
+      "src": "845f54169d62",
+      "ja": "{NormalB}まあ、リーたちならきっと何とかするよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591016,
+      "src": "4cf8169660ef",
+      "ja": "{ThinkingB}破れたページを探すとか？",
+      "status": "Machine"
+    },
+    {
+      "id": 312591017,
+      "src": "0955d9483bae",
+      "ja": "{NormalB}エンジンのかけ方が書いてあったらしいメモ帳を見つけたんだが、{ThinkingB}そのページがないんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591018,
+      "src": "2e8eb882bccc",
+      "ja": "{NormalB}乗っていくか？",
+      "status": "Machine"
+    },
+    {
+      "id": 312591019,
+      "src": "692c5ec5280b",
+      "ja": "{ThinkingA}もうろくに残っちゃいねえから、持ってるもんだけまとめてくれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591020,
+      "src": "10496916cc3c",
+      "ja": "{AngryA}俺に見せてみろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591021,
+      "src": "456cf251bebe",
+      "ja": "{ThinkingA}まあ、どうせ俺の家ごと持っていくんだろうしな。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591022,
+      "src": "2860de876355",
+      "ja": "{SadC}ダックが具合悪いの。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591023,
+      "src": "f3c3fa262d7f",
+      "ja": "{AngryA}じゃあ、決まりだな。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591024,
+      "src": "395ac2d33dc6",
+      "ja": "{ThinkingB}気味の悪い連中を締め出すのに、あの貨車よりいいもんは見つからなかったしな。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591025,
+      "src": "e8f8080d507a",
+      "ja": "{SadA}どんどん悪くなってるわ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591026,
+      "src": "5f835e3a7966",
+      "ja": "{AngryB}列車に乗れ、クレメンタイン。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591027,
+      "src": "e2f667d531d8",
+      "ja": "列車で本当に大丈夫か？",
+      "status": "Machine"
+    },
+    {
+      "id": 312591028,
+      "src": "4fdd0e39ac03",
+      "ja": "あんたが望むなら、このまま行こう。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591029,
+      "src": "ebb3d28672f2",
+      "ja": "見て見ぬふりはできない。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591030,
+      "src": "4e2da1218b74",
+      "ja": "{AngryB}ああ、大丈夫だ。{SadA}ここにいて何ができる？",
+      "status": "Machine"
+    },
+    {
+      "id": 312591031,
+      "src": "6bf636c82306",
+      "ja": "{AngryC}話はもう済んだ。{AngryA}乗れ、カーチャ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591032,
+      "src": "238a44315778",
+      "ja": "{AngryB}列車に乗って、もっとましな場所を見つける。それが計画なんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591033,
+      "src": "2ec6c12b133e",
+      "ja": "{ThinkingA}リーはただ、ちゃんと話し合いたいだけだと思うわ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591034,
+      "src": "74f704dc3dae",
+      "ja": "{ThinkingB}列車で本当に大丈夫か？\u3000ダックがあんな状態なのに……{NormalD}一つずつ片づけたほうがいいんじゃないか。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591035,
+      "src": "917e86bfb549",
+      "ja": "{AngryA}ああ、望むとも。そうするんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591036,
+      "src": "6cde51525422",
+      "ja": "{NormalD}あんたが望むなら、このまま行こう。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591037,
+      "src": "2ec6c12b133e",
+      "ja": "{ThinkingA}リーはただ、ちゃんと話し合いたいだけだと思うわ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591038,
+      "src": "6bf636c82306",
+      "ja": "{AngryC}話はもう済んだ。{AngryA}乗れ、カーチャ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591039,
+      "src": "23f65cc8f487",
+      "ja": "{NormalD}見て見ぬふりはできない。あの子を見ろ、ケニー。{SadA}現実に起きてることなんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591040,
+      "src": "522d71087cc5",
+      "ja": "{AngryB}何も起きちゃいねえよ、クソッ。もし起きてたとしても、{SadA}ここにいて何ができる？",
+      "status": "Machine"
+    },
+    {
+      "id": 312591041,
+      "src": "6bf636c82306",
+      "ja": "{AngryC}話はもう済んだ。{AngryA}乗れ、カーチャ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591042,
+      "src": "238a44315778",
+      "ja": "{AngryB}列車に乗って、もっとましな場所を見つける。それが計画なんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591043,
+      "src": "2ec6c12b133e",
+      "ja": "{ThinkingA}リーはただ、ちゃんと話し合いたいだけだと思うわ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591044,
+      "src": "07e1914b79ac",
+      "ja": "{SadA}あの子が心配なの、ケニー。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591045,
+      "src": "9732218ff84e",
+      "ja": "{SadA}俺だってそうだ。{NormalB}だが、あいつは大丈夫だ。行くぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591046,
+      "src": "fcb09a243d49",
+      "ja": "{AngryA}かすり傷くらいで大騒ぎしないでくれ。あいつは大丈夫だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591047,
+      "src": "deb33aed8c1e",
+      "ja": "{SadB}どうかしら……",
+      "status": "Machine"
+    },
+    {
+      "id": 312591048,
+      "src": "b8ccae843820",
+      "ja": "{ThinkingA}ちゃんと話し合ってみない？",
+      "status": "Machine"
+    },
+    {
+      "id": 312591049,
+      "src": "6bf636c82306",
+      "ja": "{AngryC}話はもう済んだ。{AngryA}乗れ、カーチャ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591050,
+      "src": "cc0cc8c39e15",
+      "ja": "{ThinkingA}そうなのか？",
+      "status": "Machine"
+    },
+    {
+      "id": 312591051,
+      "src": "12b749647283",
+      "ja": "{HappyA}まあ、ありがとう。助かるわ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591052,
+      "src": "d1b3ab0e25d2",
+      "ja": "{HappyA}ほら、水を見つけたんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591053,
+      "src": "cb0dad0e0234",
+      "ja": "{ThinkingA}そのことばかり考えてしまうの。{SadB}今さら、それが何だっていうのにね。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591054,
+      "src": "570a5e956622",
+      "ja": "関係ないさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591055,
+      "src": "ae5180ca4e65",
+      "ja": "{NormalB}あの子、蜂アレルギーなのよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591056,
+      "src": "8a2ded9770c5",
+      "ja": "{NormalC}わかってる。いえ、わからないわ。{FearA}でも、たぶんあなたの言うとおりね。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591057,
+      "src": "f028cee0b7a2",
+      "ja": "{HappyA}あの人、キャンディをくれたの。ベンにも！",
+      "status": "Machine"
+    },
+    {
+      "id": 312591058,
+      "src": "6f855f0f0043",
+      "ja": "{ThinkingA}ああ……会ったよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591059,
+      "src": "9489fa1ed8af",
+      "ja": "{HappyB}チャックに会ったんだね！",
+      "status": "Machine"
+    },
+    {
+      "id": 312591060,
+      "src": "2a623479993b",
+      "ja": "{HappyC}久しぶりにまともな人に会えて、本当にうれしいわ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591061,
+      "src": "3fc2118d352c",
+      "ja": "歓迎するよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591062,
+      "src": "46afd4278ed9",
+      "ja": "何が狙いだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 312591063,
+      "src": "073a309d5bfe",
+      "ja": "キャンディを持ってるのか？",
+      "status": "Machine"
+    },
+    {
+      "id": 312591064,
+      "src": "94134fadbbcc",
+      "ja": "{HappyC}ありがとよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591065,
+      "src": "3490200c8528",
+      "ja": "{HappyB}ああ、会ったとも。あの男も俺と同じで、旅が好きらしい。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591066,
+      "src": "514fe44504ab",
+      "ja": "{ThinkingA}ケニーには会ったか？",
+      "status": "Machine"
+    },
+    {
+      "id": 312591067,
+      "src": "45cefd75358f",
+      "ja": "{NormalB}歓迎するよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591068,
+      "src": "31163aac1626",
+      "ja": "{NormalB}それは間違いない。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591069,
+      "src": "f4140505940e",
+      "ja": "{NormalB}悪くないな。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591070,
+      "src": "fc6a427ddac1",
+      "ja": "{HappyB}気に入ってるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591071,
+      "src": "0dd1aa8159fb",
+      "ja": "{ThinkingB}生き延びることさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591072,
+      "src": "ce4e83ef585f",
+      "ja": "{ThinkingB}何が狙いだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 312591076,
+      "src": "4b879fc8bdaa",
+      "ja": "{HappyA}手持ちの最後の一個は、あの坊主にやっちまった。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591077,
+      "src": "5f32d448d181",
+      "ja": "{NormalC}だろうな。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591078,
+      "src": "920e0d5b6bc1",
+      "ja": "{ThinkingB}キャンディを持ってるのか？",
+      "status": "Machine"
+    },
+    {
+      "id": 312591082,
+      "src": "ef626d659d66",
+      "ja": "{AngryA}その人を怖がらせないで。{HappyB}いい人よ。今の私たちには、いい人が必要なの。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591083,
+      "src": "5102ad0fd5f1",
+      "ja": "{NormalC}ケニーも賛成してるわ。もう話をしたのよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591084,
+      "src": "31163aac1626",
+      "ja": "{NormalB}それは間違いない。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591085,
+      "src": "3490200c8528",
+      "ja": "{HappyB}ああ、会ったとも。あの男も俺と同じで、旅が好きらしい。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591086,
+      "src": "983b64632769",
+      "ja": "{HappyA}そうとも！\u3000{HappyC}おかげで、話の種ならいくらでもあるぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591087,
+      "src": "148ec9588170",
+      "ja": "{HappyA}もちろん、喜んで一緒に行かせてもらうよ。それまでのあいだ、{HappyB}あんたらのことを知っておくとしよう。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591088,
+      "src": "4d114be87f42",
+      "ja": "{ThinkingB}こいつを動かそうとしてるそうだな。{HappyA}まあ、頑張りな。{ThinkingA}俺も同じことをしようと、一週間スイッチをいじくり回したもんさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591089,
+      "src": "caec3826a053",
+      "ja": "列車に住んでるの？",
+      "status": "Machine"
+    },
+    {
+      "id": 312591090,
+      "src": "7760a7839e78",
+      "ja": "{NormalB}かまわねえよ。どのみちラジエーターも休ませなきゃならねえ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591091,
+      "src": "84e5e3021235",
+      "ja": "{NormalB}なあ、まだ見て回ってるところで、{ThinkingA}大したことはわかってないんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591092,
+      "src": "86fd668ab42b",
+      "ja": "{ThinkingA}リリーをあの中に置いといて大丈夫か？",
+      "status": "Machine"
+    },
+    {
+      "id": 312591093,
+      "src": "fa938c5def01",
+      "ja": "{HappyB}窓はちょっと開けといてやったさ。{AngryA}あの女をこっちに出しとくなんざ、まっぴらごめんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591102,
+      "src": "7ab9e71b019d",
+      "ja": "{NormalB}どうした。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591103,
+      "src": "29b1ba55e5bf",
+      "ja": "{NormalB}やあ、ケン。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591104,
+      "src": "bd2025f83e26",
+      "ja": "リリーを連れてきたこと、かまわないよな。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591105,
+      "src": "536fefa6c46a",
+      "ja": "リリーを置いてきてよかったのか。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591106,
+      "src": "eda64e1f6f46",
+      "ja": "キャンピングカーのことはすまない。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591107,
+      "src": "23a568680b2b",
+      "ja": "ダックのことを話すか？",
+      "status": "Machine"
+    },
+    {
+      "id": 312591108,
+      "src": "f80cbcda59e6",
+      "ja": "列車を動かす手がかりが要る。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591109,
+      "src": "ef093e6f9635",
+      "ja": "こいつを動かそうとしてる。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591111,
+      "src": "2351552504a6",
+      "ja": "{ThinkingA}心を入れ替えたってわけか？",
+      "status": "Machine"
+    },
+    {
+      "id": 312591112,
+      "src": "f568bbd31ec7",
+      "ja": "{NormalC}今はいいさ。だが、いずれは何とかしなきゃならねえ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591113,
+      "src": "de7fcc46f1d3",
+      "ja": "{NormalD}リリーを連れていくと決めたこと、かまわなかったよな。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591114,
+      "src": "4829ca461042",
+      "ja": "{NormalC}できることをしてるだけだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591115,
+      "src": "10f0c30160e4",
+      "ja": "{NormalC}道端に人を置き去りにするのは、殺すのと同じだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591116,
+      "src": "a66895aff063",
+      "ja": "{NormalD}リリーを置いてきてよかったのか。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591118,
+      "src": "dbd5f52f597b",
+      "ja": "{ThinkingA}気にすんな。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591119,
+      "src": "11269d6225e5",
+      "ja": "{NormalC}どのみち、いずれあいつのことは何とかしなきゃならなかったんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591120,
+      "src": "71c9328bec87",
+      "ja": "{SadA}キャンピングカーのことはすまない。{ThinkingB}リリーを連れていくと決めたのは俺だ。俺の責任だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591121,
+      "src": "ca5566221949",
+      "ja": "{ThinkingA}あの車のラジエーターはクソみてえにイカれてるから、{HappyA}30マイルももちゃしねえよ。{ThinkingA}この列車を動かせりゃ、{HappyB}かえって好都合だったってことになるかもしれねえ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591122,
+      "src": "3b3e6b6a6e7a",
+      "ja": "{NormalD}ダックのことを話すか？\u3000{SadA}本当に気の毒だ、ケニー。こんな目にあっていい人間なんていない。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591123,
+      "src": "660eae8adc89",
+      "ja": "{NormalC}話すことなんかねえよ。カーチャも言ってたろ、大丈夫かもしれねえって。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591124,
+      "src": "50a9967e87c8",
+      "ja": "{AngryB}誰も見て見ぬふりなんかしちゃいねえ。{NormalC}俺は心配してねえし、あんたもするな。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591125,
+      "src": "bb52e940179e",
+      "ja": "{SadB}見て見ぬふりはしないほうが……",
+      "status": "Machine"
+    },
+    {
+      "id": 312591126,
+      "src": "4b8080776eaa",
+      "ja": "{ThinkingB}まいったな。列車を動かすには助けが要る。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591127,
+      "src": "248f41a66e96",
+      "ja": "{NormalC}こういうもんを扱うときは、メモくらい取るもんだろ？\u3000{ThinkingA}俺たちは頭がいいんだ。何とかなるさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591128,
+      "src": "9c6320e75aab",
+      "ja": "{NormalB}やってみりゃわかる。{ThinkingA}機関室はもういじってみたか？",
+      "status": "Machine"
+    },
+    {
+      "id": 312591129,
+      "src": "1794169aefa3",
+      "ja": "{NormalB}つなぎ合わせた手順で、{HappyA}こいつを動かせるかもしれない。{ThinkingA}どうだかな。望みは薄い。{ThinkingB}燃料がどれだけ残ってるかもわからないしな。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591130,
+      "src": "08f946c1a2a9",
+      "ja": "{NormalC}俺は気に入ってるぜ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591131,
+      "src": "ebe13e4d7b90",
+      "ja": "{HappyA}ああ、いい奴だって感じがする。{ThinkingA}何だ、あんたは気に入らねえのか？",
+      "status": "Machine"
+    },
+    {
+      "id": 312591132,
+      "src": "51bcf18bc06c",
+      "ja": "{ThinkingB}ああいう出会い方をしたから、ちょっと妙な感じがしただけだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591133,
+      "src": "75286b186f63",
+      "ja": "{ThinkingA}チャックは信用できる奴だと思うか？",
+      "status": "Machine"
+    },
+    {
+      "id": 312591134,
+      "src": "d04462431f97",
+      "ja": "{NormalB}作業に戻るよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591135,
+      "src": "6bd2847ac0b4",
+      "ja": "{NormalB}俺もだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591136,
+      "src": "5555c03c3844",
+      "ja": "{NormalB}じゃあ、またな。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591137,
+      "src": "88f065e76adb",
+      "ja": "{NormalB}おう。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591138,
+      "src": "520d1a342868",
+      "ja": "ダックの具合は？",
+      "status": "Machine"
+    },
+    {
+      "id": 312591139,
+      "src": "90d48f5718f0",
+      "ja": "リリーから何か聞こえたか？",
+      "status": "Machine"
+    },
+    {
+      "id": 312591140,
+      "src": "cb0fc44f9bac",
+      "ja": "君ならリリーを置いていったか？",
+      "status": "Machine"
+    },
+    {
+      "id": 312591141,
+      "src": "eda64e1f6f46",
+      "ja": "キャンピングカーのことはすまない。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591142,
+      "src": "484769b38ac9",
+      "ja": "クレメンタインは何か言ってたか？",
+      "status": "Machine"
+    },
+    {
+      "id": 312591143,
+      "src": "445ea76e0fec",
+      "ja": "そのとおりよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591144,
+      "src": "520d1a342868",
+      "ja": "ダックの具合は？",
+      "status": "Machine"
+    },
+    {
+      "id": 312591145,
+      "src": "878db233b1e4",
+      "ja": "ああ。たぶん体が、入り込んだ何かと戦ってるんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591146,
+      "src": "7cb3f5dc88fd",
+      "ja": "わからないわ。疲れてるみたい。それだけなら、いろんな意味に取れるわよね？",
+      "status": "Machine"
+    },
+    {
+      "id": 312591147,
+      "src": "7b54237ad3af",
+      "ja": "中のリリーから、何か聞こえたか？",
+      "status": "Machine"
+    },
+    {
+      "id": 312591148,
+      "src": "fa6a7a0178ea",
+      "ja": "たぶんショック状態なのよ。恐ろしいことをしたんだもの。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591149,
+      "src": "39349b9369ab",
+      "ja": "物音一つしないわ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591150,
+      "src": "989bee2e0d10",
+      "ja": "嫌な感じだな。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591151,
+      "src": "33c36706cffd",
+      "ja": "そうか。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591152,
+      "src": "5c832b3f7d43",
+      "ja": "君ならリリーを置いていったか？\u3000あんなふうに道端に……",
+      "status": "Machine"
+    },
+    {
+      "id": 312591153,
+      "src": "95b93d1bfc1d",
+      "ja": "越えてはいけない一線はあるわ。ええ、置いていったでしょうね。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591154,
+      "src": "e96b94c22cdd",
+      "ja": "ええ、リー。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591155,
+      "src": "1032684d93c7",
+      "ja": "本当に？",
+      "status": "Machine"
+    },
+    {
+      "id": 312591156,
+      "src": "549d06e0ec1b",
+      "ja": "まあ、この列車にはもう少し手間をかけてみる。最悪でも、あの貨車なら安心して寝られるさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591157,
+      "src": "eda64e1f6f46",
+      "ja": "キャンピングカーのことはすまない。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591158,
+      "src": "c56b056aeb0b",
+      "ja": "不安だわ。これで本当に、私たちだけになってしまった。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591159,
+      "src": "3e667ca18c25",
+      "ja": "でも、本当に賢い子よね。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591160,
+      "src": "e7f048a2dd66",
+      "ja": "クレメンタインは君に何か言ってたか？\u3000ダックのこととか、リリーのこととか。あの子が心配なんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591161,
+      "src": "9958aad6ef65",
+      "ja": "ああ、そうだな。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591162,
+      "src": "b924177090fd",
+      "ja": "いいえ。あの子は、何を考えてるのかわからないところがあるわね。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591163,
+      "src": "731176a038f2",
+      "ja": "とにかく、何か変わったら知らせてくれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591164,
+      "src": "f4bd5f0001c5",
+      "ja": "作業に戻らないと。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591166,
+      "src": "6371ed8a3a48",
+      "ja": "ダックのことはどうする？",
+      "status": "Machine"
+    },
+    {
+      "id": 312591167,
+      "src": "799bf85bd453",
+      "ja": "ウォーカーをなぎ倒すのも悪くない。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591168,
+      "src": "0117c6e0d8fa",
+      "ja": "{ThinkingA}あとは動かし方さえわかればいい。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591170,
+      "src": "5187a81c4904",
+      "ja": "{HappyA}きっと何とかなるさ。{NormalB}そんなに難しいもんでもねえだろ？",
+      "status": "Machine"
+    },
+    {
+      "id": 312591171,
+      "src": "94360f77b49b",
+      "ja": "{NormalD}ダグならわかっただろうな。だが、{ThinkingA}何とかするさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591172,
+      "src": "125a4c841468",
+      "ja": "{NormalB}さあな。だが、やってみればわかる。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591173,
+      "src": "0e322ae6c4bf",
+      "ja": "{HappyB}その意気だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591174,
+      "src": "7baa8f620ea9",
+      "ja": "{AngryB}死んだみてえに扱うわけにもいかねえだろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591175,
+      "src": "95e009788109",
+      "ja": "{AngryA}ダックがどうした？",
+      "status": "Machine"
+    },
+    {
+      "id": 312591176,
+      "src": "8c0f005ebba7",
+      "ja": "{NormalD}わかった。もっともだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591177,
+      "src": "9348e6e586c3",
+      "ja": "{HappyA}はは、それはどうかな。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591178,
+      "src": "e39a87eb6ef9",
+      "ja": "{NormalB}こいつを動かしてみてくれ。どこかに{ThinkingA}その……説明書か何かがあるはずだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591179,
+      "src": "8797bad6347b",
+      "ja": "{SadA}何もなかったみたいに振る舞うわけにはいかない。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591180,
+      "src": "4707b8c04f19",
+      "ja": "{NormalD}ダックのことはどうする？",
+      "status": "Machine"
+    },
+    {
+      "id": 312591181,
+      "src": "0e322ae6c4bf",
+      "ja": "{HappyB}その意気だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591182,
+      "src": "2071a0c379d4",
+      "ja": "{HappyA}ウォーカーをなぎ倒すのも悪くない。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591186,
+      "src": "5387a28f2357",
+      "ja": "{ThinkingA}いいか……",
+      "status": "Machine"
+    },
+    {
+      "id": 312591187,
+      "src": "e39a87eb6ef9",
+      "ja": "{NormalB}こいつを動かしてみてくれ。どこかに{ThinkingA}その……説明書か何かがあるはずだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591188,
+      "src": "ca60efb66340",
+      "ja": "{AngryA}クソみてえな文句は聞かねえぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591189,
+      "src": "4020289c9172",
+      "ja": "ベン、カーチャたちとダックを見ててくれると助かる。俺はこの操作盤を調べてみる。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591190,
+      "src": "585e3f02056e",
+      "ja": "いやあ、こいつはまさに俺たちに必要なもんかもしれねえ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591191,
+      "src": "f47fb2a6786d",
+      "ja": "ウォーカーだ。椅子に座ってる。こっちのもんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591192,
+      "src": "af5342536c4f",
+      "ja": "一体いる。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591194,
+      "src": "c98fc0ddc9b5",
+      "ja": "調べてみたほうがよさそうだな。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591196,
+      "src": "85fec70372b0",
+      "ja": "うん。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591198,
+      "src": "526030cdaf19",
+      "ja": "ぐううっ……",
+      "status": "Machine"
+    },
+    {
+      "id": 312591199,
+      "src": "d966a9be6197",
+      "ja": "ううっ……",
+      "status": "Machine"
+    },
+    {
+      "id": 312591200,
+      "src": "4f740543869b",
+      "ja": "{AngryA}俺は前にいる。目的地に着くまで、くだらねえ話は聞きたくねえ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591201,
+      "src": "ff92196dd96d",
+      "ja": "やあ、クレム。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591202,
+      "src": "b179bf2a7871",
+      "ja": "{NormalA}リリーをどうするの？",
+      "status": "Machine"
+    },
+    {
+      "id": 312591203,
+      "src": "810d7c3ca6aa",
+      "ja": "わからない。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591204,
+      "src": "a22942f01313",
+      "ja": "何かしら罰を与える。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591205,
+      "src": "9cc3e24fe9d0",
+      "ja": "何もできない。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591206,
+      "src": "f3f1e185c3a0",
+      "ja": "わからない。何かはするんだろうけど。何ができるのか、わからないんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591207,
+      "src": "64ed0cd9f311",
+      "ja": "何かしら罰を与える。ひどいことをしたんだから。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591208,
+      "src": "fd00da0c077e",
+      "ja": "ずっと閉じ込めておけばいいよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591209,
+      "src": "abc5d353dce5",
+      "ja": "はは、それはどうだろうな。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591210,
+      "src": "35f42c0bbfed",
+      "ja": "あの罪に見合うことなんて、何一つできやしないさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591211,
+      "src": "81d94c7b0173",
+      "ja": "ああ。ひどいことだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591212,
+      "src": "0dc6f2efd6ae",
+      "ja": "リリーがダグを殺したんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591213,
+      "src": "04b7e0664d52",
+      "ja": "リリーがカーリーを殺したんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591214,
+      "src": "81d94c7b0173",
+      "ja": "ああ。ひどいことだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591215,
+      "src": "f359b8faaf4d",
+      "ja": "やあ、おちびさん。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591216,
+      "src": "c6e262773d6e",
+      "ja": "ダック、具合が悪いみたい。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591217,
+      "src": "35281040c104",
+      "ja": "やあ、おちびさん。ここで大丈夫かい？",
+      "status": "Machine"
+    },
+    {
+      "id": 312591218,
+      "src": "ab7e61bedd37",
+      "ja": "俺もそう思う。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591219,
+      "src": "a759bf280e37",
+      "ja": "チャックにもらったキャンディ……味は大丈夫だったかい？",
+      "status": "Machine"
+    },
+    {
+      "id": 312591220,
+      "src": "debd7216d60f",
+      "ja": "すっごくおいしかったよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591221,
+      "src": "93e215839868",
+      "ja": "列車、かっこいいだろ？",
+      "status": "Machine"
+    },
+    {
+      "id": 312591222,
+      "src": "688ad2b25d7c",
+      "ja": "そうかも。ちょっと怖いけど。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591223,
+      "src": "34cda713f455",
+      "ja": "変な後味はしなかった？",
+      "status": "Machine"
+    },
+    {
+      "id": 312591224,
+      "src": "51f569592754",
+      "ja": "しなかったよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591225,
+      "src": "b0ef3eee5fd3",
+      "ja": "そうなんだ。じゃあ、使わなかったら、わたしにちょうだい。ページのあいだに葉っぱをはさんで、上から色を塗るのが好きなの。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591226,
+      "src": "d576ff3ea0cd",
+      "ja": "ううん。あったらいいのに。キャンピングカーの中かも？\u3000何に使うの？",
+      "status": "Machine"
+    },
+    {
+      "id": 312591227,
+      "src": "a08e5f911469",
+      "ja": "メモ帳に何か書いてあったはずなんだ。それを知りたくてね。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591228,
+      "src": "23ba23b98585",
+      "ja": "列車にメモ帳があるんだ。リュックに鉛筆か何か入ってないかい？",
+      "status": "Machine"
+    },
+    {
+      "id": 312591229,
+      "src": "27ce31b4ec5f",
+      "ja": "うん、楽しいよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591230,
+      "src": "763cfc75a2e1",
+      "ja": "こすり出しってやつかい？",
+      "status": "Machine"
+    },
+    {
+      "id": 312591231,
+      "src": "222a168fccf7",
+      "ja": "やあ、チャック。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591232,
+      "src": "c9fd9b4ddd48",
+      "ja": "よう。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591233,
+      "src": "63265a797743",
+      "ja": "出身はどこだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 312591235,
+      "src": "cdfb590945bd",
+      "ja": "なぜ一人でいる？",
+      "status": "Machine"
+    },
+    {
+      "id": 312591236,
+      "src": "cc5af813baaa",
+      "ja": "ジョージア生まれさ。住んでる場所はもう見たろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591237,
+      "src": "83404416638d",
+      "ja": "出身はどこだ？\u3000この辺に住んでるのか？",
+      "status": "Machine"
+    },
+    {
+      "id": 312591241,
+      "src": "3d822f8a299d",
+      "ja": "なに、まだ子どもが二人いるし、この子は気立てがいい。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591242,
+      "src": "cdfb590945bd",
+      "ja": "なぜ一人でいる？",
+      "status": "Machine"
+    },
+    {
+      "id": 312591243,
+      "src": "2118d7c170e0",
+      "ja": "すまんな。実を言うと、あんたらといるのは好きなんだ。いいもんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591244,
+      "src": "18afd06e723f",
+      "ja": "そいつは大したもんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591245,
+      "src": "c90244020fac",
+      "ja": "よりによって、ひどい日に会ったもんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591246,
+      "src": "37eaa05c629f",
+      "ja": "なら、いいさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591247,
+      "src": "58c1bf95e503",
+      "ja": "いけないかい？\u3000それなりにうまくやってるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591248,
+      "src": "c69d153193d0",
+      "ja": "またあとで話そう。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591249,
+      "src": "9481049fca22",
+      "ja": "そう願うよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591250,
+      "src": "5c4c246ecd70",
+      "ja": "うおっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 312591251,
+      "src": "2daccae0dafb",
+      "ja": "ああ。手順どおりにやれば、エンジンをかけられるはずだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591252,
+      "src": "f48cb4513a3f",
+      "ja": "もう読めるのか？",
+      "status": "Machine"
+    },
+    {
+      "id": 312591255,
+      "src": "4966ffef7c0e",
+      "ja": "あとは任せた。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591256,
+      "src": "1d8701605764",
+      "ja": "{NormalB}問題がある。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591257,
+      "src": "5492486428bf",
+      "ja": "{ThinkingA}何だ？",
+      "status": "Machine"
+    },
+    {
+      "id": 312591258,
+      "src": "cc59e9dd2486",
+      "ja": "{ThinkingB}後ろの車両がまだ連結されたままだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591259,
+      "src": "2c13f62f263a",
+      "ja": "ちくしょう！",
+      "status": "Machine"
+    },
+    {
+      "id": 312591260,
+      "src": "c2ff9ee5b87d",
+      "ja": "そりゃそうだ、つながったままだよな。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591261,
+      "src": "85fec70372b0",
+      "ja": "ああ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591262,
+      "src": "b94200a560d7",
+      "ja": "どこでつながってるのか見つけて、外してきてくれねえか？",
+      "status": "Machine"
+    },
+    {
+      "id": 312591265,
+      "src": "d7d03a918148",
+      "ja": "これはスロットルだな。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591267,
+      "src": "12f13f0a2e93",
+      "ja": "これならあのピンを抜けそうだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591268,
+      "src": "d1cf202d69a9",
+      "ja": "ぐぐっ……",
+      "status": "Machine"
+    },
+    {
+      "id": 312591269,
+      "src": "a234adb59506",
+      "ja": "動かない。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591270,
+      "src": "da006bee31f8",
+      "ja": "間違いなく、これが原因で外れないんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591271,
+      "src": "9e0c1046b42f",
+      "ja": "もっといいやり方があるはずだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591281,
+      "src": "0de112a63d47",
+      "ja": "{ThinkingA}で、どうだ？\u3000切り離せたのか？",
+      "status": "Machine"
+    },
+    {
+      "id": 312591282,
+      "src": "6d7eea5a3b5e",
+      "ja": "{NormalB}ああ、そうらしい。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591284,
+      "src": "802c8b544349",
+      "ja": "{HappyB}よし。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591300,
+      "src": "0e89bf8b9f42",
+      "ja": "子どもたちが喜ぶかもしれない。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591301,
+      "src": "5f6bb166b079",
+      "ja": "無理だな。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591302,
+      "src": "4b3ebf589153",
+      "ja": "そいつはいい。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591303,
+      "src": "caac52149910",
+      "ja": "音が大きすぎる。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591304,
+      "src": "2572d089bd5d",
+      "ja": "しっかり挟まって動けないな。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591305,
+      "src": "b04b0003784c",
+      "ja": "こいつは命を守るためのものだと思ってたんだがな。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591306,
+      "src": "424347306781",
+      "ja": "あそこにいられちゃ手が出せない。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591307,
+      "src": "8db1b8870e0a",
+      "ja": "うらあっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 312591308,
+      "src": "ae2fa698c7de",
+      "ja": "音を立てずに殺す方法がなきゃ無理だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591309,
+      "src": "ed0ef3d63429",
+      "ja": "ぐあああっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 312591310,
+      "src": "2f5e4e8f2e91",
+      "ja": "{NormalB}これ、見つけたんだ……{NormalD}ダックが食べられそうなら。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591311,
+      "src": "2e0207640f44",
+      "ja": "{HappyB}ありがとう。優しいのね。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591312,
+      "src": "07148eec836c",
+      "ja": "{ThinkingB}え？",
+      "status": "Machine"
+    },
+    {
+      "id": 312591313,
+      "src": "51b190cd7c8a",
+      "ja": "{NormalB}ありがとう、リー。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591314,
+      "src": "4d87d6aba299",
+      "ja": "ええ。{HappyA}手を焼くことといったら、フォークを使わせることくらい。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591315,
+      "src": "62019a556cfe",
+      "ja": "{NormalB}たいていの子は、食べ物の好き嫌いが激しいでしょう。野菜が嫌いとか、そういうの。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591316,
+      "src": "604c063072fb",
+      "ja": "{NormalD}だろうな。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591317,
+      "src": "594a08912f97",
+      "ja": "{SadA}あの子、好き嫌いがないのよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591318,
+      "src": "b40132dedced",
+      "ja": "{HappyA}ダックは違うってわけか。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591319,
+      "src": "a61be4db5079",
+      "ja": "{thinkingB}ピンを引き抜こうとしたんだが、びくともしない。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591320,
+      "src": "7abec9ed8235",
+      "ja": "{AngryA}クソッ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591321,
+      "src": "dc39318d1fb3",
+      "ja": "外せるかどうか、見てきてくれねえか？",
+      "status": "Machine"
+    },
+    {
+      "id": 312591322,
+      "src": "27ff6eccf858",
+      "ja": "{ThinkingA}まあ、外れるまではどこにも行けねえぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591335,
+      "src": "3177d289790e",
+      "ja": "{NormalB}あんたの連れがサバンナの話をしてたな。{ThinkingA}そこへ行くのかい？",
+      "status": "Machine"
+    },
+    {
+      "id": 312591336,
+      "src": "f8bda0cd576b",
+      "ja": "{HappyB}見てみな。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591337,
+      "src": "f4fff260b8c2",
+      "ja": "{NormalB}そのつもりだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591338,
+      "src": "61d4f6ed3cc1",
+      "ja": "{HappyB}ああ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591339,
+      "src": "d3df3fd6121a",
+      "ja": "{HappyA}27号線で、まっすぐ行ける。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591340,
+      "src": "0663658819de",
+      "ja": "{HappyA}ケニーに見せに行こう。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591341,
+      "src": "9c580217ff55",
+      "ja": "{HappyA}サバンナまで？",
+      "status": "Machine"
+    },
+    {
+      "id": 312591342,
+      "src": "1a3d91902cbf",
+      "ja": "{HappyC}そうとも。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591348,
+      "src": "28583d89fa76",
+      "ja": "{NormalA}こいつを動かして、さっさと出発しようぜ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591349,
+      "src": "9da07e358c05",
+      "ja": "{AngryA}みんな早く出発したくてうずうずしてるだろうが、{FearA}どこに行くのかは知っとかねえとな。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591350,
+      "src": "0932881cb320",
+      "ja": "{NormalC}ああ、アトランタみたいな場所に逆戻りするのはごめんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591351,
+      "src": "9aa322adc7ba",
+      "ja": "{ThinkingA}行き先も知らずに走らせたりはしねえよな？\u3000運転室には何もなかったが。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591352,
+      "src": "c65450bd724b",
+      "ja": "{NormalB}ちょっと見て回ってくる。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591353,
+      "src": "0d51c43958f1",
+      "ja": "あとは動かし方さえわかればいい。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591354,
+      "src": "63990919ff9e",
+      "ja": "あとは操作さえわかればいい。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591355,
+      "src": "7d85ae782d18",
+      "ja": "あとは後ろの車両を切り離すだけだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591357,
+      "src": "b1cd9d4e567e",
+      "ja": "{HappyB}さあ、動くかどうか試してみようぜ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591358,
+      "src": "5e7e40579383",
+      "ja": "{ThinkingB}あとは後ろの車両を切り離すだけだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591359,
+      "src": "5187a81c4904",
+      "ja": "{HappyA}きっと何とかなるさ。{NormalB}そんなに難しいもんでもねえだろ？",
+      "status": "Machine"
+    },
+    {
+      "id": 312591367,
+      "src": "b1cd9d4e567e",
+      "ja": "{HappyB}さあ、動くかどうか試してみようぜ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591371,
+      "src": "b1cd9d4e567e",
+      "ja": "{HappyB}さあ、動くかどうか試してみようぜ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591372,
+      "src": "0e322ae6c4bf",
+      "ja": "{HappyB}その意気だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591373,
+      "src": "e39a87eb6ef9",
+      "ja": "{NormalB}こいつを動かしてみてくれ。どこかに{ThinkingA}その……説明書か何かがあるはずだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591374,
+      "src": "9348e6e586c3",
+      "ja": "{HappyA}はは、それはどうかな。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591375,
+      "src": "0e322ae6c4bf",
+      "ja": "{HappyB}その意気だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591376,
+      "src": "1e5e664c2db8",
+      "ja": "{ThinkingA}切り離し方さえわかりゃ、万事うまくいく。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591377,
+      "src": "1e5e664c2db8",
+      "ja": "{ThinkingA}切り離し方さえわかりゃ、万事うまくいく。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591378,
+      "src": "0e322ae6c4bf",
+      "ja": "{HappyB}その意気だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591379,
+      "src": "8f3477db9dc8",
+      "ja": "{NormalB}とにかく、こいつを動かそうぜ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591380,
+      "src": "ca60efb66340",
+      "ja": "{AngryA}クソみてえな文句は聞かねえぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591381,
+      "src": "953298a3dd36",
+      "ja": "{NormalB}とにかく切り離してくれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591382,
+      "src": "ca60efb66340",
+      "ja": "{AngryA}クソみてえな文句は聞かねえぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591392,
+      "src": "1cb9e2705b8a",
+      "ja": "今あんたが何かやったせいで、こっちの明かりが消えちまったぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591393,
+      "src": "f65570a99ba7",
+      "ja": "クソ。わかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591394,
+      "src": "21e969abf417",
+      "ja": "だめだ、また明かりが消えた。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591395,
+      "src": "f3a30b04fe48",
+      "ja": "ああ、もう。わかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591396,
+      "src": "bdd68fe1f659",
+      "ja": "明かりがまた消えたぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591397,
+      "src": "5b8b453fa9d4",
+      "ja": "だめだ。元に戻せ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591399,
+      "src": "6689513a8bab",
+      "ja": "今のところ順調だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591400,
+      "src": "ed160e94a9f6",
+      "ja": "ちくしょう、やったな！\u3000今ので計器盤がついたぞ！",
+      "status": "Machine"
+    },
+    {
+      "id": 312591401,
+      "src": "4ba50cc2b81d",
+      "ja": "ケンったら、慌てて行っちゃったわ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591402,
+      "src": "7e287f455337",
+      "ja": "そのとおりだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591403,
+      "src": "0ea5977074d1",
+      "ja": "どうやって？",
+      "status": "Machine"
+    },
+    {
+      "id": 312591404,
+      "src": "fa51e1b986a3",
+      "ja": "それが……さっぱりなんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591405,
+      "src": "0d0568cfa2d4",
+      "ja": "でも、誰かは知ってたはずでしょう？",
+      "status": "Machine"
+    },
+    {
+      "id": 312591406,
+      "src": "99143e1db78e",
+      "ja": "列車は本当に動くかもしれない。エンジンのかけ方を探ってるところだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591407,
+      "src": "913b4eb6bf22",
+      "ja": "俺も同じさ……まあ、一応はね。説明書きは見つけたんだが、読めないんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591408,
+      "src": "a6f68134ab55",
+      "ja": "そう。きっと誰かが手を貸してくれるわ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591409,
+      "src": "e0b1a2a1136b",
+      "ja": "ケンは大丈夫？\u3000何をしてるの？",
+      "status": "Machine"
+    },
+    {
+      "id": 312591410,
+      "src": "c6559881b500",
+      "ja": "列車の仕組みを解き明かすのに夢中だよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591411,
+      "src": "dff6d1959eac",
+      "ja": "あなたは？",
+      "status": "Machine"
+    },
+    {
+      "id": 312591441,
+      "src": "66eaeea4cae3",
+      "ja": "{NormalC}ああ、だが、あいつは何もしゃべっちゃくれない。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591442,
+      "src": "6453343345b7",
+      "ja": "{NormalC}運転室にいたあの人なら、たぶん知ってたよね。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591443,
+      "src": "fa7984309c72",
+      "ja": "{ThinkingB}エンジンのかけ方が、さっぱりわからない。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591444,
+      "src": "d2c56984056e",
+      "ja": "{ThinkingA}でも、あの人だってどこかで覚えたはずだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591445,
+      "src": "4e30d6d5e15d",
+      "ja": "{ThinkingA}俺に聞くのか？\u3000列車のことなんか俺が知るかよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591446,
+      "src": "021f2fca7f61",
+      "ja": "{NormalD}俺よりはわかるだろう。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591447,
+      "src": "6c9bc78b356a",
+      "ja": "{NormalC}どうしても切り離せない。{ThinkingA}何かいい考えはないか？",
+      "status": "Machine"
+    },
+    {
+      "id": 312591448,
+      "src": "e945a6c8fc92",
+      "ja": "{NormalC}悪いな。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591453,
+      "src": "93d6085c7682",
+      "ja": "クソッ、これだ。エンジンのかけ方の手順だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591454,
+      "src": "56c32d5fb2af",
+      "ja": "貨車のドアだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591455,
+      "src": "a250aa360f91",
+      "ja": "あそこから入れるな。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591460,
+      "src": "dad51957aff5",
+      "ja": "この貨車の外に通じてる。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591461,
+      "src": "233e0e17e265",
+      "ja": "中に何かあるかもしれない。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591462,
+      "src": "233e0e17e265",
+      "ja": "中に何かあるかもしれない。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591463,
+      "src": "233e0e17e265",
+      "ja": "中に何かあるかもしれない。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591464,
+      "src": "233e0e17e265",
+      "ja": "中に何かあるかもしれない。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591465,
+      "src": "f6e032a68199",
+      "ja": "ドアが閉まってる。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591466,
+      "src": "1c55d2cc691e",
+      "ja": "ぐううっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 312591469,
+      "src": "232da36ed7ec",
+      "ja": "クソッ。壊れてる。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591470,
+      "src": "95cf0a80f690",
+      "ja": "よし、動いた。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591471,
+      "src": "4a98b5b3f579",
+      "ja": "ぐっ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591472,
+      "src": "691a0a1f0a7f",
+      "ja": "{SadA}息子さんの具合が悪いそうで、本当に気の毒にな。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591473,
+      "src": "c6b79bc4f0db",
+      "ja": "{HappyB}気にかけてくれてありがとう。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591474,
+      "src": "faee31bf9bf0",
+      "ja": "{HappyA}なに、ちょっと手厚く看てやりゃ、すぐにぴんぴんするさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591475,
+      "src": "93cd4b21c0bd",
+      "ja": "{HappyC}それに、俺の持ってるもんなら何でも分けてやるよ。{NormalA}大したもんはないがね。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591476,
+      "src": "3a1db9be8abe",
+      "ja": "{HappyC}ありがとう……私たちもそうさせてほしいわ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591477,
+      "src": "b971a3132523",
+      "ja": "{ThinkingA}そいつはちょっと待とうぜ……",
+      "status": "Machine"
+    },
+    {
+      "id": 312591478,
+      "src": "4fbe8cb3f921",
+      "ja": "{NormalB}一緒にいてちょうだい。{HappyA}にぎやかなほうがうれしいもの。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591479,
+      "src": "ca95477f3018",
+      "ja": "貨車のドア",
+      "status": "Machine"
+    },
+    {
+      "id": 312591480,
+      "src": "8da7dab0243b",
+      "ja": "運転室のドア",
+      "status": "Machine"
+    },
+    {
+      "id": 312591481,
+      "src": "ca95477f3018",
+      "ja": "貨車のドア",
+      "status": "Machine"
+    },
+    {
+      "id": 312591484,
+      "src": "c36d819e7bc6",
+      "ja": "使う",
+      "status": "Machine"
+    },
+    {
+      "id": 312591485,
+      "src": "0e71303b4bba",
+      "ja": "見る",
+      "status": "Machine"
+    },
+    {
+      "id": 312591488,
+      "src": "0e71303b4bba",
+      "ja": "見る",
+      "status": "Machine"
+    },
+    {
+      "id": 312591489,
+      "src": "c36d819e7bc6",
+      "ja": "使う",
+      "status": "Machine"
+    },
+    {
+      "id": 312591491,
+      "src": "c36d819e7bc6",
+      "ja": "使う",
+      "status": "Machine"
+    },
+    {
+      "id": 312591492,
+      "src": "0e71303b4bba",
+      "ja": "見る",
+      "status": "Machine"
+    },
+    {
+      "id": 312591493,
+      "src": "5b8b67c5047c",
+      "ja": "{normalB}鍵がかかってる。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591494,
+      "src": "ed077f3d8125",
+      "ja": "開ける",
+      "status": "Machine"
+    },
+    {
+      "id": 312591495,
+      "src": "0e71303b4bba",
+      "ja": "見る",
+      "status": "Machine"
+    },
+    {
+      "id": 312591496,
+      "src": "df0663641d3e",
+      "ja": "はしご",
+      "status": "Machine"
+    },
+    {
+      "id": 312591497,
+      "src": "0e71303b4bba",
+      "ja": "見る",
+      "status": "Machine"
+    },
+    {
+      "id": 312591498,
+      "src": "ed077f3d8125",
+      "ja": "開ける",
+      "status": "Machine"
+    },
+    {
+      "id": 312591499,
+      "src": "392103ae01bf",
+      "ja": "キャンピングカーのドア",
+      "status": "Machine"
+    },
+    {
+      "id": 312591500,
+      "src": "ed077f3d8125",
+      "ja": "開ける",
+      "status": "Machine"
+    },
+    {
+      "id": 312591501,
+      "src": "5543e820e389",
+      "ja": "機関室",
+      "status": "Machine"
+    },
+    {
+      "id": 312591502,
+      "src": "0e71303b4bba",
+      "ja": "見る",
+      "status": "Machine"
+    },
+    {
+      "id": 312591503,
+      "src": "ed077f3d8125",
+      "ja": "開ける",
+      "status": "Machine"
+    },
+    {
+      "id": 312591504,
+      "src": "0e71303b4bba",
+      "ja": "見る",
+      "status": "Machine"
+    },
+    {
+      "id": 312591505,
+      "src": "ed077f3d8125",
+      "ja": "開ける",
+      "status": "Machine"
+    },
+    {
+      "id": 312591506,
+      "src": "0e71303b4bba",
+      "ja": "見る",
+      "status": "Machine"
+    },
+    {
+      "id": 312591507,
+      "src": "ed077f3d8125",
+      "ja": "開ける",
+      "status": "Machine"
+    },
+    {
+      "id": 312591508,
+      "src": "0e71303b4bba",
+      "ja": "見る",
+      "status": "Machine"
+    },
+    {
+      "id": 312591509,
+      "src": "ed077f3d8125",
+      "ja": "開ける",
+      "status": "Machine"
+    },
+    {
+      "id": 312591510,
+      "src": "8b862ba45dce",
+      "ja": "取る",
+      "status": "Machine"
+    },
+    {
+      "id": 312591511,
+      "src": "0e71303b4bba",
+      "ja": "見る",
+      "status": "Machine"
+    },
+    {
+      "id": 312591512,
+      "src": "0e71303b4bba",
+      "ja": "見る",
+      "status": "Machine"
+    },
+    {
+      "id": 312591513,
+      "src": "8b862ba45dce",
+      "ja": "取る",
+      "status": "Machine"
+    },
+    {
+      "id": 312591514,
+      "src": "0e71303b4bba",
+      "ja": "見る",
+      "status": "Machine"
+    },
+    {
+      "id": 312591515,
+      "src": "8b862ba45dce",
+      "ja": "取る",
+      "status": "Machine"
+    },
+    {
+      "id": 312591516,
+      "src": "120cfff42ddd",
+      "ja": "モンキーレンチ",
+      "status": "Machine"
+    },
+    {
+      "id": 312591517,
+      "src": "6894fc939e4e",
+      "ja": "スパナ",
+      "status": "Machine"
+    },
+    {
+      "id": 312591518,
+      "src": "f25138f730af",
+      "ja": "犬釘抜き",
+      "status": "Machine"
+    },
+    {
+      "id": 312591519,
+      "src": "39921a740bf2",
+      "ja": "スイッチ",
+      "status": "Machine"
+    },
+    {
+      "id": 312591520,
+      "src": "39a9648e9c81",
+      "ja": "左に回す",
+      "status": "Machine"
+    },
+    {
+      "id": 312591521,
+      "src": "ad0d35523e30",
+      "ja": "右に回す",
+      "status": "Machine"
+    },
+    {
+      "id": 312591522,
+      "src": "a0e640758338",
+      "ja": "メモ帳を使う",
+      "status": "Machine"
+    },
+    {
+      "id": 312591524,
+      "src": "0e71303b4bba",
+      "ja": "見る",
+      "status": "Machine"
+    },
+    {
+      "id": 312591525,
+      "src": "ed077f3d8125",
+      "ja": "開ける",
+      "status": "Machine"
+    },
+    {
+      "id": 312591526,
+      "src": "ed077f3d8125",
+      "ja": "開ける",
+      "status": "Machine"
+    },
+    {
+      "id": 312591527,
+      "src": "4ac709aa58bc",
+      "ja": "鍵を開ける",
+      "status": "Machine"
+    },
+    {
+      "id": 312591528,
+      "src": "0e71303b4bba",
+      "ja": "見る",
+      "status": "Machine"
+    },
+    {
+      "id": 312591529,
+      "src": "0e71303b4bba",
+      "ja": "見る",
+      "status": "Machine"
+    },
+    {
+      "id": 312591530,
+      "src": "5b180dc7cc32",
+      "ja": "叩きつける",
+      "status": "Machine"
+    },
+    {
+      "id": 312591531,
+      "src": "0e71303b4bba",
+      "ja": "見る",
+      "status": "Machine"
+    },
+    {
+      "id": 312591532,
+      "src": "7d935f258918",
+      "ja": "つかむ",
+      "status": "Machine"
+    },
+    {
+      "id": 312591535,
+      "src": "8a043f55ef38",
+      "ja": "殴る",
+      "status": "Machine"
+    },
+    {
+      "id": 312591536,
+      "src": "8a043f55ef38",
+      "ja": "殴る",
+      "status": "Machine"
+    },
+    {
+      "id": 312591537,
+      "src": "8a043f55ef38",
+      "ja": "殴る",
+      "status": "Machine"
+    },
+    {
+      "id": 312591538,
+      "src": "370b1416608d",
+      "ja": "撃つ",
+      "status": "Machine"
+    },
+    {
+      "id": 312591539,
+      "src": "7ca7dea90680",
+      "ja": "水",
+      "status": "Machine"
+    },
+    {
+      "id": 312591540,
+      "src": "0e71303b4bba",
+      "ja": "見る",
+      "status": "Machine"
+    },
+    {
+      "id": 312591541,
+      "src": "7d935f258918",
+      "ja": "つかむ",
+      "status": "Machine"
+    },
+    {
+      "id": 312591542,
+      "src": "0e71303b4bba",
+      "ja": "見る",
+      "status": "Machine"
+    },
+    {
+      "id": 312591543,
+      "src": "987da7150a9d",
+      "ja": "拾う",
+      "status": "Machine"
+    },
+    {
+      "id": 312591544,
+      "src": "0e71303b4bba",
+      "ja": "見る",
+      "status": "Machine"
+    },
+    {
+      "id": 312591545,
+      "src": "7d935f258918",
+      "ja": "つかむ",
+      "status": "Machine"
+    },
+    {
+      "id": 312591547,
+      "src": "8898b9f2350b",
+      "ja": "調べる",
+      "status": "Machine"
+    },
+    {
+      "id": 312591548,
+      "src": "370b1416608d",
+      "ja": "撃つ",
+      "status": "Machine"
+    },
+    {
+      "id": 312591549,
+      "src": "8a043f55ef38",
+      "ja": "殴る",
+      "status": "Machine"
+    },
+    {
+      "id": 312591550,
+      "src": "8a043f55ef38",
+      "ja": "殴る",
+      "status": "Machine"
+    },
+    {
+      "id": 312591551,
+      "src": "8a043f55ef38",
+      "ja": "殴る",
+      "status": "Machine"
+    },
+    {
+      "id": 312591557,
+      "src": "3652242ffb1b",
+      "ja": "車のドア",
+      "status": "Machine"
+    },
+    {
+      "id": 312591558,
+      "src": "be3435a5af5f",
+      "ja": "鉛筆",
+      "status": "Machine"
+    },
+    {
+      "id": 312591559,
+      "src": "0e71303b4bba",
+      "ja": "見る",
+      "status": "Machine"
+    },
+    {
+      "id": 312591560,
+      "src": "0e71303b4bba",
+      "ja": "見る",
+      "status": "Machine"
+    },
+    {
+      "id": 312591561,
+      "src": "c36d819e7bc6",
+      "ja": "使う",
+      "status": "Machine"
+    },
+    {
+      "id": 312591562,
+      "src": "c36d819e7bc6",
+      "ja": "使う",
+      "status": "Machine"
+    },
+    {
+      "id": 312591563,
+      "src": "07442bf5d909",
+      "ja": "こじ開ける",
+      "status": "Machine"
+    },
+    {
+      "id": 312591564,
+      "src": "07442bf5d909",
+      "ja": "こじ開ける",
+      "status": "Machine"
+    },
+    {
+      "id": 312591565,
+      "src": "07442bf5d909",
+      "ja": "こじ開ける",
+      "status": "Machine"
+    },
+    {
+      "id": 312591566,
+      "src": "a234adb59506",
+      "ja": "動かない。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591567,
+      "src": "d1cf202d69a9",
+      "ja": "ぐぐっ……",
+      "status": "Machine"
+    },
+    {
+      "id": 312591568,
+      "src": "4a98b5b3f579",
+      "ja": "ぐっ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591569,
+      "src": "95cf0a80f690",
+      "ja": "よし、動いた。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591570,
+      "src": "d1cf202d69a9",
+      "ja": "ぐぐっ……",
+      "status": "Machine"
+    },
+    {
+      "id": 312591571,
+      "src": "a234adb59506",
+      "ja": "動かない。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591572,
+      "src": "95cf0a80f690",
+      "ja": "よし、動いた。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591573,
+      "src": "4a98b5b3f579",
+      "ja": "ぐっ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591574,
+      "src": "5991ceb8b2f6",
+      "ja": "連結棒",
+      "status": "Machine"
+    },
+    {
+      "id": 312591575,
+      "src": "fa39f285ede7",
+      "ja": "連結ピン",
+      "status": "Machine"
+    },
+    {
+      "id": 312591576,
+      "src": "be176b0015c4",
+      "ja": "地図",
+      "status": "Machine"
+    },
+    {
+      "id": 312591577,
+      "src": "f4034e7eb42b",
+      "ja": "ウォーカー",
+      "status": "Machine"
+    },
+    {
+      "id": 312591578,
+      "src": "6b221517640c",
+      "ja": "動物ビスケット",
+      "status": "Machine"
+    },
+    {
+      "id": 312591579,
+      "src": "e3dd0efb44d2",
+      "ja": "シートベルトのバックル",
+      "status": "Machine"
+    },
+    {
+      "id": 312591580,
+      "src": "be02c8a4d89a",
+      "ja": "地図入れ",
+      "status": "Machine"
+    },
+    {
+      "id": 312591581,
+      "src": "d93352a70395",
+      "ja": "機関士",
+      "status": "Machine"
+    },
+    {
+      "id": 312591582,
+      "src": "29a40861bafe",
+      "ja": "操作盤",
+      "status": "Machine"
+    },
+    {
+      "id": 312591583,
+      "src": "4d0fd402dae5",
+      "ja": "メモ帳",
+      "status": "Machine"
+    },
+    {
+      "id": 312591584,
+      "src": "289e3f2205c8",
+      "ja": "スロットル",
+      "status": "Machine"
+    },
+    {
+      "id": 312591585,
+      "src": "0e71303b4bba",
+      "ja": "見る",
+      "status": "Machine"
+    },
+    {
+      "id": 312591586,
+      "src": "a83c303ece32",
+      "ja": "鉛筆を使う",
+      "status": "Machine"
+    },
+    {
+      "id": 312591587,
+      "src": "a6c5ca8b3207",
+      "ja": "破れた紙",
+      "status": "Machine"
+    },
+    {
+      "id": 312591590,
+      "src": "8898b9f2350b",
+      "ja": "調べる",
+      "status": "Machine"
+    },
+    {
+      "id": 312591591,
+      "src": "0e71303b4bba",
+      "ja": "見る",
+      "status": "Machine"
+    },
+    {
+      "id": 312591592,
+      "src": "0e71303b4bba",
+      "ja": "見る",
+      "status": "Machine"
+    },
+    {
+      "id": 312591593,
+      "src": "c36d819e7bc6",
+      "ja": "使う",
+      "status": "Machine"
+    },
+    {
+      "id": 312591594,
+      "src": "385d3427abad",
+      "ja": "話す",
+      "status": "Machine"
+    },
+    {
+      "id": 312591595,
+      "src": "58066de71be6",
+      "ja": "水を渡す",
+      "status": "Machine"
+    },
+    {
+      "id": 312591596,
+      "src": "9cda26276149",
+      "ja": "動物ビスケットを渡す",
+      "status": "Machine"
+    },
+    {
+      "id": 312591597,
+      "src": "385d3427abad",
+      "ja": "話す",
+      "status": "Machine"
+    },
+    {
+      "id": 312591598,
+      "src": "f762294a7b7c",
+      "ja": "地図を見せる",
+      "status": "Machine"
+    },
+    {
+      "id": 312591599,
+      "src": "385d3427abad",
+      "ja": "話す",
+      "status": "Machine"
+    },
+    {
+      "id": 312591600,
+      "src": "f762294a7b7c",
+      "ja": "地図を見せる",
+      "status": "Machine"
+    },
+    {
+      "id": 312591601,
+      "src": "812f3b77d1c0",
+      "ja": "どうしても切り離せない。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591602,
+      "src": "9f2c3557d753",
+      "ja": "ダイヤル",
+      "status": "Machine"
+    },
+    {
+      "id": 312591603,
+      "src": "39921a740bf2",
+      "ja": "スイッチ",
+      "status": "Machine"
+    },
+    {
+      "id": 312591604,
+      "src": "faee483701f1",
+      "ja": "スイッチ盤",
+      "status": "Machine"
+    },
+    {
+      "id": 312591605,
+      "src": "3d03a1dea561",
+      "ja": "切り替える",
+      "status": "Machine"
+    },
+    {
+      "id": 312591607,
+      "src": "a0e640758338",
+      "ja": "メモ帳を使う",
+      "status": "Machine"
+    },
+    {
+      "id": 312591608,
+      "src": "3d03a1dea561",
+      "ja": "切り替える",
+      "status": "Machine"
+    },
+    {
+      "id": 312591609,
+      "src": "a0e640758338",
+      "ja": "メモ帳を使う",
+      "status": "Machine"
+    },
+    {
+      "id": 312591610,
+      "src": "3d03a1dea561",
+      "ja": "切り替える",
+      "status": "Machine"
+    },
+    {
+      "id": 312591611,
+      "src": "a0e640758338",
+      "ja": "メモ帳を使う",
+      "status": "Machine"
+    },
+    {
+      "id": 312591612,
+      "src": "3d03a1dea561",
+      "ja": "切り替える",
+      "status": "Machine"
+    },
+    {
+      "id": 312591613,
+      "src": "a0e640758338",
+      "ja": "メモ帳を使う",
+      "status": "Machine"
+    },
+    {
+      "id": 312591614,
+      "src": "3d03a1dea561",
+      "ja": "切り替える",
+      "status": "Machine"
+    },
+    {
+      "id": 312591615,
+      "src": "a0e640758338",
+      "ja": "メモ帳を使う",
+      "status": "Machine"
+    },
+    {
+      "id": 312591616,
+      "src": "3d03a1dea561",
+      "ja": "切り替える",
+      "status": "Machine"
+    },
+    {
+      "id": 312591617,
+      "src": "a0e640758338",
+      "ja": "メモ帳を使う",
+      "status": "Machine"
+    },
+    {
+      "id": 312591618,
+      "src": "3d03a1dea561",
+      "ja": "切り替える",
+      "status": "Machine"
+    },
+    {
+      "id": 312591619,
+      "src": "a0e640758338",
+      "ja": "メモ帳を使う",
+      "status": "Machine"
+    },
+    {
+      "id": 312591620,
+      "src": "b823d5f9d1ce",
+      "ja": "回す",
+      "status": "Machine"
+    },
+    {
+      "id": 312591621,
+      "src": "a0e640758338",
+      "ja": "メモ帳を使う",
+      "status": "Machine"
+    },
+    {
+      "id": 312591622,
+      "src": "b823d5f9d1ce",
+      "ja": "回す",
+      "status": "Machine"
+    },
+    {
+      "id": 312591623,
+      "src": "a0e640758338",
+      "ja": "メモ帳を使う",
+      "status": "Machine"
+    },
+    {
+      "id": 312591624,
+      "src": "baf034ef05b3",
+      "ja": "{ThinkingA}あとは操作さえわかればいい。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591625,
+      "src": "5187a81c4904",
+      "ja": "{HappyA}きっと何とかなるさ。{NormalB}そんなに難しいもんでもねえだろ？",
+      "status": "Machine"
+    },
+    {
+      "id": 312591626,
+      "src": "d95fe0e444b0",
+      "ja": "これはどう使えばいいのか、見当もつかない。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591628,
+      "src": "234712b9fa41",
+      "ja": "だめか。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591634,
+      "src": "02757138a7bf",
+      "ja": "エンジンのスイッチかもしれない。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591635,
+      "src": "6d388c229348",
+      "ja": "エンジンに電気が来てないようだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591637,
+      "src": "f38f44de6624",
+      "ja": "おーい、ケニー、切り離せたぞ！",
+      "status": "Machine"
+    },
+    {
+      "id": 312591638,
+      "src": "f38f44de6624",
+      "ja": "おーい、ケニー、切り離せたぞ！",
+      "status": "Machine"
+    },
+    {
+      "id": 312591639,
+      "src": "f38f44de6624",
+      "ja": "おーい、ケニー、切り離せたぞ！",
+      "status": "Machine"
+    },
+    {
+      "id": 312591640,
+      "src": "8cfd59828a52",
+      "ja": "水を一本もらった。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591641,
+      "src": "c8c16aed98df",
+      "ja": "スイッチだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591642,
+      "src": "0e71303b4bba",
+      "ja": "見る",
+      "status": "Machine"
+    },
+    {
+      "id": 312591643,
+      "src": "c36d819e7bc6",
+      "ja": "使う",
+      "status": "Machine"
+    },
+    {
+      "id": 312591644,
+      "src": "0e71303b4bba",
+      "ja": "見る",
+      "status": "Machine"
+    },
+    {
+      "id": 312591645,
+      "src": "39a9648e9c81",
+      "ja": "左に回す",
+      "status": "Machine"
+    },
+    {
+      "id": 312591646,
+      "src": "a0e640758338",
+      "ja": "メモ帳を使う",
+      "status": "Machine"
+    },
+    {
+      "id": 312591647,
+      "src": "ad0d35523e30",
+      "ja": "右に回す",
+      "status": "Machine"
+    },
+    {
+      "id": 312591690,
+      "src": "d576ff3ea0cd",
+      "ja": "ううん。あったらいいのに。キャンピングカーの中かも？\u3000何に使うの？",
+      "status": "Machine"
+    },
+    {
+      "id": 312591691,
+      "src": "a08e5f911469",
+      "ja": "メモ帳に何か書いてあったはずなんだ。それを知りたくてね。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591692,
+      "src": "23ba23b98585",
+      "ja": "列車にメモ帳があるんだ。リュックに鉛筆か何か入ってないかい？",
+      "status": "Machine"
+    },
+    {
+      "id": 312591693,
+      "src": "4c61af22a5dd",
+      "ja": "じゃあ、使わないなら、わたしにちょうだい。紙がなくなっちゃったし、ここにはいろんな葉っぱがあるから。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591694,
+      "src": "54242ade9721",
+      "ja": "古いたき火の跡だ。今はほとんど土だな。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591695,
+      "src": "f6d31b933cd6",
+      "ja": "今はほとんど土だな。使えるものはない。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591696,
+      "src": "5be7a713d145",
+      "ja": "先に固まったのをほぐせれば、こいつは間違いなくこじって外せる。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591697,
+      "src": "824c11c01511",
+      "ja": "こじって外す前に、この錆やら何やらを、かなりの力で砕かないと。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591698,
+      "src": "563a1cdf8548",
+      "ja": "わからない。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591699,
+      "src": "e7b840722ac7",
+      "ja": "かわいそうなダグ。ああ……昨日までの日々は、どこへ行ってしまったの？",
+      "status": "Machine"
+    },
+    {
+      "id": 312591700,
+      "src": "7e91511321a5",
+      "ja": "クレメンタインは君に何か言ってたか？\u3000ダグのこととか……ダックのこととか。あの子が心配なんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591703,
+      "src": "9958aad6ef65",
+      "ja": "ああ、そうだな。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591704,
+      "src": "b924177090fd",
+      "ja": "いいえ。あの子は、何を考えてるのかわからないところがあるわね。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591705,
+      "src": "563a1cdf8548",
+      "ja": "わからない。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591706,
+      "src": "8ba8b72264df",
+      "ja": "かわいそうなカーリー。ああ……昨日までの日々は、どこへ行ってしまったの？",
+      "status": "Machine"
+    },
+    {
+      "id": 312591707,
+      "src": "5aaee141c925",
+      "ja": "大丈夫？\u3000あなた、彼女のことが好きだったでしょう。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591708,
+      "src": "afb4e6588445",
+      "ja": "大丈夫だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591709,
+      "src": "d15da6188da7",
+      "ja": "好きだった。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591710,
+      "src": "68c90ff91f6c",
+      "ja": "もう慣れたよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591711,
+      "src": "58a65ea1b341",
+      "ja": "ごめんなさい。話したくないわよね。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591712,
+      "src": "5d44e17c4af2",
+      "ja": "彼とはとても気が合ったの。ベルギーにしばらくいたことがあってね。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591713,
+      "src": "4333fee9701d",
+      "ja": "大丈夫だ。ただ、あまりにも惜しい。いい奴だったのに。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591714,
+      "src": "e9f10007e11c",
+      "ja": "ええ。これで、ますます遠くなったわ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591715,
+      "src": "8f09b2c62ace",
+      "ja": "君の家族の故郷だな。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591719,
+      "src": "798fc19d849f",
+      "ja": "好きだった。こんなときに、その……色恋なんて言ってる場合じゃないが、ああ……彼女のことが好きだった。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591720,
+      "src": "a013d6be952d",
+      "ja": "俺はその場にいたんだ、カーチャ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591721,
+      "src": "579030a5d3a2",
+      "ja": "もう慣れたよ。みんなそうだろう？",
+      "status": "Machine"
+    },
+    {
+      "id": 312591722,
+      "src": "5a459b2bf650",
+      "ja": "リリーはカーリーを殺したのよ、リー。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591725,
+      "src": "d38fca9a9063",
+      "ja": "ごめんなさい。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591727,
+      "src": "5e78a7ce0072",
+      "ja": "あなた、すぐそばにいたものね……大丈夫？",
+      "status": "Machine"
+    },
+    {
+      "id": 312591728,
+      "src": "afb4e6588445",
+      "ja": "大丈夫だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591729,
+      "src": "fe486bef757d",
+      "ja": "目の前で見た。ひどかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591730,
+      "src": "68c90ff91f6c",
+      "ja": "もう慣れたよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591731,
+      "src": "58a65ea1b341",
+      "ja": "ごめんなさい。話したくないわよね。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591732,
+      "src": "c0ce96fcf800",
+      "ja": "あなたが――それに、ああ、クレメンタインまで、あんなものを見るはめになるなんて。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591733,
+      "src": "870e3312bc93",
+      "ja": "ああ、目の前で見た。ひどかった――これまで見た中でも最悪の部類だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591734,
+      "src": "5d44e17c4af2",
+      "ja": "彼とはとても気が合ったの。ベルギーにしばらくいたことがあってね。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591735,
+      "src": "e9f10007e11c",
+      "ja": "ええ。これで、ますます遠くなったわ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591736,
+      "src": "8f09b2c62ace",
+      "ja": "君の家族の故郷だな。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591737,
+      "src": "579030a5d3a2",
+      "ja": "もう慣れたよ。みんなそうだろう？",
+      "status": "Machine"
+    },
+    {
+      "id": 312591738,
+      "src": "d38fca9a9063",
+      "ja": "ごめんなさい。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591740,
+      "src": "a013d6be952d",
+      "ja": "俺はその場にいたんだ、カーチャ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591741,
+      "src": "93f53e124075",
+      "ja": "リリーはダグを殺したのよ、リー。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591742,
+      "src": "5d44e17c4af2",
+      "ja": "彼とはとても気が合ったの。ベルギーにしばらくいたことがあってね。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591743,
+      "src": "8f09b2c62ace",
+      "ja": "君の家族の故郷だな。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591744,
+      "src": "e9f10007e11c",
+      "ja": "ええ。これで、ますます遠くなったわ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591745,
+      "src": "c359c791a290",
+      "ja": "ごめんなさい、リー。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591746,
+      "src": "4faa43dbfc51",
+      "ja": "よしてくれ。好きだったが、彼女はもういないんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591747,
+      "src": "869d96a8ebfd",
+      "ja": "大丈夫だ。俺のことは心配しないでくれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591748,
+      "src": "b1d364151952",
+      "ja": "心配するわよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591750,
+      "src": "bf3fac40de1b",
+      "ja": "たき火の跡",
+      "status": "Machine"
+    },
+    {
+      "id": 312591751,
+      "src": "a72c678042e6",
+      "ja": "クソッ。狭すぎる。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591752,
+      "src": "065a7387dcac",
+      "ja": "あいつに手を出す方法がない。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591753,
+      "src": "424347306781",
+      "ja": "あそこにいられちゃ手が出せない。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591754,
+      "src": "a72c678042e6",
+      "ja": "クソッ。狭すぎる。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591755,
+      "src": "065a7387dcac",
+      "ja": "あいつに手を出す方法がない。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591756,
+      "src": "424347306781",
+      "ja": "あそこにいられちゃ手が出せない。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591757,
+      "src": "a72c678042e6",
+      "ja": "クソッ。狭すぎる。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591758,
+      "src": "065a7387dcac",
+      "ja": "あいつに手を出す方法がない。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591759,
+      "src": "70bc7ec862fe",
+      "ja": "よし。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591760,
+      "src": "c016fb598db6",
+      "ja": "悪いが、こいつは気に入らないだろうよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591761,
+      "src": "8303f1f73638",
+      "ja": "このドアは痛いぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591762,
+      "src": "d0324065e9db",
+      "ja": "クレメンタインは君に何か言ってたか？\u3000カーリーのこととか……ダックのこととか。あの子が心配なんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591763,
+      "src": "fcb9a38a4967",
+      "ja": "この人は起き上がってこなかったみたいだね……",
+      "status": "Machine"
+    },
+    {
+      "id": 312591764,
+      "src": "1aa901900bf4",
+      "ja": "なんてこった……",
+      "status": "Machine"
+    },
+    {
+      "id": 312591765,
+      "src": "f4ca5c95a80b",
+      "ja": "そうこなくっちゃ！",
+      "status": "Machine"
+    },
+    {
+      "id": 312591766,
+      "src": "cdaac96d3983",
+      "ja": "{SurpriseA}クソッ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591767,
+      "src": "ec33245fbd2b",
+      "ja": "{NormalD}こっちから入ったら見つかる。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591768,
+      "src": "3f767b37a8e9",
+      "ja": "{ThinkingA}あっちから入ろうとしても見つかるな。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591772,
+      "src": "7bd9e466f99c",
+      "ja": "事故に遭ったにしては、ずいぶん状態がいい。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591773,
+      "src": "6f5698cb4a98",
+      "ja": "こいつはひどい有様だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591774,
+      "src": "e7930aaabc19",
+      "ja": "{NormalD}\n脱線してる。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591776,
+      "src": "f6e032a68199",
+      "ja": "ドアが閉まってる。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591777,
+      "src": "f6e032a68199",
+      "ja": "ドアが閉まってる。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591778,
+      "src": "72e7fb6f7cd9",
+      "ja": "{ThinkingB}かもな。ああ……かもな。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591779,
+      "src": "72e7fb6f7cd9",
+      "ja": "{ThinkingB}かもな。ああ……かもな。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591780,
+      "src": "ed077f3d8125",
+      "ja": "開ける",
+      "status": "Machine"
+    },
+    {
+      "id": 312591781,
+      "src": "ae212a6e8967",
+      "ja": "モンキーレンチを使う",
+      "status": "Machine"
+    },
+    {
+      "id": 312591782,
+      "src": "4f9a8a35f4e5",
+      "ja": "犬釘抜きを使う",
+      "status": "Machine"
+    },
+    {
+      "id": 312591783,
+      "src": "be646e9e727f",
+      "ja": "スパナを使う",
+      "status": "Machine"
+    },
+    {
+      "id": 312591784,
+      "src": "30e257371877",
+      "ja": "拳銃を使う",
+      "status": "Machine"
+    },
+    {
+      "id": 312591785,
+      "src": "9590dc1c7b6a",
+      "ja": "排障器",
+      "status": "Machine"
+    },
+    {
+      "id": 312591786,
+      "src": "82a51c49d031",
+      "ja": "金属板",
+      "status": "Machine"
+    },
+    {
+      "id": 312591787,
+      "src": "a7c44e08602b",
+      "ja": "列車の車輪",
+      "status": "Machine"
+    },
+    {
+      "id": 312591788,
+      "src": "bb1de9720797",
+      "ja": "写真",
+      "status": "Machine"
+    },
+    {
+      "id": 312591789,
+      "src": "514fe44504ab",
+      "ja": "{ThinkingA}ケニーには会ったか？",
+      "status": "Machine"
+    },
+    {
+      "id": 312591790,
+      "src": "31163aac1626",
+      "ja": "{NormalB}それは間違いない。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591791,
+      "src": "3490200c8528",
+      "ja": "{HappyB}ああ、会ったとも。あの男も俺と同じで、旅が好きらしい。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591795,
+      "src": "514fe44504ab",
+      "ja": "{ThinkingA}ケニーには会ったか？",
+      "status": "Machine"
+    },
+    {
+      "id": 312591796,
+      "src": "3490200c8528",
+      "ja": "{HappyB}ああ、会ったとも。あの男も俺と同じで、旅が好きらしい。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591797,
+      "src": "31163aac1626",
+      "ja": "{NormalB}それは間違いない。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591798,
+      "src": "2e935d723375",
+      "ja": "腐った弁当",
+      "status": "Machine"
+    },
+    {
+      "id": 312591800,
+      "src": "2daccae0dafb",
+      "ja": "ああ。手順どおりにやれば、エンジンをかけられるはずだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591801,
+      "src": "f2d4714f6405",
+      "ja": "嘘だろ、あの女、キャンピングカーを盗んでいきやがる！",
+      "status": "Machine"
+    },
+    {
+      "id": 312591802,
+      "src": "0076ca2e35cb",
+      "ja": "戻ってこい、このイカれたクソ女！",
+      "status": "Machine"
+    },
+    {
+      "id": 312591803,
+      "src": "cac22ceeb138",
+      "ja": "クソったれ！\u3000止まれ！",
+      "status": "Machine"
+    },
+    {
+      "id": 312591804,
+      "src": "f2d4714f6405",
+      "ja": "嘘だろ、あの女、キャンピングカーを盗んでいきやがる！",
+      "status": "Machine"
+    },
+    {
+      "id": 312591805,
+      "src": "0076ca2e35cb",
+      "ja": "戻ってこい、このイカれたクソ女！",
+      "status": "Machine"
+    },
+    {
+      "id": 312591806,
+      "src": "cac22ceeb138",
+      "ja": "クソったれ！\u3000止まれ！",
+      "status": "Machine"
+    },
+    {
+      "id": 312591807,
+      "src": "84cdc00b1171",
+      "ja": "ほら、ケニー。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591808,
+      "src": "21f6542dbbbf",
+      "ja": "手順どおりにやれば、エンジンをかけられるはずだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591809,
+      "src": "4b3ebf589153",
+      "ja": "そいつはいい。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591810,
+      "src": "a48b88f833d1",
+      "ja": "おおっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 312591811,
+      "src": "d35083c931ac",
+      "ja": "出発だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591812,
+      "src": "667707613371",
+      "ja": "クソッ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312591813,
+      "src": "29a40861bafe",
+      "ja": "操作盤",
+      "status": "Machine"
+    },
+    {
+      "id": 312591814,
+      "src": "a0e640758338",
+      "ja": "メモ帳を使う",
+      "status": "Machine"
+    },
+    {
+      "id": 312591815,
+      "src": "c36d819e7bc6",
+      "ja": "使う",
+      "status": "Machine"
+    }
+  ]
+}

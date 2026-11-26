@@ -1,0 +1,355 @@
+{
+  "schema": 1,
+  "set": "WalkingDead103",
+  "landb": "text_english.landb",
+  "entries": [
+    {
+      "id": 308412417,
+      "src": "6388a2c3b015",
+      "ja": "カーリー",
+      "status": "Machine"
+    },
+    {
+      "id": 308412418,
+      "src": "f0b8f69fa98c",
+      "ja": "クレメンタイン",
+      "status": "Machine"
+    },
+    {
+      "id": 308412419,
+      "src": "aa1cda9fb509",
+      "ja": "ダグ",
+      "status": "Machine"
+    },
+    {
+      "id": 308412420,
+      "src": "3b67f1c91f4f",
+      "ja": "ダック",
+      "status": "Machine"
+    },
+    {
+      "id": 308412422,
+      "src": "561128bba809",
+      "ja": "ケニー",
+      "status": "Machine"
+    },
+    {
+      "id": 308412424,
+      "src": "1c87abb93646",
+      "ja": "リリー",
+      "status": "Machine"
+    },
+    {
+      "id": 308412425,
+      "src": "4ae1964b68a2",
+      "ja": "カーチャ",
+      "status": "Machine"
+    },
+    {
+      "id": 308412427,
+      "src": "4c876e938c74",
+      "ja": "ゾンビ",
+      "status": "Machine"
+    },
+    {
+      "id": 308412444,
+      "src": "0e71303b4bba",
+      "ja": "見る",
+      "status": "Machine"
+    },
+    {
+      "id": 308412445,
+      "src": "385d3427abad",
+      "ja": "話す",
+      "status": "Machine"
+    },
+    {
+      "id": 308412446,
+      "src": "c36d819e7bc6",
+      "ja": "使う",
+      "status": "Machine"
+    },
+    {
+      "id": 308412447,
+      "src": "8b862ba45dce",
+      "ja": "取る",
+      "status": "Machine"
+    },
+    {
+      "id": 308412448,
+      "src": "ed077f3d8125",
+      "ja": "開ける",
+      "status": "Machine"
+    },
+    {
+      "id": 308412450,
+      "src": "45986160cf94",
+      "ja": "移動する",
+      "status": "Machine"
+    },
+    {
+      "id": 308412451,
+      "src": "731ce7ed8089",
+      "ja": "押す",
+      "status": "Machine"
+    },
+    {
+      "id": 308412453,
+      "src": "4ac709aa58bc",
+      "ja": "鍵を開ける",
+      "status": "Machine"
+    },
+    {
+      "id": 308412454,
+      "src": "49c266baaaa7",
+      "ja": "探る",
+      "status": "Machine"
+    },
+    {
+      "id": 308412455,
+      "src": "0e6f015f9847",
+      "ja": "のぞく",
+      "status": "Machine"
+    },
+    {
+      "id": 308412456,
+      "src": "d17d84a60499",
+      "ja": "終了",
+      "status": "Machine"
+    },
+    {
+      "id": 308412457,
+      "src": "8898b9f2350b",
+      "ja": "調べる",
+      "status": "Machine"
+    },
+    {
+      "id": 308412458,
+      "src": "6ecc3df6bffd",
+      "ja": "動かす",
+      "status": "Machine"
+    },
+    {
+      "id": 308412460,
+      "src": "b79cac926e0b",
+      "ja": "助ける",
+      "status": "Machine"
+    },
+    {
+      "id": 308412461,
+      "src": "8a043f55ef38",
+      "ja": "殴る",
+      "status": "Machine"
+    },
+    {
+      "id": 308412462,
+      "src": "987da7150a9d",
+      "ja": "拾う",
+      "status": "Machine"
+    },
+    {
+      "id": 308412463,
+      "src": "b66d044181a0",
+      "ja": "引く",
+      "status": "Machine"
+    },
+    {
+      "id": 308412466,
+      "src": "807a0b8c5633",
+      "ja": "踏みつける",
+      "status": "Machine"
+    },
+    {
+      "id": 308412467,
+      "src": "0de452d235ae",
+      "ja": "つづく……",
+      "status": "Machine"
+    },
+    {
+      "id": 310550529,
+      "src": "030d756286e5",
+      "ja": "ベン",
+      "status": "Machine"
+    },
+    {
+      "id": 310550530,
+      "src": "6ac8c6ca8b30",
+      "ja": "叩き切る",
+      "status": "Machine"
+    },
+    {
+      "id": 310550531,
+      "src": "d17d84a60499",
+      "ja": "終了",
+      "status": "Machine"
+    },
+    {
+      "id": 310550537,
+      "src": "7d9eb7acb13e",
+      "ja": "閉じる",
+      "status": "Machine"
+    },
+    {
+      "id": 310550538,
+      "src": "ebecb9cef8f2",
+      "ja": "食べる",
+      "status": "Machine"
+    },
+    {
+      "id": 310550539,
+      "src": "841c9190792c",
+      "ja": "下を見る",
+      "status": "Machine"
+    },
+    {
+      "id": 310550540,
+      "src": "76900f1bfd16",
+      "ja": "戻る",
+      "status": "Machine"
+    },
+    {
+      "id": 312717313,
+      "src": "370b1416608d",
+      "ja": "撃つ",
+      "status": "Machine"
+    },
+    {
+      "id": 312717314,
+      "src": "7d935f258918",
+      "ja": "つかむ",
+      "status": "Machine"
+    },
+    {
+      "id": 312717315,
+      "src": "374d0876c10d",
+      "ja": "呼びかける",
+      "status": "Machine"
+    },
+    {
+      "id": 312717316,
+      "src": "3e0a5b82534a",
+      "ja": "中を見る",
+      "status": "Machine"
+    },
+    {
+      "id": 312717317,
+      "src": "0d791a0a6f01",
+      "ja": "持ち上げる",
+      "status": "Machine"
+    },
+    {
+      "id": 312717319,
+      "src": "37ca3cfb5d85",
+      "ja": "蹴る",
+      "status": "Machine"
+    },
+    {
+      "id": 312717320,
+      "src": "f1bb5ec2a980",
+      "ja": "殴る",
+      "status": "Machine"
+    },
+    {
+      "id": 312717321,
+      "src": "832988ff750f",
+      "ja": "クリスタ",
+      "status": "Machine"
+    },
+    {
+      "id": 312717322,
+      "src": "8c33bae143d9",
+      "ja": "オミッド",
+      "status": "Machine"
+    },
+    {
+      "id": 312717323,
+      "src": "c6402106c821",
+      "ja": "渡す",
+      "status": "Machine"
+    },
+    {
+      "id": 312717324,
+      "src": "638b48bdb5bb",
+      "ja": "突き飛ばす",
+      "status": "Machine"
+    },
+    {
+      "id": 312717325,
+      "src": "ba93802c7e3f",
+      "ja": "突く",
+      "status": "Machine"
+    },
+    {
+      "id": 312717326,
+      "src": "1ef142c8213e",
+      "ja": "戦う",
+      "status": "Machine"
+    },
+    {
+      "id": 312717327,
+      "src": "8976907cb356",
+      "ja": "下がる",
+      "status": "Machine"
+    },
+    {
+      "id": 312717328,
+      "src": "5d2cf954e7a0",
+      "ja": "歩いていく",
+      "status": "Machine"
+    },
+    {
+      "id": 312717329,
+      "src": "dc8659db6d41",
+      "ja": "入る",
+      "status": "Machine"
+    },
+    {
+      "id": 312717330,
+      "src": "07442bf5d909",
+      "ja": "こじ開ける",
+      "status": "Machine"
+    },
+    {
+      "id": 312717331,
+      "src": "211d0bb8cf4f",
+      "ja": "防ぐ",
+      "status": "Machine"
+    },
+    {
+      "id": 312717332,
+      "src": "3d03a1dea561",
+      "ja": "切り替える",
+      "status": "Machine"
+    },
+    {
+      "id": 312717333,
+      "src": "b823d5f9d1ce",
+      "ja": "回す",
+      "status": "Machine"
+    },
+    {
+      "id": 312717334,
+      "src": "eee3edf82a4c",
+      "ja": "チャック",
+      "status": "Machine"
+    },
+    {
+      "id": 312717335,
+      "src": "3e50e0303f41",
+      "ja": "飛び越える",
+      "status": "Machine"
+    },
+    {
+      "id": 312717336,
+      "src": "d406ade2958c",
+      "ja": "取りつける",
+      "status": "Machine"
+    },
+    {
+      "id": 312717337,
+      "src": "ebb8672a6af4",
+      "ja": "置いていく",
+      "status": "Machine"
+    }
+  ]
+}

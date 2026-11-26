@@ -1,0 +1,451 @@
+{
+  "schema": 1,
+  "set": "WalkingDead303",
+  "landb": "env_richmondsafehouse_english.landb",
+  "entries": [
+    {
+      "id": 371523647,
+      "src": "665217146337",
+      "ja": "{SternA}あいつの父親なんだぞ、ケイト。",
+      "status": "Machine"
+    },
+    {
+      "id": 371523650,
+      "src": "99d10abbe446",
+      "ja": "それが……{ThinkA}あいつの望みなんだ。で、これが{SternB}君の望みだろ。{PainA}俺たちの望みだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371523652,
+      "src": "e37d8ae14326",
+      "ja": "ゲイブには父親が必要だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371523653,
+      "src": "5dcabf144e80",
+      "ja": "俺たちの息子じゃない。",
+      "status": "Machine"
+    },
+    {
+      "id": 371523654,
+      "src": "5315225caf15",
+      "ja": "あいつを信じてやろう。",
+      "status": "Machine"
+    },
+    {
+      "id": 371523667,
+      "src": "47caf4aef607",
+      "ja": "{SternA}そこで止まったほうがいいぜ、お前ら。",
+      "status": "Machine"
+    },
+    {
+      "id": 371523669,
+      "src": "bb0c176c708d",
+      "ja": "それと、{ThinkA}事情を説明したほうがいいと思うぜ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371523671,
+      "src": "2648b3d610e7",
+      "ja": "頼む、撃たないでくれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371523672,
+      "src": "9f36e09c5805",
+      "ja": "銃を向けられたままじゃ話さない。",
+      "status": "Machine"
+    },
+    {
+      "id": 371523675,
+      "src": "306ead1015b3",
+      "ja": "{ThinkA}こいつだよな？\u3000例の弟ってのは。",
+      "status": "Machine"
+    },
+    {
+      "id": 371523683,
+      "src": "8b0c5d57c32c",
+      "ja": "{AngryA}さっさと話したほうがいいぜ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371523684,
+      "src": "9ed6b371ec49",
+      "ja": "手短に、はっきりとな。",
+      "status": "Machine"
+    },
+    {
+      "id": 371523686,
+      "src": "799935d1ed5c",
+      "ja": "{WorryA}わかってる？\u3000デヴィッドは、こういうのが生きがいなんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371523687,
+      "src": "9f90a0aa3da9",
+      "ja": "{ThinkA}{FaceAccent}何がだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 371523691,
+      "src": "82f15532a441",
+      "ja": "あいつはそんな奴じゃない。",
+      "status": "Machine"
+    },
+    {
+      "id": 371523692,
+      "src": "424e3b861782",
+      "ja": "今は戦争中だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371523693,
+      "src": "40832095108d",
+      "ja": "あいつらしいな。",
+      "status": "Machine"
+    },
+    {
+      "id": 371523694,
+      "src": "e6db7fb2aed7",
+      "ja": "{WorryA}戦争が生きがいの奴なんていないさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371523695,
+      "src": "c0b9e28772b2",
+      "ja": "{ThinkA}そういうんじゃないと思うけどな。",
+      "status": "Machine"
+    },
+    {
+      "id": 371523696,
+      "src": "915212776986",
+      "ja": "{AngryA}あんたは{FaceAccent}そばにいなかったでしょ、ハビ。{SadA}私みたいには……",
+      "status": "Machine"
+    },
+    {
+      "id": 371523699,
+      "src": "c2c5f06bd254",
+      "ja": "{WorryA}好きだからって、{FaceAccent}うまいとは限らないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371523700,
+      "src": "733b5d1a8bd8",
+      "ja": "{WorryA}確かに、{FaceAccent}ときどき、やけに好戦的になることはあったな。",
+      "status": "Machine"
+    },
+    {
+      "id": 371523701,
+      "src": "edd5a67067a9",
+      "ja": "{ThinkA}今でも、たまにあごが痛むよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371523704,
+      "src": "e2285e05d253",
+      "ja": "{SadA}あの人は、最前線で生きられるんだから。",
+      "status": "Machine"
+    },
+    {
+      "id": 371523705,
+      "src": "f4f1ea536ce9",
+      "ja": "{DisgustA}きっと、毎朝が{FaceAccent}クリスマスみたいなもんでしょうよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371523714,
+      "src": "790d28f8cb40",
+      "ja": "まずは家族を守る。",
+      "status": "Machine"
+    },
+    {
+      "id": 371523715,
+      "src": "2760fb1d107b",
+      "ja": "何をぐずぐずしてる？",
+      "status": "Machine"
+    },
+    {
+      "id": 371523716,
+      "src": "0d667333d0b7",
+      "ja": "俺にできることは少ない。",
+      "status": "Machine"
+    },
+    {
+      "id": 371523720,
+      "src": "7fd5aeb9590b",
+      "ja": "{AngryA}マジ{FaceAccent}{BodyAccent}かよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371523721,
+      "src": "1ee495975599",
+      "ja": "{AngryB}だったら、{FaceAccent}ほら、行くぞ！",
+      "status": "Machine"
+    },
+    {
+      "id": 371523723,
+      "src": "faaf0acfd464",
+      "ja": "俺は一度、{FaceAccent}追い出されてるんだぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371523735,
+      "src": "a114a3417fd8",
+      "ja": "{ThinkA}あんたが手を貸さなきゃ、{SternB}{BodyAccent}私は誰も守れない。",
+      "status": "Machine"
+    },
+    {
+      "id": 371523748,
+      "src": "74292b51e8f0",
+      "ja": "{SadA}ただ、もし――{SadB}もし私が、もっとうまくやれてたらって。",
+      "status": "Machine"
+    },
+    {
+      "id": 371523753,
+      "src": "ad8d812e32a8",
+      "ja": "{ThinkA}二人はここにいれば安全だ。心配いらないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371523754,
+      "src": "13698bed8df3",
+      "ja": "{SternA}必ず迎えに来る。{FaceAccent}二人ともな。",
+      "status": "Machine"
+    },
+    {
+      "id": 371523757,
+      "src": "b3ed1c5ba618",
+      "ja": "出ていくところだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371523760,
+      "src": "a686bd87868d",
+      "ja": "{FearA}ケイト、{ShockA}逃げろ！",
+      "status": "Machine"
+    },
+    {
+      "id": 371523761,
+      "src": "a212c0719b2b",
+      "ja": "この何年かで、すごく仲よくなれたのに――",
+      "status": "Machine"
+    },
+    {
+      "id": 371523762,
+      "src": "e031aa41f38b",
+      "ja": "わ……私、ゲイブは私たちと一緒にいたがるって思ってた。",
+      "status": "Machine"
+    },
+    {
+      "id": 371523763,
+      "src": "732254f3344a",
+      "ja": "あいつはデヴィッドの息子だ。俺たちのじゃない。",
+      "status": "Machine"
+    },
+    {
+      "id": 371523764,
+      "src": "20241723932f",
+      "ja": "本気で、自分の子だと思ってたのに。",
+      "status": "Machine"
+    },
+    {
+      "id": 371523765,
+      "src": "8314f71584f1",
+      "ja": "あの子は、そう思ってなかったんだね。",
+      "status": "Machine"
+    },
+    {
+      "id": 371523768,
+      "src": "1c669120a05e",
+      "ja": "あいつはどんどん大人になってるんだよ、ケイト。",
+      "status": "Machine"
+    },
+    {
+      "id": 371523769,
+      "src": "27ab00a7b98a",
+      "ja": "わかってる……でも、別れるのはつらいよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371523770,
+      "src": "34a3a791f83b",
+      "ja": "あいつが正しいことをするって、信じてやらなきゃ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371523771,
+      "src": "2c14676f6fbf",
+      "ja": "本気でそう思ってるわけじゃないでしょ。そんなはずない。",
+      "status": "Machine"
+    },
+    {
+      "id": 371523772,
+      "src": "fca11192603b",
+      "ja": "どれだけ長く、俺たちがあいつの面倒を見てきたとしてもな。",
+      "status": "Machine"
+    },
+    {
+      "id": 371523773,
+      "src": "74217e34ba94",
+      "ja": "それが現実だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371523774,
+      "src": "162ce16c79a4",
+      "ja": "自分が嫌われたなんて思うな。ゲイブは父親が恋しいだけだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371523775,
+      "src": "a350dc3fa4fc",
+      "ja": "それはわかるけど……別れるのはつらいよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371523777,
+      "src": "db3cb0c043ca",
+      "ja": "その銃、よそに向けてもらえないか？",
+      "status": "Machine"
+    },
+    {
+      "id": 371523778,
+      "src": "1806914b0dc5",
+      "ja": "そいつをよそに向けろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371523780,
+      "src": "7a4d03797373",
+      "ja": "落ち着けよ……手荒な真似はなしだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371523781,
+      "src": "38a5898089a5",
+      "ja": "落ち着けって――ちょうど出ていくところだったんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371523782,
+      "src": "bb68e0ddbc26",
+      "ja": "だろうと思った。連れていけ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371523783,
+      "src": "9dcdfba24fa7",
+      "ja": "けんかだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371523784,
+      "src": "6e8d362801e6",
+      "ja": "世界がクソみたいになった日？\u3000間違いなく、あの人の人生で最高の日だったはずだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371523786,
+      "src": "91e49248fa38",
+      "ja": "あの人が心から楽しそうだったのは、戦争の話をしてるときだけだった。",
+      "status": "Machine"
+    },
+    {
+      "id": 371523787,
+      "src": "fb6a71ee4b2e",
+      "ja": "俺たちは、その真っただ中にいるんだ、ケイト。",
+      "status": "Machine"
+    },
+    {
+      "id": 371523789,
+      "src": "df07f22a761b",
+      "ja": "あいつがこのクソみたいな状況で本領を発揮するなら、俺たちの勝ち目も上がるってもんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371523790,
+      "src": "034ac53012b4",
+      "ja": "ずいぶん遅かったな、ったく！",
+      "status": "Machine"
+    },
+    {
+      "id": 371523791,
+      "src": "79aad1cf363c",
+      "ja": "ほら、急ぐよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 371523792,
+      "src": "3192191e0696",
+      "ja": "ちょっと待て。デヴィッドには、ここへ来いって言われたんだぞ……",
+      "status": "Machine"
+    },
+    {
+      "id": 371523793,
+      "src": "5e069bf15d09",
+      "ja": "あいつは今、ほかの連中と話してる。ほんとだよ、もうすぐ大荒れになる。",
+      "status": "Machine"
+    },
+    {
+      "id": 371523794,
+      "src": "06c7e7463e66",
+      "ja": "あいつには、私たちの助けが要る。",
+      "status": "Machine"
+    },
+    {
+      "id": 371523795,
+      "src": "348383e48a9e",
+      "ja": "まずは、この二人の安全が先だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371523796,
+      "src": "97d074c34f6b",
+      "ja": "ええ、そうでしょうね。",
+      "status": "Machine"
+    },
+    {
+      "id": 371523797,
+      "src": "d1f90bc13721",
+      "ja": "それから行こう。",
+      "status": "Machine"
+    },
+    {
+      "id": 371523798,
+      "src": "81d74ba9e72d",
+      "ja": "俺に何ができる？",
+      "status": "Machine"
+    },
+    {
+      "id": 371523799,
+      "src": "379ac8ea09a1",
+      "ja": "まずは口で言いな。それでだめなら、銃を使いな。",
+      "status": "Machine"
+    },
+    {
+      "id": 371523800,
+      "src": "28ac33c74af2",
+      "ja": "それが、あの二人を守る一番の方法なんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371523801,
+      "src": "61cd267706fd",
+      "ja": "さあ、動くよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371523802,
+      "src": "a3a78d440ad7",
+      "ja": "あいつが待ってる――もう一刻も無駄にできない。",
+      "status": "Machine"
+    },
+    {
+      "id": 371523803,
+      "src": "0a3e1d05be1b",
+      "ja": "絶対だよ……",
+      "status": "Machine"
+    }
+  ]
+}

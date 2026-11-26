@@ -1,0 +1,5647 @@
+{
+  "schema": 1,
+  "set": "MenuSeason3",
+  "landb": "ui_menu_english.landb",
+  "entries": [
+    {
+      "id": 371445761,
+      "src": "3f9f7b79f8c1",
+      "ja": "現在ダウンロードできません。しばらくしてからもう一度お試しください。",
+      "status": "Machine"
+    },
+    {
+      "id": 371445762,
+      "src": "3f9f7b79f8c1",
+      "ja": "現在ダウンロードできません。しばらくしてからもう一度お試しください。",
+      "status": "Machine"
+    },
+    {
+      "id": 371445763,
+      "src": "a06c95004bb5",
+      "ja": "パスワードが無効です",
+      "status": "Machine"
+    },
+    {
+      "id": 371445764,
+      "src": "a06c95004bb5",
+      "ja": "パスワードが無効です",
+      "status": "Machine"
+    },
+    {
+      "id": 371445765,
+      "src": "569b2482a687",
+      "ja": "パスワード：",
+      "status": "Machine"
+    },
+    {
+      "id": 371445766,
+      "src": "7a014e29677a",
+      "ja": "エピソードをインストール中",
+      "status": "Machine"
+    },
+    {
+      "id": 371445767,
+      "src": "45d92d7d9249",
+      "ja": "アップデートが必要です",
+      "status": "Machine"
+    },
+    {
+      "id": 371445768,
+      "src": "1c340144ca99",
+      "ja": "このコンテンツを利用するには、アップデートが必要です。",
+      "status": "Machine"
+    },
+    {
+      "id": 371445769,
+      "src": "b1595eef5d90",
+      "ja": "あなたの選択",
+      "status": "Machine"
+    },
+    {
+      "id": 371445770,
+      "src": "3811ff02aad8",
+      "ja": "あなたの選択",
+      "status": "Machine"
+    },
+    {
+      "id": 371445771,
+      "src": "3b6916660e81",
+      "ja": "全体の音量を調整します。",
+      "status": "Machine"
+    },
+    {
+      "id": 371445772,
+      "src": "a0e63d7c7125",
+      "ja": "今はしない",
+      "status": "Machine"
+    },
+    {
+      "id": 371445773,
+      "src": "1066ad272125",
+      "ja": "もっと見る",
+      "status": "Machine"
+    },
+    {
+      "id": 371445774,
+      "src": "30385237387a",
+      "ja": "エクストラ",
+      "status": "Machine"
+    },
+    {
+      "id": 371445775,
+      "src": "c9a9639463c2",
+      "ja": "動画",
+      "status": "Machine"
+    },
+    {
+      "id": 371445776,
+      "src": "616efbe96852",
+      "ja": "資料集",
+      "status": "Machine"
+    },
+    {
+      "id": 371445777,
+      "src": "1979f5612cec",
+      "ja": "エクストラ",
+      "status": "Machine"
+    },
+    {
+      "id": 371445778,
+      "src": "bfdd510698ef",
+      "ja": "記録",
+      "status": "Machine"
+    },
+    {
+      "id": 371445781,
+      "src": "9c329c00b13d",
+      "ja": "^imageScale:1^\u003Cui_legend_iconFacebook.d3dtx:-13\u003E 共有",
+      "status": "Machine"
+    },
+    {
+      "id": 371445782,
+      "src": "7e5d7c98bb25",
+      "ja": "この動画を共有",
+      "status": "Machine"
+    },
+    {
+      "id": 371445783,
+      "src": "6eb26c0b09ed",
+      "ja": "この動画をもう一度見る",
+      "status": "Machine"
+    },
+    {
+      "id": 371445784,
+      "src": "3d6360e58a2b",
+      "ja": "次の動画を見る",
+      "status": "Machine"
+    },
+    {
+      "id": 371445785,
+      "src": "c9c7c7ecde58",
+      "ja": "再生／一時停止",
+      "status": "Machine"
+    },
+    {
+      "id": 371445786,
+      "src": "c1bb8ac4a9ce",
+      "ja": "早送り",
+      "status": "Machine"
+    },
+    {
+      "id": 371445787,
+      "src": "3fdacfcffc7b",
+      "ja": "Facebook で共有",
+      "status": "Machine"
+    },
+    {
+      "id": 371445788,
+      "src": "e159b06187d3",
+      "ja": "一時停止中",
+      "status": "Machine"
+    },
+    {
+      "id": 371445789,
+      "src": "a18836d6c616",
+      "ja": "早送り中 ×{SPEED}",
+      "status": "Machine"
+    },
+    {
+      "id": 371445790,
+      "src": "88d9bd00d150",
+      "ja": "巻き戻し中 ×{SPEED}",
+      "status": "Machine"
+    },
+    {
+      "id": 371445791,
+      "src": "3067ccff6543",
+      "ja": "ネタバレを含む動画です",
+      "status": "Machine"
+    },
+    {
+      "id": 371445792,
+      "src": "80f2ea490511",
+      "ja": "現在選択中のセーブデータでは、この動画が今後の展開のネタバレになる可能性があります。視聴する前にエピソード{EPISODE NUMBER}をクリアすることをおすすめします。",
+      "status": "Machine"
+    },
+    {
+      "id": 371445793,
+      "src": "1cf5a0db6c5e",
+      "ja": "ダウンロードを中止",
+      "status": "Machine"
+    },
+    {
+      "id": 371445794,
+      "src": "3a02ac5a09ca",
+      "ja": "ダウンロードを中止しますか？\u3000エピソード画面からいつでも再開できます。",
+      "status": "Machine"
+    },
+    {
+      "id": 371445795,
+      "src": "c6c33b78a8ce",
+      "ja": "動画を見る",
+      "status": "Machine"
+    },
+    {
+      "id": 371445796,
+      "src": "dcf1c9290704",
+      "ja": "ダウンロードを中止",
+      "status": "Machine"
+    },
+    {
+      "id": 371445797,
+      "src": "aabd4846c70c",
+      "ja": "ダウンロードを続ける",
+      "status": "Machine"
+    },
+    {
+      "id": 371445798,
+      "src": "2bf0fbc6e347",
+      "ja": "未購入",
+      "status": "Machine"
+    },
+    {
+      "id": 371445799,
+      "src": "2c93f06fac71",
+      "ja": "まだ購入していないコンテンツです。",
+      "status": "Machine"
+    },
+    {
+      "id": 371445800,
+      "src": "bea6a0fdf1d3",
+      "ja": "Telltale アカウントにサインインしました。次回からはゲームを起動すると自動的にログインします。アカウントの詳細は ^color:#ffffff^Telltale.com/profile^^ をご覧ください。",
+      "status": "Machine"
+    },
+    {
+      "id": 371445801,
+      "src": "3d882bc4fe38",
+      "ja": "クラウドセーブを使うと、ゲームの進行状況がクラウドに自動保存され、あとでほかの端末から引き継げます。詳しくは［設定］＞［セーブデータの変更］をご覧ください。",
+      "status": "Machine"
+    },
+    {
+      "id": 371445802,
+      "src": "a71e1a3a31b9",
+      "ja": "クラウドセーブを有効にしますか？",
+      "status": "Machine"
+    },
+    {
+      "id": 371445804,
+      "src": "3addd1123338",
+      "ja": "無料の Telltale アカウントで、限定コンテンツやすばらしいコミュニティを利用できます。",
+      "status": "Machine"
+    },
+    {
+      "id": 371445805,
+      "src": "99c1d1a2307e",
+      "ja": "Telltale アカウントにサインインしました。次回からはゲームを起動すると自動的にサインインします。\n\nアカウントの詳細は ^color:#ffffff^Telltale.com/profile^^ をご覧ください。",
+      "status": "Machine"
+    },
+    {
+      "id": 371445806,
+      "src": "f3878354d393",
+      "ja": "Telltale にサインインするには、必要な項目を入力してください。",
+      "status": "Machine"
+    },
+    {
+      "id": 371445807,
+      "src": "a4a97d88665e",
+      "ja": "Telltale のサーバーとの通信に問題が発生しています。詳しくは Telltale.com/support をご覧ください。",
+      "status": "Machine"
+    },
+    {
+      "id": 371445808,
+      "src": "57fce0048ce5",
+      "ja": "Telltale.com にアクセスしよう！",
+      "status": "Machine"
+    },
+    {
+      "id": 371445809,
+      "src": "91c606ceeab0",
+      "ja": "Telltale アカウントのサインイン／サインアウト",
+      "status": "Machine"
+    },
+    {
+      "id": 371445810,
+      "src": "6565a4b6502a",
+      "ja": "セーブスロット1の{SAVE FILE NAME}を削除すると、ローカルのセーブと Telltale のクラウドセーブの両方が削除されます。両方を削除するには［OK］を、残すには［キャンセル］を選んでください。",
+      "status": "Machine"
+    },
+    {
+      "id": 371445811,
+      "src": "2cf7c70e2db5",
+      "ja": "{SAVE FILE NAME}に上書きコピーしますか？\u3000コピーすると、Telltale のクラウドセーブが置き換わります。",
+      "status": "Machine"
+    },
+    {
+      "id": 371445812,
+      "src": "4bb142971930",
+      "ja": "エピソードをやり直すと、これより後のエピソードのセーブデータは、Telltale のクラウドセーブのデータも含めてすべて削除されます。",
+      "status": "Machine"
+    },
+    {
+      "id": 371445813,
+      "src": "883820565fb0",
+      "ja": "このゲームを削除すると、ローカルのセーブデータが削除されます。Telltale アカウントを作成してクラウドセーブを有効にすれば、あとでセーブデータのコピーをダウンロードできます。",
+      "status": "Machine"
+    },
+    {
+      "id": 371445814,
+      "src": "c1c5b5314180",
+      "ja": "^^Telltale アカウントにサインインしました。次回からはゲームを起動すると自動的にログインします。アカウントの詳細はこちら：^color:#9a600a^Telltale.com/profile",
+      "status": "Machine"
+    },
+    {
+      "id": 371445815,
+      "src": "373c38b82b01",
+      "ja": "^font:MenuBodyLarge.font^^color:#9a600a^^glyphScale:0.8^ゲームをもっと楽しもう！\n^^^glyphScale:0.05^\n^^Telltale アカウントで、新機能や限定コンテンツを利用できます。\n^^^glyphScale:0.4^\n^^Telltale アカウントの特典について詳しくはこちら：^color:#9a600a^Telltale.com/accounts",
+      "status": "Machine"
+    },
+    {
+      "id": 371445816,
+      "src": "13f9d4e751f6",
+      "ja": "あなたの選択をオンラインでもっと見よう！\nTelltale アカウントに登録して、こちらへ：^color:#46a159^Telltale.com/walkingdead",
+      "status": "Machine"
+    },
+    {
+      "id": 371445817,
+      "src": "897e9f4c8b23",
+      "ja": "Telltale のクラウドセーブを有効にする",
+      "status": "Machine"
+    },
+    {
+      "id": 371445818,
+      "src": "961cec66389d",
+      "ja": "Telltale のサーバーとの通信に問題が発生しています。詳しくは ^color:#ffffff^Telltale.com/support^^ をご覧ください。",
+      "status": "Machine"
+    },
+    {
+      "id": 371445819,
+      "src": "921e28909f2d",
+      "ja": "Telltale クラウド同期エラー",
+      "status": "Machine"
+    },
+    {
+      "id": 371445820,
+      "src": "3a0bf3e25560",
+      "ja": "体験版エピソード",
+      "status": "Machine"
+    },
+    {
+      "id": 371445821,
+      "src": "83f9722d9bb2",
+      "ja": "エピソード",
+      "status": "Machine"
+    },
+    {
+      "id": 371445822,
+      "src": "83f9722d9bb2",
+      "ja": "エピソード",
+      "status": "Machine"
+    },
+    {
+      "id": 371445823,
+      "src": "382139044b7d",
+      "ja": "^font:MenuBodyLarge.font^^color:#9a600a^^glyphScale:0.8^シーズン全編を手に入れよう！\n^^^glyphScale:0.05^\n^^『ウォーキング・デッド ニュー・フロンティア』の旅を続けよう。シリーズの残り4エピソードを入手できます。\n詳しくはこちら：^color: #9a600a^Telltale.com/walkingdead",
+      "status": "Machine"
+    },
+    {
+      "id": 371445824,
+      "src": "91f6c9a8cf56",
+      "ja": "^font:MenuBodyLarge.font^^color:#9a600a^^glyphScale:0.8^限定動画を見よう！\n^^^glyphScale:0.05^\n^^Telltale アカウントに登録すると、『ウォーキング・デッド ニュー・フロンティア』の舞台裏シリーズをすべて見られます。",
+      "status": "Machine"
+    },
+    {
+      "id": 371445825,
+      "src": "0f51eaf1c85d",
+      "ja": "その他のオプション",
+      "status": "Machine"
+    },
+    {
+      "id": 371445826,
+      "src": "a3300a2cad7a",
+      "ja": "\u003Cui_legend_moreIcon.d3dtx:-10\u003Eその他のオプション",
+      "status": "Machine"
+    },
+    {
+      "id": 371445827,
+      "src": "a193bfb3282c",
+      "ja": "トレーラーを見る",
+      "status": "Machine"
+    },
+    {
+      "id": 371445828,
+      "src": "e64e6a4fad61",
+      "ja": "シーズンパス",
+      "status": "Machine"
+    },
+    {
+      "id": 371445829,
+      "src": "1e3dd26d17c9",
+      "ja": "動画を再生",
+      "status": "Machine"
+    },
+    {
+      "id": 371445830,
+      "src": "3ebc2a3a7154",
+      "ja": "明るさの調整",
+      "status": "Machine"
+    },
+    {
+      "id": 371445831,
+      "src": "05a2f00b3dd3",
+      "ja": "ハビエルと家族は、敵対する一団と偶然出くわしてしまう。ささいな誤解が、たちまち手に負えない事態へと発展していく。",
+      "status": "Machine"
+    },
+    {
+      "id": 371445832,
+      "src": "bddead42ddd5",
+      "ja": "『ウォーキング・デッド』のシーズンパスで全5エピソードを楽しもう。",
+      "status": "Machine"
+    },
+    {
+      "id": 371445833,
+      "src": "d1d7b8d58a5b",
+      "ja": "事態が悪化の一途をたどるなか、ハビエルは避難民の一団を率いて、近くの町に安全を求める。",
+      "status": "Machine"
+    },
+    {
+      "id": 371445834,
+      "src": "8a72f329052d",
+      "ja": "衝撃の展開が、共に戦う兄弟の間にくさびを打ち込む。",
+      "status": "Machine"
+    },
+    {
+      "id": 371445835,
+      "src": "a8f62ccea6fd",
+      "ja": "共同体が内側から脅かされるなか、ハビエルは愛する者たちを守るため、思いがけない相手と手を組む。",
+      "status": "Machine"
+    },
+    {
+      "id": 371445836,
+      "src": "72be99e0f41c",
+      "ja": "残されたものを救うため、ハビエルたちは大きな犠牲を迫られる。",
+      "status": "Machine"
+    },
+    {
+      "id": 371445837,
+      "src": "f34d1202117c",
+      "ja": "エラー！\u3000動画を再生できません",
+      "status": "Machine"
+    },
+    {
+      "id": 371445838,
+      "src": "82ce31e51e72",
+      "ja": "{VIDEO NAME}を読み込むための Telltale のサーバーとの通信に問題が発生しています。詳しくは Telltale.com/support をご覧ください。",
+      "status": "Machine"
+    },
+    {
+      "id": 371445839,
+      "src": "7d9eb7acb13e",
+      "ja": "閉じる",
+      "status": "Machine"
+    },
+    {
+      "id": 371445840,
+      "src": "1ad3684e27b6",
+      "ja": "フォーラムへ\u003Cui_listButton_browserIcon.d3dtx:-20\u003E",
+      "status": "Machine"
+    },
+    {
+      "id": 371445841,
+      "src": "633f2f2f165c",
+      "ja": "^color:#82e2ff^^font:MenuBodyMedium.font^^glyphScale:.8^エピソード1\n^^^color:#82e2ff^固い絆^glyphScale:.6^ 前編",
+      "status": "Machine"
+    },
+    {
+      "id": 371445842,
+      "src": "12abcf598d96",
+      "ja": "^color:#ffff7e^^font:MenuBodyMedium.font^^glyphScale:.8^エピソード2\n^^^color:#ffff7e^固い絆^glyphScale:.6^ 後編",
+      "status": "Machine"
+    },
+    {
+      "id": 371445843,
+      "src": "6b1b8416eac4",
+      "ja": "^color:#aaffff^^font:MenuBodyMedium.font^^glyphScale:.8^エピソード3\n^^^color:#aaffff^法を超えて",
+      "status": "Machine"
+    },
+    {
+      "id": 371445844,
+      "src": "7dff38c09fdb",
+      "ja": "^color:#ff7e21^^font:MenuBodyMedium.font^^glyphScale:.8^エピソード4\n^^^color:#ff7e21^水よりも濃く",
+      "status": "Machine"
+    },
+    {
+      "id": 371445845,
+      "src": "243fe3524381",
+      "ja": "^color:#ff7e21^^font:MenuBodyMedium.font^^glyphScale:.8^エピソード5\n^^^color:#ff7e21^絞首台から",
+      "status": "Machine"
+    },
+    {
+      "id": 371445846,
+      "src": "7e58f7db7245",
+      "ja": "エピソード4",
+      "status": "Machine"
+    },
+    {
+      "id": 371445847,
+      "src": "765abe36c254",
+      "ja": "エピソード5",
+      "status": "Machine"
+    },
+    {
+      "id": 371445848,
+      "src": "268bc1833e83",
+      "ja": "ありがとうございます",
+      "status": "Machine"
+    },
+    {
+      "id": 371445849,
+      "src": "6a4a5a2eb36a",
+      "ja": "{EPISODE NUMBER}をアンインストール",
+      "status": "Machine"
+    },
+    {
+      "id": 371445850,
+      "src": "0e9161011702",
+      "ja": "更新",
+      "status": "Machine"
+    },
+    {
+      "id": 371445851,
+      "src": "8b9bd680c0b4",
+      "ja": "イントロをもう一度見る",
+      "status": "Machine"
+    },
+    {
+      "id": 371445852,
+      "src": "30c3f7cc3aac",
+      "ja": "^color:#6d1616^^font:MenuDisplayLarge^友達を招待しよう\n^^^glyphScale:.1^\n^^クラウドプレイでは、みんなで一緒に物語の選択を決められます。\n^glyphScale:.4^\n^^参加者はゲームコードを入力し、あなたの画面を見ながら、自分の端末で投票します。\n^glyphScale:.4^\n^^^font:MenuDisplayLarge^^glyphScale:.5^^color:#6d1616^注意：^^Twitch などの配信サービスを通じたプレイは、ネットワークの遅延が生じるためおすすめしません。",
+      "status": "Machine"
+    },
+    {
+      "id": 371445853,
+      "src": "f8f963105bc2",
+      "ja": "メインメニューに戻りますか？\n保存されていない進行状況はすべて失われます。",
+      "status": "Edited"
+    },
+    {
+      "id": 371445854,
+      "src": "5ea6749b07f4",
+      "ja": "新しいコンテンツのダウンロードが完了し、インストールの準備ができました。メインメニューを再起動してインストールしますか？",
+      "status": "Machine"
+    },
+    {
+      "id": 371445855,
+      "src": "f6352aad651d",
+      "ja": "このエピソードを始めますか？\nこれより前のエピソードの選択は、\n自動で決められます。",
+      "status": "Machine"
+    },
+    {
+      "id": 371445856,
+      "src": "1c54af6552b7",
+      "ja": "クラウドセーブの処理中にエラーが発生しました。［再試行］を選ぶともう一度クラウドセーブを行います。［クラウドセーブを無効にする］を選ぶとクラウドセーブをオフにして、ローカルのセーブデータでプレイを続けられます。",
+      "status": "Machine"
+    },
+    {
+      "id": 371445857,
+      "src": "82ae557cf12c",
+      "ja": "クラウド同期中に競合が見つかりました。ローカルのセーブデータをサーバーにアップロードしますか？\u3000それともクラウドセーブをダウンロードしてローカルのデータを上書きしますか？",
+      "status": "Machine"
+    },
+    {
+      "id": 371445858,
+      "src": "5d8df1de3a13",
+      "ja": "別の端末でクラウドセーブの処理が行われています。その処理が終わったら、［再試行］を選んでクラウドセーブを行ってください。［クラウドセーブを無効にする］を選ぶとクラウドセーブをオフにして、ローカルのセーブデータでプレイを続けられます。",
+      "status": "Machine"
+    },
+    {
+      "id": 371445859,
+      "src": "05cfc22f3886",
+      "ja": "このメールアドレスのアカウントはすでに存在します。",
+      "status": "Machine"
+    },
+    {
+      "id": 371445860,
+      "src": "0d56f5f031f8",
+      "ja": "^color:#6d1616^^font:MenuDisplayLarge^ゲームに参加しよう\n^^スマートフォン、タブレット、PC から、次のアドレスにアクセス：\n^color:black^^font:MenuDisplayMedium^",
+      "status": "Machine"
+    },
+    {
+      "id": 371445861,
+      "src": "e55f83b0710d",
+      "ja": "^^ゲームコード：^color:black^^font:MenuDisplayMedium^",
+      "status": "Machine"
+    },
+    {
+      "id": 371445862,
+      "src": "a758264e5ccc",
+      "ja": "^font:MenuBodyLarge.font^^color:#9a600a^^glyphScale:0.8^外出先でも\n続きをプレイ！\n^^^glyphScale:0.05^\n^^Telltale アカウントに登録してクラウドセーブを使えば、進行状況をクラウドに安全に保存できます。",
+      "status": "Machine"
+    },
+    {
+      "id": 371445863,
+      "src": "843588544ad5",
+      "ja": "^font:MenuBodyLarge.font^^color:#9a600a^^glyphScale:1^友達と\nクラウドプレイ！\n^glyphScale:0.2^\n^glyphScale:0.05^\n^^Telltale アカウントに登録して友達を招待し、あなたの物語をクラウドプレイで楽しもう。",
+      "status": "Machine"
+    },
+    {
+      "id": 371445864,
+      "src": "7d919b94b9dc",
+      "ja": "^font:MenuBodyLarge.font^^color:#9a600a^^glyphScale:0.8^あなたの体験を共有しよう！\n^^^glyphScale:0.05^\n^^Telltale アカウントに登録すると、迫力ある映像や大胆な選択、意外な発見を共有できます。",
+      "status": "Machine"
+    },
+    {
+      "id": 371445865,
+      "src": "b11053f40adc",
+      "ja": "動画",
+      "status": "Machine"
+    },
+    {
+      "id": 371445866,
+      "src": "103f69af3fcd",
+      "ja": "^font:MenuDisplayLarge.font^^glyphScale:.90^購入！",
+      "status": "Machine"
+    },
+    {
+      "id": 371445867,
+      "src": "0f8b0ae99f4a",
+      "ja": "^font:MenuDisplayMedium.font^エピソード1を購入",
+      "status": "Machine"
+    },
+    {
+      "id": 371445868,
+      "src": "bcc0bcc9140b",
+      "ja": "サインイン",
+      "status": "Machine"
+    },
+    {
+      "id": 371445869,
+      "src": "cca96a8968c3",
+      "ja": "現在オフラインのため、あなたの選択と結果をオンラインコミュニティのほかのプレイヤーと比較できません。",
+      "status": "Machine"
+    },
+    {
+      "id": 371445871,
+      "src": "255a4b53dbae",
+      "ja": "わかりました",
+      "status": "Machine"
+    },
+    {
+      "id": 371445872,
+      "src": "af84d5a8eace",
+      "ja": "ローカルのセーブをアップロード",
+      "status": "Machine"
+    },
+    {
+      "id": 371445873,
+      "src": "b09a54c13149",
+      "ja": "クラウドセーブをダウンロード",
+      "status": "Machine"
+    },
+    {
+      "id": 371445874,
+      "src": "7d9eb7acb13e",
+      "ja": "閉じる",
+      "status": "Machine"
+    },
+    {
+      "id": 371445875,
+      "src": "71b65504e37c",
+      "ja": "ウェブサイトへ\u003Cui_listButton_browserIcon.d3dtx:-20\u003E",
+      "status": "Machine"
+    },
+    {
+      "id": 371445876,
+      "src": "8c1684ae8e3b",
+      "ja": "ロゴが「かろうじて」見える明るさにスライダーを調整してください。",
+      "status": "Machine"
+    },
+    {
+      "id": 371445877,
+      "src": "6285ce5d2717",
+      "ja": "その他のオプション",
+      "status": "Machine"
+    },
+    {
+      "id": 371445878,
+      "src": "846a0b2957d2",
+      "ja": "購入済み・インストール済み",
+      "status": "Machine"
+    },
+    {
+      "id": 371445879,
+      "src": "0db593a7d19a",
+      "ja": "購入済み・近日配信",
+      "status": "Machine"
+    },
+    {
+      "id": 371445880,
+      "src": "675c670ac7f8",
+      "ja": "購入済み（未インストール）",
+      "status": "Machine"
+    },
+    {
+      "id": 371445881,
+      "src": "bf3efc6a0ecb",
+      "ja": "近日配信",
+      "status": "Machine"
+    },
+    {
+      "id": 371445882,
+      "src": "4ab7a5b3430c",
+      "ja": "配信中",
+      "status": "Machine"
+    },
+    {
+      "id": 371445883,
+      "src": "3835f39c584b",
+      "ja": "購入済み",
+      "status": "Machine"
+    },
+    {
+      "id": 371445884,
+      "src": "cf9071564698",
+      "ja": "購入済み（未ダウンロード）",
+      "status": "Machine"
+    },
+    {
+      "id": 371445885,
+      "src": "719fd5a27546",
+      "ja": "^font:MenuBodyMedium.font^^glyphScale:.8^^^シーズンパス",
+      "status": "Machine"
+    },
+    {
+      "id": 371445886,
+      "src": "de6f22639b19",
+      "ja": "^font:MenuBodyMedium.font^^glyphScale:.8^^^マルチパック",
+      "status": "Machine"
+    },
+    {
+      "id": 371445887,
+      "src": "8651629dd7c6",
+      "ja": "\u003Cui_carousel_lock.d3dtx:-2\u003E{EPISODE NUMBER} 近日配信",
+      "status": "Machine"
+    },
+    {
+      "id": 371445888,
+      "src": "e9e7dafc00c8",
+      "ja": "シーズンパスを購入",
+      "status": "Machine"
+    },
+    {
+      "id": 371445889,
+      "src": "9a6c84fbae0a",
+      "ja": "エピソード4\n^font:MenuDisplayLarge.font^水よりも濃く",
+      "status": "Machine"
+    },
+    {
+      "id": 371445890,
+      "src": "b5457fda14cc",
+      "ja": "エピソード5\n^font:MenuDisplayLarge.font^絞首台から",
+      "status": "Machine"
+    },
+    {
+      "id": 371445891,
+      "src": "54a0e8c17ebb",
+      "ja": "エラー",
+      "status": "Machine"
+    },
+    {
+      "id": 371445892,
+      "src": "00d60e31a4e6",
+      "ja": "走る",
+      "status": "Machine"
+    },
+    {
+      "id": 371445893,
+      "src": "3bf97c93e202",
+      "ja": "戦闘アクション",
+      "status": "Machine"
+    },
+    {
+      "id": 371445894,
+      "src": "9966be402136",
+      "ja": "アカウントを作成しました",
+      "status": "Machine"
+    },
+    {
+      "id": 371445895,
+      "src": "906a53a24827",
+      "ja": "利用規約に同意する",
+      "status": "Machine"
+    },
+    {
+      "id": 371445896,
+      "src": "8808f673a0ba",
+      "ja": "アカウントはすでに存在します",
+      "status": "Machine"
+    },
+    {
+      "id": 371445897,
+      "src": "6e92a6f97926",
+      "ja": "無効なメールアドレス",
+      "status": "Machine"
+    },
+    {
+      "id": 371445898,
+      "src": "ebc4eb7d58d9",
+      "ja": "無効なメールアドレスが入力されました。",
+      "status": "Machine"
+    },
+    {
+      "id": 371445899,
+      "src": "97319ce8f93e",
+      "ja": "パスワードは6文字以上にしてください。",
+      "status": "Machine"
+    },
+    {
+      "id": 371445900,
+      "src": "e2c370929072",
+      "ja": "サーバーに接続しています……",
+      "status": "Machine"
+    },
+    {
+      "id": 371445901,
+      "src": "7be69726b8cd",
+      "ja": "サーバーに接続しています……\n\nコンテンツを保存しています。本体の電源を切らないでください。",
+      "status": "Machine"
+    },
+    {
+      "id": 371445902,
+      "src": "17507dcf8457",
+      "ja": "メールアドレス：",
+      "status": "Machine"
+    },
+    {
+      "id": 371445903,
+      "src": "9a4ec0c274d3",
+      "ja": "Telltale アカウントを作成",
+      "status": "Machine"
+    },
+    {
+      "id": 371445904,
+      "src": "6427a34250a6",
+      "ja": "アカウントを連携中……",
+      "status": "Machine"
+    },
+    {
+      "id": 371445905,
+      "src": "509b03b18a7e",
+      "ja": "メールで最新情報を受け取る",
+      "status": "Machine"
+    },
+    {
+      "id": 371445906,
+      "src": "4987ba2b6d09",
+      "ja": "パスワードが一致しません",
+      "status": "Machine"
+    },
+    {
+      "id": 371445907,
+      "src": "a6a413115393",
+      "ja": "確認欄と一致するように、パスワードを入力し直してください。",
+      "status": "Machine"
+    },
+    {
+      "id": 371445908,
+      "src": "ef5d26540980",
+      "ja": "メールアドレスまたはパスワードを入力し直す",
+      "status": "Machine"
+    },
+    {
+      "id": 371445909,
+      "src": "bf13600a1124",
+      "ja": "サインインしています",
+      "status": "Machine"
+    },
+    {
+      "id": 371445910,
+      "src": "bcc0bcc9140b",
+      "ja": "サインイン",
+      "status": "Machine"
+    },
+    {
+      "id": 371445911,
+      "src": "e0e321c4d656",
+      "ja": "利用規約",
+      "status": "Machine"
+    },
+    {
+      "id": 371445912,
+      "src": "7215a32fb913",
+      "ja": "利用規約に同意してください",
+      "status": "Machine"
+    },
+    {
+      "id": 371445913,
+      "src": "2d75b76b2dcf",
+      "ja": "アカウント",
+      "status": "Machine"
+    },
+    {
+      "id": 371445914,
+      "src": "0c8b937a2aa0",
+      "ja": "パスワードが違います",
+      "status": "Machine"
+    },
+    {
+      "id": 371445915,
+      "src": "658ee4c9cd0a",
+      "ja": "入力されたパスワードが登録情報と一致しません。確認して、もう一度お試しください。",
+      "status": "Machine"
+    },
+    {
+      "id": 371445916,
+      "src": "b29de22e2bfa",
+      "ja": "アカウントを連携できません",
+      "status": "Machine"
+    },
+    {
+      "id": 371445917,
+      "src": "30aa69b29d9f",
+      "ja": "不明なエラーが発生しました。",
+      "status": "Machine"
+    },
+    {
+      "id": 371445918,
+      "src": "ee382e863019",
+      "ja": "未登録のメールアドレス",
+      "status": "Machine"
+    },
+    {
+      "id": 371445919,
+      "src": "d3c5275c16e8",
+      "ja": "入力されたメールアドレスは登録されていません。もう一度お試しください。",
+      "status": "Machine"
+    },
+    {
+      "id": 371445920,
+      "src": "263d3de23f03",
+      "ja": "クラウドプレイ",
+      "status": "Machine"
+    },
+    {
+      "id": 371445921,
+      "src": "8b4c57707779",
+      "ja": "^^観客の参加人数：^color:black^^font:MenuDisplayMedium^",
+      "status": "Machine"
+    },
+    {
+      "id": 371445922,
+      "src": "2f51be480649",
+      "ja": "クラウドプレイでは、ほかの人が会話の選択肢を提案して、一緒に遊べます。\nクラウドプレイを有効にしますか？",
+      "status": "Machine"
+    },
+    {
+      "id": 371445923,
+      "src": "ada05346e994",
+      "ja": "アクション／\n会話の選択肢",
+      "status": "Machine"
+    },
+    {
+      "id": 371445924,
+      "src": "758f487fe8e9",
+      "ja": "持ち物",
+      "status": "Machine"
+    },
+    {
+      "id": 371445925,
+      "src": "6ecc3df6bffd",
+      "ja": "移動",
+      "status": "Machine"
+    },
+    {
+      "id": 371445926,
+      "src": "ffb3c5f2edc3",
+      "ja": "ポーズメニュー",
+      "status": "Machine"
+    },
+    {
+      "id": 371445927,
+      "src": "167429dae80c",
+      "ja": "カーソル移動／\nカメラ移動",
+      "status": "Machine"
+    },
+    {
+      "id": 371445928,
+      "src": "c59b6b44f19e",
+      "ja": "調べられる物を\n表示",
+      "status": "Machine"
+    },
+    {
+      "id": 371445929,
+      "src": "c45d95b6e65a",
+      "ja": "追加アクション",
+      "status": "Machine"
+    },
+    {
+      "id": 371445930,
+      "src": "3676800cd56a",
+      "ja": "アクションを選択",
+      "status": "Machine"
+    },
+    {
+      "id": 371445931,
+      "src": "4548f9248c22",
+      "ja": "持ち物を\n切り替え",
+      "status": "Machine"
+    },
+    {
+      "id": 371445932,
+      "src": "ec7b4df96584",
+      "ja": "ポーズメニュー／前のメニュー",
+      "status": "Machine"
+    },
+    {
+      "id": 371445933,
+      "src": "ffb3c5f2edc3",
+      "ja": "ポーズメニュー",
+      "status": "Machine"
+    },
+    {
+      "id": 371445934,
+      "src": "e27316f9bc84",
+      "ja": "タッチ面をスワイプ、タッチ、ドラッグして移動や選択をします。",
+      "status": "Machine"
+    },
+    {
+      "id": 371445935,
+      "src": "6ecc3df6bffd",
+      "ja": "移動",
+      "status": "Machine"
+    },
+    {
+      "id": 371445936,
+      "src": "ece2fffd5e5c",
+      "ja": "調べられる物を\n表示",
+      "status": "Machine"
+    },
+    {
+      "id": 371445937,
+      "src": "7e4e2ee8864c",
+      "ja": "決定／アクション",
+      "status": "Machine"
+    },
+    {
+      "id": 371445938,
+      "src": "167429dae80c",
+      "ja": "カーソル移動／\nカメラ移動",
+      "status": "Machine"
+    },
+    {
+      "id": 371445939,
+      "src": "8275a915cd4e",
+      "ja": "画面のどこかをタップすると、タッチ操作を表示します。",
+      "status": "Machine"
+    },
+    {
+      "id": 371445940,
+      "src": "ff8059dc6752",
+      "ja": "アクション",
+      "status": "Machine"
+    },
+    {
+      "id": 371445941,
+      "src": "758f487fe8e9",
+      "ja": "持ち物",
+      "status": "Machine"
+    },
+    {
+      "id": 371445942,
+      "src": "77361aeaf974",
+      "ja": "画面をタッチしてドラッグすると移動します。",
+      "status": "Machine"
+    },
+    {
+      "id": 371445943,
+      "src": "ffb3c5f2edc3",
+      "ja": "ポーズメニュー",
+      "status": "Machine"
+    },
+    {
+      "id": 371445944,
+      "src": "ee67a7f8aaac",
+      "ja": "オンライン無効",
+      "status": "Machine"
+    },
+    {
+      "id": 371445945,
+      "src": "d028919323e0",
+      "ja": "保護者による使用制限のため、PlayStation™Network のアカウントでオンラインサービスが無効になっています。",
+      "status": "Machine"
+    },
+    {
+      "id": 371445946,
+      "src": "c94d2fe05c17",
+      "ja": "保護者による使用制限のため、アカウントでオンラインサービスが無効になっています。",
+      "status": "Machine"
+    },
+    {
+      "id": 371445947,
+      "src": "8ab6812a66e4",
+      "ja": "キャンセルされました",
+      "status": "Machine"
+    },
+    {
+      "id": 371445948,
+      "src": "71f739a80227",
+      "ja": "操作はキャンセルされました。",
+      "status": "Machine"
+    },
+    {
+      "id": 371445949,
+      "src": "d664101e6238",
+      "ja": "接続に失敗しました",
+      "status": "Machine"
+    },
+    {
+      "id": 371445950,
+      "src": "427c10c5ae35",
+      "ja": "ホストへの接続に失敗しました。",
+      "status": "Machine"
+    },
+    {
+      "id": 371445951,
+      "src": "010642e40696",
+      "ja": "支払いができません",
+      "status": "Machine"
+    },
+    {
+      "id": 371445952,
+      "src": "51ce3c8b906a",
+      "ja": "このアカウントでは支払いが許可されていません",
+      "status": "Machine"
+    },
+    {
+      "id": 371445953,
+      "src": "5e001b851c75",
+      "ja": "ホスト名を解決できません",
+      "status": "Machine"
+    },
+    {
+      "id": 371445954,
+      "src": "6dc7d57b3214",
+      "ja": "ホスト名を解決できませんでした。",
+      "status": "Machine"
+    },
+    {
+      "id": 371445955,
+      "src": "4cc46b806b5a",
+      "ja": "ネットワークを利用できません",
+      "status": "Machine"
+    },
+    {
+      "id": 371445956,
+      "src": "f2e62ea4c2ea",
+      "ja": "Xbox Live の機能を利用するには、Xbox Live にサインインする必要があります。",
+      "status": "Machine"
+    },
+    {
+      "id": 371445957,
+      "src": "6625e8a020fe",
+      "ja": "PlayStation®3 を PlayStation™Network に接続してください",
+      "status": "Machine"
+    },
+    {
+      "id": 371445958,
+      "src": "e3627854dfe4",
+      "ja": "PlayStation®4 を PlayStation™Network に接続してください",
+      "status": "Machine"
+    },
+    {
+      "id": 371445959,
+      "src": "9bd59ffc884c",
+      "ja": "端末をインターネットに接続してください",
+      "status": "Machine"
+    },
+    {
+      "id": 371445960,
+      "src": "1e6a6f9266e5",
+      "ja": "インターネットに接続してください",
+      "status": "Machine"
+    },
+    {
+      "id": 371445961,
+      "src": "d260637d4a35",
+      "ja": "しばらくしてからお試しください",
+      "status": "Machine"
+    },
+    {
+      "id": 371445962,
+      "src": "c703bf207e25",
+      "ja": "現在ダウンロードできるコンテンツはありません。しばらくしてからもう一度お試しください。",
+      "status": "Machine"
+    },
+    {
+      "id": 371445963,
+      "src": "36e6774dae5f",
+      "ja": "データを書き込めません",
+      "status": "Machine"
+    },
+    {
+      "id": 371445964,
+      "src": "f9637482ce18",
+      "ja": "ダウンロードしたファイルをディスクに保存する際に問題が発生しました。空き容量が不足している可能性があります。",
+      "status": "Machine"
+    },
+    {
+      "id": 371445965,
+      "src": "02bd34929917",
+      "ja": "失敗しました",
+      "status": "Machine"
+    },
+    {
+      "id": 371445966,
+      "src": "2733a534a0da",
+      "ja": "コンテンツのダウンロードに失敗しました。",
+      "status": "Machine"
+    },
+    {
+      "id": 371445967,
+      "src": "98d409eaa027",
+      "ja": "インストール済み",
+      "status": "Machine"
+    },
+    {
+      "id": 371445968,
+      "src": "4a1109897216",
+      "ja": "コンテンツはすでにインストールされています。",
+      "status": "Machine"
+    },
+    {
+      "id": 371445969,
+      "src": "d260637d4a35",
+      "ja": "しばらくしてからお試しください",
+      "status": "Machine"
+    },
+    {
+      "id": 371445970,
+      "src": "db8ee45f8fe2",
+      "ja": "エピソード1を購入",
+      "status": "Machine"
+    },
+    {
+      "id": 371445971,
+      "src": "9b26b8a557e5",
+      "ja": "先にエピソード1を購入してください。",
+      "status": "Machine"
+    },
+    {
+      "id": 371445972,
+      "src": "4cc46b806b5a",
+      "ja": "ネットワークを利用できません",
+      "status": "Machine"
+    },
+    {
+      "id": 371445973,
+      "src": "6625e8a020fe",
+      "ja": "PlayStation®3 を PlayStation™Network に接続してください",
+      "status": "Machine"
+    },
+    {
+      "id": 371445974,
+      "src": "e3627854dfe4",
+      "ja": "PlayStation®4 を PlayStation™Network に接続してください",
+      "status": "Machine"
+    },
+    {
+      "id": 371445975,
+      "src": "9bd59ffc884c",
+      "ja": "端末をインターネットに接続してください",
+      "status": "Machine"
+    },
+    {
+      "id": 371445976,
+      "src": "1e6a6f9266e5",
+      "ja": "インターネットに接続してください",
+      "status": "Machine"
+    },
+    {
+      "id": 371445977,
+      "src": "4cc46b806b5a",
+      "ja": "ネットワークを利用できません",
+      "status": "Machine"
+    },
+    {
+      "id": 371445978,
+      "src": "f2e62ea4c2ea",
+      "ja": "Xbox Live の機能を利用するには、Xbox Live にサインインする必要があります。",
+      "status": "Machine"
+    },
+    {
+      "id": 371445979,
+      "src": "6625e8a020fe",
+      "ja": "PlayStation®3 を PlayStation™Network に接続してください",
+      "status": "Machine"
+    },
+    {
+      "id": 371445980,
+      "src": "e3627854dfe4",
+      "ja": "PlayStation®4 を PlayStation™Network に接続してください",
+      "status": "Machine"
+    },
+    {
+      "id": 371445981,
+      "src": "9bd59ffc884c",
+      "ja": "端末をインターネットに接続してください",
+      "status": "Machine"
+    },
+    {
+      "id": 371445982,
+      "src": "1e6a6f9266e5",
+      "ja": "インターネットに接続してください",
+      "status": "Machine"
+    },
+    {
+      "id": 371445983,
+      "src": "24ca328def52",
+      "ja": "DLCが見つかりません",
+      "status": "Machine"
+    },
+    {
+      "id": 371445984,
+      "src": "c910882fdac8",
+      "ja": "DLCが見つかりませんでした。",
+      "status": "Machine"
+    },
+    {
+      "id": 371445985,
+      "src": "8a2409ae870d",
+      "ja": "接続できません",
+      "status": "Machine"
+    },
+    {
+      "id": 371445986,
+      "src": "248904924946",
+      "ja": "タイムアウト",
+      "status": "Machine"
+    },
+    {
+      "id": 371445987,
+      "src": "d297631477dc",
+      "ja": "サーバーへの接続または応答の待機がタイムアウトしました。",
+      "status": "Machine"
+    },
+    {
+      "id": 371445988,
+      "src": "8282430b9198",
+      "ja": "非対応",
+      "status": "Machine"
+    },
+    {
+      "id": 371445989,
+      "src": "32cb2b088797",
+      "ja": "現在のプラットフォームでは購入システムに対応していません。",
+      "status": "Machine"
+    },
+    {
+      "id": 371445990,
+      "src": "f2e62ea4c2ea",
+      "ja": "Xbox Live の機能を利用するには、Xbox Live にサインインする必要があります。",
+      "status": "Machine"
+    },
+    {
+      "id": 371445991,
+      "src": "dbc90cdfdaf2",
+      "ja": "配信状況を確認",
+      "status": "Machine"
+    },
+    {
+      "id": 371445992,
+      "src": "25e46d0d8798",
+      "ja": "{EPISODE NUMBER}を続ける",
+      "status": "Machine"
+    },
+    {
+      "id": 371445993,
+      "src": "0c9818bfc5e3",
+      "ja": "{EPISODE NUMBER}をダウンロード",
+      "status": "Machine"
+    },
+    {
+      "id": 371445994,
+      "src": "9c3cb8b62d6a",
+      "ja": "{EPISODE NUMBER}をインストール",
+      "status": "Machine"
+    },
+    {
+      "id": 371445995,
+      "src": "921b05d2fd80",
+      "ja": "{EPISODE NUMBER}を購入",
+      "status": "Machine"
+    },
+    {
+      "id": 371445996,
+      "src": "ab020459f26f",
+      "ja": "{EPISODE NUMBER}をやり直す",
+      "status": "Machine"
+    },
+    {
+      "id": 371445997,
+      "src": "5a6a38dd9107",
+      "ja": "{EPISODE NUMBER}を始める",
+      "status": "Machine"
+    },
+    {
+      "id": 371445998,
+      "src": "a31ab32d235c",
+      "ja": "一部ダウンロード済み",
+      "status": "Machine"
+    },
+    {
+      "id": 371445999,
+      "src": "6473858853a9",
+      "ja": "映像と音声の設定",
+      "status": "Machine"
+    },
+    {
+      "id": 371446000,
+      "src": "39d667b8a523",
+      "ja": "貼り付け先のスロットを選択",
+      "status": "Machine"
+    },
+    {
+      "id": 371446001,
+      "src": "400d38e5cfee",
+      "ja": "コピー中",
+      "status": "Machine"
+    },
+    {
+      "id": 371446002,
+      "src": "8f650e1beb32",
+      "ja": "クレジットを見る",
+      "status": "Machine"
+    },
+    {
+      "id": 371446003,
+      "src": "01cb1cfcae3b",
+      "ja": "クラウドプレイ設定",
+      "status": "Machine"
+    },
+    {
+      "id": 371446004,
+      "src": "607bb0ae9e38",
+      "ja": "削除するスロットを選択",
+      "status": "Machine"
+    },
+    {
+      "id": 371446005,
+      "src": "583dc7711871",
+      "ja": "ゲームプレイ設定",
+      "status": "Machine"
+    },
+    {
+      "id": 371446006,
+      "src": "f656cdab39d4",
+      "ja": "グラフィック設定",
+      "status": "Machine"
+    },
+    {
+      "id": 371446007,
+      "src": "5b5f8d4f6743",
+      "ja": "一時停止中",
+      "status": "Machine"
+    },
+    {
+      "id": 371446008,
+      "src": "6543114f6862",
+      "ja": "名前を変更するスロットを選択",
+      "status": "Machine"
+    },
+    {
+      "id": 371446009,
+      "src": "c992d987fdd3",
+      "ja": "セーブデータ",
+      "status": "Machine"
+    },
+    {
+      "id": 371446010,
+      "src": "02f6ea12816a",
+      "ja": "設定",
+      "status": "Machine"
+    },
+    {
+      "id": 371446011,
+      "src": "9733b1fc5f97",
+      "ja": "遊び方",
+      "status": "Machine"
+    },
+    {
+      "id": 371446012,
+      "src": "e910f44e38d3",
+      "ja": "操作方法",
+      "status": "Machine"
+    },
+    {
+      "id": 371446013,
+      "src": "89713b9c9c1b",
+      "ja": "同意する",
+      "status": "Machine"
+    },
+    {
+      "id": 371446014,
+      "src": "74cf2bc63fe1",
+      "ja": "実績",
+      "status": "Machine"
+    },
+    {
+      "id": 371446015,
+      "src": "8a925df9f049",
+      "ja": "トロフィー",
+      "status": "Machine"
+    },
+    {
+      "id": 371446016,
+      "src": "4b7b839aed90",
+      "ja": "アンチエイリアス",
+      "status": "Machine"
+    },
+    {
+      "id": 371446017,
+      "src": "31e392d1c037",
+      "ja": "適用",
+      "status": "Machine"
+    },
+    {
+      "id": 371446018,
+      "src": "0ece91870cc8",
+      "ja": "映像と音声",
+      "status": "Machine"
+    },
+    {
+      "id": 371446019,
+      "src": "384c67e29d75",
+      "ja": "購入！",
+      "status": "Machine"
+    },
+    {
+      "id": 371446020,
+      "src": "19766ed6ccb2",
+      "ja": "キャンセル",
+      "status": "Machine"
+    },
+    {
+      "id": 371446021,
+      "src": "108f0a26d5b1",
+      "ja": "クラウドセーブ",
+      "status": "Machine"
+    },
+    {
+      "id": 371446022,
+      "src": "4f7d64017689",
+      "ja": "近日配信",
+      "status": "Machine"
+    },
+    {
+      "id": 371446023,
+      "src": "31fbef162594",
+      "ja": "続ける",
+      "status": "Machine"
+    },
+    {
+      "id": 371446024,
+      "src": "13a6b22428cd",
+      "ja": "遊び方",
+      "status": "Machine"
+    },
+    {
+      "id": 371446025,
+      "src": "799c26913574",
+      "ja": "操作方法",
+      "status": "Machine"
+    },
+    {
+      "id": 371446026,
+      "src": "8d525e5f158b",
+      "ja": "コピーしました",
+      "status": "Machine"
+    },
+    {
+      "id": 371446027,
+      "src": "82bc68a66588",
+      "ja": "コピー中",
+      "status": "Machine"
+    },
+    {
+      "id": 371446028,
+      "src": "2a6b24ad2872",
+      "ja": "クレジット",
+      "status": "Machine"
+    },
+    {
+      "id": 371446029,
+      "src": "2db97512f467",
+      "ja": "観客が決める！",
+      "status": "Machine"
+    },
+    {
+      "id": 371446030,
+      "src": "ea988fd31a73",
+      "ja": "クラウドプレイ",
+      "status": "Machine"
+    },
+    {
+      "id": 371446031,
+      "src": "536fb30c0273",
+      "ja": "現在のセーブ",
+      "status": "Machine"
+    },
+    {
+      "id": 371446032,
+      "src": "e2d0a54968ea",
+      "ja": "削除",
+      "status": "Machine"
+    },
+    {
+      "id": 371446033,
+      "src": "d4c952d126db",
+      "ja": "クラウドセーブを無効にする",
+      "status": "Machine"
+    },
+    {
+      "id": 371446034,
+      "src": "d693ae952844",
+      "ja": "ゲームコードを表示",
+      "status": "Machine"
+    },
+    {
+      "id": 371446035,
+      "src": "9fe6f367eaf9",
+      "ja": "表示スタイル",
+      "status": "Machine"
+    },
+    {
+      "id": 371446036,
+      "src": "d6eafe823591",
+      "ja": "ダウンロード",
+      "status": "Machine"
+    },
+    {
+      "id": 371446037,
+      "src": "37b345555d7e",
+      "ja": "ダウンロード中",
+      "status": "Machine"
+    },
+    {
+      "id": 371446038,
+      "src": "c6c094bc0054",
+      "ja": "空き",
+      "status": "Machine"
+    },
+    {
+      "id": 371446039,
+      "src": "5342e09f2729",
+      "ja": "有効にする",
+      "status": "Machine"
+    },
+    {
+      "id": 371446040,
+      "src": "1e2ea4ed42df",
+      "ja": "エピソード1",
+      "status": "Machine"
+    },
+    {
+      "id": 371446041,
+      "src": "8df675ff28e4",
+      "ja": "エピソード2",
+      "status": "Machine"
+    },
+    {
+      "id": 371446042,
+      "src": "abd712f839e8",
+      "ja": "エピソード3",
+      "status": "Machine"
+    },
+    {
+      "id": 371446043,
+      "src": "62523c509aca",
+      "ja": "体験版を終了",
+      "status": "Machine"
+    },
+    {
+      "id": 371446044,
+      "src": "cd3943f36e01",
+      "ja": "ゲームを終了",
+      "status": "Machine"
+    },
+    {
+      "id": 371446045,
+      "src": "31bcb8940fff",
+      "ja": "ゲームプレイ",
+      "status": "Machine"
+    },
+    {
+      "id": 371446046,
+      "src": "a874fca87cdd",
+      "ja": "グラフィック",
+      "status": "Machine"
+    },
+    {
+      "id": 371446047,
+      "src": "c4ebc6d4a583",
+      "ja": "高",
+      "status": "Machine"
+    },
+    {
+      "id": 371446048,
+      "src": "9cf926c02252",
+      "ja": "ホストが決める",
+      "status": "Machine"
+    },
+    {
+      "id": 371446049,
+      "src": "569ca49f4aaf",
+      "ja": "インストール",
+      "status": "Machine"
+    },
+    {
+      "id": 371446050,
+      "src": "f8b32f4e92bd",
+      "ja": "インストール済み",
+      "status": "Machine"
+    },
+    {
+      "id": 371446051,
+      "src": "99b839747a2e",
+      "ja": "Y軸反転",
+      "status": "Machine"
+    },
+    {
+      "id": 371446052,
+      "src": "fd30fe681b4b",
+      "ja": "参加",
+      "status": "Machine"
+    },
+    {
+      "id": 371446053,
+      "src": "ab80540d98d2",
+      "ja": "大",
+      "status": "Machine"
+    },
+    {
+      "id": 371446054,
+      "src": "f793de205ead",
+      "ja": "低",
+      "status": "Machine"
+    },
+    {
+      "id": 371446055,
+      "src": "35f9896e9461",
+      "ja": "メインメニュー",
+      "status": "Machine"
+    },
+    {
+      "id": 371446056,
+      "src": "8e588cd18774",
+      "ja": "中",
+      "status": "Machine"
+    },
+    {
+      "id": 371446057,
+      "src": "057b5de48d7b",
+      "ja": "最小限",
+      "status": "Machine"
+    },
+    {
+      "id": 371446058,
+      "src": "1ea442a134b2",
+      "ja": "いいえ",
+      "status": "Machine"
+    },
+    {
+      "id": 371446059,
+      "src": "3b7d67493a51",
+      "ja": "結構です",
+      "status": "Machine"
+    },
+    {
+      "id": 371446060,
+      "src": "ca7981b46ecf",
+      "ja": "オフ",
+      "status": "Machine"
+    },
+    {
+      "id": 371446061,
+      "src": "565339bc4d33",
+      "ja": "OK",
+      "status": "Machine"
+    },
+    {
+      "id": 371446062,
+      "src": "130011756125",
+      "ja": "オン",
+      "status": "Machine"
+    },
+    {
+      "id": 371446063,
+      "src": "1c8fc6596c0a",
+      "ja": "体験版をプレイ",
+      "status": "Machine"
+    },
+    {
+      "id": 371446064,
+      "src": "3064d79a295c",
+      "ja": "名前を変更",
+      "status": "Machine"
+    },
+    {
+      "id": 371446065,
+      "src": "d4055fafa379",
+      "ja": "解像度",
+      "status": "Machine"
+    },
+    {
+      "id": 371446066,
+      "src": "ddbe67eb6c50",
+      "ja": "体験版をやり直す",
+      "status": "Machine"
+    },
+    {
+      "id": 371446067,
+      "src": "e0a6f45fb1d5",
+      "ja": "エピソードをやり直す",
+      "status": "Machine"
+    },
+    {
+      "id": 371446068,
+      "src": "a76e13b98392",
+      "ja": "復元",
+      "status": "Machine"
+    },
+    {
+      "id": 371446069,
+      "src": "16351f9dfd78",
+      "ja": "購入の復元",
+      "status": "Machine"
+    },
+    {
+      "id": 371446070,
+      "src": "95fae3b38c74",
+      "ja": "ゲームを再開",
+      "status": "Machine"
+    },
+    {
+      "id": 371446071,
+      "src": "01107a5476c9",
+      "ja": "セーブ1",
+      "status": "Machine"
+    },
+    {
+      "id": 371446072,
+      "src": "31eea17df56f",
+      "ja": "セーブ2",
+      "status": "Machine"
+    },
+    {
+      "id": 371446073,
+      "src": "207518c41f6e",
+      "ja": "セーブ3",
+      "status": "Machine"
+    },
+    {
+      "id": 371446074,
+      "src": "233ba7e76606",
+      "ja": "セーブ4",
+      "status": "Machine"
+    },
+    {
+      "id": 371446075,
+      "src": "8c2868ea7795",
+      "ja": "セーブデータ",
+      "status": "Machine"
+    },
+    {
+      "id": 371446076,
+      "src": "75dbc145c193",
+      "ja": "セーブスロットの名前を変更",
+      "status": "Machine"
+    },
+    {
+      "id": 371446077,
+      "src": "74a883a037bc",
+      "ja": "設定",
+      "status": "Machine"
+    },
+    {
+      "id": 371446078,
+      "src": "1f5d82668937",
+      "ja": "影の品質",
+      "status": "Machine"
+    },
+    {
+      "id": 371446079,
+      "src": "5263293fc202",
+      "ja": "小",
+      "status": "Machine"
+    },
+    {
+      "id": 371446080,
+      "src": "ef6691545d2c",
+      "ja": "標準",
+      "status": "Machine"
+    },
+    {
+      "id": 371446081,
+      "src": "8b7e16f5b04d",
+      "ja": "エピソードを始める",
+      "status": "Machine"
+    },
+    {
+      "id": 371446082,
+      "src": "21e131b89fd2",
+      "ja": "字幕を表示",
+      "status": "Machine"
+    },
+    {
+      "id": 371446083,
+      "src": "427b8cc3fb4b",
+      "ja": "字幕のサイズ",
+      "status": "Machine"
+    },
+    {
+      "id": 371446084,
+      "src": "b9e6f1bb561f",
+      "ja": "テクスチャの品質",
+      "status": "Machine"
+    },
+    {
+      "id": 371446085,
+      "src": "df0fe9e00d35",
+      "ja": "再試行",
+      "status": "Machine"
+    },
+    {
+      "id": 371446086,
+      "src": "ca1844969742",
+      "ja": "利用できません",
+      "status": "Machine"
+    },
+    {
+      "id": 371446087,
+      "src": "35ca3ab08077",
+      "ja": "体験版をアンロック",
+      "status": "Machine"
+    },
+    {
+      "id": 371446088,
+      "src": "682377ad30b7",
+      "ja": "マスター音量",
+      "status": "Machine"
+    },
+    {
+      "id": 371446089,
+      "src": "b3f848c2a09a",
+      "ja": "音楽の音量",
+      "status": "Machine"
+    },
+    {
+      "id": 371446090,
+      "src": "f024d23702d2",
+      "ja": "フルスクリーン",
+      "status": "Machine"
+    },
+    {
+      "id": 371446091,
+      "src": "85a39ab345d6",
+      "ja": "はい",
+      "status": "Machine"
+    },
+    {
+      "id": 371446092,
+      "src": "0a44105d795f",
+      "ja": "\u003Cui_legend_faceButtonDown.d3dtx:-6\u003E 選択  \u003Cui_legend_faceButtonLeft.d3dtx:-6\u003E パスワードを忘れた場合  \u003Cui_legend_faceButtonRight.d3dtx:-6\u003E キャンセル\n\u003Cui_legend_faceButtonUp.d3dtx:-6\u003E プロフィールの変更  ",
+      "status": "Machine"
+    },
+    {
+      "id": 371446093,
+      "src": "77e11a942334",
+      "ja": "\u003Cui_legend_faceButtonDown.d3dtx:-6\u003E 選択  \u003Cui_legend_faceButtonLeft.d3dtx:-6\u003E  パスワードを忘れた場合  \u003Cui_legend_faceButtonRight.d3dtx:-6\u003E キャンセル",
+      "status": "Machine"
+    },
+    {
+      "id": 371446094,
+      "src": "d80d0faa5896",
+      "ja": "変更を適用",
+      "status": "Machine"
+    },
+    {
+      "id": 371446095,
+      "src": "76900f1bfd16",
+      "ja": "戻る",
+      "status": "Machine"
+    },
+    {
+      "id": 371446096,
+      "src": "64e3cb0e4960",
+      "ja": "購入",
+      "status": "Machine"
+    },
+    {
+      "id": 371446097,
+      "src": "19766ed6ccb2",
+      "ja": "キャンセル",
+      "status": "Machine"
+    },
+    {
+      "id": 371446098,
+      "src": "d30d5c8cc8ee",
+      "ja": "プロフィールの変更",
+      "status": "Machine"
+    },
+    {
+      "id": 371446099,
+      "src": "31fbef162594",
+      "ja": "続ける",
+      "status": "Machine"
+    },
+    {
+      "id": 371446100,
+      "src": "e21f935f11d7",
+      "ja": "コピー",
+      "status": "Machine"
+    },
+    {
+      "id": 371446101,
+      "src": "e2d0a54968ea",
+      "ja": "削除",
+      "status": "Machine"
+    },
+    {
+      "id": 371446102,
+      "src": "d17d84a60499",
+      "ja": "終了",
+      "status": "Machine"
+    },
+    {
+      "id": 371446103,
+      "src": "2adca60e84f7",
+      "ja": "前のメニュー",
+      "status": "Machine"
+    },
+    {
+      "id": 371446104,
+      "src": "b6527ba62812",
+      "ja": "統計を更新",
+      "status": "Machine"
+    },
+    {
+      "id": 371446105,
+      "src": "3064d79a295c",
+      "ja": "名前を変更",
+      "status": "Machine"
+    },
+    {
+      "id": 371446106,
+      "src": "95fae3b38c74",
+      "ja": "ゲームを再開",
+      "status": "Machine"
+    },
+    {
+      "id": 371446107,
+      "src": "2a78025de6aa",
+      "ja": "選択",
+      "status": "Machine"
+    },
+    {
+      "id": 371446108,
+      "src": "a1103f928cc7",
+      "ja": "プロフィールの選択",
+      "status": "Machine"
+    },
+    {
+      "id": 371446109,
+      "src": "89713b9c9c1b",
+      "ja": "同意する",
+      "status": "Machine"
+    },
+    {
+      "id": 371446110,
+      "src": "6007f4c65d96",
+      "ja": "\u003Cui_legend_backIcon.d3dtx:-10\u003E戻る",
+      "status": "Machine"
+    },
+    {
+      "id": 371446111,
+      "src": "99611997dc7b",
+      "ja": "^imageScale:0.5^\u003Cui_legend_backIcon.d3dtx:-15\u003E 前のメニュー",
+      "status": "Machine"
+    },
+    {
+      "id": 371446112,
+      "src": "e86d38117a4c",
+      "ja": "^imageScale:0.5^\u003Cui_legend_iconCancel.d3dtx:-15\u003E キャンセル",
+      "status": "Machine"
+    },
+    {
+      "id": 371446113,
+      "src": "c058c8fec2e7",
+      "ja": "^imageScale:0.5^\u003Cui_legend_iconContinue.d3dtx:-15\u003E 続ける",
+      "status": "Machine"
+    },
+    {
+      "id": 371446114,
+      "src": "0c4e174c42bd",
+      "ja": "^imageScale:0.5^\u003Cui_legend_iconCopy.d3dtx:-15\u003E コピー",
+      "status": "Machine"
+    },
+    {
+      "id": 371446115,
+      "src": "dfc9c283c2d1",
+      "ja": "^imageScale:0.5^\u003Cui_legend_iconCancel.d3dtx:-15\u003E 削除",
+      "status": "Machine"
+    },
+    {
+      "id": 371446116,
+      "src": "3b7d67493a51",
+      "ja": "結構です",
+      "status": "Machine"
+    },
+    {
+      "id": 371446117,
+      "src": "7371c2438aa5",
+      "ja": "^imageScale:0.5^\u003Cui_legend_iconRefresh.d3dtx:-15\u003E 更新",
+      "status": "Machine"
+    },
+    {
+      "id": 371446118,
+      "src": "8b505c211daf",
+      "ja": "^imageScale:0.5^\u003Cui_legend_editIcon.d3dtx:-15\u003E 名前を変更",
+      "status": "Machine"
+    },
+    {
+      "id": 371446119,
+      "src": "d792f309f573",
+      "ja": "購入を復元中",
+      "status": "Machine"
+    },
+    {
+      "id": 371446120,
+      "src": "caf10f0bfcf3",
+      "ja": "クラウド同期の競合",
+      "status": "Machine"
+    },
+    {
+      "id": 371446121,
+      "src": "93af89a461bb",
+      "ja": "クラウドセーブが一時的にロックされています",
+      "status": "Machine"
+    },
+    {
+      "id": 371446122,
+      "src": "d4f0ee0361a4",
+      "ja": "ローカルのセーブが同期されていません",
+      "status": "Machine"
+    },
+    {
+      "id": 371446123,
+      "src": "8e63914b2e3b",
+      "ja": "複数の端末でこのゲームがプレイされており、サーバー上のデータとこの端末のデータが異なります。［続ける］を選ぶとクラウドセーブを試みます。［クラウドセーブを無効にする］を選ぶとクラウドセーブをオフにして、この端末のセーブデータでプレイを続けられます。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446124,
+      "src": "5d95f5b44237",
+      "ja": "接続できません",
+      "status": "Machine"
+    },
+    {
+      "id": 371446125,
+      "src": "a4a97d88665e",
+      "ja": "Telltale のサーバーとの通信に問題が発生しています。詳しくは Telltale.com/support をご覧ください。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446126,
+      "src": "e2d0a54968ea",
+      "ja": "削除",
+      "status": "Machine"
+    },
+    {
+      "id": 371446127,
+      "src": "3d84049a57cf",
+      "ja": "{SAVE FILE NAME}を削除しますか？",
+      "status": "Machine"
+    },
+    {
+      "id": 371446128,
+      "src": "54a0e8c17ebb",
+      "ja": "エラー",
+      "status": "Machine"
+    },
+    {
+      "id": 371446129,
+      "src": "eea3facdae93",
+      "ja": "エラーが発生しました。もう一度お試しください。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446130,
+      "src": "35f9896e9461",
+      "ja": "メインメニュー",
+      "status": "Machine"
+    },
+    {
+      "id": 371446131,
+      "src": "e0295c7e4661",
+      "ja": "新しいコンテンツをダウンロードしました",
+      "status": "Machine"
+    },
+    {
+      "id": 371446132,
+      "src": "1de910bf2dbc",
+      "ja": "DLCのアップデートがあります",
+      "status": "Machine"
+    },
+    {
+      "id": 371446133,
+      "src": "622a54fda9ee",
+      "ja": "このコンテンツのアップデートがあります。ダウンロードしますか？",
+      "status": "Machine"
+    },
+    {
+      "id": 371446134,
+      "src": "02f004828807",
+      "ja": "{SAVE FILE NAME}に上書きコピーしますか？\u3000このスロットのデータはすべて上書きされます。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446135,
+      "src": "b24963ea2cbc",
+      "ja": "上書き",
+      "status": "Machine"
+    },
+    {
+      "id": 371446136,
+      "src": "3a73a4011cf2",
+      "ja": "一部ダウンロード",
+      "status": "Machine"
+    },
+    {
+      "id": 371446137,
+      "src": "7d63a08cd166",
+      "ja": "このエピソードは一部だけダウンロードされています。\nダウンロードを再開するか、ダウンロード済みの部分を削除してください。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446138,
+      "src": "29a2f0001437",
+      "ja": "一部だけダウンロードされたデータが見つかりました。［エピソード］で、ダウンロードを再開するか、ダウンロード済みの部分を削除してください。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446139,
+      "src": "35b5cf54cb3f",
+      "ja": "ゲームを終了",
+      "status": "Machine"
+    },
+    {
+      "id": 371446140,
+      "src": "4874f29d71ad",
+      "ja": "ゲームを終了して Xbox ダッシュボードに戻りますか？\u3000保存されていない進行状況はすべて失われます。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446141,
+      "src": "e07daef73daf",
+      "ja": "ゲームを終了してデスクトップに戻りますか？\n保存されていない進行状況はすべて失われます。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446142,
+      "src": "d8145f7720cd",
+      "ja": "未クリアのエピソード",
+      "status": "Machine"
+    },
+    {
+      "id": 371446143,
+      "src": "e0a6f45fb1d5",
+      "ja": "エピソードをやり直す",
+      "status": "Machine"
+    },
+    {
+      "id": 371446144,
+      "src": "331ce8ca1955",
+      "ja": "エピソードをやり直すと、選んだエピソードより後のデータはすべて失われます。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446145,
+      "src": "ddbe67eb6c50",
+      "ja": "体験版をやり直す",
+      "status": "Machine"
+    },
+    {
+      "id": 371446146,
+      "src": "3aeea12b5055",
+      "ja": "体験版をやり直しますか？",
+      "status": "Machine"
+    },
+    {
+      "id": 371446147,
+      "src": "1601fc0de11c",
+      "ja": "設定が変更されました",
+      "status": "Machine"
+    },
+    {
+      "id": 371446148,
+      "src": "1361843f1e06",
+      "ja": "設定を変更しました。変更を保存しますか？",
+      "status": "Machine"
+    },
+    {
+      "id": 371446149,
+      "src": "fe199528850a",
+      "ja": "アンインストール",
+      "status": "Machine"
+    },
+    {
+      "id": 371446150,
+      "src": "56e3040656f2",
+      "ja": "このエピソードをアンインストールしますか？\u3000セーブデータは失われず、いつでも再インストールできます。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446151,
+      "src": "5f1bdfca5488",
+      "ja": "アンインストールに失敗しました",
+      "status": "Machine"
+    },
+    {
+      "id": 371446152,
+      "src": "188990149ad6",
+      "ja": "現在このエピソードをアンインストールできません。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446153,
+      "src": "6a7d6a38f88d",
+      "ja": "警告",
+      "status": "Machine"
+    },
+    {
+      "id": 371446154,
+      "src": "e106e0edc611",
+      "ja": "サーバーと通信中……",
+      "status": "Machine"
+    },
+    {
+      "id": 371446155,
+      "src": "c8cb5e330ff0",
+      "ja": "サーバーに接続しています……",
+      "status": "Machine"
+    },
+    {
+      "id": 371446156,
+      "src": "9fc9376096e8",
+      "ja": "サーバーからダウンロード中……",
+      "status": "Machine"
+    },
+    {
+      "id": 371446157,
+      "src": "3d8276c5b02d",
+      "ja": "コンテンツを購入中……",
+      "status": "Machine"
+    },
+    {
+      "id": 371446158,
+      "src": "c58080cd23dd",
+      "ja": "エピソードをアンインストールするとディスクの空き容量が増えますが、セーブデータは削除されません。アプリを削除しない限り、セーブデータは失われません。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446159,
+      "src": "ac66c2c17ed2",
+      "ja": "サーバーから最新の統計を取得中……",
+      "status": "Machine"
+    },
+    {
+      "id": 371446160,
+      "src": "0900531e1ec3",
+      "ja": "コンテンツを更新中",
+      "status": "Machine"
+    },
+    {
+      "id": 371446161,
+      "src": "0412ae002103",
+      "ja": "^font:MenuBodyLarge.font^^color:#9a600a^^glyphScale:0.8^プレイしていただきありがとうございます！\n^^^glyphScale:0.05^\n^^製品版にアップグレードして、旅の続きを楽しもう。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446163,
+      "src": "03b835a2a9f2",
+      "ja": "エピソード1\n^font:MenuDisplayLarge.font^固い絆^glyphScale:.6^ 前編",
+      "status": "Machine"
+    },
+    {
+      "id": 371446164,
+      "src": "1458305df0c8",
+      "ja": "エピソード2\n^font:MenuDisplayLarge.font^固い絆^glyphScale:.6^ 後編",
+      "status": "Machine"
+    },
+    {
+      "id": 371446165,
+      "src": "0405bd49af07",
+      "ja": "エピソード3\n^font:MenuDisplayLarge.font^法を超えて",
+      "status": "Machine"
+    },
+    {
+      "id": 371446166,
+      "src": "818c7f0716dd",
+      "ja": "^glyphScale:1.3^更新すると最新の選択データをダウンロードします。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446167,
+      "src": "8028c766ce2c",
+      "ja": "アンチエイリアスで物体の輪郭のギザギザを滑らかにします。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446168,
+      "src": "0bcc0e25d40e",
+      "ja": "クラウドプレイのゲームコードを作成して表示します。ほかのプレイヤーは、インターネットにつながる端末からあなたのゲームに参加できます。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446169,
+      "src": "9e50b636324a",
+      "ja": "^color:#0d8445^^font:MenuDisplaySmall.font^クラウドプレイ ^imageScale:.75^\u003Cui_carousel_crowdPlayOn.d3dtx:-21\u003E^^\n^color:#0d8445^クラウドプレイはエピソードメニューでオフにできます。\n^^\nプレイ中もゲームコードを表示して、ほかの人が\n途中から参加できるようにします。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446170,
+      "src": "912efdeb10db",
+      "ja": "［標準］では周囲の調べられる場所をすべて表示し、\n［最小限］では表示しません。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446171,
+      "src": "967a7551fbbf",
+      "ja": "フルスクリーンでプレイします。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446172,
+      "src": "76f798ad3f70",
+      "ja": "^color:#816940^^font:MenuDisplaySmall.font^クラウドプレイ ^imageScale:.695^\u003Cui_carousel_crowdPlayOff.d3dtx:-21\u003E^^\n^color:#816940^クラウドプレイはエピソードメニューでオンにできます。\n^^\n会話の選択肢を、ホストの選択と最多得票の\nどちらで決めるかを設定します。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446174,
+      "src": "b044d4ef0753",
+      "ja": "解像度と画面比率を調整します。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446175,
+      "src": "a7974db52e5e",
+      "ja": "画面の下部に字幕を表示します。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446176,
+      "src": "142fe3e3112d",
+      "ja": "字幕の大きさを調整します。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446177,
+      "src": "ca15d6bf5e95",
+      "ja": "テクスチャの解像度を調整します。高くすると動作が重くなります。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446178,
+      "src": "5172ffeeaf94",
+      "ja": "音楽の音量を調整します。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446179,
+      "src": "363aa2a0022b",
+      "ja": "メールアドレスを入力",
+      "status": "Machine"
+    },
+    {
+      "id": 371446180,
+      "src": "0ec180147756",
+      "ja": "メールアドレスとパスワードを入力してアカウントを作成",
+      "status": "Machine"
+    },
+    {
+      "id": 371446181,
+      "src": "f1e8a2e2c92a",
+      "ja": "パスワードを入力",
+      "status": "Machine"
+    },
+    {
+      "id": 371446182,
+      "src": "b72e4380be28",
+      "ja": "メールアドレスとパスワードでサインイン",
+      "status": "Machine"
+    },
+    {
+      "id": 371446183,
+      "src": "d2b58c89f6a7",
+      "ja": "^font:MenuBodyLarge.font^^color:#9a600a^^glyphScale:0.8^『ウォーキング・デッド ニュー・フロンティア』の物語の続きを。\n^^^glyphScale:0.05^\n^^Telltale.com/walkingdead",
+      "status": "Machine"
+    },
+    {
+      "id": 371446184,
+      "src": "ca566c8968e7",
+      "ja": "サインイン済み",
+      "status": "Machine"
+    },
+    {
+      "id": 371446185,
+      "src": "ec645e36c0a3",
+      "ja": "未サインイン\n^font:MenuDisplaySmall.font^^glyphScale:0.7^設定 \u003E アカウント",
+      "status": "Machine"
+    },
+    {
+      "id": 371446186,
+      "src": "cae7d57bc067",
+      "ja": "停止",
+      "status": "Machine"
+    },
+    {
+      "id": 371446187,
+      "src": "6c19075dcbf5",
+      "ja": "バイト",
+      "status": "Machine"
+    },
+    {
+      "id": 371446188,
+      "src": "4d8000301fcc",
+      "ja": "バイト",
+      "status": "Machine"
+    },
+    {
+      "id": 371446192,
+      "src": "d5ad0a70d0af",
+      "ja": "計算中……",
+      "status": "Machine"
+    },
+    {
+      "id": 371446193,
+      "src": "904da31d51c4",
+      "ja": "^font:MenuBodyLarge.font^^color:#9a600a^^glyphScale:0.8^シーズンパスが一番お得！\n^^^glyphScale:0.05^\n^^シーズンパスなら、お得な価格で新しいエピソードをいち早く入手できます。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446194,
+      "src": "f51a29e9aa09",
+      "ja": "このエピソードだけを購入",
+      "status": "Machine"
+    },
+    {
+      "id": 371446195,
+      "src": "6bc15520fb3c",
+      "ja": "シーズンパスを購入",
+      "status": "Machine"
+    },
+    {
+      "id": 371446196,
+      "src": "3c4699b0f14e",
+      "ja": "\u003Cui_carousel_lock.d3dtx:-2\u003E近日配信",
+      "status": "Machine"
+    },
+    {
+      "id": 371446197,
+      "src": "8a657954db02",
+      "ja": "処理中……",
+      "status": "Machine"
+    },
+    {
+      "id": 371446199,
+      "src": "6ee037b7dd5e",
+      "ja": "^font:MenuDisplayMedium^^glyphScale:0.8^私の『ウォーキング・デッド ニュー・フロンティア』の物語を体験しよう\n^font:MenuBodySmall^^glyphScale:0.85^Telltale は、『Minecraft』『Game of Thrones』『Batman』など、人気作品をもとに数々の賞に輝くエンターテインメントを生み出しています。\n^color:#666666^Telltale.com/walkingdead",
+      "status": "Machine"
+    },
+    {
+      "id": 371446200,
+      "src": "88b7fc314eb9",
+      "ja": "^font:MenuDisplaySmall^^color:#3b5998^Telltale があなたの許可なく投稿することは決してありません！\n\n^font:MenuBodySmall^^color:#666666^この設定は一度だけです。Facebook のプロフィールを Telltale アカウントと連携すると、Telltale のどのゲームからでも、すぐに Facebook へ投稿できます！",
+      "status": "Machine"
+    },
+    {
+      "id": 371446201,
+      "src": "ee2cc0e4a3df",
+      "ja": "利用規約に同意する\n^glyphScale:.8^www.telltale.com/tos/",
+      "status": "Machine"
+    },
+    {
+      "id": 371446202,
+      "src": "155f816c0407",
+      "ja": "送信",
+      "status": "Machine"
+    },
+    {
+      "id": 371446203,
+      "src": "19766ed6ccb2",
+      "ja": "キャンセル",
+      "status": "Machine"
+    },
+    {
+      "id": 371446204,
+      "src": "e7cf3ef4f17c",
+      "ja": "パスワード",
+      "status": "Machine"
+    },
+    {
+      "id": 371446205,
+      "src": "969ccbd3cf63",
+      "ja": "メールアドレス",
+      "status": "Machine"
+    },
+    {
+      "id": 371446210,
+      "src": "c5ea913b9368",
+      "ja": "私の Telltale ストーリーを体験しよう！",
+      "status": "Machine"
+    },
+    {
+      "id": 371446212,
+      "src": "f29bf7263484",
+      "ja": "%Y年month%d日",
+      "status": "Machine"
+    },
+    {
+      "id": 371446213,
+      "src": "37082e68df85",
+      "ja": "1月",
+      "status": "Machine"
+    },
+    {
+      "id": 371446214,
+      "src": "c877c6ff405e",
+      "ja": "2月",
+      "status": "Machine"
+    },
+    {
+      "id": 371446215,
+      "src": "4afe6ea150d5",
+      "ja": "4月",
+      "status": "Machine"
+    },
+    {
+      "id": 371446216,
+      "src": "8c78fe5b9936",
+      "ja": "5月",
+      "status": "Machine"
+    },
+    {
+      "id": 371446217,
+      "src": "d5808c0e0a47",
+      "ja": "6月",
+      "status": "Machine"
+    },
+    {
+      "id": 371446218,
+      "src": "e9cf7a1ca4a7",
+      "ja": "7月",
+      "status": "Machine"
+    },
+    {
+      "id": 371446219,
+      "src": "a66d8970e569",
+      "ja": "8月",
+      "status": "Machine"
+    },
+    {
+      "id": 371446220,
+      "src": "cd559ea0abca",
+      "ja": "9月",
+      "status": "Machine"
+    },
+    {
+      "id": 371446221,
+      "src": "fdd791787b64",
+      "ja": "10月",
+      "status": "Machine"
+    },
+    {
+      "id": 371446222,
+      "src": "9de6fe1d7265",
+      "ja": "11月",
+      "status": "Machine"
+    },
+    {
+      "id": 371446223,
+      "src": "8fb204ca4609",
+      "ja": "12月",
+      "status": "Machine"
+    },
+    {
+      "id": 371446224,
+      "src": "9d95a2cf0d71",
+      "ja": "3月",
+      "status": "Machine"
+    },
+    {
+      "id": 371446225,
+      "src": "c9abb4d4fbd8",
+      "ja": "^font:font:MenuBodySmall^^glyphScale:0.8^結構です",
+      "status": "Machine"
+    },
+    {
+      "id": 371446226,
+      "src": "6d909aab30f9",
+      "ja": "Facebook のパスワード",
+      "status": "Machine"
+    },
+    {
+      "id": 371446227,
+      "src": "22564140cfdd",
+      "ja": "Facebook のメールアドレス",
+      "status": "Machine"
+    },
+    {
+      "id": 371446228,
+      "src": "b5f0f190b50f",
+      "ja": "^imageScale:0.5^\u003Cui_legend_editIcon.d3dtx:-15\u003E 編集",
+      "status": "Machine"
+    },
+    {
+      "id": 371446229,
+      "src": "859390eb495b",
+      "ja": "公開",
+      "status": "Machine"
+    },
+    {
+      "id": 371446230,
+      "src": "b7e3e4aa4257",
+      "ja": "無効にする",
+      "status": "Machine"
+    },
+    {
+      "id": 371446231,
+      "src": "cd050f900d5b",
+      "ja": "パスワードをリセットしますか？",
+      "status": "Machine"
+    },
+    {
+      "id": 371446232,
+      "src": "229a390a4fd8",
+      "ja": "パスワードをリセットする場合は、登録されたメールアドレスにリンクをお送りします。手順に従って新しいパスワードを作成してください。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446233,
+      "src": "d030c62fd69e",
+      "ja": "パスワードを忘れました……",
+      "status": "Machine"
+    },
+    {
+      "id": 371446234,
+      "src": "4e70f1fd24ba",
+      "ja": "パスワードをリセット",
+      "status": "Machine"
+    },
+    {
+      "id": 371446235,
+      "src": "89b8b1b0bb15",
+      "ja": "パスワードのリセット",
+      "status": "Machine"
+    },
+    {
+      "id": 371446236,
+      "src": "763aa39fc78b",
+      "ja": "パスワードのリセット手順をメールアドレスに送信しました。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446237,
+      "src": "4cb278b8722a",
+      "ja": "\u003Cui_legend_menuButton.d3dtx:-6\u003E キャンセル",
+      "status": "Machine"
+    },
+    {
+      "id": 371446238,
+      "src": "ee2cc0e4a3df",
+      "ja": "利用規約に同意する\n^glyphScale:.8^www.telltale.com/tos/",
+      "status": "Machine"
+    },
+    {
+      "id": 371446239,
+      "src": "09b538d1d0fa",
+      "ja": "開始",
+      "status": "Machine"
+    },
+    {
+      "id": 371446244,
+      "src": "1292bd3786da",
+      "ja": "動画の再生／停止",
+      "status": "Machine"
+    },
+    {
+      "id": 371446245,
+      "src": "859390eb495b",
+      "ja": "公開",
+      "status": "Machine"
+    },
+    {
+      "id": 371446246,
+      "src": "33cc199a282b",
+      "ja": "Facebook に投稿",
+      "status": "Machine"
+    },
+    {
+      "id": 371446247,
+      "src": "cc54b50c5162",
+      "ja": "投稿を編集",
+      "status": "Machine"
+    },
+    {
+      "id": 371446248,
+      "src": "464c4ffd019e",
+      "ja": "編集",
+      "status": "Machine"
+    },
+    {
+      "id": 371446249,
+      "src": "2e5c7ff5a604",
+      "ja": "クラウドプレイの紹介",
+      "status": "Machine"
+    },
+    {
+      "id": 371446251,
+      "src": "b68056cf1b96",
+      "ja": "世界を立て直したい",
+      "status": "Machine"
+    },
+    {
+      "id": 371446252,
+      "src": "3e58df535b42",
+      "ja": "生き残るためなら何でもする",
+      "status": "Machine"
+    },
+    {
+      "id": 371446253,
+      "src": "ebec204d7568",
+      "ja": "一人のほうがいい",
+      "status": "Machine"
+    },
+    {
+      "id": 371446254,
+      "src": "c6ad1ea0948b",
+      "ja": "タッチ操作には対応していません",
+      "status": "Machine"
+    },
+    {
+      "id": 371446255,
+      "src": "c38ddf9e42d9",
+      "ja": "クラウドプレイはこの端末のタッチ操作に対応していません。クラウドプレイ中はタッチ操作が無効になります。マウスとキーボード、またはコントローラーで操作してください。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446256,
+      "src": "7afa28332830",
+      "ja": "Facebook に投稿できませんでした",
+      "status": "Machine"
+    },
+    {
+      "id": 371446257,
+      "src": "3d12ea0c8ce4",
+      "ja": "現在、Facebook のウォールにメッセージを投稿できません。しばらくしてからもう一度お試しください。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446258,
+      "src": "7afa28332830",
+      "ja": "Facebook に投稿できませんでした",
+      "status": "Machine"
+    },
+    {
+      "id": 371446259,
+      "src": "3d12ea0c8ce4",
+      "ja": "現在、Facebook のウォールにメッセージを投稿できません。しばらくしてからもう一度お試しください。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446260,
+      "src": "77d771c40862",
+      "ja": "送信しました！",
+      "status": "Machine"
+    },
+    {
+      "id": 371446261,
+      "src": "f7c5be2f35c2",
+      "ja": "投稿を共有しました！",
+      "status": "Machine"
+    },
+    {
+      "id": 371446262,
+      "src": "942087cc2d41",
+      "ja": "再試行",
+      "status": "Machine"
+    },
+    {
+      "id": 371446263,
+      "src": "91d024ca2773",
+      "ja": "世界の選択に切り替え",
+      "status": "Machine"
+    },
+    {
+      "id": 371446264,
+      "src": "907197b852d7",
+      "ja": "観客の選択に切り替え",
+      "status": "Machine"
+    },
+    {
+      "id": 371446265,
+      "src": "65e7fbb83223",
+      "ja": "\u003Cui_telltaleCrowdPlay_dialogCount01.d3dtx:-2\u003Eその他",
+      "status": "Machine"
+    },
+    {
+      "id": 371446266,
+      "src": "26b658d28609",
+      "ja": "巻き戻し",
+      "status": "Machine"
+    },
+    {
+      "id": 371446267,
+      "src": "70e2134cec24",
+      "ja": "データが見つかりません",
+      "status": "Machine"
+    },
+    {
+      "id": 371446268,
+      "src": "b32179a7932c",
+      "ja": "この場面の共有に必要なデータの一部が見つかりませんでした。しばらくしてからもう一度お試しください。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446269,
+      "src": "1374fba5ee88",
+      "ja": "最新の動画データを取得中……",
+      "status": "Machine"
+    },
+    {
+      "id": 371446270,
+      "src": "42c46d5d1978",
+      "ja": "第1話",
+      "status": "Machine"
+    },
+    {
+      "id": 371446271,
+      "src": "777f6a014d2d",
+      "ja": "第2話",
+      "status": "Machine"
+    },
+    {
+      "id": 371446272,
+      "src": "55aa5c036550",
+      "ja": "第3話",
+      "status": "Machine"
+    },
+    {
+      "id": 371446273,
+      "src": "ae3bbee46ef4",
+      "ja": "第4話",
+      "status": "Machine"
+    },
+    {
+      "id": 371446274,
+      "src": "90eb81180bd6",
+      "ja": "第5話",
+      "status": "Machine"
+    },
+    {
+      "id": 371446275,
+      "src": "dca009520ce3",
+      "ja": "この選択を共有",
+      "status": "Machine"
+    },
+    {
+      "id": 371446276,
+      "src": "267e2f484cdc",
+      "ja": "すべての選択を共有",
+      "status": "Machine"
+    },
+    {
+      "id": 371446277,
+      "src": "a060c1590268",
+      "ja": "^font:GameplayDisplaySmall.font^確認された人物\n^font:GameplayDisplayLarge.font^資料集の項目",
+      "status": "Machine"
+    },
+    {
+      "id": 371446278,
+      "src": "6bdb60fe5a77",
+      "ja": "「次回予告」へ進む",
+      "status": "Machine"
+    },
+    {
+      "id": 371446279,
+      "src": "e0b86858e44e",
+      "ja": "エピソード1\n^font:MenuDisplayLarge.font^固い絆\n^glyphScale:.6^前編",
+      "status": "Machine"
+    },
+    {
+      "id": 371446280,
+      "src": "4d4a1d94027a",
+      "ja": "エピソード2\n^font:MenuDisplayLarge.font^固い絆\n^glyphScale:.6^後編",
+      "status": "Machine"
+    },
+    {
+      "id": 371446281,
+      "src": "0405bd49af07",
+      "ja": "エピソード3\n^font:MenuDisplayLarge.font^法を超えて",
+      "status": "Machine"
+    },
+    {
+      "id": 371446282,
+      "src": "9a6c84fbae0a",
+      "ja": "エピソード4\n^font:MenuDisplayLarge.font^水よりも濃く",
+      "status": "Machine"
+    },
+    {
+      "id": 371446283,
+      "src": "b5457fda14cc",
+      "ja": "エピソード5\n^font:MenuDisplayLarge.font^絞首台から",
+      "status": "Machine"
+    },
+    {
+      "id": 371446284,
+      "src": "ae3c9d4cfdea",
+      "ja": "^font:MenuBodyLarge.font^^color:#9a600a^^glyphScale:0.8^Telltale.com にアクセスしよう！\n^^^glyphScale:0.05^\n^^現在この機能は利用できません。しばらくしてからもう一度お試しください。詳しくは ^color:#9a600a^Telltale.com/support^^ をご覧ください。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446285,
+      "src": "3f58897f71ae",
+      "ja": "ソーシャルアカウントをリセット",
+      "status": "Machine"
+    },
+    {
+      "id": 371446286,
+      "src": "c21962d0c80d",
+      "ja": "Facebook アカウントの連携を解除",
+      "status": "Machine"
+    },
+    {
+      "id": 371446287,
+      "src": "fdc06d483094",
+      "ja": "Facebook アカウントの連携を解除しますか？\u3000迫力ある映像や大胆な選択、意外な発見を共有するには、再度ログインが必要になります。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446288,
+      "src": "9e89b5e47164",
+      "ja": "{EPISODE STATUS} |  ^color:#0d8445^ クラウドプレイ ^imageScale:.75^\u003Cui_carousel_crowdPlayOn.d3dtx:-21\u003E",
+      "status": "Machine"
+    },
+    {
+      "id": 371446289,
+      "src": "a47291cc16a1",
+      "ja": "{EPISODE STATUS} |  ^color:#816940^ クラウドプレイ ^imageScale:.695^\u003Cui_carousel_crowdPlayOff.d3dtx:-21\u003E",
+      "status": "Machine"
+    },
+    {
+      "id": 371446290,
+      "src": "e89594dec03c",
+      "ja": "Facebook で共有中",
+      "status": "Machine"
+    },
+    {
+      "id": 371446291,
+      "src": "0a3ef934af8d",
+      "ja": "Facebook への投稿を完了するには、開いたウェブページをご利用ください。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446298,
+      "src": "2f87c75a4158",
+      "ja": "^imageScale:0.5^\u003Cui_legend_crowdPlayIcon.d3dtx:-15\u003E クラウドプレイのオン／オフ",
+      "status": "Machine"
+    },
+    {
+      "id": 371446299,
+      "src": "20945aaa9a00",
+      "ja": "クラウドプレイのオン／オフ",
+      "status": "Machine"
+    },
+    {
+      "id": 371446302,
+      "src": "e99c2fd1e700",
+      "ja": "サインインしています",
+      "status": "Machine"
+    },
+    {
+      "id": 371446303,
+      "src": "87894128aea1",
+      "ja": "詳しくは Telltale.com/profile をご覧ください",
+      "status": "Machine"
+    },
+    {
+      "id": 371446304,
+      "src": "9a4ec0c274d3",
+      "ja": "Telltale アカウントを作成",
+      "status": "Machine"
+    },
+    {
+      "id": 371446305,
+      "src": "f9c9da5a9ea0",
+      "ja": "限定機能を利用でき、新しいエピソードの情報をいち早く受け取れます。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446306,
+      "src": "4081e7a03d28",
+      "ja": "クラウドセーブを利用する",
+      "status": "Machine"
+    },
+    {
+      "id": 371446307,
+      "src": "35a4b567594c",
+      "ja": "Telltale アカウントを作成すると、クラウドセーブなどを利用できます。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446308,
+      "src": "dbe74c8de520",
+      "ja": "クラウドセーブ：有効",
+      "status": "Machine"
+    },
+    {
+      "id": 371446309,
+      "src": "9891890914ce",
+      "ja": "クラウドセーブ：無効",
+      "status": "Machine"
+    },
+    {
+      "id": 371446310,
+      "src": "89d3b1cf7ebb",
+      "ja": "Telltale にサインインしました。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446311,
+      "src": "5763b97de87c",
+      "ja": "一言どうぞ……",
+      "status": "Machine"
+    },
+    {
+      "id": 371446312,
+      "src": "eaa13a5022d7",
+      "ja": "Telltale アカウント",
+      "status": "Machine"
+    },
+    {
+      "id": 371446313,
+      "src": "5d95f5b44237",
+      "ja": "接続できません",
+      "status": "Machine"
+    },
+    {
+      "id": 371446314,
+      "src": "a4a97d88665e",
+      "ja": "Telltale のサーバーとの通信に問題が発生しています。詳しくは Telltale.com/support をご覧ください。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446315,
+      "src": "b3e230bd0d8d",
+      "ja": "誰が決める？",
+      "status": "Machine"
+    },
+    {
+      "id": 371446316,
+      "src": "4a823118b9ba",
+      "ja": "ホスト",
+      "status": "Machine"
+    },
+    {
+      "id": 371446317,
+      "src": "f469beecc6e7",
+      "ja": "観客",
+      "status": "Machine"
+    },
+    {
+      "id": 371446318,
+      "src": "35b35f796fed",
+      "ja": "エクストラに戻る",
+      "status": "Machine"
+    },
+    {
+      "id": 371446319,
+      "src": "5993544b1d26",
+      "ja": "みんなの投票で決まる",
+      "status": "Machine"
+    },
+    {
+      "id": 371446320,
+      "src": "c09591e5fea6",
+      "ja": "高評価／低評価で気持ちを伝える",
+      "status": "Machine"
+    },
+    {
+      "id": 371446321,
+      "src": "276f7dd6f097",
+      "ja": "エピソードメニューに戻る",
+      "status": "Machine"
+    },
+    {
+      "id": 371446322,
+      "src": "ea675f830790",
+      "ja": "^color:#6d1616^^font:MenuDisplayLarge^友達を招待しよう\n^^^glyphScale:.1^\n^^クラウドプレイでは、みんなで一緒に物語の選択を決められます。\n^glyphScale:.4^\n^^参加者はゲームコードを受け取り、あなたの画面を見ながら、自分の端末で投票します。\n^glyphScale:.4^\n^^^font:MenuDisplayLarge^^glyphScale:.5^^color:#6d1616^注意：^^Twitch などの配信サービスを通じたプレイは、ネットワークの遅延が生じるためおすすめしません。\n^glyphScale:.4^\n^^^font:MenuDisplaySmall^クラウドプレイを有効にするには、エピソードメニューへ進んでください",
+      "status": "Machine"
+    },
+    {
+      "id": 371446323,
+      "src": "f34d1202117c",
+      "ja": "エラー！\u3000動画を再生できません",
+      "status": "Machine"
+    },
+    {
+      "id": 371446324,
+      "src": "2eafd6700261",
+      "ja": "現在の接続では{VIDEO NAME}をストリーミング再生できません。ネットワーク接続を確認して、もう一度お試しください。詳しくは Telltale.com/support をご覧ください。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446325,
+      "src": "0aaf98ca1b58",
+      "ja": "投稿を編集",
+      "status": "Machine"
+    },
+    {
+      "id": 371446327,
+      "src": "e71d6dc8cca2",
+      "ja": "『The Wolf Among Us』は、ビル・ウィリンガムの受賞コミック『Fables』をもとにした全5話のシリーズ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446328,
+      "src": "d099c2dc9459",
+      "ja": "ニュー・フロンティア",
+      "status": "Machine"
+    },
+    {
+      "id": 371446331,
+      "src": "4fa41aced9b3",
+      "ja": "ストアへ",
+      "status": "Machine"
+    },
+    {
+      "id": 371446334,
+      "src": "ceabebc0aaf4",
+      "ja": "動画とエクストラ",
+      "status": "Machine"
+    },
+    {
+      "id": 371446335,
+      "src": "7bfa65482692",
+      "ja": "画面上のカーソルのY軸を反転し、\n入力機器の操作と逆方向に動かします。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446336,
+      "src": "4a57d1e73ce6",
+      "ja": "画面上のカーソルのY軸を反転し、\n右スティックの操作と逆方向に動かします。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446337,
+      "src": "1e3359378b9f",
+      "ja": "ネットワーク接続が切れました",
+      "status": "Machine"
+    },
+    {
+      "id": 371446338,
+      "src": "479ad493a8fe",
+      "ja": "Telltale のサーバーとの通信に問題が発生しています。インターネット接続を確認するか、詳しくは Telltale.com/support をご覧ください。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446339,
+      "src": "3398f279b5f4",
+      "ja": "クラウドプレイなしで続ける",
+      "status": "Machine"
+    },
+    {
+      "id": 371446343,
+      "src": "6a7b20d1da8a",
+      "ja": "トレーラー",
+      "status": "Machine"
+    },
+    {
+      "id": 371446347,
+      "src": "b020cdb3e5d4",
+      "ja": "この機能を利用するには Telltale アカウントへのサインインが必要ですが、現在 Telltale のサーバーに接続できません。申し訳ありません。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446348,
+      "src": "97eb56d3eb63",
+      "ja": "クラウドプレイに関するご質問とサポートは、www.telltale.com/crowdplay/support をご覧ください",
+      "status": "Machine"
+    },
+    {
+      "id": 371446349,
+      "src": "0da523791b07",
+      "ja": "PlayStation®Store へ",
+      "status": "Machine"
+    },
+    {
+      "id": 371446350,
+      "src": "eb2d6ca598b1",
+      "ja": "Xbox ストアへ",
+      "status": "Machine"
+    },
+    {
+      "id": 371446351,
+      "src": "b9f2d960e9c5",
+      "ja": "セーブをインポート",
+      "status": "Machine"
+    },
+    {
+      "id": 371446352,
+      "src": "38c92138d250",
+      "ja": "自動作成",
+      "status": "Machine"
+    },
+    {
+      "id": 371446353,
+      "src": "b0b9fe24ffa9",
+      "ja": "手動作成",
+      "status": "Machine"
+    },
+    {
+      "id": 371446354,
+      "src": "f976eb284ebb",
+      "ja": "ダウンロード中……",
+      "status": "Machine"
+    },
+    {
+      "id": 371446355,
+      "src": "e2c3a31bdb1f",
+      "ja": "セーブデータが見つかりました\n^glyphScale:0.5^\n^font:MenuBodySmall.font^^glyphScale:1.0^この端末にセーブデータが見つかりました。このデータをインポートしますか？\u3000それとも、別の端末のセーブをダウンロードしますか？",
+      "status": "Machine"
+    },
+    {
+      "id": 371446357,
+      "src": "8b0e5434adec",
+      "ja": "どの端末からでもインポート\n^glyphScale:0.5^\n^font:MenuBodySmall.font^^glyphScale:1.0^Telltale アカウントを通じてどの端末からでもセーブデータをインポートするには、Telltale.com/wd2save で手順をご確認ください。オンラインの手順を終えたら、この画面に戻ってください。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446360,
+      "src": "984ed53af7a4",
+      "ja": "セーブデータが見つかりません",
+      "status": "Machine"
+    },
+    {
+      "id": 371446361,
+      "src": "9e6f7c760262",
+      "ja": "Telltale のサーバーに、お使いの Telltale アカウントのセーブデータが見つかりませんでした。もう一度お試しいただくか、詳しくは Telltale.com/wd2save をご覧ください。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446362,
+      "src": "08dbfeb5f48b",
+      "ja": "接続できません",
+      "status": "Machine"
+    },
+    {
+      "id": 371446363,
+      "src": "a4a97d88665e",
+      "ja": "Telltale のサーバーとの通信に問題が発生しています。詳しくは Telltale.com/support をご覧ください。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446364,
+      "src": "5e5a07c2c750",
+      "ja": "不明なエラー",
+      "status": "Machine"
+    },
+    {
+      "id": 371446365,
+      "src": "a5b02a8c9da0",
+      "ja": "不明なエラーが発生しました。もう一度お試しいただくか、詳しくは Telltale.com/support をご覧ください。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446366,
+      "src": "417c281ca453",
+      "ja": "Telltale のセーブをインポート",
+      "status": "Machine"
+    },
+    {
+      "id": 371446372,
+      "src": "f68e6529d004",
+      "ja": "物語を最初からやり直す",
+      "status": "Machine"
+    },
+    {
+      "id": 371446373,
+      "src": "cc853f5d473c",
+      "ja": "物語を最初からやり直しますか？",
+      "status": "Machine"
+    },
+    {
+      "id": 371446374,
+      "src": "9b60eaba0ede",
+      "ja": "Telltale のほかの作品",
+      "status": "Machine"
+    },
+    {
+      "id": 371446375,
+      "src": "680efbde50e6",
+      "ja": "^color:#ffff7e^^glyphScale:.6^ウォーキング・デッド\n^^^color:#ffff7e^ミショーン",
+      "status": "Machine"
+    },
+    {
+      "id": 371446376,
+      "src": "259b3ae6e3d5",
+      "ja": "ミショーンは、リックの一団と愛用の刀を残して去る。何が彼女を去らせ、何が彼女を連れ戻したのか。全3話のシリーズで確かめよう。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446377,
+      "src": "efb19839c9e7",
+      "ja": "ミショーン",
+      "status": "Machine"
+    },
+    {
+      "id": 371446378,
+      "src": "a2f24a1b62e5",
+      "ja": "シーズン1",
+      "status": "Machine"
+    },
+    {
+      "id": 371446379,
+      "src": "fde5f2cd1f3f",
+      "ja": "^color:#ffff7e^^glyphScale:.6^ウォーキング・デッド\n^^^color:#ffff7e^シーズン1",
+      "status": "Machine"
+    },
+    {
+      "id": 371446380,
+      "src": "49e656013c3d",
+      "ja": "90を超えるゲーム・オブ・ザ・イヤーを受賞した全5話のシリーズ。胸を強く揺さぶる物語が、ロバート・カークマンの描くゾンビの終末世界の本当の恐ろしさを明らかにする。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446381,
+      "src": "890f79cf7b57",
+      "ja": "シーズン2",
+      "status": "Machine"
+    },
+    {
+      "id": 371446382,
+      "src": "1f081011ade4",
+      "ja": "忘れられないシーズン2。あなたはクレメンタイン。地獄と化した世界を生きる、幼い生存者だ。死者はよみがえって生者をむさぼり、生者は信用できない。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446383,
+      "src": "5652984dd567",
+      "ja": "^color:#ffff7e^^glyphScale:.6^ウォーキング・デッド\n^^^color:#ffff7e^シーズン2",
+      "status": "Machine"
+    },
+    {
+      "id": 371446384,
+      "src": "0bf113049313",
+      "ja": "^font:MenuBodyLarge.font^^color:#9a600a^^glyphScale:0.8^あなたの冒険を形作ろう！\n^^^glyphScale:0.05^\n^^無料の Telltale アカウントで、『ウォーキング・デッド』シーズン2のセーブデータをインポートできます。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446387,
+      "src": "6f1642b77500",
+      "ja": "HBO の画期的なドラマの世界を舞台にした、全6話の壮大なシリーズ。五王の戦いの動乱のなか、ウィンターフェルのスターク家に忠誠を誓う貴族、フォレスター家の運命を決めよう。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446388,
+      "src": "aa2a875f8d4d",
+      "ja": "全5話のシリーズで、ブルース・ウェインの引き裂かれた心の内に踏み込もう。ダークナイトとしてのあなたの選択が、どれほど大きく、遠くまで影響を及ぼすのかを確かめよう。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446391,
+      "src": "2cff9baabf56",
+      "ja": "インポート",
+      "status": "Machine"
+    },
+    {
+      "id": 371446393,
+      "src": "f03b4fc92b43",
+      "ja": "^color:#6d1616^^font:MenuDisplayLarge^ 誰が決める？\n^^\nクラウドプレイでは、ゲームの中でどの会話を選ぶかを最終的に誰が決めるのか、観客とホストのどちらかを選べます。この設定は、ほかのクラウドプレイの設定と同じく、［設定］＞［クラウドプレイ］でいつでも変更できます。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446394,
+      "src": "a1f7dab7cfc2",
+      "ja": "\u003Cui_legend_faceButtonDown.d3dtx:-6\u003E 選択  \u003Cui_legend_faceButtonRight.d3dtx:-6\u003E キャンセル  \u003Cui_legend_faceButtonUp.d3dtx:-6\u003E プロフィールの変更",
+      "status": "Machine"
+    },
+    {
+      "id": 371446395,
+      "src": "4f39bee5c006",
+      "ja": "\u003Cui_legend_faceButtonDown.d3dtx:-6\u003E 選択  \u003Cui_legend_faceButtonRight.d3dtx:-6\u003E キャンセル",
+      "status": "Machine"
+    },
+    {
+      "id": 371446396,
+      "src": "4cb278b8722a",
+      "ja": "\u003Cui_legend_menuButton.d3dtx:-6\u003E キャンセル",
+      "status": "Machine"
+    },
+    {
+      "id": 371446397,
+      "src": "afd25fdf17c7",
+      "ja": "パスワードを忘れた場合",
+      "status": "Machine"
+    },
+    {
+      "id": 371446398,
+      "src": "e7063e4f7d42",
+      "ja": "^font:MenuBodyLarge.font^^color:#9a600a^^glyphScale:0.8^無料のコミックが待っています！\n^^^glyphScale:0.05^\n^^Skybound のデジタルコミックの入手方法は、Telltale アカウントに登録したメールアドレスの受信箱をご確認ください！",
+      "status": "Machine"
+    },
+    {
+      "id": 371446399,
+      "src": "6647b5776cee",
+      "ja": "^font:MenuBodyLarge.font^^color:#9a600a^^glyphScale:0.8^アカウントの特典がもっと！\n^^^glyphScale:0.05^\n^^Telltale アカウントに登録またはサインインすると、プレミアム機能やお得な特典も利用できます。Skybound Insider に参加すれば、デジタルコミック5冊が無料でもらえます。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446400,
+      "src": "6fd5d60c0baf",
+      "ja": "Skybound Insider に参加する",
+      "status": "Machine"
+    },
+    {
+      "id": 371446403,
+      "src": "699162a8f28b",
+      "ja": "^glyphScale:0.85^Skybound の利用規約に同意する",
+      "status": "Machine"
+    },
+    {
+      "id": 371446404,
+      "src": "2f63f6c39340",
+      "ja": "利用規約への同意が必要です",
+      "status": "Machine"
+    },
+    {
+      "id": 371446405,
+      "src": "462ee668c85f",
+      "ja": "ご利用には利用規約への同意が必要です。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446406,
+      "src": "2ded4a3ee653",
+      "ja": "ログイン",
+      "status": "Machine"
+    },
+    {
+      "id": 371446407,
+      "src": "a8a78b468890",
+      "ja": "これまでの物語\n^glyphScale:0.5^\n^font:MenuBodySmall.font^^glyphScale:1.0^セーブデータをインポートしますか？\u3000それとも、過去の物語を作り直しますか？",
+      "status": "Machine"
+    },
+    {
+      "id": 371446408,
+      "src": "15efb691cac5",
+      "ja": "作り直す",
+      "status": "Machine"
+    },
+    {
+      "id": 371446409,
+      "src": "dca5b265c929",
+      "ja": "過去の物語を作り直す\n^glyphScale:0.5^\n^font:MenuBodySmall.font^^glyphScale:1.0^過去の物語を自動で作成しますか？\u3000それとも、これまでの体験を手動で作り直しますか？",
+      "status": "Machine"
+    },
+    {
+      "id": 371446410,
+      "src": "ddc7e03e223e",
+      "ja": "アカウント設定",
+      "status": "Machine"
+    },
+    {
+      "id": 371446411,
+      "src": "8a7c8b67fe8b",
+      "ja": "アカウント",
+      "status": "Machine"
+    },
+    {
+      "id": 371446412,
+      "src": "1df57bc19138",
+      "ja": "ソーシャルネットワーク設定",
+      "status": "Machine"
+    },
+    {
+      "id": 371446413,
+      "src": "a39eca2bd0ee",
+      "ja": "Telltale アカウントにサインイン／サインアウトします。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446414,
+      "src": "93842d3925cc",
+      "ja": "Facebook アカウントの連携を解除します。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446415,
+      "src": "6cc8519b9158",
+      "ja": "実行",
+      "status": "Machine"
+    },
+    {
+      "id": 371446416,
+      "src": "b13b45ac3524",
+      "ja": "Telltale アカウントのサインアウト",
+      "status": "Machine"
+    },
+    {
+      "id": 371446417,
+      "src": "b13b45ac3524",
+      "ja": "Telltale アカウントのサインアウト",
+      "status": "Machine"
+    },
+    {
+      "id": 371446418,
+      "src": "e903cb28461a",
+      "ja": "サインアウトを完了できませんでした。詳しくは TTG カスタマーサービス（Telltale.com）にお問い合わせください。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446419,
+      "src": "4d16164ff0f4",
+      "ja": "アカウントはすでにサインアウトしているはずです。誤りだと思われる場合は、TTG カスタマーサービス（Telltale.com）にお問い合わせください。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446420,
+      "src": "b13b45ac3524",
+      "ja": "Telltale アカウントのサインアウト",
+      "status": "Machine"
+    },
+    {
+      "id": 371446421,
+      "src": "22658debb787",
+      "ja": "サインアウトしました。またのご利用をお待ちしています。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446422,
+      "src": "49a2b42c42f6",
+      "ja": "全エピソードを購入",
+      "status": "Machine"
+    },
+    {
+      "id": 371446423,
+      "src": "7d3396ea8e1b",
+      "ja": "\u003Cui_legend_buyAllIcon.d3dtx:-10\u003E全エピソードを購入",
+      "status": "Machine"
+    },
+    {
+      "id": 371446424,
+      "src": "49a2b42c42f6",
+      "ja": "全エピソードを購入",
+      "status": "Machine"
+    },
+    {
+      "id": 371446425,
+      "src": "f8a75b9ba44d",
+      "ja": "^imageScale:0.5^\u003Cui_legend_moreIcon.d3dtx:-15\u003E その他のオプション",
+      "status": "Machine"
+    },
+    {
+      "id": 371446426,
+      "src": "d582f8fbe24b",
+      "ja": "マルチパックを購入",
+      "status": "Machine"
+    },
+    {
+      "id": 371446427,
+      "src": "7e4168783b8a",
+      "ja": "マルチパックを購入して、全5エピソードを手に入れよう。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446428,
+      "src": "017db89b5384",
+      "ja": "マルチパックを購入",
+      "status": "Machine"
+    },
+    {
+      "id": 371446429,
+      "src": "62fef5afa3e3",
+      "ja": "マルチパック",
+      "status": "Machine"
+    },
+    {
+      "id": 371446430,
+      "src": "699748119850",
+      "ja": "^font:MenuBodyLarge.font^^color:#9a600a^^glyphScale:0.8^マルチパックで全編を手に入れよう！\n^^^glyphScale:0.05^\n^^『ウォーキング・デッド ニュー・フロンティア』の旅を続けよう。シリーズの残り4エピソードを入手できます。\n詳しくはこちら：^color:#9a600a^Telltale.com/walkingdead",
+      "status": "Machine"
+    },
+    {
+      "id": 371446431,
+      "src": "8f9a6ffe5bb3",
+      "ja": "^font:MenuBodyLarge.font^^color:#9a600a^^glyphScale:0.8^マルチパックが一番お得！\n^^^glyphScale:0.05^\n^^マルチパックなら、お得な価格で新しいエピソードをいち早く入手できます。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446432,
+      "src": "2cff9baabf56",
+      "ja": "インポート",
+      "status": "Machine"
+    },
+    {
+      "id": 371446433,
+      "src": "ef3f3a426353",
+      "ja": "以前にプレイした『ウォーキング・デッド』の物語を引き継ぎます。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446434,
+      "src": "f0dd407c1dab",
+      "ja": "『ウォーキング・デッド』シーズン1・2の物語を作り直します。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446436,
+      "src": "5ad78db86d61",
+      "ja": "シーズン1・2のあらすじを素早く作成します。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446437,
+      "src": "6c7680f3ba2c",
+      "ja": "Telltale アカウントのセーブを選択します。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446438,
+      "src": "505b609c593b",
+      "ja": "シーズン1・2でのあなたのプレイスタイルをもとに、過去の物語を作り直します。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446439,
+      "src": "5dd2686f3f9b",
+      "ja": "どの端末からでもセーブデータを取り出すには、オンラインの手順に従ってください。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446440,
+      "src": "8f783eb1b0b8",
+      "ja": "体験版を終了",
+      "status": "Machine"
+    },
+    {
+      "id": 371446441,
+      "src": "50595b54459f",
+      "ja": "ゲームの明るさ（ガンマ）を調整します。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446442,
+      "src": "2a180afb3de3",
+      "ja": "クラウドプレイの選択^^\n^glyphScale:0.2^\n^font:MenuBodySmall.font^^glyphScale:0.9^クラウドプレイの仲間とした選択を\n取得して振り返ります。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446443,
+      "src": "dc860e8966af",
+      "ja": "世界の選択^^\n^glyphScale:0.2^\n^font:MenuBodySmall.font^^glyphScale:0.9^あなたの選択を、オンラインコミュニティのほかのプレイヤーと比べます。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446444,
+      "src": "89ff224b271a",
+      "ja": "次回予告^^\n^glyphScale:0.2^\n^font:MenuBodySmall.font^^glyphScale:0.9^次回予告を見ます。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446445,
+      "src": "f05a3aacde3c",
+      "ja": "何が見たいですか？",
+      "status": "Machine"
+    },
+    {
+      "id": 371446446,
+      "src": "5e5a07c2c750",
+      "ja": "不明なエラー",
+      "status": "Machine"
+    },
+    {
+      "id": 371446447,
+      "src": "a5b02a8c9da0",
+      "ja": "不明なエラーが発生しました。もう一度お試しいただくか、詳しくは Telltale.com/support をご覧ください。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446448,
+      "src": "5a60cff1e112",
+      "ja": "セーブスロットを選択\n^glyphScale:0.5^\n^font:MenuBodySmall.font^^glyphScale:1.0^どのセーブスロットをインポートしますか？",
+      "status": "Machine"
+    },
+    {
+      "id": 371446449,
+      "src": "992b11d67474",
+      "ja": "登録することで、Telltale の利用規約とプライバシーポリシーに同意します：www.telltale.com/tos/",
+      "status": "Machine"
+    },
+    {
+      "id": 371446450,
+      "src": "09d37c7e0dc6",
+      "ja": "最初からやり直す",
+      "status": "Machine"
+    },
+    {
+      "id": 371446453,
+      "src": "6ddb9a1cc941",
+      "ja": "^font:MenuBodyLarge.font^^color:#9a600a^^glyphScale:0.8^Skybound Insider に\n参加しよう\n^^^glyphScale:0.05^\n^^Telltale のメンバーには、デジタルコミック5冊を無料でプレゼント。Skybound の限定ニュースも届きます\n^glyphScale:0.25^\n^^^glyphScale:0.65^^color:#676767^「Skybound Insider に参加する」を選ぶことで、Skybound の利用規約とプライバシーポリシーを読み、同意したものとします。skybound.com/ua",
+      "status": "Machine"
+    },
+    {
+      "id": 371446454,
+      "src": "81842d42ed4e",
+      "ja": "続行できません",
+      "status": "Machine"
+    },
+    {
+      "id": 371446455,
+      "src": "34d05843faaf",
+      "ja": "現在続行できません。しばらくしてからもう一度お試しください。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446456,
+      "src": "f6786faf56c2",
+      "ja": "^font:MenuBodyLarge.font^^color:#9a600a^^glyphScale:0.8^再試行\n^^^glyphScale:0.05^\n^^問題が発生したようです。しばらくしてからもう一度お試しいただくか、こちらからオンラインで登録してください：^color: #9a600a^http://telltale.skybound.com",
+      "status": "Machine"
+    },
+    {
+      "id": 371446457,
+      "src": "bc13ab26c979",
+      "ja": "クラウドプレイでエピソードをプレイ",
+      "status": "Machine"
+    },
+    {
+      "id": 371446458,
+      "src": "e1c11b9da7cc",
+      "ja": "言語が変更されました",
+      "status": "Machine"
+    },
+    {
+      "id": 371446459,
+      "src": "dc74e6da9832",
+      "ja": "言語を変更しました。変更を保存してメインメニューを再起動しますか？",
+      "status": "Machine"
+    },
+    {
+      "id": 371446460,
+      "src": "1536385349fb",
+      "ja": "言語と設定が変更されました",
+      "status": "Machine"
+    },
+    {
+      "id": 371446461,
+      "src": "24648b8a6bc7",
+      "ja": "言語と設定を変更しました。変更を保存してメインメニューを再起動しますか？",
+      "status": "Machine"
+    },
+    {
+      "id": 371446462,
+      "src": "32f4166c5df8",
+      "ja": "テキストを表示する言語を選択します。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446463,
+      "src": "a4fe65264ef7",
+      "ja": "言語",
+      "status": "Machine"
+    },
+    {
+      "id": 371446464,
+      "src": "ed8b3998d43d",
+      "ja": "\u003Cui_legend_crowdPlayIcon.d3dtx:-15\u003Eクラウドプレイ",
+      "status": "Machine"
+    },
+    {
+      "id": 371446465,
+      "src": "0e2ecb298201",
+      "ja": "クラウドプレイとは？",
+      "status": "Machine"
+    },
+    {
+      "id": 371446466,
+      "src": "8dae52c1a8a6",
+      "ja": "\u003Cui_legend_iconQuestion.d3dtx:-15\u003Eクラウドプレイとは？",
+      "status": "Machine"
+    },
+    {
+      "id": 371446467,
+      "src": "eacc6802176b",
+      "ja": "^imageScale:0.5^\u003Cui_legend_iconQuestion.d3dtx:-15\u003E クラウドプレイとは？",
+      "status": "Machine"
+    },
+    {
+      "id": 371446468,
+      "src": "7c5b973d8bfe",
+      "ja": "シーズン全編を手に入れよう！",
+      "status": "Machine"
+    },
+    {
+      "id": 371446469,
+      "src": "27eac4cd762b",
+      "ja": "お見逃しなく！\u3000今すぐシーズンパスを注文して、配信され次第、全エピソードを楽しもう。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446472,
+      "src": "9cd88916e341",
+      "ja": "始めるエピソードを選択",
+      "status": "Machine"
+    },
+    {
+      "id": 371446473,
+      "src": "eb33f8405fd0",
+      "ja": "マルチパックで全5エピソードを楽しもう。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446474,
+      "src": "52264db275df",
+      "ja": "シーズンパスで全5エピソードを楽しもう。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446475,
+      "src": "bcc0bcc9140b",
+      "ja": "サインイン",
+      "status": "Machine"
+    },
+    {
+      "id": 371446476,
+      "src": "459568f37897",
+      "ja": "どの端末からでもインポート\n^glyphScale:0.5^\n^font:MenuBodySmall.font^^glyphScale:1.0^Telltale アカウントを通じてどの端末からでもセーブデータをインポートするには、Telltale.com/wd2save で手順をご確認ください。オンラインの手順を終えたら、この画面に戻り、登録またはサインインして続けてください。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446478,
+      "src": "6b5437824958",
+      "ja": "^color:#cfc64d^「あなたの選択」を見るには、選択中のセーブデータでエピソードをクリアしてください。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446479,
+      "src": "8d06bc7499fb",
+      "ja": "^color:#cfc64d^見るには、このエピソードをインストールしてください。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446480,
+      "src": "f99de11f1f73",
+      "ja": "^color:#0d8445^^font:MenuDisplaySmall.font^クラウドプレイ ^imageScale:.75^\u003Cui_carousel_crowdPlayOn.d3dtx:-21\u003E^^\n^color:#0d8445^クラウドプレイはエピソードメニューでオフにできます。\n^^\n会話の選択肢を、ホストの選択と最多得票の\nどちらで決めるかを設定します。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446481,
+      "src": "d008df77d266",
+      "ja": "どの端末からでもインポート\n^glyphScale:0.5^\n^font:MenuBodySmall.font^^glyphScale:1.0^Telltale アカウントを通じてどの端末からでもセーブをインポートするには、Telltale.com/wd2save で手順をご確認ください。オンラインの手順を終えたら、この画面に戻り、登録またはサインインして続けてください。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446482,
+      "src": "8b0e5434adec",
+      "ja": "どの端末からでもインポート\n^glyphScale:0.5^\n^font:MenuBodySmall.font^^glyphScale:1.0^Telltale アカウントを通じてどの端末からでもセーブデータをインポートするには、Telltale.com/wd2save で手順をご確認ください。オンラインの手順を終えたら、この画面に戻ってください。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446483,
+      "src": "ea85e8e46bd9",
+      "ja": "続ける^^\n^glyphScale:0.2^\n^font:MenuBodySmall.font^^glyphScale:0.9^メインメニューに進みます。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446484,
+      "src": "dfb2a38ebb3d",
+      "ja": "クラウドプレイで続ける",
+      "status": "Machine"
+    },
+    {
+      "id": 371446485,
+      "src": "065629121f63",
+      "ja": "クラウドプレイでやり直す",
+      "status": "Machine"
+    },
+    {
+      "id": 371446486,
+      "src": "79ee26347a23",
+      "ja": "クラウドプレイで始める",
+      "status": "Machine"
+    },
+    {
+      "id": 371446487,
+      "src": "41832f08bfba",
+      "ja": "シーズン全編をご購入いただき、ありがとうございます！",
+      "status": "Machine"
+    },
+    {
+      "id": 371446488,
+      "src": "35e497b8fc3e",
+      "ja": "シーズン全編！",
+      "status": "Machine"
+    },
+    {
+      "id": 371446489,
+      "src": "1d3bc7a3339b",
+      "ja": "^color:#6d1616^^font:MenuDisplayLarge^ゲームに参加しよう\n^^スマートフォン、タブレット、PC から、次のアドレスにアクセス：\n^color:black^^font:MenuDisplayMedium^Telltale.com/crowdplay\n\n^^ゲームコード：^color:black^^font:MenuDisplayMedium^{RoomCode}\n\n^^観客の参加人数：^color:black^^font:MenuDisplayMedium^{RoomPopulation}^^ \u003Cui_telltaleCrowdPlay_crowdPlayRoomCount.d3dtx\u003E",
+      "status": "Machine"
+    },
+    {
+      "id": 371446490,
+      "src": "ea988fd31a73",
+      "ja": "クラウドプレイ",
+      "status": "Machine"
+    },
+    {
+      "id": 371446491,
+      "src": "3a07e242e182",
+      "ja": "クラウドプレイでは、友達や家族が自分の端末を使って、ゲームに出てくる選択肢に投票できます。クラウドプレイをオンにすると、ほかの人がゲームに参加するための案内が画面に表示されます。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446492,
+      "src": "84250ea4d52d",
+      "ja": "前／次のフィード",
+      "status": "Machine"
+    },
+    {
+      "id": 371446493,
+      "src": "0c2ad0e1b0d8",
+      "ja": "^font:MenuBodyLarge.font^^color:#9a600a^^glyphScale:0.8^クラウドプレイ\n^^^glyphScale:0.05^\n^^クラウドプレイでは、友達や家族が自分の端末を使って、ゲームに出てくる選択肢に投票できます。クラウドプレイをオンにすると、ほかの人がゲームに参加するための案内が画面に表示されます。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446494,
+      "src": "59484c24c7fd",
+      "ja": "実績 \u003Cui_GooglePlayGameFeatures:-10\u003E",
+      "status": "Machine"
+    },
+    {
+      "id": 371446495,
+      "src": "c091dbae28c9",
+      "ja": "画質を調整します。高くすると動作が重くなります。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446496,
+      "src": "e918c5dd2062",
+      "ja": "描画品質",
+      "status": "Machine"
+    },
+    {
+      "id": 371446497,
+      "src": "e9d79258afb1",
+      "ja": "ストアへ\u003Cui_listButton_browserIcon.d3dtx:-20\u003E",
+      "status": "Machine"
+    },
+    {
+      "id": 371446498,
+      "src": "cf1aa6cc5951",
+      "ja": "準備中",
+      "status": "Machine"
+    },
+    {
+      "id": 371446499,
+      "src": "625d5af96340",
+      "ja": "端末用のシェーダーを準備中……",
+      "status": "Machine"
+    },
+    {
+      "id": 371446500,
+      "src": "a01e0d907cd0",
+      "ja": "^font:MenuBodyLarge.font^^color:#9a600a^^glyphScale:0.8^クラウドセーブを有効にしますか？\n^^^glyphScale:0.05^\n^^クラウドセーブを使うと、ゲームの進行状況がクラウドに自動保存され、あとでほかの端末から引き継げます。\n詳しくは［設定］＞［セーブデータ］をご覧ください。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446501,
+      "src": "6d4a279542ee",
+      "ja": "ダウンロードを再開",
+      "status": "Machine"
+    },
+    {
+      "id": 371446502,
+      "src": "faf1dfe8d559",
+      "ja": "{EPISODE NUMBER}のダウンロードを再開",
+      "status": "Machine"
+    },
+    {
+      "id": 371446503,
+      "src": "daeccd82d70d",
+      "ja": "新しい物語を始める",
+      "status": "Machine"
+    },
+    {
+      "id": 371446504,
+      "src": "4a77ee943f8f",
+      "ja": "物語を続ける",
+      "status": "Machine"
+    },
+    {
+      "id": 371446505,
+      "src": "ad31de056d30",
+      "ja": "『ニュー・フロンティア』のエピソード1へ進み、旅を始めます。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446506,
+      "src": "6c9362c3e659",
+      "ja": "［物語を続ける］を選ぶと、前のシーズンからの過去の物語を加えられます。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446507,
+      "src": "1735007f3df8",
+      "ja": "ウォーキング・デッド ニュー・フロンティア",
+      "status": "Machine"
+    },
+    {
+      "id": 371446508,
+      "src": "12a565e52c4f",
+      "ja": "^font:MenuBodyLarge.font^^color:#9a600a^^glyphScale:0.8^Telltale のメンバーには、オンラインで限定特典！\n^^^glyphScale:0.05^\n^^インターネットに接続して Telltale アカウントにサインインすると、限定特典を受け取れます。Skybound Insider に参加すれば、デジタルコミック5冊が無料でもらえます。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446509,
+      "src": "ec5e65453fa3",
+      "ja": "^imageScale:0.7^\u003Cui_legend_iconFacebook.d3dtx:-12\u003E 共有",
+      "status": "Machine"
+    },
+    {
+      "id": 371446510,
+      "src": "59ced9a5b7ae",
+      "ja": "これからプレイすることを Facebook で共有",
+      "status": "Machine"
+    },
+    {
+      "id": 371446511,
+      "src": "53bc6e6bd13f",
+      "ja": "物語の始め方を選ぶ\n^glyphScale:0.5^\n^font:MenuBodySmall.font^^glyphScale:1.0^『ウォーキング・デッド ニュー・フロンティア』は、\nまったく新しい物語として始めることも、\nシーズン1・2でのあなたの選択の続きとして始めることもできます。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446512,
+      "src": "a24b1d98f8e5",
+      "ja": "全5エピソード",
+      "status": "Machine"
+    },
+    {
+      "id": 371446513,
+      "src": "77b79d370f44",
+      "ja": "未プレイのエピソード",
+      "status": "Machine"
+    },
+    {
+      "id": 371446514,
+      "src": "8a19762fdf43",
+      "ja": "Telltale のほかのゲーム\u003Cui_listButton_browserIcon.d3dtx:-20\u003E",
+      "status": "Machine"
+    },
+    {
+      "id": 371446515,
+      "src": "68edf771bfdc",
+      "ja": "Telltale のほかのゲーム",
+      "status": "Machine"
+    },
+    {
+      "id": 371446516,
+      "src": "3835f39c584b",
+      "ja": "購入済み",
+      "status": "Machine"
+    },
+    {
+      "id": 371446517,
+      "src": "05462197812c",
+      "ja": "^color:#816940^^font:MenuDisplaySmall.font^クラウドプレイ ^imageScale:.695^\u003Cui_carousel_crowdPlayOff.d3dtx:-21\u003E^^\n^color:#816940^クラウドプレイはエピソードメニューでオンにできます。\n^^\nプレイ中もゲームコードを表示して、ほかの人が\n途中から参加できるようにします。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446518,
+      "src": "436e61016e26",
+      "ja": "プレイ",
+      "status": "Machine"
+    },
+    {
+      "id": 371446520,
+      "src": "8d1bd102d976",
+      "ja": "\u003Cui_legend_editIcon.d3dtx:-10\u003E編集",
+      "status": "Machine"
+    },
+    {
+      "id": 371446521,
+      "src": "57084b3d6948",
+      "ja": "\u003Cui_legend_publishIcon.d3dtx:-10\u003E公開",
+      "status": "Machine"
+    },
+    {
+      "id": 371446522,
+      "src": "985c71621248",
+      "ja": "^color:#82e2ff^エピソード1\n固い絆\n^glyphScale:.6^前編",
+      "status": "Machine"
+    },
+    {
+      "id": 371446523,
+      "src": "8d089ec492a1",
+      "ja": "^color:#ffff7e^エピソード2\n固い絆\n^glyphScale:.6^後編",
+      "status": "Machine"
+    },
+    {
+      "id": 371446524,
+      "src": "c94ca4b9696a",
+      "ja": "^color:#aaffff^エピソード3\n法を超えて",
+      "status": "Machine"
+    },
+    {
+      "id": 371446525,
+      "src": "772ae6fe55ec",
+      "ja": "^color:#ff7e21^エピソード4\n水よりも濃く",
+      "status": "Machine"
+    },
+    {
+      "id": 371446526,
+      "src": "81fc274b1820",
+      "ja": "^color:#ff7e21^エピソード5\n絞首台から",
+      "status": "Machine"
+    },
+    {
+      "id": 371446527,
+      "src": "f4f1a671062d",
+      "ja": "^color:#ffff7e^ウォーキング・デッド\nミショーン",
+      "status": "Machine"
+    },
+    {
+      "id": 371446528,
+      "src": "6f9ed78c6cbc",
+      "ja": "^color:#ffff7e^ウォーキング・デッド\nシーズン1",
+      "status": "Machine"
+    },
+    {
+      "id": 371446532,
+      "src": "02f4d1566521",
+      "ja": "^color:#ffff7e^ウォーキング・デッド\nシーズン2",
+      "status": "Machine"
+    },
+    {
+      "id": 371446533,
+      "src": "bb82f76237ae",
+      "ja": "Telltale アカウントからセーブをインポート",
+      "status": "Machine"
+    },
+    {
+      "id": 371446534,
+      "src": "cc78703b843a",
+      "ja": "セーブ1をインポート",
+      "status": "Machine"
+    },
+    {
+      "id": 371446535,
+      "src": "0a7e33cf0de8",
+      "ja": "セーブ2をインポート",
+      "status": "Machine"
+    },
+    {
+      "id": 371446536,
+      "src": "9cab30522cda",
+      "ja": "セーブ3をインポート",
+      "status": "Machine"
+    },
+    {
+      "id": 371446537,
+      "src": "1ecb263209be",
+      "ja": "セーブ4をインポート",
+      "status": "Machine"
+    },
+    {
+      "id": 371446538,
+      "src": "ef7c98b27f3c",
+      "ja": "成功！\n^glyphScale:0.5^\n^font:MenuBodySmall.font^^glyphScale:1.0^選択したセーブをダウンロードしました。この過去の物語を使うには、エピソード1の新しいセーブスロットを選び、［物語を続ける］を選んでください。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446539,
+      "src": "9270417619a4",
+      "ja": "これまでの物語\n^glyphScale:0.5^\n^font:MenuBodySmall.font^^glyphScale:1.0^過去の物語を作り直すか、^color:#9a600a^Telltale.com/wd2save ^color:#ffffff^でほかの方法をご覧ください。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446540,
+      "src": "4f833ea2ca21",
+      "ja": "物語を始める",
+      "status": "Machine"
+    },
+    {
+      "id": 371446541,
+      "src": "55ca9ea7b318",
+      "ja": "\u003Cui_legend_iconCancel.d3dtx:-10\u003Eキャンセル",
+      "status": "Machine"
+    },
+    {
+      "id": 371446542,
+      "src": "4731cb7c5aa2",
+      "ja": "\u003Cui_legend_iconContinue.d3dtx:-10\u003E続ける",
+      "status": "Machine"
+    },
+    {
+      "id": 371446543,
+      "src": "7a388da8918c",
+      "ja": "^imageScale:0.5^\u003Cui_legend_backIcon.d3dtx:-15\u003E 戻る",
+      "status": "Machine"
+    },
+    {
+      "id": 371446544,
+      "src": "4e5c56907dce",
+      "ja": "Telltale アカウントからセーブをインポート",
+      "status": "Machine"
+    },
+    {
+      "id": 371446545,
+      "src": "32af23c706b8",
+      "ja": "\u003Cui_legend_iconRefresh.d3dtx:-10\u003E更新",
+      "status": "Machine"
+    },
+    {
+      "id": 371446546,
+      "src": "e2d0a54968ea",
+      "ja": "削除",
+      "status": "Machine"
+    },
+    {
+      "id": 371446547,
+      "src": "e21f935f11d7",
+      "ja": "コピー",
+      "status": "Machine"
+    },
+    {
+      "id": 371446548,
+      "src": "3064d79a295c",
+      "ja": "名前を変更",
+      "status": "Machine"
+    },
+    {
+      "id": 371446549,
+      "src": "dc3a84933b1b",
+      "ja": "Telltale のほかの作品 \u003Cui_listButton_browserIcon:-10\u003E",
+      "status": "Machine"
+    },
+    {
+      "id": 371446579,
+      "src": "855b4b790ab6",
+      "ja": "それから、トリップに黙って、ひと足早く廃品置き場へ向かった。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446580,
+      "src": "5e1098fe33c4",
+      "ja": "それから、トリップと一緒に廃品置き場へ向かった。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446581,
+      "src": "3acaa561183b",
+      "ja": "プレスコットで面倒を起こさないと約束できず、トリップを怒らせた。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446582,
+      "src": "4d15923488ba",
+      "ja": "プレスコットで面倒を起こさないと約束して、トリップを安心させた。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446583,
+      "src": "aad723095998",
+      "ja": "最後に、トリップを助けるほうを選んだが、ジョーンは見せしめにトリップを撃った。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446584,
+      "src": "4bf6527a6a37",
+      "ja": "最後には、助けるほうに選ばれなかったのに、トリップは陸橋であなたの命を救った。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446585,
+      "src": "691e2aaf8986",
+      "ja": "それでも、あなたを裏切ってジョーンに通じたエレノアを許した。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446586,
+      "src": "7a6c5e99c2be",
+      "ja": "結局、エレノアの裏切りを許さなかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446589,
+      "src": "f7eae443f1b8",
+      "ja": "馬でこっそり廃品置き場へ向かおうという、エレノアの誘いに乗った。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446590,
+      "src": "8fd17850ec3d",
+      "ja": "最後に、エイヴァを助けるほうを選んだが、ジョーンは見せしめにエイヴァを撃った。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446591,
+      "src": "5c6ea92dee72",
+      "ja": "最後には、助けるほうに選ばれなかったのに、エイヴァは陸橋であなたを救って死んだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446592,
+      "src": "2a27dc965a65",
+      "ja": "それから、デヴィッドの味方についたので、エイヴァが武器庫に入る手引きをしてくれた。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446593,
+      "src": "f9ce2355e9a8",
+      "ja": "それから、ゲイブと銃を盗むところをエイヴァに見つかったが、説き伏せて手を貸してもらった。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446594,
+      "src": "fb8532df0ccf",
+      "ja": "クレメンタインは、ニュー・フロンティアの仲間に会って加わらないかという、エイヴァの誘いを受けた。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446595,
+      "src": "203746f89e87",
+      "ja": "クレメンタインは、ニュー・フロンティアの仲間に会わないかという、エイヴァの誘いを断った。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446598,
+      "src": "7a9034f3e57f",
+      "ja": "それから、リンガードに致死量の薬を注射した。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446599,
+      "src": "1964ba48bb8e",
+      "ja": "それから、クレムがリンガードに致死量の薬を注射した。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446600,
+      "src": "1334583ea6eb",
+      "ja": "それから、リンガードに致死量の薬を注射することを断った。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446601,
+      "src": "98a6feafb8e9",
+      "ja": "クレメンタインは、AJの治療について、リンガードの助言に従わなかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446602,
+      "src": "8f7434ff383a",
+      "ja": "クレメンタインは、AJの治療について、リンガードの助言に従った。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446603,
+      "src": "28b62d4b219b",
+      "ja": "騒ぎの後、リンガードはAJの居場所を教えてくれた。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446604,
+      "src": "68fb0644f418",
+      "ja": "そしてリンガードは、死ぬ間際にAJの居場所を教えてくれた。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446605,
+      "src": "80b095a3350b",
+      "ja": "その後、ゲイブの命を脅かしたコンラッドを、トンネルで撃った。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446606,
+      "src": "4e747c63f607",
+      "ja": "その後、銃を渡さなかったため、コンラッドには身を守る武器がなかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446607,
+      "src": "d570ff99b19e",
+      "ja": "その後、コンラッドは自らを犠牲にして、暴走するトラックからあなたを救った。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446608,
+      "src": "1ddb56d76892",
+      "ja": "最後に、コンラッドが生き延びられたのは、あなたのおかげだった。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446609,
+      "src": "5452b8d539eb",
+      "ja": "それから、ゲイブがコンラッドの足元を撃つのを止めなかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446610,
+      "src": "71ed626b2518",
+      "ja": "それから、ゲイブがコンラッドを脅したとき、甥を説き伏せて銃を下ろさせた。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446611,
+      "src": "0071f7e113f7",
+      "ja": "また、フランシーンは本の趣味がよかったとコンラッドに言った。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446612,
+      "src": "02b625e94de7",
+      "ja": "また、カウボーイなんてつまらないと言うと、コンラッドは笑った。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446613,
+      "src": "0c1094aa94a7",
+      "ja": "また、コンラッドに本を貸してほしいと頼んだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446614,
+      "src": "2a4e3abeb3a6",
+      "ja": "出会ったとき、ジーザスを信じて手を縛らなかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446615,
+      "src": "b11498a3d1e6",
+      "ja": "ジーザスと出会ったとき、信じられずに手を縛った。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446616,
+      "src": "0bedb9ca99d2",
+      "ja": "それから、リッチモンドが生き延びられるよう、いつも正しいことをするとジーザスに約束した。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446617,
+      "src": "faf1516870ba",
+      "ja": "それから、生き残るためなら何でもするとジーザスに言い、失望させた。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446618,
+      "src": "a50b470d1bf0",
+      "ja": "最後に、リッチモンドを率いるのに力を貸すと、ジーザスに約束した。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446619,
+      "src": "9997f5709661",
+      "ja": "最後に、リッチモンドを率いる気はないと、ジーザスに告げた。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446622,
+      "src": "06c159c7df7b",
+      "ja": "ついに、ジョーンを撃った。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446623,
+      "src": "ebc913b3cb1f",
+      "ja": "現在、ジョーンの行方はわかっていない。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446625,
+      "src": "7d8caf8d5392",
+      "ja": "それから、ジョーンの悪事を暴くため、マックスをリッチモンドの評議会へ連れていった。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446626,
+      "src": "1e8bb0c5f9b8",
+      "ja": "それから、ジョーンの悪事を暴く計画は失敗に終わった。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446627,
+      "src": "cd733b936a2e",
+      "ja": "マリアナの死はニュー・フロンティアのせいだと、ジョーンに言った。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446628,
+      "src": "b9b091676a14",
+      "ja": "マリアナの死のことでジョーンに挑発されても、口をつぐんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446633,
+      "src": "6993346e9fef",
+      "ja": "最後に、あなたがクリントの取引に応じた後、デヴィッドが舞台の上でクリントを撃った。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446634,
+      "src": "4adc30084f4e",
+      "ja": "現在、クリントの行方はわかっていない。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446636,
+      "src": "561f8a7e2000",
+      "ja": "クリントは、ガソリンを盗んだとして、あなたをリッチモンドから追放した。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446637,
+      "src": "08200d6d5936",
+      "ja": "クリントは、ルーファスを殺したとして、あなたをリッチモンドから追放した。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446638,
+      "src": "d84f492f0004",
+      "ja": "それから、クリントの取引に応じ、ジョーンの命を奪わなかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446639,
+      "src": "c4b8df320598",
+      "ja": "それから、おとなしくリッチモンドを去れという、クリントの取引をはねつけた。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446640,
+      "src": "7917263987b8",
+      "ja": "廃品置き場へ向かうとき、エレノアをプレスコットに残していった。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446641,
+      "src": "2f7037daa29f",
+      "ja": "父が死んだ夜、殴られた後で、デヴィッドが差し出した手を取った。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446642,
+      "src": "097409dbddd4",
+      "ja": "父が死んだ夜、殴られた後で、デヴィッドが差し出した手を拒んだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446643,
+      "src": "8209f40b9fdc",
+      "ja": "リッチモンドの自宅で落ち合うという、デヴィッドの計画に賛成した。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446644,
+      "src": "70861e634f59",
+      "ja": "デヴィッドを置いて、リッチモンドを出ようとした。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446645,
+      "src": "80356247860c",
+      "ja": "デヴィッドが窮地に立ったとき、そばで支えた。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446646,
+      "src": "aaffc106227d",
+      "ja": "デヴィッドが窮地に立ったとき、距離を置いた。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446647,
+      "src": "90f45ec47676",
+      "ja": "トレーラーで一晩過ごすことに賛成して、ゲイブを喜ばせた。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446648,
+      "src": "0c45f2da8984",
+      "ja": "トレーラーで一晩過ごさなかったので、ゲイブをがっかりさせた。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446649,
+      "src": "05f4f193e0f0",
+      "ja": "近所の友達のことで、ゲイブに本当のことを話した。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446650,
+      "src": "2a231ec5a8e4",
+      "ja": "デヴィッドがゲイブを連れて車で去った後、甥を追いかけた。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446651,
+      "src": "bc2ee36cc657",
+      "ja": "ゲイブを追う前に、リッチモンドを救うケイトを手伝った。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446652,
+      "src": "a00fe9f02525",
+      "ja": "廃品置き場で、ケイトにキスをした。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446653,
+      "src": "a8b024dc81d9",
+      "ja": "廃品置き場で、ケイトの無事な姿を見て安心した。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446654,
+      "src": "3959db8c945a",
+      "ja": "リッチモンドから逃げ出すという、ケイトの計画に賛成した。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446655,
+      "src": "c9048e6087eb",
+      "ja": "リッチモンドを出ようという、ケイトの計画を退けた。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446656,
+      "src": "9efc09c975e2",
+      "ja": "ケイトに、一緒に未来を歩みたいと伝えた。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446657,
+      "src": "2bd1f5a32ef4",
+      "ja": "きっぱりと終わりにして、ケイトを拒んだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446658,
+      "src": "e7c403509e60",
+      "ja": "ゲイブの近所の友達のことで、本当のことを隠した。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446659,
+      "src": "4ed6d2887927",
+      "ja": "{survivor}との関係：",
+      "status": "Machine"
+    },
+    {
+      "id": 371446660,
+      "src": "0c314be9a534",
+      "ja": "^color:#cb9630^敵対的",
+      "status": "Machine"
+    },
+    {
+      "id": 371446661,
+      "src": "fc4d5e841e64",
+      "ja": "^color:#793446^愛情深い",
+      "status": "Machine"
+    },
+    {
+      "id": 371446662,
+      "src": "de52a3211f75",
+      "ja": "^color:#cb9630^どっちつかず",
+      "status": "Machine"
+    },
+    {
+      "id": 371446663,
+      "src": "8ccfdbe5f0d4",
+      "ja": "^color:#793446^恋仲",
+      "status": "Machine"
+    },
+    {
+      "id": 371446664,
+      "src": "7ae7630fe7cc",
+      "ja": "^color:#087e5e^慎重",
+      "status": "Machine"
+    },
+    {
+      "id": 371446665,
+      "src": "f55901a062f1",
+      "ja": "^color:#2c8aa5^友好的",
+      "status": "Machine"
+    },
+    {
+      "id": 371446666,
+      "src": "88dd6bf63f83",
+      "ja": "^color:#087e5e^少しずつ深まった",
+      "status": "Machine"
+    },
+    {
+      "id": 371446667,
+      "src": "d51956c64d24",
+      "ja": "^color:#cb9630^よそよそしい",
+      "status": "Machine"
+    },
+    {
+      "id": 371446668,
+      "src": "36ea427c02c8",
+      "ja": "^color:#cb9630^こじれた",
+      "status": "Machine"
+    },
+    {
+      "id": 371446669,
+      "src": "50e6018ce609",
+      "ja": "^color:#793446^心が通う",
+      "status": "Machine"
+    },
+    {
+      "id": 371446670,
+      "src": "28746c8c6dac",
+      "ja": "^color:#cb9630^波乱含み",
+      "status": "Machine"
+    },
+    {
+      "id": 371446671,
+      "src": "8132d3172723",
+      "ja": "^color:#793446^情け深い",
+      "status": "Machine"
+    },
+    {
+      "id": 371446672,
+      "src": "e7523c30a4d8",
+      "ja": "^color:#2c8aa5^兄弟らしい",
+      "status": "Machine"
+    },
+    {
+      "id": 371446673,
+      "src": "d07262b33b66",
+      "ja": "^color:#cb9630^冷めた",
+      "status": "Machine"
+    },
+    {
+      "id": 371446674,
+      "src": "37a2ab0679fa",
+      "ja": "^color:#087e5e^保護者のよう",
+      "status": "Machine"
+    },
+    {
+      "id": 371446675,
+      "src": "dbee9026b54f",
+      "ja": "^color:#087e5e^安全第一",
+      "status": "Machine"
+    },
+    {
+      "id": 371446676,
+      "src": "0811630f2c22",
+      "ja": "^color:#793446^優しい",
+      "status": "Machine"
+    },
+    {
+      "id": 371446677,
+      "src": "3100f6e89e6b",
+      "ja": "^color:#087e5e^用心深い",
+      "status": "Machine"
+    },
+    {
+      "id": 371446678,
+      "src": "efe9a2448e3b",
+      "ja": "^color:#2c8aa5^父親のよう",
+      "status": "Machine"
+    },
+    {
+      "id": 371446679,
+      "src": "2c64eb663589",
+      "ja": "^color:#2c8aa5^気配りがある",
+      "status": "Machine"
+    },
+    {
+      "id": 371446680,
+      "src": "028948c7759f",
+      "ja": "^color:#793446^献身的",
+      "status": "Machine"
+    },
+    {
+      "id": 371446681,
+      "src": "050a980361ce",
+      "ja": "ケイトはリッチモンドを救う途中で死んだ。ムエルトスのままにしておきたくなくて、あなたはケイトを撃った。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446682,
+      "src": "9989df344d32",
+      "ja": "リッチモンドへ戻ってくれとデヴィッドに頼み、デヴィッドは戻ってきた。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446683,
+      "src": "0719e7ba6b3b",
+      "ja": "そのまま行けとデヴィッドに告げると、デヴィッドはあなたとリッチモンドを残して去っていった。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446685,
+      "src": "e704cb941fc7",
+      "ja": "去っていくデヴィッドを、黙って見送った。デヴィッドはリッチモンドに戻らなかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446686,
+      "src": "d57f56e91669",
+      "ja": "デヴィッドが息を引き取った後、ゲイブはウォーカーにならないよう父を撃った。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446687,
+      "src": "ac1c0657a6b7",
+      "ja": "デヴィッドがウォーカーになり、ゲイブは自分の父親にとどめを刺さなければならなかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446688,
+      "src": "fe9fe5718ecc",
+      "ja": "噛まれたゲイブが、ウォーカーになるのを自分の手で防げるよう、銃を渡した。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446689,
+      "src": "a5e9b8e38e1f",
+      "ja": "噛まれたゲイブがウォーカーにならないよう、あなたが撃った。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446690,
+      "src": "965503b2e713",
+      "ja": "失った人たちの思い出を大切にするよう、ゲイブを励ました。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446691,
+      "src": "a595dcd33cb8",
+      "ja": "悲しみには二人で一緒に向き合おうと、ゲイブに約束した。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446692,
+      "src": "765409ae26ce",
+      "ja": "ウォーカーになったケイトを見つけたが、撃つことはできなかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446693,
+      "src": "8243d0cee8b9",
+      "ja": "ケイトに、一緒に家族を作りたいと伝えた。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446694,
+      "src": "6c33fb1002bf",
+      "ja": "家族を作ろうというケイトの考えを、取り合わなかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446695,
+      "src": "2487de58b0ea",
+      "ja": "距離を置きたいという、ケイトの願いを尊重した。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446696,
+      "src": "08ca7af58a80",
+      "ja": "リッチモンドでは距離を置くと言って、ケイトを安心させることはしなかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446697,
+      "src": "0987b8c76a80",
+      "ja": "友達としてやっていけないかとケイトに聞いたが、ケイトはまだその気になれなかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446698,
+      "src": "7c9aab129982",
+      "ja": "リッチモンドを救った後、ケイトの姿はどこにもなかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446699,
+      "src": "4f196334ff29",
+      "ja": "^font:MenuDisplayMedium.font^^glyphScale:.8^あなたのクレメンタインは、こんな人になった",
+      "status": "Machine"
+    },
+    {
+      "id": 371446702,
+      "src": "e685d6f6c79e",
+      "ja": "クレメンタインは、頼れる友ケニーとAJと、短くも幸せな日々を過ごした。だが、恐ろしい事故がすべてを変えた。死にゆくケニーに、クレメンタインはAJの面倒を見ると約束した。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446703,
+      "src": "a2215573040e",
+      "ja": "クレメンタインは、ケニーとAJと、短くも幸せな日々を過ごした。だが、恐ろしい事故がすべてを変えた。ずっと守ってくれた人に涙ながらに別れを告げ、クレメンタインとAJは二人きりになった。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446704,
+      "src": "0cd10768b09b",
+      "ja": "クレメンタインは、ケニーとAJと、短くも幸せな日々を過ごした。だが、恐ろしい事故がすべてを変えた。クレメンタインは動けなくなったケニーを安全な場所まで引きずっていくことができず、AJと二人きりになった。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446705,
+      "src": "4247bdea3ba3",
+      "ja": "クレメンタインは、ケニーとAJと、影絵で遊んだりフロリダを夢見たりしながら、短くも幸せな日々を過ごした。ようやく旅立ったとき、恐ろしい事故がすべてを変え、クレムとAJは二人きりになった。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446706,
+      "src": "ae53548a4b8e",
+      "ja": "クレメンタインとAJは、ハウズでついに居場所を見つけたと思った。だが、苦しみ抜いたジェーンがつらい決断をしたとき、すべてが変わった。ウォーカーになったジェーンを撃つことができないまま、クレメンタインとAJは二人きりで旅立った。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446707,
+      "src": "25dff990cba1",
+      "ja": "クレメンタインとAJは、ハウズでついに居場所を見つけたと思った。だが、苦しみ抜いたジェーンがつらい決断をしたとき、すべてが変わった。ジェーンの亡骸を残し、クレメンタインとAJは二人きりになった。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446708,
+      "src": "b0cd9c8d0b0e",
+      "ja": "ウェリントンの共同体を悲劇が襲ったとき、クレメンタインは友達のケニーの帽子をつかむのが精一杯だった。AJと二人、自力で生きるために、再び旅に出るしかなかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446709,
+      "src": "121f86cbadc8",
+      "ja": "ウェリントンの共同体を悲劇が襲ったとき、クレメンタインとAJはみんなとはぐれ、自力で生きるために、再び旅に出るしかなかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446710,
+      "src": "70ceded1b3de",
+      "ja": "クレメンタインとAJは、二人きりで危険な土地を旅し、ウォーカーを退けながら、かろうじて生き延びた。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446711,
+      "src": "1e0de3fecdb4",
+      "ja": "ニュー・フロンティアにいた短い間、クレムは何よりもAJを守ることを考え、家族を第一にした。自分の気持ちを口にすることもためらわなかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446712,
+      "src": "fb83eb3732af",
+      "ja": "ハビとデヴィッドが給水塔のそばで殴り合ったとき、クレムは昔、雪に覆われた休憩所で起きた似たような争いを思い出した。クレムは慎重に狙いを定めて撃ち、デヴィッドを殺さずにその暴力を止めた。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446713,
+      "src": "8c63604626ac",
+      "ja": "ハビとデヴィッドが給水塔のそばで殴り合ったとき、クレムは昔の似たような争いを思い出した。クレムはデヴィッドの頭に銃を突きつけてその場を収め、争いがひどくなる前に止めた。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446714,
+      "src": "6c2607c5a4c9",
+      "ja": "デヴィッドがゲイブを連れてトラックで去ると、クレムは自分の味方でいてくれた人たちへの義理を果たし、友達のハビエルに従うことを選んだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446715,
+      "src": "985373dc6d04",
+      "ja": "デヴィッドがゲイブを連れてトラックで去ると、クレムは、ばらばらに動くのは危険すぎると気づいた。クレムはハビと一緒に、ハビが選んだ人を救いに向かった。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446716,
+      "src": "5431cb2eeb4e",
+      "ja": "ニュー・フロンティアを去る間際、クレムはデヴィッドの顔に唾を吐いた。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446717,
+      "src": "32a0ff72463b",
+      "ja": "ニュー・フロンティアとAJのもとを去る間際、クレメンタインはちびすけに別れを告げた。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446719,
+      "src": "3a6537d43d42",
+      "ja": "詫びに来たエイヴァと再会したクレムは、別れ際にエイヴァと握手をした。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446720,
+      "src": "e1fdc9cd1a15",
+      "ja": "詫びに来たエイヴァと再会したクレムは、別れ際の握手を拒んだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446721,
+      "src": "d244cd3da28a",
+      "ja": "やがてクレメンタインは、同じく生き残った男、ハビエル・ガルシアと出会った。二人は手を組んだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446722,
+      "src": "0a600819c6ae",
+      "ja": "人を信じ、大切な人に尽くすクレムは、新しい友達のハビエルに従った。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446723,
+      "src": "7926c0c2c4f9",
+      "ja": "何よりも生き残ることを重んじるクレムは、リッチモンドの壁の穴をふさぐケイトを手伝うことにした。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446724,
+      "src": "b67f9b2064db",
+      "ja": "リッチモンドを出ようとすれば命取りになると知っていたクレムは、デヴィッドとゲイブを助けることにした。デヴィッドとの因縁はあっても、クレムは大人の対応をしたかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446725,
+      "src": "574923486a3c",
+      "ja": "クレムは、みんなのためを思い、リッチモンドの壁の穴をふさぐケイトを手伝うことにした。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446726,
+      "src": "e58fdc11cd23",
+      "ja": "クレムは、ハビエルなら一人でも大丈夫だと信じ、手分けするのが最善の策だと判断した。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446727,
+      "src": "96d20882d6df",
+      "ja": "クレムは、手分けするのが最善の策だと判断した。ハビエルなら一人でも大丈夫だとわかっていたので、ゲイブとデヴィッドを追った。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446728,
+      "src": "8debdd66f71b",
+      "ja": "仲間を第一に考えるクレムは、ゲイブとデヴィッドを追うハビエルを手伝うことにした。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446729,
+      "src": "223f20f1cdf1",
+      "ja": "仲間を第一に考えるクレムは、ハビエルに従い、ハビエルにとって一番大切な人を助けることにした。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446730,
+      "src": "bcecad1ee854",
+      "ja": "自分を第一に考えるクレムは、友達のゲイブを追うことにした。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446731,
+      "src": "4bc5f972c44d",
+      "ja": "とっさに心を決めたクレメンタインは、ハビのそばを離れ、ハビが選ばなかった人を助けることにした。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446732,
+      "src": "2af9b824c9e7",
+      "ja": "リッチモンドを守るには、ケイトにできるかぎりの助けが要るとわかっていたクレムは、ケイトに手を貸した。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446733,
+      "src": "f723f0d45836",
+      "ja": "鋼のようにタフ",
+      "status": "Machine"
+    },
+    {
+      "id": 371446734,
+      "src": "94140077d471",
+      "ja": "激しくも寛大",
+      "status": "Machine"
+    },
+    {
+      "id": 371446735,
+      "src": "4c06326599ab",
+      "ja": "冷静沈着",
+      "status": "Machine"
+    },
+    {
+      "id": 371446736,
+      "src": "8fc73b1707b9",
+      "ja": "自由な魂",
+      "status": "Machine"
+    },
+    {
+      "id": 371446737,
+      "src": "75ca7917f464",
+      "ja": "家族のために戦う者",
+      "status": "Machine"
+    },
+    {
+      "id": 371446738,
+      "src": "644db9f72bc2",
+      "ja": "悟りを得た戦士",
+      "status": "Machine"
+    },
+    {
+      "id": 371446739,
+      "src": "e70191b17077",
+      "ja": "傷ついても、折れない",
+      "status": "Machine"
+    },
+    {
+      "id": 371446740,
+      "src": "2cfcb96b94b4",
+      "ja": "それから、ジョーンへの抵抗をあおるという計画を、エレノアが漏らした。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446741,
+      "src": "237f5008620b",
+      "ja": "それから、デヴィッドを救うという計画を、エレノアがジョーンに知らせた。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446742,
+      "src": "fabbc76dc62b",
+      "ja": "それから、ジョーンを倒すという計画を、エレノアが裏切って漏らした。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446743,
+      "src": "d6b99081739c",
+      "ja": "コンラッドとのポーカーで、フランシーンに手ほどきをした。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446744,
+      "src": "c4d475e5be5c",
+      "ja": "コンラッドのポーカーでは、賭けに加わらなかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446745,
+      "src": "2595222639f1",
+      "ja": "鍛え抜かれた生存者",
+      "status": "Machine"
+    },
+    {
+      "id": 371446746,
+      "src": "65819864d3fb",
+      "ja": "妥協せず、止まらず、噛まれず",
+      "status": "Machine"
+    },
+    {
+      "id": 371446747,
+      "src": "8aa1279f6223",
+      "ja": "妥協しない",
+      "status": "Machine"
+    },
+    {
+      "id": 371446748,
+      "src": "0cfb37a44e95",
+      "ja": "共感の心を持つ者",
+      "status": "Machine"
+    },
+    {
+      "id": 371446749,
+      "src": "8c2e780fb9b5",
+      "ja": "偏らない思考の持ち主",
+      "status": "Machine"
+    },
+    {
+      "id": 371446750,
+      "src": "cff2a53efdb2",
+      "ja": "終末の哲学者",
+      "status": "Machine"
+    },
+    {
+      "id": 371446751,
+      "src": "c3fde10abb37",
+      "ja": "重圧にも動じない",
+      "status": "Machine"
+    },
+    {
+      "id": 371446752,
+      "src": "60032c16faa2",
+      "ja": "かつての一匹狼",
+      "status": "Machine"
+    },
+    {
+      "id": 371446753,
+      "src": "2f9ac1ae5707",
+      "ja": "献身的な友",
+      "status": "Machine"
+    },
+    {
+      "id": 371446754,
+      "src": "f6c8c6ca0cca",
+      "ja": "最後まで義理堅い",
+      "status": "Machine"
+    },
+    {
+      "id": 371446755,
+      "src": "9108a50a3997",
+      "ja": "ひたむきな保護者",
+      "status": "Machine"
+    },
+    {
+      "id": 371446756,
+      "src": "7e30208c7008",
+      "ja": "情けを知る名射手",
+      "status": "Machine"
+    },
+    {
+      "id": 371446757,
+      "src": "49546e97c9e0",
+      "ja": "慈悲深き\nガンマン",
+      "status": "Machine"
+    },
+    {
+      "id": 371446758,
+      "src": "6fbd3558d21c",
+      "ja": "終末の守護者",
+      "status": "Machine"
+    },
+    {
+      "id": 371446759,
+      "src": "9b6743db0d96",
+      "ja": "生まれ変わった魂",
+      "status": "Machine"
+    },
+    {
+      "id": 371446760,
+      "src": "153c7e61cd1c",
+      "ja": "気丈で自信に満ちた",
+      "status": "Machine"
+    },
+    {
+      "id": 371446761,
+      "src": "8ef282e19d11",
+      "ja": "解き放たれた戦士",
+      "status": "Machine"
+    },
+    {
+      "id": 371446762,
+      "src": "6257d2a08d5a",
+      "ja": "生き抜く戦士",
+      "status": "Machine"
+    },
+    {
+      "id": 371446763,
+      "src": "9b032d0ca89c",
+      "ja": "不屈の生存者",
+      "status": "Machine"
+    },
+    {
+      "id": 371446764,
+      "src": "bd029abcc87b",
+      "ja": "サバイバルの達人",
+      "status": "Machine"
+    },
+    {
+      "id": 371446765,
+      "src": "2595222639f1",
+      "ja": "鍛え抜かれた生存者",
+      "status": "Machine"
+    },
+    {
+      "id": 371446766,
+      "src": "b5dca72aad3a",
+      "ja": "人を信じる戦士",
+      "status": "Machine"
+    },
+    {
+      "id": 371446767,
+      "src": "b830b1af043f",
+      "ja": "優雅なガンマン",
+      "status": "Machine"
+    },
+    {
+      "id": 371446768,
+      "src": "70cd7f204e67",
+      "ja": "^color:#2c8aa5^家族のよう",
+      "status": "Machine"
+    },
+    {
+      "id": 371446769,
+      "src": "e15de71fe969",
+      "ja": "ハビとデヴィッドが給水塔のそばで殴り合ったとき、クレムは昔、雪に覆われた休憩所で起きた似たような争いを思い出した。二度とあそこまでさせまいと、クレムはデヴィッドをかすめるように撃ち、その場を収めて兄弟の争いを止めた。ハビが窮地に立ったとき、",
+      "status": "Machine"
+    },
+    {
+      "id": 371446770,
+      "src": "73366e90ab2c",
+      "ja": "ハビとデヴィッドが給水塔のそばで殴り合ったとき、クレムは昔、雪に覆われた休憩所で起きた似たような争いを思い出した。二度とあそこまでさせまいと、クレムはウォーカーを一体倒し、その場を収めて兄弟の争いを止めた。ハビが窮地に立ったとき、",
+      "status": "Machine"
+    },
+    {
+      "id": 371446771,
+      "src": "fc5112f9a471",
+      "ja": "ニュー・フロンティアにいた短い間、クレムは希望と品位を失わず、人を信じながらも、何よりもまずAJを守った。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446772,
+      "src": "df2ee41808d1",
+      "ja": "ニュー・フロンティアにいた短い間、クレムは集団の決まりに恥じない行いをしようと努めたが、その偽善的な振る舞いには、ためらわず批判の目を向けた。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446773,
+      "src": "6ac283c9b254",
+      "ja": "ニュー・フロンティアの野営地にいた短い間、クレムは欠点だらけの集団の信条を守り、逆境にも見事な品位をもって向き合った。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446774,
+      "src": "1384956bf1f2",
+      "ja": "プライドを捨ててニュー・フロンティアに加わったクレムは、その物資を使って、一番大切な人を生かそうとした。追放されても、悔いることはなかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446775,
+      "src": "abf72dbc82c2",
+      "ja": "やむを得ない事情でニュー・フロンティアに加わったクレムは、その物資を自分のためにためらわず使い、追放と涙の別れを招いた。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446776,
+      "src": "fd15ff0ea147",
+      "ja": "断れない申し出を受けてニュー・フロンティアに加わったクレムは、その決まりに誠実に従おうとしたが、裏切られたときには、ためらわず軽蔑をあらわにした。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446777,
+      "src": "a5208d6f8f79",
+      "ja": "ニュー・フロンティアに加わることへの強いためらいを乗り越えたクレムは、その決まりを受け入れ、状況を精一杯よくしようとした――それが裏目に出たときでさえ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446778,
+      "src": "88c06c8e5944",
+      "ja": "デヴィッドが一行を見捨てると、クレムはデヴィッドとゲイブに迫る危険に気づいた。デヴィッドとの因縁はあっても、クレムは大人の対応をすると決め、二人を助けようと、危険を承知でトラックを追った。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446779,
+      "src": "5bbcca97bbca",
+      "ja": "デヴィッドがゲイブを連れてトラックで去ると、クレムは、何よりもまず仲間のために動くべきだとわかっていた。クレムは、リッチモンドの壁の穴をふさぐケイトを手伝うことにした。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446780,
+      "src": "8eee2beb531e",
+      "ja": "デヴィッドがゲイブを連れてトラックで去ると、クレムは、手分けしてできるだけ多くの人を助けるのが最善の策だと判断した。自分の腕にも、ハビエルなら一人でも大丈夫だということにも、自信があった。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446781,
+      "src": "13a8fa3728dc",
+      "ja": "デヴィッドがゲイブを連れてトラックで去ると、クレムは、破られた壁をふさぐケイトを手伝うことにした。いつか自分やAJが、リッチモンドの住まいや物資を必要とするかもしれないと考えてのことだった。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446782,
+      "src": "def18a47eccf",
+      "ja": "デヴィッドがゲイブを連れてトラックで去ると、クレムはとっさに、友達のゲイブを追って助けようとした。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446783,
+      "src": "adcef9827492",
+      "ja": "デヴィッドがゲイブを連れてトラックで去ると、クレメンタインは、一人で動くのが最善だとわかっていた。ハビのそばを離れ、ハビが選ばなかった人を助けるのだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446784,
+      "src": "576913ecf672",
+      "ja": "結束を力に",
+      "status": "Machine"
+    },
+    {
+      "id": 371446785,
+      "src": "c8f26f7f55ae",
+      "ja": "終末の人道主義者",
+      "status": "Machine"
+    },
+    {
+      "id": 371446786,
+      "src": "f45cf21e31a5",
+      "ja": "混沌の中の現実主義者",
+      "status": "Machine"
+    },
+    {
+      "id": 371446787,
+      "src": "429d69651a18",
+      "ja": "無私にして揺るぎない",
+      "status": "Machine"
+    },
+    {
+      "id": 371446788,
+      "src": "0807f006decf",
+      "ja": "あなたのニュー・フロンティアの物語：",
+      "status": "Machine"
+    },
+    {
+      "id": 371446789,
+      "src": "0b646bbd03c0",
+      "ja": "何よりも目的優先",
+      "status": "Machine"
+    },
+    {
+      "id": 371446790,
+      "src": "e70191b17077",
+      "ja": "傷ついても、折れない",
+      "status": "Machine"
+    },
+    {
+      "id": 371446791,
+      "src": "24d1f241bfe1",
+      "ja": "悲しみに暮れるゲイブに、生き抜くことに目を向けて前へ進めと助言した。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446792,
+      "src": "dd8e5d8f5f1e",
+      "ja": "悲しみに暮れるゲイブが導きを求めてきたとき、何も言わなかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446793,
+      "src": "6b7ee4d8bf5d",
+      "ja": "生き残りの戦略家",
+      "status": "Machine"
+    },
+    {
+      "id": 371446794,
+      "src": "20e6795c300d",
+      "ja": "ゲームをもっと楽しもう！",
+      "status": "Machine"
+    },
+    {
+      "id": 371446795,
+      "src": "75da75b09ca4",
+      "ja": "お見逃しなく！\u3000シーズンパスを購入して、冒険のすべてを今すぐ楽しもう！",
+      "status": "Machine"
+    },
+    {
+      "id": 371446804,
+      "src": "aef96bcf12bd",
+      "ja": "決定／\nモード切り替え",
+      "status": "Machine"
+    },
+    {
+      "id": 371446805,
+      "src": "010c64af4dc5",
+      "ja": "キャラクター移動／\nカーソル移動",
+      "status": "Machine"
+    },
+    {
+      "id": 371446806,
+      "src": "7aff6c858d55",
+      "ja": "^imageScale:0.5^\u003Cui_legend_backIcon.d3dtx:-15\u003E キャンセル",
+      "status": "Machine"
+    },
+    {
+      "id": 371446807,
+      "src": "c2710b420698",
+      "ja": "^imageScale:0.5^\u003Cui_legend_backIcon.d3dtx:-15\u003E 閉じる",
+      "status": "Machine"
+    },
+    {
+      "id": 371446808,
+      "src": "dad402b3a40c",
+      "ja": "『ウォーキング・デッド』シーズン2のデータを確認中……",
+      "status": "Machine"
+    },
+    {
+      "id": 371446809,
+      "src": "df2620bdbe40",
+      "ja": "これまでの物語\n^glyphScale:0.5^\n^font:MenuBodySmall.font^^glyphScale:1.0^『ウォーキング・デッド』シーズン2をクリアしたセーブが\n見つかりませんでした。\n過去の物語を作り直してください。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446810,
+      "src": "d80d0faa5896",
+      "ja": "変更を適用",
+      "status": "Machine"
+    },
+    {
+      "id": 371446811,
+      "src": "9c3384695add",
+      "ja": "^imageScale:0.5^\u003Cui_legend_iconContinue.d3dtx:-15\u003E 同意する",
+      "status": "Machine"
+    },
+    {
+      "id": 371446812,
+      "src": "8c27b7ff4444",
+      "ja": "^font:MenuBodyLarge.font^^color:#9a600a^^glyphScale:0.5^ほかのエピソードをプレイするには、『ウォーキング・デッド ニュー・フロンティア』の製品版を購入する必要があります。\nシーズン全体を購入するには、X1 で Telltale Games を検索してください。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446813,
+      "src": "0d0464b75220",
+      "ja": "グラフィック・ブラック",
+      "status": "Machine"
+    },
+    {
+      "id": 371446814,
+      "src": "5206ed2c7990",
+      "ja": "［グラフィック・ブラック］では、コミック風の陰影で表示します。",
+      "status": "Machine"
+    },
+    {
+      "id": 371446815,
+      "src": "a4c053b039a4",
+      "ja": "デフィニティブ・メニュー",
+      "status": "Machine"
+    },
+    {
+      "id": 371446816,
+      "src": "a4c053b039a4",
+      "ja": "デフィニティブ・メニュー",
+      "status": "Machine"
+    },
+    {
+      "id": 371446817,
+      "src": "ab8cd1c713a6",
+      "ja": "デフィニティブ・エディションの\nメニューに戻りますか？",
+      "status": "Edited"
+    }
+  ]
+}

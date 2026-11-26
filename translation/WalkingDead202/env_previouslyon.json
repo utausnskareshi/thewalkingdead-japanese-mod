@@ -1,0 +1,259 @@
+{
+  "schema": 1,
+  "set": "WalkingDead202",
+  "landb": "env_previouslyon_english.landb",
+  "entries": [
+    {
+      "id": 358801411,
+      "src": "5bf9acc6b438",
+      "ja": "{fearB}凍えそう。",
+      "status": "Machine"
+    },
+    {
+      "id": 358801412,
+      "src": "26608635f285",
+      "ja": "{normalA}{angryA}寒いって話は、ウェリントンに着いてからにして。",
+      "status": "Machine"
+    },
+    {
+      "id": 358801413,
+      "src": "75de9a59bc1f",
+      "ja": "{normalA}薪をもっと探してくる。",
+      "status": "Machine"
+    },
+    {
+      "id": 358801414,
+      "src": "605f97d9adae",
+      "ja": "{FearA}わ、私……{FearB}一人だよ……",
+      "status": "Machine"
+    },
+    {
+      "id": 358801415,
+      "src": "0d8847c25acb",
+      "ja": "{Angry}嘘つけ……！",
+      "status": "Machine"
+    },
+    {
+      "id": 358801416,
+      "src": "b6bb75d73eec",
+      "ja": "ほかの仲間はどこだ……！？",
+      "status": "Machine"
+    },
+    {
+      "id": 358801417,
+      "src": "c291446460f9",
+      "ja": "{FearC}クリスタ、{SurpriseC}逃げて！！",
+      "status": "Machine"
+    },
+    {
+      "id": 358801418,
+      "src": "cdd45ff40e81",
+      "ja": "{WorriedA}クレメンタイン、{SadB}逃げて……！！",
+      "status": "Machine"
+    },
+    {
+      "id": 358801423,
+      "src": "72a8726c9330",
+      "ja": "弾切れだ！\u3000その子を連れて逃げるぞ！",
+      "status": "Machine"
+    },
+    {
+      "id": 358801425,
+      "src": "674519fbdedf",
+      "ja": "誰か説明してくれない？\u3000一体どうなってんのさ、クソったれ！",
+      "status": "Machine"
+    },
+    {
+      "id": 358801426,
+      "src": "32b6e11ca4a8",
+      "ja": "犬に噛まれたんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358801427,
+      "src": "2adf1b266695",
+      "ja": "カーヴァーの手先かもしれないじゃないか！",
+      "status": "Machine"
+    },
+    {
+      "id": 358801432,
+      "src": "747eb4d4e868",
+      "ja": "……考えてもみろよ。自分がカーヴァーだったら、どうする？",
+      "status": "Machine"
+    },
+    {
+      "id": 358801433,
+      "src": "bd2789325581",
+      "ja": "カーヴァーって誰？",
+      "status": "Machine"
+    },
+    {
+      "id": 358801434,
+      "src": "e222b0835672",
+      "ja": "{sadB}なんてこった。",
+      "status": "Machine"
+    },
+    {
+      "id": 358801435,
+      "src": "dfb9eed1de37",
+      "ja": "頼む……",
+      "status": "Machine"
+    },
+    {
+      "id": 358801436,
+      "src": "37cb3a8060c6",
+      "ja": "森で、クリスタのところにいたでしょ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358801437,
+      "src": "05afad5260e0",
+      "ja": "{painA}大丈夫だ、大丈夫だ！",
+      "status": "Machine"
+    },
+    {
+      "id": 358801438,
+      "src": "65484360635f",
+      "ja": "{painAX}ぐあああっ！！！",
+      "status": "Machine"
+    },
+    {
+      "id": 358801439,
+      "src": "8af1cf3ecacd",
+      "ja": "ちょっと……ちょっと足を滑らせただけだ！\u3000{fearA}クソッ……{fearB}ちくしょう……",
+      "status": "Machine"
+    },
+    {
+      "id": 358801440,
+      "src": "bbb8f5d57ce2",
+      "ja": "{AngryA}ちくしょう、二人とも、さっさとこっちへ来い！",
+      "status": "Machine"
+    },
+    {
+      "id": 358801441,
+      "src": "bfc9ea6761ac",
+      "ja": "{AngryA}こっちだ！",
+      "status": "Machine"
+    },
+    {
+      "id": 358801442,
+      "src": "44e329103a6c",
+      "ja": "ぐああっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 358801443,
+      "src": "407bff67d2a9",
+      "ja": "逃げなきゃ！！",
+      "status": "Machine"
+    },
+    {
+      "id": 358801444,
+      "src": "d84710aebf92",
+      "ja": "ニック！",
+      "status": "Machine"
+    },
+    {
+      "id": 358801445,
+      "src": "32ed32d8cbc0",
+      "ja": "ちくしょう！\u3000ニック！",
+      "status": "Machine"
+    },
+    {
+      "id": 358801446,
+      "src": "c8501e8d6565",
+      "ja": "ニック！\u3000持ちこたえろ！",
+      "status": "Machine"
+    },
+    {
+      "id": 358801447,
+      "src": "126bfbbed509",
+      "ja": "やめろ！",
+      "status": "Machine"
+    },
+    {
+      "id": 358801448,
+      "src": "9d6f228e8c98",
+      "ja": "逃げなきゃ！！",
+      "status": "Machine"
+    },
+    {
+      "id": 358801449,
+      "src": "b79c8c240999",
+      "ja": "ぐあああああっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 358801450,
+      "src": "fa0d535dbb0a",
+      "ja": "ピート……！",
+      "status": "Machine"
+    },
+    {
+      "id": 358801451,
+      "src": "98d3b63af74c",
+      "ja": "ピートを助けられたはずなのに！",
+      "status": "Machine"
+    },
+    {
+      "id": 358801452,
+      "src": "523adeec0963",
+      "ja": "なんで見捨てたりしたんだよ！？",
+      "status": "Machine"
+    },
+    {
+      "id": 358801453,
+      "src": "c7cb4cf56faa",
+      "ja": "{body-sitcabintable}で、今はほとんど一人なわけだろ……これからどうするんだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 358801454,
+      "src": "62f9da486223",
+      "ja": "{body-sitcabin}{happya}まあ、いたけりゃ、ここにいていいんだぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358801455,
+      "src": "8dae365a6c4f",
+      "ja": "{body-sitcabin}ここを出ようと思ってる。",
+      "status": "Machine"
+    },
+    {
+      "id": 358801456,
+      "src": "dfff261a41c5",
+      "ja": "{body-sitcabintable}俺はかまわねえよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358801457,
+      "src": "a5d8b730a5a8",
+      "ja": "{body-sitcabin}少しの間、ここにいてもいいかな？\u3000もし、かまわなければだけど。",
+      "status": "Machine"
+    },
+    {
+      "id": 358801458,
+      "src": "5eb79eec86e2",
+      "ja": "{body-sitcabin}わからない。今は、一人みたいなものだし。",
+      "status": "Machine"
+    },
+    {
+      "id": 358801459,
+      "src": "62f9da486223",
+      "ja": "{body-sitcabin}{happya}まあ、いたけりゃ、ここにいていいんだぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358801460,
+      "src": "62f9da486223",
+      "ja": "{body-sitcabin}{happya}まあ、いたけりゃ、ここにいていいんだぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358801461,
+      "src": "08bbde924459",
+      "ja": "これまでのウォーキング・デッドは……",
+      "status": "Machine"
+    }
+  ]
+}

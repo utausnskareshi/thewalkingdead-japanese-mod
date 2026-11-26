@@ -1,0 +1,1783 @@
+{
+  "schema": 1,
+  "set": "WalkingDead101",
+  "landb": "env_office_english.landb",
+  "entries": [
+    {
+      "id": 308297729,
+      "src": "6b852fce003f",
+      "ja": "{happyA}これは父さんの杖だ。ときどきこいつをついて、店の中をすいすい歩き回ってたよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297730,
+      "src": "54bc2fe0ba69",
+      "ja": "{sadA}病気だったの？",
+      "status": "Machine"
+    },
+    {
+      "id": 308297731,
+      "src": "235ee9cff5e6",
+      "ja": "{thinkingA}それ、何？",
+      "status": "Machine"
+    },
+    {
+      "id": 308297732,
+      "src": "261d54f17aa5",
+      "ja": "{happyB}パパがくれたの。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297733,
+      "src": "be321c96d814",
+      "ja": "{happyC}ほらね、父親ってのはそういうところがわかってるんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297734,
+      "src": "5b90223e5937",
+      "ja": "{happyC}それに、杖をかっこよく見せるコツも心得てた。君の帽子みたいにね。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297735,
+      "src": "060ab3ca57dd",
+      "ja": "{happyB}いや、元気だったよ。こいつで万引き犯をこらしめるところを見たこともある。この杖はどんな番犬よりも、この店をしっかり守ってきたんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297736,
+      "src": "442a6391e13b",
+      "ja": "{sadA}だめだ……{thinkingA}ここで二人のことを考えちゃだめだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297737,
+      "src": "b94856804fac",
+      "ja": "{thinkingA}父さんと母さんは、生き延びようとここに逃げ込んだ……{fearA}でも、どっちかがケガをしてたみたいだ。父さんだったのかもしれない。英雄を気取ったのか。{sadA}せめて母さんを守ろうとしたのか。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297738,
+      "src": "511230db536e",
+      "ja": "{normalB}幸い、ここには必要な物はないな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297739,
+      "src": "c44ca186e0fa",
+      "ja": "{happyC}きっとそこにばんそうこうがあるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297740,
+      "src": "d2c91fe30a46",
+      "ja": "{happyB}よかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297741,
+      "src": "210063a88c27",
+      "ja": "{normalB}救急箱だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297742,
+      "src": "e36ae9304ed7",
+      "ja": "{happyB}一緒に店のほうへ戻ろうか？",
+      "status": "Machine"
+    },
+    {
+      "id": 308297743,
+      "src": "bcef88af78cb",
+      "ja": "{happyB}うん。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297744,
+      "src": "af30f2ea53a6",
+      "ja": "{fearA}リー？",
+      "status": "Machine"
+    },
+    {
+      "id": 308297745,
+      "src": "73a0b339091f",
+      "ja": "{fearB}リーは悪い人じゃないよね？",
+      "status": "Machine"
+    },
+    {
+      "id": 308297746,
+      "src": "f0a0409c727a",
+      "ja": "何だい？",
+      "status": "Machine"
+    },
+    {
+      "id": 308297747,
+      "src": "22ddbedcedc1",
+      "ja": "{fearB}あの女の人が、リーは人を殺したって言ってた。{sadA}それって、その人がリーを食べようとする化け物だったから？",
+      "status": "Machine"
+    },
+    {
+      "id": 308297748,
+      "src": "23f969a193e9",
+      "ja": "{surpriseA}それは……{normalD}どうしてそんなことを聞くんだい？",
+      "status": "Machine"
+    },
+    {
+      "id": 308297749,
+      "src": "ee1b986ecde2",
+      "ja": "いや、違う。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297750,
+      "src": "f5cc1d0b319d",
+      "ja": "複雑なんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297751,
+      "src": "0d1c9f83b676",
+      "ja": "ああ、そうだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297752,
+      "src": "c2457e046458",
+      "ja": "{normalD}いや、違う。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297753,
+      "src": "bf2a30e0170c",
+      "ja": "{normalC}複雑なんだ。時には何かが起きてしまったり……{normalD}自分でも説明のつかないことをしてしまったりするんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297754,
+      "src": "442ecdaf6e18",
+      "ja": "{normalD}ああ、そうだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297755,
+      "src": "b514d48faaa0",
+      "ja": "{angryB}ああ、悪い奴だった。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297756,
+      "src": "c13250040509",
+      "ja": "{fearB}その人、悪い人だったの？",
+      "status": "Machine"
+    },
+    {
+      "id": 308297757,
+      "src": "77acd4dd17af",
+      "ja": "{sadA}……そっか。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297758,
+      "src": "b629db89e280",
+      "ja": "{happyA}じゃあ、その……みんなのところに戻ろうか。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297759,
+      "src": "ddba71ae0e3c",
+      "ja": "{happyA}そうだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297760,
+      "src": "a7890b850a9d",
+      "ja": "{fearB}それで、自分の身を守らなきゃいけなかったの？",
+      "status": "Machine"
+    },
+    {
+      "id": 308297761,
+      "src": "6bafb39918a8",
+      "ja": "そっか、わかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297763,
+      "src": "92d6557ad926",
+      "ja": "{sadA}えっと{thinkingA}……やっぱりいい。何でもない。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297764,
+      "src": "b629db89e280",
+      "ja": "{happyA}じゃあ、その……みんなのところに戻ろうか。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297765,
+      "src": "56e5bbfc553e",
+      "ja": "{thinkingA}リー？",
+      "status": "Machine"
+    },
+    {
+      "id": 308297766,
+      "src": "c905933b5344",
+      "ja": "{normalB}何だい？",
+      "status": "Machine"
+    },
+    {
+      "id": 308297767,
+      "src": "dd900ac76dc4",
+      "ja": "{fearA}パパとママが帰ってきたとき、わたしがいなかったらどうしよう？",
+      "status": "Machine"
+    },
+    {
+      "id": 308297768,
+      "src": "19996ad2c1ad",
+      "ja": "{surpriseA}二人なら、その……俺たちを見つけてくれるさ。{thinkingA}心配ないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297769,
+      "src": "7216cb264609",
+      "ja": "{thinkingA}帰ってこないと思う。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297770,
+      "src": "f698230ca24e",
+      "ja": "見つけてくれるさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297771,
+      "src": "ebe03b87d903",
+      "ja": "帰ってこないと思う。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297772,
+      "src": "0dee7badc733",
+      "ja": "{sadA}うん。わかった。{thinkingA}見逃さないようにしなきゃね。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297773,
+      "src": "d0c221045a50",
+      "ja": "{happyA}二人は君に無事でいてほしいはずだ。{happyB}できるなら、俺たちで見つけよう。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297774,
+      "src": "ecd2b78d3d01",
+      "ja": "トランシーバーを持ってるの。パパとママがこれで呼んでくれるかもしれないから。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297775,
+      "src": "6a0cf9743ba1",
+      "ja": "{ normalB}リー？",
+      "status": "Machine"
+    },
+    {
+      "id": 308297776,
+      "src": "fc1c4f6fb445",
+      "ja": "{angryA}聞いてるんだけど……",
+      "status": "Machine"
+    },
+    {
+      "id": 308297777,
+      "src": "1e209406f357",
+      "ja": "{thinkingA}あのドアを開けられるように、通り道を作らないとな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297778,
+      "src": "21da2b93698a",
+      "ja": "{normalC}このまま続けよう。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297779,
+      "src": "24aa1a2005b4",
+      "ja": "{thinkingA}父さんはこの机で、一体何晩過ごしたんだろうな。{sadA}何千晩もか。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297780,
+      "src": "f75e8c4e5e95",
+      "ja": "{fearA}んっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308297781,
+      "src": "8eabb3a2ecb2",
+      "ja": "{happyA}よし、いくぞ。{normalB}引き出しに指を挟まないようにな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297782,
+      "src": "9706f5660538",
+      "ja": "{happyA}ああ、頼むよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297783,
+      "src": "68535d8ac993",
+      "ja": "{happyB}手伝ってもいい？",
+      "status": "Machine"
+    },
+    {
+      "id": 308297784,
+      "src": "8fb4ed1a7525",
+      "ja": "{happyA}このドアの前を空けないとな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297785,
+      "src": "ec3db42c7f1e",
+      "ja": "平気かい？",
+      "status": "Machine"
+    },
+    {
+      "id": 308297786,
+      "src": "ec3db42c7f1e",
+      "ja": "平気かい？",
+      "status": "Machine"
+    },
+    {
+      "id": 308297787,
+      "src": "ec3db42c7f1e",
+      "ja": "平気かい？",
+      "status": "Machine"
+    },
+    {
+      "id": 308297788,
+      "src": "7531fdc0fd17",
+      "ja": "怖いことばかりだったね。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297789,
+      "src": "376697159882",
+      "ja": "{normalD}怖いことばかりだったね。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297790,
+      "src": "e1f61ae105e0",
+      "ja": "何も要るものはないよね？",
+      "status": "Machine"
+    },
+    {
+      "id": 308297791,
+      "src": "b519a0457325",
+      "ja": "{thinkingA}何も要るものはないよね？",
+      "status": "Machine"
+    },
+    {
+      "id": 308297792,
+      "src": "a1f4c104059d",
+      "ja": "{sadA}ひどいよね。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297793,
+      "src": "6a610886a89c",
+      "ja": "{thinkingA}ああ、ひどいな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297794,
+      "src": "43da73336953",
+      "ja": "でも、きっと大丈夫だと思う。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297795,
+      "src": "789a1b5aaf15",
+      "ja": "{happyB}うん。そんなに重くないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297796,
+      "src": "9c99e68c0534",
+      "ja": "外のことは、どうだい？",
+      "status": "Machine"
+    },
+    {
+      "id": 308297797,
+      "src": "c2754d34b13d",
+      "ja": "{sadA}俺にもわからないよ、クレメンタイン。{thinkingA}誰にもわからないんじゃないかな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297798,
+      "src": "08a70054f59e",
+      "ja": "うん……",
+      "status": "Machine"
+    },
+    {
+      "id": 308297799,
+      "src": "458a2afdc659",
+      "ja": "{thinkingA}パパならきっとわかるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297800,
+      "src": "77d7431eba71",
+      "ja": "{sadA}ひどいよ。{fearA}どうしてみんなおかしくなっちゃったのか、わからない。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297801,
+      "src": "5befe4940557",
+      "ja": "{thinkingB}でも、君は平気なんだね？{happyA}",
+      "status": "Machine"
+    },
+    {
+      "id": 308297802,
+      "src": "cc901b460586",
+      "ja": "{happyA}そうか、覚えておくよ。それと、アレルギーとか、俺が知っておくべきことはないよね？\u3000{thinkingA}子どもって、アレルギーとかぜんそくとか、何かしら持病があるもんじゃないのか？",
+      "status": "Machine"
+    },
+    {
+      "id": 308297803,
+      "src": "69c0bd5adac7",
+      "ja": "うん、たぶん。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297804,
+      "src": "e6a57f63c814",
+      "ja": "{thinkingA}友達のアルフレッドは、ピーナッツアレルギーだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297805,
+      "src": "9f4f51241847",
+      "ja": "{thinkingA}ないよ。{sadA}でも、よくおなかがすくの。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297806,
+      "src": "72d0e69b914b",
+      "ja": "んんっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308297808,
+      "src": "bdc808876dd8",
+      "ja": "{happyA}よし、あと少しだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297809,
+      "src": "92554944f359",
+      "ja": "死んでしまったからだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297810,
+      "src": "19fdf3c20d70",
+      "ja": "そうじゃないといいが。複雑なんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297811,
+      "src": "677e0011afdb",
+      "ja": "{thinkingA}子どもはいるの？",
+      "status": "Machine"
+    },
+    {
+      "id": 308297812,
+      "src": "e64701eb2ad0",
+      "ja": "{angryB}んっ……ぐぐ……んっ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297813,
+      "src": "1d28e9319e38",
+      "ja": "{thinkingA}よし、いくぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297814,
+      "src": "5caa458343d7",
+      "ja": "{thinkingA}家族はいないの？",
+      "status": "Machine"
+    },
+    {
+      "id": 308297815,
+      "src": "42adb844b537",
+      "ja": "{normalB}いないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297816,
+      "src": "94c99b841091",
+      "ja": "とにかくこれを動かそう。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297817,
+      "src": "02eb30a1a9b5",
+      "ja": "……お父さんとお母さんの仕事は？",
+      "status": "Machine"
+    },
+    {
+      "id": 308297818,
+      "src": "dc19e49fbccf",
+      "ja": "その話はやめよう。スポーツはやるかい？",
+      "status": "Machine"
+    },
+    {
+      "id": 308297819,
+      "src": "a9c1207191ff",
+      "ja": "{normalA}それって……えっと……社会科みたいな？",
+      "status": "Machine"
+    },
+    {
+      "id": 308297820,
+      "src": "4f606c520e49",
+      "ja": "{happyA}どっちもいい仕事だね。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297821,
+      "src": "b520a79e2d7c",
+      "ja": "{happyA}うん、そんな感じだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297822,
+      "src": "2f139f66855d",
+      "ja": "{normalD}ママはお医者さんで、パパはエンジニアなの。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297823,
+      "src": "d129a469afdf",
+      "ja": "{normalB}リーはなんのお仕事してるの？",
+      "status": "Machine"
+    },
+    {
+      "id": 308297824,
+      "src": "7f27998fbe2b",
+      "ja": "{thinkingA}わたしの質問に答えてないよ……",
+      "status": "Machine"
+    },
+    {
+      "id": 308297825,
+      "src": "4e5454df567d",
+      "ja": "{happyB}お父さんとお母さんは、何の仕事をしてるんだい？",
+      "status": "Machine"
+    },
+    {
+      "id": 308297826,
+      "src": "d82bf70f7878",
+      "ja": "{thinkingA}俺は、ええと、歴史とか{happyA}文章の書き方とか、そういうのを教えてるんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297827,
+      "src": "f25fc847103a",
+      "ja": "{normalA}スポーツは好き？",
+      "status": "Machine"
+    },
+    {
+      "id": 308297828,
+      "src": "fb451fbbdab2",
+      "ja": "{normalD}どうして家族の話をしたくないの？",
+      "status": "Machine"
+    },
+    {
+      "id": 308297829,
+      "src": "d61259269b75",
+      "ja": "それ、何？",
+      "status": "Machine"
+    },
+    {
+      "id": 308297830,
+      "src": "b2471a819b45",
+      "ja": "へえ。{happyB}おもしろそう！",
+      "status": "Machine"
+    },
+    {
+      "id": 308297831,
+      "src": "de125dec992a",
+      "ja": "{happyB}アメフトが好きだな。あと、友達とスカッシュをやってる。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297832,
+      "src": "7a9c9211e497",
+      "ja": "{thinkingA}わたしはサッカーやってるけど、あんまり好きじゃないの。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297833,
+      "src": "6c493e3d1d76",
+      "ja": "ネットのない室内テニスみたいなものさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297834,
+      "src": "b239fdd8c327",
+      "ja": "{happyA}俺もあんまり好きじゃないな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297835,
+      "src": "4d3d2b8dda2e",
+      "ja": "{normalA}あ……うん。ごめんなさい。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297836,
+      "src": "fae1be83c64d",
+      "ja": "{normalD}とにかくこれを動かそう。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297837,
+      "src": "eadcbea2f10d",
+      "ja": "{happyA}いいんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297838,
+      "src": "d4377a494eb9",
+      "ja": "{thinkingA}どうして家族の話をしたくないの？\u3000{sadA}もしかして……嫌われてるの？",
+      "status": "Machine"
+    },
+    {
+      "id": 308297839,
+      "src": "8fa5d4b7d02d",
+      "ja": "嫌われても無理はないさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297840,
+      "src": "93c19a73ec49",
+      "ja": "意地悪なこと言っちゃって、ごめんなさい。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297841,
+      "src": "a3135ed2b46e",
+      "ja": "{sadB}死んでしまったからだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297842,
+      "src": "f1cdf69ca151",
+      "ja": "{happyA}知らなかったんだから、仕方ないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297843,
+      "src": "293ec293ed43",
+      "ja": "{fearA}あ……ごめんなさい。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297844,
+      "src": "5d8a995a6fa7",
+      "ja": "どうして？",
+      "status": "Machine"
+    },
+    {
+      "id": 308297845,
+      "src": "ce8c5e9828b2",
+      "ja": "{fearB}でも、家族のことは大好きなんだよね？",
+      "status": "Machine"
+    },
+    {
+      "id": 308297846,
+      "src": "007aa867ec7e",
+      "ja": "{thinkingA}そうじゃないといいけどな。ちょっと複雑なんだ、それだけさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297847,
+      "src": "e63c2b76ef70",
+      "ja": "{angryB}とにかく、そうなんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297848,
+      "src": "8a140e9e9d6e",
+      "ja": "{happyA}ああ、もちろんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297849,
+      "src": "f31f2e923186",
+      "ja": "{normalD}けんかしたわけじゃない。{sadB}ただ、しばらく話してなかったんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297850,
+      "src": "8851216bed88",
+      "ja": "{thinkingA}嫌われても無理はないさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297851,
+      "src": "6bd860057946",
+      "ja": "{fearB}どうして？\u3000けんかしたの？\u3000{sadB}わたしも時々ママとけんかするよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297852,
+      "src": "adbf41b01b10",
+      "ja": "{thinkingA}ちょっとトラブルを起こしてね、それからしばらく話してなかったんだ。{sadA}ここは両親の店だったんだよ。{happyA}でも、このことは君と俺だけの秘密にしておいてくれるかい？",
+      "status": "Machine"
+    },
+    {
+      "id": 308297853,
+      "src": "1c09b61584f0",
+      "ja": "{sadA}うん。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297854,
+      "src": "41b1357cb786",
+      "ja": "そうだよ。さあ、さっさと終わらせよう。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297855,
+      "src": "d887e0a281cc",
+      "ja": "{angryA}いいか、{sadA}俺の家族はもういないんだ。{angryB}ただ、違う形になっていればと思うだけだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297856,
+      "src": "dddc91cfdd3c",
+      "ja": "{thinkingA}そっか。トラブルのせい？",
+      "status": "Machine"
+    },
+    {
+      "id": 308297857,
+      "src": "4bbe564ff184",
+      "ja": "{cryingB}痛っ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308297858,
+      "src": "05079dd65118",
+      "ja": "{cryingB}痛いっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308297859,
+      "src": "c52733405f26",
+      "ja": "んっ……ぐぐ……んっ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297860,
+      "src": "a0a9f91d7ee8",
+      "ja": "{fearA}大丈夫か？",
+      "status": "Machine"
+    },
+    {
+      "id": 308297861,
+      "src": "0742a020b53e",
+      "ja": "血は出てるかい？",
+      "status": "Machine"
+    },
+    {
+      "id": 308297862,
+      "src": "17747570a5b5",
+      "ja": "{fearB}ちょっとだけ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297863,
+      "src": "1e249fa13fa6",
+      "ja": "{fearA}指をケガしちゃった。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297864,
+      "src": "3757ff0efde0",
+      "ja": "{normalD}ばんそうこうを探してあげるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297865,
+      "src": "371096e192eb",
+      "ja": "{normalD}あそこに写真がある。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297866,
+      "src": "2592f23e2b7c",
+      "ja": "{thinkingA}何か見つかった？",
+      "status": "Machine"
+    },
+    {
+      "id": 308297867,
+      "src": "5bfcce3350d4",
+      "ja": "{thinkingA}この店をやってた家族の写真だ。{happyA}事務所の鍵を探す手がかりになるかもしれない。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297868,
+      "src": "8f3519a1bf40",
+      "ja": "{angryA}ここにいた誰かの写真さ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297869,
+      "src": "38299181c8e7",
+      "ja": "{normalC}いや、何も。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297871,
+      "src": "1de31d16eecb",
+      "ja": "いや、何も。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297872,
+      "src": "5d4ea159fe9b",
+      "ja": "ただの写真だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297873,
+      "src": "d0cc64746790",
+      "ja": "この店の家族の写真だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297874,
+      "src": "0577bc93405d",
+      "ja": "ちょっと見せて。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297875,
+      "src": "0d1cb3488f02",
+      "ja": "{thinkingA}それはどうかな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297876,
+      "src": "7d9064f9ccce",
+      "ja": "{thinkingA}あなたが誰なのか、知ってるのよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297877,
+      "src": "d7797cbffa3c",
+      "ja": "{angryA}あなたはリー・エヴェレット。アセンズの大学教授で、奥さんと寝てた州上院議員を殺した。ここはあなたの両親の店ね。店主の息子が終身刑を食らったことは町の人なら知ってるけど、私はアトランタのWABEの記者なのよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297878,
+      "src": "5f82d91a06f1",
+      "ja": "あの裁判はちゃんと見てたの。あなたは人殺しなのかもしれない。でも、正直どうでもいいわ。はっきり言って、今ならそれも役に立つ技能かもしれないしね。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297879,
+      "src": "ebca7146b0da",
+      "ja": "{thinkingA}ふん。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297880,
+      "src": "42cb6c8ea6b9",
+      "ja": "向こうの誰かに、自分が何者か、この店とつながりがあるってことを話した？",
+      "status": "Machine"
+    },
+    {
+      "id": 308297881,
+      "src": "ba7edb430a4a",
+      "ja": "{thinkingA}いや。{normalC}わけあって、下の名前しか名乗ってない。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297882,
+      "src": "4ae0ada7230e",
+      "ja": "なら、よかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297883,
+      "src": "0134b8818ae8",
+      "ja": "あなたは悪い人じゃなさそうだし、向こうで揉め事なんて一番ごめんだわ。あなたにはこの子の面倒を見る役目もある。それに……ねえ、私の見込み違いだったなんてことにはしないでね。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297884,
+      "src": "7d26bd80b908",
+      "ja": "{angryA}そのつもりはない。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297885,
+      "src": "5219ae59da4a",
+      "ja": "ならいいわ。もしこれが数日で収まらなくて、あなたがグループの足を引っ張るようなら、そのときは黙ってないから。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297886,
+      "src": "b263e95fe0bb",
+      "ja": "{angryB}わかったよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297887,
+      "src": "30f8a3aad914",
+      "ja": "私の胸にしまっておくわ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297888,
+      "src": "9d0879f3de45",
+      "ja": "{happyA}ありがとう。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297889,
+      "src": "955fc21c92e4",
+      "ja": "{thinkingB}どうやって君を信用しろと？",
+      "status": "Machine"
+    },
+    {
+      "id": 308297890,
+      "src": "fd053e47097c",
+      "ja": "{angryA}君は信用できない。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297891,
+      "src": "f51bead488e1",
+      "ja": "ありがとう。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297892,
+      "src": "9000ccd9210e",
+      "ja": "どうやって君を信用しろと？",
+      "status": "Machine"
+    },
+    {
+      "id": 308297893,
+      "src": "9075d6a36772",
+      "ja": "君は信用できない。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297895,
+      "src": "011454af1ca0",
+      "ja": "{happyC}気にしないで。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297896,
+      "src": "8b770bcfb963",
+      "ja": "{normalB}信用はできないでしょうね、{thinkingB}たぶん。{happyC}でも、ほかに選べる道はそう多くないでしょ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297897,
+      "src": "af7a545f010a",
+      "ja": "{thinkingA}だったら、信用するよう努力することね。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297898,
+      "src": "7f5d932c9aae",
+      "ja": "{normalB}このドアは裏の路地に通じてる。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297899,
+      "src": "d7954031dbd7",
+      "ja": "{thinkingA}外には出ないほうがいいな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297900,
+      "src": "034d2b6dd4e7",
+      "ja": "鍵がかかっていて、バリケードでふさがれている",
+      "status": "Machine"
+    },
+    {
+      "id": 308297901,
+      "src": "b246182a26a1",
+      "ja": "バリケードでふさがれている（鍵がかかっていることはまだ知らない）",
+      "status": "Machine"
+    },
+    {
+      "id": 308297902,
+      "src": "d54dd5de349f",
+      "ja": "{thinkingA}あれが調剤室のドアだ。中ならラリーの薬が見つかるはずだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297904,
+      "src": "43de5de3abf2",
+      "ja": "{thinkingA}鍵が見つかったときのために、このドアの前を片づけておこう。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297906,
+      "src": "58143637c385",
+      "ja": "{thinkingA}鍵がかかってる。ラリーを助けるなら、鍵を探さないと。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297907,
+      "src": "ebea99cad0a0",
+      "ja": "{thinkingA}鍵は外の通りにいるゾンビが持ってる。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297909,
+      "src": "e6db2d7f50d0",
+      "ja": "急がないと！",
+      "status": "Machine"
+    },
+    {
+      "id": 308297910,
+      "src": "19530a378ec1",
+      "ja": "鍵を持っている",
+      "status": "Machine"
+    },
+    {
+      "id": 308297911,
+      "src": "7812d1bb21f1",
+      "ja": "{angryC}ああ、クソッ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297912,
+      "src": "77e08850a1b2",
+      "ja": "ああ、そんな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297913,
+      "src": "c62a12d57cc9",
+      "ja": "{happyA}ああ、そうだったな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297914,
+      "src": "fe43ea3dfb76",
+      "ja": "{happyC}ここに救急箱がある。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297915,
+      "src": "0261063ffb8e",
+      "ja": "{fearA}リー、まだ指が痛いよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297916,
+      "src": "9a1968006205",
+      "ja": "{thinkingA}中に入ったほうがよさそうだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297918,
+      "src": "d84eebada93e",
+      "ja": "写真",
+      "status": "Machine"
+    },
+    {
+      "id": 308297919,
+      "src": "ca45c336e801",
+      "ja": "寝具",
+      "status": "Machine"
+    },
+    {
+      "id": 308297920,
+      "src": "210e51e01936",
+      "ja": "机",
+      "status": "Machine"
+    },
+    {
+      "id": 308297921,
+      "src": "d17d84a60499",
+      "ja": "出口",
+      "status": "Machine"
+    },
+    {
+      "id": 308297922,
+      "src": "98f3d29f6ca4",
+      "ja": "調剤室",
+      "status": "Machine"
+    },
+    {
+      "id": 308297923,
+      "src": "19734a1b58ca",
+      "ja": "窓",
+      "status": "Machine"
+    },
+    {
+      "id": 308297924,
+      "src": "ba7816bf8f01",
+      "ja": "あいう",
+      "status": "Machine"
+    },
+    {
+      "id": 308297925,
+      "src": "ba7816bf8f01",
+      "ja": "あいう",
+      "status": "Machine"
+    },
+    {
+      "id": 308297926,
+      "src": "d17d84a60499",
+      "ja": "出口",
+      "status": "Machine"
+    },
+    {
+      "id": 308297927,
+      "src": "152993db06fe",
+      "ja": "路地",
+      "status": "Machine"
+    },
+    {
+      "id": 308297928,
+      "src": "184358ef82cd",
+      "ja": "{happyB}平気かい？",
+      "status": "Machine"
+    },
+    {
+      "id": 308297929,
+      "src": "d73d0e627f9f",
+      "ja": "{fearA}血は出てるかい？",
+      "status": "Machine"
+    },
+    {
+      "id": 308297930,
+      "src": "2347eb2a568d",
+      "ja": "トランシーバーを持ってるの。パパとママがこれで呼んでくれるかもしれないから。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297931,
+      "src": "b7cc337412b8",
+      "ja": "{sadB}意地悪なこと言っちゃって、ごめんなさい。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297932,
+      "src": "33d626d3c4f1",
+      "ja": "{thinkingA}\nどうして？",
+      "status": "Machine"
+    },
+    {
+      "id": 308297933,
+      "src": "78c4dc4ee168",
+      "ja": "寝床",
+      "status": "Machine"
+    },
+    {
+      "id": 308297934,
+      "src": "feb7c23e9e9f",
+      "ja": "{normalA}それ、何？",
+      "status": "Machine"
+    },
+    {
+      "id": 308297935,
+      "src": "a465440c6a6e",
+      "ja": "やってみる価値はあったんだがな。やっぱり鍵を探すしかないか。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297936,
+      "src": "1d93d3008758",
+      "ja": "それまで、俺のそばにいるんだよ。いいね？",
+      "status": "Machine"
+    },
+    {
+      "id": 308297937,
+      "src": "4295f6e42f3f",
+      "ja": "戸棚",
+      "status": "Machine"
+    },
+    {
+      "id": 308297938,
+      "src": "249c5d6657c7",
+      "ja": "救急箱",
+      "status": "Machine"
+    },
+    {
+      "id": 308297939,
+      "src": "abb484ea5b51",
+      "ja": "調剤室のドア",
+      "status": "Machine"
+    },
+    {
+      "id": 308297940,
+      "src": "2592f23e2b7c",
+      "ja": "{thinkingA}何か見つかった？",
+      "status": "Machine"
+    },
+    {
+      "id": 308297941,
+      "src": "0577bc93405d",
+      "ja": "ちょっと見せて。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297942,
+      "src": "0d1cb3488f02",
+      "ja": "{thinkingA}それはどうかな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297943,
+      "src": "d0cc64746790",
+      "ja": "この店の家族の写真だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297944,
+      "src": "5bfcce3350d4",
+      "ja": "{thinkingA}この店をやってた家族の写真だ。{happyA}事務所の鍵を探す手がかりになるかもしれない。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297945,
+      "src": "5d4ea159fe9b",
+      "ja": "ただの写真だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297946,
+      "src": "8f3519a1bf40",
+      "ja": "{angryA}ここにいた誰かの写真さ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297947,
+      "src": "1de31d16eecb",
+      "ja": "いや、何も。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297948,
+      "src": "38299181c8e7",
+      "ja": "{normalC}いや、何も。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297950,
+      "src": "594a04ec54e2",
+      "ja": "向こうの誰かに、自分が何者か、この店とつながりがあるってことを話した？",
+      "status": "Machine"
+    },
+    {
+      "id": 308297951,
+      "src": "d6e402af5ffc",
+      "ja": "あなたは悪い人じゃなさそうだし、向こうで揉め事なんて一番ごめんだわ。あなたにはこの子の面倒を見る役目もある。それに……ねえ、私の見込み違いだったなんてことにはしないでね。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297952,
+      "src": "1d1e12ae5ecc",
+      "ja": "あの裁判はちゃんと見てたの。あなたは人殺しなのかもしれない。でも、正直どうでもいいわ。はっきり言って、今ならそれも役に立つ技能かもしれないしね。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297953,
+      "src": "4ae0ada7230e",
+      "ja": "なら、よかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297954,
+      "src": "ebca7146b0da",
+      "ja": "{thinkingA}ふん。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297955,
+      "src": "5219ae59da4a",
+      "ja": "ならいいわ。もしこれが数日で収まらなくて、あなたがグループの足を引っ張るようなら、そのときは黙ってないから。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297956,
+      "src": "ba7edb430a4a",
+      "ja": "{thinkingA}いや。{normalC}わけあって、下の名前しか名乗ってない。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297957,
+      "src": "7d26bd80b908",
+      "ja": "{angryA}そのつもりはない。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297958,
+      "src": "30f8a3aad914",
+      "ja": "私の胸にしまっておくわ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297959,
+      "src": "1432140e3473",
+      "ja": "{angryA}あなたはリー・エヴェレット。アセンズの大学教授で、奥さんと寝てた州上院議員を殺した。ここはあなたの両親の店ね。店主の息子が終身刑を食らったことは町の人なら知ってるけど、私はアトランタのWABEの記者なのよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297960,
+      "src": "b263e95fe0bb",
+      "ja": "{angryB}わかったよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297961,
+      "src": "8931ab71d081",
+      "ja": "{thinkingA}あなたが誰なのか、知ってるのよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297962,
+      "src": "f51bead488e1",
+      "ja": "ありがとう。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297963,
+      "src": "9d0879f3de45",
+      "ja": "{happyA}ありがとう。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297964,
+      "src": "011454af1ca0",
+      "ja": "{happyC}気にしないで。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297965,
+      "src": "9000ccd9210e",
+      "ja": "どうやって君を信用しろと？",
+      "status": "Machine"
+    },
+    {
+      "id": 308297966,
+      "src": "8b770bcfb963",
+      "ja": "{normalB}信用はできないでしょうね、{thinkingB}たぶん。{happyC}でも、ほかに選べる道はそう多くないでしょ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297967,
+      "src": "955fc21c92e4",
+      "ja": "{thinkingB}どうやって君を信用しろと？",
+      "status": "Machine"
+    },
+    {
+      "id": 308297968,
+      "src": "9075d6a36772",
+      "ja": "君は信用できない。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297969,
+      "src": "19eb0ddbec84",
+      "ja": "{thinkingA}だったら、信用するよう努力することね。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297970,
+      "src": "fd053e47097c",
+      "ja": "{angryA}君は信用できない。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297971,
+      "src": "e43fa23cc462",
+      "ja": "見る",
+      "status": "Machine"
+    },
+    {
+      "id": 308297972,
+      "src": "e43fa23cc462",
+      "ja": "見る",
+      "status": "Machine"
+    },
+    {
+      "id": 308297973,
+      "src": "8b862ba45dce",
+      "ja": "取る",
+      "status": "Machine"
+    },
+    {
+      "id": 308297974,
+      "src": "e43fa23cc462",
+      "ja": "見る",
+      "status": "Machine"
+    },
+    {
+      "id": 308297975,
+      "src": "49c266baaaa7",
+      "ja": "探る",
+      "status": "Machine"
+    },
+    {
+      "id": 308297976,
+      "src": "ed077f3d8125",
+      "ja": "開ける",
+      "status": "Machine"
+    },
+    {
+      "id": 308297977,
+      "src": "1ec2661019d4",
+      "ja": "斧を使う",
+      "status": "Machine"
+    },
+    {
+      "id": 308297978,
+      "src": "8898b9f2350b",
+      "ja": "調べる",
+      "status": "Machine"
+    },
+    {
+      "id": 308297979,
+      "src": "8898b9f2350b",
+      "ja": "調べる",
+      "status": "Machine"
+    },
+    {
+      "id": 308297980,
+      "src": "6ecc3df6bffd",
+      "ja": "動かす",
+      "status": "Machine"
+    },
+    {
+      "id": 308297981,
+      "src": "fafbd20545e8",
+      "ja": "父さんのテレビのリモコンだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297982,
+      "src": "8f0bcd5d9f0b",
+      "ja": "父さんは、ここで野球を見るためにそのテレビを買ったって言ってたけど、「昼ドラ」を見てるところを何度も見つけたもんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297983,
+      "src": "51486c05e37e",
+      "ja": "思ったとおりだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297984,
+      "src": "6362b38e8f73",
+      "ja": "父さんのテレビだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297985,
+      "src": "acbe47493ba0",
+      "ja": "父さんは、そいつのリモコンをこの辺のどこかに置いてたはずだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297986,
+      "src": "20ace04fac63",
+      "ja": "［黙っている］",
+      "status": "Machine"
+    },
+    {
+      "id": 308297987,
+      "src": "38178a20b470",
+      "ja": "いや。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297988,
+      "src": "95d8f3da0bea",
+      "ja": "君に何の関係がある？",
+      "status": "Machine"
+    },
+    {
+      "id": 308297989,
+      "src": "1a8a9ff7d006",
+      "ja": "世界の終わりだぞ。誰が気にする？",
+      "status": "Machine"
+    },
+    {
+      "id": 308297990,
+      "src": "7c1a3e6a0768",
+      "ja": "私に？\u3000前科持ちなのは私じゃないでしょ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297991,
+      "src": "a9e446dc5a2e",
+      "ja": "君に何の関係がある？",
+      "status": "Machine"
+    },
+    {
+      "id": 308297992,
+      "src": "b9cfba0b41d1",
+      "ja": "みんながあなたに牙をむく理由を探さないとでも思ってるなら、どうかしてるわ。特に、いよいよヤバいことになったときにはね。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297993,
+      "src": "dd2d9adc2099",
+      "ja": "外じゃ世界が終わろうとしてるんだ。俺が誰かなんて、誰が気にする？",
+      "status": "Machine"
+    },
+    {
+      "id": 308297994,
+      "src": "f3206e66a0f0",
+      "ja": "どうだっていい。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297995,
+      "src": "27b7f65dbdab",
+      "ja": "あなたのためにも、答えがノーだといいけど。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297996,
+      "src": "062387886c93",
+      "ja": "トラブルを起こした。でも、内緒だよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297997,
+      "src": "b2c6d68768a3",
+      "ja": "俺は悪い奴じゃない。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297998,
+      "src": "f3b3d35216c1",
+      "ja": "俺は……人を殺した。",
+      "status": "Machine"
+    },
+    {
+      "id": 308297999,
+      "src": "5dc51bc993a0",
+      "ja": "気持ちはわかるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308298000,
+      "src": "dd9ac35a1e4d",
+      "ja": "俺は悪い奴じゃないよ、いいね？\u3000いろいろあって、それからはあまり話さなくなったんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308298001,
+      "src": "eeebef6d89a3",
+      "ja": "わたしも、叱られるようなことをすると、パパとママが口をきいてくれないの。",
+      "status": "Machine"
+    },
+    {
+      "id": 308298002,
+      "src": "20ace04fac63",
+      "ja": "［黙っている］",
+      "status": "Machine"
+    },
+    {
+      "id": 308298003,
+      "src": "33c3734b168c",
+      "ja": "それで、どうなったの？",
+      "status": "Machine"
+    },
+    {
+      "id": 308298004,
+      "src": "d03041cf128e",
+      "ja": "俺は……俺は……ころ……昔、けんかをしたことがあってね。",
+      "status": "Machine"
+    },
+    {
+      "id": 308298005,
+      "src": "2b4673c09356",
+      "ja": "それがひどい結果になってね。それからは、家族と話すことも許されなくなった。",
+      "status": "Machine"
+    },
+    {
+      "id": 308298006,
+      "src": "85126e27973e",
+      "ja": "そんなの、悲しいね……",
+      "status": "Machine"
+    },
+    {
+      "id": 308298007,
+      "src": "51a1dec4e653",
+      "ja": "これを動かそう。",
+      "status": "Machine"
+    },
+    {
+      "id": 308298008,
+      "src": "aef7263a1c95",
+      "ja": "ああ、やろう。",
+      "status": "Machine"
+    },
+    {
+      "id": 308298009,
+      "src": "0d291aa0031d",
+      "ja": "じゃあ、机を動かしちゃおうか？",
+      "status": "Machine"
+    },
+    {
+      "id": 308298010,
+      "src": "ffa98e02f7ce",
+      "ja": "リモコン",
+      "status": "Machine"
+    },
+    {
+      "id": 308298011,
+      "src": "ca62d5e073f5",
+      "ja": "テレビ",
+      "status": "Machine"
+    },
+    {
+      "id": 308298012,
+      "src": "e43fa23cc462",
+      "ja": "見る",
+      "status": "Machine"
+    },
+    {
+      "id": 308298013,
+      "src": "987da7150a9d",
+      "ja": "拾う",
+      "status": "Machine"
+    },
+    {
+      "id": 308298014,
+      "src": "5a1f096a0d8d",
+      "ja": "電源を入れる",
+      "status": "Machine"
+    },
+    {
+      "id": 308298015,
+      "src": "e43fa23cc462",
+      "ja": "見る",
+      "status": "Machine"
+    },
+    {
+      "id": 308298016,
+      "src": "b36548cadb57",
+      "ja": "引き出し",
+      "status": "Machine"
+    },
+    {
+      "id": 308298017,
+      "src": "0d1cb3488f02",
+      "ja": "{thinkingA}それはどうかな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308298018,
+      "src": "0577bc93405d",
+      "ja": "ちょっと見せて。",
+      "status": "Machine"
+    },
+    {
+      "id": 308298019,
+      "src": "0577bc93405d",
+      "ja": "ちょっと見せて。",
+      "status": "Machine"
+    },
+    {
+      "id": 308298020,
+      "src": "0d1cb3488f02",
+      "ja": "{thinkingA}それはどうかな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308298021,
+      "src": "27b7f65dbdab",
+      "ja": "あなたのためにも、答えがノーだといいけど。",
+      "status": "Machine"
+    },
+    {
+      "id": 308298022,
+      "src": "0d291aa0031d",
+      "ja": "じゃあ、机を動かしちゃおうか？",
+      "status": "Machine"
+    },
+    {
+      "id": 308298023,
+      "src": "aef7263a1c95",
+      "ja": "ああ、やろう。",
+      "status": "Machine"
+    },
+    {
+      "id": 308298024,
+      "src": "aef7263a1c95",
+      "ja": "ああ、やろう。",
+      "status": "Machine"
+    },
+    {
+      "id": 308298025,
+      "src": "0d291aa0031d",
+      "ja": "じゃあ、机を動かしちゃおうか？",
+      "status": "Machine"
+    },
+    {
+      "id": 308298026,
+      "src": "ed077f3d8125",
+      "ja": "開ける",
+      "status": "Machine"
+    },
+    {
+      "id": 308298027,
+      "src": "49c266baaaa7",
+      "ja": "探る",
+      "status": "Machine"
+    },
+    {
+      "id": 308298028,
+      "src": "dc19e49fbccf",
+      "ja": "その話はやめよう。スポーツはやるかい？",
+      "status": "Machine"
+    },
+    {
+      "id": 308298029,
+      "src": "3f4fdaa86380",
+      "ja": "指",
+      "status": "Machine"
+    },
+    {
+      "id": 308298030,
+      "src": "92d6557ad926",
+      "ja": "{sadA}えっと{thinkingA}……やっぱりいい。何でもない。",
+      "status": "Machine"
+    },
+    {
+      "id": 308298031,
+      "src": "b629db89e280",
+      "ja": "{happyA}じゃあ、その……みんなのところに戻ろうか。",
+      "status": "Machine"
+    },
+    {
+      "id": 308298032,
+      "src": "afdb40f373e1",
+      "ja": "なあ、ここにあった物は全部どかしといたよ。中に入ろう！",
+      "status": "Machine"
+    },
+    {
+      "id": 308298033,
+      "src": "4ae0ada7230e",
+      "ja": "なら、よかった。",
+      "status": "Machine"
+    }
+  ]
+}

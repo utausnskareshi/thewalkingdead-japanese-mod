@@ -1,0 +1,631 @@
+{
+  "schema": 1,
+  "set": "WalkingDead101",
+  "landb": "hershelsfarm_shawn_english.landb",
+  "entries": [
+    {
+      "id": 308371457,
+      "src": "f25d28e8c063",
+      "ja": "{happyB}元気だよ！\u3000ぼく、トラクターを運転するんだ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308371458,
+      "src": "a635c54d61e4",
+      "ja": "{happyC}ぼくが現場監督だよ！\u3000背中で持ち上げるんだ、ショーン！",
+      "status": "Machine"
+    },
+    {
+      "id": 308371459,
+      "src": "9abaefa21b9b",
+      "ja": "{happyA}調子はどうだい、ダック？",
+      "status": "Machine"
+    },
+    {
+      "id": 308371460,
+      "src": "e43fa23cc462",
+      "ja": "見る",
+      "status": "Machine"
+    },
+    {
+      "id": 308371461,
+      "src": "c1e628e98fa4",
+      "ja": "あいつらに連れてかれちゃう！",
+      "status": "Machine"
+    },
+    {
+      "id": 308371462,
+      "src": "ba4cf0d9db1c",
+      "ja": "食べられちゃう！",
+      "status": "Machine"
+    },
+    {
+      "id": 308371463,
+      "src": "86e473bb3125",
+      "ja": "リー、助けて！",
+      "status": "Machine"
+    },
+    {
+      "id": 308371464,
+      "src": "3ba5c2571dc0",
+      "ja": "やだ、お願い、お願い、やめて！",
+      "status": "Machine"
+    },
+    {
+      "id": 308371465,
+      "src": "4b03bf922e11",
+      "ja": "うわあっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308371466,
+      "src": "dd018a1358ac",
+      "ja": "パパ！\u3000助けて！",
+      "status": "Machine"
+    },
+    {
+      "id": 308371467,
+      "src": "8c8cee1554a0",
+      "ja": "やあ、リー。",
+      "status": "Machine"
+    },
+    {
+      "id": 308371468,
+      "src": "0925c83451fb",
+      "ja": "手伝おうか？",
+      "status": "Machine"
+    },
+    {
+      "id": 308371469,
+      "src": "580684f8909e",
+      "ja": "やあ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308371470,
+      "src": "fc6e4a408d56",
+      "ja": "立ち去る",
+      "status": "Machine"
+    },
+    {
+      "id": 308371471,
+      "src": "6d86f45c3a7b",
+      "ja": "{thinkingA}ちょっと、その……ほかのみんなの様子を見てくるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308371472,
+      "src": "b53f0209a58c",
+      "ja": "{HappyA}ああ、好きにしなよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308371473,
+      "src": "580684f8909e",
+      "ja": "やあ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308371474,
+      "src": "732bc17b7dd9",
+      "ja": "{HappyB}そりゃ助かるよ。{SadA}その角材を長さに合わせて切ってくれたら、ずいぶんはかどるんだけどな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308371475,
+      "src": "03bdcfd78707",
+      "ja": "{happyA}手伝おうか？",
+      "status": "Machine"
+    },
+    {
+      "id": 308371476,
+      "src": "8d443ff606ff",
+      "ja": "{happyA}まだ手伝いは要るか？",
+      "status": "Machine"
+    },
+    {
+      "id": 308371477,
+      "src": "1a14a1ed3795",
+      "ja": "そりゃ助かるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308371478,
+      "src": "6bc7a11c5737",
+      "ja": "{HappyA}こっちは大丈夫。納屋の親父の様子を見てきてくれないか？",
+      "status": "Machine"
+    },
+    {
+      "id": 308371479,
+      "src": "e79e17e46a60",
+      "ja": "{SadA}親父は、どれだけひどいことになってるかわかってないんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308371480,
+      "src": "da6ba7dc3c6a",
+      "ja": "{sadA}ああ、わかってないな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308371481,
+      "src": "aadac576c973",
+      "ja": "{FearA}アトランタで、男が子どもを殺すのを見たんだ。男の子だった。顔をまともに撃ち抜いたんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308371482,
+      "src": "6c61fe498281",
+      "ja": "黙っている",
+      "status": "Machine"
+    },
+    {
+      "id": 308371483,
+      "src": "0a9fa9f458ac",
+      "ja": "時には、殺るか殺られるかだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308371484,
+      "src": "900b4c204f05",
+      "ja": "{fearA}なんてこった。",
+      "status": "Machine"
+    },
+    {
+      "id": 308371485,
+      "src": "e4ec30e0a700",
+      "ja": "{thinkingA}生き延びるためには、できることをやるしかない。",
+      "status": "Machine"
+    },
+    {
+      "id": 308371486,
+      "src": "a58b592a63b3",
+      "ja": "{disgustA}その子はウォーカーだったのか？",
+      "status": "Machine"
+    },
+    {
+      "id": 308371487,
+      "src": "2842d66ade8c",
+      "ja": "なんてこった。",
+      "status": "Machine"
+    },
+    {
+      "id": 308371488,
+      "src": "c7442f84a24c",
+      "ja": "やるべきことをやるしかない。",
+      "status": "Machine"
+    },
+    {
+      "id": 308371489,
+      "src": "83c489d014a5",
+      "ja": "その子はウォーカーだったのか？",
+      "status": "Machine"
+    },
+    {
+      "id": 308371490,
+      "src": "8f9ab1edb6e1",
+      "ja": "{SadA}まったくだよ、ちくしょう。",
+      "status": "Machine"
+    },
+    {
+      "id": 308371491,
+      "src": "c46eed3f0c57",
+      "ja": "{fearA}子どもの頭に銃を突きつけて、引き金を引くってことかよ？\u3000{disgustA}そんなのクソくらえだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308371492,
+      "src": "025f9d99b63c",
+      "ja": "{thinkingA}わからないんだ。その子は男に襲いかかってたのか、助けを求めてたのか。",
+      "status": "Machine"
+    },
+    {
+      "id": 308371493,
+      "src": "88b7cb8a4a69",
+      "ja": "{angryA}あんなもの、普通は見ないだろ。{normalB}映画とは違うんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308371494,
+      "src": "26cc330e3642",
+      "ja": "{FearA}ためらいもしなかった。ただ振り向いて、その子の眉間に銃口を当てて、{sadB}引き金を引いたんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308371495,
+      "src": "e5d648b52654",
+      "ja": "{normalD}ああ、その……",
+      "status": "Machine"
+    },
+    {
+      "id": 308371496,
+      "src": "ad87c690c4de",
+      "ja": "{sadA}あんたもやらなきゃならなかったのか？",
+      "status": "Machine"
+    },
+    {
+      "id": 308371497,
+      "src": "c4a91d651d75",
+      "ja": "{thinkingA}何をだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 308371498,
+      "src": "1bc0eea89b22",
+      "ja": "{thinkingB}ああ。布人形とか、糸の切れた操り人形みたいにはいかない。ずっしり重いんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308371499,
+      "src": "c5f6db2e5e4b",
+      "ja": "{normalC}思ってるようには倒れないんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308371500,
+      "src": "1da4f19fad61",
+      "ja": "{thinkingA}殺しだよ。もう、あいつらを始末しなきゃならなかったことはあるかい？",
+      "status": "Machine"
+    },
+    {
+      "id": 308371501,
+      "src": "b76964b5a184",
+      "ja": "{thinkingA}撃つしかなかった奴がいた。",
+      "status": "Machine"
+    },
+    {
+      "id": 308371502,
+      "src": "96cb0009b990",
+      "ja": "{disgustB}気の毒な娘の頭を叩き割った。",
+      "status": "Machine"
+    },
+    {
+      "id": 308371503,
+      "src": "c7442f84a24c",
+      "ja": "やるべきことをやるしかない。",
+      "status": "Machine"
+    },
+    {
+      "id": 308371504,
+      "src": "38a06a35e2e5",
+      "ja": "{normalD}時には、殺るか{angryA}殺られるかだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308371505,
+      "src": "7d3d1601a479",
+      "ja": "撃つしかなかった奴がいた。",
+      "status": "Machine"
+    },
+    {
+      "id": 308371506,
+      "src": "70ccfddd60a3",
+      "ja": "気の毒な娘の頭を叩き割った。",
+      "status": "Machine"
+    },
+    {
+      "id": 308371508,
+      "src": "a733529a2eb1",
+      "ja": "{thinkingA}いいんだ、気にしないでくれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308371509,
+      "src": "ba2b219a6492",
+      "ja": "{thinkingA}撃つくらいならできるかもな。{sadA}離れてればだけど。",
+      "status": "Machine"
+    },
+    {
+      "id": 308371510,
+      "src": "547c65bb6a61",
+      "ja": "{fearB}うわ、俺には無理だな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308371511,
+      "src": "993d7c6af2b9",
+      "ja": "{sadA}だろうな。{thinkingA}でも、そんなことしたら夜眠れなくなりそうだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308371512,
+      "src": "ff3df7527d51",
+      "ja": "{normalC}あんたのところは？\u3000家族はどうしてる？",
+      "status": "Machine"
+    },
+    {
+      "id": 308371513,
+      "src": "f06a1cfb70ae",
+      "ja": "{happyA}とにかく、この柵ができるのはありがたいよ。{sadA}親父は家族を守りたいだけなんだ。人を招き入れるほうが、{thinkingA}外にいる何かよりよっぽど危ないと思ってる。",
+      "status": "Machine"
+    },
+    {
+      "id": 308371514,
+      "src": "c3220d9c4d65",
+      "ja": "{normalC}弟と両親はメイコンにいる。{sadA}そうだといいんだが。",
+      "status": "Machine"
+    },
+    {
+      "id": 308371515,
+      "src": "1b379debb47e",
+      "ja": "{thinkingA}別れた妻がどこにいるかは、よくわからない。",
+      "status": "Machine"
+    },
+    {
+      "id": 308371516,
+      "src": "7aeeebdc7e99",
+      "ja": "{normalD}家族とはちょっと疎遠なんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308371517,
+      "src": "20eb59f54fbf",
+      "ja": "両親は弟とメイコンにいる。",
+      "status": "Machine"
+    },
+    {
+      "id": 308371518,
+      "src": "cdeda0398067",
+      "ja": "別れた妻の居場所は知らない。",
+      "status": "Machine"
+    },
+    {
+      "id": 308371519,
+      "src": "cdeda0398067",
+      "ja": "別れた妻の居場所は知らない。",
+      "status": "Machine"
+    },
+    {
+      "id": 308371520,
+      "src": "8fb70c9a2fea",
+      "ja": "家族とはちょっと疎遠なんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308371521,
+      "src": "ac71423e3a12",
+      "ja": "{thinkingA}そっか、俺もそう願ってるよ。{fearA}あっちはそれほどひどくないかもしれないし。",
+      "status": "Machine"
+    },
+    {
+      "id": 308371522,
+      "src": "52ada38cc52f",
+      "ja": "{happyB}ああ。{thinkingB}そっか。{sadA}うん。そうだよな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308371523,
+      "src": "dc743851abf3",
+      "ja": "{thinkingA}そっか。まあ、アトランタにはいなかったんだろ？\u3000{sadB}ならよかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 308371524,
+      "src": "5732ee4be5ac",
+      "ja": "{thinkingB}まあ、誰であれ、どこにいるにしろ、{happyB}無事だといいな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308371525,
+      "src": "a40896501477",
+      "ja": "{normalD}ありがとう。",
+      "status": "Machine"
+    },
+    {
+      "id": 308371526,
+      "src": "82c2e5cee890",
+      "ja": "{normalB}今のところ、切ってほしいのはそれで全部かな。ありがとう。",
+      "status": "Machine"
+    },
+    {
+      "id": 308371527,
+      "src": "342a88701ee2",
+      "ja": "{sadA}納屋で親父を手伝ってやってくれないかな？",
+      "status": "Machine"
+    },
+    {
+      "id": 308371528,
+      "src": "cb52f974f48c",
+      "ja": "{happyA}こういう作業は好きなんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308371529,
+      "src": "12face8f4c86",
+      "ja": "{normalB}行ってみるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308371530,
+      "src": "2808da687ae7",
+      "ja": "クソッ！\u3000あいつらにやられる。",
+      "status": "Machine"
+    },
+    {
+      "id": 308371531,
+      "src": "0acf7a265e91",
+      "ja": "トラクターの下敷きになってる！",
+      "status": "Machine"
+    },
+    {
+      "id": 308371532,
+      "src": "71b4d895100e",
+      "ja": "あれをどけてやらないと！",
+      "status": "Machine"
+    },
+    {
+      "id": 308371533,
+      "src": "a8d1c10357bb",
+      "ja": "柵の下から入ってくる！！！",
+      "status": "Machine"
+    },
+    {
+      "id": 308371534,
+      "src": "e3b52d17ec4c",
+      "ja": "ショーンはまだ柵の作業をしてるな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308371535,
+      "src": "5f6ae9ad9958",
+      "ja": "脚が挟まって抜けない！",
+      "status": "Machine"
+    },
+    {
+      "id": 308371536,
+      "src": "5cc114bac17a",
+      "ja": "クソッ、脚が潰れた！\u3000こいつをどかしてくれ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308371537,
+      "src": "2e8c2a895826",
+      "ja": "ケニー！\u3000クソッ！\u3000助けてくれ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308371538,
+      "src": "7731fd9ece62",
+      "ja": "リー、頼む、助けてくれ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308371539,
+      "src": "f55c090cfc70",
+      "ja": "助けて！\u3000クソッ！\u3000助けてくれ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308371540,
+      "src": "7a47a5850273",
+      "ja": "こいつをどけてくれ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308371541,
+      "src": "0466bd5d4b4a",
+      "ja": "今どかしてやるからな！",
+      "status": "Machine"
+    },
+    {
+      "id": 308371542,
+      "src": "5ec0ebc7e372",
+      "ja": "クソッ、来るぞ、あいつらが来る！",
+      "status": "Machine"
+    },
+    {
+      "id": 308371547,
+      "src": "ff3df7527d51",
+      "ja": "{normalC}あんたのところは？\u3000家族はどうしてる？",
+      "status": "Machine"
+    },
+    {
+      "id": 308371548,
+      "src": "2b7069b87265",
+      "ja": "{happyA}とにかく、この柵ができるのはありがたいよ。{sadA}親父は家族を守りたいだけなんだ。人を招き入れるほうが、{thinkingA}外にいる何かよりよっぽど危ないと思ってる。",
+      "status": "Machine"
+    },
+    {
+      "id": 308371549,
+      "src": "69972e7229c1",
+      "ja": "話す",
+      "status": "Machine"
+    },
+    {
+      "id": 308371550,
+      "src": "0e71303b4bba",
+      "ja": "見る",
+      "status": "Machine"
+    },
+    {
+      "id": 308371551,
+      "src": "69972e7229c1",
+      "ja": "話す",
+      "status": "Machine"
+    },
+    {
+      "id": 308371552,
+      "src": "0e71303b4bba",
+      "ja": "見る",
+      "status": "Machine"
+    },
+    {
+      "id": 308371556,
+      "src": "9eb1a75ac6b0",
+      "ja": "{sadA}ありがとう、気にかけてくれて。",
+      "status": "Machine"
+    },
+    {
+      "id": 308371557,
+      "src": "9035a6e1a359",
+      "ja": "とにかく、親父を見かけたら声をかけてやってよ。納屋で手が要るかもしれないから。",
+      "status": "Machine"
+    },
+    {
+      "id": 308371558,
+      "src": "e4ee4a533492",
+      "ja": "{sadA}友達のことは気の毒だった。",
+      "status": "Machine"
+    },
+    {
+      "id": 308371559,
+      "src": "e1e5e56cacf4",
+      "ja": "{normalD}それとショーン、乗せてくれて改めて礼を言うよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308371560,
+      "src": "320433804502",
+      "ja": "{happyA}気にすんなよ、リー。置いていけるわけないだろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308371561,
+      "src": "9035a6e1a359",
+      "ja": "とにかく、親父を見かけたら声をかけてやってよ。納屋で手が要るかもしれないから。",
+      "status": "Machine"
+    },
+    {
+      "id": 308371562,
+      "src": "a733529a2eb1",
+      "ja": "{thinkingA}いいんだ、気にしないでくれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308371563,
+      "src": "5732ee4be5ac",
+      "ja": "{thinkingB}まあ、誰であれ、どこにいるにしろ、{happyB}無事だといいな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308371564,
+      "src": "a40896501477",
+      "ja": "{normalD}ありがとう。",
+      "status": "Machine"
+    },
+    {
+      "id": 308371565,
+      "src": "732bc17b7dd9",
+      "ja": "{HappyB}そりゃ助かるよ。{SadA}その角材を長さに合わせて切ってくれたら、ずいぶんはかどるんだけどな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308371566,
+      "src": "03bdcfd78707",
+      "ja": "{happyA}手伝おうか？",
+      "status": "Machine"
+    },
+    {
+      "id": 308371567,
+      "src": "03bdcfd78707",
+      "ja": "{happyA}手伝おうか？",
+      "status": "Machine"
+    },
+    {
+      "id": 308371568,
+      "src": "8d443ff606ff",
+      "ja": "{happyA}まだ手伝いは要るか？",
+      "status": "Machine"
+    }
+  ]
+}

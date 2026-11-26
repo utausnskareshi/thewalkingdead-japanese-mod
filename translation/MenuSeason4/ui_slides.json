@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "set": "MenuSeason4",
+  "landb": "ui_slides_english.landb",
+  "entries": [
+    {
+      "id": 396410882,
+      "src": "ae977072c1da",
+      "ja": "^glyphScale:1.1^^font:MenuDisplayLarge.font^^color:#ffffff^アプリを削除するとセーブデータも消えます\n\n^^エピソード画面の［その他のオプション］からエピソードを個別にアンインストールすれば、セーブデータを削除せずに端末の空き容量を増やせます。",
+      "status": "Machine"
+    },
+    {
+      "id": 396410883,
+      "src": "917878a66539",
+      "ja": "^glyphScale:1.1^^font:MenuDisplayLarge.font^^color:#ffffff^終了するとダウンロードが一時停止します\n\n^^ゲームを終了すると、このエピソードのダウンロードが一時停止します。エピソード画面に戻れば、いつでもダウンロードを再開できます。",
+      "status": "Machine"
+    },
+    {
+      "id": 396410884,
+      "src": "0c2284ee9849",
+      "ja": "^glyphScale:1.1^^font:MenuDisplayLarge.font^^color:#ffffff^あなたの物語を共有しよう！\n^^^glyphScale:0.05^\n^^最高の名場面や大胆な選択、意外な発見を友達と共有しよう！",
+      "status": "Machine"
+    },
+    {
+      "id": 396410885,
+      "src": "8bd42fcea495",
+      "ja": "^glyphScale:1.1^^font:MenuDisplayLarge.font^^color:#ffffff^外出先でも\n続きをプレイ！\n^^^glyphScale:0.05^\n^^クラウドセーブを使えば、進行状況をクラウドに安全に保存できます。",
+      "status": "Machine"
+    },
+    {
+      "id": 396410886,
+      "src": "5be0a465a349",
+      "ja": "^glyphScale:1.1^^font:MenuDisplayLarge.font^^color:#ffffff^Telltale アカウントで、これらの特典をすべて利用しよう\n^^^glyphScale:0.05^\n^^［設定］メニューの［Telltale アカウント］から登録またはサインインして、プレミアム特典をすべて手に入れよう。",
+      "status": "Machine"
+    },
+    {
+      "id": 396410887,
+      "src": "4493f338003e",
+      "ja": "^glyphScale:1.1^^font:MenuDisplayLarge.font^^color:#ffffff^どんな瞬間もお見逃しなく！\n^^^glyphScale:0.05^\n^^『Batman: The Enemy Within』の最新情報をチェックして、新しい限定コンテンツの情報を誰よりも早く手に入れよう。オンラインでのフォローもお忘れなく！",
+      "status": "Machine"
+    },
+    {
+      "id": 396410895,
+      "src": "ab73e8d5ad4a",
+      "ja": "^glyphScale:1.1^^font:MenuDisplayLarge.font^^color:#ffffff^前回までのあらすじ - エピソード1\n^^^glyphScale:0.05^\n^^知恵比べでリドラーを打ち負かしたバットマンは、アマンダ・ウォーラーに正体をつかまれていたと知る。この新たな脅威と向き合ううちに、バットマンは、リドラーが単独で動いていたわけではなく、ゴッサムに迫る危険が思っていたよりはるかに大きいことに気づく。",
+      "status": "Machine"
+    },
+    {
+      "id": 396410896,
+      "src": "ab73e8d5ad4a",
+      "ja": "^glyphScale:1.1^^font:MenuDisplayLarge.font^^color:#ffffff^前回までのあらすじ - エピソード1\n^^^glyphScale:0.05^\n^^知恵比べでリドラーを打ち負かしたバットマンは、アマンダ・ウォーラーに正体をつかまれていたと知る。この新たな脅威と向き合ううちに、バットマンは、リドラーが単独で動いていたわけではなく、ゴッサムに迫る危険が思っていたよりはるかに大きいことに気づく。",
+      "status": "Machine"
+    }
+  ]
+}

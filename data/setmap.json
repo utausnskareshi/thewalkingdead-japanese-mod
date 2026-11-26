@@ -1,0 +1,665 @@
+{
+  "buildId": "5952618",
+  "sets": [
+    {
+      "name": "Tool",
+      "priority": -9999,
+      "enableMode": "constant",
+      "destination": "\u003C\u003E",
+      "archives": [
+        "WDC_pc_Tool_txmesh.ttarch2"
+      ]
+    },
+    {
+      "name": "Engine Lua",
+      "priority": -9989,
+      "enableMode": "constant",
+      "destination": "\u003C\u003E",
+      "archives": [
+        "WDC_pc_Engine_Lua_data.ttarch2"
+      ]
+    },
+    {
+      "name": "Project",
+      "priority": -8888,
+      "enableMode": "constant",
+      "destination": "\u003C\u003E",
+      "archives": [
+        "WDC_pc_Project_data.ttarch2",
+        "WDC_pc_Project_txmesh.ttarch2"
+      ]
+    },
+    {
+      "name": "Boot",
+      "priority": 10,
+      "enableMode": "bootable",
+      "destination": "\u003C\u003E",
+      "archives": [
+        "WDC_pc_Boot_anichore.ttarch2",
+        "WDC_pc_Boot_data.ttarch2",
+        "WDC_pc_Boot_txmesh.ttarch2"
+      ]
+    },
+    {
+      "name": "Menu",
+      "priority": 20,
+      "enableMode": "bootable",
+      "destination": "\u003C\u003E",
+      "archives": [
+        "WDC_pc_Menu_anichore.ttarch2",
+        "WDC_pc_Menu_data.ttarch2",
+        "WDC_pc_Menu_ms.ttarch2",
+        "WDC_pc_Menu_txmesh.ttarch2",
+        "WDC_pc_Menu_voice.ttarch2"
+      ]
+    },
+    {
+      "name": "UISeasonM",
+      "priority": 31,
+      "enableMode": "bootable",
+      "destination": "\u003C\u003E",
+      "archives": [
+        "WDC_pc_UISeasonM_anichore.ttarch2",
+        "WDC_pc_UISeasonM_data.ttarch2",
+        "WDC_pc_UISeasonM_ms.ttarch2",
+        "WDC_pc_UISeasonM_txmesh.ttarch2"
+      ]
+    },
+    {
+      "name": "UISeason3",
+      "priority": 32,
+      "enableMode": "bootable",
+      "destination": "\u003C\u003E",
+      "archives": [
+        "WDC_pc_UISeason3_anichore.ttarch2",
+        "WDC_pc_UISeason3_data.ttarch2",
+        "WDC_pc_UISeason3_txmesh.ttarch2"
+      ]
+    },
+    {
+      "name": "UISeason4",
+      "priority": 33,
+      "enableMode": "bootable",
+      "destination": "\u003C\u003E",
+      "archives": [
+        "WDC_pc_UISeason4_anichore.ttarch2",
+        "WDC_pc_UISeason4_data.ttarch2",
+        "WDC_pc_UISeason4_txmesh.ttarch2"
+      ]
+    },
+    {
+      "name": "ProjectSeason1",
+      "priority": 51,
+      "enableMode": "bootable",
+      "destination": "\u003C\u003E",
+      "archives": [
+        "WDC_pc_ProjectSeason1_anichore.ttarch2",
+        "WDC_pc_ProjectSeason1_data.ttarch2",
+        "WDC_pc_ProjectSeason1_ms.ttarch2",
+        "WDC_pc_ProjectSeason1_txmesh.ttarch2"
+      ]
+    },
+    {
+      "name": "ProjectSeason2",
+      "priority": 52,
+      "enableMode": "bootable",
+      "destination": "\u003C\u003E",
+      "archives": [
+        "WDC_pc_ProjectSeason2_anichore.ttarch2",
+        "WDC_pc_ProjectSeason2_data.ttarch2",
+        "WDC_pc_ProjectSeason2_ms.ttarch2",
+        "WDC_pc_ProjectSeason2_txmesh.ttarch2"
+      ]
+    },
+    {
+      "name": "ProjectSeasonM",
+      "priority": 53,
+      "enableMode": "bootable",
+      "destination": "\u003C\u003E",
+      "archives": [
+        "WDC_pc_ProjectSeasonM_anichore.ttarch2",
+        "WDC_pc_ProjectSeasonM_data.ttarch2",
+        "WDC_pc_ProjectSeasonM_ms.ttarch2",
+        "WDC_pc_ProjectSeasonM_txmesh.ttarch2"
+      ]
+    },
+    {
+      "name": "ProjectSeason3",
+      "priority": 54,
+      "enableMode": "bootable",
+      "destination": "\u003C\u003E",
+      "archives": [
+        "WDC_pc_ProjectSeason3_anichore.ttarch2",
+        "WDC_pc_ProjectSeason3_data.ttarch2",
+        "WDC_pc_ProjectSeason3_ms.ttarch2",
+        "WDC_pc_ProjectSeason3_txmesh.ttarch2"
+      ]
+    },
+    {
+      "name": "ProjectSeason4",
+      "priority": 55,
+      "enableMode": "bootable",
+      "destination": "\u003C\u003E",
+      "archives": [
+        "WDC_pc_ProjectSeason4_anichore.ttarch2",
+        "WDC_pc_ProjectSeason4_data.ttarch2",
+        "WDC_pc_ProjectSeason4_ms.ttarch2",
+        "WDC_pc_ProjectSeason4_txmesh.ttarch2"
+      ]
+    },
+    {
+      "name": "MenuSeason1",
+      "priority": 61,
+      "enableMode": "bootable",
+      "destination": "\u003C\u003E",
+      "archives": [
+        "WDC_pc_MenuSeason1_anichore.ttarch2",
+        "WDC_pc_MenuSeason1_data.ttarch2",
+        "WDC_pc_MenuSeason1_txmesh.ttarch2"
+      ]
+    },
+    {
+      "name": "MenuSeason2",
+      "priority": 62,
+      "enableMode": "bootable",
+      "destination": "\u003C\u003E",
+      "archives": [
+        "WDC_pc_MenuSeason2_anichore.ttarch2",
+        "WDC_pc_MenuSeason2_data.ttarch2",
+        "WDC_pc_MenuSeason2_ms.ttarch2",
+        "WDC_pc_MenuSeason2_txmesh.ttarch2"
+      ]
+    },
+    {
+      "name": "MenuSeasonM",
+      "priority": 63,
+      "enableMode": "bootable",
+      "destination": "\u003C\u003E",
+      "archives": [
+        "WDC_pc_MenuSeasonM_anichore.ttarch2",
+        "WDC_pc_MenuSeasonM_data.ttarch2",
+        "WDC_pc_MenuSeasonM_ms.ttarch2",
+        "WDC_pc_MenuSeasonM_txmesh.ttarch2"
+      ]
+    },
+    {
+      "name": "MenuSeason3",
+      "priority": 64,
+      "enableMode": "bootable",
+      "destination": "\u003C\u003E",
+      "archives": [
+        "WDC_pc_MenuSeason3_anichore.ttarch2",
+        "WDC_pc_MenuSeason3_data.ttarch2",
+        "WDC_pc_MenuSeason3_ms.ttarch2",
+        "WDC_pc_MenuSeason3_txmesh.ttarch2"
+      ]
+    },
+    {
+      "name": "MenuSeason4",
+      "priority": 65,
+      "enableMode": "bootable",
+      "destination": "\u003C\u003E",
+      "archives": [
+        "WDC_pc_MenuSeason4_anichore.ttarch2",
+        "WDC_pc_MenuSeason4_data.ttarch2"
+      ]
+    },
+    {
+      "name": "ShadersGlobal",
+      "priority": 100,
+      "enableMode": "constant",
+      "destination": "\u003C\u003E",
+      "archives": [
+        "WDC_PC_ShadersGlobal.ttarch2"
+      ]
+    },
+    {
+      "name": "WalkingDead101",
+      "priority": 101,
+      "enableMode": "bootable",
+      "destination": "\u003C\u003E",
+      "archives": [
+        "WDC_pc_WalkingDead101_anichore.ttarch2",
+        "WDC_pc_WalkingDead101_data.ttarch2",
+        "WDC_pc_WalkingDead101_ms.ttarch2",
+        "WDC_pc_WalkingDead101_txmesh.ttarch2",
+        "WDC_pc_WalkingDead101_voice.ttarch2"
+      ]
+    },
+    {
+      "name": "WalkingDead201",
+      "priority": 101,
+      "enableMode": "bootable",
+      "destination": "\u003C\u003E",
+      "archives": [
+        "WDC_pc_WalkingDead201_anichore.ttarch2",
+        "WDC_pc_WalkingDead201_data.ttarch2",
+        "WDC_pc_WalkingDead201_ms.ttarch2",
+        "WDC_pc_WalkingDead201_txmesh.ttarch2",
+        "WDC_pc_WalkingDead201_voice.ttarch2"
+      ]
+    },
+    {
+      "name": "WalkingDead301",
+      "priority": 101,
+      "enableMode": "bootable",
+      "destination": "\u003C\u003E",
+      "archives": [
+        "WDC_pc_WalkingDead301_anichore.ttarch2",
+        "WDC_pc_WalkingDead301_data.ttarch2",
+        "WDC_pc_WalkingDead301_ms.ttarch2",
+        "WDC_pc_WalkingDead301_txmesh.ttarch2",
+        "WDC_pc_WalkingDead301_voice.ttarch2"
+      ]
+    },
+    {
+      "name": "WalkingDead401",
+      "priority": 101,
+      "enableMode": "bootable",
+      "destination": "\u003C\u003E",
+      "archives": [
+        "WDC_pc_WalkingDead401_anichore.ttarch2",
+        "WDC_pc_WalkingDead401_data.ttarch2",
+        "WDC_pc_WalkingDead401_ms.ttarch2",
+        "WDC_pc_WalkingDead401_txmesh.ttarch2",
+        "WDC_pc_WalkingDead401_voice.ttarch2"
+      ]
+    },
+    {
+      "name": "WalkingDeadM101",
+      "priority": 101,
+      "enableMode": "bootable",
+      "destination": "\u003C\u003E",
+      "archives": [
+        "WDC_pc_WalkingDeadM101_anichore.ttarch2",
+        "WDC_pc_WalkingDeadM101_data.ttarch2",
+        "WDC_pc_WalkingDeadM101_ms.ttarch2",
+        "WDC_pc_WalkingDeadM101_txmesh.ttarch2",
+        "WDC_pc_WalkingDeadM101_voice.ttarch2"
+      ]
+    },
+    {
+      "name": "WalkingDead102",
+      "priority": 102,
+      "enableMode": "bootable",
+      "destination": "\u003C\u003E",
+      "archives": [
+        "WDC_pc_WalkingDead102_anichore.ttarch2",
+        "WDC_pc_WalkingDead102_data.ttarch2",
+        "WDC_pc_WalkingDead102_ms.ttarch2",
+        "WDC_pc_WalkingDead102_txmesh.ttarch2",
+        "WDC_pc_WalkingDead102_voice.ttarch2"
+      ]
+    },
+    {
+      "name": "WalkingDead202",
+      "priority": 102,
+      "enableMode": "bootable",
+      "destination": "\u003C\u003E",
+      "archives": [
+        "WDC_pc_WalkingDead202_anichore.ttarch2",
+        "WDC_pc_WalkingDead202_data.ttarch2",
+        "WDC_pc_WalkingDead202_ms.ttarch2",
+        "WDC_pc_WalkingDead202_txmesh.ttarch2",
+        "WDC_pc_WalkingDead202_voice.ttarch2"
+      ]
+    },
+    {
+      "name": "WalkingDead302",
+      "priority": 102,
+      "enableMode": "bootable",
+      "destination": "\u003C\u003E",
+      "archives": [
+        "WDC_pc_WalkingDead302_anichore.ttarch2",
+        "WDC_pc_WalkingDead302_data.ttarch2",
+        "WDC_pc_WalkingDead302_ms.ttarch2",
+        "WDC_pc_WalkingDead302_txmesh.ttarch2",
+        "WDC_pc_WalkingDead302_voice.ttarch2"
+      ]
+    },
+    {
+      "name": "WalkingDead402",
+      "priority": 102,
+      "enableMode": "bootable",
+      "destination": "\u003C\u003E",
+      "archives": [
+        "WDC_pc_WalkingDead402_anichore.ttarch2",
+        "WDC_pc_WalkingDead402_data.ttarch2",
+        "WDC_pc_WalkingDead402_ms.ttarch2",
+        "WDC_pc_WalkingDead402_txmesh.ttarch2",
+        "WDC_pc_WalkingDead402_voice.ttarch2"
+      ]
+    },
+    {
+      "name": "WalkingDeadM102",
+      "priority": 102,
+      "enableMode": "bootable",
+      "destination": "\u003C\u003E",
+      "archives": [
+        "WDC_pc_WalkingDeadM102_anichore.ttarch2",
+        "WDC_pc_WalkingDeadM102_data.ttarch2",
+        "WDC_pc_WalkingDeadM102_ms.ttarch2",
+        "WDC_pc_WalkingDeadM102_txmesh.ttarch2",
+        "WDC_pc_WalkingDeadM102_voice.ttarch2"
+      ]
+    },
+    {
+      "name": "WalkingDead103",
+      "priority": 103,
+      "enableMode": "bootable",
+      "destination": "\u003C\u003E",
+      "archives": [
+        "WDC_pc_WalkingDead103_anichore.ttarch2",
+        "WDC_pc_WalkingDead103_data.ttarch2",
+        "WDC_pc_WalkingDead103_txmesh.ttarch2",
+        "WDC_pc_WalkingDead103_voice.ttarch2"
+      ]
+    },
+    {
+      "name": "WalkingDead203",
+      "priority": 103,
+      "enableMode": "bootable",
+      "destination": "\u003C\u003E",
+      "archives": [
+        "WDC_pc_WalkingDead203_anichore.ttarch2",
+        "WDC_pc_WalkingDead203_data.ttarch2",
+        "WDC_pc_WalkingDead203_ms.ttarch2",
+        "WDC_pc_WalkingDead203_txmesh.ttarch2",
+        "WDC_pc_WalkingDead203_voice.ttarch2"
+      ]
+    },
+    {
+      "name": "WalkingDead303",
+      "priority": 103,
+      "enableMode": "bootable",
+      "destination": "\u003C\u003E",
+      "archives": [
+        "WDC_pc_WalkingDead303_anichore.ttarch2",
+        "WDC_pc_WalkingDead303_data.ttarch2",
+        "WDC_pc_WalkingDead303_ms.ttarch2",
+        "WDC_pc_WalkingDead303_txmesh.ttarch2",
+        "WDC_pc_WalkingDead303_voice.ttarch2"
+      ]
+    },
+    {
+      "name": "WalkingDead403",
+      "priority": 103,
+      "enableMode": "bootable",
+      "destination": "\u003C\u003E",
+      "archives": [
+        "WDC_pc_WalkingDead403_anichore.ttarch2",
+        "WDC_pc_WalkingDead403_data.ttarch2",
+        "WDC_pc_WalkingDead403_ms.ttarch2",
+        "WDC_pc_WalkingDead403_txmesh.ttarch2",
+        "WDC_pc_WalkingDead403_voice.ttarch2"
+      ]
+    },
+    {
+      "name": "WalkingDeadM103",
+      "priority": 103,
+      "enableMode": "bootable",
+      "destination": "\u003C\u003E",
+      "archives": [
+        "WDC_pc_WalkingDeadM103_anichore.ttarch2",
+        "WDC_pc_WalkingDeadM103_data.ttarch2",
+        "WDC_pc_WalkingDeadM103_ms.ttarch2",
+        "WDC_pc_WalkingDeadM103_txmesh.ttarch2",
+        "WDC_pc_WalkingDeadM103_voice.ttarch2"
+      ]
+    },
+    {
+      "name": "WalkingDead104",
+      "priority": 104,
+      "enableMode": "bootable",
+      "destination": "\u003C\u003E",
+      "archives": [
+        "WDC_pc_WalkingDead104_anichore.ttarch2",
+        "WDC_pc_WalkingDead104_data.ttarch2",
+        "WDC_pc_WalkingDead104_txmesh.ttarch2",
+        "WDC_pc_WalkingDead104_voice.ttarch2"
+      ]
+    },
+    {
+      "name": "WalkingDead204",
+      "priority": 104,
+      "enableMode": "bootable",
+      "destination": "\u003C\u003E",
+      "archives": [
+        "WDC_pc_WalkingDead204_anichore.ttarch2",
+        "WDC_pc_WalkingDead204_data.ttarch2",
+        "WDC_pc_WalkingDead204_ms.ttarch2",
+        "WDC_pc_WalkingDead204_txmesh.ttarch2",
+        "WDC_pc_WalkingDead204_voice.ttarch2"
+      ]
+    },
+    {
+      "name": "WalkingDead304",
+      "priority": 104,
+      "enableMode": "bootable",
+      "destination": "\u003C\u003E",
+      "archives": [
+        "WDC_pc_WalkingDead304_anichore.ttarch2",
+        "WDC_pc_WalkingDead304_data.ttarch2",
+        "WDC_pc_WalkingDead304_ms.ttarch2",
+        "WDC_pc_WalkingDead304_txmesh.ttarch2",
+        "WDC_pc_WalkingDead304_voice.ttarch2"
+      ]
+    },
+    {
+      "name": "WalkingDead404",
+      "priority": 104,
+      "enableMode": "bootable",
+      "destination": "\u003C\u003E",
+      "archives": [
+        "WDC_pc_WalkingDead404_anichore.ttarch2",
+        "WDC_pc_WalkingDead404_data.ttarch2",
+        "WDC_pc_WalkingDead404_ms.ttarch2",
+        "WDC_pc_WalkingDead404_txmesh.ttarch2",
+        "WDC_pc_WalkingDead404_voice.ttarch2"
+      ]
+    },
+    {
+      "name": "WalkingDead105",
+      "priority": 105,
+      "enableMode": "bootable",
+      "destination": "\u003C\u003E",
+      "archives": [
+        "WDC_pc_WalkingDead105_anichore.ttarch2",
+        "WDC_pc_WalkingDead105_data.ttarch2",
+        "WDC_pc_WalkingDead105_ms.ttarch2",
+        "WDC_pc_WalkingDead105_txmesh.ttarch2",
+        "WDC_pc_WalkingDead105_voice.ttarch2"
+      ]
+    },
+    {
+      "name": "WalkingDead205",
+      "priority": 105,
+      "enableMode": "bootable",
+      "destination": "\u003C\u003E",
+      "archives": [
+        "WDC_pc_WalkingDead205_anichore.ttarch2",
+        "WDC_pc_WalkingDead205_data.ttarch2",
+        "WDC_pc_WalkingDead205_ms.ttarch2",
+        "WDC_pc_WalkingDead205_txmesh.ttarch2",
+        "WDC_pc_WalkingDead205_voice.ttarch2"
+      ]
+    },
+    {
+      "name": "WalkingDead305",
+      "priority": 105,
+      "enableMode": "bootable",
+      "destination": "\u003C\u003E",
+      "archives": [
+        "WDC_pc_WalkingDead305_anichore.ttarch2",
+        "WDC_pc_WalkingDead305_data.ttarch2",
+        "WDC_pc_WalkingDead305_ms.ttarch2",
+        "WDC_pc_WalkingDead305_txmesh.ttarch2",
+        "WDC_pc_WalkingDead305_voice.ttarch2"
+      ]
+    },
+    {
+      "name": "WalkingDead106",
+      "priority": 106,
+      "enableMode": "bootable",
+      "destination": "\u003C\u003E",
+      "archives": [
+        "WDC_pc_WalkingDead106_anichore.ttarch2",
+        "WDC_pc_WalkingDead106_data.ttarch2",
+        "WDC_pc_WalkingDead106_ms.ttarch2",
+        "WDC_pc_WalkingDead106_txmesh.ttarch2",
+        "WDC_pc_WalkingDead106_voice.ttarch2"
+      ]
+    },
+    {
+      "name": "PC_P01_ProjectSeason2",
+      "priority": 400,
+      "enableMode": "constant",
+      "destination": "\u003CProjectSeason2\u003E",
+      "archives": [
+        "WDC_pc_PC_P01_ProjectSeason2_uncompressed.ttarch2"
+      ]
+    },
+    {
+      "name": "PC_P01_WalkingDead102",
+      "priority": 400,
+      "enableMode": "constant",
+      "destination": "\u003CWalkingDead102\u003E",
+      "archives": [
+        "WDC_pc_PC_P01_WalkingDead102_compressed.ttarch2"
+      ]
+    },
+    {
+      "name": "PC_P01_WalkingDead203",
+      "priority": 400,
+      "enableMode": "constant",
+      "destination": "\u003CWalkingDead203\u003E",
+      "archives": [
+        "WDC_pc_PC_P01_WalkingDead203_compressed.ttarch2"
+      ]
+    },
+    {
+      "name": "PC_P01_WalkingDead401",
+      "priority": 400,
+      "enableMode": "constant",
+      "destination": "\u003CWalkingDead401\u003E",
+      "archives": [
+        "WDC_pc_PC_P01_WalkingDead401_compressed.ttarch2"
+      ]
+    },
+    {
+      "name": "PC_P02_Proj",
+      "priority": 401,
+      "enableMode": "constant",
+      "destination": "\u003CProject\u003E",
+      "archives": [
+        "WDC_pc_PC_p02_proj_compressed.ttarch2"
+      ]
+    },
+    {
+      "name": "PC_P03_Proj4",
+      "priority": 402,
+      "enableMode": "constant",
+      "destination": "\u003CProjectSeason4\u003E",
+      "archives": [
+        "WDC_pc_PC_p03_proj4_compressed.ttarch2"
+      ]
+    },
+    {
+      "name": "ScaledWalkingDeadFrenchAudio",
+      "priority": 1600,
+      "enableMode": "constant",
+      "destination": "\u003CFrenchAudio\u003E",
+      "archives": [
+        "WD4_Fr_FrenchAudio401_anim_lipsync.ttarch2",
+        "WD4_Fr_FrenchAudio401_Fr_chore.ttarch2",
+        "WD4_Fr_FrenchAudio401_uncompressed.ttarch2",
+        "WD4_Fr_FrenchAudio402_anim_lipsync.ttarch2",
+        "WD4_Fr_FrenchAudio402_uncompressed.ttarch2",
+        "WD4_Fr_FrenchAudio403_anim_lipsync.ttarch2",
+        "WD4_Fr_FrenchAudio403_uncompressed.ttarch2",
+        "WD4_Fr_FrenchAudio404_anim_lipsync.ttarch2",
+        "WD4_Fr_FrenchAudio404_uncompressed.ttarch2"
+      ]
+    },
+    {
+      "name": "ScaledWalkingDeadGermanAudio",
+      "priority": 1600,
+      "enableMode": "constant",
+      "destination": "\u003CGermanAudio\u003E",
+      "archives": [
+        "WD4_De_GermanAudio401_anim_lipsync.ttarch2",
+        "WD4_De_GermanAudio401_De_chore.ttarch2",
+        "WD4_De_GermanAudio401_uncompressed.ttarch2",
+        "WD4_De_GermanAudio402_anim_lipsync.ttarch2",
+        "WD4_De_GermanAudio402_uncompressed.ttarch2",
+        "WD4_De_GermanAudio403_anim_lipsync.ttarch2",
+        "WD4_De_GermanAudio403_uncompressed.ttarch2",
+        "WD4_De_GermanAudio404_anim_lipsync.ttarch2",
+        "WD4_De_GermanAudio404_uncompressed.ttarch2"
+      ]
+    },
+    {
+      "name": "ScaledWalkingDeadPortugueseAudio",
+      "priority": 1600,
+      "enableMode": "constant",
+      "destination": "\u003CPortugueseAudio\u003E",
+      "archives": [
+        "WD4_Pt_PortugueseAudio401_anim_lipsync.ttarch2",
+        "WD4_Pt_PortugueseAudio401_Pt_chore.ttarch2",
+        "WD4_Pt_PortugueseAudio401_uncompressed.ttarch2",
+        "WD4_Pt_PortugueseAudio402_anim_lipsync.ttarch2",
+        "WD4_Pt_PortugueseAudio402_uncompressed.ttarch2"
+      ]
+    },
+    {
+      "name": "ScaledWalkingDeadSpanishAudio",
+      "priority": 1600,
+      "enableMode": "constant",
+      "destination": "\u003CSpanishAudio\u003E",
+      "archives": [
+        "WD4_Es_SpanishAudio401_anim_lipsync.ttarch2",
+        "WD4_Es_SpanishAudio401_Es_chore.ttarch2",
+        "WD4_Es_SpanishAudio401_uncompressed.ttarch2",
+        "WD4_Es_SpanishAudio402_anim_lipsync.ttarch2",
+        "WD4_Es_SpanishAudio402_uncompressed.ttarch2"
+      ]
+    }
+  ],
+  "textArchives": [
+    "WDC_pc_Boot_data.ttarch2",
+    "WDC_pc_MenuSeason1_data.ttarch2",
+    "WDC_pc_MenuSeason2_data.ttarch2",
+    "WDC_pc_MenuSeason3_data.ttarch2",
+    "WDC_pc_MenuSeason4_data.ttarch2",
+    "WDC_pc_MenuSeasonM_data.ttarch2",
+    "WDC_pc_Menu_data.ttarch2",
+    "WDC_pc_PC_P01_WalkingDead102_compressed.ttarch2",
+    "WDC_pc_ProjectSeason2_data.ttarch2",
+    "WDC_pc_ProjectSeason3_data.ttarch2",
+    "WDC_pc_ProjectSeason4_data.ttarch2",
+    "WDC_pc_ProjectSeasonM_data.ttarch2",
+    "WDC_pc_WalkingDead101_data.ttarch2",
+    "WDC_pc_WalkingDead102_data.ttarch2",
+    "WDC_pc_WalkingDead103_data.ttarch2",
+    "WDC_pc_WalkingDead104_data.ttarch2",
+    "WDC_pc_WalkingDead105_data.ttarch2",
+    "WDC_pc_WalkingDead106_data.ttarch2",
+    "WDC_pc_WalkingDead201_data.ttarch2",
+    "WDC_pc_WalkingDead202_data.ttarch2",
+    "WDC_pc_WalkingDead203_data.ttarch2",
+    "WDC_pc_WalkingDead204_data.ttarch2",
+    "WDC_pc_WalkingDead205_data.ttarch2",
+    "WDC_pc_WalkingDead301_data.ttarch2",
+    "WDC_pc_WalkingDead302_data.ttarch2",
+    "WDC_pc_WalkingDead303_data.ttarch2",
+    "WDC_pc_WalkingDead304_data.ttarch2",
+    "WDC_pc_WalkingDead305_data.ttarch2",
+    "WDC_pc_WalkingDead401_data.ttarch2",
+    "WDC_pc_WalkingDead402_data.ttarch2",
+    "WDC_pc_WalkingDead403_data.ttarch2",
+    "WDC_pc_WalkingDead404_data.ttarch2",
+    "WDC_pc_WalkingDeadM101_data.ttarch2",
+    "WDC_pc_WalkingDeadM102_data.ttarch2",
+    "WDC_pc_WalkingDeadM103_data.ttarch2"
+  ]
+}

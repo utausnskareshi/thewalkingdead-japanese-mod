@@ -1,0 +1,1453 @@
+{
+  "schema": 1,
+  "set": "WalkingDeadM101",
+  "landb": "env_dockchesapeakebay_peteboat_deck_english.landb",
+  "entries": [
+    {
+      "id": 373989450,
+      "src": "2c33fb8223a5",
+      "ja": "{body-A}{AngryA}何にぶつかったの？",
+      "status": "Machine"
+    },
+    {
+      "id": 373989452,
+      "src": "ee91b2e9237d",
+      "ja": "{body-A}{AngryA}ベルト、舵をしっかり握ってろ！",
+      "status": "Machine"
+    },
+    {
+      "id": 373989454,
+      "src": "827107f36697",
+      "ja": "{body-A}{FearA}大丈夫か？",
+      "status": "Machine"
+    },
+    {
+      "id": 373989455,
+      "src": "533655772234",
+      "ja": "{AngryB}死にはしない。",
+      "status": "Machine"
+    },
+    {
+      "id": 373989471,
+      "src": "8c2ab71f6009",
+      "ja": "{body-HipL}{SadA}若い子の声で、怯えてた。{body-A}{NeutralB}危ない相手とは思えない。",
+      "status": "Machine"
+    },
+    {
+      "id": 373989478,
+      "src": "e2dfb40638f7",
+      "ja": "{body-B}{body-handsHips}{AngryB}こんなところで時間を無駄にするんじゃなかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 373989480,
+      "src": "b46d484900c3",
+      "ja": "{AngryA}こいつはろくな終わり方をしねえぞ。{ThinkingA}そんな気がする。",
+      "status": "Machine"
+    },
+    {
+      "id": 373989489,
+      "src": "78b675950d67",
+      "ja": "{AngryA}ミショーン。",
+      "status": "Machine"
+    },
+    {
+      "id": 373989534,
+      "src": "e1f4c24e3dcb",
+      "ja": "{SternA}どれも年代物だ。{SternB}だめになって当然だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373989536,
+      "src": "9fbebaa8bf8a",
+      "ja": "{AngryA}おい、ミショーン、手を貸してくれ！",
+      "status": "Machine"
+    },
+    {
+      "id": 373989540,
+      "src": "ddcd6185af76",
+      "ja": "{ThinkingA}おい、この帆から風を逃がさないと！",
+      "status": "Machine"
+    },
+    {
+      "id": 373989548,
+      "src": "558309c3f534",
+      "ja": "{SternA}この船の船長は、ほかでもないピートだ。{SternB}少しは敬意を払って。",
+      "status": "Machine"
+    },
+    {
+      "id": 373989549,
+      "src": "37875f6f4da4",
+      "ja": "{body-A}{AngryA}おい、俺はピートを心底尊敬してる。{ThinkingA}だが、あいつが道を見失ってるときは、ちゃんとわかるんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373989562,
+      "src": "6681197a7ffa",
+      "ja": "{body-A}{ThinkingA}これを救出作戦にさせるなよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373989564,
+      "src": "c43cc3e4b0a7",
+      "ja": "何に引っかかってるかわかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 373989565,
+      "src": "7893026d7154",
+      "ja": "難破船。水面からは見えない。",
+      "status": "Machine"
+    },
+    {
+      "id": 373989571,
+      "src": "326d2bebef90",
+      "ja": "オーク、ジブを押さえろ！",
+      "status": "Machine"
+    },
+    {
+      "id": 373989577,
+      "src": "3d3d0dade8e6",
+      "ja": "暗すぎて、ほとんど何も見えない……",
+      "status": "Machine"
+    },
+    {
+      "id": 373989600,
+      "src": "dcc396858f71",
+      "ja": "{ThinkingA}……ミショーンと俺でフェリーを偵察する。{AngryA}何が見つかるか見てこよう。",
+      "status": "Machine"
+    },
+    {
+      "id": 373989601,
+      "src": "6077ea5da561",
+      "ja": "{body-Crouch}{SadA}その約束はできない。{DoubtA}誰かが困ってたら、{SternA}見捨てるつもりはない。",
+      "status": "Machine"
+    },
+    {
+      "id": 373989606,
+      "src": "cace55d98f02",
+      "ja": "{AngryB}自分の身は自分で守れる。",
+      "status": "Machine"
+    },
+    {
+      "id": 373989611,
+      "src": "67d8274ea381",
+      "ja": "{AngryA}ピートに悪気はねえ。{SadA}だが、よく言うだろ、{ThinkingA}地獄への道は善意で舗装されてるってな。",
+      "status": "Machine"
+    },
+    {
+      "id": 373989613,
+      "src": "97fda03cdcb4",
+      "ja": "{body-A}{SadA}ただの親切な忠告さ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373989617,
+      "src": "7ad6cb9df30b",
+      "ja": "{AngryA}甘いな。{ThinkingA}お前らにはやることがある。",
+      "status": "Machine"
+    },
+    {
+      "id": 373989636,
+      "src": "f3bf100e7d33",
+      "ja": "フェリーが見えた。岸の近くで座礁してる。",
+      "status": "Machine"
+    },
+    {
+      "id": 373989661,
+      "src": "92be65044efb",
+      "ja": "つかめ！",
+      "status": "Machine"
+    },
+    {
+      "id": 373989662,
+      "src": "08839d68ba4c",
+      "ja": "クソ、この風め。",
+      "status": "Machine"
+    },
+    {
+      "id": 373989663,
+      "src": "1931df190f9b",
+      "ja": "{AngryC}つかめって！",
+      "status": "Machine"
+    },
+    {
+      "id": 373989678,
+      "src": "307780eae702",
+      "ja": "{SadA}助かったよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373989682,
+      "src": "729502d44433",
+      "ja": "{body-A}{Normal}ならいい。",
+      "status": "Machine"
+    },
+    {
+      "id": 373989683,
+      "src": "1770e2d5e0e7",
+      "ja": "{body-Crouch}{DoubtA}私に指図するつもり？",
+      "status": "Machine"
+    },
+    {
+      "id": 373989688,
+      "src": "422b2317251b",
+      "ja": "{ThinkingA}誰かがここに{FearA}何か仕掛けたんだとしたら？",
+      "status": "Machine"
+    },
+    {
+      "id": 373989692,
+      "src": "2e42696274c5",
+      "ja": "冗談だろ、ベルト。",
+      "status": "Machine"
+    },
+    {
+      "id": 373989694,
+      "src": "50ec4af7d4b2",
+      "ja": "{body-X}{body-B}{ThinkingA}あの子は、正確には何て言ってた？",
+      "status": "Machine"
+    },
+    {
+      "id": 373989701,
+      "src": "f8c990f09628",
+      "ja": "{body-HipL}{SadA}何一つ聞こえなかった。{body-A}{NeutralA}雑音だけだった。",
+      "status": "Machine"
+    },
+    {
+      "id": 373989708,
+      "src": "36018e6bf317",
+      "ja": "{AngryA}お前ら、しっかりしろ！",
+      "status": "Machine"
+    },
+    {
+      "id": 373989712,
+      "src": "f38ab6eef791",
+      "ja": "{SurpriseA}さあ、行け！",
+      "status": "Machine"
+    },
+    {
+      "id": 373989713,
+      "src": "9c0bf08963f4",
+      "ja": "{AngryA}お前まで言い出すなよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373989715,
+      "src": "2f0b52dfd1f7",
+      "ja": "{Normal}何に引っかかったのか、{ThinkingA}調べてみてくれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373989750,
+      "src": "8214fae98dce",
+      "ja": "{ThinkingA}なあ、ピートは楽天家なだけだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373989751,
+      "src": "7cfb8e6269d4",
+      "ja": "{InquireA}たまには文句をやめたら、オーク？",
+      "status": "Machine"
+    },
+    {
+      "id": 373989762,
+      "src": "73f4255024d3",
+      "ja": "{AngryA}クルーを集めよう。",
+      "status": "Machine"
+    },
+    {
+      "id": 373989766,
+      "src": "12bfb3650967",
+      "ja": "{body-Crouch}{SternA}必要なものを手に入れて、すぐ出る。{NeutralB}そういう計画だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373989767,
+      "src": "9804e8403d6c",
+      "ja": "{body-HipL}{AngryA}サムって名乗ってた。{body-A}{DoubtA}ほかはよく聞こえなかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 373989781,
+      "src": "44777ed7338f",
+      "ja": "みんな落ち着いて！",
+      "status": "Machine"
+    },
+    {
+      "id": 373989782,
+      "src": "bc8f8b5b192d",
+      "ja": "とにかく船を直そう……",
+      "status": "Machine"
+    },
+    {
+      "id": 373989803,
+      "src": "a6c6a7d2f911",
+      "ja": "名前は「サム」。",
+      "status": "Machine"
+    },
+    {
+      "id": 373989804,
+      "src": "8d38e2cb8c75",
+      "ja": "「モブジャック」って言ってた。",
+      "status": "Machine"
+    },
+    {
+      "id": 373989805,
+      "src": "ff5753b3289e",
+      "ja": "家族のことを言ってた。",
+      "status": "Machine"
+    },
+    {
+      "id": 373989829,
+      "src": "8e98e40212d0",
+      "ja": "{AngryA}あの忌々しい短波無線め……{AngryB}あんたがわざわざ岸に寄せたりするから、{AngryC}クソったれの岩にまっすぐ――",
+      "status": "Machine"
+    },
+    {
+      "id": 373989831,
+      "src": "cf467b667a54",
+      "ja": "{AngryB}待って。少し様子を見よう。",
+      "status": "Machine"
+    },
+    {
+      "id": 373989837,
+      "src": "5c7ac2a881dc",
+      "ja": "{AngryB}そのとおりだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373989840,
+      "src": "dade4a0fdae7",
+      "ja": "{body-HipL}どこにいるか聞いたら、{body-A}「モブジャック」って。",
+      "status": "Machine"
+    },
+    {
+      "id": 373989842,
+      "src": "a4cc147d6b6b",
+      "ja": "{body-A}{DoubtA}それ以上は聞き取れなかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 373989853,
+      "src": "1d55a810c638",
+      "ja": "{DisgustA}あんたの{AngryA}被害妄想だよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373989854,
+      "src": "04b9ce281f5d",
+      "ja": "{ThinkingA}当たってりゃ、{AngryA}被害妄想とは言わねえ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373989864,
+      "src": "3e57099c0a0e",
+      "ja": "いいかげんにして！",
+      "status": "Machine"
+    },
+    {
+      "id": 373989865,
+      "src": "55679c8869cc",
+      "ja": "{AngryC}いいかげんにして！",
+      "status": "Machine"
+    },
+    {
+      "id": 373989867,
+      "src": "378e114f7854",
+      "ja": "{AngryE}やめて！\u3000{AngryD}船を動けるようにしないと！\u3000{AngryB}それが先だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373989904,
+      "src": "d18318d863e2",
+      "ja": "あれは何？",
+      "status": "Machine"
+    },
+    {
+      "id": 373989908,
+      "src": "0910f80dd31f",
+      "ja": "何か見つかったか？",
+      "status": "Machine"
+    },
+    {
+      "id": 373989945,
+      "src": "f3bf100e7d33",
+      "ja": "フェリーが見えた。岸の近くで座礁してる。",
+      "status": "Machine"
+    },
+    {
+      "id": 373989958,
+      "src": "a968adc4a03c",
+      "ja": "{DisgustA}今どきは、生き延びるためなら誰だって何でもする。",
+      "status": "Machine"
+    },
+    {
+      "id": 373989960,
+      "src": "2a38987f75ae",
+      "ja": "{ThinkingA}ましてや、こんな船を手に入れるためなら……",
+      "status": "Machine"
+    },
+    {
+      "id": 373989962,
+      "src": "c0f45450ca31",
+      "ja": "{HappyA}ああ。ああ、やめるかもな――{AngryA}お前とピートが{AngryB}こうも山ほど文句の種をよこさなきゃな。",
+      "status": "Machine"
+    },
+    {
+      "id": 373989963,
+      "src": "536367136b3c",
+      "ja": "{body-A}{ThinkingA}この船を奪うためなら{AngryA}何でもする連中が、そこらにいるに決まってる。",
+      "status": "Machine"
+    },
+    {
+      "id": 373989969,
+      "src": "51af877b404a",
+      "ja": "{SadA}なあ、ミショーン。",
+      "status": "Machine"
+    },
+    {
+      "id": 373989972,
+      "src": "af3f4da3a53e",
+      "ja": "{body-A}{ThinkingA}部品を手に入れたら、さっさと戻ってこい。",
+      "status": "Machine"
+    },
+    {
+      "id": 373989974,
+      "src": "d85c20c3c23c",
+      "ja": "{body-A}{SadA}これ以上、誰も失うわけにはいかねえ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373989975,
+      "src": "d85c20c3c23c",
+      "ja": "{body-A}{SadA}これ以上、誰も失うわけにはいかねえ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373989976,
+      "src": "455de1aaa505",
+      "ja": "{SadA}いや、そういう意味じゃねえ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373989977,
+      "src": "2b3b2b2c4423",
+      "ja": "{AngryA}ピートを無事に連れて帰ってくれ、ミショーン。",
+      "status": "Machine"
+    },
+    {
+      "id": 373989978,
+      "src": "fa65ba1c118c",
+      "ja": "{SadA}で、俺たちはここで{ThinkingA}あんたたちを待ってるだけか？",
+      "status": "Machine"
+    },
+    {
+      "id": 373989991,
+      "src": "e33dc5515329",
+      "ja": "{AngryB}帆をたため！\u3000{AngryC}今すぐだ！",
+      "status": "Machine"
+    },
+    {
+      "id": 373989992,
+      "src": "df1fadfa47ae",
+      "ja": "{SurpriseA}シディーク！\u3000{AngryC}伏せろ！",
+      "status": "Machine"
+    },
+    {
+      "id": 373989994,
+      "src": "10fc7dc48a28",
+      "ja": "{AngryD}ぐあっ！\u3000クソッ！",
+      "status": "Machine"
+    },
+    {
+      "id": 373989995,
+      "src": "83d777c467b7",
+      "ja": "{DisgustA}ちくしょう！\u3000このクソったれ！",
+      "status": "Machine"
+    },
+    {
+      "id": 373989996,
+      "src": "d85fa7b0ce20",
+      "ja": "おい、俺は何年もこの海を走ってきたんだ。ここに岩なんかない。",
+      "status": "Machine"
+    },
+    {
+      "id": 373989998,
+      "src": "0e5e5931eb50",
+      "ja": "{InquireA}これが{AngryB}罠だって言うの？",
+      "status": "Machine"
+    },
+    {
+      "id": 373989999,
+      "src": "372e62f17ddd",
+      "ja": "{SadA}やれやれ、また始まった。",
+      "status": "Machine"
+    },
+    {
+      "id": 373990000,
+      "src": "ddd75d45aca9",
+      "ja": "なんてこった……",
+      "status": "Machine"
+    },
+    {
+      "id": 373990001,
+      "src": "c5a86a006101",
+      "ja": "{ThinkingA}短波無線の娘……{AngryB}あいつもグルだとしたら？",
+      "status": "Machine"
+    },
+    {
+      "id": 373990002,
+      "src": "537f640fe3d1",
+      "ja": "{AngryB}娘って何だ？",
+      "status": "Machine"
+    },
+    {
+      "id": 373990009,
+      "src": "509d3a4876e9",
+      "ja": "{AngryA}黙ってろ、ベルト。",
+      "status": "Machine"
+    },
+    {
+      "id": 373990011,
+      "src": "dab7d3e43b2c",
+      "ja": "{body-HipL}{SadA}家族のことを何か言ってた。",
+      "status": "Machine"
+    },
+    {
+      "id": 373990015,
+      "src": "a4cc147d6b6b",
+      "ja": "{body-A}{DoubtA}それ以上は聞き取れなかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 373990016,
+      "src": "c54341c62bf8",
+      "ja": "{AngryA}本当に教えてくれないのか？",
+      "status": "Machine"
+    },
+    {
+      "id": 373990018,
+      "src": "49ce5799eb77",
+      "ja": "{FearA}こんなところで立ち往生して、{AngryA}どこにも行けねえ！",
+      "status": "Machine"
+    },
+    {
+      "id": 373990019,
+      "src": "43a629de0adb",
+      "ja": "{AngryA}ミショーンの言うとおりだ。{ThinkingA}ここから抜け出したいなら、{AngryB}全員いいかげん黙って{AngryA}話を聞け。",
+      "status": "Machine"
+    },
+    {
+      "id": 373990020,
+      "src": "a1ff0559cd91",
+      "ja": "{AngryA}ミショーンの言うとおりだ。{AngryB}うろたえたって、{DisgustA}ここから抜け出せるわけじゃない。",
+      "status": "Machine"
+    },
+    {
+      "id": 373990021,
+      "src": "217267547742",
+      "ja": "{ThinkingA}ミショーンの言うとおりだ。{AngryA}言い合ってたって、ここから出られやしない。",
+      "status": "Machine"
+    },
+    {
+      "id": 373990022,
+      "src": "ba1a20c34854",
+      "ja": "{AngryD}全員、いいかげん黙って{AngryC}話を聞け！",
+      "status": "Machine"
+    },
+    {
+      "id": 373990023,
+      "src": "91a98be665ac",
+      "ja": "{ThinkingA}損傷を確かめたら、船を引き離して、ゆっくり抜け出せる。",
+      "status": "Machine"
+    },
+    {
+      "id": 373990024,
+      "src": "aee607a6f84c",
+      "ja": "{body-B}{AngryA}オーク！\u3000シディーク！\u3000帆を縛っておけ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373990028,
+      "src": "7601b5c4da96",
+      "ja": "{InquireA}嵐か{SternA}何かで沈んだんだろう。",
+      "status": "Machine"
+    },
+    {
+      "id": 373990041,
+      "src": "1a01ad0115b0",
+      "ja": "{AngryA}ただ――{SadA}ここが壊れていくのは見たくねえんだ、{ThinkingA}わかるだろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373990044,
+      "src": "d6996c3b0a35",
+      "ja": "{SadA}こうやって{AngryA}サボってるとこ、ピートに見られちゃまずいな。",
+      "status": "Machine"
+    },
+    {
+      "id": 373990047,
+      "src": "bfd337a79a48",
+      "ja": "{ThinkingA}向こうに何か見えるか？",
+      "status": "Machine"
+    },
+    {
+      "id": 373990049,
+      "src": "ab4803e8d821",
+      "ja": "{ThinkingA}調べてみる価値はあるかもな。{ThinkingB}ほら、予備の部品とか、食べ物とか……",
+      "status": "Machine"
+    },
+    {
+      "id": 373990050,
+      "src": "6614052f593e",
+      "ja": "{SadA}かもね。",
+      "status": "Machine"
+    },
+    {
+      "id": 373990052,
+      "src": "25c84fafbfa8",
+      "ja": "{InquireA}ねえ、ピート。",
+      "status": "Machine"
+    },
+    {
+      "id": 373990066,
+      "src": "8d13e915bb39",
+      "ja": "いい知らせだと言ってくれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373990068,
+      "src": "e6a546610483",
+      "ja": "このポンコツを直すのに要るものが、あるかもしれない。",
+      "status": "Machine"
+    },
+    {
+      "id": 373990069,
+      "src": "50178ba616fd",
+      "ja": "ティラーレバーがいかれた。真っ二つに折れてる。",
+      "status": "Machine"
+    },
+    {
+      "id": 373990084,
+      "src": "2d1c1dbf4d6c",
+      "ja": "{ThinkingA}言ったことは撤回しねえ。{AngryA}ピートは用心が足りねえんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373990085,
+      "src": "e1920961b925",
+      "ja": "{ThinkingA}何とでも言え。{AngryA}だが、人を探すべきじゃねえ。{DisgustA}人間からは{FearA}とことん離れてるべきなんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373990086,
+      "src": "bb5865084554",
+      "ja": "{SurpriseA}ここがどこか見てみろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373990087,
+      "src": "f31937499ce2",
+      "ja": "これが偶然だと思うか？",
+      "status": "Machine"
+    },
+    {
+      "id": 373990088,
+      "src": "ba346dd4839c",
+      "ja": "{HappyA}へえ、あんたは{ThinkingA}何もかもお見通しってわけか？",
+      "status": "Machine"
+    },
+    {
+      "id": 373990089,
+      "src": "9d6b7631a508",
+      "ja": "{HappyA}ありがとう。あとはこっちでやるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373990096,
+      "src": "6265ce0aa7c4",
+      "ja": "小錨を打って船をここから引き出し、岸の近くに錨を下ろせ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373990098,
+      "src": "cc78150fa488",
+      "ja": "何一つ聞こえなかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 373990099,
+      "src": "9b2578a6ee4e",
+      "ja": "怯えた子どもみたいだった。",
+      "status": "Machine"
+    },
+    {
+      "id": 373990101,
+      "src": "c0bad64878f3",
+      "ja": "懐中電灯を使う",
+      "status": "Machine"
+    },
+    {
+      "id": 373990109,
+      "src": "29440e1a4179",
+      "ja": "双眼鏡を使う",
+      "status": "Machine"
+    },
+    {
+      "id": 373990113,
+      "src": "420fea999b31",
+      "ja": "船べりから見る",
+      "status": "Machine"
+    },
+    {
+      "id": 373990115,
+      "src": "722738dce9c8",
+      "ja": "帆の作業を手伝う",
+      "status": "Machine"
+    },
+    {
+      "id": 373990116,
+      "src": "9b584d04ca4a",
+      "ja": "これが罠だって言うの？",
+      "status": "Machine"
+    },
+    {
+      "id": 373990117,
+      "src": "80de8a47e425",
+      "ja": "文句はやめたら……",
+      "status": "Machine"
+    },
+    {
+      "id": 373990118,
+      "src": "698008283c13",
+      "ja": "ピートに敬意を払って。",
+      "status": "Machine"
+    },
+    {
+      "id": 373990120,
+      "src": "3890fe6dd63d",
+      "ja": "約束はできない。",
+      "status": "Machine"
+    },
+    {
+      "id": 373990121,
+      "src": "46b9abcc8450",
+      "ja": "そういう計画だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373990123,
+      "src": "119cb17cf527",
+      "ja": "指図しないで。",
+      "status": "Machine"
+    },
+    {
+      "id": 373990125,
+      "src": "9452c5332bb5",
+      "ja": "{AngryA}どこにも行くな。{ThinkingA}船のそばにいて、船を守ってくれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373990127,
+      "src": "79fe2b2a4d42",
+      "ja": "{InquireA}ややこしそう。",
+      "status": "Machine"
+    },
+    {
+      "id": 373990128,
+      "src": "63c489faa5c5",
+      "ja": "ピート。",
+      "status": "Machine"
+    },
+    {
+      "id": 373990138,
+      "src": "6fc529ddf441",
+      "ja": "残骸",
+      "status": "Machine"
+    },
+    {
+      "id": 373990139,
+      "src": "be3152d00da3",
+      "ja": "フェリー",
+      "status": "Machine"
+    },
+    {
+      "id": 373990140,
+      "src": "0e7ad3e25268",
+      "ja": "切れた索具",
+      "status": "Machine"
+    },
+    {
+      "id": 373990141,
+      "src": "f78c958e6eca",
+      "ja": "右舷の眺め",
+      "status": "Machine"
+    },
+    {
+      "id": 373990142,
+      "src": "77759b4f2ff3",
+      "ja": "左舷の眺め",
+      "status": "Machine"
+    },
+    {
+      "id": 373990143,
+      "src": "e0e525cd6840",
+      "ja": "船首",
+      "status": "Machine"
+    },
+    {
+      "id": 373990146,
+      "src": "420fea999b31",
+      "ja": "船べりから見る",
+      "status": "Machine"
+    },
+    {
+      "id": 373990149,
+      "src": "f69822180001",
+      "ja": "岸を見る",
+      "status": "Machine"
+    },
+    {
+      "id": 373990152,
+      "src": "0111dc47e5c8",
+      "ja": "何か別のものだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373990154,
+      "src": "5b4414dda014",
+      "ja": "オークとシディーク",
+      "status": "Machine"
+    },
+    {
+      "id": 373990155,
+      "src": "7a3f6a402372",
+      "ja": "ベルト",
+      "status": "Machine"
+    },
+    {
+      "id": 373990157,
+      "src": "5da537f3dd4c",
+      "ja": "ピート",
+      "status": "Machine"
+    },
+    {
+      "id": 373990160,
+      "src": "2ce62ca023e4",
+      "ja": "ティラーレバーがいかれた。真っ二つに折れてる。",
+      "status": "Machine"
+    },
+    {
+      "id": 373990161,
+      "src": "e8eb6a95f5cd",
+      "ja": "ちくしょう……",
+      "status": "Machine"
+    },
+    {
+      "id": 373990177,
+      "src": "994bd10a6e55",
+      "ja": "{AngryA}みんな、{AngryD}落ち着いて！\u3000{RageA}まだ何もわかってない。",
+      "status": "Machine"
+    },
+    {
+      "id": 373990178,
+      "src": "83962b7e26d8",
+      "ja": "{body-A}{FearA}知るかよ！\u3000{AngryB}クソ、何も見えねえんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373990190,
+      "src": "9526eae9645e",
+      "ja": "あんたも言ってたじゃねえか、この辺で何か起きてるって。",
+      "status": "Machine"
+    },
+    {
+      "id": 373990199,
+      "src": "275280ce872b",
+      "ja": "あの船に誰も残ってなきゃいいけどな。",
+      "status": "Machine"
+    },
+    {
+      "id": 373990203,
+      "src": "c7d5b23f59a1",
+      "ja": "あんな死に方はしたくねえ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373990216,
+      "src": "6c9010bd9666",
+      "ja": "{ThinkingA}じゃあ、今のは{AngryB}一体何だったんだよ？",
+      "status": "Machine"
+    },
+    {
+      "id": 373990217,
+      "src": "bd1ab78d615f",
+      "ja": "{AngryB}おい、みんな……",
+      "status": "Machine"
+    },
+    {
+      "id": 373990218,
+      "src": "8807898f1c1b",
+      "ja": "{ShockB}あった……",
+      "status": "Machine"
+    },
+    {
+      "id": 373990226,
+      "src": "59c96fcdb5cf",
+      "ja": "ここは壊れない。",
+      "status": "Machine"
+    },
+    {
+      "id": 373990229,
+      "src": "424ae0450d6d",
+      "ja": "あんたはわかってない。",
+      "status": "Machine"
+    },
+    {
+      "id": 373990234,
+      "src": "370d90d90023",
+      "ja": "みんな同じ気持ちだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373990239,
+      "src": "117b20f87b2e",
+      "ja": "悪い……ひでえことを山ほど見てきたもんでな。",
+      "status": "Machine"
+    },
+    {
+      "id": 373990243,
+      "src": "7711adfb1be7",
+      "ja": "ここが気に入ってるんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373990244,
+      "src": "c12705da8a69",
+      "ja": "ここよりいい場所が、ずたずたにされるのを見てきた。",
+      "status": "Machine"
+    },
+    {
+      "id": 373990245,
+      "src": "3363797e8c71",
+      "ja": "あんただけじゃない。",
+      "status": "Machine"
+    },
+    {
+      "id": 373990246,
+      "src": "12adca496db9",
+      "ja": "外がどれだけひどくなるか、あんたはわかってない。",
+      "status": "Machine"
+    },
+    {
+      "id": 373990247,
+      "src": "715f2ef46ea4",
+      "ja": "そうかよ。最悪を見てきたのはあんただけってわけだ。俺たちはクソ気楽に暮らしてて、ここに来るまで地獄なんか見ちゃいねえってか。",
+      "status": "Machine"
+    },
+    {
+      "id": 373990248,
+      "src": "8a1bd27399be",
+      "ja": "なんであんたに話なんかしたんだか。",
+      "status": "Machine"
+    },
+    {
+      "id": 373990249,
+      "src": "5317d1fb5082",
+      "ja": "ここは違う。壊れたりしない。",
+      "status": "Machine"
+    },
+    {
+      "id": 373990250,
+      "src": "fb3c5f1717fb",
+      "ja": "そうかもな。",
+      "status": "Machine"
+    },
+    {
+      "id": 373990251,
+      "src": "b51c3858cf9a",
+      "ja": "わかったよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373990252,
+      "src": "b586f441addd",
+      "ja": "邪魔したな。",
+      "status": "Machine"
+    },
+    {
+      "id": 373990253,
+      "src": "d6996c3b0a35",
+      "ja": "{SadA}こうやって{AngryA}サボってるとこ、ピートに見られちゃまずいな。",
+      "status": "Machine"
+    },
+    {
+      "id": 373990256,
+      "src": "7b3e399201bb",
+      "ja": "フェリー？\u3000この前来たときは、フェリーなんかなかったぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373990261,
+      "src": "7b3e399201bb",
+      "ja": "フェリー？\u3000この前来たときは、フェリーなんかなかったぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373990264,
+      "src": "9fbebaa8bf8a",
+      "ja": "{AngryA}おい、ミショーン、手を貸してくれ！",
+      "status": "Machine"
+    },
+    {
+      "id": 373990266,
+      "src": "51af877b404a",
+      "ja": "{SadA}なあ、ミショーン。",
+      "status": "Machine"
+    },
+    {
+      "id": 373990270,
+      "src": "c0bad64878f3",
+      "ja": "懐中電灯を使う",
+      "status": "Machine"
+    },
+    {
+      "id": 373990273,
+      "src": "e99bd74a4d7b",
+      "ja": "遠くを見る",
+      "status": "Machine"
+    },
+    {
+      "id": 373990274,
+      "src": "29440e1a4179",
+      "ja": "双眼鏡を使う",
+      "status": "Machine"
+    },
+    {
+      "id": 373990275,
+      "src": "889a08322a41",
+      "ja": "舵輪",
+      "status": "Machine"
+    },
+    {
+      "id": 373990276,
+      "src": "e4a41c66866b",
+      "ja": "船尾",
+      "status": "Machine"
+    },
+    {
+      "id": 373990279,
+      "src": "a4cc147d6b6b",
+      "ja": "{body-A}{DoubtA}それ以上は聞き取れなかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 373990282,
+      "src": "318c3a087d39",
+      "ja": "あの子は「モブジャック」って言ってた。",
+      "status": "Machine"
+    },
+    {
+      "id": 373990286,
+      "src": "2e02f57b1268",
+      "ja": "さっさと直して、また出発しよう。",
+      "status": "Machine"
+    },
+    {
+      "id": 373990287,
+      "src": "d87bfc89f371",
+      "ja": "何かないか見てくれ。部品や道具に使えそうなものを。",
+      "status": "Machine"
+    },
+    {
+      "id": 373990288,
+      "src": "5ef54819f2f2",
+      "ja": "今、俺が何を一番知りたいかわかるか？\u3000俺の船が何にぶつかったかだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373990289,
+      "src": "c607fad62d28",
+      "ja": "ティラーがこんなふうに折れたことなんて、一度もない。",
+      "status": "Machine"
+    },
+    {
+      "id": 373990290,
+      "src": "ee727e047d4c",
+      "ja": "水の中をのぞいてみてくれ。何が見えるか。",
+      "status": "Machine"
+    },
+    {
+      "id": 373990291,
+      "src": "bf3be440136a",
+      "ja": "何にぶつかったにしろ……船がこっぴどくやられた。ちくしょう。",
+      "status": "Machine"
+    },
+    {
+      "id": 373990293,
+      "src": "40fa2ae4d93d",
+      "ja": "その立派な懐中電灯で、何に引っかかってるか見てきてくれ、いいな？",
+      "status": "Machine"
+    },
+    {
+      "id": 373990294,
+      "src": "de57e6016e2c",
+      "ja": "保証期間は、とっくに切れてるだろうな。",
+      "status": "Machine"
+    },
+    {
+      "id": 373990295,
+      "src": "7bbf78e77db6",
+      "ja": "見るものは大してない……",
+      "status": "Machine"
+    },
+    {
+      "id": 373990297,
+      "src": "deb4594764c8",
+      "ja": "あんたの友達は？",
+      "status": "Machine"
+    },
+    {
+      "id": 373990302,
+      "src": "a11df4f3934d",
+      "ja": "いいと思う。",
+      "status": "Machine"
+    },
+    {
+      "id": 373990328,
+      "src": "1864033b6de9",
+      "ja": "あのフェリーへ行こう。必要以上に、ここで足止めされたくない。",
+      "status": "Machine"
+    },
+    {
+      "id": 373990330,
+      "src": "730970070e65",
+      "ja": "あんたの友達は？\u3000あそこにいると思う？",
+      "status": "Machine"
+    },
+    {
+      "id": 373990334,
+      "src": "92dfa6057a34",
+      "ja": "{SurpriseA}{ThinkingA}そうか。",
+      "status": "Machine"
+    },
+    {
+      "id": 373990335,
+      "src": "c298f86b9ce7",
+      "ja": "ああ、わかってる……何とかしてるところだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373990337,
+      "src": "70f5a6c342d1",
+      "ja": "古いフェリーみたいだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373990344,
+      "src": "983af16ac4ac",
+      "ja": "ねえ、船のことなんかさっぱりわからない。何が要るのか言ってよ、ピート。",
+      "status": "Machine"
+    },
+    {
+      "id": 373990346,
+      "src": "d0642bbe43b9",
+      "ja": "その、えーと――近くに何かないか見てくれ。つまり、どんな手があるか知りたいんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373990347,
+      "src": "8d9d337080c3",
+      "ja": "ティラーレバーだ。舵輪とつながってて――",
+      "status": "Machine"
+    },
+    {
+      "id": 373990348,
+      "src": "8d9d337080c3",
+      "ja": "ティラーレバーだ。舵輪とつながってて――",
+      "status": "Machine"
+    },
+    {
+      "id": 373990353,
+      "src": "307972746952",
+      "ja": "まずは、何に引っかかってるか調べてくれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373990356,
+      "src": "8693229c63aa",
+      "ja": "いい？\u3000私はここから出たいだけ。そのためになるなら、何にでも乗るよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373990357,
+      "src": "570b92a05d90",
+      "ja": "何それ？",
+      "status": "Machine"
+    },
+    {
+      "id": 373990358,
+      "src": "570b92a05d90",
+      "ja": "何それ？",
+      "status": "Machine"
+    },
+    {
+      "id": 373990364,
+      "src": "dc7821b66603",
+      "ja": "もっともだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373990366,
+      "src": "0a994653db28",
+      "ja": "ラシードが見つかれば、手を貸してくれるはずだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373990428,
+      "src": "112b6c4b9130",
+      "ja": "とにかく、また動けるようにしないと。",
+      "status": "Machine"
+    },
+    {
+      "id": 373990429,
+      "src": "9eed353ab624",
+      "ja": "ここはもう安全じゃねえ、ピート！\u3000あんたの友達はいなくなった。あいつらを追っ払った何かが、次は俺たちを見つけるぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373990430,
+      "src": "c48394a0ba95",
+      "ja": "だから、まずいって言ったんだ！",
+      "status": "Machine"
+    },
+    {
+      "id": 373990431,
+      "src": "82cb19a483cd",
+      "ja": "壊れたりしない。",
+      "status": "Machine"
+    },
+    {
+      "id": 373990433,
+      "src": "55d47dc2e070",
+      "ja": "それが一番の手だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373990436,
+      "src": "55d47dc2e070",
+      "ja": "それが一番の手だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373990437,
+      "src": "6c34f91a8d3a",
+      "ja": "みんな、どこへ行ったの？",
+      "status": "Machine"
+    },
+    {
+      "id": 373990438,
+      "src": "cde576d2f66c",
+      "ja": "何もない。",
+      "status": "Machine"
+    },
+    {
+      "id": 373990439,
+      "src": "f523f71bec73",
+      "ja": "ずいぶん静かだね。",
+      "status": "Machine"
+    },
+    {
+      "id": 373990441,
+      "src": "879cd7f2fff9",
+      "ja": "準備はいいか？",
+      "status": "Machine"
+    },
+    {
+      "id": 373990443,
+      "src": "b8d76dc8d78e",
+      "ja": "俺たちみんなのためにもな。",
+      "status": "Machine"
+    },
+    {
+      "id": 373990445,
+      "src": "aacaf6ae4f21",
+      "ja": "お前ら三人は……",
+      "status": "Machine"
+    },
+    {
+      "id": 373990446,
+      "src": "4896d89d6bc3",
+      "ja": "あいつの友達のことは忘れろ、いいな？",
+      "status": "Machine"
+    },
+    {
+      "id": 373990448,
+      "src": "d5bef2627450",
+      "ja": "ピートの友達のことは忘れろ、いいな？",
+      "status": "Machine"
+    },
+    {
+      "id": 373990459,
+      "src": "c0f83da76d9b",
+      "ja": "さあ、行こう。",
+      "status": "Machine"
+    },
+    {
+      "id": 373990465,
+      "src": "b240d26b71b6",
+      "ja": "ミショーン、これを持っていけ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373990466,
+      "src": "ebb93538b3b5",
+      "ja": "ラシードの一団の手がかりが見つかるかもしれない。",
+      "status": "Machine"
+    },
+    {
+      "id": 373990467,
+      "src": "616944133e05",
+      "ja": "ラシードは、この辺りを誰よりもよく知ってた。要る部品がどこにあるか、あいつならわかるはずだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373990468,
+      "src": "b96640982d72",
+      "ja": "動けるようになるなら……",
+      "status": "Machine"
+    },
+    {
+      "id": 373990469,
+      "src": "8a5ecf88f5a9",
+      "ja": "やってみる価値はある。",
+      "status": "Machine"
+    },
+    {
+      "id": 373990470,
+      "src": "f3793a9d999f",
+      "ja": "あいつらの手がかりが見つかるといいんだが。",
+      "status": "Machine"
+    },
+    {
+      "id": 373990477,
+      "src": "36fc4dc5c401",
+      "ja": "少なくとも、ラシードの船じゃない。",
+      "status": "Machine"
+    },
+    {
+      "id": 373990478,
+      "src": "ea9b5aba7832",
+      "ja": "少なくとも、ヴァネッサの船じゃない。",
+      "status": "Machine"
+    },
+    {
+      "id": 373990479,
+      "src": "a4467a08837d",
+      "ja": "ほかの誰かを探すのは忘れろ、いいな？",
+      "status": "Machine"
+    },
+    {
+      "id": 373990483,
+      "src": "ca38b1e0a84c",
+      "ja": "ラシードの仲間が生き延びたと信じたいさ。だが、外がどんなもんかはわかってる。あいつらを追って命を賭ける価値はねえ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373990484,
+      "src": "ebb93538b3b5",
+      "ja": "ラシードの一団の手がかりが見つかるかもしれない。",
+      "status": "Machine"
+    },
+    {
+      "id": 373990485,
+      "src": "8a3a2b6bd4bc",
+      "ja": "おい、俺はピートを心底尊敬してる。だが、あいつは死体二つのために、俺たちの命を賭けてるんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373990490,
+      "src": "61661c961e57",
+      "ja": "{SadA}本当か？",
+      "status": "Machine"
+    },
+    {
+      "id": 373990491,
+      "src": "30ac8372a37b",
+      "ja": "砥石",
+      "status": "Machine"
+    },
+    {
+      "id": 373990492,
+      "src": "add714747461",
+      "ja": "マチェーテ",
+      "status": "Machine"
+    },
+    {
+      "id": 373990493,
+      "src": "2ce62ca023e4",
+      "ja": "ティラーレバーがいかれた。真っ二つに折れてる。",
+      "status": "Machine"
+    },
+    {
+      "id": 373990494,
+      "src": "e6a546610483",
+      "ja": "このポンコツを直すのに要るものが、あるかもしれない。",
+      "status": "Machine"
+    },
+    {
+      "id": 373990495,
+      "src": "570b92a05d90",
+      "ja": "何それ？",
+      "status": "Machine"
+    },
+    {
+      "id": 373990496,
+      "src": "8d9d337080c3",
+      "ja": "ティラーレバーだ。舵輪とつながってて――",
+      "status": "Machine"
+    },
+    {
+      "id": 373990497,
+      "src": "983af16ac4ac",
+      "ja": "ねえ、船のことなんかさっぱりわからない。何が要るのか言ってよ、ピート。",
+      "status": "Machine"
+    },
+    {
+      "id": 373990517,
+      "src": "7688f382d294",
+      "ja": "了解。",
+      "status": "Machine"
+    },
+    {
+      "id": 373990519,
+      "src": "6e858d2d5cdd",
+      "ja": "けど、俺の質問に答えてねえぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373990522,
+      "src": "0bd287f6ce17",
+      "ja": "鉢植え",
+      "status": "Machine"
+    },
+    {
+      "id": 373990523,
+      "src": "56f05ca6f328",
+      "ja": "米袋",
+      "status": "Machine"
+    },
+    {
+      "id": 373990524,
+      "src": "011548e67518",
+      "ja": "米が残り少ない。早く食料を見つけないと。",
+      "status": "Machine"
+    },
+    {
+      "id": 373990525,
+      "src": "bfe41b7716f0",
+      "ja": "そろそろ実がなるはず……いつかはね。",
+      "status": "Machine"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/pipeline/">
+    <Project Path="pipeline/TwdJp.Core/TwdJp.Core.csproj" />
+    <Project Path="pipeline/TwdJp.Formats/TwdJp.Formats.csproj" />
+    <Project Path="pipeline/TwdJp.Pipeline/TwdJp.Pipeline.csproj" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="src/TwdJp.App/TwdJp.App.csproj" />
+  </Folder>
+</Solution>

@@ -1,0 +1,1021 @@
+{
+  "schema": 1,
+  "set": "WalkingDead103",
+  "landb": "motorinn_kennykatjaa_english.landb",
+  "entries": [
+    {
+      "id": 312504531,
+      "src": "715a35e06fd8",
+      "ja": "ケニー、ちょっといいか？",
+      "status": "Machine"
+    },
+    {
+      "id": 312504532,
+      "src": "6b364cd5bdf7",
+      "ja": "{normalB}話しておきたいことがある。",
+      "status": "Machine"
+    },
+    {
+      "id": 312504533,
+      "src": "069fb5fb9f2c",
+      "ja": "{happyA}いいぜ、相棒。何だ？",
+      "status": "Machine"
+    },
+    {
+      "id": 312504534,
+      "src": "47131180262b",
+      "ja": "{sadA}真面目な話だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312504535,
+      "src": "052aa462d004",
+      "ja": "{sadA}おいおい、{angryA}あの魔女に何をされたんだ……",
+      "status": "Machine"
+    },
+    {
+      "id": 312504536,
+      "src": "5365b3a5c1eb",
+      "ja": "{disgustA}黙ってくれよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312504537,
+      "src": "9a94519cab5a",
+      "ja": "{normalA}ケニー、ちょっといいか？",
+      "status": "Machine"
+    },
+    {
+      "id": 312504538,
+      "src": "aedb5e3c2a87",
+      "ja": "人を殺した。",
+      "status": "Machine"
+    },
+    {
+      "id": 312504539,
+      "src": "e9136c0ef1ec",
+      "ja": "三か月前、俺は刑務所に向かう途中だった。",
+      "status": "Machine"
+    },
+    {
+      "id": 312504540,
+      "src": "7bb8184155cd",
+      "ja": "何でもない。",
+      "status": "Machine"
+    },
+    {
+      "id": 312504541,
+      "src": "7f3c058e2f3c",
+      "ja": "{sadA}こうなる前、俺は人を殺した。",
+      "status": "Machine"
+    },
+    {
+      "id": 312504542,
+      "src": "f17d9f303926",
+      "ja": "{normalC}あー……",
+      "status": "Machine"
+    },
+    {
+      "id": 312504543,
+      "src": "ae9c4eb40a66",
+      "ja": "{sada}わかってる。{fearA}あんたと会ったとき黙ってたのは、あの子を連れてたからだ。それで、ほら、心配で……",
+      "status": "Machine"
+    },
+    {
+      "id": 312504544,
+      "src": "19dc677ef6c7",
+      "ja": "{thinkingA}俺はついこの間、50ポンドの塩の塊で男の頭をかち割ったんだぞ。あんたも見てたよな？",
+      "status": "Machine"
+    },
+    {
+      "id": 312504545,
+      "src": "ce15815f477e",
+      "ja": "{normalB}ああ、見たよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312504546,
+      "src": "57b1a8b85a02",
+      "ja": "なのに、昔の俺たちの話をしようってのか？\u3000{disgustA}そんなもん、クソほどの意味もねえ。{thinkingA}大事なのは、この騒ぎで俺たちが今何をやらされてるかだろうが、リー。ちくしょう。",
+      "status": "Machine"
+    },
+    {
+      "id": 312504547,
+      "src": "7f37d9805050",
+      "ja": "{angryA}いいか、ダックはあんたのそばにいて安全なのか？",
+      "status": "Machine"
+    },
+    {
+      "id": 312504548,
+      "src": "6e8cc6f90631",
+      "ja": "{sadA}もちろんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312504549,
+      "src": "d8b2c7b1f16d",
+      "ja": "{thinkingA}なら黙ってろ。{angryA}誰にも説明する義理なんかねえよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312504550,
+      "src": "dafe6e633bad",
+      "ja": "{SadA}三か月前、俺は刑務所に向かう途中だった。",
+      "status": "Machine"
+    },
+    {
+      "id": 312504551,
+      "src": "60d42028a18e",
+      "ja": "{surprisedA}マジかよ？",
+      "status": "Machine"
+    },
+    {
+      "id": 312504552,
+      "src": "670ea29f0b23",
+      "ja": "{disgustA}マジだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312504553,
+      "src": "97485648179f",
+      "ja": "まさか、ガキに手を出したとかじゃねえよな？",
+      "status": "Machine"
+    },
+    {
+      "id": 312504554,
+      "src": "a80e238d8353",
+      "ja": "{angryb}ああもう、勘弁してくれよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312504555,
+      "src": "068b6e06d047",
+      "ja": "{fearA}何だよ？\u3000聞かなきゃならねえだろ！",
+      "status": "Machine"
+    },
+    {
+      "id": 312504556,
+      "src": "93262afc8e83",
+      "ja": "{angryA}違う。{disgustA}けんかで男を殺したんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312504557,
+      "src": "53d6c319dee3",
+      "ja": "{thinkingA}ふん。あんたが殴り殺すほどなら、よっぽどのクズ野郎だったんだろうな。",
+      "status": "Machine"
+    },
+    {
+      "id": 312504558,
+      "src": "aeef9b58e046",
+      "ja": "{thinkingA}じゃあ、これで問題なしか？",
+      "status": "Machine"
+    },
+    {
+      "id": 312504559,
+      "src": "006c308623a6",
+      "ja": "{thinkingA}リー、この騒ぎで今俺たちが何をやらされてるか、見てみろよ。{sadA}あんたが何を経験したにせよ、気の毒に思うぜ。{normalA}ああ、「問題なし」だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312504560,
+      "src": "ce635892b0bf",
+      "ja": "{sadA}忘れてくれ。何でもない。",
+      "status": "Machine"
+    },
+    {
+      "id": 312504561,
+      "src": "0f563d48072b",
+      "ja": "{thinkingA}本当か？",
+      "status": "Machine"
+    },
+    {
+      "id": 312504562,
+      "src": "316a8050318c",
+      "ja": "{normalC}ああ、本当だ。大したことじゃない。",
+      "status": "Machine"
+    },
+    {
+      "id": 312504563,
+      "src": "c147fc90b656",
+      "ja": "{thinkingA}おいおい、あの女に何されたんだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 312504564,
+      "src": "ad75b6375d26",
+      "ja": "{thinkingA}わかったよ。まあ、大したことじゃねえんだろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312504565,
+      "src": "b8ae16b5aabb",
+      "ja": "{angrya}いいかげんにしろよ、相棒。",
+      "status": "Machine"
+    },
+    {
+      "id": 312504566,
+      "src": "aedb5e3c2a87",
+      "ja": "人を殺した。",
+      "status": "Machine"
+    },
+    {
+      "id": 312504576,
+      "src": "e9136c0ef1ec",
+      "ja": "三か月前、俺は刑務所に向かう途中だった。",
+      "status": "Machine"
+    },
+    {
+      "id": 312504587,
+      "src": "7bb8184155cd",
+      "ja": "何でもない。",
+      "status": "Machine"
+    },
+    {
+      "id": 312504594,
+      "src": "9a37b16152b9",
+      "ja": "{disgustA}おっと、{normalA}座って聞いたほうがいいか？",
+      "status": "Machine"
+    },
+    {
+      "id": 312504595,
+      "src": "fc02c9880c48",
+      "ja": "{angryA}茶化すなよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312504596,
+      "src": "70e29015a2e8",
+      "ja": "{normalC}話しておきたいことがある。",
+      "status": "Machine"
+    },
+    {
+      "id": 312504597,
+      "src": "703e48e72ef0",
+      "ja": "{normalC}真面目な話だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312504598,
+      "src": "d8ea39b1213e",
+      "ja": "{thinkingA}ああ、何だ？",
+      "status": "Machine"
+    },
+    {
+      "id": 312504599,
+      "src": "0fbf8e58a59a",
+      "ja": "{thinkingA}一般人をか？",
+      "status": "Machine"
+    },
+    {
+      "id": 312504600,
+      "src": "1911e223cb82",
+      "ja": "{normalB}こうなる前に、{normalC}俺は人を殺した。",
+      "status": "Machine"
+    },
+    {
+      "id": 312504601,
+      "src": "e9887bfcc624",
+      "ja": "{thinkingA}ああ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312504603,
+      "src": "45137ceb6ade",
+      "ja": "{normalA}でも、話してくれて感謝するぜ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312504604,
+      "src": "11a98a609804",
+      "ja": "{angrya}そういうのじゃない。",
+      "status": "Machine"
+    },
+    {
+      "id": 312504605,
+      "src": "e85664c75da7",
+      "ja": "{normalc}もちろんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312504606,
+      "src": "727bd75f9d99",
+      "ja": "{angryb}ダックはあんたのそばにいて安全なのか？",
+      "status": "Machine"
+    },
+    {
+      "id": 312504607,
+      "src": "716845c52cd5",
+      "ja": "{thinkingA}ならいい。だが言っとくぞ。船に乗る人数を絞ることになったら、このことは響いてくるからな。",
+      "status": "Machine"
+    },
+    {
+      "id": 312504608,
+      "src": "ae9c4eb40a66",
+      "ja": "{sada}わかってる。{fearA}あんたと会ったとき黙ってたのは、あの子を連れてたからだ。それで、ほら、心配で……",
+      "status": "Machine"
+    },
+    {
+      "id": 312504609,
+      "src": "21bc6394501a",
+      "ja": "{angryA}いいか、今じゃ俺たちみんな、えげつねえことをやってきた。だが何だ、{thinkingA}あんたは殺し屋か何かだったってのか？",
+      "status": "Machine"
+    },
+    {
+      "id": 312504610,
+      "src": "670ea29f0b23",
+      "ja": "{disgustA}マジだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312504611,
+      "src": "ae2ddf17ec8c",
+      "ja": "{angrya}あんたの過去から、まだ何か出てくるんじゃねえかって心配したほうがいいのか？",
+      "status": "Machine"
+    },
+    {
+      "id": 312504612,
+      "src": "d454b380f6e1",
+      "ja": "{angryA}けんかで男を殺したんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312504613,
+      "src": "3007af3c05aa",
+      "ja": "{angrya}いや。",
+      "status": "Machine"
+    },
+    {
+      "id": 312504614,
+      "src": "60d42028a18e",
+      "ja": "{surprisedA}マジかよ？",
+      "status": "Machine"
+    },
+    {
+      "id": 312504615,
+      "src": "dafe6e633bad",
+      "ja": "{SadA}三か月前、俺は刑務所に向かう途中だった。",
+      "status": "Machine"
+    },
+    {
+      "id": 312504616,
+      "src": "d76d4918e470",
+      "ja": "{angrya}違う。そんなんじゃない。",
+      "status": "Machine"
+    },
+    {
+      "id": 312504617,
+      "src": "1b682e0e998d",
+      "ja": "{angrya}ガキに手を出したんじゃねえだろうな。",
+      "status": "Machine"
+    },
+    {
+      "id": 312504618,
+      "src": "75e6cd977374",
+      "ja": "{thinkinga}ここにはガキが二人いるんでな。",
+      "status": "Machine"
+    },
+    {
+      "id": 312504619,
+      "src": "716845c52cd5",
+      "ja": "{thinkingA}ならいい。だが言っとくぞ。船に乗る人数を絞ることになったら、このことは響いてくるからな。",
+      "status": "Machine"
+    },
+    {
+      "id": 312504620,
+      "src": "1cad5c310165",
+      "ja": "{thinkingA}勝手にしな。",
+      "status": "Machine"
+    },
+    {
+      "id": 312504621,
+      "src": "ce635892b0bf",
+      "ja": "{sadA}忘れてくれ。何でもない。",
+      "status": "Machine"
+    },
+    {
+      "id": 312504622,
+      "src": "01cfc3d09494",
+      "ja": "{ThinkingA}俺の時間を無駄にさせるなよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312504623,
+      "src": "a80a7e37a757",
+      "ja": "{thinkingA}じゃあ、大事な話じゃねえってことか？",
+      "status": "Machine"
+    },
+    {
+      "id": 312504624,
+      "src": "fab99edc458e",
+      "ja": "{angrya}いいかげんにしろってんだよ、クソが。",
+      "status": "Machine"
+    },
+    {
+      "id": 312504625,
+      "src": "39c1dfbc68b9",
+      "ja": "カーチャ、ちょっと話せるか？",
+      "status": "Machine"
+    },
+    {
+      "id": 312504626,
+      "src": "abfeb07062e4",
+      "ja": "{NormalB}ちょっと話があるんだが、いいか？",
+      "status": "Machine"
+    },
+    {
+      "id": 312504627,
+      "src": "f28ab33cbe49",
+      "ja": "{HappyA}ええ。何かあったの？",
+      "status": "Machine"
+    },
+    {
+      "id": 312504628,
+      "src": "bb429d07ea91",
+      "ja": "人を殺したことがある。",
+      "status": "Machine"
+    },
+    {
+      "id": 312504629,
+      "src": "e9136c0ef1ec",
+      "ja": "三か月前、俺は刑務所に向かう途中だった。",
+      "status": "Machine"
+    },
+    {
+      "id": 312504630,
+      "src": "3356356425f1",
+      "ja": "忘れてくれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312504631,
+      "src": "0962faefcd38",
+      "ja": "{NormalB}つまり、人殺しだったってこと？",
+      "status": "Machine"
+    },
+    {
+      "id": 312504632,
+      "src": "e93276931557",
+      "ja": "{NormalB}冷蔵室に閉じ込められてたとき、何があったのか教えて。{ThinkingA}酪農場で。",
+      "status": "Machine"
+    },
+    {
+      "id": 312504633,
+      "src": "3c86e1f88747",
+      "ja": "{ThinkingA}そうしなければ、あなたが殺されてた？",
+      "status": "Machine"
+    },
+    {
+      "id": 312504634,
+      "src": "c4eda383d3eb",
+      "ja": "{AngryA}揉めた末のことだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312504635,
+      "src": "5a2538dfc2d6",
+      "ja": "{SadA}わからない。",
+      "status": "Machine"
+    },
+    {
+      "id": 312504636,
+      "src": "6b5461bf61eb",
+      "ja": "{NormalC}まるでそれが仕事だったみたいな言い方だな。",
+      "status": "Machine"
+    },
+    {
+      "id": 312504637,
+      "src": "9d9bd38d267b",
+      "ja": "それで、詳しくはどういうことなの？",
+      "status": "Machine"
+    },
+    {
+      "id": 312504638,
+      "src": "03b25bed61da",
+      "ja": "わかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 312504639,
+      "src": "218352ae96b7",
+      "ja": "{SadA}リリーと一緒にラリーに心肺蘇生をしてたら、{SadB}ケニーがいきなり割って入って、それをやめさせたんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312504640,
+      "src": "05bc12335e29",
+      "ja": "{SadB}何もかも変わっていくのね。",
+      "status": "Machine"
+    },
+    {
+      "id": 312504641,
+      "src": "083d93934e78",
+      "ja": "{fearA}あの人、何をしたの？",
+      "status": "Machine"
+    },
+    {
+      "id": 312504642,
+      "src": "01356d0b7f2b",
+      "ja": "{SadB}カーチャ……",
+      "status": "Machine"
+    },
+    {
+      "id": 312504643,
+      "src": "40cb936f97cf",
+      "ja": "{SadC}頭を叩き潰したんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312504644,
+      "src": "abf9efcca877",
+      "ja": "{SadA}俺がリリーを押さえて、ケニーが……{SadB}ラリーが起き上がらないようにした。",
+      "status": "Machine"
+    },
+    {
+      "id": 312504646,
+      "src": "40cb936f97cf",
+      "ja": "{SadC}頭を叩き潰したんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312504647,
+      "src": "083d93934e78",
+      "ja": "{fearA}あの人、何をしたの？",
+      "status": "Machine"
+    },
+    {
+      "id": 312504648,
+      "src": "05bc12335e29",
+      "ja": "{SadB}何もかも変わっていくのね。",
+      "status": "Machine"
+    },
+    {
+      "id": 312504649,
+      "src": "01356d0b7f2b",
+      "ja": "{SadB}カーチャ……",
+      "status": "Machine"
+    },
+    {
+      "id": 312504651,
+      "src": "38178a20b470",
+      "ja": "いや。",
+      "status": "Machine"
+    },
+    {
+      "id": 312504652,
+      "src": "a5bfb2b37206",
+      "ja": "{SadA}どうでもいいことだ。{AngryB}ラリーは死んだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312504653,
+      "src": "dcdd65f9f9e0",
+      "ja": "{AngryA}あいつから聞いてないのか？",
+      "status": "Machine"
+    },
+    {
+      "id": 312504654,
+      "src": "7518199d9733",
+      "ja": "{ThinkingA}あなたが殺したの？",
+      "status": "Machine"
+    },
+    {
+      "id": 312504655,
+      "src": "cfb1e9a32ad9",
+      "ja": "{AngryB}誰も知らない。",
+      "status": "Machine"
+    },
+    {
+      "id": 312504656,
+      "src": "7803cc99610a",
+      "ja": "{AngryA}そう、ありがとう。{ThinkingA}聞いてうれしい話じゃないけど、{AngryA}ありがとう。",
+      "status": "Machine"
+    },
+    {
+      "id": 312504657,
+      "src": "cb4be9158c52",
+      "ja": "{ThinkingA}誰も私には何も教えてくれないのね。{AngryA}ほかのみんなは、あなたのことをいつから知ってたの？",
+      "status": "Machine"
+    },
+    {
+      "id": 312504658,
+      "src": "c5b22f97855f",
+      "ja": "{fearB}まあ、何の罪で？\u3000{fearB}学校の先生が、一体どんな問題を起こしたっていうの？",
+      "status": "Machine"
+    },
+    {
+      "id": 312504659,
+      "src": "0f2ea647c208",
+      "ja": "{NormalD}殺人罪だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312504660,
+      "src": "087f45bf4ec7",
+      "ja": "{fearB}どうして？",
+      "status": "Machine"
+    },
+    {
+      "id": 312504661,
+      "src": "10c5a1d69809",
+      "ja": "{NormalB}冷蔵室に閉じ込められてたとき、何があったのか教えて。{AngryA}酪農場で。",
+      "status": "Machine"
+    },
+    {
+      "id": 312504662,
+      "src": "8af32b2dc8f2",
+      "ja": "{SadA}その男と妻が、{SadB}その……",
+      "status": "Machine"
+    },
+    {
+      "id": 312504663,
+      "src": "a6c88cbe1b64",
+      "ja": "{AngryA}まあ、いくらでもな。{AngryA}だが、教師だったこととは関係ない。",
+      "status": "Machine"
+    },
+    {
+      "id": 312504664,
+      "src": "ec22c2b06a65",
+      "ja": "{ThinkingA}もう十分よ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312504666,
+      "src": "dafe6e633bad",
+      "ja": "{SadA}三か月前、俺は刑務所に向かう途中だった。",
+      "status": "Machine"
+    },
+    {
+      "id": 312504667,
+      "src": "b29c39140b0a",
+      "ja": "{normalA}そう。{HappyC}話したくなったら、いつでもどうぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312504668,
+      "src": "37ad17b3dae2",
+      "ja": "{NormalB}大したことじゃないんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312504669,
+      "src": "9cc2006998a0",
+      "ja": "{DisgustA}本当に何でもないの？",
+      "status": "Machine"
+    },
+    {
+      "id": 312504670,
+      "src": "ce635892b0bf",
+      "ja": "{sadA}忘れてくれ。何でもない。",
+      "status": "Machine"
+    },
+    {
+      "id": 312504671,
+      "src": "2ce4547af498",
+      "ja": "{normalA}どうしたの、リー？",
+      "status": "Machine"
+    },
+    {
+      "id": 312504672,
+      "src": "01ff06462f7d",
+      "ja": "{normalC}何を悩んでるの？",
+      "status": "Machine"
+    },
+    {
+      "id": 312504673,
+      "src": "646099addd99",
+      "ja": "{FearA}なんだか心配になってきた。私、もう行くわね。",
+      "status": "Machine"
+    },
+    {
+      "id": 312504674,
+      "src": "529624903159",
+      "ja": "リリーともっとうまくやってくれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312504675,
+      "src": "762f445c420a",
+      "ja": "二人は、ここの全員を信用してるか？",
+      "status": "Machine"
+    },
+    {
+      "id": 312504676,
+      "src": "f9347ac7ed0a",
+      "ja": "{fearA}リリーともっとうまくやってくれ。{angrya}あんたたちで、ちゃんと話をつけないと。",
+      "status": "Machine"
+    },
+    {
+      "id": 312504677,
+      "src": "338fc8ae4da9",
+      "ja": "{normalb}あれだけのことがあったんだ。どこまで話をつけられるかわからねえよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312504678,
+      "src": "7ebd54d6e88f",
+      "ja": "{thinkingA}じゃあ、どうするんだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 312504679,
+      "src": "4d4d2246752f",
+      "ja": "{angrya}いずれ、家族のために一番いいことをしなきゃならねえときが来る。そのときは、そうするまでだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312504680,
+      "src": "1068a6f33841",
+      "ja": "{ThinkingA}まあ、だいたいはな。{NormalA}リリーとはいろいろあるが、信用してねえわけじゃねえ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312504681,
+      "src": "fb2ec4e1d88c",
+      "ja": "{NormalA}ええ、これ以上仲間同士で敵対するわけにはいかないもの。",
+      "status": "Machine"
+    },
+    {
+      "id": 312504682,
+      "src": "9528174858d9",
+      "ja": "{NormalB}二人は、{NormalD}ここの全員を信用してるか？",
+      "status": "Machine"
+    },
+    {
+      "id": 312504683,
+      "src": "8a06055f3efe",
+      "ja": "壊れた懐中電灯のことで何か知らないか？",
+      "status": "Machine"
+    },
+    {
+      "id": 312504684,
+      "src": "122d17e11f36",
+      "ja": "{normalA}この壊れた懐中電灯のことで、何か知らないか？",
+      "status": "Machine"
+    },
+    {
+      "id": 312504685,
+      "src": "9916b08dbccf",
+      "ja": "{thinkingA}クソッ、{fearA}懐中電灯なんて、そういくつもねえってのに。",
+      "status": "Machine"
+    },
+    {
+      "id": 312504686,
+      "src": "cf183319478b",
+      "ja": "{normalC}ああ、困ったもんだ。レンズも電球も割られてる。",
+      "status": "Machine"
+    },
+    {
+      "id": 312504687,
+      "src": "b5c09fc61ba3",
+      "ja": "{NormalA}製氷機のそばで、割れたガラスを見かけたの。{ThinkingA}子どもたちがケガをする前に片づけるつもりだったんだけど、{NormalA}忘れてたわ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312504688,
+      "src": "7f04f67efb83",
+      "ja": "{sadA}ごめんなさい。{normalB}調子はどう、リー？",
+      "status": "Machine"
+    },
+    {
+      "id": 312504689,
+      "src": "895687fe4de9",
+      "ja": "{normalA}やあ、二人とも。調子はどうだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 312504690,
+      "src": "e0ad13521ef8",
+      "ja": "{normalC}大丈夫よ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312504691,
+      "src": "e3adda975276",
+      "ja": "{normalC}ちょっと言い合いしてただけさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312504692,
+      "src": "c7429b8b8391",
+      "ja": "{angryA}今はみんな銃を持ち歩いてるでしょう。正直、それが嫌なの。",
+      "status": "Machine"
+    },
+    {
+      "id": 312504693,
+      "src": "6d652f68b8cc",
+      "ja": "{angryA}そうするしかねえんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312504694,
+      "src": "23689c2bc808",
+      "ja": "{angryA}わかってる。でも、どうしても慣れないの。",
+      "status": "Machine"
+    },
+    {
+      "id": 312504695,
+      "src": "f354e58b248b",
+      "ja": "{normalA}やあ、お二人さん。",
+      "status": "Machine"
+    },
+    {
+      "id": 312504696,
+      "src": "4e875b5c9bf3",
+      "ja": "チョークを見かけなかったか？",
+      "status": "Machine"
+    },
+    {
+      "id": 312504697,
+      "src": "4c0dc3fef8e6",
+      "ja": "{normalA}チョークを見かけなかったか？",
+      "status": "Machine"
+    },
+    {
+      "id": 312504698,
+      "src": "7e84516defdb",
+      "ja": "{HappyC}ふふ、ええ。{HappyA}クレメンタインはあれで絵を描くのが大好きなのよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312504699,
+      "src": "f5c4a856b9e8",
+      "ja": "{NormalA}ごめんなさいね、リー。",
+      "status": "Machine"
+    },
+    {
+      "id": 312504700,
+      "src": "7d9f2b9818e1",
+      "ja": "{normalA}ああ、一本なくなったって、あの子が言ってる。",
+      "status": "Machine"
+    },
+    {
+      "id": 312504701,
+      "src": "aa1a1ffbafe2",
+      "ja": "{normalA}さあな、そいつは知らねえ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312504702,
+      "src": "84973b0ae373",
+      "ja": "{normalA}ああ、そうだよな。あの子と話してみる。",
+      "status": "Machine"
+    },
+    {
+      "id": 312504703,
+      "src": "6cd5d0181265",
+      "ja": "{thinkingA}騒ぎを起こす前に、これをリリーに見せたほうがいいな。",
+      "status": "Machine"
+    },
+    {
+      "id": 312504704,
+      "src": "7ae90613d5d7",
+      "ja": "{NormalB}またあとで話そう。",
+      "status": "Machine"
+    },
+    {
+      "id": 312504705,
+      "src": "2e4af99211cb",
+      "ja": "二人は、なくなった薬のことで何か知らないか？",
+      "status": "Machine"
+    },
+    {
+      "id": 312504706,
+      "src": "91d56ccf4519",
+      "ja": "見つけたものは全部、在庫表で数えてるんでしょう？",
+      "status": "Machine"
+    },
+    {
+      "id": 312504707,
+      "src": "d37903424dab",
+      "ja": "ああ、数も正確だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312504708,
+      "src": "f2f0cccb5e7b",
+      "ja": "じゃあ、何が問題なんだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 312504709,
+      "src": "0938d97c3dad",
+      "ja": "クソッ、物がなくなってるのか？",
+      "status": "Machine"
+    },
+    {
+      "id": 312504710,
+      "src": "1438ebe71a34",
+      "ja": "はっきりとはわからない。",
+      "status": "Machine"
+    },
+    {
+      "id": 312504711,
+      "src": "2e4af99211cb",
+      "ja": "二人は、なくなった薬のことで何か知らないか？",
+      "status": "Machine"
+    },
+    {
+      "id": 312504712,
+      "src": "d2b83ae61d05",
+      "ja": "銃のことだが……",
+      "status": "Machine"
+    },
+    {
+      "id": 312504714,
+      "src": "c495137030e7",
+      "ja": "だが、銃が必要なのは間違いない。",
+      "status": "Machine"
+    },
+    {
+      "id": 312504715,
+      "src": "8bcbbe783b2a",
+      "ja": "あんたまで言い出すなよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312504716,
+      "src": "4d2756501e6c",
+      "ja": "ただ言っておきたかったんだ、カーチャ。銃に抵抗を感じるのは、たぶんいいことだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312504717,
+      "src": "3858d3112b46",
+      "ja": "ありがとう、リー。",
+      "status": "Machine"
+    },
+    {
+      "id": 312504718,
+      "src": "d2b83ae61d05",
+      "ja": "銃のことだが……",
+      "status": "Machine"
+    },
+    {
+      "id": 312504720,
+      "src": "34aa2c716275",
+      "ja": "{NormalA}こんにちは、リー。",
+      "status": "Machine"
+    },
+    {
+      "id": 312504721,
+      "src": "69972e7229c1",
+      "ja": "話す",
+      "status": "Machine"
+    },
+    {
+      "id": 312504722,
+      "src": "09de39883b41",
+      "ja": "懐中電灯を見せる",
+      "status": "Machine"
+    },
+    {
+      "id": 312504723,
+      "src": "e2e744617a06",
+      "ja": "袋を見せる",
+      "status": "Machine"
+    },
+    {
+      "id": 312504724,
+      "src": "05347d2de4c4",
+      "ja": "チョークのことを聞く",
+      "status": "Machine"
+    },
+    {
+      "id": 312504725,
+      "src": "13d7745dfb31",
+      "ja": "人を殺したことがある。ラリーやセント・ジョン家とは違う。ほかの何とも違うんだ。ウォーカーが現れる前のことだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312504726,
+      "src": "13d7745dfb31",
+      "ja": "人を殺したことがある。ラリーやセント・ジョン家とは違う。ほかの何とも違うんだ。ウォーカーが現れる前のことだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312504727,
+      "src": "4fe27cdc2504",
+      "ja": "前にも人を殺したことがある。ウォーカーが現れる前の話だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312504728,
+      "src": "21d7c5062584",
+      "ja": "君はいつも優しい目で俺を見てくれる。俺が有罪判決を受けた重罪犯だと知っても、そうしてくれるだろうか。",
+      "status": "Machine"
+    },
+    {
+      "id": 312504729,
+      "src": "2375a5de03fe",
+      "ja": "\u003C\u003Cid:\u003E\u003E{disgustA}黙ってくれよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312504730,
+      "src": "b9e9e100cf9f",
+      "ja": "\u003C\u003Cid:\u003E\u003E人を殺したことがある。ラリーやセント・ジョン家とは違う。ほかの何とも違うんだ。ウォーカーが現れる前のことだ。",
+      "status": "Machine"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "set": "MenuSeason4",
+  "landb": "ui_stateoftheschool402_english.landb",
+  "entries": [
+    {
+      "id": 396754945,
+      "src": "37eebc068db0",
+      "ja": "^font:GameplayDisplay^^color:white^学校の様子",
+      "status": "Machine"
+    },
+    {
+      "id": 396754947,
+      "src": "a785465f5ef1",
+      "ja": "^glyphScale:.5^^font:MenuBody^^color:white^オマーは^^\n^glyphScale:.75^^font:gameplayDisplay^^color:#f4d942^さらわれた",
+      "status": "Machine"
+    },
+    {
+      "id": 396754951,
+      "src": "2e686365a5fe",
+      "ja": "^font:GameplayDisplay^^glyphScale:.75^^color:#e60000^ロージー\n^^^glyphScale:.5^^font:MenuBody^^color:white^あなたにかまってもらえず、しょげていた。",
+      "status": "Machine"
+    },
+    {
+      "id": 396754952,
+      "src": "4c918ccc4de9",
+      "ja": "^font:GameplayDisplay^^glyphScale:.75^^color:#e60000^ロージー\n^^^glyphScale:.5^^font:MenuBody^^color:white^中庭でなでてもらって、あなたになついた。",
+      "status": "Machine"
+    },
+    {
+      "id": 396754955,
+      "src": "c042ab193c17",
+      "ja": "^glyphScale:.5^^font:MenuBody^^color:white^アシムは^^\n^glyphScale:.75^^font:gameplayDisplay^^color:#f4d942^さらわれた",
+      "status": "Machine"
+    },
+    {
+      "id": 396754961,
+      "src": "7bf55d830c2c",
+      "ja": "^font:GameplayDisplay^^glyphScale:.75^^color:#e60000^ウィリー\n^^^glyphScale:.5^^font:MenuBody^^color:white^略奪者に備える罠に、自分の丸太の罠を選んでもらえて大喜びだった。",
+      "status": "Machine"
+    },
+    {
+      "id": 396754962,
+      "src": "22b4e381cf59",
+      "ja": "^font:GameplayDisplay^^glyphScale:.75^^color:#e60000^ウィリー \n^glyphScale:.5^^font:MenuBody^^color:white^略奪者に備える罠に、自分の罠を選んでもらえず、むくれていた。",
+      "status": "Machine"
+    }
+  ]
+}

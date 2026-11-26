@@ -1,0 +1,613 @@
+{
+  "schema": 1,
+  "set": "WalkingDead101",
+  "landb": "office_clementine_english.landb",
+  "entries": [
+    {
+      "id": 308293633,
+      "src": "20ecfeefcdf1",
+      "ja": "{happyA}その指を見せてごらん。",
+      "status": "Machine"
+    },
+    {
+      "id": 308293634,
+      "src": "561e1574e49d",
+      "ja": "{happyB}何とかできないか見てみよう。",
+      "status": "Machine"
+    },
+    {
+      "id": 308293635,
+      "src": "6930aa0616a0",
+      "ja": "{fearA}痛そうだな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308293636,
+      "src": "99b6921fac3a",
+      "ja": "{fearA}痛かった。",
+      "status": "Machine"
+    },
+    {
+      "id": 308293637,
+      "src": "fa6fbf4fe0cd",
+      "ja": "{sadA}こうすると痛いかい？",
+      "status": "Machine"
+    },
+    {
+      "id": 308293638,
+      "src": "999dd4c88b0a",
+      "ja": "{cryingB}ちょっと。{fearB}そんなに痛くない。",
+      "status": "Machine"
+    },
+    {
+      "id": 308293639,
+      "src": "c790d1a374a2",
+      "ja": "{fearA}本当かい？",
+      "status": "Machine"
+    },
+    {
+      "id": 308293640,
+      "src": "85fec70372b0",
+      "ja": "うん。",
+      "status": "Machine"
+    },
+    {
+      "id": 308293641,
+      "src": "2a5afb918ae2",
+      "ja": "{fearA}指の裏に、けっこうな切り傷があるな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308293642,
+      "src": "413d8095ae69",
+      "ja": "{fearA}そこが一番痛いの。",
+      "status": "Machine"
+    },
+    {
+      "id": 308293643,
+      "src": "6ae1887e7a95",
+      "ja": "{thinkingA}ばんそうこうを貼ったほうがいいな。{normalD}今は、ばい菌が入ったら大ごとになるかもしれない。",
+      "status": "Machine"
+    },
+    {
+      "id": 308293644,
+      "src": "51c63720946e",
+      "ja": "{fearB}どういうこと？",
+      "status": "Machine"
+    },
+    {
+      "id": 308293645,
+      "src": "4bf19621807f",
+      "ja": "{thinkingA}しばらくは、お医者さんに診てもらうのが難しいかもしれないってことさ。{happyB}君には元気いっぱいでいてもらわないとな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308293646,
+      "src": "37e5cae9154c",
+      "ja": "{thinkingA}ここを押したらどうだい？",
+      "status": "Machine"
+    },
+    {
+      "id": 308293647,
+      "src": "1a7ca992f6b2",
+      "ja": "{fearC}痛っ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308293648,
+      "src": "3ee1ddb29cc6",
+      "ja": "{happyA}大きい痛い？\u3000小さい痛い？",
+      "status": "Machine"
+    },
+    {
+      "id": 308293649,
+      "src": "1660dbd32063",
+      "ja": "中くらいの痛い。",
+      "status": "Machine"
+    },
+    {
+      "id": 308293650,
+      "src": "7e2d05d0e3f2",
+      "ja": "{happyB}よし、骨は折れてないな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308293651,
+      "src": "900f095670b2",
+      "ja": "{happyA}この傷にばんそうこうを貼っておこう。",
+      "status": "Machine"
+    },
+    {
+      "id": 308293652,
+      "src": "f9a1addb1603",
+      "ja": "{happyA}うん、お願い。",
+      "status": "Machine"
+    },
+    {
+      "id": 308293653,
+      "src": "184358ef82cd",
+      "ja": "{happyB}平気かい？",
+      "status": "Machine"
+    },
+    {
+      "id": 308293654,
+      "src": "142ad6ed8ede",
+      "ja": "{fearA}大丈夫。",
+      "status": "Machine"
+    },
+    {
+      "id": 308293655,
+      "src": "44a238319143",
+      "ja": "{happyB}別に悪いことじゃないけどな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308293656,
+      "src": "860c8c49511e",
+      "ja": "{happyA}君は、その……あまりおしゃべりじゃないね。",
+      "status": "Machine"
+    },
+    {
+      "id": 308293657,
+      "src": "07fe6e65c472",
+      "ja": "{thinkingA}そっちはどうだい？",
+      "status": "Machine"
+    },
+    {
+      "id": 308293658,
+      "src": "3c82046af013",
+      "ja": "{fearA}大丈夫。まだ痛いけど。",
+      "status": "Machine"
+    },
+    {
+      "id": 308293659,
+      "src": "47296dde6d53",
+      "ja": "みんなは大丈夫そうかい？",
+      "status": "Machine"
+    },
+    {
+      "id": 308293660,
+      "src": "cb3fe2612de5",
+      "ja": "グレンから連絡はあったかい？",
+      "status": "Machine"
+    },
+    {
+      "id": 308293661,
+      "src": "33ec662bc2ea",
+      "ja": "指はどうだい？",
+      "status": "Machine"
+    },
+    {
+      "id": 308293662,
+      "src": "fc6e4a408d56",
+      "ja": "立ち去る",
+      "status": "Machine"
+    },
+    {
+      "id": 308293663,
+      "src": "925f16458870",
+      "ja": "{thinkingB}知ってるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308293664,
+      "src": "f539d5d3588f",
+      "ja": "{fearB}トイレにあの化け物がいたの。{fearA}わたしを捕まえようとしたんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308293665,
+      "src": "c1b024c87c3b",
+      "ja": "この薬局にいて、大丈夫かい？",
+      "status": "Machine"
+    },
+    {
+      "id": 308293666,
+      "src": "ece04e1fdc56",
+      "ja": "{thinkingA}向こうのみんなは、大丈夫そうに見えるかい？",
+      "status": "Machine"
+    },
+    {
+      "id": 308293667,
+      "src": "0142d3a3e129",
+      "ja": "うん。",
+      "status": "Machine"
+    },
+    {
+      "id": 308293668,
+      "src": "06ead2439e4c",
+      "ja": "{happyB}うん。{thinkingA}{fearA}あ、でも、病気のおじさんは違うかも。",
+      "status": "Machine"
+    },
+    {
+      "id": 308293669,
+      "src": "6fe141442e7f",
+      "ja": "{thinkingA}そうだな。あの人の様子は見ておくよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308293671,
+      "src": "d9583aa9e0cd",
+      "ja": "{fearA}でも、やっつけてくれたよね。",
+      "status": "Machine"
+    },
+    {
+      "id": 308293672,
+      "src": "598213c32829",
+      "ja": "{happyA}ああ、やっつけたよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308293673,
+      "src": "9a6aaee8c7f1",
+      "ja": "{thinkingA}もっとやっつけてくれる？",
+      "status": "Machine"
+    },
+    {
+      "id": 308293674,
+      "src": "f0605f7e7060",
+      "ja": "{thinkingA}まあ、わざわざ探しに行くつもりはないけどな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308293675,
+      "src": "f01e5fd25dd3",
+      "ja": "{thinkingA}危ないのをやっつけてってこと。",
+      "status": "Machine"
+    },
+    {
+      "id": 308293676,
+      "src": "8230745c4494",
+      "ja": "{thinkingA}できるだけそうするよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308293677,
+      "src": "7876e4774e08",
+      "ja": "{happyB}よかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 308293678,
+      "src": "0c00dce04fc1",
+      "ja": "{cryingA}怖かった。",
+      "status": "Machine"
+    },
+    {
+      "id": 308293679,
+      "src": "9dfbdc151b68",
+      "ja": "{sadA}ああ、俺は……離れたところにいたからな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308293680,
+      "src": "a9a9ff68d9eb",
+      "ja": "{fearA}あの女の人が助けてくれたの。",
+      "status": "Machine"
+    },
+    {
+      "id": 308293681,
+      "src": "837216e8b660",
+      "ja": "{sadA}助けてもらえてよかったよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308293682,
+      "src": "1b15b148375e",
+      "ja": "{sadB}今度はもっと近くにいてくれる？\u3000そんなに遠くにいないように……",
+      "status": "Machine"
+    },
+    {
+      "id": 308293683,
+      "src": "04162b0663fa",
+      "ja": "{sadA}{happyA}できるだけそうするよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308293684,
+      "src": "9415df5bf864",
+      "ja": "{fearB}{happyB}よかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 308293685,
+      "src": "ac032088af09",
+      "ja": "{thinkingA}グレンから連絡はあったかい？",
+      "status": "Machine"
+    },
+    {
+      "id": 308293686,
+      "src": "7751d70a1f4e",
+      "ja": "{thinkingA}しばらく、ないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308293687,
+      "src": "2b2a90c19288",
+      "ja": "{happyA}指はどうだい？",
+      "status": "Machine"
+    },
+    {
+      "id": 308293688,
+      "src": "c105e518540d",
+      "ja": "{happyB}大丈夫。手当てしてくれてありがとう。",
+      "status": "Machine"
+    },
+    {
+      "id": 308293689,
+      "src": "28268ae9e0f8",
+      "ja": "{thinkingB}もう少し、あたりを調べてくるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308293690,
+      "src": "bcef88af78cb",
+      "ja": "{happyB}うん。",
+      "status": "Machine"
+    },
+    {
+      "id": 308293691,
+      "src": "6783484e6369",
+      "ja": "{fearA}うん。",
+      "status": "Machine"
+    },
+    {
+      "id": 308293692,
+      "src": "78818baffac3",
+      "ja": "{sadA}中くらいの痛い。",
+      "status": "Machine"
+    },
+    {
+      "id": 308293693,
+      "src": "47296dde6d53",
+      "ja": "みんなは大丈夫そうかい？",
+      "status": "Machine"
+    },
+    {
+      "id": 308293694,
+      "src": "ece04e1fdc56",
+      "ja": "{thinkingA}向こうのみんなは、大丈夫そうに見えるかい？",
+      "status": "Machine"
+    },
+    {
+      "id": 308293695,
+      "src": "5a7e76331631",
+      "ja": "{happyB}うん。{thinkingA}{fearA}病気のおじさんは違うかも。",
+      "status": "Machine"
+    },
+    {
+      "id": 308293696,
+      "src": "6fe141442e7f",
+      "ja": "{thinkingA}そうだな。あの人の様子は見ておくよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308293697,
+      "src": "e8290dba164c",
+      "ja": "{fearB}トイレに死んだ怪物がいたの。{fearA}わたしを捕まえようとしたんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308293698,
+      "src": "925f16458870",
+      "ja": "{thinkingB}知ってるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308293700,
+      "src": "d9583aa9e0cd",
+      "ja": "{fearA}でも、やっつけてくれたよね。",
+      "status": "Machine"
+    },
+    {
+      "id": 308293701,
+      "src": "598213c32829",
+      "ja": "{happyA}ああ、やっつけたよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308293702,
+      "src": "9a6aaee8c7f1",
+      "ja": "{thinkingA}もっとやっつけてくれる？",
+      "status": "Machine"
+    },
+    {
+      "id": 308293703,
+      "src": "4b9797ae0fea",
+      "ja": "{thinkingA}まあ、わざわざ探しに行く気は……",
+      "status": "Machine"
+    },
+    {
+      "id": 308293704,
+      "src": "f01e5fd25dd3",
+      "ja": "{thinkingA}危ないのをやっつけてってこと。",
+      "status": "Machine"
+    },
+    {
+      "id": 308293705,
+      "src": "8230745c4494",
+      "ja": "{thinkingA}できるだけそうするよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308293706,
+      "src": "7876e4774e08",
+      "ja": "{happyB}よかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 308293707,
+      "src": "0c00dce04fc1",
+      "ja": "{cryingA}怖かった。",
+      "status": "Machine"
+    },
+    {
+      "id": 308293708,
+      "src": "8c7ad5b77b0d",
+      "ja": "{sadA}ああ、離れたところにいたからな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308293709,
+      "src": "a9a9ff68d9eb",
+      "ja": "{fearA}あの女の人が助けてくれたの。",
+      "status": "Machine"
+    },
+    {
+      "id": 308293710,
+      "src": "837216e8b660",
+      "ja": "{sadA}助けてもらえてよかったよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308293711,
+      "src": "1b15b148375e",
+      "ja": "{sadB}今度はもっと近くにいてくれる？\u3000そんなに遠くにいないように……",
+      "status": "Machine"
+    },
+    {
+      "id": 308293712,
+      "src": "04162b0663fa",
+      "ja": "{sadA}{happyA}できるだけそうするよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308293713,
+      "src": "03115885c9a3",
+      "ja": "{fearB}{happyB}よかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 308293714,
+      "src": "cb3fe2612de5",
+      "ja": "グレンから連絡はあったかい？",
+      "status": "Machine"
+    },
+    {
+      "id": 308293715,
+      "src": "ac032088af09",
+      "ja": "{thinkingA}グレンから連絡はあったかい？",
+      "status": "Machine"
+    },
+    {
+      "id": 308293716,
+      "src": "7751d70a1f4e",
+      "ja": "{thinkingA}しばらく、ないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308293717,
+      "src": "33ec662bc2ea",
+      "ja": "指はどうだい？",
+      "status": "Machine"
+    },
+    {
+      "id": 308293718,
+      "src": "2b2a90c19288",
+      "ja": "{happyA}指はどうだい？",
+      "status": "Machine"
+    },
+    {
+      "id": 308293719,
+      "src": "c105e518540d",
+      "ja": "{happyB}大丈夫。手当てしてくれてありがとう。",
+      "status": "Machine"
+    },
+    {
+      "id": 308293720,
+      "src": "fc6e4a408d56",
+      "ja": "立ち去る",
+      "status": "Machine"
+    },
+    {
+      "id": 308293721,
+      "src": "28268ae9e0f8",
+      "ja": "{thinkingB}もう少し、あたりを調べてくるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308293722,
+      "src": "bcef88af78cb",
+      "ja": "{happyB}うん。",
+      "status": "Machine"
+    },
+    {
+      "id": 308293723,
+      "src": "c1f2507e1915",
+      "ja": "指を調べる",
+      "status": "Machine"
+    },
+    {
+      "id": 308293724,
+      "src": "0e71303b4bba",
+      "ja": "見る",
+      "status": "Machine"
+    },
+    {
+      "id": 308293725,
+      "src": "69972e7229c1",
+      "ja": "話す",
+      "status": "Machine"
+    },
+    {
+      "id": 308293726,
+      "src": "37fa3a1e818d",
+      "ja": "ばんそうこうを貼る",
+      "status": "Machine"
+    },
+    {
+      "id": 308293727,
+      "src": "44477c48dda4",
+      "ja": "引っぱる",
+      "status": "Machine"
+    },
+    {
+      "id": 308293728,
+      "src": "e0723a86a5b9",
+      "ja": "よく見る",
+      "status": "Machine"
+    },
+    {
+      "id": 308293729,
+      "src": "3dc3119be704",
+      "ja": "押す",
+      "status": "Machine"
+    },
+    {
+      "id": 308293730,
+      "src": "37fa3a1e818d",
+      "ja": "ばんそうこうを貼る",
+      "status": "Machine"
+    },
+    {
+      "id": 308293731,
+      "src": "d17d84a60499",
+      "ja": "終了",
+      "status": "Machine"
+    },
+    {
+      "id": 308293732,
+      "src": "142ad6ed8ede",
+      "ja": "{fearA}大丈夫。",
+      "status": "Machine"
+    },
+    {
+      "id": 308293733,
+      "src": "184358ef82cd",
+      "ja": "{happyB}平気かい？",
+      "status": "Machine"
+    },
+    {
+      "id": 308293734,
+      "src": "860c8c49511e",
+      "ja": "{happyA}君は、その……あまりおしゃべりじゃないね。",
+      "status": "Machine"
+    },
+    {
+      "id": 308293735,
+      "src": "44a238319143",
+      "ja": "{happyB}別に悪いことじゃないけどな。",
+      "status": "Machine"
+    }
+  ]
+}

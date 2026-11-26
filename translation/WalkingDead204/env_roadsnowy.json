@@ -1,0 +1,1195 @@
+{
+  "schema": 1,
+  "set": "WalkingDead204",
+  "landb": "env_roadsnowy_english.landb",
+  "entries": [
+    {
+      "id": 359006213,
+      "src": "d096838e936b",
+      "ja": "{SadB}{Body-C}レベッカはへとへとなんだ。みんなそうだけどな。",
+      "status": "Machine"
+    },
+    {
+      "id": 359006219,
+      "src": "327bf2410148",
+      "ja": "{SadC}{Body-B}まだ行けるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359006291,
+      "src": "4385c43c592e",
+      "ja": "{SadC}{Body-A}レベッカ。赤ん坊は俺が預かる。",
+      "status": "Machine"
+    },
+    {
+      "id": 359006292,
+      "src": "705b98cfe936",
+      "ja": "{SurpriseA}{Body-A}あっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 359006293,
+      "src": "e2b8e4df4bbd",
+      "ja": "{SadC}{Body-A}この子は大丈夫。あたしが抱いてるから。",
+      "status": "Machine"
+    },
+    {
+      "id": 359006295,
+      "src": "ec17db6dde74",
+      "ja": "{SadC}{Body-C}こっちに、座れるところがあるぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359006718,
+      "src": "2f28e72a8bb8",
+      "ja": "{FearB}{Body-A}大丈夫？",
+      "status": "Machine"
+    },
+    {
+      "id": 359006773,
+      "src": "a9d1dfe81662",
+      "ja": "{SadB}{Body-A}いや、あんたは少し休んでな。{SadC}この子は俺が見てる。",
+      "status": "Machine"
+    },
+    {
+      "id": 359006775,
+      "src": "f4c9ba7b3e9c",
+      "ja": "{DisgustB}{Body-C}じっとしてりゃよかったんだ。レベッカの具合がよくなるまで、動かなきゃよかったんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359006776,
+      "src": "640170e17675",
+      "ja": "{DisgustA}{Body-A}ぐずぐず待ってねえで、すぐに出りゃよかったんだ。そうすりゃ何日も前に、もっと食い物を見つけて、暖かいところにいられた。",
+      "status": "Machine"
+    },
+    {
+      "id": 359006777,
+      "src": "195b240a3c8c",
+      "ja": "{AngryB}{Body-C}俺たちは正しいことをしたんだ。{AngryA}とても動ける体じゃなかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 359006778,
+      "src": "b434e4ba90c5",
+      "ja": "{AngryB}{Body-A}今のほうがひでえじゃねえか！",
+      "status": "Machine"
+    },
+    {
+      "id": 359006779,
+      "src": "fb7d2441a69d",
+      "ja": "{AngryA}{Body-A}あそこにいたって、よくなるわけがなかったんだ。食い物を見つけて、暖かいところに連れていかなきゃならねえ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359006780,
+      "src": "15f784088b6b",
+      "ja": "{AngryA}{Body-C}ここが暖かいところに見えるか？",
+      "status": "Machine"
+    },
+    {
+      "id": 359006781,
+      "src": "9b152a06a14a",
+      "ja": "{AngryA}{Body-A}みんな、踏ん張れ。日が暮れる前にあの町に着きてえなら、歩き続けるしかねえ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359006782,
+      "src": "3ed4b5b9d2a3",
+      "ja": "{SadB}{Body-C}今ならまだ引き返せる。",
+      "status": "Machine"
+    },
+    {
+      "id": 359006783,
+      "src": "9145f2f4a87f",
+      "ja": "{DisgustA}{Body-A}それはなしだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359006784,
+      "src": "6f62d668285c",
+      "ja": "{AngryC}{Body-C}あんたは人の話を聞きもしねえ。{AngryB}命令をわめき散らしてばっかりだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359006785,
+      "src": "9fbcf78beef6",
+      "ja": "{AngryA}{Body-A}やらなきゃならねえことをやってるだけだ。いつもどおりな。",
+      "status": "Machine"
+    },
+    {
+      "id": 359006786,
+      "src": "beb31e350363",
+      "ja": "{DisgustA}みんなを死なせねえためだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359006787,
+      "src": "a98de21e43c4",
+      "ja": "{SadB}{Body-C}もうちょっと肩の力を抜けよ、な？\u3000みんなに無理させすぎだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359006789,
+      "src": "5d4a44928dac",
+      "ja": "{FearA}{Body-A}言い争っても何にもならないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359006790,
+      "src": "14deb2da36df",
+      "ja": "{SadA}{Body-A}ケニーの言うとおりだよ。先に進まなきゃ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359006791,
+      "src": "25311c798c9d",
+      "ja": "{SadA}{Body-A}ルークの言うとおりだよ。みんな疲れてる。",
+      "status": "Machine"
+    },
+    {
+      "id": 359006795,
+      "src": "efd72fcf821a",
+      "ja": "{AngryC}{Body-C}引っ込んでろ、ケニー。{AngryB}レベッカは、赤ん坊を渡したくないって言ってるんだ。{AngryA}変な真似はよせよ、な？",
+      "status": "Machine"
+    },
+    {
+      "id": 359006796,
+      "src": "0cf01bdc79e8",
+      "ja": "{AngryA}{Body-A}ケニーの赤ちゃんじゃないでしょ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359006797,
+      "src": "db85d791d788",
+      "ja": "{FearA}{Body-A}手を貸そうとしただけだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359006798,
+      "src": "52eccd8c994d",
+      "ja": "{AngryC}{Body-A}変な真似なんか{AngryB}してねえよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359006799,
+      "src": "b3d854c16ace",
+      "ja": "{AngryB}{Body-A}いや、してるさ。ちょっとな。",
+      "status": "Machine"
+    },
+    {
+      "id": 359006800,
+      "src": "a4c62f42c728",
+      "ja": "{DisgustA}それも、今に始まったことじゃねえ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359006801,
+      "src": "cda21464202e",
+      "ja": "{AngryB}{Body-A}ケニーは、ちゃんとわかってやってるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359006802,
+      "src": "c1e347f71463",
+      "ja": "{AngryA}{Body-A}お父さんだったこともあるんだから。",
+      "status": "Machine"
+    },
+    {
+      "id": 359006803,
+      "src": "83785fdbb136",
+      "ja": "{AngryA}{Body-A}俺が心配してるのは、そこじゃねえ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359006804,
+      "src": "7c177c531e6f",
+      "ja": "{FearA}{Body-A}ルークの言うこと、聞いたほうがいいよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359006806,
+      "src": "688176373647",
+      "ja": "{SadA}{Body-A}決めるのはレベッカだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359006808,
+      "src": "238fc14795fb",
+      "ja": "{DisgustA}{Body-A}そうカッカすんなって。手を貸そうとしただけだろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359006809,
+      "src": "c62ad5fe0b79",
+      "ja": "{AngryA}{Body-A}どいつもこいつも、まったく神経質すぎるぜ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359006810,
+      "src": "56b0b49dcff3",
+      "ja": "{FearB}{Body-A}アルヴォ？",
+      "status": "Machine"
+    },
+    {
+      "id": 359006811,
+      "src": "c0a3a6fc54c3",
+      "ja": "{DisgustA}{Body-A}アルヴォ？",
+      "status": "Machine"
+    },
+    {
+      "id": 359006813,
+      "src": "6d034a067b3e",
+      "ja": "{FearA}{Body-A}おーい！？",
+      "status": "Machine"
+    },
+    {
+      "id": 359006815,
+      "src": "7fcde8184584",
+      "ja": "{FearA}{Body-A}あいつが例の奴か？",
+      "status": "Machine"
+    },
+    {
+      "id": 359006818,
+      "src": "25cb7fcf499b",
+      "ja": "{FearB}{Body-C}どういうことだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 359006819,
+      "src": "53aa6f505d50",
+      "ja": "{ThinkingA}{Body-A}大して強そうには見えないけどね。",
+      "status": "Machine"
+    },
+    {
+      "id": 359006821,
+      "src": "0791adde59f0",
+      "ja": "{AngryB}そういう問題じゃねえ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359006822,
+      "src": "5c1c34c870aa",
+      "ja": "{FearA}{Body-A}信用できない。それに、わたしたちのこと怒ってるかも。",
+      "status": "Machine"
+    },
+    {
+      "id": 359006823,
+      "src": "1751b2ca560a",
+      "ja": "{AngryA}{Body-A}なんか、おかしいよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359006824,
+      "src": "b5ea4897cd98",
+      "ja": "{AngryA}{Body-A}助けてあげようよ。ちょっと借りもあるし。",
+      "status": "Machine"
+    },
+    {
+      "id": 359006826,
+      "src": "84010a3f9b51",
+      "ja": "{AngryB}{Body-A}みんな、油断するな！",
+      "status": "Machine"
+    },
+    {
+      "id": 359006827,
+      "src": "831a8cf65446",
+      "ja": "{ThinkingA}{Body-A}こんにちは！\u3000君は、クレメンタイン。",
+      "status": "Machine"
+    },
+    {
+      "id": 359006828,
+      "src": "cdc561848acb",
+      "ja": "{ThinkingA}{Body-A}どういうことだ、兄ちゃん？\u3000仲間がいるのか？\u3000{AngryA}どこにいる？",
+      "status": "Machine"
+    },
+    {
+      "id": 359006829,
+      "src": "1d7bd9c15a4b",
+      "ja": "{SadA}{Body-A}僕の仲間たちだ。安全のために隠れてる。{AngryA}でも、君のこと、知ってる。{AngryB}君は、クレメンタイン。",
+      "status": "Machine"
+    },
+    {
+      "id": 359006830,
+      "src": "af36879e2b3e",
+      "ja": "{ThinkingA}{Body-C}へえ。そうか。",
+      "status": "Machine"
+    },
+    {
+      "id": 359006831,
+      "src": "c226db6e12d9",
+      "ja": "{SadB}{Body-A}前とは違って、今度は助けてくれるといいな。{SadA}{Body-A}君たちみんなで、手を貸してほしい。",
+      "status": "Machine"
+    },
+    {
+      "id": 359006832,
+      "src": "f60de65154e7",
+      "ja": "{FearA}{Body-A}こんにちは、アルヴォ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359006833,
+      "src": "e9acb22b23bc",
+      "ja": "{ThinkingA}{Body-A}この人たち、君の仲間？",
+      "status": "Machine"
+    },
+    {
+      "id": 359006834,
+      "src": "58117ac47491",
+      "ja": "{DisgustB}{Body-A}要るのは……その、傷に巻く――包帯。包帯が要る。",
+      "status": "Machine"
+    },
+    {
+      "id": 359006835,
+      "src": "0d246186578c",
+      "ja": "{AngryA}{Body-A}ケガしてるの？",
+      "status": "Machine"
+    },
+    {
+      "id": 359006836,
+      "src": "30d6e9a5cec4",
+      "ja": "{NormalA}{Body-A}してない。",
+      "status": "Machine"
+    },
+    {
+      "id": 359006842,
+      "src": "f63977915892",
+      "ja": "何がおかしいの？",
+      "status": "Machine"
+    },
+    {
+      "id": 359006843,
+      "src": "74fd4023b4c9",
+      "ja": "あの人、何て言ったの？",
+      "status": "Machine"
+    },
+    {
+      "id": 359006849,
+      "src": "948ddc305937",
+      "ja": "{AngryA}{Body-A}何がそんなにおかしいの？\u3000なんで笑ったの？",
+      "status": "Machine"
+    },
+    {
+      "id": 359006850,
+      "src": "5c33df4c733a",
+      "ja": "{FearB}{Body-A}仲間の人、何て言ったの？",
+      "status": "Machine"
+    },
+    {
+      "id": 359006852,
+      "src": "b1bd9cd4faeb",
+      "ja": "{FearB}{Body-A}もめごとは起こしたくないの。",
+      "status": "Machine"
+    },
+    {
+      "id": 359006857,
+      "src": "52c6a4f68307",
+      "ja": "何が要るの？",
+      "status": "Machine"
+    },
+    {
+      "id": 359006858,
+      "src": "e7890dcc048d",
+      "ja": "この前はごめんなさい。",
+      "status": "Machine"
+    },
+    {
+      "id": 359006859,
+      "src": "27e30a3da242",
+      "ja": "お姉さんの具合は？",
+      "status": "Machine"
+    },
+    {
+      "id": 359006860,
+      "src": "c0f3926ebfef",
+      "ja": "{NormalA}{Body-A}うん。",
+      "status": "Machine"
+    },
+    {
+      "id": 359006861,
+      "src": "f4979c4e92a4",
+      "ja": "{SadB}{Body-A}この前はごめんなさい。",
+      "status": "Machine"
+    },
+    {
+      "id": 359006862,
+      "src": "e0b78f22522d",
+      "ja": "{SadA}{Body-A}何が要るの？\u3000どうしたら力になれる？",
+      "status": "Machine"
+    },
+    {
+      "id": 359006863,
+      "src": "5bac9d4f9c14",
+      "ja": "{DisgustA}{Body-A}一体何が望みだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 359006864,
+      "src": "b55992ad91a0",
+      "ja": "{FearA}{Body-A}俺たちに何ができる？",
+      "status": "Machine"
+    },
+    {
+      "id": 359006866,
+      "src": "ef32afa29b82",
+      "ja": "{FearB}{Body-C}クソッ！",
+      "status": "Machine"
+    },
+    {
+      "id": 359006867,
+      "src": "13a9ed718377",
+      "ja": "{FearB}{Body-C}クソったれ！",
+      "status": "Machine"
+    },
+    {
+      "id": 359006868,
+      "src": "ef70c9a35124",
+      "ja": "{AngryC}{Body-AimAK}銃を捨てろ！",
+      "status": "Machine"
+    },
+    {
+      "id": 359006869,
+      "src": "bfd8e5e7ef6d",
+      "ja": "{ThinkingA}{Body-A}一人で来たわけじゃねえよな？",
+      "status": "Machine"
+    },
+    {
+      "id": 359006870,
+      "src": "8af162ad4f29",
+      "ja": "{AngryC}{Body-A}何だ、こりゃ？",
+      "status": "Machine"
+    },
+    {
+      "id": 359006871,
+      "src": "842a3bad255f",
+      "ja": "{FearC}{Body-C}おい、おい、ちょっと待てよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359006872,
+      "src": "1392b42156e7",
+      "ja": "{FearB}{Body-C}誰も熱くなるなよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359006873,
+      "src": "5f99f41c1975",
+      "ja": "{FearC}{Body-A}わたしが取ったのは、薬だけだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359006874,
+      "src": "f7962ce4633c",
+      "ja": "{SadA}{Body-A}ほかの物を取ったのはジェーンで、わたしたちじゃない！\u3000{FearB}わたしたちに仕返ししなくていいでしょ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359006875,
+      "src": "88616fe18f87",
+      "ja": "{FearB}{Body-A}物を取ったのはわたしじゃない、ジェーンだよ！\u3000{FearA}わたしたちの誰でもない。",
+      "status": "Machine"
+    },
+    {
+      "id": 359006877,
+      "src": "24218f90e748",
+      "ja": "{AngryA}あの女、どこに隠れてる？",
+      "status": "Machine"
+    },
+    {
+      "id": 359006878,
+      "src": "f521f1d2c96d",
+      "ja": "{AngryB}どういうこと？",
+      "status": "Machine"
+    },
+    {
+      "id": 359006879,
+      "src": "5e7d3fa7002a",
+      "ja": "{DisgustA}{Body-A}一緒にいた女の人が、見えない。",
+      "status": "Machine"
+    },
+    {
+      "id": 359006880,
+      "src": "5081c86a9368",
+      "ja": "{FearA}\\\u003Cロシア語\\\u003E",
+      "status": "Machine"
+    },
+    {
+      "id": 359006882,
+      "src": "27c5510d9ef9",
+      "ja": "{FearB}{Body-A}わからない。どこにいるかわからないよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 359006883,
+      "src": "4ba6548b5ecd",
+      "ja": "{FearB}{Body-A}もういないよ！\u3000出ていったの。",
+      "status": "Machine"
+    },
+    {
+      "id": 359006884,
+      "src": "5139caf4b4a4",
+      "ja": "{AngryB}{Body-A}近くにいるよ。心配しないで。",
+      "status": "Machine"
+    },
+    {
+      "id": 359006885,
+      "src": "c04bd2897239",
+      "ja": "{FearB}{Body-A}おい、おい、おい！",
+      "status": "Machine"
+    },
+    {
+      "id": 359006890,
+      "src": "5b92579bf233",
+      "ja": "{FearA}{Body-A}何とか話をつけられないかな。",
+      "status": "Machine"
+    },
+    {
+      "id": 359006891,
+      "src": "297e39a688f9",
+      "ja": "{FearA}{Body-A}何を渡せばいいの？",
+      "status": "Machine"
+    },
+    {
+      "id": 359006894,
+      "src": "677cd31ca9e1",
+      "ja": "{FearB}{Body-A}取られた物の代わりに、同じくらいいい物をあげる。",
+      "status": "Machine"
+    },
+    {
+      "id": 359006895,
+      "src": "8f81ec45112e",
+      "ja": "{FearB}{Body-A}ねえ、取られた物の倍を、わたしたちの持ち物から渡すから。",
+      "status": "Machine"
+    },
+    {
+      "id": 359006901,
+      "src": "c6088de6599b",
+      "ja": "{AngryB}{Body-A}だめ。わたしたちから、何も持っていかせない。",
+      "status": "Machine"
+    },
+    {
+      "id": 359006906,
+      "src": "f6b17b44dc2b",
+      "ja": "{AngryC}{Body-A}今すぐ捨てろ、さもねえとこいつをぶっ殺すぞ！\u3000本気だ！\u3000捨てろ！\u3000捨てろ！\u3000動くんじゃ……動くな！\u3000動くなっつってんだろ！",
+      "status": "Machine"
+    },
+    {
+      "id": 359006907,
+      "src": "95bf354de8d0",
+      "ja": "{FearB}{Body-C}みんな、落ち着け！\u3000こんなことにならなくたっていいだろ！\u3000撃つな！\u3000待て！\u3000いいか、こんなことしたくねえが、そっちがその気ならやるぞ！\u3000やらせんなよ！\u3000俺を見ろ！\u3000聞こえてるか？\u3000いざとなりゃ殺すからな！",
+      "status": "Machine"
+    },
+    {
+      "id": 359006908,
+      "src": "16eb062f3370",
+      "ja": "{AngryB}{Body-A}そこのあんた！\u3000妙な真似すんじゃないよ、クソ野郎！\u3000腕はあたしのほうが上だからね！\u3000まばたきする間に二人とも撃ち倒してやる！",
+      "status": "Machine"
+    },
+    {
+      "id": 359006909,
+      "src": "458ac63b9922",
+      "ja": "{FearB}{Body-C}ケニー、よせ！\u3000殺すな！\u3000なあ、あんたらもバカじゃなさそうだ、ちょっと……よく考えようぜ！\u3000誰もばかな真似をしなけりゃ、何とか話はつく、な？",
+      "status": "Machine"
+    },
+    {
+      "id": 359006913,
+      "src": "bc1f6c8a461d",
+      "ja": "{FearA}{Body-A}うわっ、クソッ！\u3000\\\u003Cロシア語\\\u003E",
+      "status": "Machine"
+    },
+    {
+      "id": 359006914,
+      "src": "06ca3e0754f8",
+      "ja": "{FearCX}{Body-C}よせ！",
+      "status": "Machine"
+    },
+    {
+      "id": 359006915,
+      "src": "cf424dbee632",
+      "ja": "{FearC}{Body-A}助けて！",
+      "status": "Machine"
+    },
+    {
+      "id": 359006916,
+      "src": "d4c8b0be1cf1",
+      "ja": "{FearC}レベッカ、だめ！",
+      "status": "Machine"
+    },
+    {
+      "id": 359006919,
+      "src": "4fce5be16ada",
+      "ja": "{SadA}{Body-A}こんにちは。君の名前は、クレメンタイン、だね？",
+      "status": "Machine"
+    },
+    {
+      "id": 359006921,
+      "src": "78a265b90f06",
+      "ja": "{AngryC}{Body-A}疲れてるのはわかってる。{AngryB}だが、待ってたってひどくなるだけだ。{DisgustA}ゆうべは、お前もそう言ってたじゃねえか。",
+      "status": "Machine"
+    },
+    {
+      "id": 359006922,
+      "src": "07bcc1357fa3",
+      "ja": "{AngryC}{Body-A}なんでまたルークの肩を持つんだ？\u3000{AngryB}そもそも、こんなところにいるべきじゃねえんだ。{AngryA}何日も前に、もっとましな寝ぐらに着けてたのによ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359006923,
+      "src": "b2cf01d87fe6",
+      "ja": "{DisgustA}お前ならそう言うと思ったよ。ゆうべはケニーに賛成してたもんな。",
+      "status": "Machine"
+    },
+    {
+      "id": 359006924,
+      "src": "e8859027d0d8",
+      "ja": "{DisgustB}{Body-C}ああ、まあな。",
+      "status": "Machine"
+    },
+    {
+      "id": 359006925,
+      "src": "03d03053b469",
+      "ja": "{FearA}{Body-C}でも、あれだけ待ったのは正しかったんだ。{AngryA}忘れるなよ、お前も賛成したんだからな。",
+      "status": "Machine"
+    },
+    {
+      "id": 359006929,
+      "src": "96b98debf267",
+      "ja": "{DisgustA}{Body-A}ありがとよ、クレム。{AngryA}お前がわかってくれてうれしいぜ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359006931,
+      "src": "41e03952e62a",
+      "ja": "{AngryA}{Body-A}忘れるなよ。できるだけ早く出発するべきだって、ゆうべお前も賛成したんだぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359006932,
+      "src": "bca9437ceed7",
+      "ja": "{AngryA}{Body-C}でも忘れるなよ。野営地を出るのは今日まで待とうって、お前も賛成したよな。",
+      "status": "Machine"
+    },
+    {
+      "id": 359006934,
+      "src": "8cf576d66925",
+      "ja": "先に進まなきゃ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359006935,
+      "src": "48be27b12c65",
+      "ja": "みんな疲れてる。",
+      "status": "Machine"
+    },
+    {
+      "id": 359006936,
+      "src": "828299384a1c",
+      "ja": "ケニーの赤ちゃんじゃないでしょ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359006939,
+      "src": "e5db94e97169",
+      "ja": "助けてあげようよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359006940,
+      "src": "51e184fd39a8",
+      "ja": "信用できない。",
+      "status": "Machine"
+    },
+    {
+      "id": 359006941,
+      "src": "703334243780",
+      "ja": "病気のお姉さんがいるんだと思う……",
+      "status": "Machine"
+    },
+    {
+      "id": 359006942,
+      "src": "e4d67fb26b7c",
+      "ja": "何とか話をつけよう。",
+      "status": "Machine"
+    },
+    {
+      "id": 359006943,
+      "src": "e04862ae965a",
+      "ja": "何も持っていかせない。",
+      "status": "Machine"
+    },
+    {
+      "id": 359006944,
+      "src": "c81fee9300a4",
+      "ja": "でも、薬を取っただけ……",
+      "status": "Machine"
+    },
+    {
+      "id": 359006945,
+      "src": "e03978632061",
+      "ja": "盗んだのはジェーン、わたしじゃない！",
+      "status": "Machine"
+    },
+    {
+      "id": 359006946,
+      "src": "3e17dbf90bd4",
+      "ja": "何が欲しいの？",
+      "status": "Machine"
+    },
+    {
+      "id": 359006947,
+      "src": "bd8983d21498",
+      "ja": "なくした分は埋め合わせる。",
+      "status": "Machine"
+    },
+    {
+      "id": 359006948,
+      "src": "cd2e5cc41b0b",
+      "ja": "なくした分の倍を渡す。",
+      "status": "Machine"
+    },
+    {
+      "id": 359006949,
+      "src": "015d2b15049e",
+      "ja": "わからない。",
+      "status": "Machine"
+    },
+    {
+      "id": 359006950,
+      "src": "e875655ccf7d",
+      "ja": "もういない。",
+      "status": "Machine"
+    },
+    {
+      "id": 359006951,
+      "src": "3e4eb068dee8",
+      "ja": "近くにいるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359006953,
+      "src": "e9c9a5f975e2",
+      "ja": "{AngryB}{Body-AimAK}\\\u003Cロシア語\\\u003E",
+      "status": "Machine"
+    },
+    {
+      "id": 359006954,
+      "src": "b602a3e75e82",
+      "ja": "{SadA}{Body-A}病気のお姉さんがいるの。困ってるのかもしれない。",
+      "status": "Machine"
+    },
+    {
+      "id": 359006955,
+      "src": "8027102ff651",
+      "ja": "{SadA}{Body-A}姉？\u3000よくない。",
+      "status": "Machine"
+    },
+    {
+      "id": 359006956,
+      "src": "632364141b46",
+      "ja": "{FearA}{Body-A}お姉さんの具合はどう？",
+      "status": "Machine"
+    },
+    {
+      "id": 359006957,
+      "src": "ad59d22546a8",
+      "ja": "言い争っても何にもならないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359006958,
+      "src": "c467560f81e9",
+      "ja": "［レベッカを撃つ］",
+      "status": "Machine"
+    },
+    {
+      "id": 359006959,
+      "src": "fe21165096bf",
+      "ja": "［助けを呼ぶ］",
+      "status": "Machine"
+    },
+    {
+      "id": 359006960,
+      "src": "fda62a0833a9",
+      "ja": "{SadC}{Body-C}あっちに、座れるところがあるぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359006961,
+      "src": "9429b0f44d66",
+      "ja": "（ぐずる声）",
+      "status": "Machine"
+    },
+    {
+      "id": 359006962,
+      "src": "4d0008a46147",
+      "ja": "しーっ、しーっ……",
+      "status": "Machine"
+    },
+    {
+      "id": 359006963,
+      "src": "744afdc4781f",
+      "ja": "この野郎を知ってんのか？\u3000何が望みなんだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 359006968,
+      "src": "d1dbf7db46ba",
+      "ja": "仲間には、君たちが僕から奪ったと話した。",
+      "status": "Machine"
+    },
+    {
+      "id": 359006969,
+      "src": "854e78ce5cbc",
+      "ja": "君がただの小さな女の子なのが、おかしいって……",
+      "status": "Machine"
+    },
+    {
+      "id": 359006970,
+      "src": "48a9bc4a8428",
+      "ja": "……それで、君と仲間に銃を下ろしてほしいって。君たちの物を、僕たちが奪えるように。",
+      "status": "Machine"
+    },
+    {
+      "id": 359006972,
+      "src": "c52907da13fe",
+      "ja": "ごめん、クレメンタイン。でも、取引しに来たんじゃない。",
+      "status": "Machine"
+    },
+    {
+      "id": 359006973,
+      "src": "e79c1cd4962b",
+      "ja": "\\\u003Cロシア語\\\u003E",
+      "status": "Machine"
+    },
+    {
+      "id": 359006974,
+      "src": "9db81685b9e2",
+      "ja": "「ジェーン」……もう一人の女の人は、どこ？",
+      "status": "Machine"
+    },
+    {
+      "id": 359006975,
+      "src": "79738252030c",
+      "ja": "\\\u003Cロシア語\\\u003E",
+      "status": "Machine"
+    },
+    {
+      "id": 359006977,
+      "src": "d725d8ad20d2",
+      "ja": "こんな出会い方じゃなければよかった、クレメンタイン。",
+      "status": "Machine"
+    },
+    {
+      "id": 359006978,
+      "src": "35fb2ec411ad",
+      "ja": "\\\u003Cロシア語\\\u003E",
+      "status": "Machine"
+    },
+    {
+      "id": 359006979,
+      "src": "5392521de8c9",
+      "ja": "君は優しかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 359006980,
+      "src": "c962231bf33c",
+      "ja": "でも、こうするしかないんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359006981,
+      "src": "d47758c8509f",
+      "ja": "それは、めずらしい。",
+      "status": "Machine"
+    },
+    {
+      "id": 359006991,
+      "src": "33fc7f52c9f1",
+      "ja": "赤ちゃんを連れてるの？",
+      "status": "Machine"
+    },
+    {
+      "id": 359006992,
+      "src": "7d148cb1ac44",
+      "ja": "あの子には、指一本触れさせねえ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359006994,
+      "src": "7eb4b5652e8f",
+      "ja": "\\\u003Cロシア語\\\u003E",
+      "status": "Machine"
+    },
+    {
+      "id": 359006995,
+      "src": "ac3d6f0a6192",
+      "ja": "ああ。だから、とっとと下がりやがれ、クソが。",
+      "status": "Machine"
+    },
+    {
+      "id": 359006999,
+      "src": "787690338872",
+      "ja": "\\\u003Cロシア語\\\u003E",
+      "status": "Machine"
+    },
+    {
+      "id": 359007000,
+      "src": "dcd41aeb5f06",
+      "ja": "何が大丈夫だ、ふざけんな。",
+      "status": "Machine"
+    },
+    {
+      "id": 359007001,
+      "src": "a631f56370ba",
+      "ja": "君たちにとっても、簡単に済む。",
+      "status": "Machine"
+    },
+    {
+      "id": 359007003,
+      "src": "08ca0c4b1885",
+      "ja": "みんな、銃を下ろして。そうすれば、大丈夫。",
+      "status": "Machine"
+    },
+    {
+      "id": 359007005,
+      "src": "62d00ae11358",
+      "ja": "\\\u003Cロシア語\\\u003E",
+      "status": "Machine"
+    },
+    {
+      "id": 359007006,
+      "src": "19449984ed50",
+      "ja": "\\\u003Cロシア語\\\u003E",
+      "status": "Machine"
+    },
+    {
+      "id": 359007007,
+      "src": "d7aa89317613",
+      "ja": "赤ちゃんがいるの！",
+      "status": "Machine"
+    },
+    {
+      "id": 359007008,
+      "src": "f7e25a8ab00b",
+      "ja": "僕……僕は――",
+      "status": "Machine"
+    },
+    {
+      "id": 359007009,
+      "src": "32fe2da00eda",
+      "ja": "お願い。撃たないように言って。",
+      "status": "Machine"
+    },
+    {
+      "id": 359007011,
+      "src": "467cd006dca2",
+      "ja": "あの女、何て言ってやがる！？",
+      "status": "Machine"
+    },
+    {
+      "id": 359007012,
+      "src": "456f73b8238a",
+      "ja": "そっちが銃を下ろすなら、わたしたちも下ろすから。",
+      "status": "Machine"
+    },
+    {
+      "id": 359007015,
+      "src": "38a80d8543e6",
+      "ja": "\\\u003Cロシア語\\\u003E",
+      "status": "Machine"
+    },
+    {
+      "id": 359007016,
+      "src": "421457b4eb0b",
+      "ja": "\\\u003Cロシア語\\\u003E",
+      "status": "Machine"
+    },
+    {
+      "id": 359007017,
+      "src": "cf03e8a9a390",
+      "ja": "\\\u003Cロシア語\\\u003E",
+      "status": "Machine"
+    },
+    {
+      "id": 359007019,
+      "src": "e0eb2e6df292",
+      "ja": "てめえら全員、さっさと下がりやがれ！\u3000俺が死ぬのを怖がるとでも思ってんのか！？\u3000かかってこいよ、やれるもんならやってみやがれ、この腰抜けのクズどもが！",
+      "status": "Machine"
+    },
+    {
+      "id": 359007020,
+      "src": "7271466593cb",
+      "ja": "撃たないように言って。",
+      "status": "Machine"
+    },
+    {
+      "id": 359007021,
+      "src": "f13f01137963",
+      "ja": "そっちが下ろすなら、こっちも下ろす。",
+      "status": "Machine"
+    },
+    {
+      "id": 359007022,
+      "src": "ee2171b3ae5d",
+      "ja": "\\\u003Cロシア語\\\u003E",
+      "status": "Machine"
+    },
+    {
+      "id": 359007023,
+      "src": "84da82e40c56",
+      "ja": "\\\u003Cロシア語\\\u003E",
+      "status": "Machine"
+    },
+    {
+      "id": 359007024,
+      "src": "db00015b0a19",
+      "ja": "どういう意味？",
+      "status": "Machine"
+    },
+    {
+      "id": 359007025,
+      "src": "39c2da0b2cbe",
+      "ja": "ブリコは、全部いただくと言ってる。",
+      "status": "Machine"
+    },
+    {
+      "id": 359007026,
+      "src": "9415459b4f8f",
+      "ja": "展望デッキで、ジェーンと一緒にアルヴォに会ったの。",
+      "status": "Machine"
+    },
+    {
+      "id": 359007027,
+      "src": "52b87714ddca",
+      "ja": "みんなが来る前に。",
+      "status": "Machine"
+    },
+    {
+      "id": 359007028,
+      "src": "bc7982ecefa2",
+      "ja": "おーい！\u3000お願いだ！",
+      "status": "Machine"
+    },
+    {
+      "id": 359007029,
+      "src": "cc0d756cbf38",
+      "ja": "気に入らねえな。",
+      "status": "Machine"
+    },
+    {
+      "id": 359007030,
+      "src": "c04722b7694c",
+      "ja": "「奪った」だと？",
+      "status": "Machine"
+    },
+    {
+      "id": 359007031,
+      "src": "0961c96b0e14",
+      "ja": "クレメンタイン、こいつから奪ったのか？",
+      "status": "Machine"
+    },
+    {
+      "id": 359007032,
+      "src": "4785e38e0041",
+      "ja": "仲間は、頼めとは言ってない……",
+      "status": "Machine"
+    },
+    {
+      "id": 359007033,
+      "src": "31feb93322e2",
+      "ja": "罠だ。わかってる。",
+      "status": "Machine"
+    },
+    {
+      "id": 359007035,
+      "src": "00366eb4f21f",
+      "ja": "お願い！\u3000ああ、そんな！",
+      "status": "Machine"
+    },
+    {
+      "id": 359007036,
+      "src": "4bae98f90c62",
+      "ja": "\\\u003Cロシア語\\\u003E",
+      "status": "Machine"
+    },
+    {
+      "id": 359007037,
+      "src": "f0de4e9e4682",
+      "ja": "\\\u003Cロシア語\\\u003E",
+      "status": "Machine"
+    },
+    {
+      "id": 359007039,
+      "src": "dcfbccd9c0ba",
+      "ja": "\\\u003Cロシア語\\\u003E",
+      "status": "Machine"
+    },
+    {
+      "id": 359007040,
+      "src": "4afb07cd07a0",
+      "ja": "\\\u003Cロシア語\\\u003E",
+      "status": "Machine"
+    },
+    {
+      "id": 359007049,
+      "src": "d2f458cf1438",
+      "ja": "\\\u003Cロシア語\\\u003E",
+      "status": "Machine"
+    },
+    {
+      "id": 359007050,
+      "src": "e5d17e3ddf88",
+      "ja": "\\\u003Cロシア語\\\u003E",
+      "status": "Machine"
+    },
+    {
+      "id": 359007051,
+      "src": "ca827047481b",
+      "ja": "\\\u003Cロシア語\\\u003E",
+      "status": "Machine"
+    },
+    {
+      "id": 359007053,
+      "src": "c22fcecfefa0",
+      "ja": "お前！\u3000銃、下ろせ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359007054,
+      "src": "5f4c1acb120f",
+      "ja": "\\\u003Cロシア語\\\u003E",
+      "status": "Machine"
+    },
+    {
+      "id": 359007055,
+      "src": "0dab08dc1796",
+      "ja": "\\\u003Cロシア語\\\u003E",
+      "status": "Machine"
+    },
+    {
+      "id": 359007057,
+      "src": "79346880605e",
+      "ja": "\\\u003Cロシア語\\\u003E",
+      "status": "Machine"
+    },
+    {
+      "id": 359007058,
+      "src": "ae03b31f2c20",
+      "ja": "\\\u003Cロシア語\\\u003E",
+      "status": "Machine"
+    },
+    {
+      "id": 359007059,
+      "src": "1ca08f6f6bd1",
+      "ja": "\\\u003Cロシア語\\\u003E",
+      "status": "Machine"
+    },
+    {
+      "id": 359007066,
+      "src": "1392b42156e7",
+      "ja": "{FearB}{Body-C}誰も熱くなるなよ。",
+      "status": "Machine"
+    }
+  ]
+}

@@ -1,0 +1,1939 @@
+{
+  "schema": 1,
+  "set": "WalkingDead102",
+  "landb": "env_dairymainhouseinterior_english.landb",
+  "entries": [
+    {
+      "id": 310415500,
+      "src": "ea1dd554e684",
+      "ja": "{NormalD}ニトロの錠剤か？",
+      "status": "Machine"
+    },
+    {
+      "id": 310415504,
+      "src": "fb5ba8331d61",
+      "ja": "リー……",
+      "status": "Machine"
+    },
+    {
+      "id": 310415528,
+      "src": "fc8f36729e3e",
+      "ja": "{ThinkingA}一体{HappyB}あんたら、どうやって{HappyC}バーベキューの肉なんか手に入れたんだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 310415529,
+      "src": "29867ad9fbee",
+      "ja": "{HappyB}バーベキューだ！\u3000すっげー……",
+      "status": "Machine"
+    },
+    {
+      "id": 310415579,
+      "src": "ce1cb6f2e47f",
+      "ja": "{HappyA}散らかっててごめんよ。{DisgustA}前に{AngryA}ウォーカーが2階まで上がってきちまってさ、{ThinkingA}裏口をふさぐしかなかったんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310415580,
+      "src": "85e6759c1cde",
+      "ja": "{HappyB}心配いらないよ。{NormalB}だいぶ前のことだし、{ThinkingA}それ以来、中には一体も入ってきてないから。",
+      "status": "Machine"
+    },
+    {
+      "id": 310415597,
+      "src": "1e684f9b546c",
+      "ja": "{ThinkingA}使われてないみたいだ。{ThinkingB}客用のベッドかな。",
+      "status": "Machine"
+    },
+    {
+      "id": 310415598,
+      "src": "ef80bf335929",
+      "ja": "{NormalC}日が暮れてきたな。{HappyB}略奪者の気配はないが。",
+      "status": "Machine"
+    },
+    {
+      "id": 310415599,
+      "src": "ef95096dea19",
+      "ja": "{ThinkingB}最近、誰かが{SadA}手当てを受けたらしいな。",
+      "status": "Machine"
+    },
+    {
+      "id": 310415600,
+      "src": "03a65ccc371b",
+      "ja": "{DisgustA}うえっ。{DisgustB}何だ、これは？",
+      "status": "Machine"
+    },
+    {
+      "id": 310415601,
+      "src": "48f6f9ed7515",
+      "ja": "{FearA}これは血か？",
+      "status": "Machine"
+    },
+    {
+      "id": 310415602,
+      "src": "c816688cabe0",
+      "ja": "{DisgustB}まだ新しい。",
+      "status": "Machine"
+    },
+    {
+      "id": 310415603,
+      "src": "8d895b6b120a",
+      "ja": "{ThinkingA}……血はここで途切れてる。",
+      "status": "Machine"
+    },
+    {
+      "id": 310415604,
+      "src": "623b4d2e207b",
+      "ja": "{ThinkingB}ふーむ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310415605,
+      "src": "baa262557df8",
+      "ja": "ケン、仕事は何をしてたんだい？",
+      "status": "Machine"
+    },
+    {
+      "id": 310415606,
+      "src": "e1ad0d4b6f2b",
+      "ja": "俺は……その……フォートローダーデールで漁師をやってた。",
+      "status": "Machine"
+    },
+    {
+      "id": 310415607,
+      "src": "f11e005838ae",
+      "ja": "運がよけりゃチョウザメの一匹や二匹は獲れたもんだが、いやあ……沖に出たことは一度もないな。",
+      "status": "Machine"
+    },
+    {
+      "id": 310415608,
+      "src": "4d8ec34c4813",
+      "ja": "へえ、そりゃいいな！\u3000ガキのころは、親父がよくブラックバス釣りに連れてってくれたよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310415609,
+      "src": "885d78ba15e6",
+      "ja": "商売じゃ、たいていフエダイとキハダだな。でも夏になると、観光客を乗せてバショウカジキを釣りに行ったもんさ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310415610,
+      "src": "c19064e93616",
+      "ja": "言っとくがな、海から揚げたてのマグロを、すぐグリルで焼いて皿に盛る――あれに勝るもんはねえ！！\u3000特にカーチャが料理すると絶品なんだ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310415611,
+      "src": "bbc73de793d8",
+      "ja": "ケンと出会ったのは、私が動物病院を開いてすぐのころよ。この人、病気のタコを連れてきたの！",
+      "status": "Machine"
+    },
+    {
+      "id": 310415612,
+      "src": "550a23749a4d",
+      "ja": "何だよ？\u3000ほかにどこへ連れてきゃよかったってんだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 310415613,
+      "src": "7c4f4463aa6d",
+      "ja": "カーチャ、あんたはどこの出身だい？\u3000そのなまり、どう聞いてもジョージアのじゃねえな！",
+      "status": "Machine"
+    },
+    {
+      "id": 310415614,
+      "src": "0c7dfed54a81",
+      "ja": "ええ、ぜんぜん！\u3000家族はラトビアの出身なの。でも、私が十代のときにフロリダに引っ越してきたのよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310415615,
+      "src": "146c300d1560",
+      "ja": "ダン、あんたはずっとこの酪農場で働いてたのか？",
+      "status": "Machine"
+    },
+    {
+      "id": 310415616,
+      "src": "b8a6ef1c92bb",
+      "ja": "俺？\u3000いや、ここは親父の商売さ。俺はディケーターで保険会社をやってたんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310415617,
+      "src": "8dc70d8b26be",
+      "ja": "なるほどな。",
+      "status": "Machine"
+    },
+    {
+      "id": 310415618,
+      "src": "fd697449a9e0",
+      "ja": "ああ、とにかく儲かってたんだ。けど、このクソみたいな騒ぎが起きて、家に戻るしかなかった。家族のほうが大事だろ？",
+      "status": "Machine"
+    },
+    {
+      "id": 310415619,
+      "src": "4aed1ee3c31d",
+      "ja": "ああ、まあ、ダンはしばらくメイコンを離れたほうがいいと思ったんだよ。ちょっと……厄介ごとがあってね。",
+      "status": "Machine"
+    },
+    {
+      "id": 310415620,
+      "src": "402c20bd6ce0",
+      "ja": "ディケーター？",
+      "status": "Machine"
+    },
+    {
+      "id": 310415621,
+      "src": "0f8d2493a437",
+      "ja": "まあ、結局は俺が経営を任されることになってね。大学の学位を活かしてさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310415622,
+      "src": "ecc3363efba2",
+      "ja": "その前は何をしていたの？",
+      "status": "Machine"
+    },
+    {
+      "id": 310415623,
+      "src": "944785149abe",
+      "ja": "不動産業をやってたんだけど、ほら……この不景気だろ……",
+      "status": "Machine"
+    },
+    {
+      "id": 310415624,
+      "src": "74e05eebb734",
+      "ja": "ああ、どのみち親父はずっと、お前に継いでほしがってたもんな。",
+      "status": "Machine"
+    },
+    {
+      "id": 310415625,
+      "src": "faf9b2ac5eca",
+      "ja": "たまたまそうなっただけさ、ダン。",
+      "status": "Machine"
+    },
+    {
+      "id": 310415626,
+      "src": "5ced3364455f",
+      "ja": "この酪農場はいつからやってるんだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 310415627,
+      "src": "f74b1b46668e",
+      "ja": "物心ついたころにはもうあったよ。俺たちはここで育ったんだ。ダンと俺もできる範囲で手伝ってたけど、実際は母さんと親父が二人で切り盛りしてたのさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310415628,
+      "src": "f1140807f438",
+      "ja": "じゃあ、あなたたち二人はここで働いてたわけじゃないのね？",
+      "status": "Machine"
+    },
+    {
+      "id": 310415629,
+      "src": "44135db3be78",
+      "ja": "で、獣医になってどれくらいなんだい？",
+      "status": "Machine"
+    },
+    {
+      "id": 310415630,
+      "src": "1ca4756876f8",
+      "ja": "家畜もたくさん診てたのかい？",
+      "status": "Machine"
+    },
+    {
+      "id": 310415631,
+      "src": "3ebfdff157b4",
+      "ja": "うーん……そうね……もうずいぶんになるわね。",
+      "status": "Machine"
+    },
+    {
+      "id": 310415632,
+      "src": "016d9c97cbf2",
+      "ja": "研修を始めたばかりのころはね。でも、そのあとはほとんどがペットだったの。",
+      "status": "Machine"
+    },
+    {
+      "id": 310415633,
+      "src": "f1619ae20a9b",
+      "ja": "二十代で動物病院に勤め始めて、何年かして免許を取ったの。",
+      "status": "Machine"
+    },
+    {
+      "id": 310415634,
+      "src": "b3ff5e953ae1",
+      "ja": "ええ、そうよ。野生動物の保護センターが、ケガをしたワニを放す前に、よく手当てしてほしいって連れてきたものよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310415635,
+      "src": "bb8faa0e5f58",
+      "ja": "それとワニも！",
+      "status": "Machine"
+    },
+    {
+      "id": 310415636,
+      "src": "3acb191aea82",
+      "ja": "嘘だあ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310415637,
+      "src": "181b3f2e0eca",
+      "ja": "それで、あの柵でウォーカーはちゃんと防げてるわけね？",
+      "status": "Machine"
+    },
+    {
+      "id": 310415638,
+      "src": "61e6bd5dc0e0",
+      "ja": "前にね、パパがテレビでウォーカーの顔をぶっつぶしたんだよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310415639,
+      "src": "22567491bea0",
+      "ja": "ごめんなさい。",
+      "status": "Machine"
+    },
+    {
+      "id": 310415640,
+      "src": "ff30bea31138",
+      "ja": "ああ。あいにく、あれを仕掛け終わる前に、家畜はほとんどやられちまったけどね。",
+      "status": "Machine"
+    },
+    {
+      "id": 310415641,
+      "src": "ca77d7264f7e",
+      "ja": "ケニー・ジュニア！\u3000食事中にする話じゃないでしょう。",
+      "status": "Machine"
+    },
+    {
+      "id": 310415642,
+      "src": "20f3c0aff645",
+      "ja": "忌々しいウォーカーどもめ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310415643,
+      "src": "18ccc0125240",
+      "ja": "狩りに出ても、獲物がさっぱりなんだ。ウォーカーどもが、歯の届く生き物を片っ端から食っちまうからな。",
+      "status": "Machine"
+    },
+    {
+      "id": 310415644,
+      "src": "6315aa28a6e1",
+      "ja": "まあ、何を狩るかさえわかってりゃいいのさ。何を探せばいいか知ってりゃ、生きていけるだけの肉はちゃんと外にあるんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310415645,
+      "src": "8f396b49e440",
+      "ja": "改めて、お食事をありがとう。こんな食事、どれだけ久しぶりか！",
+      "status": "Machine"
+    },
+    {
+      "id": 310415646,
+      "src": "8c45e54a104f",
+      "ja": "あんたらはどうやって食い物を確保してるんだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 310415647,
+      "src": "4612ba05b78c",
+      "ja": "で、リリーさんは何をしてたんだい？",
+      "status": "Machine"
+    },
+    {
+      "id": 310415648,
+      "src": "93c1a94e1c4d",
+      "ja": "リリーは軍人だ。親父に似たのさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310415649,
+      "src": "33bd0ecbd72b",
+      "ja": "へえ、そうなのかい？\u3000実戦に出たことは？",
+      "status": "Machine"
+    },
+    {
+      "id": 310415650,
+      "src": "ed7021e6371d",
+      "ja": "あるわ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310415651,
+      "src": "e0ecae9bd349",
+      "ja": "いいか若いの、兵隊にそいつを聞くもんじゃねえ、わかったか？",
+      "status": "Machine"
+    },
+    {
+      "id": 310415652,
+      "src": "654925faf883",
+      "ja": "お前が知っときゃいいのは、こいつをナメたら痛い目を見るってことだけだ。以上だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310415653,
+      "src": "2f8fd084461e",
+      "ja": "父さん……",
+      "status": "Machine"
+    },
+    {
+      "id": 310415654,
+      "src": "1d8792beb8ee",
+      "ja": "ああ、悪かったよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310415655,
+      "src": "c9d8d07cf9a1",
+      "ja": "ダンのことは気にしないでくれ。こいつ、口を滑らせるのが趣味みたいなもんでさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310415656,
+      "src": "6c7c972584a3",
+      "ja": "で、あんたたちはこの騒ぎの前から知り合いだったのかい？",
+      "status": "Machine"
+    },
+    {
+      "id": 310415657,
+      "src": "b08716f1a7ca",
+      "ja": "いいえ。成り行きで一緒になっただけ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310415658,
+      "src": "f6686b265e7b",
+      "ja": "でも今は、生き延びるためにまとまってなきゃならないの。",
+      "status": "Machine"
+    },
+    {
+      "id": 310415659,
+      "src": "b47fc417f884",
+      "ja": "わかるよ。みんなのためなら、犠牲を払わなきゃならないときもある。わかるだろ？",
+      "status": "Machine"
+    },
+    {
+      "id": 310415660,
+      "src": "0bf1a8cd8954",
+      "ja": "けど、こんなのは間違ってるぜ。あの子たちが見てきたようなもんを、子どもが見なきゃならねえなんて。",
+      "status": "Machine"
+    },
+    {
+      "id": 310415661,
+      "src": "16e3cb0c21d3",
+      "ja": "子どもってたくましいのよ。こんなふうに育たなきゃならないのはつらいけど、この状況の中では、あの子たちはよくやってると思うの。",
+      "status": "Machine"
+    },
+    {
+      "id": 310415662,
+      "src": "cc2b2e1c0bae",
+      "ja": "子どもたちは……この状況をどう受け止めてるんだい？",
+      "status": "Machine"
+    },
+    {
+      "id": 310415663,
+      "src": "5b92bf94814b",
+      "ja": "様子を見てこようか？",
+      "status": "Machine"
+    },
+    {
+      "id": 310415664,
+      "src": "43f9ebf5f179",
+      "ja": "身支度くらいさせてあげて。すぐに戻ってくるから。",
+      "status": "Machine"
+    },
+    {
+      "id": 310415665,
+      "src": "623c23939db9",
+      "ja": "ママ、もうすぐごはん？",
+      "status": "Machine"
+    },
+    {
+      "id": 310415666,
+      "src": "42432dcbb822",
+      "ja": "手を洗うのに、いつまでかかってやがるんだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 310415667,
+      "src": "0e4cfc03a0c4",
+      "ja": "リーが戻ってきたらね。",
+      "status": "Machine"
+    },
+    {
+      "id": 310415668,
+      "src": "435b86f179ce",
+      "ja": "ああ、残ってるのはメイベルだけなんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310415669,
+      "src": "87b162fb0b41",
+      "ja": "乳はあいつが出してくれてるんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310415670,
+      "src": "ea42324a235e",
+      "ja": "ここの牛、好きだな。きれいだもん。",
+      "status": "Machine"
+    },
+    {
+      "id": 310415671,
+      "src": "30d5ef0a0cf8",
+      "ja": "だからカーチャの手を借りたいのさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310415672,
+      "src": "cbbf8b10b508",
+      "ja": "元気な子牛がもう一頭生まれてくれりゃ最高だが、とにかくメイベルが無事かどうか確かめたいんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310415888,
+      "src": "66c2ee7807d1",
+      "ja": "{ThinkingB}これがテリーだな。",
+      "status": "Machine"
+    },
+    {
+      "id": 310415890,
+      "src": "70192dd98e54",
+      "ja": "{HappyA}ひげを剃りたいところだな……",
+      "status": "Machine"
+    },
+    {
+      "id": 310415891,
+      "src": "5849b770fbb3",
+      "ja": "古そうだ。ラベルがすり切れてる。",
+      "status": "Machine"
+    },
+    {
+      "id": 310415892,
+      "src": "848ee06a6391",
+      "ja": "何なのか見当もつかない。",
+      "status": "Machine"
+    },
+    {
+      "id": 310415893,
+      "src": "6a3940072cfa",
+      "ja": "ローションか何かだな。",
+      "status": "Machine"
+    },
+    {
+      "id": 310415894,
+      "src": "dd63e2ace354",
+      "ja": "ガーゼか。",
+      "status": "Machine"
+    },
+    {
+      "id": 310415895,
+      "src": "2db72cb38dd7",
+      "ja": "空っぽだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310415896,
+      "src": "11cd7d1f0420",
+      "ja": "{NormalB}何を探してんだい？",
+      "status": "Machine"
+    },
+    {
+      "id": 310415897,
+      "src": "dc605ca85e02",
+      "ja": "{FearA}別に何も。{AngryA}少し一人にしてくれないか？",
+      "status": "Machine"
+    },
+    {
+      "id": 310415898,
+      "src": "59440c373ee1",
+      "ja": "ダニー、どこへ行ったの？\u3000ちょっと手を貸してちょうだいな。",
+      "status": "Machine"
+    },
+    {
+      "id": 310415899,
+      "src": "c4bbc9e1a2dd",
+      "ja": "{ThinkingA}今行くよ、母さん。",
+      "status": "Machine"
+    },
+    {
+      "id": 310415900,
+      "src": "deaf670f00cc",
+      "ja": "{FearC}マーク！？\u3000{FearB}一体何があったんだ！？",
+      "status": "Machine"
+    },
+    {
+      "id": 310415901,
+      "src": "592552ee8146",
+      "ja": "{SadA}……あの兄弟が……",
+      "status": "Machine"
+    },
+    {
+      "id": 310415904,
+      "src": "c43c82ba5047",
+      "ja": "様子を見てこようか？",
+      "status": "Machine"
+    },
+    {
+      "id": 310415905,
+      "src": "867bd582aca1",
+      "ja": "手を洗うだけで、どんだけかかってんだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 310415906,
+      "src": "fbfe7568817e",
+      "ja": "{AngryA}ああ。すぐわかったよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310415907,
+      "src": "c2c9809f673d",
+      "ja": "洗面所の場所はわかったかい、リー？",
+      "status": "Machine"
+    },
+    {
+      "id": 310415917,
+      "src": "94386c8128aa",
+      "ja": "{thinkingB}ふむ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310415918,
+      "src": "25543cdd1046",
+      "ja": "{ThinkingB}これじゃウォーカーも通り抜けられないな。",
+      "status": "Machine"
+    },
+    {
+      "id": 310415920,
+      "src": "96abb49f8c6d",
+      "ja": "ブレンダの写真",
+      "status": "Machine"
+    },
+    {
+      "id": 310415922,
+      "src": "7642863b54c7",
+      "ja": "ニトログリセリン",
+      "status": "Machine"
+    },
+    {
+      "id": 310415923,
+      "src": "e27e3cb00ef8",
+      "ja": "瓶",
+      "status": "Machine"
+    },
+    {
+      "id": 310415924,
+      "src": "512fd3c6042c",
+      "ja": "箱",
+      "status": "Machine"
+    },
+    {
+      "id": 310415925,
+      "src": "195efbad3844",
+      "ja": "引っかき傷",
+      "status": "Machine"
+    },
+    {
+      "id": 310415926,
+      "src": "35d866910e25",
+      "ja": "洗面台",
+      "status": "Machine"
+    },
+    {
+      "id": 310415927,
+      "src": "eb5998bb291b",
+      "ja": "薬棚",
+      "status": "Machine"
+    },
+    {
+      "id": 310415928,
+      "src": "72e5599c945f",
+      "ja": "シェービングクリーム",
+      "status": "Machine"
+    },
+    {
+      "id": 310415929,
+      "src": "0e71303b4bba",
+      "ja": "見る",
+      "status": "Machine"
+    },
+    {
+      "id": 310415930,
+      "src": "731ce7ed8089",
+      "ja": "押す",
+      "status": "Machine"
+    },
+    {
+      "id": 310415931,
+      "src": "f816a74c2310",
+      "ja": "ベッド",
+      "status": "Machine"
+    },
+    {
+      "id": 310415934,
+      "src": "061d0dfa005e",
+      "ja": "クローゼットのドア",
+      "status": "Machine"
+    },
+    {
+      "id": 310415935,
+      "src": "a8c18428cb0d",
+      "ja": "寝室のドア",
+      "status": "Machine"
+    },
+    {
+      "id": 310415936,
+      "src": "3a9f2474cd3d",
+      "ja": "染み",
+      "status": "Machine"
+    },
+    {
+      "id": 310415937,
+      "src": "913f317108e4",
+      "ja": "本棚",
+      "status": "Machine"
+    },
+    {
+      "id": 310415938,
+      "src": "fbf247e43d37",
+      "ja": "ドア",
+      "status": "Machine"
+    },
+    {
+      "id": 310415939,
+      "src": "ad86a8e71ff3",
+      "ja": "ナイトテーブル",
+      "status": "Machine"
+    },
+    {
+      "id": 310415940,
+      "src": "19734a1b58ca",
+      "ja": "窓",
+      "status": "Machine"
+    },
+    {
+      "id": 310415971,
+      "src": "a199a8b0f3b1",
+      "ja": "もう少しだけ待ってあげなさいな。",
+      "status": "Machine"
+    },
+    {
+      "id": 310415972,
+      "src": "1b0660a28934",
+      "ja": "助けてくれ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310415973,
+      "src": "96aaf6bb5266",
+      "ja": "誰か……",
+      "status": "Machine"
+    },
+    {
+      "id": 310415984,
+      "src": "b9c12c581b71",
+      "ja": "お願い……",
+      "status": "Machine"
+    },
+    {
+      "id": 310415985,
+      "src": "d2af4b67456a",
+      "ja": "お願い、放して……",
+      "status": "Machine"
+    },
+    {
+      "id": 310415986,
+      "src": "7bfbff85e115",
+      "ja": "こんなこと、やめて……",
+      "status": "Machine"
+    },
+    {
+      "id": 310415987,
+      "src": "3431a1c9e6c0",
+      "ja": "ブレンダ、お願い……",
+      "status": "Machine"
+    },
+    {
+      "id": 310415988,
+      "src": "9a84ec97590e",
+      "ja": "止まって！\u3000本気よ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310415989,
+      "src": "983c26aafd4c",
+      "ja": "下がって！",
+      "status": "Machine"
+    },
+    {
+      "id": 310415990,
+      "src": "eeb023bd8829",
+      "ja": "この人を殺すわよ、リー！",
+      "status": "Machine"
+    },
+    {
+      "id": 310415991,
+      "src": "ec54aa4468c2",
+      "ja": "いいから止まって！",
+      "status": "Machine"
+    },
+    {
+      "id": 310415992,
+      "src": "61f9413db7df",
+      "ja": "本当にやるわよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310415995,
+      "src": "0b45e0728152",
+      "ja": "誰かいるのか？",
+      "status": "Machine"
+    },
+    {
+      "id": 310415997,
+      "src": "0031d2731147",
+      "ja": "一体何だ？",
+      "status": "Machine"
+    },
+    {
+      "id": 310416001,
+      "src": "c7dcd29e0dc7",
+      "ja": "助けてくれ……",
+      "status": "Machine"
+    },
+    {
+      "id": 310416003,
+      "src": "e7ebe3109676",
+      "ja": "頼む……",
+      "status": "Machine"
+    },
+    {
+      "id": 310416005,
+      "src": "35dcc4817c08",
+      "ja": "ううっ……",
+      "status": "Machine"
+    },
+    {
+      "id": 310416007,
+      "src": "e80971588957",
+      "ja": "ああ、神様……",
+      "status": "Machine"
+    },
+    {
+      "id": 310416020,
+      "src": "7c48f822652c",
+      "ja": "{SadB}夕飯を……食う……な……",
+      "status": "Machine"
+    },
+    {
+      "id": 310416021,
+      "src": "ff94f5ea3cbd",
+      "ja": "リー、便器にでも落っこちたの！？\u3000夕飯はもうテーブルに出てて、みんな食べ始めてるわよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310416022,
+      "src": "a506b45c61ed",
+      "ja": "クレメンタイン！",
+      "status": "Machine"
+    },
+    {
+      "id": 310416023,
+      "src": "22adb26328bb",
+      "ja": "{SadA}おい、その脚は{SadB}一体どうしたんだ！？",
+      "status": "Machine"
+    },
+    {
+      "id": 310416031,
+      "src": "8c25a6a71ab5",
+      "ja": "誰……誰だ……来るな……もうこれ以上、俺の体を持っていかないでくれ……",
+      "status": "Machine"
+    },
+    {
+      "id": 310416032,
+      "src": "92af3c8f609c",
+      "ja": "……罠……",
+      "status": "Machine"
+    },
+    {
+      "id": 310416033,
+      "src": "733b68b60d1c",
+      "ja": "どうして両脚がなくなったんだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 310416034,
+      "src": "954333f401bf",
+      "ja": "夕飯を……食う……な……",
+      "status": "Machine"
+    },
+    {
+      "id": 310416035,
+      "src": "e788bbc49396",
+      "ja": "{FearC}なんてこった！\u3000{SadA}一体何があったんだ？\u3000{FearA}あんたを置いてきたときは……",
+      "status": "Machine"
+    },
+    {
+      "id": 310416040,
+      "src": "d4c33da5aa02",
+      "ja": "それを食べるな！",
+      "status": "Machine"
+    },
+    {
+      "id": 310416041,
+      "src": "e9bcd210d8fe",
+      "ja": "それは人間だ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310416042,
+      "src": "33b15e167f71",
+      "ja": "クレメンタイン、だめだ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310416044,
+      "src": "63de06697543",
+      "ja": "{FearC}それを食べるな！",
+      "status": "Machine"
+    },
+    {
+      "id": 310416045,
+      "src": "5987767962af",
+      "ja": "{HappyB}お座りなさいな。{FearA}せっかくの夕食が冷めちゃうわよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310416046,
+      "src": "c3e0a5516498",
+      "ja": "{FearB}それは……{FearC}人間だ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310416047,
+      "src": "666f8df468bd",
+      "ja": "{NormalB}ええ、リー。{HappyE}ここにいるのはみんな人間よ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310416048,
+      "src": "a7b6794cc313",
+      "ja": "{FearB}クレメンタイン、{FearC}だめだ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310416049,
+      "src": "0f9d61dffcd7",
+      "ja": "{SadB}リー、どうしたの？\u3000{FearB}顔が真っ青よ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310416052,
+      "src": "cd5d01b93946",
+      "ja": "吐き出すんだ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310416053,
+      "src": "b12b440272f5",
+      "ja": "それは人間だ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310416054,
+      "src": "df1a590fa9a6",
+      "ja": "クレメンタイン、だめだ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310416055,
+      "src": "a8ca35a6cdd9",
+      "ja": "{FearC}吐き出すんだ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310416065,
+      "src": "d1c2d9a3d0c7",
+      "ja": "みんなが食ってるのは人間の肉だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310416066,
+      "src": "0e58ab5d6d3b",
+      "ja": "この女、完全にイカれてる！",
+      "status": "Machine"
+    },
+    {
+      "id": 310416069,
+      "src": "f40cec734a98",
+      "ja": "{HappyB}いいからケツを下ろせ、リー。{AngryB}このご婦人が、お前に飯を作ってくれたんだぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310416070,
+      "src": "52d68545d0ee",
+      "ja": "{NormalC}こんなことにならずに済んだのにな。",
+      "status": "Machine"
+    },
+    {
+      "id": 310416071,
+      "src": "98cc8603e1bf",
+      "ja": "{AngryB}こいつは{AngryC}ちったあ礼儀ってもんを覚えやがれってんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310416072,
+      "src": "f5e47d44c97c",
+      "ja": "{HappyC}ちょっと驚いただけよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310416073,
+      "src": "826697ba8330",
+      "ja": "{NormalB}そうよ、リー、{HappyC}一体どうしちゃったの？",
+      "status": "Machine"
+    },
+    {
+      "id": 310416074,
+      "src": "0423ce8bebb8",
+      "ja": "{AngryA}そんなの{HappyD}どうかしてる！",
+      "status": "Machine"
+    },
+    {
+      "id": 310416075,
+      "src": "1dfc1ece3103",
+      "ja": "{NormalB}まあまあ……",
+      "status": "Machine"
+    },
+    {
+      "id": 310416076,
+      "src": "c8339730a163",
+      "ja": "{AngryC}マークが2階にいる、両脚をぶった切られてな！\u3000{AngryD}みんなが食ってるのはあいつだぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310416077,
+      "src": "bee4edde9f7d",
+      "ja": "{AngryA}子どもたちが怖がってるだろ、リー。",
+      "status": "Machine"
+    },
+    {
+      "id": 310416078,
+      "src": "844e3ea2c50c",
+      "ja": "{FearA}森にいたあの男だよ、{SadB}ケニー、覚えてるだろ。{FearB}トラばさみにかかったまま置いてきた男だ！\u3000{AngryB}あいつが2階にいる、{AngryC}両脚をぶった切られてな！\u3000{AngryD}みんなが食ってるのはあいつだぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310416082,
+      "src": "439a41b61cc6",
+      "ja": "{FearA}みんなが{FearB}食ってるのは{FearC}人間の{FearD}肉だ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310416086,
+      "src": "168a9fa23858",
+      "ja": "{AngryB}この人はお前に手料理をこしらえてくれたんだぞ、{AngryD}この恩知らずのクソ野郎が！\u3000{AngryC}少しは敬意を払え！",
+      "status": "Machine"
+    },
+    {
+      "id": 310416088,
+      "src": "61d2d9c43e15",
+      "ja": "{AngryB}ありがとう、ラリー。",
+      "status": "Machine"
+    },
+    {
+      "id": 310416091,
+      "src": "6e823d5a3350",
+      "ja": "ママ、それ食べてたのに！",
+      "status": "Machine"
+    },
+    {
+      "id": 310416092,
+      "src": "2da7d0678bf4",
+      "ja": "{FearB}静かにしてて、坊や。",
+      "status": "Machine"
+    },
+    {
+      "id": 310416093,
+      "src": "61bebd2894bc",
+      "ja": "{AngryC}どうなってるのよ！？",
+      "status": "Machine"
+    },
+    {
+      "id": 310416094,
+      "src": "06518f8bea46",
+      "ja": "{HappyA}相手にするな、リリー。{AngryA}こいつはいつだって{AngryB}何かしら騒ぎを起こしやがる。",
+      "status": "Machine"
+    },
+    {
+      "id": 310416095,
+      "src": "f408c1dd0772",
+      "ja": "{DisgustA}あんたらにとっても、丸く収まるはずだったのによ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310416098,
+      "src": "0e605e0f54be",
+      "ja": "俺たちを一人ずつ仕留めて、肉として取引してるんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310416099,
+      "src": "2f0bea2bb8fb",
+      "ja": "2階に行って見てこい！",
+      "status": "Machine"
+    },
+    {
+      "id": 310416100,
+      "src": "01fcdde869d7",
+      "ja": "子どもたちをここから連れ出さないと！",
+      "status": "Machine"
+    },
+    {
+      "id": 310416101,
+      "src": "7f1424323f41",
+      "ja": "{HappyC}お前、{AngryA}頭がイカれちまったのか！",
+      "status": "Machine"
+    },
+    {
+      "id": 310416102,
+      "src": "b6bea8964468",
+      "ja": "{AngryC}マークは今、2階にいる。{AngryD}脚がないんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310416103,
+      "src": "63294fa5d02e",
+      "ja": "{AngryB}俺たちを一人ずつ仕留めて、{AngryC}肉として取引してるんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310416104,
+      "src": "7a48f4683cc3",
+      "ja": "{AngryB}本当のことよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310416105,
+      "src": "8168e34891c5",
+      "ja": "{AngryC}ここにいるこの女は、{AngryD}完全にイカれてる。",
+      "status": "Machine"
+    },
+    {
+      "id": 310416106,
+      "src": "a1f1eee80482",
+      "ja": "あの女は屠殺場をやってる。",
+      "status": "Machine"
+    },
+    {
+      "id": 310416107,
+      "src": "8db67c8aa795",
+      "ja": "あの女は、あんたに人間の脚を食わせたんだぞ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310416108,
+      "src": "30ff7ec46e80",
+      "ja": "くたばれ、ラリー。たらふく食え。",
+      "status": "Machine"
+    },
+    {
+      "id": 310416110,
+      "src": "94b26123a261",
+      "ja": "{AngryB}ああ、食ってやるとも。{HappyB}最後の一口まで{DisgustA}じっくり味わってな！",
+      "status": "Machine"
+    },
+    {
+      "id": 310416111,
+      "src": "47b429b0501d",
+      "ja": "{DisgustA}もういい。{AngryC}くたばれ、ラリー。たらふく食え。",
+      "status": "Machine"
+    },
+    {
+      "id": 310416113,
+      "src": "fe38a831173e",
+      "ja": "{AngryB}あの女は{AngryC}屠殺場をやってるんだ。{ThinkingB}人を殺して、{AngryB}その肉を普通の肉だと偽ってガソリンと交換してる。{AngryC}ここを回していくためにな。",
+      "status": "Machine"
+    },
+    {
+      "id": 310416114,
+      "src": "fb6631395832",
+      "ja": "{AngryB}お前には、差し出された施しを{AngryC}ありがたく受け取る{AngryD}礼儀すらねえのか。",
+      "status": "Machine"
+    },
+    {
+      "id": 310416115,
+      "src": "1cca03664a06",
+      "ja": "{AngryB}まったく反吐が出る、{AngryA}本当にな。",
+      "status": "Machine"
+    },
+    {
+      "id": 310416117,
+      "src": "01ab3b40e2c5",
+      "ja": "{DisgustA}どうせお前は、{AngryC}ムショでお前みたいな連中に出してたタダ飯にも、{AngryB}文句を垂れてたんだろうよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310416118,
+      "src": "4d4ed8c523e3",
+      "ja": "{HappyC}もういいのよ、ラリー。",
+      "status": "Machine"
+    },
+    {
+      "id": 310416119,
+      "src": "bfac112d6ebc",
+      "ja": "{AngryB}あの女は、{AngryC}あんたに人間の脚を食わせたんだぞ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310416120,
+      "src": "936855f14785",
+      "ja": "{HappyA}それで、{HappyC}イカれてるのはこの人のほうだってのか？\u3000{AngryB}はっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310416122,
+      "src": "585806cd2789",
+      "ja": "{AngryA}ブレンダ、{AngryC}言ってみろ、あいつは今{DisgustA}食われてなんかいないってな。",
+      "status": "Machine"
+    },
+    {
+      "id": 310416123,
+      "src": "a91cd3c732ba",
+      "ja": "{AngryC}ケニーと俺が森で見つけた、罠にかかってた男が、今、2階にいるんだ。{AngryD}脚のない姿でな。",
+      "status": "Machine"
+    },
+    {
+      "id": 310416125,
+      "src": "58df9883235c",
+      "ja": "{DisgustB}森で見つけた{DisgustA}トラばさみがあっただろ？\u3000{AngryB}あれは納屋にあるのと同じものだ。{AngryA}こいつらはそれで{AngryC}人間を捕まえてるんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310416128,
+      "src": "1cbf023215d9",
+      "ja": "{AngryB}ここは酪農場だ、{SadA}肉牛の牧場じゃない。{AngryD}よく考えてみろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310416129,
+      "src": "b694f36115e7",
+      "ja": "{AngryB}2階に行って見てこい！\u3000{AngryC}そこにいる男は、{AngryD}両脚をぶった切られてるぞ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310416131,
+      "src": "a170fc4e746a",
+      "ja": "{AngryB}リー、いいから座って{AngryA}とっとと飯を食いやがれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310416132,
+      "src": "dc60668f6108",
+      "ja": "{AngryB}子どもたちを、{FearA}みんなを、{AngryC}ここから連れ出さないと。{AngryB}ここを出るんだ。{AngryC}今すぐ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310416133,
+      "src": "c732aec4a8a8",
+      "ja": "{SadA}あいつはどのみち死んでたんだ！\u3000{NormalB}俺たちは{AngryA}生きることを考えなきゃならないんだよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310416134,
+      "src": "307939427969",
+      "ja": "{FearB}落ち着きなさい、いい子だから。",
+      "status": "Machine"
+    },
+    {
+      "id": 310416135,
+      "src": "db0c47c8917d",
+      "ja": "{NormalB}その驚きようからすると、リー、{DisgustB}どうやら{AngryC}2階に上がったみたいね。",
+      "status": "Machine"
+    },
+    {
+      "id": 310416138,
+      "src": "8d63eb94ef9d",
+      "ja": "{AngryA}アンディの言うとおりよ。{FearA}私たちが狙うのは、{DisgustA}いずれにしろ死ぬはずだった人たちだけ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310416140,
+      "src": "fe5774dd9cbe",
+      "ja": "{NormalA}あんたらみたいにな。",
+      "status": "Machine"
+    },
+    {
+      "id": 310416141,
+      "src": "4b21dbc498ec",
+      "ja": "{SadB}うっ……吐きそう。",
+      "status": "Machine"
+    },
+    {
+      "id": 310416142,
+      "src": "2802cd5cbbc8",
+      "ja": "{AngryC}いい？\u3000{AngryB}今じゃ怪物がうろついてて、{AngryD}人を食べることしかしない。{DisgustB}それで何になるの？\u3000{AngryB}ただ腐り続けて、{AngryD}また人を食べるだけ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310416143,
+      "src": "29ab437113d9",
+      "ja": "{ThinkingA}私たちなら、その肉を{DisgustB}もっとましなことに使えると思うの。",
+      "status": "Machine"
+    },
+    {
+      "id": 310416144,
+      "src": "d5e32fae30ab",
+      "ja": "{AngryC}私はそうやって育てられたし、{AngryB}息子たちもそうやって育ててきたの。",
+      "status": "Machine"
+    },
+    {
+      "id": 310416145,
+      "src": "652067a43e3e",
+      "ja": "{NormalC}ジョージアの田舎で育つとね、{AngryB}無駄にするなって教わるのよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310416146,
+      "src": "849c8ebafacd",
+      "ja": "あんたら全員どうかしてる。",
+      "status": "Machine"
+    },
+    {
+      "id": 310416147,
+      "src": "862454432d1b",
+      "ja": "俺たちを行かせてくれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310416148,
+      "src": "07d01c2e51b8",
+      "ja": "数はこっちが上だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310416149,
+      "src": "e54cbf8f38c0",
+      "ja": "{AngryB}あんたら全員どうかしてる……{SadA}頭がおかしいんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310416150,
+      "src": "b4e81f085a5a",
+      "ja": "{AngryB}リー、{FearA}それはずいぶんな言い草ね。",
+      "status": "Machine"
+    },
+    {
+      "id": 310416151,
+      "src": "67c4d1c56abb",
+      "ja": "{FearA}俺たちを行かせてくれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310416152,
+      "src": "f3a3e56f35ac",
+      "ja": "{AngryB}数はこっちが上だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310416154,
+      "src": "97443206fdf8",
+      "ja": "ケニー、銃を取れ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310416155,
+      "src": "80911ccaeff2",
+      "ja": "クレメンタイン、逃げろ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310416156,
+      "src": "7f79efbe65d0",
+      "ja": "リリー、ナイフを取れ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310416157,
+      "src": "be0356405a79",
+      "ja": "{FearB}ケニー、銃を取れ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310416158,
+      "src": "574a93ed526b",
+      "ja": "{FearA}クレメンタイン、{FearB}逃げろ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310416159,
+      "src": "35b85bc97802",
+      "ja": "{FearB}リリー、ナイフを取れ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310416160,
+      "src": "1674d81400f8",
+      "ja": "{angryD}誰もどこにも行かせねえ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310416161,
+      "src": "5a6c47209922",
+      "ja": "{HappyB}あんたらには、{AngryB}ここでたっぷり役に立ってもらうぜ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310416162,
+      "src": "150e72013058",
+      "ja": "{AngryC}俺の家族に{AngryD}近づくんじゃねえ、クソ野郎！",
+      "status": "Machine"
+    },
+    {
+      "id": 310416164,
+      "src": "a8a576ae79dc",
+      "ja": "{AngryD}銃を下ろしなさい！\u3000私たちはここを出ていく！",
+      "status": "Machine"
+    },
+    {
+      "id": 310416165,
+      "src": "ea3bbab87570",
+      "ja": "死にたくないよ……ママ、ぼく何を食べちゃったの……",
+      "status": "Machine"
+    },
+    {
+      "id": 310416166,
+      "src": "270e8f0ed107",
+      "ja": "こいつには、ちゃんと使い道があるんだよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310416167,
+      "src": "1fecf3980f76",
+      "ja": "{SurprisedA}な……何だ……{ThinkingA}何だと……{AngryB}何なんだ、クソ……{FearA}何……{AngryD}クソッ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310416168,
+      "src": "667234cbac25",
+      "ja": "殺してやる！！！",
+      "status": "Machine"
+    },
+    {
+      "id": 310416169,
+      "src": "2794c891d97d",
+      "ja": "その子を放せ！！！",
+      "status": "Machine"
+    },
+    {
+      "id": 310416170,
+      "src": "cbe4b0f76137",
+      "ja": "このクソ野郎！！！",
+      "status": "Machine"
+    },
+    {
+      "id": 310416172,
+      "src": "7ea671ab8a17",
+      "ja": "{AngryD}殺してやる！！！",
+      "status": "Machine"
+    },
+    {
+      "id": 310416173,
+      "src": "f02023e7c172",
+      "ja": "{AngryD}その子を放せ、このクソったれ！！！",
+      "status": "Machine"
+    },
+    {
+      "id": 310416174,
+      "src": "aed073d54fb3",
+      "ja": "{AngryD}このクソ野郎！！！\u3000八つ裂きにしてやる！",
+      "status": "Machine"
+    },
+    {
+      "id": 310416175,
+      "src": "f1cdc34bf97f",
+      "ja": "きっと大丈夫だ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310416176,
+      "src": "5d0f3a16b858",
+      "ja": "誰か何とかしろ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310416177,
+      "src": "14188656c4aa",
+      "ja": "もうおしまいだ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310416179,
+      "src": "1a40259947d1",
+      "ja": "{FearB}リー！\u3000{CryingB}リー……！",
+      "status": "Machine"
+    },
+    {
+      "id": 310416180,
+      "src": "a624047912b1",
+      "ja": "{NormalC}みんな！\u3000{SadA}きっと大丈夫だ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310416181,
+      "src": "8316ad42879a",
+      "ja": "{FearC}誰か何とかしろ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310416185,
+      "src": "ec0091de8bb0",
+      "ja": "クソったれが……",
+      "status": "Machine"
+    },
+    {
+      "id": 310416188,
+      "src": "633a37ac0d99",
+      "ja": "頼むぅぅ……誰かぁ……！",
+      "status": "Machine"
+    },
+    {
+      "id": 310416199,
+      "src": "a1a52cd7b50f",
+      "ja": "頼むぅぅ……誰かぁ……助け……！",
+      "status": "Machine"
+    },
+    {
+      "id": 310416202,
+      "src": "6ead1e61c62c",
+      "ja": "{AngryA}もうおしまいだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310416203,
+      "src": "a33cce58646e",
+      "ja": "{HappyD}みんな座ってて。{HappyA}お料理を持ってくるから！\u3000{HappyB}まあ、なんて楽しいんでしょう！",
+      "status": "Machine"
+    },
+    {
+      "id": 310416204,
+      "src": "0a260de65c7d",
+      "ja": "やったあ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310416205,
+      "src": "07ed87e0bf0f",
+      "ja": "{HappyB}腹ぺこで、馬一頭だって食えそうだぜ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310416206,
+      "src": "a54e7eb82bc3",
+      "ja": "{HappyC}ブレンダ、あんたは天使だな。",
+      "status": "Machine"
+    },
+    {
+      "id": 310416245,
+      "src": "24aa251a4bbb",
+      "ja": "え？",
+      "status": "Machine"
+    },
+    {
+      "id": 310416246,
+      "src": "27370c7c2395",
+      "ja": "ふん！",
+      "status": "Machine"
+    },
+    {
+      "id": 310416247,
+      "src": "7eb4cd38f668",
+      "ja": "……はあ？？",
+      "status": "Machine"
+    },
+    {
+      "id": 310416248,
+      "src": "f50cb78a773f",
+      "ja": "ええ？",
+      "status": "Machine"
+    },
+    {
+      "id": 310416250,
+      "src": "c1819653a0df",
+      "ja": "ふうん。",
+      "status": "Machine"
+    },
+    {
+      "id": 310416251,
+      "src": "6cab6b5fb5c2",
+      "ja": "はっ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310416252,
+      "src": "6bf2711f27c0",
+      "ja": "ビスケットだ、すっげー！",
+      "status": "Machine"
+    },
+    {
+      "id": 310416253,
+      "src": "1bb34f76dda6",
+      "ja": "野球のトロフィー",
+      "status": "Machine"
+    },
+    {
+      "id": 310416258,
+      "src": "f44b6a551a48",
+      "ja": "{DisgustB}何だ、これは？",
+      "status": "Machine"
+    },
+    {
+      "id": 310416260,
+      "src": "0e71303b4bba",
+      "ja": "見る",
+      "status": "Machine"
+    },
+    {
+      "id": 310416261,
+      "src": "d060d34d717a",
+      "ja": "{ThinkingB}このコード、どこにつながってるんだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 310416262,
+      "src": "c36d819e7bc6",
+      "ja": "使う",
+      "status": "Machine"
+    },
+    {
+      "id": 310416263,
+      "src": "8eeab956b0d5",
+      "ja": "{DisgustA}うわ、{DisgustB}ごわごわのやつだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310416264,
+      "src": "760d72c26927",
+      "ja": "{DisgustA}ひどいカビ臭さだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310416265,
+      "src": "10e52050c217",
+      "ja": "{NormalD}ずいぶん{HappyB}タンポンがあるな。",
+      "status": "Machine"
+    },
+    {
+      "id": 310416266,
+      "src": "e2f7913129c3",
+      "ja": "{AngryA}ろうそくか。賢いな。",
+      "status": "Machine"
+    },
+    {
+      "id": 310416267,
+      "src": "049bd6d34ad9",
+      "ja": "{DisgustA}痔の薬か。",
+      "status": "Machine"
+    },
+    {
+      "id": 310416342,
+      "src": "716e6b6bec39",
+      "ja": "ずいぶんガーゼがあるな。",
+      "status": "Machine"
+    },
+    {
+      "id": 310416343,
+      "src": "330d9556cdba",
+      "ja": "ろうそくの箱",
+      "status": "Machine"
+    },
+    {
+      "id": 310416346,
+      "src": "e2919bbef454",
+      "ja": "電源コード",
+      "status": "Machine"
+    },
+    {
+      "id": 310416348,
+      "src": "98b1e42f9fe8",
+      "ja": "タオル",
+      "status": "Machine"
+    },
+    {
+      "id": 310416350,
+      "src": "71df99f6b0f0",
+      "ja": "リー？",
+      "status": "Machine"
+    },
+    {
+      "id": 310416354,
+      "src": "961b91a60908",
+      "ja": "何だってんだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 310416358,
+      "src": "0590085d8634",
+      "ja": "そんなばかな！",
+      "status": "Machine"
+    },
+    {
+      "id": 310416360,
+      "src": "e10af731583e",
+      "ja": "どういうこと？",
+      "status": "Machine"
+    },
+    {
+      "id": 310416373,
+      "src": "3f6bd596f973",
+      "ja": "ケニー、だめ！！",
+      "status": "Machine"
+    },
+    {
+      "id": 310416374,
+      "src": "949e68e216b1",
+      "ja": "高校の卒業証書か。",
+      "status": "Machine"
+    },
+    {
+      "id": 310416375,
+      "src": "a3d7aa6e40a5",
+      "ja": "アンディの大学の卒業証書か。ここの兄弟は、バカじゃないな。",
+      "status": "Machine"
+    },
+    {
+      "id": 310416377,
+      "src": "27635b1b2b2d",
+      "ja": "ウォーカーに何もかも壊される前は、この酪農場は一家の自慢だったんだろうな。",
+      "status": "Machine"
+    },
+    {
+      "id": 310416378,
+      "src": "b9add7f7e81d",
+      "ja": "ふん。子どもたちが遊びでスポーツをしてたのなんて、もう何年も前のことみたいだ……",
+      "status": "Machine"
+    },
+    {
+      "id": 310416379,
+      "src": "b6138989261b",
+      "ja": "先に手を洗ってきてもいいかな？",
+      "status": "Machine"
+    },
+    {
+      "id": 310416382,
+      "src": "f6f0594ad223",
+      "ja": "{DisgustA}マークはどこだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 310416383,
+      "src": "b8e4ec7d1811",
+      "ja": "{HappyB}あら、あの人のことは{HappyA}心配いらないわ。{HappyC}食事はもう上に運んであげたから。{AngryA}休ませてあげてちょうだい。",
+      "status": "Machine"
+    },
+    {
+      "id": 310416385,
+      "src": "a8f5cb7a465a",
+      "ja": "これはどこに続いてるんだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 310416386,
+      "src": "c9c9a65729d8",
+      "ja": "嵐が来そうな気配だな。",
+      "status": "Machine"
+    },
+    {
+      "id": 310416387,
+      "src": "ff5305052df8",
+      "ja": "マークは一体どこだ？\u3000ブレンダは、ここで休んでるって言ってなかったか？",
+      "status": "Machine"
+    },
+    {
+      "id": 310416388,
+      "src": "55c0f78f19e0",
+      "ja": "農業の本に、料理の本。特に変わったものはないな。",
+      "status": "Machine"
+    },
+    {
+      "id": 310416389,
+      "src": "927fa3647c6c",
+      "ja": "なんでこんなにモルヒネが要るんだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 310416390,
+      "src": "1e2b46dbb3b4",
+      "ja": "医療廃棄物がたくさんあるみたいだ。点滴のチューブに、生理食塩水……",
+      "status": "Machine"
+    },
+    {
+      "id": 310416391,
+      "src": "8527ffcf4c74",
+      "ja": "酪農家がこんなものを何に使うんだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 310416392,
+      "src": "e68bc3d6059a",
+      "ja": "よし、もうたくさんだ！\u3000こんなとこ、とっとと出ていくぞ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310416393,
+      "src": "2ca371d9623d",
+      "ja": "洗面所は廊下に出てすぐよ。それと、爪の間もちゃんと洗ってちょうだいね。一日じゅう泥いじりしてたんだから。",
+      "status": "Machine"
+    },
+    {
+      "id": 310416405,
+      "src": "4aee5b9ab48b",
+      "ja": "リー、一体どうしちゃったのよ！？",
+      "status": "Machine"
+    },
+    {
+      "id": 310416406,
+      "src": "c4301ce34081",
+      "ja": "リー、おいおい、何なんだよ！\u3000何か見つけたのか？",
+      "status": "Machine"
+    },
+    {
+      "id": 310416407,
+      "src": "c320b2fb1d18",
+      "ja": "おい、ちょっと落ち着けよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310416408,
+      "src": "667d001ce70b",
+      "ja": "待て、カーチャ。ダックをそばから離すなよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310416409,
+      "src": "01fd1590e389",
+      "ja": "……ケン、私たち、もう――",
+      "status": "Machine"
+    },
+    {
+      "id": 310416410,
+      "src": "c7ed190cda3c",
+      "ja": "ダニーの野球のトロフィーか……",
+      "status": "Machine"
+    },
+    {
+      "id": 310416415,
+      "src": "35dcc4817c08",
+      "ja": "ううっ……",
+      "status": "Machine"
+    },
+    {
+      "id": 310416418,
+      "src": "c7dcd29e0dc7",
+      "ja": "助けてくれ……",
+      "status": "Machine"
+    },
+    {
+      "id": 310416419,
+      "src": "e7ebe3109676",
+      "ja": "頼む……",
+      "status": "Machine"
+    },
+    {
+      "id": 310416423,
+      "src": "0031d2731147",
+      "ja": "一体何だ？",
+      "status": "Machine"
+    },
+    {
+      "id": 310416425,
+      "src": "0b45e0728152",
+      "ja": "誰かいるのか？",
+      "status": "Machine"
+    },
+    {
+      "id": 310416431,
+      "src": "2121d4a6e321",
+      "ja": "大学の卒業証書",
+      "status": "Machine"
+    },
+    {
+      "id": 310416432,
+      "src": "2d35d0953993",
+      "ja": "高校の卒業証書",
+      "status": "Machine"
+    },
+    {
+      "id": 310416433,
+      "src": "96f57a58aff2",
+      "ja": "マークが2階にいる、脚がないんだ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310416434,
+      "src": "1674d81400f8",
+      "ja": "{angryD}誰もどこにも行かせねえ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310416435,
+      "src": "5a6c47209922",
+      "ja": "{HappyB}あんたらには、{AngryB}ここでたっぷり役に立ってもらうぜ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310416436,
+      "src": "1674d81400f8",
+      "ja": "{angryD}誰もどこにも行かせねえ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310416437,
+      "src": "5a6c47209922",
+      "ja": "{HappyB}あんたらには、{AngryB}ここでたっぷり役に立ってもらうぜ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310416438,
+      "src": "953c5fb18b2b",
+      "ja": "モルヒネ",
+      "status": "Machine"
+    },
+    {
+      "id": 310416439,
+      "src": "4b06d84c4c0f",
+      "ja": "医療品",
+      "status": "Machine"
+    },
+    {
+      "id": 310416440,
+      "src": "3f054f43804c",
+      "ja": "ゴミ箱",
+      "status": "Machine"
+    },
+    {
+      "id": 310416442,
+      "src": "e80971588957",
+      "ja": "ああ、神様……",
+      "status": "Machine"
+    },
+    {
+      "id": 310416443,
+      "src": "5e8ee9e226f1",
+      "ja": "クレメンタ――",
+      "status": "Machine"
+    },
+    {
+      "id": 310416445,
+      "src": "88d31ee0a0b3",
+      "ja": "優勝リボン",
+      "status": "Machine"
+    }
+  ]
+}

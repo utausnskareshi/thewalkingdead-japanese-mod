@@ -1,0 +1,397 @@
+{
+  "schema": 1,
+  "set": "MenuSeason4",
+  "landb": "ui_relationships404_english.landb",
+  "entries": [
+    {
+      "id": 396791809,
+      "src": "2a36428839a3",
+      "ja": "ヴァイオレット",
+      "status": "Machine"
+    },
+    {
+      "id": 396791810,
+      "src": "9e3123b4c696",
+      "ja": "テン",
+      "status": "Machine"
+    },
+    {
+      "id": 396791811,
+      "src": "9293e16b8e01",
+      "ja": "ルイ",
+      "status": "Machine"
+    },
+    {
+      "id": 396791812,
+      "src": "1c87abb93646",
+      "ja": "リリー",
+      "status": "Machine"
+    },
+    {
+      "id": 396791813,
+      "src": "9345a35a6fdf",
+      "ja": "ジェームズ",
+      "status": "Machine"
+    },
+    {
+      "id": 396791814,
+      "src": "1620865d63dc",
+      "ja": "ジェームズの信念を尊重して、ウォーカーを殺さずにおくと、ジェームズは感謝した。",
+      "status": "Machine"
+    },
+    {
+      "id": 396791815,
+      "src": "20b394ed0f63",
+      "ja": "どうしても必要なときだけウォーカーを殺したことを、ジェームズは理解してくれた。",
+      "status": "Machine"
+    },
+    {
+      "id": 396791816,
+      "src": "8579b975a6c1",
+      "ja": "野営地のウォーカーをあなたが一体残らず殺したので、ジェームズはやりきれない思いだった。",
+      "status": "Machine"
+    },
+    {
+      "id": 396791818,
+      "src": "f656f593284e",
+      "ja": "ウォーカーに見た目以上の何かがあるとあなたが思わなかったので、ジェームズは失望した。",
+      "status": "Machine"
+    },
+    {
+      "id": 396791820,
+      "src": "1d89b020cf79",
+      "ja": "ウォーカーには見た目以上の何かがあるかもしれないと言うと、ジェームズは心を躍らせた。",
+      "status": "Machine"
+    },
+    {
+      "id": 396791821,
+      "src": "4c4b6165fd4a",
+      "ja": "AJを人殺しにはさせないと言うと、ジェームズは安堵した。",
+      "status": "Machine"
+    },
+    {
+      "id": 396791822,
+      "src": "ca3741aebcc2",
+      "ja": "AJについての心配にあなたが耳を傾けてくれることを、ジェームズは願っていた。",
+      "status": "Machine"
+    },
+    {
+      "id": 396791829,
+      "src": "e66c772b6b9b",
+      "ja": "^font:menuBody^^color:white^ジェームズ\n^font:gameplayDisplay^^color:#e60000^^glyphScale:3^死亡",
+      "status": "Machine"
+    },
+    {
+      "id": 396791830,
+      "src": "89e65641c569",
+      "ja": "^font:menuBody^ジェームズの心に残ったのは\n^font:gameplayDisplay^^glyphScale:2^嫌悪感。",
+      "status": "Machine"
+    },
+    {
+      "id": 396791831,
+      "src": "6bc7407dca8b",
+      "ja": "^font:menuBody^ジェームズの心に残ったのは\n^font:gameplayDisplay^^glyphScale:2^葛藤。",
+      "status": "Machine"
+    },
+    {
+      "id": 396791832,
+      "src": "252a9e81f078",
+      "ja": "^font:menuBody^ジェームズの心に残ったのは\n^font:gameplayDisplay^^glyphScale:2^激しい怒り。",
+      "status": "Machine"
+    },
+    {
+      "id": 396791833,
+      "src": "9403f78e6719",
+      "ja": "あなたを自分の側に引き込めたかもしれないと、リリーは思っていた。",
+      "status": "Machine"
+    },
+    {
+      "id": 396791834,
+      "src": "28c8fb56524d",
+      "ja": "ついに再会したとき、あなたが厄介な存在になると、リリーにはわかっていた。",
+      "status": "Machine"
+    },
+    {
+      "id": 396791836,
+      "src": "20230139809f",
+      "ja": "リリーは、やがてAJに兵士としての素質があると気づいた。",
+      "status": "Machine"
+    },
+    {
+      "id": 396791837,
+      "src": "b9a26c201471",
+      "ja": "リリーは、AJに兵士としての素質があると、すぐに見抜いた。",
+      "status": "Machine"
+    },
+    {
+      "id": 396791842,
+      "src": "a8570669467c",
+      "ja": "^font:menuBody^^color:white^リリー\n^font:gameplayDisplay^^color:#e60000^^glyphScale:3^死亡",
+      "status": "Machine"
+    },
+    {
+      "id": 396791843,
+      "src": "e1aae0ab7dd7",
+      "ja": "^font:menuBody^リリーの心に残ったのは\n^font:gameplayDisplay^^glyphScale:2^後悔。",
+      "status": "Machine"
+    },
+    {
+      "id": 396791844,
+      "src": "a727ca9ca48b",
+      "ja": "^font:menuBody^リリーの心に残ったのは\n^font:gameplayDisplay^^glyphScale:2^屈辱。",
+      "status": "Machine"
+    },
+    {
+      "id": 396791845,
+      "src": "d054124c403b",
+      "ja": "自分ではなくヴァイオレットと過ごすほうを選ばれて、ルイは落ち込んだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396791846,
+      "src": "55ee53c446a2",
+      "ja": "友達だと思っていると伝えると、ルイは元気を取り戻した。",
+      "status": "Machine"
+    },
+    {
+      "id": 396791847,
+      "src": "aa7971ca6fcf",
+      "ja": "想いを打ち明けられて、ルイはひどく驚いた。",
+      "status": "Machine"
+    },
+    {
+      "id": 396791848,
+      "src": "671b4a5219b4",
+      "ja": "ピアノのある部屋で二人きりで過ごして、ルイは勇気づけられた。",
+      "status": "Machine"
+    },
+    {
+      "id": 396791850,
+      "src": "6ab2d273bd32",
+      "ja": "エリクソンに送られた理由をあなたが聞きたがらなかったので、ルイはばつが悪かった。",
+      "status": "Machine"
+    },
+    {
+      "id": 396791851,
+      "src": "8b1407cd5040",
+      "ja": "エリクソンに送られたいきさつにあなたが同情を示すと、ルイは心が落ち着いた。",
+      "status": "Machine"
+    },
+    {
+      "id": 396791852,
+      "src": "f29bad06cc5f",
+      "ja": "過去の話をしたのに何も答えてもらえず、ルイは心細くなった。",
+      "status": "Machine"
+    },
+    {
+      "id": 396791853,
+      "src": "2730823175c1",
+      "ja": "エリクソンに送られた理由を話したのに冗談で返されて、ルイは居心地が悪くなった。",
+      "status": "Machine"
+    },
+    {
+      "id": 396791854,
+      "src": "98c951e1d72e",
+      "ja": "過去をクソみたいな話だと言われて、ルイは丸裸にされた気分になった。",
+      "status": "Machine"
+    },
+    {
+      "id": 396791856,
+      "src": "17e55155bd94",
+      "ja": "略奪者にヴァイオレットが捕まり、ルイは罪悪感にさいなまれた。",
+      "status": "Machine"
+    },
+    {
+      "id": 396791857,
+      "src": "b4e95bc277d8",
+      "ja": "捕らわれたことで、ルイは心に深い傷を負った。",
+      "status": "Machine"
+    },
+    {
+      "id": 396791859,
+      "src": "1b44683ee4a9",
+      "ja": "テンの死に、ルイは打ちのめされている。",
+      "status": "Machine"
+    },
+    {
+      "id": 396791865,
+      "src": "4a0f853b4c20",
+      "ja": "^font:menuBody^ルイの心に残ったのは\n^font:gameplayDisplay^^glyphScale:2^動揺。",
+      "status": "Machine"
+    },
+    {
+      "id": 396791866,
+      "src": "a51a03b56dd7",
+      "ja": "^font:menuBody^^color:white^ルイ\n^font:gameplayDisplay^^color:#e60000^^glyphScale:3^死亡",
+      "status": "Machine"
+    },
+    {
+      "id": 396791867,
+      "src": "6d283b1bac31",
+      "ja": "^font:menuBody^ルイの心に残ったのは\n^font:gameplayDisplay^^glyphScale:2^愛されている実感。",
+      "status": "Machine"
+    },
+    {
+      "id": 396791868,
+      "src": "4e830c84854f",
+      "ja": "^font:menuBody^ルイの心に残ったのは\n^font:gameplayDisplay^^glyphScale:2^謙虚な気持ち。",
+      "status": "Machine"
+    },
+    {
+      "id": 396791869,
+      "src": "c7764bef1e91",
+      "ja": "死後の世界の絵にあなたを描かせてもらえず、テンは悲しんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396791870,
+      "src": "f94757925ec5",
+      "ja": "死後の世界の絵にあなたを描かせてもらえて、テンは喜んだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396791872,
+      "src": "67fed19671e0",
+      "ja": "あなたがマーロンを臆病者と呼んだので、テンは苦々しく思った。",
+      "status": "Machine"
+    },
+    {
+      "id": 396791873,
+      "src": "fd811fd477d5",
+      "ja": "あなたがマーロンの罪を暴いたので、テンは無力感を覚えた。",
+      "status": "Machine"
+    },
+    {
+      "id": 396791874,
+      "src": "ba0743dc54b3",
+      "ja": "あなたがリーダーとしてのマーロンの弱さをさらけ出したので、テンは恨めしく思った。",
+      "status": "Machine"
+    },
+    {
+      "id": 396791876,
+      "src": "7d1ee003e382",
+      "ja": "「ウォーカーの時代」はいつか終わると信じていることを話して、テンは希望を抱いた。",
+      "status": "Machine"
+    },
+    {
+      "id": 396791877,
+      "src": "04ecb8272e70",
+      "ja": "「ウォーカーの時代」が終わる前にみんな死んでいると言われ、テンは打ちのめされた。",
+      "status": "Machine"
+    },
+    {
+      "id": 396791878,
+      "src": "da34145121bb",
+      "ja": "ウォーカーがいつか消えると信じるなんて、どうかしてると言われ、テンは気落ちした。",
+      "status": "Machine"
+    },
+    {
+      "id": 396791883,
+      "src": "c1138a1f4a02",
+      "ja": "^font:menuBody^^color:white^テン\n^font:gameplayDisplay^^color:#e60000^^glyphScale:3^死亡",
+      "status": "Machine"
+    },
+    {
+      "id": 396791884,
+      "src": "a839537436e3",
+      "ja": "^font:menuBody^テンの心に残ったのは\n^font:gameplayDisplay^^glyphScale:2^償いの気持ち。",
+      "status": "Machine"
+    },
+    {
+      "id": 396791885,
+      "src": "f95109a9172c",
+      "ja": "^font:menuBody^テンの心に残ったのは\n^font:gameplayDisplay^^glyphScale:2^大事にされた実感。",
+      "status": "Machine"
+    },
+    {
+      "id": 396791886,
+      "src": "0a4942aecc78",
+      "ja": "自分ではなくルイと過ごすほうを選ばれて、ヴァイオレットはがっかりした。",
+      "status": "Machine"
+    },
+    {
+      "id": 396791887,
+      "src": "608083201078",
+      "ja": "親友だと言われて、ヴァイオレットは胸を打たれた。",
+      "status": "Machine"
+    },
+    {
+      "id": 396791888,
+      "src": "7c11a40497ea",
+      "ja": "想いを打ち明けられて、ヴァイオレットは胸を躍らせた。",
+      "status": "Machine"
+    },
+    {
+      "id": 396791889,
+      "src": "6be88898f74b",
+      "ja": "二人きりで過ごせて、ヴァイオレットは満ち足りた気持ちになった。",
+      "status": "Machine"
+    },
+    {
+      "id": 396791891,
+      "src": "7a6d137c5d7f",
+      "ja": "捕らわれた後、ヴァイオレットは激しい怒りに燃えた。",
+      "status": "Machine"
+    },
+    {
+      "id": 396791892,
+      "src": "074d25e0ed99",
+      "ja": "ルイが略奪者に連れ去られるのを目の当たりにして、ヴァイオレットは復讐心を燃やした。",
+      "status": "Machine"
+    },
+    {
+      "id": 396791894,
+      "src": "3172d83d07c9",
+      "ja": "エリクソンに送られた理由をあなたが聞きたがらなかったので、ヴァイオレットはばつが悪かった。",
+      "status": "Machine"
+    },
+    {
+      "id": 396791895,
+      "src": "139cb1dd629e",
+      "ja": "エリクソンに来た理由をクソみたいな話だと言われて、ヴァイオレットは後悔の念にかられた。",
+      "status": "Machine"
+    },
+    {
+      "id": 396791896,
+      "src": "fe576b891e61",
+      "ja": "エリクソンに送られた理由をみんなに話して、ヴァイオレットは気が重くなった。",
+      "status": "Machine"
+    },
+    {
+      "id": 396791897,
+      "src": "dd841f36667d",
+      "ja": "エリクソンに来た理由にあなたが同情を示すと、ヴァイオレットはわかってもらえたと感じた。",
+      "status": "Machine"
+    },
+    {
+      "id": 396791899,
+      "src": "ab5b0eb359a5",
+      "ja": "テンのことで、ヴァイオレットは悲しみに暮れた。",
+      "status": "Machine"
+    },
+    {
+      "id": 396791905,
+      "src": "aefed1fe49ba",
+      "ja": "^font:menuBody^ヴァイオレットの心に残ったのは\n^font:gameplayDisplay^^glyphScale:2^動揺。",
+      "status": "Machine"
+    },
+    {
+      "id": 396791906,
+      "src": "e1a9eb028dd3",
+      "ja": "^font:menuBody^^color:white^ヴァイオレット\n^font:gameplayDisplay^^color:#e60000^^glyphScale:3^死亡",
+      "status": "Machine"
+    },
+    {
+      "id": 396791907,
+      "src": "d682ee744d7b",
+      "ja": "^font:menuBody^ヴァイオレットの心に残ったのは\n^font:gameplayDisplay^^glyphScale:2^愛されている実感。",
+      "status": "Machine"
+    },
+    {
+      "id": 396791908,
+      "src": "e3a9f4781e0d",
+      "ja": "^font:menuBody^ヴァイオレットの心に残ったのは\n^font:gameplayDisplay^^glyphScale:2^不安。",
+      "status": "Machine"
+    }
+  ]
+}

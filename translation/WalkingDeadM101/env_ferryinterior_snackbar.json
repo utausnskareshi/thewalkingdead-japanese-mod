@@ -1,0 +1,1369 @@
+{
+  "schema": 1,
+  "set": "WalkingDeadM101",
+  "landb": "env_ferryinterior_snackbar_english.landb",
+  "entries": [
+    {
+      "id": 373985303,
+      "src": "2a3fed1ab6bb",
+      "ja": "ウォーカーはいない。",
+      "status": "Machine"
+    },
+    {
+      "id": 373985400,
+      "src": "d5f01c2f441d",
+      "ja": "{ThinkingA}何が見える？",
+      "status": "Machine"
+    },
+    {
+      "id": 373985484,
+      "src": "2385ff3f22a9",
+      "ja": "{ThinkingA}全部ここに置きっぱなしか。{AngryA}俺たちを待ってたみたいに。",
+      "status": "Machine"
+    },
+    {
+      "id": 373985501,
+      "src": "dfd03811edb0",
+      "ja": "[{FearA}]そっちが先だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373985658,
+      "src": "2a7362ed2f12",
+      "ja": "{AngryA}罠みたいだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373985695,
+      "src": "d8af4d17e11b",
+      "ja": "{ShockA}待って。{InquireA}中に何が{SternB}いるかわからない。",
+      "status": "Machine"
+    },
+    {
+      "id": 373985785,
+      "src": "eb3871173819",
+      "ja": "{ShockA}ダッフルバッグがある。{SchemeA}傷みもなさそうだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373985791,
+      "src": "f0c17e047d6b",
+      "ja": "{AngryA}これ以上ハラハラさせないでくれよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373985797,
+      "src": "c39110fbcd8c",
+      "ja": "{SternA}何年も前から空っぽだろうけど、{DoubtA}わからないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373985798,
+      "src": "444ddfcaed06",
+      "ja": "{HappyA}チョコバーが{ThinkingA}魔法みたいにどっさり出てくるとでも思ってるのか？",
+      "status": "Machine"
+    },
+    {
+      "id": 373985799,
+      "src": "8118b0203b59",
+      "ja": "{InquireA}まあ、{SmugA}試して損はないでしょ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373985810,
+      "src": "79c7aff1e0ef",
+      "ja": "{ThinkingA}{body-B}何かあったか？",
+      "status": "Machine"
+    },
+    {
+      "id": 373985830,
+      "src": "5c8c7eea6281",
+      "ja": "弾薬がたっぷりある。",
+      "status": "Machine"
+    },
+    {
+      "id": 373985834,
+      "src": "1a4e304476a5",
+      "ja": "{ShockB}嘘でしょ……",
+      "status": "Machine"
+    },
+    {
+      "id": 373985835,
+      "src": "120245c5b750",
+      "ja": "昔はこれを一日{HappyB}三回食べてた――朝も昼も夜も。{SchemeA}母はいつも頭を抱えてた。",
+      "status": "Machine"
+    },
+    {
+      "id": 373985837,
+      "src": "1f4e3b1273dc",
+      "ja": "{SurpriseB}うわっ、クソッ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373985855,
+      "src": "99ff3af3c91d",
+      "ja": "{WorryA}落ち着いて。{SternA}誰かを傷つけに来たんじゃない。",
+      "status": "Machine"
+    },
+    {
+      "id": 373985877,
+      "src": "07aac9a0ed3e",
+      "ja": "{SternB}誰かがこじ開けてる。",
+      "status": "Machine"
+    },
+    {
+      "id": 373985878,
+      "src": "734d67222570",
+      "ja": "{SadA}今じゃ誰の役にも立たないな。",
+      "status": "Machine"
+    },
+    {
+      "id": 373985879,
+      "src": "c445151125fd",
+      "ja": "{ShockA}お金は残ってる。",
+      "status": "Machine"
+    },
+    {
+      "id": 373985883,
+      "src": "b5fbfb201d29",
+      "ja": "{HappyA}メアリー・リリーズの桃と豆。",
+      "status": "Machine"
+    },
+    {
+      "id": 373985884,
+      "src": "81a92cb63c6a",
+      "ja": "{HappyA}メアリー・リリーズのフルーツミックス。",
+      "status": "Machine"
+    },
+    {
+      "id": 373985890,
+      "src": "0f5227fd1b25",
+      "ja": "{FearA}クソッ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373985916,
+      "src": "ba4b54f78eeb",
+      "ja": "{AngryA}あんたたち、一体何者？",
+      "status": "Machine"
+    },
+    {
+      "id": 373985927,
+      "src": "8638d05c1ade",
+      "ja": "{SchemeB}{body-X}山分けにしない？",
+      "status": "Machine"
+    },
+    {
+      "id": 373985980,
+      "src": "13b7e46d8768",
+      "ja": "{DoubtA}一体どういうこと？",
+      "status": "Machine"
+    },
+    {
+      "id": 373985993,
+      "src": "2b16e638a713",
+      "ja": "{SurpriseA}おい。じっとしてな。",
+      "status": "Machine"
+    },
+    {
+      "id": 373985995,
+      "src": "6e9510c7048d",
+      "ja": "{AngryA}ランダル！",
+      "status": "Machine"
+    },
+    {
+      "id": 373986001,
+      "src": "cead95619ce6",
+      "ja": "{NormalB}全員、船に乗せろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373986007,
+      "src": "ea676fb4b11c",
+      "ja": "このかばんはもらう。",
+      "status": "Machine"
+    },
+    {
+      "id": 373986056,
+      "src": "b75299074d24",
+      "ja": "グレッグ！",
+      "status": "Machine"
+    },
+    {
+      "id": 373986057,
+      "src": "be5b6042d3f0",
+      "ja": "待ってて！",
+      "status": "Machine"
+    },
+    {
+      "id": 373986064,
+      "src": "e3960a0f143f",
+      "ja": "だめーっ！！！",
+      "status": "Machine"
+    },
+    {
+      "id": 373986065,
+      "src": "0d214c41a77b",
+      "ja": "ピート……",
+      "status": "Machine"
+    },
+    {
+      "id": 373986079,
+      "src": "8b108dfb9fd2",
+      "ja": "な――なっ――",
+      "status": "Machine"
+    },
+    {
+      "id": 373986085,
+      "src": "c16338e2b0b4",
+      "ja": "弾薬",
+      "status": "Machine"
+    },
+    {
+      "id": 373986086,
+      "src": "c4d3d42ed3a4",
+      "ja": "薬",
+      "status": "Machine"
+    },
+    {
+      "id": 373986087,
+      "src": "bbb72ba36e75",
+      "ja": "煙草",
+      "status": "Machine"
+    },
+    {
+      "id": 373986088,
+      "src": "dc1dfef88f90",
+      "ja": "缶詰",
+      "status": "Machine"
+    },
+    {
+      "id": 373986089,
+      "src": "6fac93bbdcd4",
+      "ja": "自動販売機",
+      "status": "Machine"
+    },
+    {
+      "id": 373986091,
+      "src": "d64657bdde73",
+      "ja": "レジ",
+      "status": "Machine"
+    },
+    {
+      "id": 373986119,
+      "src": "dc295cd2ad84",
+      "ja": "油断しないで。",
+      "status": "Machine"
+    },
+    {
+      "id": 373986120,
+      "src": "84b3d3909bd4",
+      "ja": "銃を捨てて！",
+      "status": "Machine"
+    },
+    {
+      "id": 373986122,
+      "src": "e91a3fa9c4bf",
+      "ja": "落ち着いて。",
+      "status": "Machine"
+    },
+    {
+      "id": 373986133,
+      "src": "d5f2ff247176",
+      "ja": "私はミショーン。こっちはピート。",
+      "status": "Machine"
+    },
+    {
+      "id": 373986165,
+      "src": "04d8489620da",
+      "ja": "ほかに何か見えるか？",
+      "status": "Machine"
+    },
+    {
+      "id": 373986169,
+      "src": "5645e275911c",
+      "ja": "{ThinkingA}油断なんか、いつだってしてないさ。{ThinkingB}ご忠告どうも。",
+      "status": "Machine"
+    },
+    {
+      "id": 373986170,
+      "src": "34482231825d",
+      "ja": "{SchemeA}静かだけど、{NeutralB}油断しないで。",
+      "status": "Machine"
+    },
+    {
+      "id": 373986172,
+      "src": "80495816f7f2",
+      "ja": "あんたたち、誰だよ？",
+      "status": "Machine"
+    },
+    {
+      "id": 373986173,
+      "src": "fea18a4a1aff",
+      "ja": "{ThinkingB}……やあ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373986175,
+      "src": "48fa0298d709",
+      "ja": "{SternA}私はミショーン。",
+      "status": "Machine"
+    },
+    {
+      "id": 373986247,
+      "src": "874a8a80b081",
+      "ja": "いいから、かばんを取って。行くよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373986248,
+      "src": "d1bc60bd2517",
+      "ja": "どうするんだよ？",
+      "status": "Machine"
+    },
+    {
+      "id": 373986250,
+      "src": "a92fe6437626",
+      "ja": "{AngryA}{body-Tense}冗談じゃない。{SternB}そのかばんはこっちのものだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373986254,
+      "src": "6520c3d188b8",
+      "ja": "{FearB}ちくしょう！",
+      "status": "Machine"
+    },
+    {
+      "id": 373986260,
+      "src": "a8d9fa888f6c",
+      "ja": "{SchemeA}何もいないみたいだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373986262,
+      "src": "7378207e050c",
+      "ja": "{AngryB}早く！",
+      "status": "Machine"
+    },
+    {
+      "id": 373986263,
+      "src": "ea1d4c898a10",
+      "ja": "{FearB}言えよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 373986264,
+      "src": "82575cdd1568",
+      "ja": "{SmugB}こっちはピート。",
+      "status": "Machine"
+    },
+    {
+      "id": 373986266,
+      "src": "c230857508a1",
+      "ja": "{FearA}しゃべれ{FearB}よ！",
+      "status": "Machine"
+    },
+    {
+      "id": 373986267,
+      "src": "1dd3c4713760",
+      "ja": "{SurpriseB}まあ、落ち着け{SadA}って……",
+      "status": "Machine"
+    },
+    {
+      "id": 373986275,
+      "src": "292dd23595fb",
+      "ja": "待てよ、その声には聞き覚えが……",
+      "status": "Machine"
+    },
+    {
+      "id": 373986280,
+      "src": "6749ab504872",
+      "ja": "あのポンコツ、そのすぐ後に動かなくなって……",
+      "status": "Machine"
+    },
+    {
+      "id": 373986285,
+      "src": "82aa54c4b504",
+      "ja": "知らないの？",
+      "status": "Machine"
+    },
+    {
+      "id": 373986286,
+      "src": "fa6d55d2d087",
+      "ja": "ここで何があったんだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 373986300,
+      "src": "2b1a87d38c1b",
+      "ja": "嫌な感じだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373986301,
+      "src": "8deb10382acd",
+      "ja": "空っぽだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373986302,
+      "src": "8b2c1f50f3d5",
+      "ja": "頼んでるんじゃない。",
+      "status": "Machine"
+    },
+    {
+      "id": 373986305,
+      "src": "05d889b534cd",
+      "ja": "あれ、あんたたちだったの？",
+      "status": "Machine"
+    },
+    {
+      "id": 373986306,
+      "src": "8b28c28f3b25",
+      "ja": "ここには人がいたんだ。共同体が……",
+      "status": "Machine"
+    },
+    {
+      "id": 373986337,
+      "src": "fa6d55d2d087",
+      "ja": "ここで何があったんだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 373986339,
+      "src": "8b28c28f3b25",
+      "ja": "ここには人がいたんだ。共同体が……",
+      "status": "Machine"
+    },
+    {
+      "id": 373986340,
+      "src": "82aa54c4b504",
+      "ja": "知らないの？",
+      "status": "Machine"
+    },
+    {
+      "id": 373986343,
+      "src": "b93a9921aeda",
+      "ja": "あの女に言われて来たんでしょ……違う？",
+      "status": "Machine"
+    },
+    {
+      "id": 373986344,
+      "src": "77db39edccc3",
+      "ja": "私が何か見てないか、確かめるために。",
+      "status": "Machine"
+    },
+    {
+      "id": 373986345,
+      "src": "e77aafe039e0",
+      "ja": "何があったか話して。",
+      "status": "Machine"
+    },
+    {
+      "id": 373986346,
+      "src": "9ace334019ba",
+      "ja": "誰のこと？",
+      "status": "Machine"
+    },
+    {
+      "id": 373986347,
+      "src": "46791154da22",
+      "ja": "とにかく落ち着いて。",
+      "status": "Machine"
+    },
+    {
+      "id": 373986348,
+      "src": "11d73500038f",
+      "ja": "とにかく、ここで何があったか話して。",
+      "status": "Machine"
+    },
+    {
+      "id": 373986349,
+      "src": "f21f015f41d2",
+      "ja": "誰のこと？\u3000誰に言われて来たと思ってるの？",
+      "status": "Machine"
+    },
+    {
+      "id": 373986350,
+      "src": "59062023f2e8",
+      "ja": "ねえ、とにかく落ち着いて。いい？",
+      "status": "Machine"
+    },
+    {
+      "id": 373986351,
+      "src": "befcc6b9f437",
+      "ja": "サム？",
+      "status": "Machine"
+    },
+    {
+      "id": 373986352,
+      "src": "c58738d9e5a2",
+      "ja": "そういうことなんでしょ？",
+      "status": "Machine"
+    },
+    {
+      "id": 373986353,
+      "src": "a1a62787f05c",
+      "ja": "私の後ろにいて。",
+      "status": "Machine"
+    },
+    {
+      "id": 373986354,
+      "src": "39021f910105",
+      "ja": "ちょっと待ってくれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373986355,
+      "src": "3a6d5f57ef9d",
+      "ja": "お前たちを傷つけに来たんじゃない。",
+      "status": "Machine"
+    },
+    {
+      "id": 373986356,
+      "src": "5ead06e4d978",
+      "ja": "かばんを取って。",
+      "status": "Machine"
+    },
+    {
+      "id": 373986357,
+      "src": "6749ab504872",
+      "ja": "あのポンコツ、そのすぐ後に動かなくなって……",
+      "status": "Machine"
+    },
+    {
+      "id": 373986358,
+      "src": "05d889b534cd",
+      "ja": "あれ、あんたたちだったの？",
+      "status": "Machine"
+    },
+    {
+      "id": 373986362,
+      "src": "7a5e4e82da05",
+      "ja": "その中身は、もう私たちのものだよ。先に見つけたんだから、下がって。",
+      "status": "Machine"
+    },
+    {
+      "id": 373986363,
+      "src": "0cdf0c107be4",
+      "ja": "待てよ……",
+      "status": "Machine"
+    },
+    {
+      "id": 373986373,
+      "src": "41557830d00f",
+      "ja": "落ち着け。落ち着けって。",
+      "status": "Machine"
+    },
+    {
+      "id": 373986374,
+      "src": "d504761872c9",
+      "ja": "こんなこと、したくないんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373986375,
+      "src": "ed6fdd9c6b54",
+      "ja": "でも、その中身が要るの。",
+      "status": "Machine"
+    },
+    {
+      "id": 373986376,
+      "src": "c10e1058f1fa",
+      "ja": "だから下がって。",
+      "status": "Machine"
+    },
+    {
+      "id": 373986377,
+      "src": "2ec985f66ef7",
+      "ja": "わかったよ。な？",
+      "status": "Machine"
+    },
+    {
+      "id": 373986386,
+      "src": "a3f036f435e7",
+      "ja": "おいおい、冗談だろ……",
+      "status": "Machine"
+    },
+    {
+      "id": 373986388,
+      "src": "3b9e4b46c825",
+      "ja": "お前か。",
+      "status": "Machine"
+    },
+    {
+      "id": 373986399,
+      "src": "a898cca6ace2",
+      "ja": "ダッフルバッグ",
+      "status": "Machine"
+    },
+    {
+      "id": 373986404,
+      "src": "bcaa70c1c3ac",
+      "ja": "こいつらはノーマのところへ連れていく。",
+      "status": "Machine"
+    },
+    {
+      "id": 373986405,
+      "src": "6f8e33aa511c",
+      "ja": "鍵がかかってる。",
+      "status": "Machine"
+    },
+    {
+      "id": 373986414,
+      "src": "fbf247e43d37",
+      "ja": "ドア",
+      "status": "Machine"
+    },
+    {
+      "id": 373986418,
+      "src": "6c4bb8485259",
+      "ja": "これを船に積んで、遊覧ツアーで料金を取ろうか。",
+      "status": "Machine"
+    },
+    {
+      "id": 373986419,
+      "src": "2725bb865cfa",
+      "ja": "言ったでしょ？",
+      "status": "Machine"
+    },
+    {
+      "id": 373986420,
+      "src": "b8aaad73de81",
+      "ja": "ピート、かばんを持って。",
+      "status": "Machine"
+    },
+    {
+      "id": 373986451,
+      "src": "a74bc78f6e28",
+      "ja": "山分けしよう。",
+      "status": "Machine"
+    },
+    {
+      "id": 373986452,
+      "src": "c3cdff149fcd",
+      "ja": "私の物は出させて……",
+      "status": "Machine"
+    },
+    {
+      "id": 373986460,
+      "src": "af48adf06e62",
+      "ja": "まだいけるかな。",
+      "status": "Machine"
+    },
+    {
+      "id": 373986461,
+      "src": "0f543e068b4b",
+      "ja": "次にいつ見つかるか、わからないからね。",
+      "status": "Machine"
+    },
+    {
+      "id": 373986462,
+      "src": "87185fa3084b",
+      "ja": "誰か、甘いもの好きがいたんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373986463,
+      "src": "781b5b30cafc",
+      "ja": "そいつには、もう何年もありついてないな。",
+      "status": "Machine"
+    },
+    {
+      "id": 373986464,
+      "src": "85a2862b431e",
+      "ja": "分けるなんて、誰が言った？",
+      "status": "Machine"
+    },
+    {
+      "id": 373986465,
+      "src": "42c7c9d89a4a",
+      "ja": "かわいい。",
+      "status": "Machine"
+    },
+    {
+      "id": 373986466,
+      "src": "f592a2a76920",
+      "ja": "オークが喜びそうだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373986469,
+      "src": "0cf833601a82",
+      "ja": "薬がたくさんある。",
+      "status": "Machine"
+    },
+    {
+      "id": 373986470,
+      "src": "b337eb232347",
+      "ja": "こんなに、どこから持ってきたんだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 373986471,
+      "src": "04ef39e0d283",
+      "ja": "煙草だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373986472,
+      "src": "ab717350e882",
+      "ja": "ベルトには見せるなよ。やっと禁煙させたところなんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373986475,
+      "src": "5e2e7b70712c",
+      "ja": "{SurpriseB}何なの、これ？",
+      "status": "Machine"
+    },
+    {
+      "id": 373986476,
+      "src": "bb78f97b6c8c",
+      "ja": "気をつけなよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373986478,
+      "src": "9cb7cf6b9497",
+      "ja": "名前なんかどうでもいいよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373986479,
+      "src": "0296ffd58ba7",
+      "ja": "そのかばんは私たちのものだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373986480,
+      "src": "c07fbfae3dbf",
+      "ja": "そいつの言うことなんか聞かないで。",
+      "status": "Machine"
+    },
+    {
+      "id": 373986481,
+      "src": "235c397c7545",
+      "ja": "だから、どいてよ。いい？",
+      "status": "Machine"
+    },
+    {
+      "id": 373986482,
+      "src": "3d42b9a56bee",
+      "ja": "ばかな真似はしないで。",
+      "status": "Machine"
+    },
+    {
+      "id": 373986485,
+      "src": "83ff6138df4f",
+      "ja": "銃を持ってるのはこっちだよ。忘れた？",
+      "status": "Machine"
+    },
+    {
+      "id": 373986486,
+      "src": "5f6bb166b079",
+      "ja": "お断り。",
+      "status": "Machine"
+    },
+    {
+      "id": 373986487,
+      "src": "d4e0ce771920",
+      "ja": "中に私たちの物も入ってる。それを取らせてくれれば――",
+      "status": "Machine"
+    },
+    {
+      "id": 373986488,
+      "src": "8be6eb196a9b",
+      "ja": "そうはいかないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373986489,
+      "src": "651681f071e7",
+      "ja": "考えておく。",
+      "status": "Machine"
+    },
+    {
+      "id": 373986490,
+      "src": "02aa712e44ce",
+      "ja": "考えておく、だって！？",
+      "status": "Machine"
+    },
+    {
+      "id": 373986491,
+      "src": "83ff6138df4f",
+      "ja": "銃を持ってるのはこっちだよ。忘れた？",
+      "status": "Machine"
+    },
+    {
+      "id": 373986492,
+      "src": "3e9e13cadb1e",
+      "ja": "待って。何？",
+      "status": "Machine"
+    },
+    {
+      "id": 373986496,
+      "src": "3be2076c3456",
+      "ja": "うわっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 373986497,
+      "src": "4dcb71f5bfeb",
+      "ja": "やめて！",
+      "status": "Machine"
+    },
+    {
+      "id": 373986498,
+      "src": "7de79f6e8a8d",
+      "ja": "ちょっと！",
+      "status": "Machine"
+    },
+    {
+      "id": 373986499,
+      "src": "34621f0d50c8",
+      "ja": "待ってくれ！",
+      "status": "Machine"
+    },
+    {
+      "id": 373986501,
+      "src": "45cdc196a58d",
+      "ja": "放して！",
+      "status": "Machine"
+    },
+    {
+      "id": 373986502,
+      "src": "ddf86ea39ab0",
+      "ja": "泥棒どもを捕まえたようだな。よくやった。",
+      "status": "Machine"
+    },
+    {
+      "id": 373986563,
+      "src": "dcf2f9fb4e0a",
+      "ja": "どうも引っかかるな。",
+      "status": "Machine"
+    },
+    {
+      "id": 373986565,
+      "src": "87a2863defc3",
+      "ja": "こっちだって同じだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373986566,
+      "src": "281108d41c42",
+      "ja": "自分の分は自分で探せっての。",
+      "status": "Machine"
+    },
+    {
+      "id": 373986567,
+      "src": "cb084a912a28",
+      "ja": "あんたたちより、私たちのほうが必要なんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373986570,
+      "src": "2bb8d68c795b",
+      "ja": "しかも今度は、助っ人つきか。",
+      "status": "Machine"
+    },
+    {
+      "id": 373986571,
+      "src": "371e00a13651",
+      "ja": "これ、どういうこと？",
+      "status": "Machine"
+    },
+    {
+      "id": 373986572,
+      "src": "3ccdaf3cabf0",
+      "ja": "面白えな。",
+      "status": "Machine"
+    },
+    {
+      "id": 373986573,
+      "src": "4fd47e6ee99e",
+      "ja": "この子の仲間じゃない。",
+      "status": "Machine"
+    },
+    {
+      "id": 373986577,
+      "src": "49dda1caa5c7",
+      "ja": "とぼけんな。",
+      "status": "Machine"
+    },
+    {
+      "id": 373986578,
+      "src": "53fc61ea3d5a",
+      "ja": "信じていいもんかね。",
+      "status": "Machine"
+    },
+    {
+      "id": 373986579,
+      "src": "26dd26263fe4",
+      "ja": "はあ！？",
+      "status": "Machine"
+    },
+    {
+      "id": 373986580,
+      "src": "041d0d54d0d1",
+      "ja": "この子の仲間じゃない。私たちは何の関係もない。",
+      "status": "Machine"
+    },
+    {
+      "id": 373986581,
+      "src": "f55b700c8a5e",
+      "ja": "放して！",
+      "status": "Machine"
+    },
+    {
+      "id": 373986584,
+      "src": "3324b50134dd",
+      "ja": "妙な真似をしたら……撃て。",
+      "status": "Machine"
+    },
+    {
+      "id": 373986585,
+      "src": "2f1a1f802152",
+      "ja": "わかってるよ。でも、こいつはすごいぞ……",
+      "status": "Machine"
+    },
+    {
+      "id": 373986586,
+      "src": "2bc38158e6ba",
+      "ja": "これは誤解だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373986587,
+      "src": "2bc38158e6ba",
+      "ja": "これは誤解だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373986588,
+      "src": "473bb2a2425a",
+      "ja": "揉め事を起こす気はない。いい？\u3000とにかく放して。",
+      "status": "Machine"
+    },
+    {
+      "id": 373986589,
+      "src": "d5329c330dbc",
+      "ja": "座って話し合えばわかるさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373986590,
+      "src": "1c66111345ec",
+      "ja": "話ならしてやるさ。だが、ここじゃねえ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373986599,
+      "src": "61bfd2730590",
+      "ja": "ダッフルバッグに入れる",
+      "status": "Machine"
+    },
+    {
+      "id": 373986600,
+      "src": "61bfd2730590",
+      "ja": "ダッフルバッグに入れる",
+      "status": "Machine"
+    },
+    {
+      "id": 373986601,
+      "src": "61bfd2730590",
+      "ja": "ダッフルバッグに入れる",
+      "status": "Machine"
+    },
+    {
+      "id": 373986609,
+      "src": "29a02b825777",
+      "ja": "グレッグ？",
+      "status": "Machine"
+    },
+    {
+      "id": 373986610,
+      "src": "68bd6720677a",
+      "ja": "{FearB}言えよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 373986611,
+      "src": "7f09ec41d092",
+      "ja": "武器を捨てて。",
+      "status": "Machine"
+    },
+    {
+      "id": 373986612,
+      "src": "72438bd75695",
+      "ja": "こいつは本当にありがたいぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373986613,
+      "src": "037f3351384c",
+      "ja": "薬だけでも大したもんだ……",
+      "status": "Machine"
+    },
+    {
+      "id": 373986614,
+      "src": "c668568815d2",
+      "ja": "何かあったか？",
+      "status": "Machine"
+    },
+    {
+      "id": 373986615,
+      "src": "95e93cfc319c",
+      "ja": "食い物は入ってるか？",
+      "status": "Machine"
+    },
+    {
+      "id": 373986616,
+      "src": "e4d126b7080a",
+      "ja": "ウォーカーはいないよな？",
+      "status": "Machine"
+    },
+    {
+      "id": 373986617,
+      "src": "ab111eebad16",
+      "ja": "人のいる気配は？",
+      "status": "Machine"
+    },
+    {
+      "id": 373986618,
+      "src": "a4dbaaacadc6",
+      "ja": "ここは気味が悪いな。",
+      "status": "Machine"
+    },
+    {
+      "id": 373986619,
+      "src": "9598b3fe9e86",
+      "ja": "何も見えないな。",
+      "status": "Machine"
+    },
+    {
+      "id": 373986621,
+      "src": "fcd49d5d70d7",
+      "ja": "まさか、そこに無線があったりはしないよな？",
+      "status": "Machine"
+    },
+    {
+      "id": 373986623,
+      "src": "609352fbc702",
+      "ja": "持っていこう。",
+      "status": "Machine"
+    },
+    {
+      "id": 373986624,
+      "src": "287764c358cd",
+      "ja": "これ、大好きなんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373986626,
+      "src": "ef8faeedc096",
+      "ja": "なあ、いいか、とにかく――",
+      "status": "Machine"
+    },
+    {
+      "id": 373986627,
+      "src": "281549de6e18",
+      "ja": "私はミショーン。こっちはピート。",
+      "status": "Machine"
+    },
+    {
+      "id": 373986628,
+      "src": "52a0ecf921db",
+      "ja": "持っていっていい。",
+      "status": "Machine"
+    },
+    {
+      "id": 373986629,
+      "src": "0ca6b7f1fbe4",
+      "ja": "持っていって。あんたたちのものだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373986630,
+      "src": "347128dd2a50",
+      "ja": "そう、あっさりね。争うことはない。",
+      "status": "Machine"
+    },
+    {
+      "id": 373986631,
+      "src": "a6b5f4bc775a",
+      "ja": "そんなあっさり、手放すっていうの？",
+      "status": "Machine"
+    },
+    {
+      "id": 373986632,
+      "src": "c1b87cd1d7ba",
+      "ja": "信じられない。",
+      "status": "Machine"
+    },
+    {
+      "id": 373986633,
+      "src": "54359c3390eb",
+      "ja": "待てよ……お前、無線で聞いた娘だな。",
+      "status": "Machine"
+    },
+    {
+      "id": 373986634,
+      "src": "6e4f5253691f",
+      "ja": "たまげたな。",
+      "status": "Machine"
+    },
+    {
+      "id": 373986636,
+      "src": "e5471fc5ee25",
+      "ja": "それと、気をつけろよ。新顔の連中は、ハンパじゃねえぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373986637,
+      "src": "11676ffe8784",
+      "ja": "ほかは全部あさられてるのに、これだけ残ってる？\u3000おかしい……",
+      "status": "Machine"
+    },
+    {
+      "id": 373986639,
+      "src": "2a67b1920deb",
+      "ja": "置いていくわけにはいかないだろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373986641,
+      "src": "132cc449a8f3",
+      "ja": "まあ、確かにちょっと妙だけどな。",
+      "status": "Machine"
+    },
+    {
+      "id": 373986646,
+      "src": "06d06bf6014b",
+      "ja": "グレッグ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373986647,
+      "src": "45663e04c39f",
+      "ja": "妙な動きをしたら、迷わず撃つから。",
+      "status": "Machine"
+    },
+    {
+      "id": 373986648,
+      "src": "7366c75f3b68",
+      "ja": "いいよ、持っていって。",
+      "status": "Machine"
+    },
+    {
+      "id": 373986649,
+      "src": "2d109b1d4e0d",
+      "ja": "そう、あっさりね。",
+      "status": "Machine"
+    },
+    {
+      "id": 373986650,
+      "src": "0909893a0e84",
+      "ja": "そんなあっさり？",
+      "status": "Machine"
+    },
+    {
+      "id": 373986652,
+      "src": "8731dc4185cd",
+      "ja": "クソッ……",
+      "status": "Machine"
+    },
+    {
+      "id": 373986653,
+      "src": "e52ac0b0b421",
+      "ja": "ランダル？",
+      "status": "Machine"
+    },
+    {
+      "id": 373986663,
+      "src": "88f0f980987b",
+      "ja": "一人でやってるのかと思ってたぜ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373986665,
+      "src": "29df60c31a74",
+      "ja": "見込み違いだったらしいな。",
+      "status": "Machine"
+    },
+    {
+      "id": 373986674,
+      "src": "048b65ed3992",
+      "ja": "包帯",
+      "status": "Machine"
+    },
+    {
+      "id": 373986675,
+      "src": "bec9574f0f98",
+      "ja": "誰も見当たらない。",
+      "status": "Machine"
+    },
+    {
+      "id": 373986678,
+      "src": "283dbd2be235",
+      "ja": "今すぐ出てきて！",
+      "status": "Machine"
+    },
+    {
+      "id": 373986679,
+      "src": "7ac7e8d978c5",
+      "ja": "［ロッカーを開ける］",
+      "status": "Machine"
+    },
+    {
+      "id": 373986680,
+      "src": "1bfc7bdc6119",
+      "ja": "［ロッカーを刺す］",
+      "status": "Machine"
+    },
+    {
+      "id": 373986682,
+      "src": "3ac9565b6879",
+      "ja": "考えておく……",
+      "status": "Machine"
+    },
+    {
+      "id": 373986685,
+      "src": "8ee73cb15df4",
+      "ja": "［ダッフルバッグをつかむ］",
+      "status": "Machine"
+    },
+    {
+      "id": 373986686,
+      "src": "779415724bca",
+      "ja": "［行かせる］",
+      "status": "Machine"
+    },
+    {
+      "id": 373986689,
+      "src": "0543437b20c9",
+      "ja": "レジだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373986690,
+      "src": "833fa72df4b3",
+      "ja": "誰も見当たらない。",
+      "status": "Machine"
+    },
+    {
+      "id": 373986692,
+      "src": "1beacc471b6f",
+      "ja": "クソッ！",
+      "status": "Machine"
+    },
+    {
+      "id": 373986693,
+      "src": "91147e7dbe44",
+      "ja": "そこにいるのが誰でも――出てきて。",
+      "status": "Machine"
+    },
+    {
+      "id": 373986694,
+      "src": "40d48856612a",
+      "ja": "通りかかっただけだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373986695,
+      "src": "3dee01566e96",
+      "ja": "はいはい、そうでしょうね。",
+      "status": "Machine"
+    },
+    {
+      "id": 373986696,
+      "src": "dea07aa53704",
+      "ja": "止めろ！",
+      "status": "Machine"
+    },
+    {
+      "id": 373986697,
+      "src": "4c69c957e155",
+      "ja": "ドアがある。",
+      "status": "Machine"
+    },
+    {
+      "id": 373986698,
+      "src": "74baa301896c",
+      "ja": "ほかに何かないか、見てみよう。",
+      "status": "Machine"
+    },
+    {
+      "id": 373986701,
+      "src": "d368f8fe8aa9",
+      "ja": "サム一人で、これを全部やったわけじゃねえよな。",
+      "status": "Machine"
+    },
+    {
+      "id": 373986702,
+      "src": "d64657bdde73",
+      "ja": "レジ",
+      "status": "Machine"
+    },
+    {
+      "id": 373986703,
+      "src": "a898cca6ace2",
+      "ja": "ダッフルバッグ",
+      "status": "Machine"
+    },
+    {
+      "id": 373986705,
+      "src": "777674a11952",
+      "ja": "下がれ！",
+      "status": "Machine"
+    },
+    {
+      "id": 373986707,
+      "src": "b6b243caef1e",
+      "ja": "近づく",
+      "status": "Machine"
+    },
+    {
+      "id": 373986710,
+      "src": "fbf247e43d37",
+      "ja": "ドア",
+      "status": "Machine"
+    },
+    {
+      "id": 373986711,
+      "src": "69563c2beb75",
+      "ja": "音がするロッカー",
+      "status": "Machine"
+    },
+    {
+      "id": 373986712,
+      "src": "5d37d431109d",
+      "ja": "ロッカー",
+      "status": "Machine"
+    },
+    {
+      "id": 373986713,
+      "src": "f23d2cbde8b7",
+      "ja": "フルーツ飲料",
+      "status": "Machine"
+    },
+    {
+      "id": 373986714,
+      "src": "4295f6e42f3f",
+      "ja": "戸棚",
+      "status": "Machine"
+    },
+    {
+      "id": 373986715,
+      "src": "108f656ac6ae",
+      "ja": "下がれよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373986718,
+      "src": "65435a49b1e6",
+      "ja": "キャンディの瓶",
+      "status": "Machine"
+    }
+  ]
+}

@@ -1,0 +1,1399 @@
+{
+  "schema": 1,
+  "set": "WalkingDead204",
+  "landb": "env_civilwarmemorialobservationdeckevening_english.landb",
+  "entries": [
+    {
+      "id": 359010305,
+      "src": "52e6a14e1882",
+      "ja": "{HappyA}……こんなに人間らしい気分になったのは、久しぶりだよ。もう忘れかけてた――",
+      "status": "Machine"
+    },
+    {
+      "id": 359010306,
+      "src": "7c2f9469e5df",
+      "ja": "{FearB}クレメンタイン！？",
+      "status": "Machine"
+    },
+    {
+      "id": 359010307,
+      "src": "525d4c3d5044",
+      "ja": "{FearB}ルーク！？",
+      "status": "Machine"
+    },
+    {
+      "id": 359010309,
+      "src": "c6a2e713bc9d",
+      "ja": "{FearB}ジェーン！？",
+      "status": "Machine"
+    },
+    {
+      "id": 359010310,
+      "src": "60ba58e3f1e4",
+      "ja": "{NormalA}何？",
+      "status": "Machine"
+    },
+    {
+      "id": 359010312,
+      "src": "862e17d82932",
+      "ja": "{SadA}クレム、聞いてくれ……",
+      "status": "Machine"
+    },
+    {
+      "id": 359010321,
+      "src": "e33f916e7bb3",
+      "ja": "{SadA}なんか、成り行きでさ。その、俺は別に、えっと――",
+      "status": "Machine"
+    },
+    {
+      "id": 359010322,
+      "src": "d84bebc551e7",
+      "ja": "{AngryA}何がどうなってるのか、教えてくれよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 359010325,
+      "src": "c5ef52768ef3",
+      "ja": "{AngryA}おい、ちょっと待てよ……",
+      "status": "Machine"
+    },
+    {
+      "id": 359010327,
+      "src": "fdfed8a0b4e4",
+      "ja": "{AngryA}どうなってるかだと？\u3000てめえが向こう見ずなクソバカ野郎だってことだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359010336,
+      "src": "36f7da39b0de",
+      "ja": "{AngryA}ルーク、黙って！",
+      "status": "Machine"
+    },
+    {
+      "id": 359010337,
+      "src": "752e20bdea03",
+      "ja": "{FearA}レベッカの赤ちゃんが生まれそうなの！",
+      "status": "Machine"
+    },
+    {
+      "id": 359010341,
+      "src": "d47f3861f178",
+      "ja": "{FearA}クソッ、{SadA}悪かった。",
+      "status": "Machine"
+    },
+    {
+      "id": 359010342,
+      "src": "1049666c8f94",
+      "ja": "{FearA}こっちだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359010345,
+      "src": "ca696c38c4bc",
+      "ja": "{FearA}ほら。えっと、俺たち、何かしたほうが……",
+      "status": "Machine"
+    },
+    {
+      "id": 359010348,
+      "src": "032a8ded4c5f",
+      "ja": "{SadA}そうそう。痛みが引くまで、こらえて。",
+      "status": "Machine"
+    },
+    {
+      "id": 359010350,
+      "src": "786de0a3b3b9",
+      "ja": "{SadC}ああ、神様、神様。ううっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 359010351,
+      "src": "4d55561bb1d2",
+      "ja": "{SadC}もう耐えられない。",
+      "status": "Machine"
+    },
+    {
+      "id": 359010352,
+      "src": "5939a9ad4a37",
+      "ja": "{SadB}できることは全部やってるからね。",
+      "status": "Machine"
+    },
+    {
+      "id": 359010353,
+      "src": "a79c96771210",
+      "ja": "{FearA}薬があるの。痛いのが楽になると思う。",
+      "status": "Machine"
+    },
+    {
+      "id": 359010354,
+      "src": "7ca973293f11",
+      "ja": "{SurpriseA}オキシコドンみたいだね。",
+      "status": "Machine"
+    },
+    {
+      "id": 359010355,
+      "src": "4bd6f0893c8f",
+      "ja": "{SadA}待て、待て。妊婦が飲んでも大丈夫なのか？",
+      "status": "Machine"
+    },
+    {
+      "id": 359010356,
+      "src": "6e1dda2a8f2f",
+      "ja": "{SurpriseA}何の薬だ？",
+      "status": "Machine"
+    },
+    {
+      "id": 359010357,
+      "src": "71e4751d1070",
+      "ja": "{SadC}いいから{AngryC}そのクソ薬をよこしな！",
+      "status": "Machine"
+    },
+    {
+      "id": 359010358,
+      "src": "dc07bf8ac007",
+      "ja": "{AngryB}欲しいんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359010359,
+      "src": "e77e01c0a818",
+      "ja": "{SadC}わかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 359010364,
+      "src": "2ae2b2efbb32",
+      "ja": "{AngryA}奴ら、階段を上がってくるぞ！",
+      "status": "Machine"
+    },
+    {
+      "id": 359010386,
+      "src": "47fe0af8ca7d",
+      "ja": "{FearC}ジェーン！",
+      "status": "Machine"
+    },
+    {
+      "id": 359010406,
+      "src": "dd868da60ae4",
+      "ja": "{AngryCX}クソッ！",
+      "status": "Machine"
+    },
+    {
+      "id": 359010437,
+      "src": "736630e32637",
+      "ja": "{SadC}ああ……なんてこと。",
+      "status": "Machine"
+    },
+    {
+      "id": 359010438,
+      "src": "649ca040c41d",
+      "ja": "{SadC}そんな……",
+      "status": "Machine"
+    },
+    {
+      "id": 359010802,
+      "src": "95595e55004f",
+      "ja": "{FearB}まいったな、クレム。これは別に……えっと。",
+      "status": "Machine"
+    },
+    {
+      "id": 359010803,
+      "src": "a73a07b74b7b",
+      "ja": "{FearA}待て、何の騒ぎだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 359010806,
+      "src": "115cda600ca5",
+      "ja": "{FearA}ここだよ。楽な姿勢になろうね。",
+      "status": "Machine"
+    },
+    {
+      "id": 359010808,
+      "src": "32fc254d94c3",
+      "ja": "{AngryC}役に立ちてえんなら、外に出てウォーカーどもを近づけるな！",
+      "status": "Machine"
+    },
+    {
+      "id": 359010810,
+      "src": "d9fdf26ccee5",
+      "ja": "{AngryA}ここは俺がやる。前にも経験があるんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359010815,
+      "src": "1809af39d5f4",
+      "ja": "{FearCX}うおっ、クソったれ！",
+      "status": "Machine"
+    },
+    {
+      "id": 359010843,
+      "src": "2c90eb4ae4d9",
+      "ja": "{AngryC}クソッ、いつまで続くんだよ！？",
+      "status": "Machine"
+    },
+    {
+      "id": 359010858,
+      "src": "11c0d619d555",
+      "ja": "{AngryC}ほら、早く！",
+      "status": "Machine"
+    },
+    {
+      "id": 359010866,
+      "src": "88adbd8ab436",
+      "ja": "{SadC}……ま……まさか……",
+      "status": "Machine"
+    },
+    {
+      "id": 359010867,
+      "src": "907d89b54e98",
+      "ja": "{SadB}ケニー？\u3000{SadC}何が……",
+      "status": "Machine"
+    },
+    {
+      "id": 359010869,
+      "src": "e6fde9ab5615",
+      "ja": "{SadCX}クソッ。クソッ！\u3000うっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 359010872,
+      "src": "bdb05d8de91a",
+      "ja": "{SadA}大丈夫だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359010873,
+      "src": "ae06bb52bacd",
+      "ja": "{FearC}下がれ！\u3000{FearCX}下がれ！",
+      "status": "Machine"
+    },
+    {
+      "id": 359010874,
+      "src": "2fb8858d3093",
+      "ja": "{AngryC}外は一体どうなってやがる！？",
+      "status": "Machine"
+    },
+    {
+      "id": 359010876,
+      "src": "c75b4d5b038f",
+      "ja": "{AngryB}よじ登ってくる。",
+      "status": "Machine"
+    },
+    {
+      "id": 359010884,
+      "src": "4012aebbdbd6",
+      "ja": "{AngryB}無理だよ！\u3000分厚すぎる！",
+      "status": "Machine"
+    },
+    {
+      "id": 359010886,
+      "src": "230e0ed610b7",
+      "ja": "{AngryA}だめだ、うまくいかねえ！",
+      "status": "Machine"
+    },
+    {
+      "id": 359010887,
+      "src": "8e74a7c33a77",
+      "ja": "{AngryA}ああ、もう。",
+      "status": "Machine"
+    },
+    {
+      "id": 359010890,
+      "src": "e3b655926733",
+      "ja": "{AngryA}持ち上げて！",
+      "status": "Machine"
+    },
+    {
+      "id": 359010891,
+      "src": "f801aba27296",
+      "ja": "{AngryA}見て！",
+      "status": "Machine"
+    },
+    {
+      "id": 359010892,
+      "src": "762cc1f439bf",
+      "ja": "{AngryA}それだ！\u3000あれを壊せば、全部落ちる。",
+      "status": "Machine"
+    },
+    {
+      "id": 359010944,
+      "src": "bca40c344dd7",
+      "ja": "{AngryA}まだ階段があるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359010946,
+      "src": "b43a0eee49e4",
+      "ja": "{FearA}ウォーカーがすぐ後ろまで来てる！\u3000ここまで上がらせないようにしないと。",
+      "status": "Machine"
+    },
+    {
+      "id": 359010948,
+      "src": "4af0688482ed",
+      "ja": "{SadC}ああ、神様……",
+      "status": "Machine"
+    },
+    {
+      "id": 359010949,
+      "src": "f27f0a9c4b87",
+      "ja": "{SurpriseA}クソッ、もしかして、その……？",
+      "status": "Machine"
+    },
+    {
+      "id": 359010952,
+      "src": "73155e1906f5",
+      "ja": "{FearA}俺、知らなくて……",
+      "status": "Machine"
+    },
+    {
+      "id": 359010957,
+      "src": "47eec20e0d87",
+      "ja": "{FearA}大丈夫だよ。{HappyA}わたしたちが何とかするから。",
+      "status": "Machine"
+    },
+    {
+      "id": 359010958,
+      "src": "2fc43131a70c",
+      "ja": "{FearA}できるだけ、静かにしてて。",
+      "status": "Machine"
+    },
+    {
+      "id": 359010959,
+      "src": "8f47f95fc194",
+      "ja": "{SadA}できることなら何でもいい、クレム。",
+      "status": "Machine"
+    },
+    {
+      "id": 359010960,
+      "src": "69b8d07d198d",
+      "ja": "{FearA}わたし、どうすればいい？",
+      "status": "Machine"
+    },
+    {
+      "id": 359010961,
+      "src": "df856e4b1e35",
+      "ja": "{AngryA}外に行く。あいつらを食い止めるのを手伝う。",
+      "status": "Machine"
+    },
+    {
+      "id": 359010962,
+      "src": "593a1c8cf331",
+      "ja": "{SadA}行け。{AngryA}レベッカは俺に任せろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359010963,
+      "src": "10e3ce340013",
+      "ja": "{SadA}行け。みんなを手伝ってやれ。{AngryA}レベッカは俺に任せろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359010964,
+      "src": "eac80646cd50",
+      "ja": "{AngryA}わたしはここに残る。",
+      "status": "Machine"
+    },
+    {
+      "id": 359010965,
+      "src": "dbcadfba3b65",
+      "ja": "{SadCX}こんなにきついなんて……知らなかった。こんなにきついなんて、知らなかったよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359010968,
+      "src": "8109b1705104",
+      "ja": "{SadA}とにかく、落ち着くんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359010969,
+      "src": "611e855a183a",
+      "ja": "{SadC}ああ、ああ、クソッ……クソッ……",
+      "status": "Machine"
+    },
+    {
+      "id": 359010971,
+      "src": "64777f98d944",
+      "ja": "{SadC}落ち着けって{AngryC}言うのはやめな！",
+      "status": "Machine"
+    },
+    {
+      "id": 359010972,
+      "src": "198b98cbdcdd",
+      "ja": "{FearB}きっと乗り越えられる。",
+      "status": "Machine"
+    },
+    {
+      "id": 359010974,
+      "src": "80baa8f3a6ee",
+      "ja": "{FearA}しっかりして。{HappyA}みんながついてるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359010976,
+      "src": "af4229f1889a",
+      "ja": "{SadC}もう無理……クレム。{FearC}もう終わりにして。{FearCX}お願い。",
+      "status": "Machine"
+    },
+    {
+      "id": 359010977,
+      "src": "e1e4e85affb4",
+      "ja": "{FearA}赤ちゃんが死んでもいいの？",
+      "status": "Machine"
+    },
+    {
+      "id": 359010978,
+      "src": "a45452632695",
+      "ja": "{FearA}みんな、レベッカのために命がけなんだよ！\u3000{AngryA}赤ちゃんのために！\u3000{FearA}しっかりしなきゃ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359010981,
+      "src": "c21c94de62d7",
+      "ja": "{SadB}わかった……わかったよ……",
+      "status": "Machine"
+    },
+    {
+      "id": 359010987,
+      "src": "ae84525030ee",
+      "ja": "{SadC}無理だよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359010988,
+      "src": "c114b8795d75",
+      "ja": "{SadA}それでも、やるしかねえんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359010989,
+      "src": "1ee892c43a5a",
+      "ja": "{SadA}嫌だろうが何だろうが、この子は生まれてくるんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359010990,
+      "src": "db060df09daf",
+      "ja": "{SadA}クレム、外に出て、みんなを手伝ってやれ。ここは任せとけ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359010993,
+      "src": "e072053f020d",
+      "ja": "{SadA}いいぞ、その調子だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359010995,
+      "src": "be66075c03a9",
+      "ja": "{SadC}できる……あたし、できる……{SadCX}だから、手を離さないで。",
+      "status": "Machine"
+    },
+    {
+      "id": 359011001,
+      "src": "5984e2a5ab9a",
+      "ja": "{AngryA}ほら。奴らをここに上がらせるわけにはいかねえ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359011002,
+      "src": "21bcc3de34de",
+      "ja": "{AngryB}銃声で、もっと寄ってくるだけだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359011004,
+      "src": "2769b391bc06",
+      "ja": "{AngryA}来やがったぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359011020,
+      "src": "a97f4d19f85f",
+      "ja": "{AngryCX}クソッ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359011022,
+      "src": "f0f8cb708965",
+      "ja": "{AngryB}弾を無駄にするんじゃないよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 359011026,
+      "src": "4ecd00ab5bc8",
+      "ja": "{FearB}手を貸して！",
+      "status": "Machine"
+    },
+    {
+      "id": 359011027,
+      "src": "b379c9d319af",
+      "ja": "{AngryCX}このゲートをふさぐ物を探せ！",
+      "status": "Machine"
+    },
+    {
+      "id": 359011029,
+      "src": "02e56052b005",
+      "ja": "{AngryC}撃ち続けろ！\u3000奴らを絶対にここへは上がらせねえ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359011030,
+      "src": "ebc33b61dcac",
+      "ja": "{FearB}弾が切れちゃうよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 359011032,
+      "src": "b3b91af17152",
+      "ja": "{FearB}開けさせないで！",
+      "status": "Machine"
+    },
+    {
+      "id": 359011033,
+      "src": "41df02b1857f",
+      "ja": "{AngryD}いつまでも押さえてられない！\u3000どんどん押し寄せてくる！",
+      "status": "Machine"
+    },
+    {
+      "id": 359011034,
+      "src": "8d9671627f66",
+      "ja": "{AngryC}蝶番がもたねえ！",
+      "status": "Machine"
+    },
+    {
+      "id": 359011035,
+      "src": "2cd8e9c7b85d",
+      "ja": "{AngryB}ふさぐ物が要るよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 359011036,
+      "src": "bcdbba823651",
+      "ja": "{FearB}これはどう？",
+      "status": "Machine"
+    },
+    {
+      "id": 359011037,
+      "src": "5166f577f9fe",
+      "ja": "{FearA}軽すぎる！\u3000{AngryC}もっと重い物が要る！",
+      "status": "Machine"
+    },
+    {
+      "id": 359011039,
+      "src": "8b880afee31a",
+      "ja": "{FearA}手伝う、今行く！",
+      "status": "Machine"
+    },
+    {
+      "id": 359011040,
+      "src": "bbdabd5bfaa2",
+      "ja": "{SurpriseA}これでゲートをふさげるよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 359011043,
+      "src": "a8a92a60c444",
+      "ja": "{AngryA}一緒にいくぞ。いいか！？",
+      "status": "Machine"
+    },
+    {
+      "id": 359011048,
+      "src": "f4e011173547",
+      "ja": "{AngryC}あと少しだ！",
+      "status": "Machine"
+    },
+    {
+      "id": 359011049,
+      "src": "4aa8d8c902e1",
+      "ja": "{AngryB}いけるぞ！",
+      "status": "Machine"
+    },
+    {
+      "id": 359011050,
+      "src": "1ce8f7bcf9db",
+      "ja": "{AngryA}ほら！\u3000押して！",
+      "status": "Machine"
+    },
+    {
+      "id": 359011068,
+      "src": "9d07b554994e",
+      "ja": "{FearB}ああ、クソッ！",
+      "status": "Machine"
+    },
+    {
+      "id": 359011082,
+      "src": "8e654633a9e9",
+      "ja": "落とすって……頭イカれてんのか？",
+      "status": "Machine"
+    },
+    {
+      "id": 359011084,
+      "src": "7f1f1afe5f9b",
+      "ja": "{FearA}そのとおりだ。{AngryB}そのとおりだよ！\u3000デッキごと落とせ！",
+      "status": "Machine"
+    },
+    {
+      "id": 359011090,
+      "src": "f02020afb1e5",
+      "ja": "{FearB}届かないよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 359011093,
+      "src": "efefe631d589",
+      "ja": "{AngryC}これでも精一杯急いでるの！",
+      "status": "Machine"
+    },
+    {
+      "id": 359011094,
+      "src": "8ecc784ba213",
+      "ja": "{AngryA}奴らが近づいてくる！",
+      "status": "Machine"
+    },
+    {
+      "id": 359011096,
+      "src": "7eaf62a463d2",
+      "ja": "{AngryB}クレメンタイン！",
+      "status": "Machine"
+    },
+    {
+      "id": 359011101,
+      "src": "19e3d5113336",
+      "ja": "{FearC}ちくしょう！",
+      "status": "Machine"
+    },
+    {
+      "id": 359011102,
+      "src": "a96bb54a9f3e",
+      "ja": "{AngryCX}気をつけろ！",
+      "status": "Machine"
+    },
+    {
+      "id": 359011244,
+      "src": "02f25cebc8f7",
+      "ja": "{SurpriseA}今！？",
+      "status": "Machine"
+    },
+    {
+      "id": 359011247,
+      "src": "3291350a79a3",
+      "ja": "{ThinkingA}サラ、離れたところにいてね、いい？",
+      "status": "Machine"
+    },
+    {
+      "id": 359011248,
+      "src": "c863b56cff74",
+      "ja": "{AngryC}階段なら一気には来られねえ！\u3000近づかれる前に撃て！",
+      "status": "Machine"
+    },
+    {
+      "id": 359011249,
+      "src": "b43c181d4231",
+      "ja": "{FearA}クソッ、とんでもねえ数だ。全員こっちに来てくれ！",
+      "status": "Machine"
+    },
+    {
+      "id": 359011252,
+      "src": "d4ab85d17bd7",
+      "ja": "{AngryA}わかった、わかった。落ち着かせてやってくれ。{SadA}何もかもうまくいくからな！",
+      "status": "Machine"
+    },
+    {
+      "id": 359011253,
+      "src": "72bc1b9e5f4f",
+      "ja": "{AngryB}やめて……そういうの、やめてよ……",
+      "status": "Machine"
+    },
+    {
+      "id": 359011254,
+      "src": "40d75a348635",
+      "ja": "{AngryA}だって、諦めたらそうなっちゃうんだよ。{FearA}力を抜いて、ケニーに任せて。",
+      "status": "Machine"
+    },
+    {
+      "id": 359011258,
+      "src": "9c2622433cf5",
+      "ja": "{SadA}レベッカ。{HappyA}大丈夫だからな。",
+      "status": "Machine"
+    },
+    {
+      "id": 359011259,
+      "src": "84c3ff135a83",
+      "ja": "{FearB}いきめ！",
+      "status": "Machine"
+    },
+    {
+      "id": 359011260,
+      "src": "1dbc98d35451",
+      "ja": "わかんねえよ、とにかく辺りを探してくれ！",
+      "status": "Machine"
+    },
+    {
+      "id": 359011261,
+      "src": "7833b97a2378",
+      "ja": "どうやって！？",
+      "status": "Machine"
+    },
+    {
+      "id": 359011262,
+      "src": "03ceeda98ca0",
+      "ja": "{FearD}サラ、つかまってて！",
+      "status": "Machine"
+    },
+    {
+      "id": 359011264,
+      "src": "c97b17e66584",
+      "ja": "{FearC}きゃあああっ！\u3000{FearCX}助けて！",
+      "status": "Machine"
+    },
+    {
+      "id": 359011266,
+      "src": "5b7784405b80",
+      "ja": "手につかまって！",
+      "status": "Machine"
+    },
+    {
+      "id": 359011267,
+      "src": "ed24bb5a3901",
+      "ja": "{FearC}ジェーン、サラを助けて！",
+      "status": "Machine"
+    },
+    {
+      "id": 359011269,
+      "src": "9450606df4ca",
+      "ja": "{AngryB}やってるよ！\u3000{AngryD}私の言うことを聞きな！",
+      "status": "Machine"
+    },
+    {
+      "id": 359011271,
+      "src": "cf2689ad5e81",
+      "ja": "{FearC}無理だよ！\u3000{FearCX}助けて、誰か助けて！",
+      "status": "Machine"
+    },
+    {
+      "id": 359011272,
+      "src": "ed822c4ef5c9",
+      "ja": "{FearC}サラ、ジェーンを信じて！",
+      "status": "Machine"
+    },
+    {
+      "id": 359011273,
+      "src": "a8c147935d93",
+      "ja": "{FearC}ジェーン！\u3000早く！",
+      "status": "Machine"
+    },
+    {
+      "id": 359011274,
+      "src": "ac8cfe6c889a",
+      "ja": "{AngryCX}クレム！",
+      "status": "Machine"
+    },
+    {
+      "id": 359011276,
+      "src": "2d52028f124e",
+      "ja": "{FearCX}サラ！",
+      "status": "Machine"
+    },
+    {
+      "id": 359011279,
+      "src": "44eb21b6cbbe",
+      "ja": "{FearC}クソッ！\u3000クソッ、早く！\u3000もうもたねえ！",
+      "status": "Machine"
+    },
+    {
+      "id": 359011283,
+      "src": "5122271949a4",
+      "ja": "{FearB}ほかに何か、上から落とせない？",
+      "status": "Machine"
+    },
+    {
+      "id": 359011284,
+      "src": "e05d06162fdf",
+      "ja": "{FearA}奴らを止められるような物はねえよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359011285,
+      "src": "954daf5985fb",
+      "ja": "{FearB}デッキの残りを壊さないと。",
+      "status": "Machine"
+    },
+    {
+      "id": 359011286,
+      "src": "7ba6109a5435",
+      "ja": "{FearB}あんなにウォーカーが乗ったら、デッキの残りも崩れちゃうんじゃない？",
+      "status": "Machine"
+    },
+    {
+      "id": 359011287,
+      "src": "3956f4e741f7",
+      "ja": "{SadA}どうかな……でも、{AngryA}そうだ、先にこっちで崩しちまえばいい！",
+      "status": "Machine"
+    },
+    {
+      "id": 359011288,
+      "src": "d7201afe7888",
+      "ja": "{AngryA}デッキごと落とせるかもね。",
+      "status": "Machine"
+    },
+    {
+      "id": 359011289,
+      "src": "d1cdd14887c1",
+      "ja": "{FearA}クソッ……よし、奴らはあれを足場にしてる。{AngryA}あれをなくさねえと。{AngryB}デッキの残りを落とすんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359011290,
+      "src": "3062bc54e97c",
+      "ja": "{ThinkingA}俺たちは、ただ……",
+      "status": "Machine"
+    },
+    {
+      "id": 359011297,
+      "src": "963725be7a23",
+      "ja": "{AngryB}俺が向こう見ずだって！？\u3000{AngryC}よくもそんなことが言えるな、ケニー！",
+      "status": "Machine"
+    },
+    {
+      "id": 359011298,
+      "src": "8e4327d02092",
+      "ja": "［痛み止めを渡す］",
+      "status": "Machine"
+    },
+    {
+      "id": 359011299,
+      "src": "827ad2b038ed",
+      "ja": "大丈夫だよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359011300,
+      "src": "5429a4b4b88d",
+      "ja": "サラ、ジェーンを信じて！",
+      "status": "Machine"
+    },
+    {
+      "id": 359011303,
+      "src": "b8fa2f0ba7f2",
+      "ja": "{SadC}何？",
+      "status": "Machine"
+    },
+    {
+      "id": 359011304,
+      "src": "21e808c2a115",
+      "ja": "{AngryB}ここまで上がってくるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359011305,
+      "src": "7a163700bb48",
+      "ja": "{AngryB}デッキを落とす？",
+      "status": "Machine"
+    },
+    {
+      "id": 359011309,
+      "src": "d1f43421f610",
+      "ja": "{FearA}どういうこと？",
+      "status": "Machine"
+    },
+    {
+      "id": 359011310,
+      "src": "4f38b90c15c5",
+      "ja": "{FearA}いや、その……なんていうか……",
+      "status": "Machine"
+    },
+    {
+      "id": 359011311,
+      "src": "2f8eba2abc48",
+      "ja": "{AngryB}数が多すぎる。",
+      "status": "Machine"
+    },
+    {
+      "id": 359011314,
+      "src": "0144fcfc8981",
+      "ja": "{AngryD}急ぎな！",
+      "status": "Machine"
+    },
+    {
+      "id": 359011317,
+      "src": "dce47ba3b391",
+      "ja": "{AngryCX}クレム！\u3000早く！",
+      "status": "Machine"
+    },
+    {
+      "id": 359011318,
+      "src": "5e166811966e",
+      "ja": "ケニーを信じて。",
+      "status": "Machine"
+    },
+    {
+      "id": 359011319,
+      "src": "e12d5f13dff6",
+      "ja": "アルヴィンのことを考えて。",
+      "status": "Machine"
+    },
+    {
+      "id": 359011320,
+      "src": "1798886045ee",
+      "ja": "しっかりして。",
+      "status": "Machine"
+    },
+    {
+      "id": 359011321,
+      "src": "4bb346249ed7",
+      "ja": "アルヴィンのことを考えてみて。もしここにいたら、何て言うかって。",
+      "status": "Machine"
+    },
+    {
+      "id": 359011322,
+      "src": "0886a740c47b",
+      "ja": "ケニーなら信じていいよ。赤ちゃんを絶対に守ってくれる。",
+      "status": "Machine"
+    },
+    {
+      "id": 359011323,
+      "src": "42d4334ad8a5",
+      "ja": "できるよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 359011324,
+      "src": "79fd5065dcdd",
+      "ja": "赤ちゃんが死んじゃう！",
+      "status": "Machine"
+    },
+    {
+      "id": 359011326,
+      "src": "d5f2df90641a",
+      "ja": "{FearD}うわあっ！\u3000クソッ！",
+      "status": "Machine"
+    },
+    {
+      "id": 359011333,
+      "src": "97ba33f244e7",
+      "ja": "ウォーカーがすぐ後ろまで来てる！",
+      "status": "Machine"
+    },
+    {
+      "id": 359011334,
+      "src": "e974bba3816f",
+      "ja": "静かにしてて。",
+      "status": "Machine"
+    },
+    {
+      "id": 359011335,
+      "src": "00eeea79a031",
+      "ja": "どうすればいい？",
+      "status": "Machine"
+    },
+    {
+      "id": 359011336,
+      "src": "9433b3196cc7",
+      "ja": "外で手伝う！",
+      "status": "Machine"
+    },
+    {
+      "id": 359011337,
+      "src": "85d30d4df3c4",
+      "ja": "ここに残って手伝う！",
+      "status": "Machine"
+    },
+    {
+      "id": 359011338,
+      "src": "f13973b9ad15",
+      "ja": "［ウォーカーを倒すのを手伝う］",
+      "status": "Machine"
+    },
+    {
+      "id": 359011339,
+      "src": "8025d6226f86",
+      "ja": "［ケニーとレベッカを手伝う］",
+      "status": "Machine"
+    },
+    {
+      "id": 359011342,
+      "src": "415b5db7a054",
+      "ja": "ウォーカーの重みで崩れない？",
+      "status": "Machine"
+    },
+    {
+      "id": 359011346,
+      "src": "c4dc542b511f",
+      "ja": "何があったの？",
+      "status": "Machine"
+    },
+    {
+      "id": 359011347,
+      "src": "4c44707899f1",
+      "ja": "まさか……？",
+      "status": "Machine"
+    },
+    {
+      "id": 359011348,
+      "src": "0be7cc0d3dce",
+      "ja": "できるよ。ここまでいろいろ乗り越えてきたんだから、今諦めちゃだめ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359011353,
+      "src": "c661b4fbae9e",
+      "ja": "危ない！",
+      "status": "Machine"
+    },
+    {
+      "id": 359011354,
+      "src": "77d06e9f4d03",
+      "ja": "よし、動いて！",
+      "status": "Machine"
+    },
+    {
+      "id": 359011355,
+      "src": "70679fbb2065",
+      "ja": "{fearCX}いや！\u3000いや、いや……クレメンタイン！\u3000……パパ！\u3000パパ！",
+      "status": "Machine"
+    },
+    {
+      "id": 359011360,
+      "src": "23c237c85e6a",
+      "ja": "大砲",
+      "status": "Machine"
+    },
+    {
+      "id": 359011361,
+      "src": "84c71750817e",
+      "ja": "防犯ゲート",
+      "status": "Machine"
+    },
+    {
+      "id": 359011362,
+      "src": "3f054f43804c",
+      "ja": "ゴミ箱",
+      "status": "Machine"
+    },
+    {
+      "id": 359011363,
+      "src": "b7b3c5631cb7",
+      "ja": "壊れたデッキ",
+      "status": "Machine"
+    },
+    {
+      "id": 359011364,
+      "src": "b68edcfc5e7e",
+      "ja": "支えのケーブル",
+      "status": "Machine"
+    },
+    {
+      "id": 359011365,
+      "src": "d15e4b8bd901",
+      "ja": "支えのピン",
+      "status": "Machine"
+    },
+    {
+      "id": 359011366,
+      "src": "b6a0fe921541",
+      "ja": "支えの板",
+      "status": "Machine"
+    },
+    {
+      "id": 359011367,
+      "src": "9066d60a6774",
+      "ja": "みんな命がけなんだよ！！",
+      "status": "Machine"
+    },
+    {
+      "id": 359011370,
+      "src": "58cc45003c67",
+      "ja": "ケニー！\u3000どうしたんだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 359011371,
+      "src": "0972c9727d03",
+      "ja": "てめえら二人、ここで一体何してやがる？",
+      "status": "Machine"
+    },
+    {
+      "id": 359011372,
+      "src": "e857cadf0c2c",
+      "ja": "外にはどんだけいるかもわからねえウォーカーが来てるってのに。見張ってるはずだったのは、てめえだろうが。",
+      "status": "Machine"
+    },
+    {
+      "id": 359011378,
+      "src": "8da3bd9016f8",
+      "ja": "ああ、クソッ……",
+      "status": "Machine"
+    },
+    {
+      "id": 359011380,
+      "src": "ba2758403dd1",
+      "ja": "ごめん、クレム。",
+      "status": "Machine"
+    },
+    {
+      "id": 359011382,
+      "src": "33120a003e6a",
+      "ja": "サラ……",
+      "status": "Machine"
+    },
+    {
+      "id": 359011384,
+      "src": "744b8855ed22",
+      "ja": "レベッカの赤ちゃんが生まれそうなの！",
+      "status": "Machine"
+    },
+    {
+      "id": 359011385,
+      "src": "5d2f80830874",
+      "ja": "ルーク、黙って！",
+      "status": "Machine"
+    },
+    {
+      "id": 359011386,
+      "src": "e8babad06c20",
+      "ja": "上から何か落とそう！",
+      "status": "Machine"
+    },
+    {
+      "id": 359011387,
+      "src": "d06809fcc4f7",
+      "ja": "デッキを壊そう！",
+      "status": "Machine"
+    },
+    {
+      "id": 359011388,
+      "src": "2d5e8b40a728",
+      "ja": "そんな……",
+      "status": "Machine"
+    },
+    {
+      "id": 359011389,
+      "src": "b543da634747",
+      "ja": "あんた、正気？",
+      "status": "Machine"
+    },
+    {
+      "id": 359011390,
+      "src": "ee3cd27e5043",
+      "ja": "あの子があそこから抜け出せるわけない！",
+      "status": "Machine"
+    },
+    {
+      "id": 359011391,
+      "src": "ad9df1b32c8c",
+      "ja": "自殺行為だよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 359011392,
+      "src": "9e34692551af",
+      "ja": "いいから引き上げて！",
+      "status": "Machine"
+    },
+    {
+      "id": 359011393,
+      "src": "9fbf470fe148",
+      "ja": "頼むよ、クレメンタイン。",
+      "status": "Machine"
+    },
+    {
+      "id": 359011394,
+      "src": "b3e7e7b7e8b3",
+      "ja": "いいから行って！",
+      "status": "Machine"
+    },
+    {
+      "id": 359011395,
+      "src": "687b59713f2a",
+      "ja": "やってもみないで見捨てるなんて、できないよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 359011396,
+      "src": "f364fe76c10c",
+      "ja": "クレメンタイン。",
+      "status": "Machine"
+    },
+    {
+      "id": 359011397,
+      "src": "836499871447",
+      "ja": "どうしようもなかったんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359011398,
+      "src": "78aaf6542252",
+      "ja": "あの子をここまで引き上げるなんて、とても無理だった。",
+      "status": "Machine"
+    },
+    {
+      "id": 359011399,
+      "src": "b9a07c0a3065",
+      "ja": "わかってる。",
+      "status": "Machine"
+    },
+    {
+      "id": 359011400,
+      "src": "0f15ee27ab77",
+      "ja": "でも、こうならなければよかったのに。",
+      "status": "Machine"
+    },
+    {
+      "id": 359011401,
+      "src": "9f2be75119d9",
+      "ja": "黙って、ジェーン。",
+      "status": "Machine"
+    },
+    {
+      "id": 359011402,
+      "src": "6036dea4ceae",
+      "ja": "ジェーンなら助けられたかもしれないのに、やろうともしなかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 359011403,
+      "src": "9d4552e66b57",
+      "ja": "やろうともしなかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 359011404,
+      "src": "befb0a94a4a5",
+      "ja": "本当にごめん、クレム。",
+      "status": "Machine"
+    },
+    {
+      "id": 359011405,
+      "src": "024f3d31d074",
+      "ja": "やれるだけはやった。",
+      "status": "Machine"
+    },
+    {
+      "id": 359011406,
+      "src": "5c3727fbc3d6",
+      "ja": "{SadA}ただ……足りなかったんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359011409,
+      "src": "51b3427e2667",
+      "ja": "悪いと思ってるふりなんかしないで。",
+      "status": "Machine"
+    },
+    {
+      "id": 359011410,
+      "src": "94d949910834",
+      "ja": "最初から助ける気なんてなかったくせに。",
+      "status": "Machine"
+    },
+    {
+      "id": 359011411,
+      "src": "30b34b23abee",
+      "ja": "下りていってくれて、ありがとう。",
+      "status": "Machine"
+    },
+    {
+      "id": 359011412,
+      "src": "df74a5b488f4",
+      "ja": "ジェーンのせいじゃないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359011413,
+      "src": "4cb354118a97",
+      "ja": "引き上げて！",
+      "status": "Machine"
+    },
+    {
+      "id": 359011414,
+      "src": "440f820cca1e",
+      "ja": "見捨てられないよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 359011415,
+      "src": "ed6d1dae5f37",
+      "ja": "わかった、手につかまって。",
+      "status": "Machine"
+    },
+    {
+      "id": 359011416,
+      "src": "a8303fdb91fe",
+      "ja": "サラを助けて！",
+      "status": "Machine"
+    },
+    {
+      "id": 359011417,
+      "src": "149c6717f09a",
+      "ja": "手につかまって！",
+      "status": "Machine"
+    },
+    {
+      "id": 359011421,
+      "src": "5b7784405b80",
+      "ja": "手につかまって！",
+      "status": "Machine"
+    },
+    {
+      "id": 359011422,
+      "src": "44eb21b6cbbe",
+      "ja": "{FearC}クソッ！\u3000クソッ、早く！\u3000もうもたねえ！",
+      "status": "Machine"
+    },
+    {
+      "id": 359011423,
+      "src": "046563bc06a7",
+      "ja": "ジェーン！\u3000早く！",
+      "status": "Machine"
+    },
+    {
+      "id": 359011424,
+      "src": "c437e8c65551",
+      "ja": "危ない！",
+      "status": "Machine"
+    },
+    {
+      "id": 359011425,
+      "src": "d5f2df90641a",
+      "ja": "{FearD}うわあっ！\u3000クソッ！",
+      "status": "Machine"
+    },
+    {
+      "id": 359011428,
+      "src": "47fe0af8ca7d",
+      "ja": "{FearC}ジェーン！",
+      "status": "Machine"
+    },
+    {
+      "id": 359011429,
+      "src": "1809af39d5f4",
+      "ja": "{FearCX}うおっ、クソったれ！",
+      "status": "Machine"
+    },
+    {
+      "id": 359011430,
+      "src": "ae06bb52bacd",
+      "ja": "{FearC}下がれ！\u3000{FearCX}下がれ！",
+      "status": "Machine"
+    },
+    {
+      "id": 359011431,
+      "src": "9d07b554994e",
+      "ja": "{FearB}ああ、クソッ！",
+      "status": "Machine"
+    },
+    {
+      "id": 359011433,
+      "src": "2fb8858d3093",
+      "ja": "{AngryC}外は一体どうなってやがる！？",
+      "status": "Machine"
+    },
+    {
+      "id": 359011434,
+      "src": "ac8cfe6c889a",
+      "ja": "{AngryCX}クレム！",
+      "status": "Machine"
+    }
+  ]
+}

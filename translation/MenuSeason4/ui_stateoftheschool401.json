@@ -1,0 +1,103 @@
+{
+  "schema": 1,
+  "set": "MenuSeason4",
+  "landb": "ui_stateoftheschool401_english.landb",
+  "entries": [
+    {
+      "id": 396701703,
+      "src": "37eebc068db0",
+      "ja": "^font:GameplayDisplay^^color:white^学校の様子",
+      "status": "Machine"
+    },
+    {
+      "id": 396701705,
+      "src": "16315523bea4",
+      "ja": "^font:GameplayDisplay^^glyphScale:.75^^color:#e60000^ルビー\n^^^glyphScale:.5^^font:MenuBody^^color:white^夕食の席でAJに行儀を教えたのを、好ましく思った。",
+      "status": "Machine"
+    },
+    {
+      "id": 396701711,
+      "src": "9b1e2f1ba7b7",
+      "ja": "^glyphScale:.5^^font:MenuBody^^color:white^マーロンに手伝ってもらい、ロージーと仲良くなる方法を覚えた。",
+      "status": "Machine"
+    },
+    {
+      "id": 396701712,
+      "src": "2209b26d1c27",
+      "ja": "^glyphScale:.5^^font:MenuBody^^color:white^ロージーと仲良くなる方法を教わるのを断った。",
+      "status": "Machine"
+    },
+    {
+      "id": 396701713,
+      "src": "5f31befb140a",
+      "ja": "^font:GameplayDisplay^^glyphScale:.75^^color:#e60000^ルビー\n^^^glyphScale:.5^^font:MenuBody^^color:white^あなたがAJの行儀の悪さをあおったので、うんざりした。",
+      "status": "Machine"
+    },
+    {
+      "id": 396701714,
+      "src": "e2383e19f90f",
+      "ja": "^font:GameplayDisplay^^glyphScale:.75^^color:#e60000^ルビー \n^^^glyphScale:.5^^font:MenuBody^^color:white^夕食の席でのAJの行儀の悪さに、うんざりした。",
+      "status": "Machine"
+    },
+    {
+      "id": 396701717,
+      "src": "d96a7275c7c3",
+      "ja": "^font:GameplayDisplay^^glyphScale:.75^^color:#e60000^アシム\n^^^glyphScale:.5^^font:MenuBody^^color:white^ウサギ狩りを手伝ってもらえて、ありがたく思った。",
+      "status": "Machine"
+    },
+    {
+      "id": 396701718,
+      "src": "dac62cef1f1f",
+      "ja": "^font:GameplayDisplay^^glyphScale:.75^^color:#e60000^アシム \n^^^glyphScale:.5^^font:MenuBody^^color:white^あなたがルイとふざけるほうを選んだので、不満に思った。",
+      "status": "Machine"
+    },
+    {
+      "id": 396701719,
+      "src": "9303daebb15e",
+      "ja": "^font:GameplayDisplay^^glyphScale:.75^^color:#e60000^アシム\n^^^glyphScale:.5^^font:MenuBody^^color:white^AJに日記をのぞかれて、いい気はしなかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 396701720,
+      "src": "ca6d534eaeb7",
+      "ja": "^font:GameplayDisplay^^glyphScale:.75^^color:#e60000^アシム \n^^^glyphScale:.5^^font:MenuBody^^color:white^AJが日記を読むのを止めてもらえて、ほっとした。",
+      "status": "Machine"
+    },
+    {
+      "id": 396701721,
+      "src": "298decd69eae",
+      "ja": "^font:GameplayDisplay^^glyphScale:.75^^color:#e60000^ウィリー\n^^^glyphScale:.5^^font:MenuBody^^color:white^初めて会ったとき、恥ずかしい思いをした。",
+      "status": "Machine"
+    },
+    {
+      "id": 396701722,
+      "src": "9096f394b784",
+      "ja": "^font:GameplayDisplay^^glyphScale:.75^^color:#e60000^ウィリー \n^glyphScale:.5^^font:MenuBody^^color:white^初めて会ったとき、あなたに興味津々だった。",
+      "status": "Machine"
+    },
+    {
+      "id": 396701723,
+      "src": "ca6f1755cd20",
+      "ja": "^font:GameplayDisplay^^glyphScale:.75^^color:#e60000^ミッチ\n^^^glyphScale:.5^^font:MenuBody^^color:white^あなたに武器の腕前を披露できて、うれしそうだった。",
+      "status": "Machine"
+    },
+    {
+      "id": 396701724,
+      "src": "46efa3705a44",
+      "ja": "^glyphScale:.5^^font:MenuBody^^color:white^ミッチと親しくなる機会はなかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 396701725,
+      "src": "e5ec539f9fe9",
+      "ja": "^glyphScale:.5^^font:MenuBody^^color:white^オマーと親しくなる機会はなかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 396701726,
+      "src": "9fd0213d5ac9",
+      "ja": "^font:GameplayDisplay^^glyphScale:.75^^color:#e60000^オマー \n^^^glyphScale:.5^^font:MenuBody^^color:white^夕食の前に様子を見に来てもらえて、うれしかった。",
+      "status": "Machine"
+    }
+  ]
+}

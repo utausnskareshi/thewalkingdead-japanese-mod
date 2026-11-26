@@ -1,0 +1,529 @@
+{
+  "schema": 1,
+  "set": "WalkingDead104",
+  "landb": "env_manorexteriornight_act2ending_english.landb",
+  "entries": [
+    {
+      "id": 314642433,
+      "src": "972e9e1135b6",
+      "ja": "{NormalD}冗談だろう。",
+      "status": "Machine"
+    },
+    {
+      "id": 314642434,
+      "src": "7b19818a7e5d",
+      "ja": "{HappyA}いいね。",
+      "status": "Machine"
+    },
+    {
+      "id": 314642435,
+      "src": "707419978f0f",
+      "ja": "何を持ってきたんだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 314642436,
+      "src": "3e6997dc982e",
+      "ja": "{HappyA}ガレージで見つけたもんを見てくれよ。{NormalC}手斧に金ノコ、ほかにも工具がいくつか。{ThinkingA}今回のちょっとした忍び込みで役に立つかもしれねえ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314642437,
+      "src": "0d106484b439",
+      "ja": "{ThinkingA}それで？",
+      "status": "Machine"
+    },
+    {
+      "id": 314642438,
+      "src": "7975fcc03012",
+      "ja": "{NormalB}どうした？",
+      "status": "Machine"
+    },
+    {
+      "id": 314642439,
+      "src": "9bfb3c853109",
+      "ja": "{ThinkingA}ちょっと話があるんだが、いいか？",
+      "status": "Machine"
+    },
+    {
+      "id": 314642440,
+      "src": "899b71a48552",
+      "ja": "{NormalC}船をもう一度見てきた。30フィート級だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314642441,
+      "src": "7cda0569ccda",
+      "ja": "{ThinkingB}俺、あんた、クレム、クリスタ、オミッド、ベン、モリー……",
+      "status": "Machine"
+    },
+    {
+      "id": 314642442,
+      "src": "07b29c214ef0",
+      "ja": "{AngryA}つまり、定員の問題が出てくる。{ThinkingA}あの大きさの船じゃ、一人が子どもでも、五人までしか乗れねえ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314642443,
+      "src": "9e4af4c6db2a",
+      "ja": "{NormalC}全員が生きて戻ってきたとして、モリーを切り捨てても、まだ一人多い。{ThinkingA}これが片づく前に、決めなきゃならねえ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314642444,
+      "src": "519378356096",
+      "ja": "{NormalA}じゃあ、何ぐずぐずしてんの？\u3000さっさと行こう。",
+      "status": "Machine"
+    },
+    {
+      "id": 314642445,
+      "src": "46ab4d53367c",
+      "ja": "{ThinkingA}助けるって、どうやって？",
+      "status": "Machine"
+    },
+    {
+      "id": 314642446,
+      "src": "e12697ddec73",
+      "ja": "{AngryA}一体誰だ、そいつは？",
+      "status": "Machine"
+    },
+    {
+      "id": 314642447,
+      "src": "0308404376b0",
+      "ja": "{NormalC}なあ、俺はただ、一番うまくいく見込みを考えるんなら――",
+      "status": "Machine"
+    },
+    {
+      "id": 314642448,
+      "src": "a46d90300390",
+      "ja": "{ThinkingA}こっちはブリーだ。俺たちを助けてくれる。",
+      "status": "Machine"
+    },
+    {
+      "id": 314642449,
+      "src": "77a1be481038",
+      "ja": "{NormalB}彼女がいれば、さっと入ってさっと出られる。{AngryA}文句のある奴はいるか？",
+      "status": "Machine"
+    },
+    {
+      "id": 314642450,
+      "src": "9341f0c6d451",
+      "ja": "{NormalC}クロフォードが物資をしまってる学校は、私の母校なの。中の造りならわかるわ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314642451,
+      "src": "cd9a84401fa1",
+      "ja": "{ThinkingB}いないようだな。",
+      "status": "Machine"
+    },
+    {
+      "id": 314642452,
+      "src": "e2b4a51ebbdf",
+      "ja": "{Body-F}{NormalD}どうして君が残らなきゃいけないか、わかるね？",
+      "status": "Machine"
+    },
+    {
+      "id": 314642453,
+      "src": "db5caacd2ce0",
+      "ja": "{NormalC}ちょっと待ってくれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314642454,
+      "src": "79fc9939e8a7",
+      "ja": "それに、君には仕事がある。{HappyA}大事な仕事だ。{NormalC}ここに残って、家とオミッドを見ててほしいんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314642455,
+      "src": "5ca18092d1f5",
+      "ja": "{SadA}……うん。",
+      "status": "Machine"
+    },
+    {
+      "id": 314642456,
+      "src": "fee1844aab6f",
+      "ja": "{FearB}リーがいない間に何かあったら、どうすればいいの？",
+      "status": "Machine"
+    },
+    {
+      "id": 314642457,
+      "src": "403e5e493d4c",
+      "ja": "［銃を渡す］",
+      "status": "Machine"
+    },
+    {
+      "id": 314642458,
+      "src": "856146a86ac8",
+      "ja": "［逃げて隠れろと言う］",
+      "status": "Machine"
+    },
+    {
+      "id": 314642459,
+      "src": "9cd40b355271",
+      "ja": "大丈夫、持っていなさい。",
+      "status": "Machine"
+    },
+    {
+      "id": 314642460,
+      "src": "5137bdd99f82",
+      "ja": "{Body-F}{NormalC}ほら、これを持っていてほしい。",
+      "status": "Machine"
+    },
+    {
+      "id": 314642461,
+      "src": "accb2ebbd497",
+      "ja": "{FearB}覚えてる。",
+      "status": "Machine"
+    },
+    {
+      "id": 314642462,
+      "src": "cbfb5524328b",
+      "ja": "{NormalB}使い方は覚えてるね？\u3000{HappyA}教えたとおりにやればいい。",
+      "status": "Machine"
+    },
+    {
+      "id": 314642463,
+      "src": "588d4d37fcdb",
+      "ja": "だから、仲間じゃない誰かが家に入ってこようとしたら……{NormalD}それか、オミッドに何かあったら……",
+      "status": "Machine"
+    },
+    {
+      "id": 314642464,
+      "src": "be3a0c9511e5",
+      "ja": "{AngryA}どうすればいいか、わかってる。",
+      "status": "Machine"
+    },
+    {
+      "id": 314642465,
+      "src": "a313df0aeffc",
+      "ja": "なあ。心配いらない。きっと何もかもうまくいく。",
+      "status": "Machine"
+    },
+    {
+      "id": 314642466,
+      "src": "8c5b70ed56bb",
+      "ja": "さあ、中に入ろう。",
+      "status": "Machine"
+    },
+    {
+      "id": 314642467,
+      "src": "505d18dd1bd1",
+      "ja": "さっさと片づけよう。",
+      "status": "Machine"
+    },
+    {
+      "id": 314642468,
+      "src": "da421ecfb392",
+      "ja": "{NormalB}もう一つ。{NormalD}俺たちがいない間にオミッドの具合が悪くなって……{NormalC}君を襲おうとしたら……{NormalD}どうすればいいか、わかるね？",
+      "status": "Machine"
+    },
+    {
+      "id": 314642469,
+      "src": "eb9412b2aa41",
+      "ja": "いい子だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314642470,
+      "src": "e97c3c940d4c",
+      "ja": "{Body-F}{NormalD}もしそうなったら――外から誰かが入ってこようとしてるのが見えたり聞こえたりしたら、{NormalC}隠れる場所を見つけて、そこでじっとしてるんだ。{NormalD}俺が戻るまで出てきちゃだめだ。{ThinkingA}わかったね？",
+      "status": "Machine"
+    },
+    {
+      "id": 314642471,
+      "src": "673e726d485f",
+      "ja": "{NormalC}隠れる場所を見つけて、そこでじっとしてる。",
+      "status": "Machine"
+    },
+    {
+      "id": 314642472,
+      "src": "a313df0aeffc",
+      "ja": "なあ。心配いらない。きっと何もかもうまくいく。",
+      "status": "Machine"
+    },
+    {
+      "id": 314642473,
+      "src": "3abc4cb8d2f1",
+      "ja": "{Body-F}{NormalB}さあ、中に入ろう。",
+      "status": "Machine"
+    },
+    {
+      "id": 314642474,
+      "src": "43d07dd94e3b",
+      "ja": "{NormalC}さっさと片づけよう。",
+      "status": "Machine"
+    },
+    {
+      "id": 314642475,
+      "src": "db5caacd2ce0",
+      "ja": "{NormalC}ちょっと待ってくれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314642476,
+      "src": "d2be5b5f059f",
+      "ja": "{Body-F}{NormalD}準備はいいか？",
+      "status": "Machine"
+    },
+    {
+      "id": 314642477,
+      "src": "a739574304c8",
+      "ja": "{HappyA}できてる。",
+      "status": "Machine"
+    },
+    {
+      "id": 314642478,
+      "src": "0afe59d6c50a",
+      "ja": "{Body-F}{ThinkingA}オミッドしか守る者がいないこの家に、あの子を一人で置いてはいけない。{NormalC}それだけはありえない。",
+      "status": "Machine"
+    },
+    {
+      "id": 314642479,
+      "src": "1ce50d0f6044",
+      "ja": "{AngryA}クロフォードがどんな場所か、俺の話を何も聞いてなかったのか？\u3000{ThinkingA}あの子を連れていって、もし見つかったら――",
+      "status": "Machine"
+    },
+    {
+      "id": 314642480,
+      "src": "c3031c7887b9",
+      "ja": "{Body-F}{ThinkingA}議論の余地はない、ヴァーノン。{NormalC}もう決めたことだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314642481,
+      "src": "81ca82a00c4c",
+      "ja": "{NormalA}一応言っとくけど、{ThinkingA}あたしもいい考えだとは思わないね。",
+      "status": "Machine"
+    },
+    {
+      "id": 314642482,
+      "src": "7a8d4813b26b",
+      "ja": "{Body-F}この子はただのお荷物じゃない。何度も俺たちの窮地を救ってくれたんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314642483,
+      "src": "393527347445",
+      "ja": "{NormalC}聞いたろ。出発だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314642484,
+      "src": "0ea5977074d1",
+      "ja": "どうやって？",
+      "status": "Machine"
+    },
+    {
+      "id": 314642485,
+      "src": "d72c632e4a25",
+      "ja": "人手は多いほうがいい。",
+      "status": "Machine"
+    },
+    {
+      "id": 314642486,
+      "src": "a2100478b5f2",
+      "ja": "人手は多いほうがいいんだろうな。",
+      "status": "Machine"
+    },
+    {
+      "id": 314642487,
+      "src": "d72c632e4a25",
+      "ja": "人手は多いほうがいい。",
+      "status": "Machine"
+    },
+    {
+      "id": 314642488,
+      "src": "ea0153b639f9",
+      "ja": "彼女は要らない。",
+      "status": "Machine"
+    },
+    {
+      "id": 314642490,
+      "src": "cd9a84401fa1",
+      "ja": "{ThinkingB}いないようだな。",
+      "status": "Machine"
+    },
+    {
+      "id": 314642491,
+      "src": "77a1be481038",
+      "ja": "{NormalB}彼女がいれば、さっと入ってさっと出られる。{AngryA}文句のある奴はいるか？",
+      "status": "Machine"
+    },
+    {
+      "id": 314642492,
+      "src": "5b1b855d2719",
+      "ja": "{ThinkingA}助ける？\u3000どうやって？",
+      "status": "Machine"
+    },
+    {
+      "id": 314642493,
+      "src": "9341f0c6d451",
+      "ja": "{NormalC}クロフォードが物資をしまってる学校は、私の母校なの。中の造りならわかるわ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314642494,
+      "src": "77a1be481038",
+      "ja": "{NormalB}彼女がいれば、さっと入ってさっと出られる。{AngryA}文句のある奴はいるか？",
+      "status": "Machine"
+    },
+    {
+      "id": 314642495,
+      "src": "5b1b855d2719",
+      "ja": "{ThinkingA}助ける？\u3000どうやって？",
+      "status": "Machine"
+    },
+    {
+      "id": 314642496,
+      "src": "cd9a84401fa1",
+      "ja": "{ThinkingB}いないようだな。",
+      "status": "Machine"
+    },
+    {
+      "id": 314642497,
+      "src": "9341f0c6d451",
+      "ja": "{NormalC}クロフォードが物資をしまってる学校は、私の母校なの。中の造りならわかるわ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314642498,
+      "src": "bf27cd6cbefb",
+      "ja": "きっと大丈夫だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314642499,
+      "src": "055ca2a13c47",
+      "ja": "俺たちが戻らなかったら……",
+      "status": "Machine"
+    },
+    {
+      "id": 314642500,
+      "src": "f93924e96480",
+      "ja": "オミッドがウォーカーになったら……",
+      "status": "Machine"
+    },
+    {
+      "id": 314642501,
+      "src": "7980fb0b1079",
+      "ja": "{AngryA}おい、ちょっと待て。その子は連れていかせないぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314642502,
+      "src": "d415c0c58134",
+      "ja": "オミッドと残してはいけない。",
+      "status": "Machine"
+    },
+    {
+      "id": 314642503,
+      "src": "d86cdb15e27a",
+      "ja": "議論の余地はない。",
+      "status": "Machine"
+    },
+    {
+      "id": 314642504,
+      "src": "c2682d0c2e6a",
+      "ja": "この子は役に立つ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314642505,
+      "src": "81ca82a00c4c",
+      "ja": "{NormalA}一応言っとくけど、{ThinkingA}あたしもいい考えだとは思わないね。",
+      "status": "Machine"
+    },
+    {
+      "id": 314642506,
+      "src": "f2e002b621b6",
+      "ja": "{NormalB}この子も連れていく。{NormalC}文句は言わせない。",
+      "status": "Machine"
+    },
+    {
+      "id": 314642507,
+      "src": "f2e002b621b6",
+      "ja": "{NormalB}この子も連れていく。{NormalC}文句は言わせない。",
+      "status": "Machine"
+    },
+    {
+      "id": 314642508,
+      "src": "bd9d48ce7dcb",
+      "ja": "{NormalC}つまり、{NormalB}定員の問題が出てくる。全員が生きて戻ってきたとしても、{NormalC}全員分の席はねえ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314642509,
+      "src": "9a68d35b56c2",
+      "ja": "{ThinkingB}何が言いたいんだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 314642510,
+      "src": "a7e3105ae782",
+      "ja": "{NormalB}ただ前もって言っとこうと思っただけだ。{NormalC}知っといたほうがいいと思ってな。",
+      "status": "Machine"
+    },
+    {
+      "id": 314642511,
+      "src": "409d57934d12",
+      "ja": "{NormalB}助かる。人手はいくらあっても足りないからな。",
+      "status": "Machine"
+    },
+    {
+      "id": 314642512,
+      "src": "9341f0c6d451",
+      "ja": "{NormalC}クロフォードが物資をしまってる学校は、私の母校なの。中の造りならわかるわ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314642513,
+      "src": "ea71c72338fb",
+      "ja": "彼女は要らない。足手まといになるだけだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314642514,
+      "src": "9341f0c6d451",
+      "ja": "{NormalC}クロフォードが物資をしまってる学校は、私の母校なの。中の造りならわかるわ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314642515,
+      "src": "77a1be481038",
+      "ja": "{NormalB}彼女がいれば、さっと入ってさっと出られる。{AngryA}文句のある奴はいるか？",
+      "status": "Machine"
+    },
+    {
+      "id": 314642516,
+      "src": "cd9a84401fa1",
+      "ja": "{ThinkingB}いないようだな。",
+      "status": "Machine"
+    },
+    {
+      "id": 314642517,
+      "src": "f2e002b621b6",
+      "ja": "{NormalB}この子も連れていく。{NormalC}文句は言わせない。",
+      "status": "Machine"
+    },
+    {
+      "id": 314642518,
+      "src": "8d421aa185e6",
+      "ja": "{NormalC}わたし、役に立てるよ。これまでだって何度も役に立ってきたもん。",
+      "status": "Machine"
+    },
+    {
+      "id": 314642519,
+      "src": "1aa4c07bf850",
+      "ja": "{ThinkingA}自分が何をしてるか、わかってるといいがな。",
+      "status": "Machine"
+    },
+    {
+      "id": 314642520,
+      "src": "ec4276b3f34b",
+      "ja": "{NormalC}お嬢さんの言うとおりだ。出発だ。",
+      "status": "Machine"
+    }
+  ]
+}

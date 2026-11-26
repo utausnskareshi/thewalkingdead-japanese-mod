@@ -1,0 +1,379 @@
+{
+  "schema": 1,
+  "set": "WalkingDead103",
+  "landb": "motorinn_doug_english.landb",
+  "entries": [
+    {
+      "id": 312516735,
+      "src": "0334d3967b3e",
+      "ja": "なくなった薬のことで何か知らないか？",
+      "status": "Machine"
+    },
+    {
+      "id": 312516736,
+      "src": "d94cedcacb8c",
+      "ja": "チョークを貸してくれないか？",
+      "status": "Machine"
+    },
+    {
+      "id": 312516737,
+      "src": "819f65974719",
+      "ja": "リリーのことをどう思う？",
+      "status": "Machine"
+    },
+    {
+      "id": 312516738,
+      "src": "9c8fbd840871",
+      "ja": "{thinkingA}使ってるかどうかを聞いてるんじゃない。",
+      "status": "Machine"
+    },
+    {
+      "id": 312516739,
+      "src": "17784db3ebc0",
+      "ja": "{normalC}何も知らないよ。本当に。",
+      "status": "Machine"
+    },
+    {
+      "id": 312516740,
+      "src": "21f63f7be785",
+      "ja": "{thinkingA}なくなった薬のことで何か知らないか？",
+      "status": "Machine"
+    },
+    {
+      "id": 312516741,
+      "src": "f5734790dd8a",
+      "ja": "{fearA}いや、全然。僕なんか、紅茶一杯で手が震えちゃうんだから。",
+      "status": "Machine"
+    },
+    {
+      "id": 312516742,
+      "src": "7662706dbbd0",
+      "ja": "{happyA}ついでに言うと、チョークって昔から炭酸カルシウムでできてるって言われてるけど、教室で使われてるのは実は石こう製のほうが多いんだ。国内で採掘しやすいからなんだって。知ってた？",
+      "status": "Machine"
+    },
+    {
+      "id": 312516743,
+      "src": "7bc4906c0873",
+      "ja": "{thinkingB}ダグ、それは知らなかったよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312516744,
+      "src": "4b4cf90103f9",
+      "ja": "{happyA}お役に立てて何より。",
+      "status": "Machine"
+    },
+    {
+      "id": 312516745,
+      "src": "7e1cd75510a1",
+      "ja": "{thinkingA}チョークを貸してくれないか？",
+      "status": "Machine"
+    },
+    {
+      "id": 312516746,
+      "src": "4d0f532d32e7",
+      "ja": "{normalA}ないなあ。子どもたちが持ってるんじゃない？\u3000そうそう、書く面によっては木炭でも代わりになるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312516747,
+      "src": "569ad07bb802",
+      "ja": "{thinkingB}……ダグ？",
+      "status": "Machine"
+    },
+    {
+      "id": 312516748,
+      "src": "1512b09949b9",
+      "ja": "{normalB}どうかな。なんだか悲しくなるよ。{sadA}あんなふうに親を亡くしていい人なんていない。",
+      "status": "Machine"
+    },
+    {
+      "id": 312516749,
+      "src": "f042cae5a7e1",
+      "ja": "{thinkingA}まさか、そのせいで妄想にとらわれてるなんてことはないよな？",
+      "status": "Machine"
+    },
+    {
+      "id": 312516750,
+      "src": "64ae55f77d8f",
+      "ja": "{normalA}人は何にだってなりうると思うよ。{fearA}ろくなことにはならないだろうけど。",
+      "status": "Machine"
+    },
+    {
+      "id": 312516751,
+      "src": "62270f3e8237",
+      "ja": "{normalA}リリーのことをどう思う？",
+      "status": "Machine"
+    },
+    {
+      "id": 312516752,
+      "src": "d06df7c13088",
+      "ja": "何をしてるんだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 312516753,
+      "src": "6977df8f9ec2",
+      "ja": "ここにいて安心できるか？",
+      "status": "Machine"
+    },
+    {
+      "id": 312516754,
+      "src": "3fec1f1c828d",
+      "ja": "この懐中電灯のことで何か知らないか？",
+      "status": "Machine"
+    },
+    {
+      "id": 312516755,
+      "src": "7589eb078f11",
+      "ja": "{happyA}そうだね、まず――",
+      "status": "Machine"
+    },
+    {
+      "id": 312516756,
+      "src": "ae3cd1d5b7d9",
+      "ja": "{thinkingb}待った待った――この懐中電灯のことなら何でも知ってるのはわかってる。{normalC}聞きたいのは、どうして壊れたか知ってるかってことだ。リリーがゴミ箱で見つけたんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312516757,
+      "src": "2a9d54c112b2",
+      "ja": "{normalA}ああ。いや、知らないな。でも、使えそうな部品がないか気をつけておくよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312516758,
+      "src": "b7b76842e036",
+      "ja": "{happyA}これで僕にも役に立てる仕事ができた。",
+      "status": "Machine"
+    },
+    {
+      "id": 312516759,
+      "src": "57a13c0aea04",
+      "ja": "{normalD}この懐中電灯のことで何か知らないか？",
+      "status": "Machine"
+    },
+    {
+      "id": 312516760,
+      "src": "1c78c2d7c852",
+      "ja": "{normalA}今は壁に専念してるんだ。{sadA}僕が作りたいものは、どれも電池か道具が要るんだけど、それがなくてさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312516761,
+      "src": "0ede2c33c7fb",
+      "ja": "{happyA}壁は大事だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312516762,
+      "src": "18c92ffc609a",
+      "ja": "{sada}そうかもね。銃はあんまり好きじゃないから、見張りでも役立たずな気がして。もっと役に立てたらいいんだけど。",
+      "status": "Machine"
+    },
+    {
+      "id": 312516763,
+      "src": "0d34915187c8",
+      "ja": "{thinkingA}何をしてるんだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 312516764,
+      "src": "4c4fc1c83d5b",
+      "ja": "{normalB}外にいる連中が放っておいてくれさえすれば、ここはいい場所だと思うよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312516765,
+      "src": "3b5975a99c1e",
+      "ja": "{thinkingA}それに、ほら、襲撃もなんとなく止んだしね。{normalB}僕たちのことなんか忘れたのかも。",
+      "status": "Machine"
+    },
+    {
+      "id": 312516766,
+      "src": "78445bf8efbc",
+      "ja": "{thinkingA}ここにいて安心できるか？",
+      "status": "Machine"
+    },
+    {
+      "id": 312516767,
+      "src": "3b709bf72959",
+      "ja": "{thinkingA}うーん。安全って、僕にとってはいつも、つかみどころのないものだったからなあ……",
+      "status": "Machine"
+    },
+    {
+      "id": 312516768,
+      "src": "0cd2d2307f7b",
+      "ja": "{normalA}このモーテルのことだ。新しい場所を探すのと比べてな。",
+      "status": "Machine"
+    },
+    {
+      "id": 312516769,
+      "src": "aa3ff43278a6",
+      "ja": "{thinkingA}あるいは、俺たちを生かしておいたほうが得だと、誰かが連中に吹き込んだか。",
+      "status": "Machine"
+    },
+    {
+      "id": 312516770,
+      "src": "9b996c0f1b61",
+      "ja": "{normalA}またあとでな、ダグ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312516771,
+      "src": "7edf0753ec74",
+      "ja": "{normalA}やあ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312516772,
+      "src": "96235d6ffed0",
+      "ja": "{normalA}やあ、ダグ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312516773,
+      "src": "9b4dd6df7d93",
+      "ja": "{thinkingA}今のところ、ほかに聞くことはないな。",
+      "status": "Machine"
+    },
+    {
+      "id": 312516774,
+      "src": "44c668b6439f",
+      "ja": "{sadA}ダグが、もう少し自分は役に立ってると思えればいいんだが。",
+      "status": "Machine"
+    },
+    {
+      "id": 312516775,
+      "src": "3217fa55f7da",
+      "ja": "{thinkingA}誰かを責める前に、これをリリーに見せたほうがいいな。",
+      "status": "Machine"
+    },
+    {
+      "id": 312516776,
+      "src": "69972e7229c1",
+      "ja": "話す",
+      "status": "Machine"
+    },
+    {
+      "id": 312516777,
+      "src": "09de39883b41",
+      "ja": "懐中電灯を見せる",
+      "status": "Machine"
+    },
+    {
+      "id": 312516778,
+      "src": "e2e744617a06",
+      "ja": "袋を見せる",
+      "status": "Machine"
+    },
+    {
+      "id": 312516779,
+      "src": "05347d2de4c4",
+      "ja": "チョークのことを聞く",
+      "status": "Machine"
+    },
+    {
+      "id": 312516780,
+      "src": "5fa5ac7ac191",
+      "ja": "この家具をばらして、壁の補修に使ってるんだ。この調子じゃ、気づいたらトラヴェリアの半分がここに積み上がってそうだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312516781,
+      "src": "385d3427abad",
+      "ja": "話す",
+      "status": "Machine"
+    },
+    {
+      "id": 312516782,
+      "src": "96235d6ffed0",
+      "ja": "{normalA}やあ、ダグ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312516783,
+      "src": "7edf0753ec74",
+      "ja": "{normalA}やあ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312516784,
+      "src": "96235d6ffed0",
+      "ja": "{normalA}やあ、ダグ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312516785,
+      "src": "7edf0753ec74",
+      "ja": "{normalA}やあ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312516786,
+      "src": "96235d6ffed0",
+      "ja": "{normalA}やあ、ダグ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312516787,
+      "src": "7edf0753ec74",
+      "ja": "{normalA}やあ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312516788,
+      "src": "96235d6ffed0",
+      "ja": "{normalA}やあ、ダグ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312516789,
+      "src": "7edf0753ec74",
+      "ja": "{normalA}やあ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312516790,
+      "src": "96235d6ffed0",
+      "ja": "{normalA}やあ、ダグ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312516791,
+      "src": "7edf0753ec74",
+      "ja": "{normalA}やあ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312516792,
+      "src": "96235d6ffed0",
+      "ja": "{normalA}やあ、ダグ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312516793,
+      "src": "7edf0753ec74",
+      "ja": "{normalA}やあ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312516794,
+      "src": "7edf0753ec74",
+      "ja": "{normalA}やあ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312516795,
+      "src": "96235d6ffed0",
+      "ja": "{normalA}やあ、ダグ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312516796,
+      "src": "7e1cd75510a1",
+      "ja": "{thinkingA}チョークを貸してくれないか？",
+      "status": "Machine"
+    }
+  ]
+}

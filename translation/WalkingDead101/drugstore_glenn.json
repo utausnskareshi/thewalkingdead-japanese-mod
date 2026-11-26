@@ -1,0 +1,679 @@
+{
+  "schema": 1,
+  "set": "WalkingDead101",
+  "landb": "drugstore_glenn_english.landb",
+  "entries": [
+    {
+      "id": 308424705,
+      "src": "a0502f816365",
+      "ja": "{SadA}{Body-StandA}まあ、わかるだろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308424706,
+      "src": "7814d8ea99c6",
+      "ja": "{NormalC}{Body-A}調子はどうだ、グレン？",
+      "status": "Machine"
+    },
+    {
+      "id": 308424707,
+      "src": "6baef1f509d5",
+      "ja": "モーテルでのことだが……",
+      "status": "Machine"
+    },
+    {
+      "id": 308424708,
+      "src": "3b7439f2937f",
+      "ja": "{SadA}そうかもな。でも、俺は違う。{NormalB}何があっても諦めないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308424709,
+      "src": "190912c14ad0",
+      "ja": "{FearA}{Body-StandA}なんであんなに早く、あそこまでひどくなるんだよ？",
+      "status": "Machine"
+    },
+    {
+      "id": 308424710,
+      "src": "8d9ba9a02b4b",
+      "ja": "{SadA}それでいい。それでいいんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308424711,
+      "src": "f3865a2fb60e",
+      "ja": "{ThinkingA}{Body-E}なあ、何もかも奪われると、{angryC}人はイカれたことをやらかすもんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308424712,
+      "src": "93c2d4bafb56",
+      "ja": "{SadB}{Body-C}モーテルでのことだが……",
+      "status": "Machine"
+    },
+    {
+      "id": 308424713,
+      "src": "5ce147951de0",
+      "ja": "君のことを聞かせてくれ、グレン。",
+      "status": "Machine"
+    },
+    {
+      "id": 308424714,
+      "src": "48384ec77ee8",
+      "ja": "{ThinkingB}{Body-A}君のことを聞かせてくれ、グレン。",
+      "status": "Machine"
+    },
+    {
+      "id": 308424715,
+      "src": "ca366a0ddefa",
+      "ja": "{NormalB}{Body-StandA}この辺でピザの配達をしてるんだ。{SadA}エヴェレット家にも何度か届けたことがあるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308424716,
+      "src": "3b0e93654a09",
+      "ja": "悪い、{AngryA}この店をやってた人たちのことさ。{SadA}本当にいい人たちでさ。{SadB}この店がこんなことになってるのを見るのはキツいよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308424717,
+      "src": "6ba2b1bdeac9",
+      "ja": "{SadA}{Body-B}まったくだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308424718,
+      "src": "eef091332ecb",
+      "ja": "これからどうする？",
+      "status": "Machine"
+    },
+    {
+      "id": 308424719,
+      "src": "f128b0f41368",
+      "ja": "{NormalA}{Body-StandA}わかんないよ。ただ、{HappyB}あんたたちは大丈夫そうだしな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308424720,
+      "src": "ed483be4693f",
+      "ja": "{ThinkingB}{Body-C}外に出ていって、何とかしたい――いや、{SadA}人を救うとか、できることをしたいんだな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308424721,
+      "src": "8e14e68360dc",
+      "ja": "{SadB}家族はどうしてるんだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 308424722,
+      "src": "8e0ad7457c97",
+      "ja": "{SadA}ああ、俺……{SadB}俺は……",
+      "status": "Machine"
+    },
+    {
+      "id": 308424723,
+      "src": "9296652f3277",
+      "ja": "{HappyA}そういうこと。",
+      "status": "Machine"
+    },
+    {
+      "id": 308424724,
+      "src": "f9f892d4957a",
+      "ja": "{HappyA}忘れてくれ。俺が口を出すことじゃない。",
+      "status": "Machine"
+    },
+    {
+      "id": 308424725,
+      "src": "0a884c352146",
+      "ja": "{SadA}{Body-A}これからどうする？",
+      "status": "Machine"
+    },
+    {
+      "id": 308424726,
+      "src": "a298e95d010e",
+      "ja": "{AngryA}何もできないって感じるのが嫌なんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308424727,
+      "src": "d17d84a60499",
+      "ja": "終了",
+      "status": "Machine"
+    },
+    {
+      "id": 308424728,
+      "src": "07addcda357d",
+      "ja": "{HappyB}{Body-B}少し休んだほうがいい。",
+      "status": "Machine"
+    },
+    {
+      "id": 308424729,
+      "src": "1dc4093b1c22",
+      "ja": "{HappyA}{Body-StandA}はっ、無理だって。",
+      "status": "Machine"
+    },
+    {
+      "id": 308424730,
+      "src": "4e55836a019a",
+      "ja": "{SadA}大丈夫だ。{HappyA}ありがとう。",
+      "status": "Machine"
+    },
+    {
+      "id": 308424731,
+      "src": "5e985de03b86",
+      "ja": "{ThinkingA}{Body-StandA}大丈夫か、リー？",
+      "status": "Machine"
+    },
+    {
+      "id": 308424732,
+      "src": "52d0523cf413",
+      "ja": "{HappyA}{Body-StandA}俺はいいよ。あんまり食欲ないんだ。{SadA}子どもたちに取っといてやったら？",
+      "status": "Machine"
+    },
+    {
+      "id": 308424733,
+      "src": "df64290326f1",
+      "ja": "{NormalB}ほら、ちょっとした食べ物を見つけたんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308424734,
+      "src": "5fb0c1b30fe6",
+      "ja": "さっきのことだが……",
+      "status": "Machine"
+    },
+    {
+      "id": 308424736,
+      "src": "24574496f603",
+      "ja": "モーテルに連れていってくれてありがとう。",
+      "status": "Machine"
+    },
+    {
+      "id": 308424737,
+      "src": "da94216076bd",
+      "ja": "{ThinkingB}{Body-C}何か刃物を見なかったか？\u3000のこぎりみたいな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308424738,
+      "src": "222c63c34aa0",
+      "ja": "{AngryA}{Body-StandA}ああ。モーテルでな。さっき出てきたあそこだよ。{AngryB}助けを求めてた女の子がいた、あのモーテルさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308424739,
+      "src": "3dece35fda51",
+      "ja": "{AngryA}ああ――わかってるよ、グレン。",
+      "status": "Machine"
+    },
+    {
+      "id": 308424740,
+      "src": "8f94e23681cd",
+      "ja": "{DisgustA}だったら戻ろうぜ。{AngryB}今すぐ。目につくところにあったんだから。",
+      "status": "Machine"
+    },
+    {
+      "id": 308424741,
+      "src": "fbeb9fded947",
+      "ja": "よし、行こう。",
+      "status": "Machine"
+    },
+    {
+      "id": 308424742,
+      "src": "f2978d9bb5b1",
+      "ja": "何か刃物を見なかったか？\u3000のこぎりみたいな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308424743,
+      "src": "b4bbec18cbf3",
+      "ja": "{AngryC}{Body-B}わかった。いいだろう、行こう。",
+      "status": "Machine"
+    },
+    {
+      "id": 308424744,
+      "src": "a75afa6509f4",
+      "ja": "{HappyA}{Body-StandA}よし。{SadA}あの子、まだ無事だといいけど。",
+      "status": "Machine"
+    },
+    {
+      "id": 308424745,
+      "src": "9c8a2f8dc817",
+      "ja": "{FearA}まだあの子を助けられるかもしれない。{AngryB}行こうぜ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308424746,
+      "src": "2c5286a10f66",
+      "ja": "{SadB}なあ、俺たちならやれるって！",
+      "status": "Machine"
+    },
+    {
+      "id": 308424747,
+      "src": "2be334c5d377",
+      "ja": "どうかしてる。",
+      "status": "Machine"
+    },
+    {
+      "id": 308424748,
+      "src": "8fdcfdd5709a",
+      "ja": "{NormalC}みんな、どうかしてると思うだろうが、{ThinkingA}グレンと俺はちょっと出てくる。{ThinkingB}ラリーを助けるには斧が要るんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308424749,
+      "src": "9b91b84a0040",
+      "ja": "{SadA}気をつけるよ。{HappyA}すぐ戻る。",
+      "status": "Machine"
+    },
+    {
+      "id": 308424750,
+      "src": "50e176eca1ef",
+      "ja": "{AngryC}{Body-A}どうかしてる。ほかの物を探せばいい。",
+      "status": "Machine"
+    },
+    {
+      "id": 308424751,
+      "src": "8a7391750aaa",
+      "ja": "{AngryA}{Body-StandA}それか、ちょうど必要な物を取りに行って、{AngryB}ついでに人を助けるって手もあるだろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308424752,
+      "src": "2d97d6be7a3a",
+      "ja": "{AngryA}考えておく。",
+      "status": "Machine"
+    },
+    {
+      "id": 308424753,
+      "src": "480b12d78e81",
+      "ja": "モーテルに斧があるのか？",
+      "status": "Machine"
+    },
+    {
+      "id": 308424754,
+      "src": "b80db2924670",
+      "ja": "{SurpriseA}{Body-A}モーテルに斧があるのか？",
+      "status": "Machine"
+    },
+    {
+      "id": 308424755,
+      "src": "536972894791",
+      "ja": "{SurprisedA}{Body-StandA}ああ！\u3000取りに行こうぜ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308424756,
+      "src": "fbeb9fded947",
+      "ja": "よし、行こう。",
+      "status": "Machine"
+    },
+    {
+      "id": 308424757,
+      "src": "8fdcfdd5709a",
+      "ja": "{NormalC}みんな、どうかしてると思うだろうが、{ThinkingA}グレンと俺はちょっと出てくる。{ThinkingB}ラリーを助けるには斧が要るんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308424758,
+      "src": "b4bbec18cbf3",
+      "ja": "{AngryC}{Body-B}わかった。いいだろう、行こう。",
+      "status": "Machine"
+    },
+    {
+      "id": 308424759,
+      "src": "a75afa6509f4",
+      "ja": "{HappyA}{Body-StandA}よし。{SadA}あの子、まだ無事だといいけど。",
+      "status": "Machine"
+    },
+    {
+      "id": 308424760,
+      "src": "9b91b84a0040",
+      "ja": "{SadA}気をつけるよ。{HappyA}すぐ戻る。",
+      "status": "Machine"
+    },
+    {
+      "id": 308424761,
+      "src": "2be334c5d377",
+      "ja": "どうかしてる。",
+      "status": "Machine"
+    },
+    {
+      "id": 308424762,
+      "src": "50e176eca1ef",
+      "ja": "{AngryC}{Body-A}どうかしてる。ほかの物を探せばいい。",
+      "status": "Machine"
+    },
+    {
+      "id": 308424763,
+      "src": "8a7391750aaa",
+      "ja": "{AngryA}{Body-StandA}それか、ちょうど必要な物を取りに行って、{AngryB}ついでに人を助けるって手もあるだろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308424764,
+      "src": "2d97d6be7a3a",
+      "ja": "{AngryA}考えておく。",
+      "status": "Machine"
+    },
+    {
+      "id": 308424765,
+      "src": "9c8a2f8dc817",
+      "ja": "{FearA}まだあの子を助けられるかもしれない。{AngryB}行こうぜ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308424766,
+      "src": "2c5286a10f66",
+      "ja": "{SadB}なあ、俺たちならやれるって！",
+      "status": "Machine"
+    },
+    {
+      "id": 308424767,
+      "src": "5c00d92cb012",
+      "ja": "{NormalB}{Body-A}その、{SadB}一緒にあそこへ戻ってくれて、ありがとう。",
+      "status": "Machine"
+    },
+    {
+      "id": 308424768,
+      "src": "215c843b2087",
+      "ja": "{AngryB}{Body-StandA}ああ、別に。",
+      "status": "Machine"
+    },
+    {
+      "id": 308424769,
+      "src": "c136e9a15e3f",
+      "ja": "グレン、{SadA}仲間が迎えに来たのかもしれない。{AngryA}わからないじゃないか。",
+      "status": "Machine"
+    },
+    {
+      "id": 308424770,
+      "src": "c28929d339e7",
+      "ja": "{SadB}ああ、そうだな。{DisgustA}わからないし、この先もわかりっこない。",
+      "status": "Machine"
+    },
+    {
+      "id": 308424771,
+      "src": "68b19587b18e",
+      "ja": "その気持ち、よくわかるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308424772,
+      "src": "5ce147951de0",
+      "ja": "君のことを聞かせてくれ、グレン。",
+      "status": "Machine"
+    },
+    {
+      "id": 308424773,
+      "src": "29315978cb9e",
+      "ja": "外の錠の番号を知ってるか？",
+      "status": "Machine"
+    },
+    {
+      "id": 308424774,
+      "src": "0f4cbc78aee9",
+      "ja": "どうしてもってんなら、壊したほうが早いと思うぜ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308424775,
+      "src": "523b169dc9eb",
+      "ja": "なに、ちょっと散歩にでも行こうかと思ってな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308424776,
+      "src": "8a46efc20928",
+      "ja": "外のゲートの錠の番号を知ってるか？",
+      "status": "Machine"
+    },
+    {
+      "id": 308424777,
+      "src": "8412e6fd4024",
+      "ja": "なんで！？",
+      "status": "Machine"
+    },
+    {
+      "id": 308424778,
+      "src": "69972e7229c1",
+      "ja": "話す",
+      "status": "Machine"
+    },
+    {
+      "id": 308424779,
+      "src": "4929af8c3018",
+      "ja": "食べ物を渡す",
+      "status": "Machine"
+    },
+    {
+      "id": 308424781,
+      "src": "8f457449a469",
+      "ja": "一体なんであんなことしたんだよ？",
+      "status": "Machine"
+    },
+    {
+      "id": 308424782,
+      "src": "12ca6c04d724",
+      "ja": "わかってる。俺が言ったんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308424783,
+      "src": "80cf558f8520",
+      "ja": "あんたがやらせたんだぞ。銃を渡せって言ったのはあんただ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308424784,
+      "src": "1060ff3f68ee",
+      "ja": "なんでカーリーに、さっさと渡してやれって言わなかったんだよ？",
+      "status": "Machine"
+    },
+    {
+      "id": 308424785,
+      "src": "21f848525575",
+      "ja": "みたいだな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308424786,
+      "src": "02e1254ca2f3",
+      "ja": "あの子、よっぽど銃が欲しかったんだな……",
+      "status": "Machine"
+    },
+    {
+      "id": 308424787,
+      "src": "20ace04fac63",
+      "ja": "［黙っている］",
+      "status": "Machine"
+    },
+    {
+      "id": 308424788,
+      "src": "20ace04fac63",
+      "ja": "［黙っている］",
+      "status": "Machine"
+    },
+    {
+      "id": 308424789,
+      "src": "20b0ea48b163",
+      "ja": "どのみち死んでた。",
+      "status": "Machine"
+    },
+    {
+      "id": 308424790,
+      "src": "393ab8320b68",
+      "ja": "情けだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308424791,
+      "src": "5320e3cd51e9",
+      "ja": "本人が生きたくなかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 308424792,
+      "src": "8d2ff45d1a7c",
+      "ja": "あんなに噛まれてたんだ、どのみち死んでた。あの子はもう終わってたんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308424793,
+      "src": "95a5eafb43fd",
+      "ja": "じゃあ、あんたは噛まれないように祈っとくんだな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308424794,
+      "src": "1eb17b63e3ad",
+      "ja": "当たり前だろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308424795,
+      "src": "c55749eb5eca",
+      "ja": "情けだよ。あんな状態で生かしておくわけにはいかなかった。俺たちにはできなかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 308424796,
+      "src": "df03c16803bb",
+      "ja": "あの子はもう終わってたと思う、グレン。",
+      "status": "Machine"
+    },
+    {
+      "id": 308424797,
+      "src": "0c1a96539848",
+      "ja": "そんなのわかんないだろ。希望を捨てちゃだめなんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308424798,
+      "src": "80c036df2eb4",
+      "ja": "そ……そうかもな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308424799,
+      "src": "0bb6cec9d0d9",
+      "ja": "あの子は生きたいと思ってなかったんだ。どうにかして自分で終わらせてたさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308424800,
+      "src": "820449d9c39a",
+      "ja": "無理に戦わせることはできない。俺たちは、一番苦しまずに済む道を与えたんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308424801,
+      "src": "c70d96029c14",
+      "ja": "自分でも説明できないんだろ。言っとくけど、俺ならやらなかったからな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308424802,
+      "src": "96ded473d6d1",
+      "ja": "君なら渡したか？",
+      "status": "Machine"
+    },
+    {
+      "id": 308424803,
+      "src": "eed434b57339",
+      "ja": "まだ諦めちゃいけない。",
+      "status": "Machine"
+    },
+    {
+      "id": 308424804,
+      "src": "1c5decbae77f",
+      "ja": "弾の無駄だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308424805,
+      "src": "f5ebe32324ca",
+      "ja": "なら、わかるだろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308424806,
+      "src": "9a1a1501af10",
+      "ja": "君なら、あの子に渡したか？",
+      "status": "Machine"
+    },
+    {
+      "id": 308424807,
+      "src": "a6a40a4ec862",
+      "ja": "渡すわけないだろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308424808,
+      "src": "b554e38dc86a",
+      "ja": "諦めちゃだめなんだ。これもいずれ終わる。",
+      "status": "Machine"
+    },
+    {
+      "id": 308424809,
+      "src": "5e847600f502",
+      "ja": "同感だよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308424810,
+      "src": "8c246b5e72f5",
+      "ja": "そう言ってくれてうれしいよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308424811,
+      "src": "498e34c9ac78",
+      "ja": "弾の無駄になってた。",
+      "status": "Machine"
+    },
+    {
+      "id": 308424812,
+      "src": "830c2dff5fb6",
+      "ja": "どのみち、あの子はもういない。",
+      "status": "Machine"
+    },
+    {
+      "id": 308424813,
+      "src": "4ab4743b25d7",
+      "ja": "おい、待てよ。あの子は人間だったんだぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308424814,
+      "src": "7ebaa7b9f087",
+      "ja": "どのみち死んでたんだ。安楽死の手伝いなんか、俺の仕事じゃない。",
+      "status": "Machine"
+    },
+    {
+      "id": 308424815,
+      "src": "a0b658dfe6e6",
+      "ja": "どういう意味だよ？",
+      "status": "Machine"
+    },
+    {
+      "id": 308424816,
+      "src": "1a010c5622db",
+      "ja": "まあ……あんたがそうしなくてよかったよ。本当に。",
+      "status": "Machine"
+    },
+    {
+      "id": 308424817,
+      "src": "c70d96029c14",
+      "ja": "自分でも説明できないんだろ。言っとくけど、俺ならやらなかったからな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308424818,
+      "src": "1a010c5622db",
+      "ja": "まあ……あんたがそうしなくてよかったよ。本当に。",
+      "status": "Machine"
+    }
+  ]
+}

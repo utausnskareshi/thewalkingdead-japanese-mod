@@ -1,0 +1,421 @@
+{
+  "schema": 1,
+  "set": "WalkingDead205",
+  "landb": "env_stashhouseexteriornight_english.landb",
+  "entries": [
+    {
+      "id": 359071745,
+      "src": "968dcf235a94",
+      "ja": "{ThinkingA}見当たらねえな。",
+      "status": "Machine"
+    },
+    {
+      "id": 359071746,
+      "src": "f5567ea6c4d0",
+      "ja": "{FearC}ケニー！\u3000ジェーン！\u3000助けて、泥棒だよ！{AngryB}",
+      "status": "Machine"
+    },
+    {
+      "id": 359071747,
+      "src": "1d0594bcd755",
+      "ja": "{SadB}わたしも一緒に連れてって。",
+      "status": "Machine"
+    },
+    {
+      "id": 359071749,
+      "src": "fcbfb7dcdf01",
+      "ja": "{FearB}ああ、いいとも、いいとも。銃をこっちに渡してくれりゃ、{HappyA}一緒に行こう。",
+      "status": "Machine"
+    },
+    {
+      "id": 359071752,
+      "src": "e172a3b0f48a",
+      "ja": "{SadB}いいから銃を渡してくれ、クレム。",
+      "status": "Machine"
+    },
+    {
+      "id": 359071754,
+      "src": "8ee2fb4bec5b",
+      "ja": "{SadA}お前を傷つけたりしねえよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359071755,
+      "src": "7c8a5c040499",
+      "ja": "よし、それでいい。",
+      "status": "Machine"
+    },
+    {
+      "id": 359071756,
+      "src": "3b192139286f",
+      "ja": "{FearA}誰かいるの！？",
+      "status": "Machine"
+    },
+    {
+      "id": 359071757,
+      "src": "0b6ff123fb37",
+      "ja": "{AngryA}動かないで。",
+      "status": "Machine"
+    },
+    {
+      "id": 359071758,
+      "src": "04bb49e0159c",
+      "ja": "{SadA}マイク……？",
+      "status": "Machine"
+    },
+    {
+      "id": 359071759,
+      "src": "67b0786db298",
+      "ja": "{SadA}俺たちは、出ていくだけだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359071765,
+      "src": "f2e37a48e8cf",
+      "ja": "{SadA}落ち着け。落ち着くんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359071766,
+      "src": "fd99eb6aebe2",
+      "ja": "クレム。{ThinkingB}クソッ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359071767,
+      "src": "4db4bcf63355",
+      "ja": "{AngryA}相変わらず、ロシア語はさっぱりなんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359071768,
+      "src": "3e9327bbcd4f",
+      "ja": "{AngryA}クソッ。キーはケニーが持ってるんだな。",
+      "status": "Machine"
+    },
+    {
+      "id": 359071769,
+      "src": "4bafb934791a",
+      "ja": "{FearA}配線、直結して。",
+      "status": "Machine"
+    },
+    {
+      "id": 359071770,
+      "src": "70eb90c71aec",
+      "ja": "{ThinkingA}何してるの？",
+      "status": "Machine"
+    },
+    {
+      "id": 359071773,
+      "src": "36701924e002",
+      "ja": "{FearB}クレム。",
+      "status": "Machine"
+    },
+    {
+      "id": 359071776,
+      "src": "523d85d7da0b",
+      "ja": "{FearB}撃つよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 359071777,
+      "src": "bcdc42bce607",
+      "ja": "{FearA}何だって？",
+      "status": "Machine"
+    },
+    {
+      "id": 359071778,
+      "src": "f5580274a396",
+      "ja": "{ThinkingA}\\\u003Cロシア語\\\u003E",
+      "status": "Machine"
+    },
+    {
+      "id": 359071779,
+      "src": "f8380f998654",
+      "ja": "{AngryB}下がって。",
+      "status": "Machine"
+    },
+    {
+      "id": 359071780,
+      "src": "f01bae3c70a7",
+      "ja": "{SadB}どうしてこんなことするの？",
+      "status": "Machine"
+    },
+    {
+      "id": 359071782,
+      "src": "df9fc4668b3d",
+      "ja": "{AngryB}\\\u003Cロシア語\\\u003E",
+      "status": "Machine"
+    },
+    {
+      "id": 359071783,
+      "src": "6914858fcc20",
+      "ja": "{AngryA}あいつのせいで、こうするしかなくなったんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359071787,
+      "src": "fc06396ed098",
+      "ja": "{ThinkingA}クレム、{SadB}ごめんね。",
+      "status": "Machine"
+    },
+    {
+      "id": 359071788,
+      "src": "2bdf2a84f37f",
+      "ja": "{HappyA}よし、いいぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359071789,
+      "src": "b4f1f778d7e1",
+      "ja": "{FearA}落ち着け。",
+      "status": "Machine"
+    },
+    {
+      "id": 359071790,
+      "src": "bc644506d43b",
+      "ja": "{SurpriseA}よせ！",
+      "status": "Machine"
+    },
+    {
+      "id": 359071791,
+      "src": "bce4b4072752",
+      "ja": "{FearA}大丈夫だ、いいから……",
+      "status": "Machine"
+    },
+    {
+      "id": 359071794,
+      "src": "75761b348685",
+      "ja": "{SadC}ご……ごめんね、あたし……こんなことになるなんて、思ってなかったんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359071795,
+      "src": "9202e2f9acc7",
+      "ja": "{FearB}ボニー、もう行くぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359071796,
+      "src": "8c46939a492a",
+      "ja": "{SurpriseA}ああ、なんてこと。{FearC}クレム。クレム！{SadC}",
+      "status": "Machine"
+    },
+    {
+      "id": 359071797,
+      "src": "284a36c573ac",
+      "ja": "{AngryD}あたしに触らないで。",
+      "status": "Machine"
+    },
+    {
+      "id": 359071897,
+      "src": "1a64dcea738d",
+      "ja": "{AngryC}てめえ、一体何しやがった！？",
+      "status": "Machine"
+    },
+    {
+      "id": 359071898,
+      "src": "50042fa5a7c6",
+      "ja": "{SurpriseA}クレム！",
+      "status": "Machine"
+    },
+    {
+      "id": 359071899,
+      "src": "0f47b9619055",
+      "ja": "{DisgustA}何を{AngryB}しやがったんだ！？",
+      "status": "Machine"
+    },
+    {
+      "id": 359071903,
+      "src": "1368e7492d35",
+      "ja": "{FearB}クレム！",
+      "status": "Machine"
+    },
+    {
+      "id": 359071904,
+      "src": "877c133e82e9",
+      "ja": "{FearC}ああ、なんてこった、クレム……",
+      "status": "Machine"
+    },
+    {
+      "id": 359071905,
+      "src": "a215a3781de7",
+      "ja": "{SurpriseA}クレム！",
+      "status": "Machine"
+    },
+    {
+      "id": 359071912,
+      "src": "e2860f52b43d",
+      "ja": "{ThinkingB}残りは、あたしが持ったよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359071966,
+      "src": "e085fbe5adf7",
+      "ja": "クレム、{AngryA}クソッ、いいから……こんなことしてる暇はねえんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359071967,
+      "src": "fd7a19d471fc",
+      "ja": "{FearA}今から、ゆっくりそっちへ行く。そしたら、その銃をこっちに渡すんだ。いいな？",
+      "status": "Machine"
+    },
+    {
+      "id": 359071968,
+      "src": "8f59e6e482e5",
+      "ja": "{SadD}話はそれからだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359071990,
+      "src": "371e00a13651",
+      "ja": "これ、どういうこと？",
+      "status": "Machine"
+    },
+    {
+      "id": 359071991,
+      "src": "0edcf9eade20",
+      "ja": "［銃を渡す］",
+      "status": "Machine"
+    },
+    {
+      "id": 359071992,
+      "src": "b0f972f3529c",
+      "ja": "{FearA}これ、どういうこと？",
+      "status": "Machine"
+    },
+    {
+      "id": 359072024,
+      "src": "2f35b43dd6e3",
+      "ja": "{SadA}ああ、どうしよう、マイク、{AngryA}もう行かなきゃ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359072025,
+      "src": "517716f80af7",
+      "ja": "{SadB}クレム！\u3000ああ、なんてこった……",
+      "status": "Machine"
+    },
+    {
+      "id": 359072026,
+      "src": "0d94b49bef91",
+      "ja": "その子は放っておきなよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359072028,
+      "src": "a471725994ae",
+      "ja": "{AngryA}ここ以外なら、どこでもいい。",
+      "status": "Machine"
+    },
+    {
+      "id": 359072029,
+      "src": "c48526e3288b",
+      "ja": "{ThinkingA}どういう意味？",
+      "status": "Machine"
+    },
+    {
+      "id": 359072030,
+      "src": "a3505b200170",
+      "ja": "{SadB}どこに行くの？",
+      "status": "Machine"
+    },
+    {
+      "id": 359072031,
+      "src": "f55c65576b89",
+      "ja": "{AngryA}話すことなんか何もねえ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359072032,
+      "src": "932d687e47c0",
+      "ja": "{ThinkingA}待って。{SadA}ちゃんと話そうよ、マイク。",
+      "status": "Machine"
+    },
+    {
+      "id": 359072033,
+      "src": "fba2f177002a",
+      "ja": "{SadB}それ、わたしたちの持ち物全部だよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359072034,
+      "src": "3cf98a94d863",
+      "ja": "{SadA}ほかの誰も、巻き込む必要はねえ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359072035,
+      "src": "b820807c63a8",
+      "ja": "{ThinkingA}だから、静かにしてくれ。いいな？",
+      "status": "Machine"
+    },
+    {
+      "id": 359072036,
+      "src": "1d04f419cabb",
+      "ja": "{AngryA}とにかく……とにかく静かにして、クレム。{SadA}お願い。",
+      "status": "Machine"
+    },
+    {
+      "id": 359072037,
+      "src": "e7ea589e2d9d",
+      "ja": "{AngryB}ほら、マイク！\u3000もう行こう。",
+      "status": "Machine"
+    },
+    {
+      "id": 359072038,
+      "src": "6772c0aeab0e",
+      "ja": "{SadB}わかったよ、クレム……",
+      "status": "Machine"
+    },
+    {
+      "id": 359072039,
+      "src": "442bfb1caa5c",
+      "ja": "銃を抜く",
+      "status": "Machine"
+    },
+    {
+      "id": 359072040,
+      "src": "a1ee129ed7e3",
+      "ja": "呼びかける",
+      "status": "Machine"
+    },
+    {
+      "id": 359072045,
+      "src": "ac2a9b80417b",
+      "ja": "{ThinkingA}いいか、俺たちはあの男から離れなきゃならねえんだ、クレム。{SadA}わかるだろ？",
+      "status": "Machine"
+    },
+    {
+      "id": 359072046,
+      "src": "bed262923225",
+      "ja": "{SadA}あの男って、ケニーのこと？",
+      "status": "Machine"
+    },
+    {
+      "id": 359072047,
+      "src": "bce7a876e525",
+      "ja": "ちゃんと話そうよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359072048,
+      "src": "3b192139286f",
+      "ja": "{FearA}誰かいるの！？",
+      "status": "Machine"
+    },
+    {
+      "id": 359072049,
+      "src": "a3dc41d9b0a4",
+      "ja": "ケニー！\u3000ジェーン！\u3000助けて！",
+      "status": "Machine"
+    },
+    {
+      "id": 359072050,
+      "src": "d7dbdf1170f5",
+      "ja": "［脅す］",
+      "status": "Machine"
+    }
+  ]
+}

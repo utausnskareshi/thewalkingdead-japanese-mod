@@ -1,0 +1,667 @@
+{
+  "schema": 1,
+  "set": "WalkingDeadM103",
+  "landb": "env_peteboat_103prologue_english.landb",
+  "entries": [
+    {
+      "id": 374611969,
+      "src": "4714a660a966",
+      "ja": "だって{AngryA}飛び込まれたら、俺は服を脱いで{ThinkingA}追っかけなきゃならねえからな。",
+      "status": "Machine"
+    },
+    {
+      "id": 374611970,
+      "src": "f3b9e3f67d61",
+      "ja": "{body-HoldMug}{Normal}まさか{ThinkingA}飛び込む気じゃねえよな。",
+      "status": "Machine"
+    },
+    {
+      "id": 374611973,
+      "src": "b24b0c7f0261",
+      "ja": "一人になりたかっただけ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374611976,
+      "src": "f59e6aa06af1",
+      "ja": "{body-B}{SternA}一人になりたかっただけ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374611977,
+      "src": "2481e9fabb25",
+      "ja": "本当に追ってくる？",
+      "status": "Machine"
+    },
+    {
+      "id": 374611978,
+      "src": "523e459e018f",
+      "ja": "{SternA}本当に？\u3000{DoubtA}私を{body-B}{SchemeA}追ってくるの？",
+      "status": "Machine"
+    },
+    {
+      "id": 374611979,
+      "src": "a7153d87a17d",
+      "ja": "{ThinkingA}それに、まともな頭が俺一人じゃ困る。",
+      "status": "Machine"
+    },
+    {
+      "id": 374611980,
+      "src": "02fa21aa9667",
+      "ja": "{HappyC}お前はもう俺たちの仲間だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374611982,
+      "src": "a36d69ee3759",
+      "ja": "そんなの誰も見たくない。",
+      "status": "Machine"
+    },
+    {
+      "id": 374611984,
+      "src": "8eda3b250805",
+      "ja": "ああ、わかってるさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374611985,
+      "src": "1a111a117408",
+      "ja": "{DoubtA}そんなの誰も見たくないよ、{HappyC}{body-B}オーク。",
+      "status": "Machine"
+    },
+    {
+      "id": 374611986,
+      "src": "b3c9b8d534bd",
+      "ja": "{HappyA}なあシディーク、{HappyC}子猫たちが{ThinkingA}船を乗っ取った話、知ってるか？",
+      "status": "Machine"
+    },
+    {
+      "id": 374611987,
+      "src": "80aee3f0c671",
+      "ja": "{ThinkingA}何だ？\u3000{AngryA}うわ、やめろ！\u3000ベルト、よせ！",
+      "status": "Machine"
+    },
+    {
+      "id": 374611988,
+      "src": "bc5551876c75",
+      "ja": "{HappyC}そいつは{HappyCX}ニャン乱だったんだ。はっはっは！",
+      "status": "Machine"
+    },
+    {
+      "id": 374611989,
+      "src": "eac4b056df10",
+      "ja": "{AngryC}ベルト、もうやめろって、{DisgustA}な？\u3000{AngryB}警告したからな……",
+      "status": "Machine"
+    },
+    {
+      "id": 374611993,
+      "src": "6ff2499d5a57",
+      "ja": "{SurpriseA}乗ったばかりのころは、{ThinkingA}どいつもこいつも{AngryA}大嫌いだった。{FearA}だが、そのうち{ThinkingA}じわじわ情がわいてくる。",
+      "status": "Machine"
+    },
+    {
+      "id": 374611994,
+      "src": "e2ccb1f9519c",
+      "ja": "{HappyC}カビみてえに{ThinkingA}な、こいつらは――",
+      "status": "Machine"
+    },
+    {
+      "id": 374611997,
+      "src": "bf5369227d35",
+      "ja": "{InquireA}どれくらいかかるの？",
+      "status": "Machine"
+    },
+    {
+      "id": 374611998,
+      "src": "241cde61196b",
+      "ja": "{Normal}何がだ？\u3000{SurpriseA}あいつらに情がわくまでか？",
+      "status": "Machine"
+    },
+    {
+      "id": 374612000,
+      "src": "f2717f5af4b0",
+      "ja": "{ThinkingA}まあ、一年と三週間と{HappyC}六日ってとこだな。",
+      "status": "Machine"
+    },
+    {
+      "id": 374612001,
+      "src": "d15410b9ecab",
+      "ja": "{SternB}私たちはただのクルーだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374612002,
+      "src": "3a586c251ae7",
+      "ja": "{Normal}俺も最初はそうだった。",
+      "status": "Machine"
+    },
+    {
+      "id": 374612003,
+      "src": "093679cb4719",
+      "ja": "{ThinkingA}そのうち変わるさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374612004,
+      "src": "752556bdb2df",
+      "ja": "{NeutralB}私も、じわじわ{HappyB}情がわいてきた。",
+      "status": "Machine"
+    },
+    {
+      "id": 374612005,
+      "src": "30b15add60f4",
+      "ja": "{SmugA}みんながまだ{HappyA}冗談を言い合えるのは、悪くない。",
+      "status": "Machine"
+    },
+    {
+      "id": 374612006,
+      "src": "131e67ceab45",
+      "ja": "{AngryA}宮廷の道化と{ThinkingA}村のバカは{SurpriseA}紙一重だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374612007,
+      "src": "a36b6fb2923c",
+      "ja": "俺があいつをどっち側だと思ってるか、わかるだろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374612008,
+      "src": "46686271d56f",
+      "ja": "{body-HoldMug}{AngryA}ううっ、寒っ！",
+      "status": "Machine"
+    },
+    {
+      "id": 374612010,
+      "src": "9534d0706232",
+      "ja": "{AngryA}ほらよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374612011,
+      "src": "9709ef829573",
+      "ja": "［一口飲む］",
+      "status": "Machine"
+    },
+    {
+      "id": 374612012,
+      "src": "542d0f1385dc",
+      "ja": "［断る］",
+      "status": "Machine"
+    },
+    {
+      "id": 374612014,
+      "src": "130f26edb906",
+      "ja": "{SternB}クソッ、{AngryC}オーク！",
+      "status": "Machine"
+    },
+    {
+      "id": 374612015,
+      "src": "70147be023ef",
+      "ja": "{AngryA}半分以上{DoubtA}ウイスキーじゃ、{AngryB}コーヒーとは呼べないでしょ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374612016,
+      "src": "af1862288679",
+      "ja": "{HappyA}ああ、{HappyC}別れた女房みてえなことを言うな。",
+      "status": "Machine"
+    },
+    {
+      "id": 374612017,
+      "src": "7ab0df4907db",
+      "ja": "{SmugA}いや、遠慮しとく。",
+      "status": "Machine"
+    },
+    {
+      "id": 374612018,
+      "src": "eb0af3fa40e5",
+      "ja": "{ThinkingA}もったいねえな。",
+      "status": "Machine"
+    },
+    {
+      "id": 374612019,
+      "src": "5df1936923d8",
+      "ja": "{HappyC}ふう……",
+      "status": "Machine"
+    },
+    {
+      "id": 374612020,
+      "src": "da2e448f77e1",
+      "ja": "{HappyA}これぞコーヒーだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374612047,
+      "src": "822d40af0a8c",
+      "ja": "{AngryA}ピートと組む前、俺は兄弟と古い缶詰工場にこもってた。",
+      "status": "Machine"
+    },
+    {
+      "id": 374612048,
+      "src": "3ab165fb7727",
+      "ja": "クソ最高の場所だったぜ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374612049,
+      "src": "3a025e639a5b",
+      "ja": "{AngryA}ところが……若い{SadA}娘が……さらわれた。",
+      "status": "Machine"
+    },
+    {
+      "id": 374612051,
+      "src": "60380ed03e8d",
+      "ja": "{AngryA}出てきたのは俺だけだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374612052,
+      "src": "3d122813da97",
+      "ja": "あんたは正しいことをした。",
+      "status": "Machine"
+    },
+    {
+      "id": 374612053,
+      "src": "bd879f99e1e5",
+      "ja": "私なら一人で乗り込んだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374612054,
+      "src": "808b5b8d63a9",
+      "ja": "なんでわざわざ？",
+      "status": "Machine"
+    },
+    {
+      "id": 374612063,
+      "src": "c9905079bdd7",
+      "ja": "{ThinkingA}ベルトのお決まりの芸も{AngryA}そろそろ終わりだろ。{SurpriseA}やっとカードが{Normal}できる。",
+      "status": "Machine"
+    },
+    {
+      "id": 374612065,
+      "src": "afc8c6063fd3",
+      "ja": "{ThinkingA}お前もやるか？",
+      "status": "Machine"
+    },
+    {
+      "id": 374612066,
+      "src": "e8847ff0113d",
+      "ja": "私も入れて。",
+      "status": "Machine"
+    },
+    {
+      "id": 374612070,
+      "src": "b91d613f300c",
+      "ja": "いや、やめとく。",
+      "status": "Machine"
+    },
+    {
+      "id": 374612071,
+      "src": "93444b765365",
+      "ja": "{HappyB}いいね、私も入れて。",
+      "status": "Machine"
+    },
+    {
+      "id": 374612072,
+      "src": "14107c5a7aa6",
+      "ja": "{SurpriseA}そいつは挑戦状だな。",
+      "status": "Machine"
+    },
+    {
+      "id": 374612073,
+      "src": "7ae6614ecac6",
+      "ja": "{ThinkingA}お前の{HappyC}マチェーテを巻き上げられて、後悔するかもな。",
+      "status": "Machine"
+    },
+    {
+      "id": 374612076,
+      "src": "31e42ef09172",
+      "ja": "{ThinkingA}いつも{AngryA}一人遊びばっかりしてなくていいんだぜ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374612077,
+      "src": "3a351caff5b3",
+      "ja": "{SmugA}ありがとう。でも、{HappyA}ここでいい。",
+      "status": "Machine"
+    },
+    {
+      "id": 374612078,
+      "src": "72888beda48b",
+      "ja": "{SurpriseA}わかった、{ThinkingA}一応お前の席も空けとく。",
+      "status": "Machine"
+    },
+    {
+      "id": 374612079,
+      "src": "31e42ef09172",
+      "ja": "{ThinkingA}いつも{AngryA}一人遊びばっかりしてなくていいんだぜ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374612080,
+      "src": "c430757624d9",
+      "ja": "{ThinkingA}お前のその{AngryA}ポーカーフェイスは大したもんだ、ミショーン。",
+      "status": "Machine"
+    },
+    {
+      "id": 374612081,
+      "src": "b03008eb7a95",
+      "ja": "{SurpriseA}そいつを{HappyC}活かしたくなったときのために、席は空けとくよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374612088,
+      "src": "7cd82f6902b3",
+      "ja": "{HappyC}コーヒーで温まるぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374612089,
+      "src": "3ebee4420388",
+      "ja": "{HappyA}ほら、飲めよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374612090,
+      "src": "1b0bb63ed511",
+      "ja": "{HappyC}飲んでよかったって思うぜ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374612092,
+      "src": "88d906800719",
+      "ja": "{ThinkingA}そうだな。お前が来たのが{AngryA}ひと月前で、俺はその一年前から{Normal}ピートといる。",
+      "status": "Machine"
+    },
+    {
+      "id": 374612093,
+      "src": "17f98334cbe2",
+      "ja": "みんな、お前のことを心配してるんだぜ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374612101,
+      "src": "6dd0874a0dca",
+      "ja": "{AngryA}俺たちは跡を追った――血だらけだったから簡単だった――で、さらった{SadA}連中を{AngryA}ある倉庫に追い詰めた。",
+      "status": "Machine"
+    },
+    {
+      "id": 374612103,
+      "src": "d26fbcfb1124",
+      "ja": "{Normal}何週間かして、{ThinkingA}海岸を少し北へ行ったところでピートに出会った。",
+      "status": "Machine"
+    },
+    {
+      "id": 374612104,
+      "src": "4020970d0b5b",
+      "ja": "{SurpriseA}何一つ聞かなかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 374612105,
+      "src": "1d2475127492",
+      "ja": "ピートは人を信じすぎる。",
+      "status": "Machine"
+    },
+    {
+      "id": 374612106,
+      "src": "923f0927716a",
+      "ja": "あんたを雇うべきじゃなかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 374612107,
+      "src": "766e9648d095",
+      "ja": "{AngryA}俺の顔つきを見て、{SadA}仕事をくれたんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374612108,
+      "src": "d1834ac0b894",
+      "ja": "{FearA}ただ迎え入れてくれた。",
+      "status": "Machine"
+    },
+    {
+      "id": 374612109,
+      "src": "0fa0b3777d45",
+      "ja": "{AngryA}追い返しもしなかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 374612110,
+      "src": "fc3742d039e3",
+      "ja": "{InquireA}ピートは人を{AngryA}信じすぎる。",
+      "status": "Machine"
+    },
+    {
+      "id": 374612111,
+      "src": "3f756506cbc0",
+      "ja": "{InquireA}あんたはピートを{DoubtA}神様みたいに思ってるけど、{SchemeA}ピートだって間違える。",
+      "status": "Machine"
+    },
+    {
+      "id": 374612113,
+      "src": "8be7637dc54c",
+      "ja": "ピートみたいな人がいてよかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 374612114,
+      "src": "e5ff3afb8c68",
+      "ja": "{AngryA}ピートはな、腐った世の中で{SadA}腐ってねえ、クソ上等な卵だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374612115,
+      "src": "aa07a9122ddb",
+      "ja": "{SternA}人はいつだって期待を裏切る。",
+      "status": "Machine"
+    },
+    {
+      "id": 374612116,
+      "src": "21e604baba87",
+      "ja": "{SadA}いつもじゃねえさ、ミショーン。",
+      "status": "Machine"
+    },
+    {
+      "id": 374612117,
+      "src": "15145f1fe9c6",
+      "ja": "{ThinkingA}そいつに乾杯だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374612118,
+      "src": "ab2585ef9ed2",
+      "ja": "{DoubtA}ピートのことがわからないときもある。{SternA}でも、ああいう人がまだいるのは{SadA}うれしい。",
+      "status": "Machine"
+    },
+    {
+      "id": 374612119,
+      "src": "0a14502b4a1a",
+      "ja": "{HappyC}はっ、もう手遅れだな。",
+      "status": "Machine"
+    },
+    {
+      "id": 374612120,
+      "src": "60f1f32137ab",
+      "ja": "{ThinkingA}たとえば？",
+      "status": "Machine"
+    },
+    {
+      "id": 374612121,
+      "src": "8fd77f97185b",
+      "ja": "{SternA}あんたを{HappyC}雇ったこと。",
+      "status": "Machine"
+    },
+    {
+      "id": 374612122,
+      "src": "2755a6ab3134",
+      "ja": "{ThinkingA}お前がいてくれりゃ{SurpriseA}うれしいんだがな。",
+      "status": "Machine"
+    },
+    {
+      "id": 374612123,
+      "src": "a456a3544e8b",
+      "ja": "{HappyA}まあ、お前がやった中で一番……{HappyC}その……個性的なゴーフィッシュになるだろうよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374612124,
+      "src": "f21aaab2a623",
+      "ja": "{AngryA}それに、誰も{ThinkingA}ルールを覚えちゃいねえ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374612126,
+      "src": "8f8d41fc2677",
+      "ja": "{Normal}もっとでかい船が{ThinkingA}要るな。",
+      "status": "Machine"
+    },
+    {
+      "id": 374612127,
+      "src": "2bee2f52556e",
+      "ja": "{ThinkingA}あいつはラム酒派だったがな。",
+      "status": "Machine"
+    },
+    {
+      "id": 374612133,
+      "src": "1f8d200bf2dc",
+      "ja": "だって{AngryA}飛び込まれたら、{ThinkingA}追っかけなきゃならねえからな。",
+      "status": "Machine"
+    },
+    {
+      "id": 374612134,
+      "src": "84a6ffb7a64e",
+      "ja": "水は{DisgustA}氷風呂{SurpriseA}並みだろうな。",
+      "status": "Machine"
+    },
+    {
+      "id": 374612135,
+      "src": "03da60dcee2e",
+      "ja": "あんまり{AngryA}楽しみじゃ{SadA}ねえな。",
+      "status": "Machine"
+    },
+    {
+      "id": 374612136,
+      "src": "884dd9d16c33",
+      "ja": "{AngryB}ケツまで凍えちまう。",
+      "status": "Machine"
+    },
+    {
+      "id": 374612137,
+      "src": "cf2b2f2b8759",
+      "ja": "{HappyB}なんてこった、おい。",
+      "status": "Machine"
+    },
+    {
+      "id": 374612139,
+      "src": "2861f8f81635",
+      "ja": "{SchemeA}友達でも、{SternA}家族でもない――",
+      "status": "Machine"
+    },
+    {
+      "id": 374612146,
+      "src": "d0bb40793576",
+      "ja": "{AngryA}もう一度やり直せるなら――{SadA}そもそも乗り込まねえ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374612147,
+      "src": "c403ea11045a",
+      "ja": "{SternB}私なら一人で乗り込んだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374612148,
+      "src": "e07fbba994c8",
+      "ja": "{InquireA}なんで助けに行ったの？",
+      "status": "Machine"
+    },
+    {
+      "id": 374612149,
+      "src": "57304ece8917",
+      "ja": "{AngryA}あのころはまだ、{AngryB}自分にも何か変えられると思ってたからさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374612150,
+      "src": "a9498fcf2d23",
+      "ja": "{SadA}兄弟を亡くしてからは……",
+      "status": "Machine"
+    },
+    {
+      "id": 374612151,
+      "src": "c5eb77431c62",
+      "ja": "{AngryA}今はただ、{Normal}一日一日を生き延びたいだけだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374612152,
+      "src": "674b8376a99b",
+      "ja": "{AngryB}10人全員で乗り込んだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374612153,
+      "src": "33fbf3c0c704",
+      "ja": "{AngryB}正しいことなんざ、{AngryA}ケツでもなめてろってんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374612154,
+      "src": "f3b97f17e2e6",
+      "ja": "{NeutralA}あんたは{AngryA}正しいことをした。",
+      "status": "Machine"
+    },
+    {
+      "id": 374612155,
+      "src": "83a6dd59e1b0",
+      "ja": "{AngryA}そのせいで兄弟が死んだんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374612163,
+      "src": "457cd1fa2caf",
+      "ja": "{SurpriseA}さてと。",
+      "status": "Machine"
+    },
+    {
+      "id": 374612165,
+      "src": "a9498fcf2d23",
+      "ja": "{SadA}兄弟を亡くしてからは……",
+      "status": "Machine"
+    },
+    {
+      "id": 374612166,
+      "src": "6b40d7830673",
+      "ja": "食い物は何年分もあった。肥えてご機嫌な連中ばっかりさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374612167,
+      "src": "a0d08335a35b",
+      "ja": "{ThinkingA}いやいや、悪い。今のはクソだよな？",
+      "status": "Machine"
+    },
+    {
+      "id": 374612168,
+      "src": "bb0bc5f77e3a",
+      "ja": "2週間前",
+      "status": "Machine"
+    },
+    {
+      "id": 374612169,
+      "src": "da2e448f77e1",
+      "ja": "{HappyA}これぞコーヒーだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374612170,
+      "src": "5df1936923d8",
+      "ja": "{HappyC}ふう……",
+      "status": "Machine"
+    }
+  ]
+}

@@ -1,0 +1,985 @@
+{
+  "schema": 1,
+  "set": "WalkingDead103",
+  "landb": "env_clearing_english.landb",
+  "entries": [
+    {
+      "id": 312639608,
+      "src": "8a3f934a105b",
+      "ja": "{sadB}{body-a}ケン。もう……そのときが来たんだと思う。",
+      "status": "Machine"
+    },
+    {
+      "id": 312639609,
+      "src": "9f5bd0879b55",
+      "ja": "{sadA}{body-A}うちの坊主は噛まれたんだ。{disgustA}まだわかってねえなら言っとくがな。",
+      "status": "Machine"
+    },
+    {
+      "id": 312639610,
+      "src": "52c6a4f68307",
+      "ja": "何をすればいい？",
+      "status": "Machine"
+    },
+    {
+      "id": 312639611,
+      "src": "6075ee245454",
+      "ja": "時間を無駄にはできない。",
+      "status": "Machine"
+    },
+    {
+      "id": 312639612,
+      "src": "6cdcdc004284",
+      "ja": "好きなだけ時間をかけていい。",
+      "status": "Machine"
+    },
+    {
+      "id": 312639613,
+      "src": "0764d8ac75d2",
+      "ja": "{NormalD}{body-B}何をすればいい？",
+      "status": "Machine"
+    },
+    {
+      "id": 312639614,
+      "src": "af76d71a3da2",
+      "ja": "{sadB}{body-A}俺は……俺は……",
+      "status": "Machine"
+    },
+    {
+      "id": 312639615,
+      "src": "f5769048d691",
+      "ja": "{sadA}{body-A}カーチャ？",
+      "status": "Machine"
+    },
+    {
+      "id": 312639616,
+      "src": "574d7b5e33f4",
+      "ja": "もう、そうしなきゃ……こんなこと、ありえない。",
+      "status": "Machine"
+    },
+    {
+      "id": 312639617,
+      "src": "70967f2e0b67",
+      "ja": "{sadB}{body-B}時間を無駄にはできない。",
+      "status": "Machine"
+    },
+    {
+      "id": 312639618,
+      "src": "f5912a562f61",
+      "ja": "{disgustA}{body-A}無駄にできる時間なんか、もう残ってねえよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312639619,
+      "src": "80b91c133591",
+      "ja": "{sadA}{body-A}ここに長居するべきじゃないって意味だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312639620,
+      "src": "ad93235995bc",
+      "ja": "{sadB}{body-B}好きなだけ時間をかけていい。",
+      "status": "Machine"
+    },
+    {
+      "id": 312639621,
+      "src": "2c8799f42303",
+      "ja": "{fearA}{body-A}かけられる時間なんか、もう残ってねえよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312639622,
+      "src": "574d7b5e33f4",
+      "ja": "もう、そうしなきゃ……こんなこと、ありえない。",
+      "status": "Machine"
+    },
+    {
+      "id": 312639623,
+      "src": "38178a20b470",
+      "ja": "いいえ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312639624,
+      "src": "a0c2ce3773c1",
+      "ja": "ケニー、あなたを心から愛してる。私たちの息子のことは、自分の命よりも愛してる。",
+      "status": "Machine"
+    },
+    {
+      "id": 312639625,
+      "src": "2ebee0ff11d9",
+      "ja": "{disgustA}{body-A}だが――",
+      "status": "Machine"
+    },
+    {
+      "id": 312639626,
+      "src": "ed0631ffb2e2",
+      "ja": "{fearA}{body-A}どうすりゃいいんだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 312639627,
+      "src": "54f5dd3049e3",
+      "ja": "{fearA}{body-A}だが、{fearB}{body-A}もしかしたら……",
+      "status": "Machine"
+    },
+    {
+      "id": 312639628,
+      "src": "9a3b86b01866",
+      "ja": "あの子を化け物にさせるわけにはいかないの。",
+      "status": "Machine"
+    },
+    {
+      "id": 312639629,
+      "src": "06a401a4bc2a",
+      "ja": "カーチャがやるべきだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312639630,
+      "src": "5b67906446b2",
+      "ja": "ケニーがやるべきだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312639631,
+      "src": "b44c5f8742b5",
+      "ja": "俺がやる。",
+      "status": "Machine"
+    },
+    {
+      "id": 312639632,
+      "src": "855ac784be23",
+      "ja": "{disgustA}{body-A}何か、ほかに……",
+      "status": "Machine"
+    },
+    {
+      "id": 312639633,
+      "src": "53c023d30942",
+      "ja": "思いついたら教えて。",
+      "status": "Machine"
+    },
+    {
+      "id": 312639634,
+      "src": "e4bee61c76a8",
+      "ja": "{fearB}{body-A}何か薬とか、{fearB}飲ませてやれるもんはねえのか……",
+      "status": "Machine"
+    },
+    {
+      "id": 312639635,
+      "src": "c04e409325f3",
+      "ja": "やめて。",
+      "status": "Machine"
+    },
+    {
+      "id": 312639636,
+      "src": "9b3754e6a0a2",
+      "ja": "{sadA}{body-A}眠るみてえに逝かせてやれるだろ、{sadB}なあ、お前？\u3000{disgustA}だって、ちくしょう、{sadB}俺たちの息子なんだぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312639637,
+      "src": "c7e9f1625c12",
+      "ja": "わかってる。でも、わかってるでしょう……ここしかないの。でなきゃ意味がない。",
+      "status": "Machine"
+    },
+    {
+      "id": 312639638,
+      "src": "11970578c4cd",
+      "ja": "{disgustA}{body-A}じゃあ……{angryC}クソッ……{angryA}その……{fearB}誰がやるんだ？\u3000{sadB}俺がやろうか？",
+      "status": "Machine"
+    },
+    {
+      "id": 312639639,
+      "src": "12e308231b10",
+      "ja": "あなたがやらなくてもいいのよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312639640,
+      "src": "421bc22dc767",
+      "ja": "{FearA}俺がやる。",
+      "status": "Machine"
+    },
+    {
+      "id": 312639641,
+      "src": "a71723184758",
+      "ja": "いいえ。あなたがやらなきゃいけないわけじゃないの。",
+      "status": "Machine"
+    },
+    {
+      "id": 312639642,
+      "src": "e3b5ee828b82",
+      "ja": "{AngryC}カーチャ、クソッ、{SadA}俺にはできる。{SadB}やれるんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312639643,
+      "src": "c913771ed108",
+      "ja": "無理よ。愛してる、ケン。でも、これはあなたには背負いきれない。",
+      "status": "Machine"
+    },
+    {
+      "id": 312639645,
+      "src": "c1bf0e9720ec",
+      "ja": "リー、この人についていてくれる？",
+      "status": "Machine"
+    },
+    {
+      "id": 312639646,
+      "src": "d2d40d120186",
+      "ja": "いいえ、あなた。リーと一緒にいて。あの子はあなたが大好きなのよ。あなたには、ふざけてばかりいた、あのころのあの子を覚えていてほしいの。こんな姿じゃなくて。",
+      "status": "Machine"
+    },
+    {
+      "id": 312639647,
+      "src": "98fd4b2c7f06",
+      "ja": "{fearA}{body-A}そんなこと、できねえ……",
+      "status": "Machine"
+    },
+    {
+      "id": 312639650,
+      "src": "c124b91a3689",
+      "ja": "どうなってるの？",
+      "status": "Machine"
+    },
+    {
+      "id": 312639651,
+      "src": "739547ac78f6",
+      "ja": "ダックは死にかけてるんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312639653,
+      "src": "f139f7034d1f",
+      "ja": "何でもない。大丈夫だよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312639655,
+      "src": "2e28caa0939c",
+      "ja": "{SadA}{body-F}ダックは死にかけてるんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312639656,
+      "src": "f75507597711",
+      "ja": "知ってる。",
+      "status": "Machine"
+    },
+    {
+      "id": 312639657,
+      "src": "dd5c2aa20ba6",
+      "ja": "{SadA}{body-F}カーチャが{SadB}ダックの面倒を見てるんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312639658,
+      "src": "b4423fad157f",
+      "ja": "死んじゃうんだと思ってた。",
+      "status": "Machine"
+    },
+    {
+      "id": 312639659,
+      "src": "e33b4f6b557d",
+      "ja": "カーチャは何をしてるの？",
+      "status": "Machine"
+    },
+    {
+      "id": 312639661,
+      "src": "8d9002d95a9a",
+      "ja": "{SadA}{body-F}何でもない。{NormalD}大丈夫だよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312639662,
+      "src": "a229d49ec07b",
+      "ja": "大丈夫じゃないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312639665,
+      "src": "f6e8849798fe",
+      "ja": "ダックを殺すんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312639666,
+      "src": "d90d7eb9b078",
+      "ja": "ダックが大丈夫なようにしてあげるんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312639667,
+      "src": "d2d9530e81f5",
+      "ja": "ダックを楽にしてあげるんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312639669,
+      "src": "709cb52551c5",
+      "ja": "{SadA}{body-f}いいかい、クレム。きっと――{surpriseB}",
+      "status": "Machine"
+    },
+    {
+      "id": 312639670,
+      "src": "6189879668a1",
+      "ja": "嘘だあああ、ちくしょう……！",
+      "status": "Machine"
+    },
+    {
+      "id": 312639671,
+      "src": "f8d703290fcf",
+      "ja": "君がこんな目にあうことは、絶対にない。",
+      "status": "Machine"
+    },
+    {
+      "id": 312639672,
+      "src": "fdaca662bf13",
+      "ja": "やるしかなかったんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312639673,
+      "src": "6e0bfc73c917",
+      "ja": "人は死ぬものなんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312639675,
+      "src": "78dbab88f80d",
+      "ja": "今はもう違うよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312639676,
+      "src": "6b36d39e10c2",
+      "ja": "ウォーカーは死んでないもん。もう誰も死なないんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312639677,
+      "src": "fbb024930e59",
+      "ja": "{NormalD}{body-F}人は死ぬものなんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312639678,
+      "src": "348852c77a01",
+      "ja": "{disgustB}でも、カーチャはダックがちゃんと死ねるようにしてあげたんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312639679,
+      "src": "33ffc15bd1b8",
+      "ja": "知ってる。",
+      "status": "Machine"
+    },
+    {
+      "id": 312639680,
+      "src": "c6c03e876d02",
+      "ja": "{fearA}{body-A}あいつを迎えに行ってくる。{disgustA}きっと参っちまってるだろう。",
+      "status": "Machine"
+    },
+    {
+      "id": 312639681,
+      "src": "4a90eb67b0c6",
+      "ja": "{DisgustB}{body-F}ベン、クレメンタインを列車に乗せてくれ、いいな？\u3000{AngryA}{body-B}それと、周りに気をつけてろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312639682,
+      "src": "ec4063648eae",
+      "ja": "{SurprisedA}{body-A}うっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 312639683,
+      "src": "d9be2a8ece6e",
+      "ja": "{FearC}{body-A}カーチャ！\u3000カーチャ！\u3000カーチャ！",
+      "status": "Machine"
+    },
+    {
+      "id": 312639685,
+      "src": "76e8d8e49eff",
+      "ja": "まだダックのことが残ってる。",
+      "status": "Machine"
+    },
+    {
+      "id": 312639687,
+      "src": "d17e5eb0e313",
+      "ja": "{SadA}{body-A}どうすりゃいい。",
+      "status": "Machine"
+    },
+    {
+      "id": 312639688,
+      "src": "74e2dd8143ce",
+      "ja": "{FearC}{body-A}なんでだ、カーチャ？\u3000ああ、お前……ちくしょう、なんてこった……",
+      "status": "Machine"
+    },
+    {
+      "id": 312639690,
+      "src": "b30e2646c72c",
+      "ja": "{FearC}{body-A}できるって言ったじゃねえか、カーチャ。{SadB}ちくしょう、できるって言ったじゃねえか！",
+      "status": "Machine"
+    },
+    {
+      "id": 312639691,
+      "src": "8bf71dfc5fea",
+      "ja": "銃をよこせ。俺がやる。",
+      "status": "Machine"
+    },
+    {
+      "id": 312639692,
+      "src": "aee05abec2ce",
+      "ja": "あんたがやれ。終わらせるんだ、ケニー。",
+      "status": "Machine"
+    },
+    {
+      "id": 312639695,
+      "src": "3eaf9770ecc1",
+      "ja": "{AngryA}{body-b}銃をよこせ、ケン。俺がやる。",
+      "status": "Machine"
+    },
+    {
+      "id": 312639696,
+      "src": "32801919a33e",
+      "ja": "{SadB}{body-b}あんたは父親だ。あんたがやらなきゃならない。{disgustB}終わらせてやるんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312639699,
+      "src": "c5b0cd8dec8b",
+      "ja": "{disgustA}{body-B}カーチャがやるべきだ、ケン。{disgustB}{body-B}彼女なら、やり遂げられる。",
+      "status": "Machine"
+    },
+    {
+      "id": 312639700,
+      "src": "11eb09f9eed6",
+      "ja": "{angryC}{body-A}黙ってろ、リー。",
+      "status": "Machine"
+    },
+    {
+      "id": 312639701,
+      "src": "df0578ff43b8",
+      "ja": "リーの言うとおりよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312639702,
+      "src": "7666db023e6a",
+      "ja": "静かに。",
+      "status": "Machine"
+    },
+    {
+      "id": 312639703,
+      "src": "f4bcaf64756c",
+      "ja": "{normalC}{body-A}リーの言うとおりだ。{sadA}{body-A}それと、{sadB}「この子をこの世に産んだのは私だから」なんて理屈はなしだぜ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312639704,
+      "src": "243a8519ace7",
+      "ja": "それに、私はあの子の母親よ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312639706,
+      "src": "bbb98c4fca88",
+      "ja": "{fearA}{body-B}ケニー、{fearB}あんたは父親だ。{sadA}あんたがやれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312639707,
+      "src": "b7b2c71bc3c4",
+      "ja": "{AngryA}{body-B}俺がやる。",
+      "status": "Machine"
+    },
+    {
+      "id": 312639708,
+      "src": "b21a7da92230",
+      "ja": "{fearB}{body-A}リーの言うとおりだ、カーチャ。{fearA}{body-A}俺たちで別れを告げて、{sadA}それで……",
+      "status": "Machine"
+    },
+    {
+      "id": 312639709,
+      "src": "6fed536b8829",
+      "ja": "わからない……",
+      "status": "Machine"
+    },
+    {
+      "id": 312639710,
+      "src": "a97c00af3e14",
+      "ja": "いいえ。親がやるべきよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312639711,
+      "src": "5f37741ce1cd",
+      "ja": "{AngryB}{body-B}こんなこと、親にさせちゃいけない。",
+      "status": "Machine"
+    },
+    {
+      "id": 312639712,
+      "src": "a692ffd743f4",
+      "ja": "少しだけ、お別れの時間をもらえる？",
+      "status": "Machine"
+    },
+    {
+      "id": 312639713,
+      "src": "251f6ffff015",
+      "ja": "あの子を森に連れていきましょう。クレメンタインに見せなくて済むように。",
+      "status": "Machine"
+    },
+    {
+      "id": 312639714,
+      "src": "8d3f20fcb0d5",
+      "ja": "{sadB}{body-A}ああ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312639715,
+      "src": "227ce7c21d3b",
+      "ja": "{sadB}{body-B}もちろんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312639721,
+      "src": "b4423fad157f",
+      "ja": "死んじゃうんだと思ってた。",
+      "status": "Machine"
+    },
+    {
+      "id": 312639728,
+      "src": "e204abff79df",
+      "ja": "{SadA}{body-F}俺が{NormalD}ダックの面倒を見てくる。",
+      "status": "Machine"
+    },
+    {
+      "id": 312639729,
+      "src": "5abff00c28a3",
+      "ja": "何をするの？",
+      "status": "Machine"
+    },
+    {
+      "id": 312639730,
+      "src": "cd7a4e714195",
+      "ja": "ダックを殺すんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312639731,
+      "src": "ff4d6461b54e",
+      "ja": "ダックが大丈夫なようにしてあげるんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312639732,
+      "src": "4edb1fbe171f",
+      "ja": "ダックを楽にしてあげるんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312639734,
+      "src": "709cb52551c5",
+      "ja": "{SadA}{body-f}いいかい、クレム。きっと――{surpriseB}",
+      "status": "Machine"
+    },
+    {
+      "id": 312639735,
+      "src": "56f24e10e369",
+      "ja": "嘘だあああっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 312639736,
+      "src": "6e3d82fd79e7",
+      "ja": "{FearA}{body-B}ベン！\u3000{AngryA}クレメンタインを列車の中へ！",
+      "status": "Machine"
+    },
+    {
+      "id": 312639737,
+      "src": "85295ddb70f5",
+      "ja": "{FearA}さあ行って、{AngryA}大丈夫だから。",
+      "status": "Machine"
+    },
+    {
+      "id": 312639738,
+      "src": "9a40d550a082",
+      "ja": "{surpriseA}何だ――",
+      "status": "Machine"
+    },
+    {
+      "id": 312639739,
+      "src": "c59eddc55670",
+      "ja": "{NormalD}{body-f}ああ。{SadA}よみがえったりしないように。",
+      "status": "Machine"
+    },
+    {
+      "id": 312639740,
+      "src": "96bef00cde41",
+      "ja": "{NormalD}{body-B}ダックを殺すんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312639741,
+      "src": "c7c7bad7bf2a",
+      "ja": "永遠に？",
+      "status": "Machine"
+    },
+    {
+      "id": 312639742,
+      "src": "b356a126e431",
+      "ja": "そっか。",
+      "status": "Machine"
+    },
+    {
+      "id": 312639743,
+      "src": "935e553865e7",
+      "ja": "でも、どうやって……噛まれてるのに。",
+      "status": "Machine"
+    },
+    {
+      "id": 312639744,
+      "src": "7ca805b9f471",
+      "ja": "{SadA}ダックが{SadB}よみがえらないようにしてあげるんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312639745,
+      "src": "1c4205277da5",
+      "ja": "{FearA}{body-B}ダックが{NormalD}大丈夫なようにしてあげるんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312639746,
+      "src": "38bab81cedd2",
+      "ja": "{SadA}ああ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312639747,
+      "src": "b356a126e431",
+      "ja": "そっか。",
+      "status": "Machine"
+    },
+    {
+      "id": 312639748,
+      "src": "86a28ac5d2bc",
+      "ja": "{FearA}{body-B}ダックを楽にしてあげるんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312639749,
+      "src": "04a659ce8231",
+      "ja": "わたし、バカじゃないよ。ちゃんと話してほしいだけ。パパならそうしてくれるもん。",
+      "status": "Machine"
+    },
+    {
+      "id": 312639750,
+      "src": "a93ac4b88643",
+      "ja": "{FearA}{body-B}いや、わかるんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312639751,
+      "src": "de3372609fd5",
+      "ja": "そんなの、わからないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312639752,
+      "src": "e1821fdabce2",
+      "ja": "{FearB}{body-F}君がこんな目にあうことは、絶対にない。",
+      "status": "Machine"
+    },
+    {
+      "id": 312639753,
+      "src": "9c7cc935eb22",
+      "ja": "{normalD}ほかに方法はなかったんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312639754,
+      "src": "b11d36c21c60",
+      "ja": "うん。",
+      "status": "Machine"
+    },
+    {
+      "id": 312639755,
+      "src": "e8db6699cc00",
+      "ja": "わかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 312639756,
+      "src": "1140030df181",
+      "ja": "{disgustB}{body-F}やるしかなかったんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312639758,
+      "src": "c59eddc55670",
+      "ja": "{NormalD}{body-f}ああ。{SadA}よみがえったりしないように。",
+      "status": "Machine"
+    },
+    {
+      "id": 312639759,
+      "src": "56a1ba956dd1",
+      "ja": "{angryA}{body-f}ダックを殺すんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312639760,
+      "src": "c7c7bad7bf2a",
+      "ja": "永遠に？",
+      "status": "Machine"
+    },
+    {
+      "id": 312639761,
+      "src": "32d80f76b662",
+      "ja": "{disgustB}ダックがよみがえらないようにするんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312639762,
+      "src": "c174dceead84",
+      "ja": "{disgustA}{body-f}ダックが大丈夫なようにしてあげるんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312639763,
+      "src": "935e553865e7",
+      "ja": "でも、どうやって……噛まれてるのに。",
+      "status": "Machine"
+    },
+    {
+      "id": 312639764,
+      "src": "b356a126e431",
+      "ja": "そっか。",
+      "status": "Machine"
+    },
+    {
+      "id": 312639765,
+      "src": "b356a126e431",
+      "ja": "そっか。",
+      "status": "Machine"
+    },
+    {
+      "id": 312639766,
+      "src": "2533d952c0e3",
+      "ja": "{AngryA}{body-f}ダックを楽にしてあげるんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312639767,
+      "src": "38bab81cedd2",
+      "ja": "{SadA}ああ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312639768,
+      "src": "04a659ce8231",
+      "ja": "わたし、バカじゃないよ。ちゃんと話してほしいだけ。パパならそうしてくれるもん。",
+      "status": "Machine"
+    },
+    {
+      "id": 312639769,
+      "src": "3583f133e67d",
+      "ja": "一体何があった？",
+      "status": "Machine"
+    },
+    {
+      "id": 312639771,
+      "src": "746e1089ff89",
+      "ja": "{SurpriseB}{body-B}一体何があった？\u3000{FearA}あんた、何を――",
+      "status": "Machine"
+    },
+    {
+      "id": 312639772,
+      "src": "9ea3793ca400",
+      "ja": "{SadB}{body-A}あいつにはできなかったんだ。あいつは、ただ……クソッ、ああ、クソッ……",
+      "status": "Machine"
+    },
+    {
+      "id": 312639773,
+      "src": "9ea3793ca400",
+      "ja": "{SadB}{body-A}あいつにはできなかったんだ。あいつは、ただ……クソッ、ああ、クソッ……",
+      "status": "Machine"
+    },
+    {
+      "id": 312639774,
+      "src": "ada75ba4e8a0",
+      "ja": "{FearA}{Body-B}本当に……残念だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312639775,
+      "src": "8b378ff5ce26",
+      "ja": "{FearA}{Body-B}まだダックのことが残ってる。",
+      "status": "Machine"
+    },
+    {
+      "id": 312639776,
+      "src": "089a30fbd72f",
+      "ja": "{SadB}{body-B}ここに{AngryA}一人で来させるんじゃなかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 312639777,
+      "src": "9ea3793ca400",
+      "ja": "{SadB}{body-A}あいつにはできなかったんだ。あいつは、ただ……クソッ、ああ、クソッ……",
+      "status": "Machine"
+    },
+    {
+      "id": 312639789,
+      "src": "746e1089ff89",
+      "ja": "{SurpriseB}{body-B}一体何があった？\u3000{FearA}あんた、何を――",
+      "status": "Machine"
+    },
+    {
+      "id": 312639790,
+      "src": "27552e5b688a",
+      "ja": "{FearC}{body-A}お、俺が……できなくて……{FearB}それでカーチャが銃を取って……{SadA}それで……{SadB}ああ、なんてこった、クソッ……",
+      "status": "Machine"
+    },
+    {
+      "id": 312639791,
+      "src": "4bfd5188bfdc",
+      "ja": "{SadB}{Body-A}俺には……できねえ。もう行こう。",
+      "status": "Machine"
+    },
+    {
+      "id": 312639792,
+      "src": "0907fcea277c",
+      "ja": "やるんだ！",
+      "status": "Machine"
+    },
+    {
+      "id": 312639793,
+      "src": "ea0c29b62a66",
+      "ja": "大丈夫だ……",
+      "status": "Machine"
+    },
+    {
+      "id": 312639794,
+      "src": "da01fcb1220b",
+      "ja": "{AngryD}{Body-B}やるんだ！",
+      "status": "Machine"
+    },
+    {
+      "id": 312639795,
+      "src": "bde60cfa055c",
+      "ja": "{SadB}{Body-B}大丈夫だ……{SadC}きっと――",
+      "status": "Machine"
+    },
+    {
+      "id": 312639797,
+      "src": "85dd3abee631",
+      "ja": "俺……俺は……",
+      "status": "Machine"
+    },
+    {
+      "id": 312639798,
+      "src": "9b49fac342e6",
+      "ja": "なんてことだ……",
+      "status": "Machine"
+    },
+    {
+      "id": 312639802,
+      "src": "fd38ff11bddf",
+      "ja": "本当に……残念だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312639803,
+      "src": "4d18e649900a",
+      "ja": "ここに一人で来させるんじゃなかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 312639804,
+      "src": "755f52cca190",
+      "ja": "なんてことだ……",
+      "status": "Machine"
+    },
+    {
+      "id": 312639807,
+      "src": "c165b49550f7",
+      "ja": "なら、俺も一緒に行く。",
+      "status": "Machine"
+    },
+    {
+      "id": 312639808,
+      "src": "0ff83aa1ed65",
+      "ja": "リーと一緒にいて。あの子はあなたが大好きなのよ。あなたには、ふざけてばかりいた、あのころのあの子を覚えていてほしいの。こんな姿じゃなくて。",
+      "status": "Machine"
+    },
+    {
+      "id": 312639809,
+      "src": "c2b830812bad",
+      "ja": "行こう。",
+      "status": "Machine"
+    },
+    {
+      "id": 312639810,
+      "src": "53faea9e45f9",
+      "ja": "さよならだ……ダック。",
+      "status": "Machine"
+    },
+    {
+      "id": 312639811,
+      "src": "252ac473386b",
+      "ja": "さよな……ちくしょう。さよならだ、二人とも。愛してるよ、心から。",
+      "status": "Machine"
+    },
+    {
+      "id": 312639812,
+      "src": "fa1df4bebed5",
+      "ja": "{sadB}頼むよ、カーチャ……",
+      "status": "Machine"
+    },
+    {
+      "id": 312639813,
+      "src": "9c37b7157503",
+      "ja": "ちゃんと聞いて。あの子がウォーカーにならずに済むかもしれないなんて、そんなのはばかげてる。",
+      "status": "Machine"
+    },
+    {
+      "id": 312639814,
+      "src": "50acda273704",
+      "ja": "あの子はまだ、ほんの子どもなのよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312639815,
+      "src": "b89c07bd007b",
+      "ja": "もっと大きければ、違ったかもしれないけど。",
+      "status": "Machine"
+    },
+    {
+      "id": 312639816,
+      "src": "3b128a258f47",
+      "ja": "私にやらせて。",
+      "status": "Machine"
+    },
+    {
+      "id": 312639817,
+      "src": "4cbe017ab921",
+      "ja": "もし、ウォーカーにならなかったら？",
+      "status": "Machine"
+    },
+    {
+      "id": 312639818,
+      "src": "bf0239358689",
+      "ja": "……それで終わりにすりゃいい。",
+      "status": "Machine"
+    },
+    {
+      "id": 312639819,
+      "src": "0e9e4f3b4934",
+      "ja": "リー、そうしてもらえたら、この家族はとても救われるわ。",
+      "status": "Machine"
+    }
+  ]
+}

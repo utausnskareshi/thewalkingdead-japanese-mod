@@ -1,0 +1,439 @@
+{
+  "schema": 1,
+  "set": "WalkingDead201",
+  "landb": "env_rivershore_english.landb",
+  "entries": [
+    {
+      "id": 358670375,
+      "src": "28c348c0cdcf",
+      "ja": "{BODY-Tense}{FearB}誰か……いる！？",
+      "status": "Machine"
+    },
+    {
+      "id": 358670439,
+      "src": "7fc475a3c92c",
+      "ja": "カヌー",
+      "status": "Machine"
+    },
+    {
+      "id": 358670440,
+      "src": "b85f5fabf97d",
+      "ja": "木",
+      "status": "Machine"
+    },
+    {
+      "id": 358670441,
+      "src": "ff3e8158eede",
+      "ja": "オール",
+      "status": "Machine"
+    },
+    {
+      "id": 358670448,
+      "src": "f302f0ea1db5",
+      "ja": "石",
+      "status": "Machine"
+    },
+    {
+      "id": 358670486,
+      "src": "2b8b193fa9ba",
+      "ja": "やせっぽちだね。",
+      "status": "Machine"
+    },
+    {
+      "id": 358670487,
+      "src": "8d69fa08decd",
+      "ja": "しばらく何も食べてないんだね？\u3000わたしもだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358670488,
+      "src": "7f30ef255808",
+      "ja": "どこで食べ物を見つけたの？",
+      "status": "Machine"
+    },
+    {
+      "id": 358670489,
+      "src": "28c8c232b6f1",
+      "ja": "この辺に何か食べるものがあったんだね。ねえ？\u3000どこで食べ物を見つけたの……？",
+      "status": "Machine"
+    },
+    {
+      "id": 358670490,
+      "src": "2aafede1e7fe",
+      "ja": "ここ、どこ？",
+      "status": "Machine"
+    },
+    {
+      "id": 358670491,
+      "src": "f8b543f49aa0",
+      "ja": "しーっ！\u3000静かにできないの？",
+      "status": "Machine"
+    },
+    {
+      "id": 358670492,
+      "src": "0898fd852856",
+      "ja": "ここ、どこ？\u3000どこに行くの？",
+      "status": "Machine"
+    },
+    {
+      "id": 358670493,
+      "src": "61c6119dd3f5",
+      "ja": "怖いの？",
+      "status": "Machine"
+    },
+    {
+      "id": 358670494,
+      "src": "e18c4e1659c3",
+      "ja": "怖いの？\u3000わたしは怖いよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358670515,
+      "src": "95011da051a5",
+      "ja": "何してるんだろう？",
+      "status": "Machine"
+    },
+    {
+      "id": 358670516,
+      "src": "1fa9f9b00c2b",
+      "ja": "ガリガリにやせてる。かわいそうに、きっとおなかぺこぺこなんだね。",
+      "status": "Machine"
+    },
+    {
+      "id": 358670517,
+      "src": "6b40b63cc098",
+      "ja": "ひっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 358670542,
+      "src": "f4efc821050e",
+      "ja": "飼い主はどこ？",
+      "status": "Machine"
+    },
+    {
+      "id": 358670543,
+      "src": "a861b34a4da6",
+      "ja": "ここがどこかわかる？",
+      "status": "Machine"
+    },
+    {
+      "id": 358670545,
+      "src": "1dcfed61cfbd",
+      "ja": "［犬の首輪を確かめる］",
+      "status": "Machine"
+    },
+    {
+      "id": 358670546,
+      "src": "96b329cdb885",
+      "ja": "{SurpriseA}しーっ！\u3000{ThinkingA}静かにしなきゃ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358670547,
+      "src": "fc6ef5174688",
+      "ja": "その帽子、そろそろ返してもらってもいい？",
+      "status": "Machine"
+    },
+    {
+      "id": 358670548,
+      "src": "ffb7ba7e93b4",
+      "ja": "あっち行って！",
+      "status": "Machine"
+    },
+    {
+      "id": 358670549,
+      "src": "d0f20ddd591f",
+      "ja": "［帽子に手を伸ばす］",
+      "status": "Machine"
+    },
+    {
+      "id": 358670553,
+      "src": "8da8c59eff13",
+      "ja": "わたしの帽子、返してもらってもいい？",
+      "status": "Machine"
+    },
+    {
+      "id": 358670554,
+      "src": "6b82226a5fb5",
+      "ja": "お願い、何もしないで。",
+      "status": "Machine"
+    },
+    {
+      "id": 358670555,
+      "src": "69cc2fbc8526",
+      "ja": "お願い、何もしないでね？\u3000帽子を返してほしいだけ。そしたら行くから。",
+      "status": "Machine"
+    },
+    {
+      "id": 358670556,
+      "src": "d04cc3e32c69",
+      "ja": "しっしっ！\u3000あっち行って！",
+      "status": "Machine"
+    },
+    {
+      "id": 358670572,
+      "src": "847314e55b98",
+      "ja": "{ThinkingA}名札、ちぎっちゃったみたいだね。{Normal}じゃあ、呼び方は今までどおりかな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358670573,
+      "src": "b2dc66a6fc19",
+      "ja": "{ThinkingA}それで、飼い主はどこ？\u3000{FearA}近くにいるの？",
+      "status": "Machine"
+    },
+    {
+      "id": 358670574,
+      "src": "0c1e6d3029b5",
+      "ja": "もしいるなら、{ThinkingA}優しい人だといいな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358670575,
+      "src": "5d7fbf3c2d5a",
+      "ja": "{Normal}ここがどこかわかる？\u3000ん？",
+      "status": "Machine"
+    },
+    {
+      "id": 358670576,
+      "src": "2e2db3d337cb",
+      "ja": "{ThinkingA}全然役に立たないんだから。",
+      "status": "Machine"
+    },
+    {
+      "id": 358670587,
+      "src": "4a80161ec097",
+      "ja": "［犬をなでる］",
+      "status": "Machine"
+    },
+    {
+      "id": 358670588,
+      "src": "93bfc9390650",
+      "ja": "{SurpriseA}そっか。{FearA}なでられるの、いやなんだね。{Normal}わかった。ごめん。",
+      "status": "Machine"
+    },
+    {
+      "id": 358670613,
+      "src": "93b058d4619e",
+      "ja": "大丈夫、大丈夫だよ……",
+      "status": "Machine"
+    },
+    {
+      "id": 358670614,
+      "src": "fc21871dcdea",
+      "ja": "わあっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 358670615,
+      "src": "86c8faedbd6e",
+      "ja": "落ち着いて……",
+      "status": "Machine"
+    },
+    {
+      "id": 358670616,
+      "src": "a92d649469ad",
+      "ja": "この子についていけば、安全なところに行けるかも。",
+      "status": "Machine"
+    },
+    {
+      "id": 358670617,
+      "src": "af1d6c76b874",
+      "ja": "わたしの帽子、どこで拾ったんだろう。",
+      "status": "Machine"
+    },
+    {
+      "id": 358670619,
+      "src": "c31d1ceefc6a",
+      "ja": "「サム」か。じゃあ、よろしくね、サム。",
+      "status": "Machine"
+    },
+    {
+      "id": 358670624,
+      "src": "15cf36d28f39",
+      "ja": "ねえ、何か見つけたの？\u3000どこ行くの？\u3000待って！",
+      "status": "Machine"
+    },
+    {
+      "id": 358670625,
+      "src": "66986be24d9a",
+      "ja": "サム。サム！\u3000どこ行くの？\u3000待って！",
+      "status": "Machine"
+    },
+    {
+      "id": 358670626,
+      "src": "7a5b102e4e8e",
+      "ja": "上流",
+      "status": "Machine"
+    },
+    {
+      "id": 358670627,
+      "src": "e2c8d39b7458",
+      "ja": "小道",
+      "status": "Machine"
+    },
+    {
+      "id": 358670630,
+      "src": "0c9618e9849a",
+      "ja": "看板",
+      "status": "Machine"
+    },
+    {
+      "id": 358670631,
+      "src": "bc1ab4f8aca1",
+      "ja": "クレムの帽子",
+      "status": "Machine"
+    },
+    {
+      "id": 358670632,
+      "src": "91f9a83a6776",
+      "ja": "枝",
+      "status": "Machine"
+    },
+    {
+      "id": 358670633,
+      "src": "58eb9032e3bb",
+      "ja": "左",
+      "status": "Machine"
+    },
+    {
+      "id": 358670634,
+      "src": "883361d5d682",
+      "ja": "右",
+      "status": "Machine"
+    },
+    {
+      "id": 358670637,
+      "src": "91e7b62b577e",
+      "ja": "ウサギの死骸",
+      "status": "Machine"
+    },
+    {
+      "id": 358670639,
+      "src": "ade6418dc6d2",
+      "ja": "小道の看板",
+      "status": "Machine"
+    },
+    {
+      "id": 358670640,
+      "src": "16c7f5be8786",
+      "ja": "キャンプ場の看板",
+      "status": "Machine"
+    },
+    {
+      "id": 358670641,
+      "src": "cd293eed6dd6",
+      "ja": "危険の看板",
+      "status": "Machine"
+    },
+    {
+      "id": 358670642,
+      "src": "4d9f21aa1ead",
+      "ja": "ウォーカーの死体",
+      "status": "Machine"
+    },
+    {
+      "id": 358670643,
+      "src": "d57dbd3d9c5d",
+      "ja": "食べ物の包み紙",
+      "status": "Machine"
+    },
+    {
+      "id": 358670646,
+      "src": "aa8f3790a6a1",
+      "ja": "階段",
+      "status": "Machine"
+    },
+    {
+      "id": 358670647,
+      "src": "de28c022f469",
+      "ja": "ベリーの茂み",
+      "status": "Machine"
+    },
+    {
+      "id": 358670667,
+      "src": "28c348c0cdcf",
+      "ja": "{BODY-Tense}{FearB}誰か……いる！？",
+      "status": "Machine"
+    },
+    {
+      "id": 358670672,
+      "src": "f6db456e8d14",
+      "ja": "警告の看板",
+      "status": "Machine"
+    },
+    {
+      "id": 358670673,
+      "src": "4f96c6e2a777",
+      "ja": "色あせた看板",
+      "status": "Machine"
+    },
+    {
+      "id": 358670674,
+      "src": "ff7ecd83b836",
+      "ja": "枯れ木",
+      "status": "Machine"
+    },
+    {
+      "id": 358670675,
+      "src": "c15c8e26dd7e",
+      "ja": "乗り越える",
+      "status": "Machine"
+    },
+    {
+      "id": 358670691,
+      "src": "91f9a83a6776",
+      "ja": "枝",
+      "status": "Machine"
+    },
+    {
+      "id": 358670692,
+      "src": "4a80161ec097",
+      "ja": "［犬をなでる］",
+      "status": "Machine"
+    },
+    {
+      "id": 358670693,
+      "src": "93bfc9390650",
+      "ja": "{SurpriseA}そっか。{FearA}なでられるの、いやなんだね。{Normal}わかった。ごめん。",
+      "status": "Machine"
+    },
+    {
+      "id": 358670694,
+      "src": "2807901c5911",
+      "ja": "土手",
+      "status": "Machine"
+    },
+    {
+      "id": 358670695,
+      "src": "07f189675870",
+      "ja": "川",
+      "status": "Machine"
+    },
+    {
+      "id": 358670696,
+      "src": "145049197d5c",
+      "ja": "倒木",
+      "status": "Machine"
+    },
+    {
+      "id": 358670697,
+      "src": "729b688b8a01",
+      "ja": "アシ",
+      "status": "Machine"
+    },
+    {
+      "id": 358670703,
+      "src": "72fddc2b9230",
+      "ja": "墓",
+      "status": "Machine"
+    },
+    {
+      "id": 358670708,
+      "src": "c6e17e683237",
+      "ja": "クリスタ、そこにいるの？",
+      "status": "Machine"
+    }
+  ]
+}

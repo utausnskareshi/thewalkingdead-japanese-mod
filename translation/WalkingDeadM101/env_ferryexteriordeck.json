@@ -1,0 +1,499 @@
+{
+  "schema": 1,
+  "set": "WalkingDeadM101",
+  "landb": "env_ferryexteriordeck_english.landb",
+  "entries": [
+    {
+      "id": 373404474,
+      "src": "c9dfa2d7d403",
+      "ja": "{NeutralB}辺りを{SternB}調べてみよう。",
+      "status": "Machine"
+    },
+    {
+      "id": 373404523,
+      "src": "05b7487f920d",
+      "ja": "{AngryB}手を貸して、{SternB}ピート。",
+      "status": "Machine"
+    },
+    {
+      "id": 373404529,
+      "src": "6ddae26531cc",
+      "ja": "{AngryA}いつでもいいぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373404541,
+      "src": "c13258d2005d",
+      "ja": "{SternC}さあ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373404549,
+      "src": "8acdd5f56b53",
+      "ja": "{HappyA}よし。",
+      "status": "Machine"
+    },
+    {
+      "id": 373404559,
+      "src": "c639c1595c8f",
+      "ja": "ここは、根こそぎ持っていかれてるな。",
+      "status": "Machine"
+    },
+    {
+      "id": 373404560,
+      "src": "928bc8da6275",
+      "ja": "鉄筋を使う",
+      "status": "Machine"
+    },
+    {
+      "id": 373404566,
+      "src": "762e37de9c6b",
+      "ja": "{ThinkingA}どうせ{AngryA}ミスター・ハニーバーを探してるんだろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373404567,
+      "src": "9e0749d8b7bc",
+      "ja": "{HappyA}いつだってね。",
+      "status": "Machine"
+    },
+    {
+      "id": 373404570,
+      "src": "764cd9a55516",
+      "ja": "{SternB}鍵がかかってる。",
+      "status": "Machine"
+    },
+    {
+      "id": 373404572,
+      "src": "653f39fdf3f8",
+      "ja": "{AngryC}何とか{SurpriseA}開けられるかもしれない。",
+      "status": "Machine"
+    },
+    {
+      "id": 373404574,
+      "src": "fba8a559cbd8",
+      "ja": "{AngryA}どっちかが、ここから{ThinkingA}手を{HappyA}突っ込めれば――",
+      "status": "Machine"
+    },
+    {
+      "id": 373404575,
+      "src": "55a9b8df7d4d",
+      "ja": "{HappyC}いいぞ！",
+      "status": "Machine"
+    },
+    {
+      "id": 373404578,
+      "src": "be1a739f378f",
+      "ja": "マチェーテを使う",
+      "status": "Machine"
+    },
+    {
+      "id": 373404582,
+      "src": "2f23c378bc53",
+      "ja": "{SternC}刃が薄すぎる。{WorryB}折れるだけだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373404593,
+      "src": "3e639e1da498",
+      "ja": "弾痕",
+      "status": "Machine"
+    },
+    {
+      "id": 373404594,
+      "src": "fbf247e43d37",
+      "ja": "ドア",
+      "status": "Machine"
+    },
+    {
+      "id": 373404595,
+      "src": "be176b0015c4",
+      "ja": "地図",
+      "status": "Machine"
+    },
+    {
+      "id": 373404596,
+      "src": "fbf247e43d37",
+      "ja": "ドア",
+      "status": "Machine"
+    },
+    {
+      "id": 373404597,
+      "src": "aba31b3dbe65",
+      "ja": "救命いかだの収納箱",
+      "status": "Machine"
+    },
+    {
+      "id": 373404598,
+      "src": "04737422f752",
+      "ja": "スーツケース",
+      "status": "Machine"
+    },
+    {
+      "id": 373404599,
+      "src": "f0bfd9414a0f",
+      "ja": "{InquireA}階段に行くには、{SchemeA}軽食堂を通るしかない。",
+      "status": "Machine"
+    },
+    {
+      "id": 373404613,
+      "src": "4d723ae5de00",
+      "ja": "手を切り落とすところだった！",
+      "status": "Machine"
+    },
+    {
+      "id": 373404614,
+      "src": "2f87e05c888b",
+      "ja": "あんたって、ほんとにバカ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373404617,
+      "src": "05b7487f920d",
+      "ja": "{AngryB}手を貸して、{SternB}ピート。",
+      "status": "Machine"
+    },
+    {
+      "id": 373404618,
+      "src": "6ddae26531cc",
+      "ja": "{AngryA}いつでもいいぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373404621,
+      "src": "940e0cec882a",
+      "ja": "あっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 373404622,
+      "src": "74d67436464a",
+      "ja": "ミショーン！",
+      "status": "Machine"
+    },
+    {
+      "id": 373404625,
+      "src": "56ff6fba6dec",
+      "ja": "お先にどうぞ、ピート。",
+      "status": "Machine"
+    },
+    {
+      "id": 373404626,
+      "src": "5cc0be7393c6",
+      "ja": "私がやる。",
+      "status": "Machine"
+    },
+    {
+      "id": 373404627,
+      "src": "1128978d42ce",
+      "ja": "{FearB}ピート！\u3000{RageA}早く。",
+      "status": "Machine"
+    },
+    {
+      "id": 373404631,
+      "src": "121575429f35",
+      "ja": "しばらく、誰かがここで暮らしてたみたいだな。",
+      "status": "Machine"
+    },
+    {
+      "id": 373404635,
+      "src": "06193d63170a",
+      "ja": "何も見えない……",
+      "status": "Machine"
+    },
+    {
+      "id": 373404638,
+      "src": "bde4dbf60f4a",
+      "ja": "だからって、何もいないとは限らないけど。",
+      "status": "Machine"
+    },
+    {
+      "id": 373404639,
+      "src": "e167d0b03fb4",
+      "ja": "よし、よし。覚悟はできてる。",
+      "status": "Machine"
+    },
+    {
+      "id": 373404640,
+      "src": "0c8b32c7576c",
+      "ja": "もう少しで届く。あと――",
+      "status": "Machine"
+    },
+    {
+      "id": 373404641,
+      "src": "14558015d58a",
+      "ja": "（咳き込む）うっ！\u3000うっ！\u3000ああっ！\u3000あああっ！\u3000ああああっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 373404642,
+      "src": "d848dfca2973",
+      "ja": "（笑う）",
+      "status": "Machine"
+    },
+    {
+      "id": 373404643,
+      "src": "53a79731a3ed",
+      "ja": "いやあ。お前のその顔ときたら……",
+      "status": "Machine"
+    },
+    {
+      "id": 373404644,
+      "src": "c91c07b3e35e",
+      "ja": "本当に何かにつかまれたと思っただろ！",
+      "status": "Machine"
+    },
+    {
+      "id": 373404647,
+      "src": "07c82d89ba92",
+      "ja": "なあ、面白かっただろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373404651,
+      "src": "49113e94d027",
+      "ja": "クソ……",
+      "status": "Machine"
+    },
+    {
+      "id": 373404654,
+      "src": "b5e529c63cdb",
+      "ja": "やらないでくれて、ありがとよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373404656,
+      "src": "07c82d89ba92",
+      "ja": "なあ、面白かっただろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373404658,
+      "src": "0751fd93eb07",
+      "ja": "俺の手を切り落としそうな顔してたぞ！",
+      "status": "Machine"
+    },
+    {
+      "id": 373404659,
+      "src": "c84864905ac9",
+      "ja": "クソッ、本当に俺の手を切り落とす気だったのか。",
+      "status": "Machine"
+    },
+    {
+      "id": 373404660,
+      "src": "2b60393f7afc",
+      "ja": "私がやる。",
+      "status": "Machine"
+    },
+    {
+      "id": 373404662,
+      "src": "0aa1649dc31a",
+      "ja": "まあ、向こう側に何かいたら、物音くらいするはずだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373404663,
+      "src": "ff3b728be14b",
+      "ja": "どっちかがやるしかない……だろ？",
+      "status": "Machine"
+    },
+    {
+      "id": 373404664,
+      "src": "ff881e7fcbfd",
+      "ja": "何かいたら、きっと音がするはずだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373404666,
+      "src": "a3d70664ad13",
+      "ja": "さて。やるだけやってみる。",
+      "status": "Machine"
+    },
+    {
+      "id": 373404667,
+      "src": "b8b76d0172c4",
+      "ja": "気をつけろよ……",
+      "status": "Machine"
+    },
+    {
+      "id": 373404668,
+      "src": "af7943e9bf96",
+      "ja": "どうぞ、お先に。",
+      "status": "Machine"
+    },
+    {
+      "id": 373404675,
+      "src": "b957277c0436",
+      "ja": "手を切り落とすところだった！",
+      "status": "Machine"
+    },
+    {
+      "id": 373404676,
+      "src": "8b35f1a27709",
+      "ja": "あんたって、ほんとにバカ！",
+      "status": "Machine"
+    },
+    {
+      "id": 373404677,
+      "src": "5c61ecba21a0",
+      "ja": "{HappyA}へへっ。ああ、一瞬本気にしただろ。{FearA}",
+      "status": "Machine"
+    },
+    {
+      "id": 373404678,
+      "src": "1c8482a23316",
+      "ja": "{ShockA}いっそ{AngryA}腕を切り落としたほうが、{SchemeB}面白かったかもね。{SternA}ついでに念のため、{SmugA}頭もかち割って{SternA}おくとか。",
+      "status": "Machine"
+    },
+    {
+      "id": 373404679,
+      "src": "376a2c275d2c",
+      "ja": "{AngryA}最高に笑えるね、{SternB}ピート。",
+      "status": "Machine"
+    },
+    {
+      "id": 373404686,
+      "src": "936c8ea615bb",
+      "ja": "最高に笑える。",
+      "status": "Machine"
+    },
+    {
+      "id": 373404695,
+      "src": "dbc635735922",
+      "ja": "ただの古い金属の塊だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373404697,
+      "src": "eed0b8bf5ceb",
+      "ja": "気づいてた。",
+      "status": "Machine"
+    },
+    {
+      "id": 373404698,
+      "src": "17f8b05e3c50",
+      "ja": "カラスがずいぶん多い。",
+      "status": "Machine"
+    },
+    {
+      "id": 373404699,
+      "src": "24e6fd76c948",
+      "ja": "さて……問題は、どっちが手を突っ込んで開けるかだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373404702,
+      "src": "2d3874023d91",
+      "ja": "鉄筋か。",
+      "status": "Machine"
+    },
+    {
+      "id": 373404703,
+      "src": "940e0cec882a",
+      "ja": "あっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 373404704,
+      "src": "74d67436464a",
+      "ja": "ミショーン！",
+      "status": "Machine"
+    },
+    {
+      "id": 373404705,
+      "src": "1128978d42ce",
+      "ja": "{FearB}ピート！\u3000{RageA}早く。",
+      "status": "Machine"
+    },
+    {
+      "id": 373404722,
+      "src": "e24fbb175f4b",
+      "ja": "下に行けば、何か見つかるかもな。",
+      "status": "Machine"
+    },
+    {
+      "id": 373404728,
+      "src": "cee957fa0405",
+      "ja": "この辺りに、エサになるものなんてないのにな。",
+      "status": "Machine"
+    },
+    {
+      "id": 373404729,
+      "src": "bed5b3829895",
+      "ja": "上にアンテナがある。私たちが拾った電波は、あそこからかも。",
+      "status": "Machine"
+    },
+    {
+      "id": 373404731,
+      "src": "45e27681283f",
+      "ja": "これで、コンパニオン号まで漂って帰れると思う？",
+      "status": "Machine"
+    },
+    {
+      "id": 373404732,
+      "src": "668ce69d0202",
+      "ja": "ははっ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373404733,
+      "src": "48e59e1a2331",
+      "ja": "ここ、ずいぶん傷んでるね。",
+      "status": "Machine"
+    },
+    {
+      "id": 373404734,
+      "src": "7fb20ffb5bde",
+      "ja": "あんたの友達、ここを通ったと思う？",
+      "status": "Machine"
+    },
+    {
+      "id": 373404735,
+      "src": "353a5b01c631",
+      "ja": "何とも言えないな。",
+      "status": "Machine"
+    },
+    {
+      "id": 373404736,
+      "src": "aab369a7f6ad",
+      "ja": "あの子は、まだ中にいるかもしれない。",
+      "status": "Machine"
+    },
+    {
+      "id": 373404737,
+      "src": "4edb2d15b8db",
+      "ja": "カラス",
+      "status": "Machine"
+    },
+    {
+      "id": 373404738,
+      "src": "3f8c65be8e28",
+      "ja": "ベンチ",
+      "status": "Machine"
+    },
+    {
+      "id": 373404739,
+      "src": "241a1f10ada0",
+      "ja": "救命浮き輪",
+      "status": "Machine"
+    },
+    {
+      "id": 373404740,
+      "src": "4ed658718f1a",
+      "ja": "中をのぞく",
+      "status": "Machine"
+    },
+    {
+      "id": 373404743,
+      "src": "7b2e6c058944",
+      "ja": "アンテナ",
+      "status": "Machine"
+    },
+    {
+      "id": 373404745,
+      "src": "06f4b19f74ff",
+      "ja": "金属片",
+      "status": "Machine"
+    }
+  ]
+}

@@ -1,0 +1,1207 @@
+{
+  "schema": 1,
+  "set": "WalkingDead204",
+  "landb": "env_mobilehome_english.landb",
+  "entries": [
+    {
+      "id": 358993932,
+      "src": "d050515a4caf",
+      "ja": "{surpriseA}ルーク！",
+      "status": "Machine"
+    },
+    {
+      "id": 358993933,
+      "src": "91929eaf17d9",
+      "ja": "クレム？",
+      "status": "Machine"
+    },
+    {
+      "id": 358993934,
+      "src": "96043d5812a8",
+      "ja": "{fearB}サラ、見ろ。ほら、クレムだ。な？\u3000言ったとおりだろ、みんな無事なんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358993935,
+      "src": "ccde70e5ba7b",
+      "ja": "{angryA}ここから出ないと。",
+      "status": "Machine"
+    },
+    {
+      "id": 358993939,
+      "src": "136ed7c9cbe6",
+      "ja": "{sadA}サラは何してるの？\u3000{fearB}立てる？",
+      "status": "Machine"
+    },
+    {
+      "id": 358994102,
+      "src": "0c681cc9c7b0",
+      "ja": "{angryB}クレム、あんたとルークで押して。私はできるだけ、このドアを押さえとく。",
+      "status": "Machine"
+    },
+    {
+      "id": 358994104,
+      "src": "09e4ff5b950b",
+      "ja": "{angryB}いち。に。{angryC}さん！",
+      "status": "Machine"
+    },
+    {
+      "id": 358994105,
+      "src": "f6f5fb0ee416",
+      "ja": "{fearA}よし……{sadA}いい？",
+      "status": "Machine"
+    },
+    {
+      "id": 358994107,
+      "src": "b9b657bd7e50",
+      "ja": "{angryB}押し続けて！\u3000ほら！",
+      "status": "Machine"
+    },
+    {
+      "id": 358994109,
+      "src": "c21bff0e93c5",
+      "ja": "{fearA}通った！",
+      "status": "Machine"
+    },
+    {
+      "id": 358994116,
+      "src": "ea42763e838b",
+      "ja": "{angryA}サラ、行かなきゃ。{fearB}聞いてるの！？",
+      "status": "Machine"
+    },
+    {
+      "id": 358994118,
+      "src": "801bcbea5c2a",
+      "ja": "{angryC}今すぐだよ、クレメンタイン！",
+      "status": "Machine"
+    },
+    {
+      "id": 358994122,
+      "src": "f703e0b0cfc4",
+      "ja": "{angryA}ほら！\u3000こんなふうに死ぬなんて……{angryB}バカみたいだよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 358994123,
+      "src": "3b68a45f71b2",
+      "ja": "{angryCX}動いて！",
+      "status": "Machine"
+    },
+    {
+      "id": 358994125,
+      "src": "bcb20115bf90",
+      "ja": "{fearB}急げ！",
+      "status": "Machine"
+    },
+    {
+      "id": 358994126,
+      "src": "521ebad08511",
+      "ja": "{angryB}しっかりして、サラ！",
+      "status": "Machine"
+    },
+    {
+      "id": 358994127,
+      "src": "88102c3b30fb",
+      "ja": "{fearA}サラ……自分が何してるか考えて！",
+      "status": "Machine"
+    },
+    {
+      "id": 358994128,
+      "src": "f09608ecb5a2",
+      "ja": "{fearCX}できない、できない、できないよ。パパ、わたし……",
+      "status": "Machine"
+    },
+    {
+      "id": 358994138,
+      "src": "e0a67ccaf3c9",
+      "ja": "{FearB}クレメンタイン！",
+      "status": "Machine"
+    },
+    {
+      "id": 358994140,
+      "src": "a733ffd247b4",
+      "ja": "{FearC}つかまえて！",
+      "status": "Machine"
+    },
+    {
+      "id": 358994144,
+      "src": "7208639fd06e",
+      "ja": "{SadA}サラ……",
+      "status": "Machine"
+    },
+    {
+      "id": 358994145,
+      "src": "b321c94ccf35",
+      "ja": "{angryB}ちくしょう。",
+      "status": "Machine"
+    },
+    {
+      "id": 358994146,
+      "src": "7b5e2a45b9a6",
+      "ja": "{angryA}行かないと。",
+      "status": "Machine"
+    },
+    {
+      "id": 358994149,
+      "src": "715fcb1bd347",
+      "ja": "{sadC}ごめんね。",
+      "status": "Machine"
+    },
+    {
+      "id": 358994150,
+      "src": "2b4f2f99379a",
+      "ja": "{sadCX}サラ！",
+      "status": "Machine"
+    },
+    {
+      "id": 358994151,
+      "src": "e269af7f1179",
+      "ja": "{sadCX}目をつぶって！",
+      "status": "Machine"
+    },
+    {
+      "id": 358994152,
+      "src": "939b829009cd",
+      "ja": "{sadCX}ごめん！",
+      "status": "Machine"
+    },
+    {
+      "id": 358994153,
+      "src": "70679fbb2065",
+      "ja": "{fearCX}いや！\u3000いや、いや……クレメンタイン！\u3000……パパ！\u3000パパ！",
+      "status": "Machine"
+    },
+    {
+      "id": 358994154,
+      "src": "f3eb42d8f827",
+      "ja": "{fearC}仕方なかったんだ、な？\u3000どうしようもなかった。俺たちには……どうしようもなかったんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358994172,
+      "src": "fedb13e66584",
+      "ja": "{fearA}サラ、頼む。もう……もう行かなきゃならねえんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358994178,
+      "src": "0a7fe33e85c4",
+      "ja": "{surpriseA}クレム！\u3000{fearB}クレム、助けてやれ！",
+      "status": "Machine"
+    },
+    {
+      "id": 358994179,
+      "src": "060e0e7edcf6",
+      "ja": "{fearC}ジェーンを助けろ！",
+      "status": "Machine"
+    },
+    {
+      "id": 358994180,
+      "src": "03b6e297f865",
+      "ja": "{fearCX}ああ、クソッ！\u3000クレム！",
+      "status": "Machine"
+    },
+    {
+      "id": 358994181,
+      "src": "7f179555cda5",
+      "ja": "{fearD}クソッ！\u3000ちくしょう！",
+      "status": "Machine"
+    },
+    {
+      "id": 358994207,
+      "src": "b845085edb81",
+      "ja": "{fearA}あれ、使えない？",
+      "status": "Machine"
+    },
+    {
+      "id": 358994276,
+      "src": "be0edfbc0c8b",
+      "ja": "{angryC}クソッ！",
+      "status": "Machine"
+    },
+    {
+      "id": 358994339,
+      "src": "fd6e20076954",
+      "ja": "{angryA}三つ数えたら行くよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358994346,
+      "src": "6636fedfa76f",
+      "ja": "{happyA}ああ、助かった。",
+      "status": "Machine"
+    },
+    {
+      "id": 358994348,
+      "src": "4d67ce318b5b",
+      "ja": "そこに誰かいるのか？",
+      "status": "Machine"
+    },
+    {
+      "id": 358994354,
+      "src": "a5eaf0519594",
+      "ja": "{angryB}クソッ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358994355,
+      "src": "c4e3be28ca4f",
+      "ja": "{sadB}さあな、ただ、カルロスのことがあってから、{fearB}サラはおかしくなっちまって。狂ったみたいに森を走りだしたんだ。{fearA}どれくらい追いかけたかわからねえ。それで――",
+      "status": "Machine"
+    },
+    {
+      "id": 358994357,
+      "src": "a44972c8c04b",
+      "ja": "{fearB}どうしたらいいかわからねえ。正気に戻せねえんだよ。{fearA}担いでいこうともしたけど、俺……{disgustA}あそこでカーヴァーに相当やられたらしい。",
+      "status": "Machine"
+    },
+    {
+      "id": 358994486,
+      "src": "b54294b003ea",
+      "ja": "{angryB}ああ、そりゃいけるだろうね……",
+      "status": "Machine"
+    },
+    {
+      "id": 358994487,
+      "src": "b97c7bf8fac2",
+      "ja": "{thinkingB}何だ？\u3000何が――",
+      "status": "Machine"
+    },
+    {
+      "id": 358994488,
+      "src": "4e85f0f859c0",
+      "ja": "{disgustA}ああ、クソッ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358994534,
+      "src": "ea5211190403",
+      "ja": "{angryB}ちくしょう……ちくしょう。",
+      "status": "Machine"
+    },
+    {
+      "id": 358994535,
+      "src": "84ffa9fc8a1f",
+      "ja": "{sadA}ニックは……{sadB}外で見た。",
+      "status": "Machine"
+    },
+    {
+      "id": 358994552,
+      "src": "62efc0c19d62",
+      "ja": "{fearC}できないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358994557,
+      "src": "9646d2db9a98",
+      "ja": "{fearC}クレム！\u3000頼む！",
+      "status": "Machine"
+    },
+    {
+      "id": 358994558,
+      "src": "17003fa9ef42",
+      "ja": "{sadB}お願い……",
+      "status": "Machine"
+    },
+    {
+      "id": 358994561,
+      "src": "14712d06f06e",
+      "ja": "{sadB}やってるさ……何時間もやってるんだよ。{sadA}こっちを見させるのもやっとなんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358994573,
+      "src": "bfacee535a9d",
+      "ja": "{FearA}ここをふさぐのを手伝って。早く！",
+      "status": "Machine"
+    },
+    {
+      "id": 358994577,
+      "src": "27aa17ff6cdc",
+      "ja": "一人じゃないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358994578,
+      "src": "71243bfd2593",
+      "ja": "サラも強くなれる。",
+      "status": "Machine"
+    },
+    {
+      "id": 358994579,
+      "src": "caba769aebb6",
+      "ja": "気持ちはわかるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358994580,
+      "src": "fa85dcc68875",
+      "ja": "わたしの話を聞いて。",
+      "status": "Machine"
+    },
+    {
+      "id": 358994581,
+      "src": "13b305101ddc",
+      "ja": "サラを助けたい。",
+      "status": "Machine"
+    },
+    {
+      "id": 358994582,
+      "src": "2ee615d64868",
+      "ja": "［抱きしめる］",
+      "status": "Machine"
+    },
+    {
+      "id": 358994583,
+      "src": "27ba56b3a367",
+      "ja": "{sadA}サラ？\u3000わたしだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358994584,
+      "src": "078526ca266d",
+      "ja": "……あ、クレム。",
+      "status": "Machine"
+    },
+    {
+      "id": 358994585,
+      "src": "4acd71c9c567",
+      "ja": "{sadA}わたしの話を聞いて。いい？\u3000{thinkingA}大事なことだから。",
+      "status": "Machine"
+    },
+    {
+      "id": 358994586,
+      "src": "00d2bc9bc907",
+      "ja": "{sadA}初めて会ったとき、サラはわたしを助けてくれた。{thinkingA}今度はわたしが助けたいの。",
+      "status": "Machine"
+    },
+    {
+      "id": 358994589,
+      "src": "326438241cc9",
+      "ja": "{surpriseA}クソッ！",
+      "status": "Machine"
+    },
+    {
+      "id": 358994591,
+      "src": "c487e31ff027",
+      "ja": "{sadA}クレム？",
+      "status": "Machine"
+    },
+    {
+      "id": 358994592,
+      "src": "9ce5e0ead78c",
+      "ja": "{sadA}今の気持ち、わかるよ。{sadB}世界で一番ってくらい、つらいよね。",
+      "status": "Machine"
+    },
+    {
+      "id": 358994593,
+      "src": "ad9a6248be28",
+      "ja": "{angryA}それも、くだらない理由で……",
+      "status": "Machine"
+    },
+    {
+      "id": 358994594,
+      "src": "707c10898823",
+      "ja": "{sadA}あれから……{angryA}ウォーカーが出てきてから、{sadA}知ってる人がたくさん死んだ。{sadC}大好きな人たちも。",
+      "status": "Machine"
+    },
+    {
+      "id": 358994599,
+      "src": "314bc197c36f",
+      "ja": "{fearA}今は一人ぼっちに思えるかもしれない。{sadA}でも、そうじゃないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358994601,
+      "src": "f082b6f0108c",
+      "ja": "{sadB}一人だよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358994602,
+      "src": "5da84ae3d4ef",
+      "ja": "{sadA}ルークがいるでしょ？\u3000{thinkingA}ジェーンも、{normal}わたしも。{sadA}みんな、サラのためにここまで来たんだよ。{sadB}グループのみんなが、{normal}今はサラの家族なんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358994605,
+      "src": "e485ad4ca63a",
+      "ja": "{sadA}もう{sadB}前とは違うんだよ。{angryA}今は何もかも大変なんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358994606,
+      "src": "e6e80a3606fb",
+      "ja": "{angryB}たくさんの人を失って、本当にいやだった。{angryA}でも、そのおかげで強くなれた。自分の身は自分で守れるようになったんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358994607,
+      "src": "c122f6e0a05a",
+      "ja": "{sadB}簡単そうに言うけど……{angryB}みんながクレムみたいになれるわけじゃないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358994608,
+      "src": "b0ddb267d175",
+      "ja": "{fearA}でも、サラだってなれるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358994609,
+      "src": "4e21baa4a2ad",
+      "ja": "{sadB}そうだったらいいのに。",
+      "status": "Machine"
+    },
+    {
+      "id": 358994610,
+      "src": "1015e7ee9da3",
+      "ja": "{angryB}クソッ、囲まれた。",
+      "status": "Machine"
+    },
+    {
+      "id": 358994612,
+      "src": "9a797526db0e",
+      "ja": "{disgustA}あるのはこれだけだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358994613,
+      "src": "3752ad39f333",
+      "ja": "{angryA}クレム。",
+      "status": "Machine"
+    },
+    {
+      "id": 358994617,
+      "src": "b18b05935271",
+      "ja": "{sadA}こんな世界になったばかりのころ、{normal}友達のリーに出会ったの。{sadA}リーは、{sadB}パパとママを探すのを手伝ってくれた。{normal}今までで誰よりも、わたしを守ってくれた人だよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358994618,
+      "src": "9a9de008434a",
+      "ja": "{sadB}リーは、わたしを守って死んだ。{fearB}すごく怖かった。",
+      "status": "Machine"
+    },
+    {
+      "id": 358994619,
+      "src": "810268a164bb",
+      "ja": "{sadB}でも、クレムはまだ生きてる。",
+      "status": "Machine"
+    },
+    {
+      "id": 358994620,
+      "src": "5d5077263f48",
+      "ja": "{angryA}リーが、強くなれって教えてくれたから。{sadA}怖いときでも。{angryA}わたしに生きてほしかったから。",
+      "status": "Machine"
+    },
+    {
+      "id": 358994621,
+      "src": "6ac8bb053683",
+      "ja": "{sadA}サラのお父さんも、サラに生きてほしかったから守ったんだよ。{angryA}今だって、きっとそう思ってる。",
+      "status": "Machine"
+    },
+    {
+      "id": 358994622,
+      "src": "d1ad8ad534af",
+      "ja": "{fearA}もう子どもじゃいられないんだよ、{sadA}サラ。{angryA}大人にならなきゃ。{angryB}でないと死んじゃう。{sadB}ほかに道はないんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358994624,
+      "src": "e92ae86a369d",
+      "ja": "{sadB}わたし……{sadC}できない。",
+      "status": "Machine"
+    },
+    {
+      "id": 358994625,
+      "src": "dac2844fb85d",
+      "ja": "{sadA}わたしとジェーンは、合流地点から来たの。{normal}あそこにはレベッカも、ケニーもいるし、それに……{happyA}みんな、サラが無事か心配してた。{sadA}みんなサラに会いたがってるよ。{normal}一緒に戻って、みんなのところに行こう。ね？",
+      "status": "Machine"
+    },
+    {
+      "id": 358994626,
+      "src": "1739c7cd868b",
+      "ja": "{angryB}天窓へ！\u3000{angryC}早く！",
+      "status": "Machine"
+    },
+    {
+      "id": 358994627,
+      "src": "1758f0e28afc",
+      "ja": "{fearCX}うあっ！\u3000ぐっ、ちくしょう！",
+      "status": "Machine"
+    },
+    {
+      "id": 358994628,
+      "src": "200c6b991fb4",
+      "ja": "{angryC}ルーク、こっちに来て押さえるのを手伝って！",
+      "status": "Machine"
+    },
+    {
+      "id": 358994630,
+      "src": "db819fe8abaf",
+      "ja": "{angryB}そっちはどうなってる！？",
+      "status": "Machine"
+    },
+    {
+      "id": 358994633,
+      "src": "77f2924edb9a",
+      "ja": "{fearB}ほら、押し上げてやる！",
+      "status": "Machine"
+    },
+    {
+      "id": 358994641,
+      "src": "eb342aa8582a",
+      "ja": "{fearA}クレム……",
+      "status": "Machine"
+    },
+    {
+      "id": 358994642,
+      "src": "e9195fb23631",
+      "ja": "{sadA}……なあ、ジェーンの言うとおりかもしれない。",
+      "status": "Machine"
+    },
+    {
+      "id": 358994653,
+      "src": "11708adef784",
+      "ja": "{angryB}クレム！",
+      "status": "Machine"
+    },
+    {
+      "id": 358994654,
+      "src": "be04be43551c",
+      "ja": "{angryA}よし、来い！",
+      "status": "Machine"
+    },
+    {
+      "id": 358994655,
+      "src": "56c722c3222a",
+      "ja": "{angryA}ルーク、あんたが先だ。上にいてもらわないと。",
+      "status": "Machine"
+    },
+    {
+      "id": 358994656,
+      "src": "3a1a5087bfeb",
+      "ja": "{sadC}……クレメンタイン？",
+      "status": "Machine"
+    },
+    {
+      "id": 358994659,
+      "src": "a201212fd9bb",
+      "ja": "それで、このトレーラーハウスを見つけて、{thinkingA}まっしぐらに飛び込んだんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358994660,
+      "src": "88b9f786aaad",
+      "ja": "{surpriseA}おっと、待って待って！",
+      "status": "Machine"
+    },
+    {
+      "id": 358994661,
+      "src": "48027809c9c2",
+      "ja": "{fearC}あばらが……{angryB}何か足場になる物がいるぞ！",
+      "status": "Machine"
+    },
+    {
+      "id": 358994665,
+      "src": "c78c970f7d9e",
+      "ja": "さあ、行こう。",
+      "status": "Machine"
+    },
+    {
+      "id": 358994667,
+      "src": "868f944d2d69",
+      "ja": "サラはどうしたの？",
+      "status": "Machine"
+    },
+    {
+      "id": 358994671,
+      "src": "3de37e6ef237",
+      "ja": "もう子どもじゃいられない。",
+      "status": "Machine"
+    },
+    {
+      "id": 358994672,
+      "src": "17d0fb6ec985",
+      "ja": "みんなが待ってる。",
+      "status": "Machine"
+    },
+    {
+      "id": 358994673,
+      "src": "c09e9ee09bfe",
+      "ja": "仲間がいるから強くなれる。",
+      "status": "Machine"
+    },
+    {
+      "id": 358994676,
+      "src": "d98feb141cfc",
+      "ja": "［サラを説得する］",
+      "status": "Machine"
+    },
+    {
+      "id": 358994677,
+      "src": "687cd6c4aa8c",
+      "ja": "［サラを置いていく］",
+      "status": "Machine"
+    },
+    {
+      "id": 358994678,
+      "src": "c174e96928f0",
+      "ja": "何してるの！？",
+      "status": "Machine"
+    },
+    {
+      "id": 358994679,
+      "src": "064b80b037c2",
+      "ja": "こんなふうに死なないで！",
+      "status": "Machine"
+    },
+    {
+      "id": 358994680,
+      "src": "61a06c9d6a32",
+      "ja": "しっかりして！",
+      "status": "Machine"
+    },
+    {
+      "id": 358994681,
+      "src": "3e02e44cc348",
+      "ja": "［サラをひっぱたく］",
+      "status": "Machine"
+    },
+    {
+      "id": 358994683,
+      "src": "92ecb443a104",
+      "ja": "［置いていく］",
+      "status": "Machine"
+    },
+    {
+      "id": 358994684,
+      "src": "34d460c6d8ce",
+      "ja": "ベッドの枠",
+      "status": "Machine"
+    },
+    {
+      "id": 358994685,
+      "src": "061d0dfa005e",
+      "ja": "クローゼットのドア",
+      "status": "Machine"
+    },
+    {
+      "id": 358994686,
+      "src": "338c8ac89226",
+      "ja": "棚",
+      "status": "Machine"
+    },
+    {
+      "id": 358994687,
+      "src": "c50440e0e411",
+      "ja": "家具",
+      "status": "Machine"
+    },
+    {
+      "id": 358994688,
+      "src": "23fb466fb2ad",
+      "ja": "天窓",
+      "status": "Machine"
+    },
+    {
+      "id": 358994689,
+      "src": "19734a1b58ca",
+      "ja": "窓",
+      "status": "Machine"
+    },
+    {
+      "id": 358994691,
+      "src": "f4034e7eb42b",
+      "ja": "ウォーカー",
+      "status": "Machine"
+    },
+    {
+      "id": 358994692,
+      "src": "289a9c9cffb7",
+      "ja": "刺す",
+      "status": "Machine"
+    },
+    {
+      "id": 358994695,
+      "src": "7208639fd06e",
+      "ja": "{SadA}サラ……",
+      "status": "Machine"
+    },
+    {
+      "id": 358994696,
+      "src": "7b5e2a45b9a6",
+      "ja": "{angryA}行かないと。",
+      "status": "Machine"
+    },
+    {
+      "id": 358994698,
+      "src": "5790c0244faf",
+      "ja": "サラ、頼むよ……",
+      "status": "Machine"
+    },
+    {
+      "id": 358994699,
+      "src": "6b33c126a8d8",
+      "ja": "{ThinkingA}ニックとは会えたか？",
+      "status": "Machine"
+    },
+    {
+      "id": 358994700,
+      "src": "e7c40d6363b2",
+      "ja": "{ThinkingA}よく見つけてくれたな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358994718,
+      "src": "9fcde8f34700",
+      "ja": "{ThinkingA}あいつは助けを呼びに、走って出ていったんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358994722,
+      "src": "df4df9ab9a4a",
+      "ja": "サラは噛まれたの？",
+      "status": "Machine"
+    },
+    {
+      "id": 358994723,
+      "src": "4d7598f8cdf3",
+      "ja": "{SadA}いや、噛まれちゃいねえ。{SadB}ただ……",
+      "status": "Machine"
+    },
+    {
+      "id": 358994725,
+      "src": "0b2385ab4515",
+      "ja": "{FearA}噛まれたの？\u3000{fearB}やられたの？",
+      "status": "Machine"
+    },
+    {
+      "id": 358994726,
+      "src": "21959f434ad2",
+      "ja": "{AngryA}俺……{SadA}サラをどうしたらいいのか、わからねえんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358994727,
+      "src": "b62d7404dc6c",
+      "ja": "{FearA}手を貸してくれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358994729,
+      "src": "d88f1e6bf0b9",
+      "ja": "大丈夫？",
+      "status": "Machine"
+    },
+    {
+      "id": 358994730,
+      "src": "0cd8a38d451a",
+      "ja": "サラはどこ？",
+      "status": "Machine"
+    },
+    {
+      "id": 358994732,
+      "src": "a8adf47cf0ee",
+      "ja": "{FearA}ルーク、大丈夫？",
+      "status": "Machine"
+    },
+    {
+      "id": 358994733,
+      "src": "e75fae3264d1",
+      "ja": "{SadA}ああ、まあ、歩けはする。{SadB}それ以外はさっぱりだけどな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358994734,
+      "src": "fd1cbb7866af",
+      "ja": "{ThinkingA}ルーク、{SadA}サラはどこ？",
+      "status": "Machine"
+    },
+    {
+      "id": 358994736,
+      "src": "6e8f9a9a0859",
+      "ja": "早く行かないと。",
+      "status": "Machine"
+    },
+    {
+      "id": 358994737,
+      "src": "43d371f1310f",
+      "ja": "{FearA}早く行かなきゃ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358994738,
+      "src": "3ed771d0cec1",
+      "ja": "{AngryA}賛成だね。",
+      "status": "Machine"
+    },
+    {
+      "id": 358994739,
+      "src": "c383211b53d7",
+      "ja": "{SadA}てっきり、{FearA}ウォーカーどもが俺たちにとどめを刺しに来たのかと思ったよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358994740,
+      "src": "0c72bf4cf284",
+      "ja": "{SadA}ドアをぶち破る音が聞こえたときは……{FearA}",
+      "status": "Machine"
+    },
+    {
+      "id": 358994741,
+      "src": "953b2d15b1fc",
+      "ja": "{FearA}サラは……{SadB}また別の話でさ……",
+      "status": "Machine"
+    },
+    {
+      "id": 358994742,
+      "src": "688f7881681a",
+      "ja": "{ThinkingA}まあ、俺だけならとっくに出てるけど、{SadA}サラがいるし……",
+      "status": "Machine"
+    },
+    {
+      "id": 358994743,
+      "src": "688f7881681a",
+      "ja": "{ThinkingA}まあ、俺だけならとっくに出てるけど、{SadA}サラがいるし……",
+      "status": "Machine"
+    },
+    {
+      "id": 358994747,
+      "src": "1d671cbae1be",
+      "ja": "{HappyA}来てくれて本当によかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 358994749,
+      "src": "8ac559458c81",
+      "ja": "{AngryA}どうした？",
+      "status": "Machine"
+    },
+    {
+      "id": 358994750,
+      "src": "326437b921cb",
+      "ja": "早く！",
+      "status": "Machine"
+    },
+    {
+      "id": 358994751,
+      "src": "245d292e9afa",
+      "ja": "{AngryA}あいつは外にいたよ。{DisgustA}でも、私たちで片をつけた。わかるだろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358994753,
+      "src": "f70189b89882",
+      "ja": "{AngryA}まだ安心はできないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358994754,
+      "src": "206e06889721",
+      "ja": "{FearA}サラを{SadA}どうする？",
+      "status": "Machine"
+    },
+    {
+      "id": 358994755,
+      "src": "2b1de6566279",
+      "ja": "担いでいけない？",
+      "status": "Machine"
+    },
+    {
+      "id": 358994756,
+      "src": "351775fc7575",
+      "ja": "{ThinkingA}ジェーン、サラを担いでいける？",
+      "status": "Machine"
+    },
+    {
+      "id": 358994757,
+      "src": "4bfd4672df78",
+      "ja": "{SadA}ここからじゃ無理だ。{ThinkingA}本人に行く気がないなら、なおさら。とても……{AngryA}",
+      "status": "Machine"
+    },
+    {
+      "id": 358994758,
+      "src": "75149c786a73",
+      "ja": "{AngryB}無理なんだよ、いい？",
+      "status": "Machine"
+    },
+    {
+      "id": 358994759,
+      "src": "965831698970",
+      "ja": "わたしの話なら聞くかも。",
+      "status": "Machine"
+    },
+    {
+      "id": 358994760,
+      "src": "2a374998edca",
+      "ja": "{ThinkingA}わたしの話なら、聞いてくれるかも？",
+      "status": "Machine"
+    },
+    {
+      "id": 358994761,
+      "src": "be9d99717094",
+      "ja": "{FearA}あのさ、私は、その……",
+      "status": "Machine"
+    },
+    {
+      "id": 358994763,
+      "src": "1d530daa26a3",
+      "ja": "{FearA}何か{angryA}しねえと。",
+      "status": "Machine"
+    },
+    {
+      "id": 358994764,
+      "src": "ad1011a83b73",
+      "ja": "俺には、もう……{SadA}",
+      "status": "Machine"
+    },
+    {
+      "id": 358994765,
+      "src": "2d161da9b2d8",
+      "ja": "{FearA}クレム、ちょっと……ちょっとサラと話してみてくれないか？",
+      "status": "Machine"
+    },
+    {
+      "id": 358994766,
+      "src": "b8f47d7517ff",
+      "ja": "{AngryA}だから、立たせるか、{SadA}それとも……",
+      "status": "Machine"
+    },
+    {
+      "id": 358994767,
+      "src": "b16c849004ff",
+      "ja": "{AngryA}もうすぐ奴らにここをこじ開けられる。{AngryB}長居はできない。",
+      "status": "Machine"
+    },
+    {
+      "id": 358994768,
+      "src": "14712d06f06e",
+      "ja": "{sadB}やってるさ……何時間もやってるんだよ。{sadA}こっちを見させるのもやっとなんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358994769,
+      "src": "d5bf89fc462b",
+      "ja": "サラを歩かせよう。",
+      "status": "Machine"
+    },
+    {
+      "id": 358994770,
+      "src": "cf4c300245d0",
+      "ja": "{SadA}いや。いや……うまくいかねえって。{AngryA}近づくたびに暴れるんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358994771,
+      "src": "8f33ab723b32",
+      "ja": "{ThinkingA}立たせて、とにかく歩かせたらどう？",
+      "status": "Machine"
+    },
+    {
+      "id": 358994772,
+      "src": "5cb0185389ac",
+      "ja": "{SadA}ルーク、ケガしてるのはわかるけど……",
+      "status": "Machine"
+    },
+    {
+      "id": 358994773,
+      "src": "da1dd1d4b4cc",
+      "ja": "{DisgustA}世の中には……{SadA}助けようがない人もいるんだ。いい？",
+      "status": "Machine"
+    },
+    {
+      "id": 358994774,
+      "src": "18fac4bfe2a3",
+      "ja": "本人に行く気がないなら、無理には連れていけない！\u3000あんたまで道連れにされちゃだめだ！",
+      "status": "Machine"
+    },
+    {
+      "id": 358994775,
+      "src": "d70da0f6436b",
+      "ja": "あの子は救えないよ、クレム。行かなきゃ！",
+      "status": "Machine"
+    },
+    {
+      "id": 358994776,
+      "src": "7974ee6aa3a6",
+      "ja": "{DisgustA}みんな死ぬことになる。",
+      "status": "Machine"
+    },
+    {
+      "id": 358994777,
+      "src": "d18b748ff280",
+      "ja": "{FearA}もしかしたら……",
+      "status": "Machine"
+    },
+    {
+      "id": 358994778,
+      "src": "bd0a8477d710",
+      "ja": "{ThinkingA}クレム？",
+      "status": "Machine"
+    },
+    {
+      "id": 358994779,
+      "src": "e9e377f0cf83",
+      "ja": "ほら、早く！",
+      "status": "Machine"
+    },
+    {
+      "id": 358994780,
+      "src": "e9e377f0cf83",
+      "ja": "ほら、早く！",
+      "status": "Machine"
+    },
+    {
+      "id": 358994782,
+      "src": "407e9d65b33b",
+      "ja": "ほら……",
+      "status": "Machine"
+    },
+    {
+      "id": 358994784,
+      "src": "aed517de0c19",
+      "ja": "{AngryA}あんたたち……{FearA}こんなことしてる場合じゃない。",
+      "status": "Machine"
+    },
+    {
+      "id": 358994785,
+      "src": "7791be044921",
+      "ja": "{AngryA}だめだ{FearA}……ここには{AngryA}いられない！",
+      "status": "Machine"
+    },
+    {
+      "id": 358994786,
+      "src": "6f90ad845633",
+      "ja": "そ――そうだ、天窓は？",
+      "status": "Machine"
+    },
+    {
+      "id": 358994787,
+      "src": "760413dfca00",
+      "ja": "時間がない！",
+      "status": "Machine"
+    },
+    {
+      "id": 358994790,
+      "src": "71a852dffec8",
+      "ja": "サイドボードのところに戻って！",
+      "status": "Machine"
+    },
+    {
+      "id": 358994791,
+      "src": "145ec5753090",
+      "ja": "これ使える！？",
+      "status": "Machine"
+    },
+    {
+      "id": 358994792,
+      "src": "1e5428d09dfe",
+      "ja": "小さすぎる！",
+      "status": "Machine"
+    },
+    {
+      "id": 358994793,
+      "src": "a5148babb44b",
+      "ja": "冷蔵庫！！",
+      "status": "Machine"
+    },
+    {
+      "id": 358994794,
+      "src": "d5e32ea8d6ac",
+      "ja": "やめときな。あれはびくともしないよ！\u3000ほかのを探して！",
+      "status": "Machine"
+    },
+    {
+      "id": 358994795,
+      "src": "6e5f456f3ea7",
+      "ja": "冷蔵庫",
+      "status": "Machine"
+    },
+    {
+      "id": 358994796,
+      "src": "942619c53650",
+      "ja": "牛乳ケース",
+      "status": "Machine"
+    },
+    {
+      "id": 358994798,
+      "src": "227a0a468f75",
+      "ja": "信じな。こういうことはよくわかってる。",
+      "status": "Machine"
+    },
+    {
+      "id": 358994799,
+      "src": "832f17646f9a",
+      "ja": "前にも見たことがある。",
+      "status": "Machine"
+    },
+    {
+      "id": 358994800,
+      "src": "5849facf9aa2",
+      "ja": "もう二度とごめんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358994801,
+      "src": "ec2c4a475990",
+      "ja": "いい？\u3000あんたが何をしようとしてるかはわかる。でも、うまくいかないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358994802,
+      "src": "715fcb1bd347",
+      "ja": "{sadC}ごめんね。",
+      "status": "Machine"
+    },
+    {
+      "id": 358994803,
+      "src": "3a1a5087bfeb",
+      "ja": "{sadC}……クレメンタイン？",
+      "status": "Machine"
+    },
+    {
+      "id": 358994806,
+      "src": "715fcb1bd347",
+      "ja": "{sadC}ごめんね。",
+      "status": "Machine"
+    },
+    {
+      "id": 358994807,
+      "src": "3a1a5087bfeb",
+      "ja": "{sadC}……クレメンタイン？",
+      "status": "Machine"
+    },
+    {
+      "id": 358994808,
+      "src": "7c85ebd1f8dc",
+      "ja": "{angryB}クレム、何か使える物を探して！",
+      "status": "Machine"
+    },
+    {
+      "id": 358994809,
+      "src": "ef88a7aad45f",
+      "ja": "わたしに置いていかせないで！",
+      "status": "Machine"
+    },
+    {
+      "id": 358994811,
+      "src": "4e85f0f859c0",
+      "ja": "{disgustA}ああ、クソッ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358994815,
+      "src": "5fdf13485b96",
+      "ja": "サイドボードだ！",
+      "status": "Machine"
+    },
+    {
+      "id": 358994816,
+      "src": "8731dc4185cd",
+      "ja": "クソッ……",
+      "status": "Machine"
+    }
+  ]
+}

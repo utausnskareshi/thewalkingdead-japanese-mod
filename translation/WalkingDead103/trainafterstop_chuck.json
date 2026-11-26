@@ -1,0 +1,775 @@
+{
+  "schema": 1,
+  "set": "WalkingDead103",
+  "landb": "trainafterstop_chuck_english.landb",
+  "entries": [
+    {
+      "id": 312655905,
+      "src": "b3216935d136",
+      "ja": "{thinkingA}調子はどうだい？",
+      "status": "Machine"
+    },
+    {
+      "id": 312655906,
+      "src": "32e340878d0d",
+      "ja": "{normalD}おい。",
+      "status": "Machine"
+    },
+    {
+      "id": 312655907,
+      "src": "6e2285a06529",
+      "ja": "もううちの子に話しかけるな。",
+      "status": "Machine"
+    },
+    {
+      "id": 312655908,
+      "src": "fdc36c50a8d3",
+      "ja": "なぜクレメンタインにあんなことを言った？",
+      "status": "Machine"
+    },
+    {
+      "id": 312655909,
+      "src": "931b68fe273f",
+      "ja": "同じことを俺に言ってみろ、クソ野郎。",
+      "status": "Machine"
+    },
+    {
+      "id": 312655910,
+      "src": "2ef718e5b0dc",
+      "ja": "{angryA}うちの子に話しかけるな。とにかく近づくんじゃない。",
+      "status": "Machine"
+    },
+    {
+      "id": 312655911,
+      "src": "249e07aa3e3b",
+      "ja": "{angryA}何だって、若いの？",
+      "status": "Machine"
+    },
+    {
+      "id": 312655912,
+      "src": "4bbf6e5cee73",
+      "ja": "{angryB}あの子に、死ぬことになる、ダックみたいになるって言ったそうだな。{angryC}なんでそんなことを言った？",
+      "status": "Machine"
+    },
+    {
+      "id": 312655913,
+      "src": "036134e20de8",
+      "ja": "{sadB}実際、そうなるからさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312655914,
+      "src": "7957d7763547",
+      "ja": "{angryA}どんな理由があったか知らないが、{angryB}うちの子に死ぬことになるなんて言っていい理由にはならない！",
+      "status": "Machine"
+    },
+    {
+      "id": 312655915,
+      "src": "036134e20de8",
+      "ja": "{sadB}実際、そうなるからさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312655916,
+      "src": "afc464aca9af",
+      "ja": "{angryA}うちの子に言ったことを、俺に言ってみろ、クソ野郎。",
+      "status": "Machine"
+    },
+    {
+      "id": 312655917,
+      "src": "249e07aa3e3b",
+      "ja": "{angryA}何だって、若いの？",
+      "status": "Machine"
+    },
+    {
+      "id": 312655918,
+      "src": "e7e2ccd8baa6",
+      "ja": "{angryA}小さな女の子に、死ぬなんて言いやがって。{angryC}人を怖がらせたいのか？\u3000なら俺を怖がらせてみろ、{angryA}このクソったれが。",
+      "status": "Machine"
+    },
+    {
+      "id": 312655919,
+      "src": "ed3c3a95779a",
+      "ja": "{happyB}あいよ。{angryA}あの子は死ぬ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312655920,
+      "src": "b4d2133a4c8e",
+      "ja": "{angryB}この野郎。",
+      "status": "Machine"
+    },
+    {
+      "id": 312655921,
+      "src": "e2152a3ed4e2",
+      "ja": "{disgustA}これでどうだい？",
+      "status": "Machine"
+    },
+    {
+      "id": 312655922,
+      "src": "0d60dede49d8",
+      "ja": "{angryC}そのしけたケツを、このクソ列車から放り出してやろうか？",
+      "status": "Machine"
+    },
+    {
+      "id": 312655923,
+      "src": "985039cca00c",
+      "ja": "{thinkingB}これで二人とも怖がってるってわけだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312655924,
+      "src": "f7b199c37959",
+      "ja": "{happyA}おっと、やっちまった。父ちゃんガチョウを怒らせちまったよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312655925,
+      "src": "a2d9e37e697a",
+      "ja": "{thinkingB}母ちゃんガチョウの話はよく聞くが、こっそり忍び寄ってきて尻に痛い一発をお見舞いしてくるのは、父ちゃんガチョウのほうなんだよな。",
+      "status": "Machine"
+    },
+    {
+      "id": 312655926,
+      "src": "a480db141628",
+      "ja": "{thinkingA}気をつけないとウォーカーになっちまうって、あの子に言ったからかい？",
+      "status": "Machine"
+    },
+    {
+      "id": 312655927,
+      "src": "04ec1560bbb6",
+      "ja": "{thinkingA}あんたらのことはよく知らんが、これだけは言える。明日もお天道様が昇るのと同じくらい確かなことだ。{sadA}このままじゃ、あの子は生き延びられんよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312655928,
+      "src": "18033789e238",
+      "ja": "{angryB}あんたに何がわかる？",
+      "status": "Machine"
+    },
+    {
+      "id": 312655929,
+      "src": "2dbd22b6f79a",
+      "ja": "{angryA}教えてやるさ。手すり越しに放り出さないでくれるならな。",
+      "status": "Machine"
+    },
+    {
+      "id": 312655930,
+      "src": "e0d128043811",
+      "ja": "{angryA}おや、今度は話す気になったか。",
+      "status": "Machine"
+    },
+    {
+      "id": 312655931,
+      "src": "aa9593917c74",
+      "ja": "{angryB}あんたには、ろくな計画一つないってことさ。サバンナに着いて、それからどうする？",
+      "status": "Machine"
+    },
+    {
+      "id": 312655932,
+      "src": "e9ce5353b615",
+      "ja": "そのとき考える。",
+      "status": "Machine"
+    },
+    {
+      "id": 312655933,
+      "src": "12a956b63133",
+      "ja": "船を見つける。",
+      "status": "Machine"
+    },
+    {
+      "id": 312655934,
+      "src": "7ae6c088a8d6",
+      "ja": "クレメンタインにとって一番いいようにする。",
+      "status": "Machine"
+    },
+    {
+      "id": 312655935,
+      "src": "1f7351ff527f",
+      "ja": "{angryA}そのとき考える。",
+      "status": "Machine"
+    },
+    {
+      "id": 312655936,
+      "src": "585f0245f25a",
+      "ja": "{angryA}なら、さっさと考え始めな。あっという間に着いちまうぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312655937,
+      "src": "d5d4a1f8355a",
+      "ja": "{angryA}船を見つける。",
+      "status": "Machine"
+    },
+    {
+      "id": 312655938,
+      "src": "a33b08a18683",
+      "ja": "{thinkingB}そんなの、誰でも思いつくだろう？\u3000{angryA}どこで見つけるのか、少しでも当てはあるのかい？",
+      "status": "Machine"
+    },
+    {
+      "id": 312655939,
+      "src": "c0f6320b1fbf",
+      "ja": "{angryA}クレメンタインにとって一番いいようにする。",
+      "status": "Machine"
+    },
+    {
+      "id": 312655940,
+      "src": "dd86ef128d62",
+      "ja": "{happyA}おお！\u3000そりゃいい！\u3000ちゃんと全部考えてあるんだな！\u3000{angryA}なら、余計なお世話だったな。",
+      "status": "Machine"
+    },
+    {
+      "id": 312655942,
+      "src": "4175562283b0",
+      "ja": "{angryA}そんなこったろうと思ったよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312655943,
+      "src": "c60a9a3bdfa8",
+      "ja": "{fearA}いいか、あの子と腰を据えて話し合え。頼むから地図ぐらい探せ――持ってりゃくれてやるんだがな。",
+      "status": "Machine"
+    },
+    {
+      "id": 312655944,
+      "src": "7a76b03abc4f",
+      "ja": "{thinkingA}それに、もしあんたの身に何かあったら……",
+      "status": "Machine"
+    },
+    {
+      "id": 312655945,
+      "src": "037e9bd697a2",
+      "ja": "{angryA}そうはならない。",
+      "status": "Machine"
+    },
+    {
+      "id": 312655946,
+      "src": "52123e69d441",
+      "ja": "{fearC}もし、そうなったらだ。{fearA}あの子に備えをさせておかなきゃならん。武器の使い方を教えて、{fearB}それと後生だから、あの髪を切ってやれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312655947,
+      "src": "28d6c4ea9f08",
+      "ja": "銃ってことか？\u3000冗談だろう？",
+      "status": "Machine"
+    },
+    {
+      "id": 312655948,
+      "src": "da557a7939cf",
+      "ja": "あの子はまだ小さな女の子だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312655949,
+      "src": "110755e5b278",
+      "ja": "俺は床屋じゃない。",
+      "status": "Machine"
+    },
+    {
+      "id": 312655951,
+      "src": "f1c6f8f9aed3",
+      "ja": "{angryA}聞いてんのか？\u3000ったく、クソが――こんなこと、俺が言うまでもないはずだろうに。",
+      "status": "Machine"
+    },
+    {
+      "id": 312655952,
+      "src": "8b0886494ed2",
+      "ja": "{thinkingA}俺の荷物からハサミを出して、あの髪を何とかしろ。ウォーカーに先を越される前にな。",
+      "status": "Machine"
+    },
+    {
+      "id": 312655953,
+      "src": "2c9bb48bd68e",
+      "ja": "{sadB}それから、銃の使い方を教えてやれ。好きだろうが嫌いだろうが、この先、命を救ってくれるのはそいつなんだからな。",
+      "status": "Machine"
+    },
+    {
+      "id": 312655954,
+      "src": "df3582b8246f",
+      "ja": "{angryA}わかった。言うとおりにする。",
+      "status": "Machine"
+    },
+    {
+      "id": 312655955,
+      "src": "d02036a20ca1",
+      "ja": "どっちにしろ、その結果を背負って生きていくのはあんただ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312655956,
+      "src": "5b718630d6e8",
+      "ja": "{thinkingB}俺は床屋じゃない。",
+      "status": "Machine"
+    },
+    {
+      "id": 312655957,
+      "src": "2ecf5f2d7da3",
+      "ja": "{thinkingA}何もしゃれた髪型にしろってんじゃない。{thinkingB}まったく。",
+      "status": "Machine"
+    },
+    {
+      "id": 312655958,
+      "src": "8b0886494ed2",
+      "ja": "{thinkingA}俺の荷物からハサミを出して、あの髪を何とかしろ。ウォーカーに先を越される前にな。",
+      "status": "Machine"
+    },
+    {
+      "id": 312655959,
+      "src": "2c9bb48bd68e",
+      "ja": "{sadB}それから、銃の使い方を教えてやれ。好きだろうが嫌いだろうが、この先、命を救ってくれるのはそいつなんだからな。",
+      "status": "Machine"
+    },
+    {
+      "id": 312655960,
+      "src": "329f04b0762c",
+      "ja": "{sadA}そうか。",
+      "status": "Machine"
+    },
+    {
+      "id": 312655961,
+      "src": "133c1a9203b1",
+      "ja": "{sadA}どういう仕組みか説明して、怖がらなくていいって教えてやれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312655962,
+      "src": "0af0d8f819df",
+      "ja": "{thinkingB}あの子はまだ小さな女の子だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312655963,
+      "src": "080bc51272e9",
+      "ja": "{angryA}小さな女の子扱いしてたら、小さな女の子のまま死ぬことになるぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312655964,
+      "src": "168655c47524",
+      "ja": "{angryA}あの子を一人の生きてる人間として考えるんだ。それだけさ。生きてるか、そうじゃないか。小さいも、女の子も、男の子も、強いも賢いもない。生きてる、それだけだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312655965,
+      "src": "2a93180f2d54",
+      "ja": "{fearA}あの子の髪を見てみろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312655966,
+      "src": "bc1680f1799d",
+      "ja": "{thinkingA}あんなモップみたいな頭で走り回らせてたら、伸びてくる手にマジックテープみたいに引っかかっちまうぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312655967,
+      "src": "bc1680f1799d",
+      "ja": "{thinkingA}あんなモップみたいな頭で走り回らせてたら、伸びてくる手にマジックテープみたいに引っかかっちまうぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312655968,
+      "src": "8b0886494ed2",
+      "ja": "{thinkingA}俺の荷物からハサミを出して、あの髪を何とかしろ。ウォーカーに先を越される前にな。",
+      "status": "Machine"
+    },
+    {
+      "id": 312655969,
+      "src": "2c9bb48bd68e",
+      "ja": "{sadB}それから、銃の使い方を教えてやれ。好きだろうが嫌いだろうが、この先、命を救ってくれるのはそいつなんだからな。",
+      "status": "Machine"
+    },
+    {
+      "id": 312655970,
+      "src": "3ab508d7aae6",
+      "ja": "{thinkingB}銃ってことか？\u3000{angryA}冗談だろう？",
+      "status": "Machine"
+    },
+    {
+      "id": 312655971,
+      "src": "b133a0a07786",
+      "ja": "{sadA}何だ？\u3000銃を扱うには幼すぎるってか？\u3000幼すぎるなんてことはない。もう、そんな時代じゃないんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312655972,
+      "src": "168655c47524",
+      "ja": "{angryA}あの子を一人の生きてる人間として考えるんだ。それだけさ。生きてるか、そうじゃないか。小さいも、女の子も、男の子も、強いも賢いもない。生きてる、それだけだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312655973,
+      "src": "2a93180f2d54",
+      "ja": "{fearA}あの子の髪を見てみろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312655974,
+      "src": "8b0886494ed2",
+      "ja": "{thinkingA}俺の荷物からハサミを出して、あの髪を何とかしろ。ウォーカーに先を越される前にな。",
+      "status": "Machine"
+    },
+    {
+      "id": 312655975,
+      "src": "2c9bb48bd68e",
+      "ja": "{sadB}それから、銃の使い方を教えてやれ。好きだろうが嫌いだろうが、この先、命を救ってくれるのはそいつなんだからな。",
+      "status": "Machine"
+    },
+    {
+      "id": 312655976,
+      "src": "9aa98fe1d1f4",
+      "ja": "{sadA}あんたのやり方に口を出すつもりはないが、もう人が死にすぎてる……",
+      "status": "Machine"
+    },
+    {
+      "id": 312655977,
+      "src": "63d77a00fa0c",
+      "ja": "{sadB}ああ、そうだな。",
+      "status": "Machine"
+    },
+    {
+      "id": 312655978,
+      "src": "01e6b0c9fadf",
+      "ja": "{sadB}また小さな女の子が死ぬのを見たら、俺はもう参っちまうかもしれん。",
+      "status": "Machine"
+    },
+    {
+      "id": 312655979,
+      "src": "6ac0741d2958",
+      "ja": "{thinkingB}わかったよ。計画、散髪、それに銃か。いい助言だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312655980,
+      "src": "2a6b53b66554",
+      "ja": "{sadA}まあ、ないよりはましさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312655981,
+      "src": "13a017cdf4b0",
+      "ja": "{thinkingA}あんたの荷物からハサミを見つけたよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312655982,
+      "src": "026ac32569a5",
+      "ja": "{happyB}おう、そりゃいい。さっそくチョキチョキやりな。",
+      "status": "Machine"
+    },
+    {
+      "id": 312655983,
+      "src": "a9e6a7f9b383",
+      "ja": "{thinkingB}運転室にサバンナの地図があった。",
+      "status": "Machine"
+    },
+    {
+      "id": 312655984,
+      "src": "f5468c3d33d4",
+      "ja": "{thinkingB}俺でもそこを探したろうな。",
+      "status": "Machine"
+    },
+    {
+      "id": 312655985,
+      "src": "14242cce6787",
+      "ja": "{thinkingA}クレメンタインとよく話し合って、着くまでに状況をのみこませておくよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312655986,
+      "src": "eaafb121108a",
+      "ja": "{normalC}よし。",
+      "status": "Machine"
+    },
+    {
+      "id": 312655987,
+      "src": "ed168cd613c8",
+      "ja": "{happyA}そう来なくちゃな。",
+      "status": "Machine"
+    },
+    {
+      "id": 312655988,
+      "src": "8993543d7fa5",
+      "ja": "{happyA}やあ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312655989,
+      "src": "5014bcd76d8b",
+      "ja": "よう。",
+      "status": "Machine"
+    },
+    {
+      "id": 312655990,
+      "src": "93d168e823bc",
+      "ja": "{happyB}船を見つけることと、あの子の両親を探すこと。サバンナに向けて、クレムと俺でまずまずの計画ができたと思う。",
+      "status": "Machine"
+    },
+    {
+      "id": 312655991,
+      "src": "8367a88a54ed",
+      "ja": "{happyA}まあ、あの子は撃てるようになったよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312655992,
+      "src": "5eba3664473e",
+      "ja": "{sadA}見てくれなんか、どうだっていいのさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312655993,
+      "src": "1afa937f5ce4",
+      "ja": "{thinkingB}たぶん、じきにさまになるだろう。{sadB}",
+      "status": "Machine"
+    },
+    {
+      "id": 312655994,
+      "src": "9b1537c56200",
+      "ja": "{sadA}あの子なら、そうなるさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312655995,
+      "src": "b9ff4dd9c527",
+      "ja": "{thinkingA}髪はどうにかしたかい？",
+      "status": "Machine"
+    },
+    {
+      "id": 312655996,
+      "src": "a6141da1bcdb",
+      "ja": "{normalD}ああ。本人は気に入ってないみたいだがな。",
+      "status": "Machine"
+    },
+    {
+      "id": 312655999,
+      "src": "84172bf4f022",
+      "ja": "{thinkingA}何を考えてる？",
+      "status": "Machine"
+    },
+    {
+      "id": 312656001,
+      "src": "ee6917214c25",
+      "ja": "あの子を撃ったのは、俺なんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312656002,
+      "src": "a96243adbb3f",
+      "ja": "結局、ケニーが自分の息子を撃った。",
+      "status": "Machine"
+    },
+    {
+      "id": 312656003,
+      "src": "cfd834c6f8cb",
+      "ja": "置いてきたんだ。あの子を、森の中に。",
+      "status": "Machine"
+    },
+    {
+      "id": 312656004,
+      "src": "e80f2634abf0",
+      "ja": "あんたはどこへ向かってる？",
+      "status": "Machine"
+    },
+    {
+      "id": 312656005,
+      "src": "d4cdcfa87a85",
+      "ja": "{thinkingB}家族はいるのか？",
+      "status": "Machine"
+    },
+    {
+      "id": 312656006,
+      "src": "0391b0b4b41f",
+      "ja": "{sadA}どこかにはいるさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312656007,
+      "src": "40761f546668",
+      "ja": "{thinkingA}この14年ほどは、まあ、ずっと一人でやってきた。",
+      "status": "Machine"
+    },
+    {
+      "id": 312656008,
+      "src": "bda55ace5811",
+      "ja": "{sadA}それは気の毒に。",
+      "status": "Machine"
+    },
+    {
+      "id": 312656009,
+      "src": "fd82a74b72a8",
+      "ja": "{sadA}誰を責めようもないさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312656010,
+      "src": "5ecab5dc9312",
+      "ja": "家族はいるのか？",
+      "status": "Machine"
+    },
+    {
+      "id": 312656011,
+      "src": "2cbbe58e264e",
+      "ja": "じゃあ、あんたはホームレスか。",
+      "status": "Machine"
+    },
+    {
+      "id": 312656012,
+      "src": "2dde94e7235f",
+      "ja": "{sadA}そりゃ残念だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312656013,
+      "src": "86fc2ef51cf1",
+      "ja": "{happyA}あんたは？",
+      "status": "Machine"
+    },
+    {
+      "id": 312656014,
+      "src": "30f3eb07b1eb",
+      "ja": "{thinkingB}いない。",
+      "status": "Machine"
+    },
+    {
+      "id": 312656015,
+      "src": "688581ef0909",
+      "ja": "{thinkingA}じゃあ、あんたはホームレスか。",
+      "status": "Machine"
+    },
+    {
+      "id": 312656016,
+      "src": "4336233b5946",
+      "ja": "{thinkingB}そうなるかな。{sadA}あちこちに住んだこともあるが、どうも長続きしなくてな。",
+      "status": "Machine"
+    },
+    {
+      "id": 312656017,
+      "src": "b753fb5005e6",
+      "ja": "{thinkingA}酒が好きなもんでね。",
+      "status": "Machine"
+    },
+    {
+      "id": 312656018,
+      "src": "fa35ea65827a",
+      "ja": "{normalD}ああ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312656019,
+      "src": "627d86affb53",
+      "ja": "{sadB}あの子を撃ったのは、俺なんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312656020,
+      "src": "4d770e6bdd54",
+      "ja": "{sadA}誰かがやらなきゃならなかったんだろう。",
+      "status": "Machine"
+    },
+    {
+      "id": 312656021,
+      "src": "55a4dcf7c623",
+      "ja": "{sadC}ひどい話だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312656022,
+      "src": "26121d5424e1",
+      "ja": "{sadB}まったくだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312656023,
+      "src": "139dfeae9df7",
+      "ja": "{sadB}結局、ケニーがあそこで自分の息子を撃ったんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312656024,
+      "src": "4d770e6bdd54",
+      "ja": "{sadA}誰かがやらなきゃならなかったんだろう。",
+      "status": "Machine"
+    },
+    {
+      "id": 312656025,
+      "src": "55a4dcf7c623",
+      "ja": "{sadC}ひどい話だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312656026,
+      "src": "26121d5424e1",
+      "ja": "{sadB}まったくだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312656027,
+      "src": "6706363664b6",
+      "ja": "{sadC}置いてきたんだ。ケニーの息子を、森の中に。",
+      "status": "Machine"
+    },
+    {
+      "id": 312656028,
+      "src": "b172bd762bcb",
+      "ja": "{sadB}なんてこった……",
+      "status": "Machine"
+    },
+    {
+      "id": 312656029,
+      "src": "553063ea2cf5",
+      "ja": "ちくしょう……",
+      "status": "Machine"
+    },
+    {
+      "id": 312656030,
+      "src": "e396b46f1d6a",
+      "ja": "{sadB}撃てなかった……{sadC}何もできなかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 312656031,
+      "src": "128537f02888",
+      "ja": "{sadA}それで今も、あの森をさまよってるわけか。",
+      "status": "Machine"
+    },
+    {
+      "id": 312656032,
+      "src": "4d7113180c2c",
+      "ja": "{thinkingB}あんたはどこへ向かってるんだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 312656033,
+      "src": "b3da765700b6",
+      "ja": "{thinkingB}ええと、あっちだな。",
+      "status": "Machine"
+    },
+    {
+      "id": 312656034,
+      "src": "4828bb7040a8",
+      "ja": "{normalD}サバンナに着いてからの話だよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312656035,
+      "src": "610c748a5e0b",
+      "ja": "{thinkingA}考えはいくつかある。{sadA}向こうに着いたら、あんたらが道連れを欲しがるかどうか、話し合おうじゃないか。",
+      "status": "Machine"
+    },
+    {
+      "id": 312656036,
+      "src": "c34f81226c9a",
+      "ja": "{thinkingA}こんなところだ、気をつけてな。",
+      "status": "Machine"
+    },
+    {
+      "id": 312656037,
+      "src": "695f06152ab3",
+      "ja": "{happyA}任せときな。",
+      "status": "Machine"
+    }
+  ]
+}

@@ -1,0 +1,1507 @@
+{
+  "schema": 1,
+  "set": "WalkingDeadM102",
+  "landb": "env_flagshipexterior_escape_english.landb",
+  "entries": [
+    {
+      "id": 373502384,
+      "src": "6f152cb8f144",
+      "ja": "{AngryB}あいつらからは何も聞き出せなかった。{SternB}ザカリーは役立たずだったしな。",
+      "status": "Machine"
+    },
+    {
+      "id": 373502392,
+      "src": "33f625b3c3c8",
+      "ja": "{FearB}あんたを{RageA}置いていく{AngryB}つもりはない。",
+      "status": "Machine"
+    },
+    {
+      "id": 373502417,
+      "src": "9b6622e20707",
+      "ja": "クソッ！",
+      "status": "Machine"
+    },
+    {
+      "id": 373502449,
+      "src": "0fb4635b9467",
+      "ja": "{SurpriseA}この連中ときたら、{DisgustA}ちっとも{ThinkingA}口を割りゃしない。",
+      "status": "Machine"
+    },
+    {
+      "id": 373502450,
+      "src": "1e7cfe59b522",
+      "ja": "{WorryB}今度は{SternC}そうはならねえ。{SadA}誓うよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373502451,
+      "src": "db50987b0f33",
+      "ja": "{AngryA}ああ……そうだね。問題は、こいつらのことが{SurpriseA}まだ何一つ{AngryB}わからないってことさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373502452,
+      "src": "5c3d012c1615",
+      "ja": "{AngryB}そうなっちゃ困るんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373502453,
+      "src": "d6bd121831c1",
+      "ja": "{AngryA}心配{SurpriseA}しないわけには{AngryA}いかないよ。{ThinkingA}この前のことがあるんだから――",
+      "status": "Machine"
+    },
+    {
+      "id": 373502454,
+      "src": "8ddae7f182bc",
+      "ja": "{SternB}口は割らせてみせる。{SternC}心配すんな。",
+      "status": "Machine"
+    },
+    {
+      "id": 373502455,
+      "src": "17e691bb3d22",
+      "ja": "{FearA}俺がいなくなったと{AngryA}気づかれたら、{AngryB}お前たちが{SadA}ここから逃げられる見込みはなくなるぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373502460,
+      "src": "5ca373a03b4a",
+      "ja": "{SternC}ほら、行こう。",
+      "status": "Machine"
+    },
+    {
+      "id": 373502462,
+      "src": "be3b17d5ea88",
+      "ja": "一体何事だい？",
+      "status": "Machine"
+    },
+    {
+      "id": 373502508,
+      "src": "5c6d4435dbb4",
+      "ja": "ただの{DoubtA}信号拳銃だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373502510,
+      "src": "74dbf945f726",
+      "ja": "{SternB}行こう。",
+      "status": "Machine"
+    },
+    {
+      "id": 373502528,
+      "src": "c16a1e8a225d",
+      "ja": "殺されるよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 373502529,
+      "src": "a6c4a64336bb",
+      "ja": "{SternA}ピート、{SadB}殺されるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373502530,
+      "src": "c17d7f06a865",
+      "ja": "{SadB}殺されやしないさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373502554,
+      "src": "d55e36b1f994",
+      "ja": "戦うことになるかも。",
+      "status": "Machine"
+    },
+    {
+      "id": 373502588,
+      "src": "152fbc51c45a",
+      "ja": "ないよりはまし……",
+      "status": "Machine"
+    },
+    {
+      "id": 373502597,
+      "src": "903f83ec223b",
+      "ja": "ミショーン！",
+      "status": "Machine"
+    },
+    {
+      "id": 373502598,
+      "src": "220ca4a48ad1",
+      "ja": "サム！",
+      "status": "Machine"
+    },
+    {
+      "id": 373502599,
+      "src": "9469d02a2a9a",
+      "ja": "危ない！",
+      "status": "Machine"
+    },
+    {
+      "id": 373502601,
+      "src": "606d1727c983",
+      "ja": "放せ！",
+      "status": "Machine"
+    },
+    {
+      "id": 373502616,
+      "src": "8426f41f2b1f",
+      "ja": "途中で別れた。",
+      "status": "Machine"
+    },
+    {
+      "id": 373502618,
+      "src": "e97b017c2753",
+      "ja": "岸へ向かってた。",
+      "status": "Machine"
+    },
+    {
+      "id": 373502619,
+      "src": "54c7cf067574",
+      "ja": "用があるのはピートだけ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373502651,
+      "src": "19dd8ff6aa91",
+      "ja": "{AngryC}ちょっと、ランダル！",
+      "status": "Machine"
+    },
+    {
+      "id": 373502652,
+      "src": "3bf4b25e3718",
+      "ja": "どうして{AngryCX}こんなことになったのか、{AngryC}説明してもらえるかい？",
+      "status": "Machine"
+    },
+    {
+      "id": 373502656,
+      "src": "4dad3fe558ac",
+      "ja": "{AngryC}ザカリーだ。あいつが{RageA}戸口の見張りだった。",
+      "status": "Machine"
+    },
+    {
+      "id": 373502657,
+      "src": "bc600ca9f100",
+      "ja": "サマンサの差し金かい？\u3000{AngryC}あの娘はどこだい？",
+      "status": "Machine"
+    },
+    {
+      "id": 373502658,
+      "src": "8de904929fa9",
+      "ja": "{AngryB}さあ、言いな。",
+      "status": "Machine"
+    },
+    {
+      "id": 373502661,
+      "src": "fb6986f1e9c2",
+      "ja": "{NeutralA}途中で{SternB}別れた。",
+      "status": "Machine"
+    },
+    {
+      "id": 373502662,
+      "src": "f49afddad3ef",
+      "ja": "そのあとどうなったかは{SternA}知らない。",
+      "status": "Machine"
+    },
+    {
+      "id": 373502663,
+      "src": "0b1e5dce44ea",
+      "ja": "{ThinkingB}残念だけど、今の話は{AngryB}一言も信じられないね。",
+      "status": "Machine"
+    },
+    {
+      "id": 373502667,
+      "src": "066352d26205",
+      "ja": "{ThinkingB}どうせ{AngryB}遠くへは行ってないさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373502668,
+      "src": "7e6ea5162f0c",
+      "ja": "{NeutralA}私は{SternB}ピートを取り戻しに来ただけだ。{SternA}サムを見つけたら、{SternC}好きにすればいい。",
+      "status": "Machine"
+    },
+    {
+      "id": 373502669,
+      "src": "75cfe1eee67e",
+      "ja": "{ThinkingB}誰一人{AngryB}逃がしやしないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373502670,
+      "src": "9ce1107449db",
+      "ja": "お互い話し合えば、何とかなるはずだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373502672,
+      "src": "84658d78e522",
+      "ja": "ノーマ、あの娘のことは忘れてくれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373502674,
+      "src": "735e87eeb1b2",
+      "ja": "{AngryC}こんなことに{AngryB}ならなくてもよかったのにね。",
+      "status": "Machine"
+    },
+    {
+      "id": 373502675,
+      "src": "437588049c03",
+      "ja": "{AngryCX}捨てなって言ってるんだよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 373502678,
+      "src": "4617b2cc0806",
+      "ja": "マチェーテを{AngryB}捨てな！",
+      "status": "Machine"
+    },
+    {
+      "id": 373502680,
+      "src": "64cfb2fc284f",
+      "ja": "{ShockA}サム……{AngryD}ランダルを止めて！",
+      "status": "Machine"
+    },
+    {
+      "id": 373502683,
+      "src": "6ded28897e9a",
+      "ja": "{RageB}そこを{AngryD}動くな。",
+      "status": "Machine"
+    },
+    {
+      "id": 373502684,
+      "src": "0754231f86c9",
+      "ja": "ああ神様、ランダル！\u3000その女を止めな！\u3000殺されちまう！",
+      "status": "Machine"
+    },
+    {
+      "id": 373502685,
+      "src": "6ded28897e9a",
+      "ja": "{RageB}そこを{AngryD}動くな。",
+      "status": "Machine"
+    },
+    {
+      "id": 373502686,
+      "src": "0c20a4275fe9",
+      "ja": "{FearC}ノーマ！？",
+      "status": "Machine"
+    },
+    {
+      "id": 373502687,
+      "src": "9216036ecfae",
+      "ja": "{AngryD}寝てろ、この{AngryCX}クソ野郎！",
+      "status": "Machine"
+    },
+    {
+      "id": 373502688,
+      "src": "cf01672e6835",
+      "ja": "{FearC}ぐあっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 373502693,
+      "src": "05ded89fe9b4",
+      "ja": "{SternC}まだ生きてる{DoubtA}よね？",
+      "status": "Machine"
+    },
+    {
+      "id": 373502699,
+      "src": "b71dda6e143d",
+      "ja": "警報！\u3000大変だよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 373502701,
+      "src": "d6f0381b2f38",
+      "ja": "{AngryB}そうかい。",
+      "status": "Machine"
+    },
+    {
+      "id": 373502702,
+      "src": "72e2e35f8a72",
+      "ja": "さっさと吐きな。",
+      "status": "Machine"
+    },
+    {
+      "id": 373502703,
+      "src": "1e01c6d0f167",
+      "ja": "あの娘はどこだい？",
+      "status": "Machine"
+    },
+    {
+      "id": 373502705,
+      "src": "535e5e656a74",
+      "ja": "うわっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 373502706,
+      "src": "535e5e656a74",
+      "ja": "うわっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 373502707,
+      "src": "0ac617c12480",
+      "ja": "襲撃なの？",
+      "status": "Machine"
+    },
+    {
+      "id": 373502708,
+      "src": "f547240dfc53",
+      "ja": "何事だ？",
+      "status": "Machine"
+    },
+    {
+      "id": 373502709,
+      "src": "53741edd51c4",
+      "ja": "マイク、子どもたちは？",
+      "status": "Machine"
+    },
+    {
+      "id": 373502710,
+      "src": "551a2bbf0b77",
+      "ja": "銃を取って！",
+      "status": "Machine"
+    },
+    {
+      "id": 373502711,
+      "src": "381b59e68328",
+      "ja": "犯罪者って？",
+      "status": "Machine"
+    },
+    {
+      "id": 373502712,
+      "src": "d25d3ade0f38",
+      "ja": "ランダルが捕まえた連中だよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373502713,
+      "src": "9627e2c8bf91",
+      "ja": "見つけたぞ！",
+      "status": "Machine"
+    },
+    {
+      "id": 373502714,
+      "src": "43553af5ad0d",
+      "ja": "あそこだ！",
+      "status": "Machine"
+    },
+    {
+      "id": 373502715,
+      "src": "14fc0d55a12b",
+      "ja": "ついてきて！",
+      "status": "Machine"
+    },
+    {
+      "id": 373502718,
+      "src": "0a32b4fca0f1",
+      "ja": "ついてきて。頭を低くして。",
+      "status": "Machine"
+    },
+    {
+      "id": 373502719,
+      "src": "558e7c99a181",
+      "ja": "みんな聞いて！\u3000武装した危険な犯罪者の一団が逃げてる。",
+      "status": "Machine"
+    },
+    {
+      "id": 373502720,
+      "src": "683547aac382",
+      "ja": "ノーマが襲われて、ひどいケガをした！",
+      "status": "Machine"
+    },
+    {
+      "id": 373502721,
+      "src": "6490073fbb26",
+      "ja": "あっちへ逃げたぞ！",
+      "status": "Machine"
+    },
+    {
+      "id": 373502722,
+      "src": "2a9126906f8f",
+      "ja": "伏せて！",
+      "status": "Machine"
+    },
+    {
+      "id": 373502723,
+      "src": "7857070336c7",
+      "ja": "手分けしよう。",
+      "status": "Machine"
+    },
+    {
+      "id": 373502724,
+      "src": "f9c6397ee9b6",
+      "ja": "見つけ出して！",
+      "status": "Machine"
+    },
+    {
+      "id": 373502725,
+      "src": "a0ad3fcefe2c",
+      "ja": "俺ははしけを見てくる。",
+      "status": "Machine"
+    },
+    {
+      "id": 373502726,
+      "src": "aa29a41f4df2",
+      "ja": "おい！\u3000こっちだ！",
+      "status": "Machine"
+    },
+    {
+      "id": 373502727,
+      "src": "74d705af3977",
+      "ja": "何人いるの？",
+      "status": "Machine"
+    },
+    {
+      "id": 373502730,
+      "src": "8db87bda93df",
+      "ja": "マジで終わった。町じゅうが私たちを探してる！",
+      "status": "Machine"
+    },
+    {
+      "id": 373502731,
+      "src": "c07d90534ac9",
+      "ja": "何とかなるさ。ミショーン？",
+      "status": "Machine"
+    },
+    {
+      "id": 373502745,
+      "src": "7dc404617b7b",
+      "ja": "さあ、行かなきゃ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373502746,
+      "src": "b6d2e5a127f4",
+      "ja": "撃たないで！",
+      "status": "Machine"
+    },
+    {
+      "id": 373502747,
+      "src": "e2641a93b38f",
+      "ja": "撃つな！\u3000話がしたいだけだ！",
+      "status": "Machine"
+    },
+    {
+      "id": 373502748,
+      "src": "4e38bad31c8e",
+      "ja": "そのまま話を引き延ばして、ピート。",
+      "status": "Machine"
+    },
+    {
+      "id": 373502749,
+      "src": "47b0d7684cda",
+      "ja": "だめだ。逃げるときは一緒だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373502750,
+      "src": "6c02aeeebd49",
+      "ja": "うまくいったかもしれないのに。",
+      "status": "Machine"
+    },
+    {
+      "id": 373502751,
+      "src": "464572bd8878",
+      "ja": "危ない橋は渡れない。",
+      "status": "Machine"
+    },
+    {
+      "id": 373502752,
+      "src": "85b4ef34fbb2",
+      "ja": "私に合わせて。",
+      "status": "Machine"
+    },
+    {
+      "id": 373502753,
+      "src": "5a7e1b9201f0",
+      "ja": "わかってやってるんだろうな。",
+      "status": "Machine"
+    },
+    {
+      "id": 373502755,
+      "src": "b12d777d39f7",
+      "ja": "嘘でしょ……",
+      "status": "Machine"
+    },
+    {
+      "id": 373502756,
+      "src": "3cb161e18122",
+      "ja": "あれじゃ、ひとたまりもない……",
+      "status": "Machine"
+    },
+    {
+      "id": 373502757,
+      "src": "77c630410bcc",
+      "ja": "撃て！",
+      "status": "Machine"
+    },
+    {
+      "id": 373502759,
+      "src": "906ae23402ff",
+      "ja": "ぐあっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 373502760,
+      "src": "03ae0a200b20",
+      "ja": "大丈夫？",
+      "status": "Machine"
+    },
+    {
+      "id": 373502761,
+      "src": "c2885ef0f08f",
+      "ja": "あの人たちが……",
+      "status": "Machine"
+    },
+    {
+      "id": 373502763,
+      "src": "00c7fbc45934",
+      "ja": "船まで泳いで！",
+      "status": "Machine"
+    },
+    {
+      "id": 373502767,
+      "src": "fe7c296d8dbf",
+      "ja": "あんたたちが弟を殺したんだ！",
+      "status": "Machine"
+    },
+    {
+      "id": 373502769,
+      "src": "5ceaeb0311c6",
+      "ja": "{SternC}ここにいて。こいつは{SternA}私が片づける。",
+      "status": "Machine"
+    },
+    {
+      "id": 373502771,
+      "src": "951db865f8c0",
+      "ja": "やめな！",
+      "status": "Machine"
+    },
+    {
+      "id": 373502785,
+      "src": "58cba6df341d",
+      "ja": "{AngryC}任せとけ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373502787,
+      "src": "67d19f256933",
+      "ja": "心配すんな、すぐ戻ってきてやるからよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373502790,
+      "src": "2858f19e764a",
+      "ja": "サム！\u3000ランダルに警報を鳴らさせないで！",
+      "status": "Machine"
+    },
+    {
+      "id": 373502791,
+      "src": "1dc7edeb84b5",
+      "ja": "もうあんたには付き合ってられないよ、クソったれ！",
+      "status": "Machine"
+    },
+    {
+      "id": 373502793,
+      "src": "63de66d06aec",
+      "ja": "クソッ！",
+      "status": "Machine"
+    },
+    {
+      "id": 373502794,
+      "src": "4f472e392468",
+      "ja": "{FearC}ランダル！",
+      "status": "Machine"
+    },
+    {
+      "id": 373502795,
+      "src": "7aefcd0bbe48",
+      "ja": "{AngryCX}ランダル！",
+      "status": "Machine"
+    },
+    {
+      "id": 373502796,
+      "src": "e0f081912234",
+      "ja": "{AngryC}その女を止めな！",
+      "status": "Machine"
+    },
+    {
+      "id": 373502797,
+      "src": "4c9b0de81e85",
+      "ja": "{FearC}殺されちまうよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 373502800,
+      "src": "7b33a46e5f09",
+      "ja": "{RageB}ぐああっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 373502801,
+      "src": "f57e824c5f72",
+      "ja": "{RageA}ぐっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 373502802,
+      "src": "e48f8544e814",
+      "ja": "{SternB}ここを出ないと。{AngryC}今すぐ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373502805,
+      "src": "5367b18df01a",
+      "ja": "{DisgustB}今のところはな……",
+      "status": "Machine"
+    },
+    {
+      "id": 373502814,
+      "src": "3047e2251672",
+      "ja": "海賊だよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373502815,
+      "src": "e0f2690aa147",
+      "ja": "犯罪者が逃げた！\u3000武器を持ってるよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 373502816,
+      "src": "85f89d211498",
+      "ja": "こっち！",
+      "status": "Machine"
+    },
+    {
+      "id": 373502817,
+      "src": "2d7cf0499ee0",
+      "ja": "気をつけて！",
+      "status": "Machine"
+    },
+    {
+      "id": 373502818,
+      "src": "9ec088a829e9",
+      "ja": "ついてきて。かがんで。",
+      "status": "Machine"
+    },
+    {
+      "id": 373502829,
+      "src": "a779853d8bb6",
+      "ja": "大丈夫だ。武器は持ってない。",
+      "status": "Machine"
+    },
+    {
+      "id": 373502832,
+      "src": "bf4e330b6a77",
+      "ja": "心配するな……俺に任せとけ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373502836,
+      "src": "de905a52bd09",
+      "ja": "一人いたよ！\u3000手を上げな！",
+      "status": "Machine"
+    },
+    {
+      "id": 373502837,
+      "src": "a11f04f09841",
+      "ja": "こいつ、本当のことを言ってるのかもしれないぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373502838,
+      "src": "0d91011f6ac6",
+      "ja": "話くらい聞いてやろうぜ……",
+      "status": "Machine"
+    },
+    {
+      "id": 373502839,
+      "src": "c33dc58a96a8",
+      "ja": "わかった。手は上げたままだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373502840,
+      "src": "7d9474a0a38a",
+      "ja": "あの人、わかってやってるといいけど。",
+      "status": "Machine"
+    },
+    {
+      "id": 373502841,
+      "src": "76c233caa767",
+      "ja": "ノーマと話がしたいだけだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373502842,
+      "src": "35a97bfcee5d",
+      "ja": "ノーマのところへ連れていってくれ。話せば全部片がつく。",
+      "status": "Machine"
+    },
+    {
+      "id": 373502843,
+      "src": "bf3a323057b8",
+      "ja": "幸運を祈るよ、ピート。",
+      "status": "Machine"
+    },
+    {
+      "id": 373502844,
+      "src": "557f00825a0e",
+      "ja": "全員でだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373502846,
+      "src": "4b406a255535",
+      "ja": "クソッ！",
+      "status": "Machine"
+    },
+    {
+      "id": 373502847,
+      "src": "c34dac5daae1",
+      "ja": "下がってろ……",
+      "status": "Machine"
+    },
+    {
+      "id": 373502850,
+      "src": "35e1033571b0",
+      "ja": "向こうにいるぞ！",
+      "status": "Machine"
+    },
+    {
+      "id": 373502851,
+      "src": "fe3eb18c5190",
+      "ja": "クソッ、ひどい！",
+      "status": "Machine"
+    },
+    {
+      "id": 373502852,
+      "src": "673c41cf6d38",
+      "ja": "急いで！",
+      "status": "Machine"
+    },
+    {
+      "id": 373502860,
+      "src": "66e1aba4b481",
+      "ja": "うわっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 373502865,
+      "src": "66e1aba4b481",
+      "ja": "うわっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 373502885,
+      "src": "55364cb375fc",
+      "ja": "おい！\u3000避難するぞ！",
+      "status": "Machine"
+    },
+    {
+      "id": 373502886,
+      "src": "f68f118d7ce4",
+      "ja": "火事だよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 373502887,
+      "src": "fb5db1027497",
+      "ja": "みんな、急いで。火の回りが速すぎる！",
+      "status": "Machine"
+    },
+    {
+      "id": 373502888,
+      "src": "8ee3ee6888f8",
+      "ja": "子どもたちはどこだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 373502889,
+      "src": "93e74a595d56",
+      "ja": "なんてこと！",
+      "status": "Machine"
+    },
+    {
+      "id": 373502890,
+      "src": "fd71d38b567a",
+      "ja": "何も見えない！",
+      "status": "Machine"
+    },
+    {
+      "id": 373502892,
+      "src": "9ca7de1cc365",
+      "ja": "嘘だろ！！",
+      "status": "Machine"
+    },
+    {
+      "id": 373502893,
+      "src": "a9132d9f127b",
+      "ja": "ああっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 373502894,
+      "src": "0c311590c403",
+      "ja": "俺だけだ！",
+      "status": "Machine"
+    },
+    {
+      "id": 373502895,
+      "src": "8608ec9b5d76",
+      "ja": "俺一人だ！",
+      "status": "Machine"
+    },
+    {
+      "id": 373502896,
+      "src": "eea21530d165",
+      "ja": "誰だ？",
+      "status": "Machine"
+    },
+    {
+      "id": 373502897,
+      "src": "dff8071a1a61",
+      "ja": "あっちだ！",
+      "status": "Machine"
+    },
+    {
+      "id": 373502898,
+      "src": "43553af5ad0d",
+      "ja": "あそこだ！",
+      "status": "Machine"
+    },
+    {
+      "id": 373502899,
+      "src": "86b77c2b6ca5",
+      "ja": "気絶させる",
+      "status": "Machine"
+    },
+    {
+      "id": 373502907,
+      "src": "464572bd8878",
+      "ja": "危ない橋は渡れない。",
+      "status": "Machine"
+    },
+    {
+      "id": 373502908,
+      "src": "9135a67b1f32",
+      "ja": "私に合わせて。",
+      "status": "Machine"
+    },
+    {
+      "id": 373502909,
+      "src": "2b9f8b6bda09",
+      "ja": "準備して。",
+      "status": "Machine"
+    },
+    {
+      "id": 373502911,
+      "src": "71f2bff681cc",
+      "ja": "ランダル、警笛を鳴らしな。",
+      "status": "Machine"
+    },
+    {
+      "id": 373502913,
+      "src": "3587af0db7fa",
+      "ja": "そうしたいところだけどね、ピート。あんたのお友達は違う考えらしいよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373502915,
+      "src": "02f0a8e45d2d",
+      "ja": "まいたみたい。今のところは。",
+      "status": "Machine"
+    },
+    {
+      "id": 373502916,
+      "src": "b36eff92cb50",
+      "ja": "戦って切り抜けるしかないかもしれない。",
+      "status": "Machine"
+    },
+    {
+      "id": 373502917,
+      "src": "889db76500b7",
+      "ja": "ここの人たちとは戦いたくない。でも、そうも言っていられないかも。",
+      "status": "Machine"
+    },
+    {
+      "id": 373502918,
+      "src": "efc038386403",
+      "ja": "見る",
+      "status": "Machine"
+    },
+    {
+      "id": 373502919,
+      "src": "efc038386403",
+      "ja": "見る",
+      "status": "Machine"
+    },
+    {
+      "id": 373502959,
+      "src": "273e1ee44ffe",
+      "ja": "ここの連中を斬り殺し始めたら、俺たちの誰一人、ここから生きて出られる見込みはなくなるぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373502960,
+      "src": "c5403ff787c4",
+      "ja": "俺はクルーのために一番いい道を選ぶ。お前も含めてな。",
+      "status": "Machine"
+    },
+    {
+      "id": 373502961,
+      "src": "396e0104fdec",
+      "ja": "ミショーン！\u3000よせ！",
+      "status": "Machine"
+    },
+    {
+      "id": 373502965,
+      "src": "4b8711900835",
+      "ja": "俺が投降する。",
+      "status": "Machine"
+    },
+    {
+      "id": 373502966,
+      "src": "28424344eae4",
+      "ja": "ピート――",
+      "status": "Machine"
+    },
+    {
+      "id": 373502967,
+      "src": "34af7cab08dd",
+      "ja": "そうすりゃ、お前たちが逃げる時間を稼げるし、誰も死なずに済む。",
+      "status": "Machine"
+    },
+    {
+      "id": 373502968,
+      "src": "d364294f689e",
+      "ja": "必ずお前たちのところへ戻る。ここの連中とは話が通じるさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373502976,
+      "src": "9739d18b0e64",
+      "ja": "行くよ、ピート。",
+      "status": "Machine"
+    },
+    {
+      "id": 373502979,
+      "src": "72d45b8e6bcc",
+      "ja": "だめだ！\u3000人は殺さない！",
+      "status": "Machine"
+    },
+    {
+      "id": 373502983,
+      "src": "c59f0c2aa834",
+      "ja": "こっちだ！",
+      "status": "Machine"
+    },
+    {
+      "id": 373502985,
+      "src": "0d677ff0948e",
+      "ja": "あんたがそう決めたなら……",
+      "status": "Machine"
+    },
+    {
+      "id": 373502986,
+      "src": "0d6689b2c6dc",
+      "ja": "ピート、あんたがそう決めたなら……",
+      "status": "Machine"
+    },
+    {
+      "id": 373502998,
+      "src": "c8752bc1f543",
+      "ja": "いざとなったら片づけるまでだよ。やるか、やられるかだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373503000,
+      "src": "b7fa7512064a",
+      "ja": "よせ！",
+      "status": "Machine"
+    },
+    {
+      "id": 373503002,
+      "src": "f5bcc564425c",
+      "ja": "殺されちゃうよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 373503003,
+      "src": "236fe83accb2",
+      "ja": "この人のせいで、みんな殺される！",
+      "status": "Machine"
+    },
+    {
+      "id": 373503028,
+      "src": "8b8666ff04aa",
+      "ja": "隙ができたら……逃げろ！",
+      "status": "Machine"
+    },
+    {
+      "id": 373503029,
+      "src": "787602a2673a",
+      "ja": "私はあんたのクルーじゃない。",
+      "status": "Machine"
+    },
+    {
+      "id": 373503033,
+      "src": "e1b66f582ad6",
+      "ja": "止めなきゃ！\u3000今すぐ！",
+      "status": "Machine"
+    },
+    {
+      "id": 373503034,
+      "src": "d84fa71ad28a",
+      "ja": "待って、だめ！",
+      "status": "Machine"
+    },
+    {
+      "id": 373503035,
+      "src": "787c60734120",
+      "ja": "だめ！",
+      "status": "Machine"
+    },
+    {
+      "id": 373503039,
+      "src": "273e1ee44ffe",
+      "ja": "ここの連中を斬り殺し始めたら、俺たちの誰一人、ここから生きて出られる見込みはなくなるぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373503040,
+      "src": "273e1ee44ffe",
+      "ja": "ここの連中を斬り殺し始めたら、俺たちの誰一人、ここから生きて出られる見込みはなくなるぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373503053,
+      "src": "00a470027297",
+      "ja": "手を離しな。",
+      "status": "Machine"
+    },
+    {
+      "id": 373503055,
+      "src": "60efdce85d2a",
+      "ja": "手を上げな。",
+      "status": "Machine"
+    },
+    {
+      "id": 373503056,
+      "src": "9d22e916b470",
+      "ja": "今すぐだよ、クソが！",
+      "status": "Machine"
+    },
+    {
+      "id": 373503070,
+      "src": "de2077ed6fa5",
+      "ja": "みんな、よく聞いて！",
+      "status": "Machine"
+    },
+    {
+      "id": 373503071,
+      "src": "6a528965c83e",
+      "ja": "捕虜が逃げた。武装してて危険だよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373503072,
+      "src": "917b51588998",
+      "ja": "隠れてて。",
+      "status": "Machine"
+    },
+    {
+      "id": 373503074,
+      "src": "4172fc83f215",
+      "ja": "三人だけだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373503075,
+      "src": "db8b83d06e6a",
+      "ja": "ノーマとランダルをボコボコにしやがった。",
+      "status": "Machine"
+    },
+    {
+      "id": 373503077,
+      "src": "74d705af3977",
+      "ja": "何人いるの？",
+      "status": "Machine"
+    },
+    {
+      "id": 373503078,
+      "src": "3f62e8772202",
+      "ja": "逃がしちゃだめ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373503079,
+      "src": "66b2d16195f5",
+      "ja": "えっ？",
+      "status": "Machine"
+    },
+    {
+      "id": 373503082,
+      "src": "b7461edba2ce",
+      "ja": "［ピートを止める］",
+      "status": "Machine"
+    },
+    {
+      "id": 373503083,
+      "src": "7ac72588b699",
+      "ja": "［行かせる］",
+      "status": "Machine"
+    },
+    {
+      "id": 373503085,
+      "src": "805ab6c9f682",
+      "ja": "待って。",
+      "status": "Machine"
+    },
+    {
+      "id": 373503086,
+      "src": "69b58c62e8ba",
+      "ja": "ピートがまだ上にいる。",
+      "status": "Machine"
+    },
+    {
+      "id": 373503087,
+      "src": "0a369a773c23",
+      "ja": "いいか。俺たちが見張りの気をそらす。そしたらここを出るぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373503088,
+      "src": "e897a7f7361b",
+      "ja": "もしまた会うことがあったら、ここからずっと、ずっと遠いところだといいね。",
+      "status": "Machine"
+    },
+    {
+      "id": 373503089,
+      "src": "df8db8fe54bd",
+      "ja": "ちょっと手を貸してくれない？",
+      "status": "Machine"
+    },
+    {
+      "id": 373503090,
+      "src": "8340a96915fc",
+      "ja": "おーい、ジョー！",
+      "status": "Machine"
+    },
+    {
+      "id": 373503091,
+      "src": "69b58c62e8ba",
+      "ja": "ピートがまだ上にいる。",
+      "status": "Machine"
+    },
+    {
+      "id": 373503092,
+      "src": "7a654f23d9ea",
+      "ja": "しかも一人じゃない。",
+      "status": "Machine"
+    },
+    {
+      "id": 373503093,
+      "src": "15b54d8b4575",
+      "ja": "{SternB}大丈夫。",
+      "status": "Machine"
+    },
+    {
+      "id": 373503094,
+      "src": "9caeabde9940",
+      "ja": "たぶん岸へ向かってる。",
+      "status": "Machine"
+    },
+    {
+      "id": 373503097,
+      "src": "f3961cb548ed",
+      "ja": "隠れて！",
+      "status": "Machine"
+    },
+    {
+      "id": 373503101,
+      "src": "919aa2f224f6",
+      "ja": "すぐに見つかるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373503103,
+      "src": "b3959ef9be52",
+      "ja": "ここから逃げる足を探してくる。",
+      "status": "Machine"
+    },
+    {
+      "id": 373503104,
+      "src": "4678d3f3ceb2",
+      "ja": "逃がすもんか。",
+      "status": "Machine"
+    },
+    {
+      "id": 373503105,
+      "src": "b8fe1a746943",
+      "ja": "僕……本当にごめん、サム。",
+      "status": "Machine"
+    },
+    {
+      "id": 373503107,
+      "src": "7a654f23d9ea",
+      "ja": "しかも一人じゃない。",
+      "status": "Machine"
+    },
+    {
+      "id": 373503109,
+      "src": "fca1897e042c",
+      "ja": "お前はいつも険しい道を選ぶな。",
+      "status": "Machine"
+    },
+    {
+      "id": 373503110,
+      "src": "faf4a7d758f1",
+      "ja": "ちくしょう、ミショーン。",
+      "status": "Machine"
+    },
+    {
+      "id": 373503112,
+      "src": "c826147351e8",
+      "ja": "捕虜が逃げた！\u3000武器を持ってるよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 373503113,
+      "src": "31fcba712bc2",
+      "ja": "どうやって？",
+      "status": "Machine"
+    },
+    {
+      "id": 373503114,
+      "src": "8d6bf1889dcc",
+      "ja": "使える船がある。",
+      "status": "Machine"
+    },
+    {
+      "id": 373503115,
+      "src": "280bacde1e67",
+      "ja": "何してるんだ！？",
+      "status": "Machine"
+    },
+    {
+      "id": 373503116,
+      "src": "129cb675fc07",
+      "ja": "俺なら説得できたんだぞ！",
+      "status": "Machine"
+    },
+    {
+      "id": 373503117,
+      "src": "5bd87b0e14d9",
+      "ja": "このまま立ち去れ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373503118,
+      "src": "e0a9dd2b4969",
+      "ja": "あんたは撃たない。",
+      "status": "Machine"
+    },
+    {
+      "id": 373503119,
+      "src": "72fde4c19c64",
+      "ja": "後ろを見て。",
+      "status": "Machine"
+    },
+    {
+      "id": 373503120,
+      "src": "5bd87b0e14d9",
+      "ja": "このまま立ち去れ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373503122,
+      "src": "1d126cd3e0a4",
+      "ja": "やめておいたほうがいい。",
+      "status": "Machine"
+    },
+    {
+      "id": 373503123,
+      "src": "f07a8ee5037d",
+      "ja": "いいや、やりたくてしょうがないね。",
+      "status": "Machine"
+    },
+    {
+      "id": 373503124,
+      "src": "66227511df5f",
+      "ja": "ノーマなら、自分の手でやりたがるはずだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373503125,
+      "src": "1d21ea1d6df6",
+      "ja": "おっと、待って……あんたは撃たない。",
+      "status": "Machine"
+    },
+    {
+      "id": 373503126,
+      "src": "2043ae77491a",
+      "ja": "あいにく、ノーマはここにいないんでね。",
+      "status": "Machine"
+    },
+    {
+      "id": 373503127,
+      "src": "b51e3829e25c",
+      "ja": "後ろを見たほうがいいよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373503128,
+      "src": "61cf245698e9",
+      "ja": "そんなクソみたいな手に引っかかるとでも？",
+      "status": "Machine"
+    },
+    {
+      "id": 373503132,
+      "src": "bca5a911deea",
+      "ja": "見つけたときには頭を撃ち抜かれてた、ってことにしようか。",
+      "status": "Machine"
+    },
+    {
+      "id": 373503133,
+      "src": "19ef77403db4",
+      "ja": "手を上げな。",
+      "status": "Machine"
+    },
+    {
+      "id": 373503135,
+      "src": "a481c50bd057",
+      "ja": "うちのブツを盗んだうえに、船まで持ってかせるもんか。",
+      "status": "Machine"
+    },
+    {
+      "id": 373503141,
+      "src": "19ef77403db4",
+      "ja": "手を上げな。",
+      "status": "Machine"
+    },
+    {
+      "id": 373503142,
+      "src": "9d22e916b470",
+      "ja": "今すぐだよ、クソが！",
+      "status": "Machine"
+    },
+    {
+      "id": 373503143,
+      "src": "a481c50bd057",
+      "ja": "うちのブツを盗んだうえに、船まで持ってかせるもんか。",
+      "status": "Machine"
+    },
+    {
+      "id": 373503144,
+      "src": "88b6f52b2f00",
+      "ja": "出して、ミショーン！\u3000行こう！",
+      "status": "Machine"
+    },
+    {
+      "id": 373503145,
+      "src": "88b6f52b2f00",
+      "ja": "出して、ミショーン！\u3000行こう！",
+      "status": "Machine"
+    },
+    {
+      "id": 373503147,
+      "src": "2271f68df474",
+      "ja": "今日はもうこれ以上、誰も死ななくていい。わかったか！？",
+      "status": "Machine"
+    },
+    {
+      "id": 373503148,
+      "src": "357e24924b48",
+      "ja": "そんなの、うまくいくわけない！",
+      "status": "Machine"
+    },
+    {
+      "id": 373503149,
+      "src": "21755fee63e0",
+      "ja": "戦って逃げるしかないよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 373503154,
+      "src": "3f390edcc8e6",
+      "ja": "捕虜を縛るロープがもっと要るんだけど、持ってない？",
+      "status": "Machine"
+    },
+    {
+      "id": 373503156,
+      "src": "60efdce85d2a",
+      "ja": "手を上げな。",
+      "status": "Machine"
+    },
+    {
+      "id": 373503157,
+      "src": "00a470027297",
+      "ja": "手を離しな。",
+      "status": "Machine"
+    },
+    {
+      "id": 373503158,
+      "src": "688f103799e7",
+      "ja": "でも、ノーマの手下がそこらじゅうにいる。",
+      "status": "Machine"
+    },
+    {
+      "id": 373503159,
+      "src": "b8fe1a746943",
+      "ja": "僕……本当にごめん、サム。",
+      "status": "Machine"
+    },
+    {
+      "id": 373503160,
+      "src": "c0eba4a5a8ba",
+      "ja": "［捨てる］",
+      "status": "Machine"
+    },
+    {
+      "id": 373503161,
+      "src": "58db45ca841f",
+      "ja": "［捨てない］",
+      "status": "Machine"
+    },
+    {
+      "id": 373503162,
+      "src": "437588049c03",
+      "ja": "{AngryCX}捨てなって言ってるんだよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 373503165,
+      "src": "be3b17d5ea88",
+      "ja": "一体何事だい？",
+      "status": "Machine"
+    },
+    {
+      "id": 373503166,
+      "src": "313a466a9c12",
+      "ja": "捨てなって言ってるんだよ、{AngryC}その手があるうちに――",
+      "status": "Machine"
+    },
+    {
+      "id": 373503167,
+      "src": "f68f118d7ce4",
+      "ja": "火事だよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 373503168,
+      "src": "fb5db1027497",
+      "ja": "みんな、急いで。火の回りが速すぎる！",
+      "status": "Machine"
+    },
+    {
+      "id": 373503169,
+      "src": "55364cb375fc",
+      "ja": "おい！\u3000避難するぞ！",
+      "status": "Machine"
+    }
+  ]
+}

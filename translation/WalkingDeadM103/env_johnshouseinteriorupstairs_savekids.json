@@ -1,0 +1,967 @@
+{
+  "schema": 1,
+  "set": "WalkingDeadM103",
+  "landb": "env_johnshouseinteriorupstairs_savekids_english.landb",
+  "entries": [
+    {
+      "id": 374411505,
+      "src": "07d352af2c6e",
+      "ja": "{FearA}助けて！\u3000{FearB}誰か！",
+      "status": "Machine"
+    },
+    {
+      "id": 374411506,
+      "src": "7e16c9c71f60",
+      "ja": "{FearA}出られないよ……",
+      "status": "Machine"
+    },
+    {
+      "id": 374411507,
+      "src": "20100498136b",
+      "ja": "{FearB}置いていかないで……{FearD}お願い……",
+      "status": "Machine"
+    },
+    {
+      "id": 374411590,
+      "src": "0217318f31fe",
+      "ja": "どこにいるの？",
+      "status": "Machine"
+    },
+    {
+      "id": 374411591,
+      "src": "785ee347891a",
+      "ja": "ここにいるよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 374411592,
+      "src": "699a4cf2c9d9",
+      "ja": "そこを動かないで！",
+      "status": "Machine"
+    },
+    {
+      "id": 374411593,
+      "src": "438de1da8769",
+      "ja": "{SadA}助けて！",
+      "status": "Machine"
+    },
+    {
+      "id": 374411594,
+      "src": "32fb74fc557b",
+      "ja": "{FearB}サム！\u3000サム！",
+      "status": "Machine"
+    },
+    {
+      "id": 374411595,
+      "src": "85f6933a8de5",
+      "ja": "{SadA}どこにいるの？",
+      "status": "Machine"
+    },
+    {
+      "id": 374411596,
+      "src": "4e22221624ee",
+      "ja": "{SadB}助けて！",
+      "status": "Machine"
+    },
+    {
+      "id": 374411597,
+      "src": "19741d3e7ee5",
+      "ja": "{FearA}誰かいないの！？",
+      "status": "Machine"
+    },
+    {
+      "id": 374411598,
+      "src": "d35394e64d58",
+      "ja": "{FearA}クローゼットの中！\u3000{FearB}ここだよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 374411599,
+      "src": "8e1d5cd64d04",
+      "ja": "{SadB}ここにいるよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 374411600,
+      "src": "1c992506a8bb",
+      "ja": "{SadA}ミショーン？",
+      "status": "Machine"
+    },
+    {
+      "id": 374411601,
+      "src": "2551b0e96e37",
+      "ja": "{WorryA}そこを動かないで！",
+      "status": "Machine"
+    },
+    {
+      "id": 374411602,
+      "src": "1c992506a8bb",
+      "ja": "{SadA}ミショーン？",
+      "status": "Machine"
+    },
+    {
+      "id": 374411632,
+      "src": "95690b82ddf4",
+      "ja": "{FearA}ついてきて。{Wince}{FearC}私から離れないで、いい？",
+      "status": "Machine"
+    },
+    {
+      "id": 374411754,
+      "src": "0f438a42ebec",
+      "ja": "{FearA}閉じ込められてるんだ！\u3000{FearB}クローゼットの中！",
+      "status": "Machine"
+    },
+    {
+      "id": 374411755,
+      "src": "195f9c43bab3",
+      "ja": "{FearA}ここだよ！\u3000{FearB}クローゼットの中！",
+      "status": "Machine"
+    },
+    {
+      "id": 374411762,
+      "src": "4dd0d1c6a84e",
+      "ja": "{body-Tense}{FearB}ミショーン！",
+      "status": "Machine"
+    },
+    {
+      "id": 374411763,
+      "src": "25fa397db2a2",
+      "ja": "[{body-Crouch}{HappyC}]死んじゃったかと思った……",
+      "status": "Machine"
+    },
+    {
+      "id": 374411764,
+      "src": "282bd3bdfea7",
+      "ja": "行かなきゃ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374411766,
+      "src": "bc67ce54ddeb",
+      "ja": "あんたを呼んでたよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374411767,
+      "src": "087b42f5c80f",
+      "ja": "ほかのみんなは？",
+      "status": "Machine"
+    },
+    {
+      "id": 374411768,
+      "src": "e95c396138aa",
+      "ja": "行って！",
+      "status": "Machine"
+    },
+    {
+      "id": 374411769,
+      "src": "777608859db7",
+      "ja": "{body-Tense}{SurpriseA}グレッグの部屋から{Wince}{SadB}出られるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374411770,
+      "src": "8557ddb64243",
+      "ja": "{body-Kneel}{FearA}ミショーン、{FearB}急いで！",
+      "status": "Machine"
+    },
+    {
+      "id": 374411771,
+      "src": "ad400c5aa0cf",
+      "ja": "{SadA}行かないで。",
+      "status": "Machine"
+    },
+    {
+      "id": 374411772,
+      "src": "d1bc9cff0a3e",
+      "ja": "{FearC}アレックス、早く！",
+      "status": "Machine"
+    },
+    {
+      "id": 374411773,
+      "src": "a4f929b71abb",
+      "ja": "行かなきゃならないんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374411774,
+      "src": "2a9e1ab067ad",
+      "ja": "ここにいられたらいいのに。",
+      "status": "Machine"
+    },
+    {
+      "id": 374411775,
+      "src": "4fd5dbd56cf0",
+      "ja": "これでさよならじゃない。",
+      "status": "Machine"
+    },
+    {
+      "id": 374411776,
+      "src": "57029931cd6d",
+      "ja": "二人とも、さよならを言いなさい。お母さんは、もう行かなきゃならないんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374411777,
+      "src": "41270839bd8d",
+      "ja": "ママ、お願い……",
+      "status": "Machine"
+    },
+    {
+      "id": 374411779,
+      "src": "4a188d16dfd3",
+      "ja": "二人とも、もういい。お母さんがそうしたいなら、行かせてあげよう。",
+      "status": "Machine"
+    },
+    {
+      "id": 374411780,
+      "src": "f4a68d150e98",
+      "ja": "少し時間をちょうだい。",
+      "status": "Machine"
+    },
+    {
+      "id": 374411781,
+      "src": "d25feeb572d4",
+      "ja": "さよならを言わせて。",
+      "status": "Machine"
+    },
+    {
+      "id": 374411782,
+      "src": "004eedc42bf6",
+      "ja": "こんなの、できない。",
+      "status": "Machine"
+    },
+    {
+      "id": 374411783,
+      "src": "e37d6cafdc03",
+      "ja": "一緒に来られたらいいのに。",
+      "status": "Machine"
+    },
+    {
+      "id": 374411785,
+      "src": "932b33245edd",
+      "ja": "もう行かなきゃ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374411787,
+      "src": "0a1e9a7f8fb9",
+      "ja": "{body-Tense}{FearA}何してんの？",
+      "status": "Machine"
+    },
+    {
+      "id": 374411789,
+      "src": "79547c08539a",
+      "ja": "ここにいたい。",
+      "status": "Machine"
+    },
+    {
+      "id": 374411790,
+      "src": "56b2e224e0a2",
+      "ja": "{SadA}ここにいて……わたしたちと。",
+      "status": "Machine"
+    },
+    {
+      "id": 374411791,
+      "src": "0795ce82bb63",
+      "ja": "{CryingA}やだ、やだ、やだ……",
+      "status": "Machine"
+    },
+    {
+      "id": 374411793,
+      "src": "9f8b419a80ff",
+      "ja": "コレット……",
+      "status": "Machine"
+    },
+    {
+      "id": 374411794,
+      "src": "69d7fa166104",
+      "ja": "お母さんは、ここにはいられないんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374411795,
+      "src": "9eacc2b907f9",
+      "ja": "{FearC}ミショーン！",
+      "status": "Machine"
+    },
+    {
+      "id": 374411796,
+      "src": "8b338c139755",
+      "ja": "お母さんは、もう決めたんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374411799,
+      "src": "991f2b843193",
+      "ja": "私……こんなの、できないよ、ドミニク。",
+      "status": "Machine"
+    },
+    {
+      "id": 374411800,
+      "src": "e9de4e27afed",
+      "ja": "ドミニク、お願い……せめて……さよならを言わせて。",
+      "status": "Machine"
+    },
+    {
+      "id": 374411801,
+      "src": "78917dbd6c06",
+      "ja": "ドミニク、お願い……少し時間をちょうだい。",
+      "status": "Machine"
+    },
+    {
+      "id": 374411802,
+      "src": "6be752a25f1d",
+      "ja": "二人とも、さよならを言いなさい。",
+      "status": "Machine"
+    },
+    {
+      "id": 374411806,
+      "src": "dd6189abc627",
+      "ja": "二人も……一緒に来られたらいいのに。",
+      "status": "Machine"
+    },
+    {
+      "id": 374411807,
+      "src": "b804ef5639b5",
+      "ja": "二人とも、聞いて。もう行かなきゃならないんだ。ママは……",
+      "status": "Machine"
+    },
+    {
+      "id": 374411808,
+      "src": "e7c1b5384843",
+      "ja": "とにかく、行かなきゃならないんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374411809,
+      "src": "6670116fedfe",
+      "ja": "お願い、わかって。行きたくて行くんじゃない……本当だよ。ここで二人と一緒にいたい。",
+      "status": "Machine"
+    },
+    {
+      "id": 374411814,
+      "src": "746302823c33",
+      "ja": "{FearB}ミショーン！\u3000{FearC}早く行かないと！",
+      "status": "Machine"
+    },
+    {
+      "id": 374411815,
+      "src": "aec47fef6fda",
+      "ja": "{SadA}どうして？",
+      "status": "Machine"
+    },
+    {
+      "id": 374411816,
+      "src": "932b33245edd",
+      "ja": "もう行かなきゃ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374411817,
+      "src": "d727b23d5801",
+      "ja": "仕事が……ママは……",
+      "status": "Machine"
+    },
+    {
+      "id": 374411818,
+      "src": "3a2383a5d3a4",
+      "ja": "ここにいられたらいいのに。でも、だめなんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374411819,
+      "src": "aec47fef6fda",
+      "ja": "{SadA}どうして？",
+      "status": "Machine"
+    },
+    {
+      "id": 374411820,
+      "src": "886bb5403c9d",
+      "ja": "それは……いろいろあってね。仕事が……",
+      "status": "Machine"
+    },
+    {
+      "id": 374411821,
+      "src": "51fdc98685b1",
+      "ja": "これでさよならじゃない。また会えるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374411822,
+      "src": "2afed5b78d55",
+      "ja": "すぐにね。",
+      "status": "Machine"
+    },
+    {
+      "id": 374411823,
+      "src": "9b73b80b87a5",
+      "ja": "{SadA}いつ？",
+      "status": "Machine"
+    },
+    {
+      "id": 374411824,
+      "src": "015d2b15049e",
+      "ja": "わからない。",
+      "status": "Machine"
+    },
+    {
+      "id": 374411825,
+      "src": "12774552868f",
+      "ja": "ママ？",
+      "status": "Machine"
+    },
+    {
+      "id": 374411826,
+      "src": "6ee1ec7b1588",
+      "ja": "［抱きしめる］",
+      "status": "Machine"
+    },
+    {
+      "id": 374411827,
+      "src": "387945ca2b69",
+      "ja": "愛してる。",
+      "status": "Machine"
+    },
+    {
+      "id": 374411828,
+      "src": "2d3f5e91f3d4",
+      "ja": "愛してる。心から。",
+      "status": "Machine"
+    },
+    {
+      "id": 374411829,
+      "src": "8a4b68ff6043",
+      "ja": "わたしも愛してる。",
+      "status": "Machine"
+    },
+    {
+      "id": 374411830,
+      "src": "8a4b68ff6043",
+      "ja": "わたしも愛してる。",
+      "status": "Machine"
+    },
+    {
+      "id": 374411833,
+      "src": "1b11da8e8498",
+      "ja": "いいよって言って。",
+      "status": "Machine"
+    },
+    {
+      "id": 374411834,
+      "src": "403a39da5523",
+      "ja": "いいよ、ママ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374411835,
+      "src": "9f2305d3c871",
+      "ja": "うん。いいよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374411836,
+      "src": "36470277edfe",
+      "ja": "二人とも、お願い……いいよって言って。",
+      "status": "Machine"
+    },
+    {
+      "id": 374411839,
+      "src": "0f03cab8b15e",
+      "ja": "{Wince}{body-Tense}早く{FearA}ここから連れ出さなきゃ！",
+      "status": "Machine"
+    },
+    {
+      "id": 374411840,
+      "src": "9c469efbf60f",
+      "ja": "{FearA}行って！",
+      "status": "Machine"
+    },
+    {
+      "id": 374411841,
+      "src": "33f8a282f6c4",
+      "ja": "[{SadB}]手を出して！",
+      "status": "Machine"
+    },
+    {
+      "id": 374411843,
+      "src": "990238240e76",
+      "ja": "{FearA}行こう！\u3000ここは{FearB}危なすぎる。",
+      "status": "Machine"
+    },
+    {
+      "id": 374411844,
+      "src": "9744fd454615",
+      "ja": "{SadB}大丈夫。",
+      "status": "Machine"
+    },
+    {
+      "id": 374411845,
+      "src": "0a7bbee86554",
+      "ja": "{FearC}ねえ、見なかった――",
+      "status": "Machine"
+    },
+    {
+      "id": 374411846,
+      "src": "d796ea79efd4",
+      "ja": "{FearB}大丈夫？",
+      "status": "Machine"
+    },
+    {
+      "id": 374411847,
+      "src": "e2453e803691",
+      "ja": "{body-Crouch}{FearC}ああ、すごく心配したんだから！",
+      "status": "Machine"
+    },
+    {
+      "id": 374411848,
+      "src": "8356731ba91a",
+      "ja": "{SadC}見つからないかと思った。",
+      "status": "Machine"
+    },
+    {
+      "id": 374411849,
+      "src": "4d1f0e9041b0",
+      "ja": "サム、行かなきゃ！",
+      "status": "Machine"
+    },
+    {
+      "id": 374411850,
+      "src": "e271496923bf",
+      "ja": "{body-Crouch}{FearB}うん。{FearA}そうだね。",
+      "status": "Machine"
+    },
+    {
+      "id": 374411851,
+      "src": "2a1cec29f8b1",
+      "ja": "{body-Tense}行こう。",
+      "status": "Machine"
+    },
+    {
+      "id": 374411852,
+      "src": "80ca9d86793c",
+      "ja": "二人とも、あんたを呼んでたよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374411853,
+      "src": "48c7043f52c5",
+      "ja": "{body-Crouch}{SadC}本当にごめんね。",
+      "status": "Machine"
+    },
+    {
+      "id": 374411854,
+      "src": "da1544f4b249",
+      "ja": "{SurpriseA}もう私がいるからね。",
+      "status": "Machine"
+    },
+    {
+      "id": 374411855,
+      "src": "d36346f4717f",
+      "ja": "{SurpriseB}もう二度と置いていったりしない。{FearA}{body-Tense}いい？",
+      "status": "Machine"
+    },
+    {
+      "id": 374411856,
+      "src": "77890942cc84",
+      "ja": "ほかのみんなは？\u3000ピートと――",
+      "status": "Machine"
+    },
+    {
+      "id": 374411857,
+      "src": "1c6cd020bdc6",
+      "ja": "{body-Crouch}{FearA}みんな無事だよ。{SurpriseA}外に出られた。",
+      "status": "Machine"
+    },
+    {
+      "id": 374411858,
+      "src": "345948c2c3f5",
+      "ja": "{FearA}{body-Tense}行こう。",
+      "status": "Machine"
+    },
+    {
+      "id": 374411859,
+      "src": "9128a9a6e86b",
+      "ja": "{FearA}{body-Crouch}もう行くよ、{FearB}いい？{body-Tense}",
+      "status": "Machine"
+    },
+    {
+      "id": 374411861,
+      "src": "652631cadf55",
+      "ja": "{FearB}ジェームズ！",
+      "status": "Machine"
+    },
+    {
+      "id": 374411862,
+      "src": "e620c6069e8a",
+      "ja": "{body-Tense}{FearC}ここにはいられない！",
+      "status": "Machine"
+    },
+    {
+      "id": 374411863,
+      "src": "1d49ac3995eb",
+      "ja": "{body-Tense}{FearCX}ミショーン！",
+      "status": "Machine"
+    },
+    {
+      "id": 374411864,
+      "src": "1d49ac3995eb",
+      "ja": "{body-Tense}{FearCX}ミショーン！",
+      "status": "Machine"
+    },
+    {
+      "id": 374411865,
+      "src": "1d49ac3995eb",
+      "ja": "{body-Tense}{FearCX}ミショーン！",
+      "status": "Machine"
+    },
+    {
+      "id": 374411866,
+      "src": "27e357d078e7",
+      "ja": "{body-Tense}{FearB}あんたをここに置いていったりしない！",
+      "status": "Machine"
+    },
+    {
+      "id": 374411867,
+      "src": "49870179aff7",
+      "ja": "{AngryA}早く、{FearB}ミショーン！",
+      "status": "Machine"
+    },
+    {
+      "id": 374411868,
+      "src": "745884902b6c",
+      "ja": "行って……",
+      "status": "Machine"
+    },
+    {
+      "id": 374411869,
+      "src": "0b08a6d838b5",
+      "ja": "あの子たちを守って。",
+      "status": "Machine"
+    },
+    {
+      "id": 374411870,
+      "src": "a759e24bbd52",
+      "ja": "ジェームズ……",
+      "status": "Machine"
+    },
+    {
+      "id": 374411871,
+      "src": "9a9bbb40963d",
+      "ja": "アレックス……",
+      "status": "Machine"
+    },
+    {
+      "id": 374411872,
+      "src": "004e3c71cb5f",
+      "ja": "{SadB}つかまえた。",
+      "status": "Machine"
+    },
+    {
+      "id": 374411873,
+      "src": "cc7952316e38",
+      "ja": "ミショーン……行かなきゃ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374411874,
+      "src": "debae51d7305",
+      "ja": "ジェームズ、こっち！",
+      "status": "Machine"
+    },
+    {
+      "id": 374411875,
+      "src": "db0aa917d7ce",
+      "ja": "ミショーン？",
+      "status": "Machine"
+    },
+    {
+      "id": 374411876,
+      "src": "14fd159e1964",
+      "ja": "ここにいるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374411878,
+      "src": "17022df8f6d3",
+      "ja": "急いで。",
+      "status": "Machine"
+    },
+    {
+      "id": 374411880,
+      "src": "b6cf904c2caf",
+      "ja": "大丈夫。きっと大丈夫だから。",
+      "status": "Machine"
+    },
+    {
+      "id": 374411881,
+      "src": "c0b66b3e438d",
+      "ja": "二人一緒にいて！",
+      "status": "Machine"
+    },
+    {
+      "id": 374411882,
+      "src": "2c10f2407078",
+      "ja": "ここを出なきゃ！",
+      "status": "Machine"
+    },
+    {
+      "id": 374411883,
+      "src": "bce2cc82e99d",
+      "ja": "アレックス、つかまえた。",
+      "status": "Machine"
+    },
+    {
+      "id": 374411887,
+      "src": "fda64adf2cf1",
+      "ja": "こんなところで死なせない。",
+      "status": "Machine"
+    },
+    {
+      "id": 374411889,
+      "src": "eafa89ec3c0f",
+      "ja": "あの子たちは無事だよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374411890,
+      "src": "ab681a4c5e86",
+      "ja": "家が崩れる！",
+      "status": "Machine"
+    },
+    {
+      "id": 374411892,
+      "src": "0de50c5aaa4c",
+      "ja": "置いていかないで！",
+      "status": "Machine"
+    },
+    {
+      "id": 374411894,
+      "src": "a7b0940cfc71",
+      "ja": "{FearA}お願い、行かないで！",
+      "status": "Machine"
+    },
+    {
+      "id": 374411895,
+      "src": "db75b007a0f7",
+      "ja": "{SadB}置いていかないで。",
+      "status": "Machine"
+    },
+    {
+      "id": 374411896,
+      "src": "f767d48f1d48",
+      "ja": "{CryingA}お願い、行かないで！",
+      "status": "Machine"
+    },
+    {
+      "id": 374411897,
+      "src": "189d32daa162",
+      "ja": "{CryingB}行かないで。",
+      "status": "Machine"
+    },
+    {
+      "id": 374411898,
+      "src": "ea172e15baec",
+      "ja": "{FearA}お願い。",
+      "status": "Machine"
+    },
+    {
+      "id": 374411899,
+      "src": "9ebf8bbe0101",
+      "ja": "{FearA}助けて。",
+      "status": "Machine"
+    },
+    {
+      "id": 374411900,
+      "src": "c5994ade5a49",
+      "ja": "{SadA}サム！",
+      "status": "Machine"
+    },
+    {
+      "id": 374411901,
+      "src": "f3c1326f61b9",
+      "ja": "{PainA}わかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 374411902,
+      "src": "acb357565f56",
+      "ja": "無理なんだよ。お母さんは、もう選んだんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374411904,
+      "src": "84922b602526",
+      "ja": "{SadA}やだ……",
+      "status": "Machine"
+    },
+    {
+      "id": 374411905,
+      "src": "4e94caefc97b",
+      "ja": "もう遅いんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374411906,
+      "src": "96dad3bb85f7",
+      "ja": "行かないで。",
+      "status": "Machine"
+    },
+    {
+      "id": 374411908,
+      "src": "2b687db6298b",
+      "ja": "さよなら。",
+      "status": "Machine"
+    },
+    {
+      "id": 374411910,
+      "src": "83f4bf296cd4",
+      "ja": "必ず迎えに来る。",
+      "status": "Machine"
+    },
+    {
+      "id": 374411911,
+      "src": "7214ca3fbc13",
+      "ja": "必ず迎えに来る。約束する。",
+      "status": "Machine"
+    },
+    {
+      "id": 374411912,
+      "src": "8b742c36f3da",
+      "ja": "うん……",
+      "status": "Machine"
+    },
+    {
+      "id": 374411914,
+      "src": "dcdc3cec3a73",
+      "ja": "寂しくなるね。",
+      "status": "Machine"
+    },
+    {
+      "id": 374411915,
+      "src": "14946e25587b",
+      "ja": "まだ行かない。",
+      "status": "Machine"
+    },
+    {
+      "id": 374411916,
+      "src": "8e93a7a82f1d",
+      "ja": "ずっとここにいるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374411922,
+      "src": "2e5b0ef5b121",
+      "ja": "梁",
+      "status": "Machine"
+    },
+    {
+      "id": 374411923,
+      "src": "fa18c06733fb",
+      "ja": "手",
+      "status": "Machine"
+    },
+    {
+      "id": 374411924,
+      "src": "1e48bf3ed728",
+      "ja": "もう行かなきゃ、二人とも。ママ……ごめんね。",
+      "status": "Machine"
+    },
+    {
+      "id": 374411925,
+      "src": "e5d5379a75e5",
+      "ja": "本当に……ごめんね。",
+      "status": "Machine"
+    },
+    {
+      "id": 374411933,
+      "src": "7a47608311b9",
+      "ja": "もろい部分",
+      "status": "Machine"
+    },
+    {
+      "id": 374411969,
+      "src": "5b36c5cc01f0",
+      "ja": "［娘たちと別れる］",
+      "status": "Machine"
+    },
+    {
+      "id": 374411970,
+      "src": "59e47a8de6bc",
+      "ja": "［娘たちのそばにいる］",
+      "status": "Machine"
+    },
+    {
+      "id": 374411971,
+      "src": "1d49ac3995eb",
+      "ja": "{body-Tense}{FearCX}ミショーン！",
+      "status": "Machine"
+    },
+    {
+      "id": 374411979,
+      "src": "252bc2fa97c1",
+      "ja": "こんなこと、しなくていい。行かないでくれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374411980,
+      "src": "0b12b0df3704",
+      "ja": "無理なんだよ。行かせてあげなさい。",
+      "status": "Machine"
+    },
+    {
+      "id": 374411982,
+      "src": "dffcae9f9243",
+      "ja": "この子たちを見てくれ、ミショーン。",
+      "status": "Machine"
+    },
+    {
+      "id": 374411983,
+      "src": "7f952b48d503",
+      "ja": "今からでも考え直せる。",
+      "status": "Machine"
+    },
+    {
+      "id": 374411985,
+      "src": "5ad3956d25cb",
+      "ja": "残ってくれ。この子たちのために。",
+      "status": "Machine"
+    },
+    {
+      "id": 374411986,
+      "src": "90b8bf05d016",
+      "ja": "ミショーン……",
+      "status": "Machine"
+    },
+    {
+      "id": 374411987,
+      "src": "eedd26fa31de",
+      "ja": "こんなふうに出ていかないでくれ、ミショーン。頼む。",
+      "status": "Machine"
+    },
+    {
+      "id": 374411988,
+      "src": "6dfbca2d08ad",
+      "ja": "とにかく……残ってくれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374411989,
+      "src": "31e8b9770edf",
+      "ja": "話し合えば、何とかなる。行かなくていいんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374411990,
+      "src": "697c05562a7c",
+      "ja": "まだ遅くない。",
+      "status": "Machine"
+    },
+    {
+      "id": 374411991,
+      "src": "53e57d1f0876",
+      "ja": "お母さんには、また会えるよ。",
+      "status": "Machine"
+    }
+  ]
+}

@@ -1,0 +1,445 @@
+{
+  "schema": 1,
+  "set": "WalkingDead301",
+  "landb": "ui_episode_english.landb",
+  "entries": [
+    {
+      "id": 371240961,
+      "src": "b8cf9eccda31",
+      "ja": "ガソリンを抜く",
+      "status": "Machine"
+    },
+    {
+      "id": 371240962,
+      "src": "bae103eef86e",
+      "ja": "バール",
+      "status": "Machine"
+    },
+    {
+      "id": 371240972,
+      "src": "d1db6ed856c3",
+      "ja": "ゲイブ",
+      "status": "Machine"
+    },
+    {
+      "id": 371240973,
+      "src": "f0b8f69fa98c",
+      "ja": "クレメンタイン",
+      "status": "Machine"
+    },
+    {
+      "id": 371240974,
+      "src": "0c2bd0e4be1b",
+      "ja": "マリアナ",
+      "status": "Machine"
+    },
+    {
+      "id": 371240981,
+      "src": "9c34045163e9",
+      "ja": "ムエルトス",
+      "status": "Machine"
+    },
+    {
+      "id": 371240982,
+      "src": "f4034e7eb42b",
+      "ja": "ウォーカー",
+      "status": "Machine"
+    },
+    {
+      "id": 371240998,
+      "src": "a976e628e98a",
+      "ja": "AJ",
+      "status": "Machine"
+    },
+    {
+      "id": 371240999,
+      "src": "bc3cf30c0726",
+      "ja": "電池",
+      "status": "Machine"
+    },
+    {
+      "id": 371241000,
+      "src": "3c9c1537a211",
+      "ja": "クレメンタインはこのことを覚えているだろう。",
+      "status": "Machine"
+    },
+    {
+      "id": 371241001,
+      "src": "9fd86ef90b14",
+      "ja": "デヴィッドはこのことを覚えているだろう。",
+      "status": "Machine"
+    },
+    {
+      "id": 371241002,
+      "src": "b41bf4224cea",
+      "ja": "ケイトはこのことを覚えているだろう。",
+      "status": "Machine"
+    },
+    {
+      "id": 371241003,
+      "src": "9374985a90df",
+      "ja": "ゲイブはこのことを覚えているだろう。",
+      "status": "Machine"
+    },
+    {
+      "id": 371241004,
+      "src": "2cdb3c6f9a78",
+      "ja": "マリアナはこのことを覚えているだろう。",
+      "status": "Machine"
+    },
+    {
+      "id": 371241005,
+      "src": "ff13ae3dbdf8",
+      "ja": "彼はこのことを覚えているだろう。",
+      "status": "Machine"
+    },
+    {
+      "id": 371241006,
+      "src": "001fc569ebea",
+      "ja": "彼女はこのことを覚えているだろう。",
+      "status": "Machine"
+    },
+    {
+      "id": 371241007,
+      "src": "a3ab59f9f114",
+      "ja": "彼らはこのことを覚えているだろう。",
+      "status": "Machine"
+    },
+    {
+      "id": 371241008,
+      "src": "3cd90e6efca8",
+      "ja": "彼らはそれに気づいた。",
+      "status": "Machine"
+    },
+    {
+      "id": 371241009,
+      "src": "5ea9836da0b4",
+      "ja": "嘘がばれた。",
+      "status": "Machine"
+    },
+    {
+      "id": 371241011,
+      "src": "6cc61854da37",
+      "ja": "クレメンタインはそれに気づいた。",
+      "status": "Machine"
+    },
+    {
+      "id": 371241012,
+      "src": "254b9a54867e",
+      "ja": "デヴィッドはあなたが黙っていることに気づいた。",
+      "status": "Machine"
+    },
+    {
+      "id": 371241013,
+      "src": "18973374ce5e",
+      "ja": "ケニーはこのことを覚えているだろう。",
+      "status": "Machine"
+    },
+    {
+      "id": 371241014,
+      "src": "0ebd38ac0117",
+      "ja": "トリップはこのことを覚えているだろう。",
+      "status": "Machine"
+    },
+    {
+      "id": 371241015,
+      "src": "cdf428639380",
+      "ja": "エレノアはこのことを覚えているだろう。",
+      "status": "Machine"
+    },
+    {
+      "id": 371241016,
+      "src": "7caeb699da9a",
+      "ja": "コンラッドはこのことを覚えているだろう。",
+      "status": "Machine"
+    },
+    {
+      "id": 371241017,
+      "src": "f5b5ee634214",
+      "ja": "フランシーンはこのことを覚えているだろう。",
+      "status": "Machine"
+    },
+    {
+      "id": 371241018,
+      "src": "99d9985d3b5a",
+      "ja": "ジェーンはこのことを覚えているだろう。",
+      "status": "Machine"
+    },
+    {
+      "id": 371241022,
+      "src": "ff13ae3dbdf8",
+      "ja": "彼はこのことを覚えているだろう。",
+      "status": "Machine"
+    },
+    {
+      "id": 371241023,
+      "src": "93901591f665",
+      "ja": "彼はそれに気づいた。",
+      "status": "Machine"
+    },
+    {
+      "id": 371241031,
+      "src": "7cceebd53884",
+      "ja": "^glyphScale:1.1^Telltale^glyphScale:0.7^ プレゼンツ",
+      "status": "Machine"
+    },
+    {
+      "id": 371241032,
+      "src": "66272fc56062",
+      "ja": "^glyphScale:.6^協力\n^glyphScale:0.2^\n^glyphScale:1^Skybound Entertainment",
+      "status": "Machine"
+    },
+    {
+      "id": 371241033,
+      "src": "35722170cfd6",
+      "ja": "^glyphScale:.6^Telltale ストーリー\n^glyphScale:0.2^\n^glyphScale:1.25^Brad Kane\nMatt Boland",
+      "status": "Machine"
+    },
+    {
+      "id": 371241034,
+      "src": "b40f797d468b",
+      "ja": "^glyphScale:.6^監督\n^glyphScale:0.2^\n^glyphScale:1.25^Jason Latino",
+      "status": "Machine"
+    },
+    {
+      "id": 371241035,
+      "src": "756b1e36b66e",
+      "ja": "^glyphScale:.6^アートディレクション\n^glyphScale:0.2^\n^glyphScale:1.25^Tara Rueping",
+      "status": "Machine"
+    },
+    {
+      "id": 371241036,
+      "src": "ac47aff40f9f",
+      "ja": "^glyphScale:.6^キャラクター\n^glyphScale:0.2^\n^glyphScale:1.25^Donald Anderson",
+      "status": "Machine"
+    },
+    {
+      "id": 371241037,
+      "src": "940761e940f3",
+      "ja": "^glyphScale:.6^背景\n^glyphScale:0.2^\n^glyphScale:1.25^Aasim Zubair",
+      "status": "Machine"
+    },
+    {
+      "id": 371241038,
+      "src": "e3585fc66235",
+      "ja": "^glyphScale:.6^アニメーション\n^glyphScale:0.2^\n^glyphScale:1.25^Peter Tsaykel",
+      "status": "Machine"
+    },
+    {
+      "id": 371241039,
+      "src": "b43fc7f36fff",
+      "ja": "^glyphScale:.6^コレオグラフィー\n^glyphScale:0.2^\n^glyphScale:1.25^Kyle Schaugaard",
+      "status": "Machine"
+    },
+    {
+      "id": 371241040,
+      "src": "481ec1b97334",
+      "ja": "^glyphScale:.6^プログラミング\n^glyphScale:0.2^ \n^glyphScale:1.25^Randy Tudor",
+      "status": "Machine"
+    },
+    {
+      "id": 371241041,
+      "src": "554fdf38bd85",
+      "ja": "^glyphScale:.6^音楽\n^glyphScale:0.2^\n^glyphScale:1.1^Jared Emerson-Johnson",
+      "status": "Machine"
+    },
+    {
+      "id": 371241042,
+      "src": "f1fac1d63697",
+      "ja": "一晩泊まることを選んだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371241043,
+      "src": "41f8894cce3c",
+      "ja": "先を急ぐことを選んだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371241044,
+      "src": "95df65ad2891",
+      "ja": "エレノアはそれに気づいた。",
+      "status": "Machine"
+    },
+    {
+      "id": 371241048,
+      "src": "c684907fc67d",
+      "ja": "マリアナはこのことを忘れないだろう。",
+      "status": "Machine"
+    },
+    {
+      "id": 371241049,
+      "src": "96382b1a1385",
+      "ja": "マリアナにばれた。",
+      "status": "Machine"
+    },
+    {
+      "id": 371241050,
+      "src": "d234d198b8f5",
+      "ja": "選択には制限時間がある。",
+      "status": "Machine"
+    },
+    {
+      "id": 371241051,
+      "src": "dbeeb694c8ef",
+      "ja": "黙っているのも一つの選択だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371241052,
+      "src": "39bf6a77b8b7",
+      "ja": "ゲイブはそれに気づいた。",
+      "status": "Machine"
+    },
+    {
+      "id": 371241054,
+      "src": "26133e736128",
+      "ja": "ケニーの帽子を取った。",
+      "status": "Machine"
+    },
+    {
+      "id": 371241059,
+      "src": "3747c8d4de63",
+      "ja": "マウスで周りを見回し、\u003Cui_notification_keyboardAndMouseWasd.d3dtx:-20\u003Eで移動しよう。",
+      "status": "Machine"
+    },
+    {
+      "id": 371241060,
+      "src": "f702740a495d",
+      "ja": "\u003Cui_notification_analogStickLeft.d3dtx:-20\u003Eで移動し、\u003Cui_notification_analogStickRight.d3dtx:-20\u003Eで周りを見回そう。",
+      "status": "Machine"
+    },
+    {
+      "id": 371241061,
+      "src": "6c148dc190fb",
+      "ja": "タッチしたままドラッグして、移動したり周りを見回したりしよう。",
+      "status": "Machine"
+    },
+    {
+      "id": 371241062,
+      "src": "6673149c6a25",
+      "ja": "チョコバー",
+      "status": "Machine"
+    },
+    {
+      "id": 371241064,
+      "src": "1a5d06a170dd",
+      "ja": "ケイト",
+      "status": "Machine"
+    },
+    {
+      "id": 371241065,
+      "src": "fc2981f5e019",
+      "ja": "指をハビエルからもっと遠くへドラッグして、速く歩こう。",
+      "status": "Machine"
+    },
+    {
+      "id": 371241066,
+      "src": "d97e6635923c",
+      "ja": "\u003Cui_notification_keyboardAndMouseShift.d3dtx:-20\u003Eを押し続けて、速く歩こう。",
+      "status": "Machine"
+    },
+    {
+      "id": 371241067,
+      "src": "76a5ed0b566b",
+      "ja": "\u003Cui_notification_controllerTriggerRight.d3dtx:-20\u003Eを押し続けて、速く歩こう。",
+      "status": "Machine"
+    },
+    {
+      "id": 371241069,
+      "src": "07ce476c3e44",
+      "ja": "エレノアはあなたが黙っていることに気づいた。",
+      "status": "Machine"
+    },
+    {
+      "id": 371241070,
+      "src": "ce084858966f",
+      "ja": "クレメンタインはあなたが黙っていることに気づいた。",
+      "status": "Machine"
+    },
+    {
+      "id": 371241071,
+      "src": "b5dc0118c302",
+      "ja": "エレノアと抜け出すことを選んだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371241072,
+      "src": "cbc33df4c54a",
+      "ja": "朝を待ってトリップと行くことを選んだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371241073,
+      "src": "bebc5c0c8160",
+      "ja": "トリップはそれに気づいた。",
+      "status": "Machine"
+    },
+    {
+      "id": 371241074,
+      "src": "ad3044f29ee3",
+      "ja": "全員が、あなたが黙っていることに気づいた。",
+      "status": "Machine"
+    },
+    {
+      "id": 371241075,
+      "src": "4984feec1e35",
+      "ja": "ケイトはあなたが黙っていることに気づいた。",
+      "status": "Machine"
+    },
+    {
+      "id": 371241076,
+      "src": "53ce74b61b21",
+      "ja": "ケイトはそれに気づいた。",
+      "status": "Machine"
+    },
+    {
+      "id": 371241077,
+      "src": "198194997a50",
+      "ja": "ケイトの誘いを断った。",
+      "status": "Machine"
+    },
+    {
+      "id": 371241078,
+      "src": "6d72b8eabf40",
+      "ja": "ケイトの誘いに乗った。",
+      "status": "Machine"
+    },
+    {
+      "id": 371241079,
+      "src": "654df60eecda",
+      "ja": "コンラッドはそれに気づいた。",
+      "status": "Machine"
+    },
+    {
+      "id": 371241080,
+      "src": "91d123f820fc",
+      "ja": "全員がそれに気づいた。",
+      "status": "Machine"
+    },
+    {
+      "id": 371241081,
+      "src": "f319ecf4bdd4",
+      "ja": "本当のことを話した。",
+      "status": "Machine"
+    },
+    {
+      "id": 371241082,
+      "src": "34b4286c8b02",
+      "ja": "クレメンタインをかばった。",
+      "status": "Machine"
+    },
+    {
+      "id": 371241083,
+      "src": "05eec13dd040",
+      "ja": "彼女はあなたが黙っていることに気づいた。",
+      "status": "Machine"
+    },
+    {
+      "id": 371241084,
+      "src": "07238ed4885b",
+      "ja": "OKボタンで歩行モードと視点モードを切り替えよう。矢印で移動し、OKで調べよう。",
+      "status": "Machine"
+    }
+  ]
+}

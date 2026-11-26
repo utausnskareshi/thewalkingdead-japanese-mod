@@ -1,0 +1,1603 @@
+{
+  "schema": 1,
+  "set": "WalkingDead101",
+  "landb": "clementineyard_shawn_english.landb",
+  "entries": [
+    {
+      "id": 308318209,
+      "src": "08eb395c6c4b",
+      "ja": "{SurprisedA}{body-StandA}うわっ、マジかよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308318210,
+      "src": "b86c3cfd5dcf",
+      "ja": "{ThinkingA}{body-A}やあ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308318211,
+      "src": "8342ccbb91dd",
+      "ja": "{HappyB}立ち往生か、ショーン・グリーン？",
+      "status": "Machine"
+    },
+    {
+      "id": 308318212,
+      "src": "2d1b08feaae8",
+      "ja": "{NormalC}道を空けるのを手伝ってくれたら、{ThinkingA}あんたと娘さんをここから連れ出して、うちの農場まで乗せてくよ。{HappyA}あそこならもっと安全なはずさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308318213,
+      "src": "140f2b1f863c",
+      "ja": "{FearA}俺たちは敵じゃない。",
+      "status": "Machine"
+    },
+    {
+      "id": 308318214,
+      "src": "73c1d19a840d",
+      "ja": "{ConfusedA}まあね。{JoyB}ちょっと手を貸してくれる？",
+      "status": "Machine"
+    },
+    {
+      "id": 308318215,
+      "src": "7d99e4c685d0",
+      "ja": "{NormalC}俺はショーン。ショーン・グリーンだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308318216,
+      "src": "bb4cdc62f354",
+      "ja": "{HappyA}リーだ。この子はクレメンタイン。",
+      "status": "Machine"
+    },
+    {
+      "id": 308318217,
+      "src": "76db846c244a",
+      "ja": "{DisgustA}{body-C}脚を少し痛めてるが、{ThinkingA}やれるだけやってみよう。",
+      "status": "Machine"
+    },
+    {
+      "id": 308318218,
+      "src": "22c39557e02e",
+      "ja": "{SurprisedA}ふう、{NormalC}一瞬、{NormalA}あんたもそのおチビちゃんも、{ThinkingA}二人そろって俺たちをガブッとやる気かと思ったよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308318219,
+      "src": "d93b3082981e",
+      "ja": "わかった、そうしよう。",
+      "status": "Machine"
+    },
+    {
+      "id": 308318220,
+      "src": "b87308082aac",
+      "ja": "農場はどこにあるんだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 308318221,
+      "src": "840830927212",
+      "ja": "医者はいるのか？",
+      "status": "Machine"
+    },
+    {
+      "id": 308318222,
+      "src": "b6a6395a370a",
+      "ja": "俺の娘じゃない。",
+      "status": "Machine"
+    },
+    {
+      "id": 308318223,
+      "src": "fb196cb1786e",
+      "ja": "{HappyB}{body-B}わかった、そうしよう。",
+      "status": "Machine"
+    },
+    {
+      "id": 308318224,
+      "src": "fbe91a344f74",
+      "ja": "{ThinkingA}{body-B}農場はどこにあるんだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 308318225,
+      "src": "836a3130a00e",
+      "ja": "{SurpriseA}{body-C}医者か何かいるのか？",
+      "status": "Machine"
+    },
+    {
+      "id": 308318226,
+      "src": "df4dc0e5e2c3",
+      "ja": "{SadA}{body-B}この子は俺の娘じゃない。",
+      "status": "Machine"
+    },
+    {
+      "id": 308318227,
+      "src": "d0596014dc42",
+      "ja": "{SadB}まあ、アトランタはもうクソみたいな有様だしな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308318228,
+      "src": "2a4295c4e633",
+      "ja": "{HappyA}そいつはいい。",
+      "status": "Machine"
+    },
+    {
+      "id": 308318229,
+      "src": "8fa977a1ff16",
+      "ja": "{ConfusedA}ここはあんたの家かい？",
+      "status": "Machine"
+    },
+    {
+      "id": 308318230,
+      "src": "f3ec899232b0",
+      "ja": "{NormalC}{body-B}いや。{ThinkingA}住んでるのはここアトランタだが、{NormalD}家族はみんなメイコンの出なんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308318231,
+      "src": "6b9d3b79a6ff",
+      "ja": "{JoyB}農場はここから南の、メイコンへ行く途中にあるんだ。{NormalB}それでよければだけど。",
+      "status": "Machine"
+    },
+    {
+      "id": 308318232,
+      "src": "c588a247a9b7",
+      "ja": "{NormalB}{body-StandA}いいね。ここから南なんだけど、{SadA}それで大丈夫かな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308318233,
+      "src": "01a97763882f",
+      "ja": "{ThinkingB}それでいいかい、クレメンタイン？",
+      "status": "Machine"
+    },
+    {
+      "id": 308318234,
+      "src": "9df1e636469b",
+      "ja": "それでいいかい、クレメンタイン？",
+      "status": "Machine"
+    },
+    {
+      "id": 308318235,
+      "src": "167d805ba225",
+      "ja": "じゃあ、一緒に来るってことでいいね？",
+      "status": "Machine"
+    },
+    {
+      "id": 308318236,
+      "src": "a477d8a01742",
+      "ja": "{NormalC}{body-StandB}農場はここから南の、メイコンへ行く途中にあるんだ。{NormalA}それでよければだけど。",
+      "status": "Machine"
+    },
+    {
+      "id": 308318237,
+      "src": "3a1b5e31533c",
+      "ja": "ここ、あんたの家？",
+      "status": "Machine"
+    },
+    {
+      "id": 308318238,
+      "src": "f680c4a73053",
+      "ja": "いや。住んでるのはここアトランタだが、家族はみんなメイコンの出なんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308318239,
+      "src": "f3ec899232b0",
+      "ja": "{NormalC}{body-B}いや。{ThinkingA}住んでるのはここアトランタだが、{NormalD}家族はみんなメイコンの出なんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308318240,
+      "src": "2a4295c4e633",
+      "ja": "{HappyA}そいつはいい。",
+      "status": "Machine"
+    },
+    {
+      "id": 308318241,
+      "src": "8fa977a1ff16",
+      "ja": "{ConfusedA}ここはあんたの家かい？",
+      "status": "Machine"
+    },
+    {
+      "id": 308318242,
+      "src": "01a97763882f",
+      "ja": "{ThinkingB}それでいいかい、クレメンタイン？",
+      "status": "Machine"
+    },
+    {
+      "id": 308318243,
+      "src": "7cf0185cb073",
+      "ja": "{JoyA}じゃあ、一緒に来るってことでいいね？",
+      "status": "Machine"
+    },
+    {
+      "id": 308318244,
+      "src": "0c6b1e548d60",
+      "ja": "{HappyB}よし、わかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 308318245,
+      "src": "0250074c0279",
+      "ja": "{JoyA}親父なら手当てしてくれるよ。うちの農場はここから南の、{NormalC}メイコンのほうなんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308318246,
+      "src": "5a81e299d8bb",
+      "ja": "{NormalC}{body-StandXArmsA}親父がね。まあ、{NormalB}獣医なんだけど。{SurprisedA}といっても大型動物のだよ！\u3000{NormalA}だから犬とかじゃなくてさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308318247,
+      "src": "cbd696c5fd5f",
+      "ja": "{SurpriseA}{body-B}馬医者の親父さんが、{ThinkingA}人間を診るのを嫌がらないか？",
+      "status": "Machine"
+    },
+    {
+      "id": 308318248,
+      "src": "8fa977a1ff16",
+      "ja": "{ConfusedA}ここはあんたの家かい？",
+      "status": "Machine"
+    },
+    {
+      "id": 308318249,
+      "src": "f3ec899232b0",
+      "ja": "{NormalC}{body-B}いや。{ThinkingA}住んでるのはここアトランタだが、{NormalD}家族はみんなメイコンの出なんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308318250,
+      "src": "7cf0185cb073",
+      "ja": "{JoyA}じゃあ、一緒に来るってことでいいね？",
+      "status": "Machine"
+    },
+    {
+      "id": 308318251,
+      "src": "01a97763882f",
+      "ja": "{ThinkingB}それでいいかい、クレメンタイン？",
+      "status": "Machine"
+    },
+    {
+      "id": 308318252,
+      "src": "6837da93977c",
+      "ja": "{NormalC}{body-B}この家の人たちの子だ。{ThinkingA}裏庭で見つけたんだ。{SurpriseB}一人で生き延びてた。",
+      "status": "Machine"
+    },
+    {
+      "id": 308318253,
+      "src": "4d0ffb85a4c9",
+      "ja": "{ConfusedA}{body-StandXArmsA}じゃあ、誰の子なんだい？",
+      "status": "Machine"
+    },
+    {
+      "id": 308318254,
+      "src": "e073f41ba2ed",
+      "ja": "{SurprisedA}{body-StandC}ひでえな。{ConfusedA}あんたは近所の人か何か？",
+      "status": "Machine"
+    },
+    {
+      "id": 308318255,
+      "src": "f3ec899232b0",
+      "ja": "{NormalC}{body-B}いや。{ThinkingA}住んでるのはここアトランタだが、{NormalD}家族はみんなメイコンの出なんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308318256,
+      "src": "01a97763882f",
+      "ja": "{ThinkingB}それでいいかい、クレメンタイン？",
+      "status": "Machine"
+    },
+    {
+      "id": 308318257,
+      "src": "7cf0185cb073",
+      "ja": "{JoyA}じゃあ、一緒に来るってことでいいね？",
+      "status": "Machine"
+    },
+    {
+      "id": 308318258,
+      "src": "c42079d38a77",
+      "ja": "それなら都合がいい。",
+      "status": "Machine"
+    },
+    {
+      "id": 308318259,
+      "src": "bbd08b64672f",
+      "ja": "そっちに行くんなら、うちの農場は通り道だよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308318260,
+      "src": "7cf0185cb073",
+      "ja": "{JoyA}じゃあ、一緒に来るってことでいいね？",
+      "status": "Machine"
+    },
+    {
+      "id": 308318261,
+      "src": "8cbf0bc728cf",
+      "ja": "{NormalB}{body-StandA}よし、準備はいいかい？",
+      "status": "Machine"
+    },
+    {
+      "id": 308318262,
+      "src": "6fd132262158",
+      "ja": "{NormalC}{body-B}やろう。",
+      "status": "Machine"
+    },
+    {
+      "id": 308318263,
+      "src": "7d830ddabc7d",
+      "ja": "{NormalC}いち、にの、{MadA}さん！",
+      "status": "Machine"
+    },
+    {
+      "id": 308318264,
+      "src": "8f242aea652c",
+      "ja": "{NormalC}{body-F}君を一人にはしないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308318265,
+      "src": "14adc4bd8b9a",
+      "ja": "{ThinkingB}ああ、そうだな。俺と一緒においで。{HappyA}{body-B}それまでは俺が面倒を見るよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308318266,
+      "src": "e6e0c493c4fd",
+      "ja": "{SadA}最悪だよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308318267,
+      "src": "24871de9d504",
+      "ja": "{SurpriseA}{body-B}どうした？",
+      "status": "Machine"
+    },
+    {
+      "id": 308318268,
+      "src": "6088fded28c0",
+      "ja": "{ThinkingA}{body-HandOnWrist}わたし、ここにいたほうがいいのかな？",
+      "status": "Machine"
+    },
+    {
+      "id": 308318269,
+      "src": "caa6bde94adb",
+      "ja": "{AngryA}{body-A}ったくよお……",
+      "status": "Machine"
+    },
+    {
+      "id": 308318270,
+      "src": "56c879088692",
+      "ja": "{DisgustA}ちょっと走るたびに、また事故だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308318271,
+      "src": "49f1483bff99",
+      "ja": "{FearA}今夜はツリーハウスで寝たくない。でも、{FearA}ここを離れていいのかわからないの。{ThinkingA}パパとママが帰ってきたらどうしよう？",
+      "status": "Machine"
+    },
+    {
+      "id": 308318272,
+      "src": "10a6ed3f8697",
+      "ja": "{HappyA}{body-HandsOpen}じゃあ、パパとママを探しに行けるかな？",
+      "status": "Machine"
+    },
+    {
+      "id": 308318273,
+      "src": "58d439cfabef",
+      "ja": "{ThinkingB}だったら、じっとしてるわけにはいかないな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308318274,
+      "src": "71ce36c96c9a",
+      "ja": "{FearB}{Body-A}ここから逃げようとしてるのか？\u3000{NormalC}そうしたほうがいいよ。{FearA}化け物どもがそこら中にうじゃうじゃいやがる。{ThinkingA}こんなにヤバいところは、{NormalB}アトランタの中心街以来だよ。{AngryA}15マイルも手前のさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308318275,
+      "src": "fce3381d1a42",
+      "ja": "{NormalB}だろうね。",
+      "status": "Machine"
+    },
+    {
+      "id": 308318276,
+      "src": "14d1b408acd4",
+      "ja": "{Body-A}{FearC}うおっ、クソッ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308318277,
+      "src": "7d830ddabc7d",
+      "ja": "{NormalC}いち、にの、{MadA}さん！",
+      "status": "Machine"
+    },
+    {
+      "id": 308318278,
+      "src": "8cbf0bc728cf",
+      "ja": "{NormalB}{body-StandA}よし、準備はいいかい？",
+      "status": "Machine"
+    },
+    {
+      "id": 308318279,
+      "src": "6fd132262158",
+      "ja": "{NormalC}{body-B}やろう。",
+      "status": "Machine"
+    },
+    {
+      "id": 308318280,
+      "src": "56c879088692",
+      "ja": "{DisgustA}ちょっと走るたびに、また事故だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308318281,
+      "src": "e6e0c493c4fd",
+      "ja": "{SadA}最悪だよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308318282,
+      "src": "6088fded28c0",
+      "ja": "{ThinkingA}{body-HandOnWrist}わたし、ここにいたほうがいいのかな？",
+      "status": "Machine"
+    },
+    {
+      "id": 308318283,
+      "src": "10a6ed3f8697",
+      "ja": "{HappyA}{body-HandsOpen}じゃあ、パパとママを探しに行けるかな？",
+      "status": "Machine"
+    },
+    {
+      "id": 308318284,
+      "src": "49f1483bff99",
+      "ja": "{FearA}今夜はツリーハウスで寝たくない。でも、{FearA}ここを離れていいのかわからないの。{ThinkingA}パパとママが帰ってきたらどうしよう？",
+      "status": "Machine"
+    },
+    {
+      "id": 308318285,
+      "src": "caa6bde94adb",
+      "ja": "{AngryA}{body-A}ったくよお……",
+      "status": "Machine"
+    },
+    {
+      "id": 308318286,
+      "src": "14adc4bd8b9a",
+      "ja": "{ThinkingB}ああ、そうだな。俺と一緒においで。{HappyA}{body-B}それまでは俺が面倒を見るよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308318287,
+      "src": "8f242aea652c",
+      "ja": "{NormalC}{body-F}君を一人にはしないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308318288,
+      "src": "24871de9d504",
+      "ja": "{SurpriseA}{body-B}どうした？",
+      "status": "Machine"
+    },
+    {
+      "id": 308318289,
+      "src": "2d1b08feaae8",
+      "ja": "{NormalC}道を空けるのを手伝ってくれたら、{ThinkingA}あんたと娘さんをここから連れ出して、うちの農場まで乗せてくよ。{HappyA}あそこならもっと安全なはずさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308318290,
+      "src": "71ce36c96c9a",
+      "ja": "{FearB}{Body-A}ここから逃げようとしてるのか？\u3000{NormalC}そうしたほうがいいよ。{FearA}化け物どもがそこら中にうじゃうじゃいやがる。{ThinkingA}こんなにヤバいところは、{NormalB}アトランタの中心街以来だよ。{AngryA}15マイルも手前のさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308318291,
+      "src": "b86c3cfd5dcf",
+      "ja": "{ThinkingA}{body-A}やあ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308318292,
+      "src": "73c1d19a840d",
+      "ja": "{ConfusedA}まあね。{JoyB}ちょっと手を貸してくれる？",
+      "status": "Machine"
+    },
+    {
+      "id": 308318293,
+      "src": "bb4cdc62f354",
+      "ja": "{HappyA}リーだ。この子はクレメンタイン。",
+      "status": "Machine"
+    },
+    {
+      "id": 308318294,
+      "src": "fce3381d1a42",
+      "ja": "{NormalB}だろうね。",
+      "status": "Machine"
+    },
+    {
+      "id": 308318295,
+      "src": "22c39557e02e",
+      "ja": "{SurprisedA}ふう、{NormalC}一瞬、{NormalA}あんたもそのおチビちゃんも、{ThinkingA}二人そろって俺たちをガブッとやる気かと思ったよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308318296,
+      "src": "8342ccbb91dd",
+      "ja": "{HappyB}立ち往生か、ショーン・グリーン？",
+      "status": "Machine"
+    },
+    {
+      "id": 308318297,
+      "src": "7d99e4c685d0",
+      "ja": "{NormalC}俺はショーン。ショーン・グリーンだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308318298,
+      "src": "76db846c244a",
+      "ja": "{DisgustA}{body-C}脚を少し痛めてるが、{ThinkingA}やれるだけやってみよう。",
+      "status": "Machine"
+    },
+    {
+      "id": 308318299,
+      "src": "58d439cfabef",
+      "ja": "{ThinkingB}だったら、じっとしてるわけにはいかないな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308318300,
+      "src": "14d1b408acd4",
+      "ja": "{Body-A}{FearC}うおっ、クソッ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308318301,
+      "src": "d93b3082981e",
+      "ja": "わかった、そうしよう。",
+      "status": "Machine"
+    },
+    {
+      "id": 308318302,
+      "src": "fb196cb1786e",
+      "ja": "{HappyB}{body-B}わかった、そうしよう。",
+      "status": "Machine"
+    },
+    {
+      "id": 308318303,
+      "src": "f3ec899232b0",
+      "ja": "{NormalC}{body-B}いや。{ThinkingA}住んでるのはここアトランタだが、{NormalD}家族はみんなメイコンの出なんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308318304,
+      "src": "01a97763882f",
+      "ja": "{ThinkingB}それでいいかい、クレメンタイン？",
+      "status": "Machine"
+    },
+    {
+      "id": 308318305,
+      "src": "c588a247a9b7",
+      "ja": "{NormalB}{body-StandA}いいね。ここから南なんだけど、{SadA}それで大丈夫かな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308318306,
+      "src": "6b9d3b79a6ff",
+      "ja": "{JoyB}農場はここから南の、メイコンへ行く途中にあるんだ。{NormalB}それでよければだけど。",
+      "status": "Machine"
+    },
+    {
+      "id": 308318307,
+      "src": "8fa977a1ff16",
+      "ja": "{ConfusedA}ここはあんたの家かい？",
+      "status": "Machine"
+    },
+    {
+      "id": 308318308,
+      "src": "d0596014dc42",
+      "ja": "{SadB}まあ、アトランタはもうクソみたいな有様だしな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308318309,
+      "src": "2a4295c4e633",
+      "ja": "{HappyA}そいつはいい。",
+      "status": "Machine"
+    },
+    {
+      "id": 308318310,
+      "src": "b87308082aac",
+      "ja": "農場はどこにあるんだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 308318311,
+      "src": "fbe91a344f74",
+      "ja": "{ThinkingA}{body-B}農場はどこにあるんだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 308318312,
+      "src": "f3ec899232b0",
+      "ja": "{NormalC}{body-B}いや。{ThinkingA}住んでるのはここアトランタだが、{NormalD}家族はみんなメイコンの出なんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308318313,
+      "src": "2a4295c4e633",
+      "ja": "{HappyA}そいつはいい。",
+      "status": "Machine"
+    },
+    {
+      "id": 308318314,
+      "src": "8fa977a1ff16",
+      "ja": "{ConfusedA}ここはあんたの家かい？",
+      "status": "Machine"
+    },
+    {
+      "id": 308318315,
+      "src": "01a97763882f",
+      "ja": "{ThinkingB}それでいいかい、クレメンタイン？",
+      "status": "Machine"
+    },
+    {
+      "id": 308318316,
+      "src": "7cf0185cb073",
+      "ja": "{JoyA}じゃあ、一緒に来るってことでいいね？",
+      "status": "Machine"
+    },
+    {
+      "id": 308318317,
+      "src": "a477d8a01742",
+      "ja": "{NormalC}{body-StandB}農場はここから南の、メイコンへ行く途中にあるんだ。{NormalA}それでよければだけど。",
+      "status": "Machine"
+    },
+    {
+      "id": 308318318,
+      "src": "840830927212",
+      "ja": "医者はいるのか？",
+      "status": "Machine"
+    },
+    {
+      "id": 308318319,
+      "src": "836a3130a00e",
+      "ja": "{SurpriseA}{body-C}医者か何かいるのか？",
+      "status": "Machine"
+    },
+    {
+      "id": 308318320,
+      "src": "7cf0185cb073",
+      "ja": "{JoyA}じゃあ、一緒に来るってことでいいね？",
+      "status": "Machine"
+    },
+    {
+      "id": 308318321,
+      "src": "cbd696c5fd5f",
+      "ja": "{SurpriseA}{body-B}馬医者の親父さんが、{ThinkingA}人間を診るのを嫌がらないか？",
+      "status": "Machine"
+    },
+    {
+      "id": 308318322,
+      "src": "0c6b1e548d60",
+      "ja": "{HappyB}よし、わかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 308318323,
+      "src": "01a97763882f",
+      "ja": "{ThinkingB}それでいいかい、クレメンタイン？",
+      "status": "Machine"
+    },
+    {
+      "id": 308318324,
+      "src": "f3ec899232b0",
+      "ja": "{NormalC}{body-B}いや。{ThinkingA}住んでるのはここアトランタだが、{NormalD}家族はみんなメイコンの出なんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308318325,
+      "src": "0250074c0279",
+      "ja": "{JoyA}親父なら手当てしてくれるよ。うちの農場はここから南の、{NormalC}メイコンのほうなんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308318326,
+      "src": "8fa977a1ff16",
+      "ja": "{ConfusedA}ここはあんたの家かい？",
+      "status": "Machine"
+    },
+    {
+      "id": 308318327,
+      "src": "5a81e299d8bb",
+      "ja": "{NormalC}{body-StandXArmsA}親父がね。まあ、{NormalB}獣医なんだけど。{SurprisedA}といっても大型動物のだよ！\u3000{NormalA}だから犬とかじゃなくてさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308318328,
+      "src": "b6a6395a370a",
+      "ja": "俺の娘じゃない。",
+      "status": "Machine"
+    },
+    {
+      "id": 308318329,
+      "src": "df4dc0e5e2c3",
+      "ja": "{SadA}{body-B}この子は俺の娘じゃない。",
+      "status": "Machine"
+    },
+    {
+      "id": 308318330,
+      "src": "bbd08b64672f",
+      "ja": "そっちに行くんなら、うちの農場は通り道だよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308318331,
+      "src": "4d0ffb85a4c9",
+      "ja": "{ConfusedA}{body-StandXArmsA}じゃあ、誰の子なんだい？",
+      "status": "Machine"
+    },
+    {
+      "id": 308318332,
+      "src": "f3ec899232b0",
+      "ja": "{NormalC}{body-B}いや。{ThinkingA}住んでるのはここアトランタだが、{NormalD}家族はみんなメイコンの出なんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308318333,
+      "src": "c42079d38a77",
+      "ja": "それなら都合がいい。",
+      "status": "Machine"
+    },
+    {
+      "id": 308318334,
+      "src": "7cf0185cb073",
+      "ja": "{JoyA}じゃあ、一緒に来るってことでいいね？",
+      "status": "Machine"
+    },
+    {
+      "id": 308318335,
+      "src": "e073f41ba2ed",
+      "ja": "{SurprisedA}{body-StandC}ひでえな。{ConfusedA}あんたは近所の人か何か？",
+      "status": "Machine"
+    },
+    {
+      "id": 308318336,
+      "src": "01a97763882f",
+      "ja": "{ThinkingB}それでいいかい、クレメンタイン？",
+      "status": "Machine"
+    },
+    {
+      "id": 308318337,
+      "src": "6837da93977c",
+      "ja": "{NormalC}{body-B}この家の人たちの子だ。{ThinkingA}裏庭で見つけたんだ。{SurpriseB}一人で生き延びてた。",
+      "status": "Machine"
+    },
+    {
+      "id": 308318338,
+      "src": "a4103d34a91d",
+      "ja": "{FearA}危害を加えるつもりはない。",
+      "status": "Machine"
+    },
+    {
+      "id": 308318339,
+      "src": "dafb1e2c23bf",
+      "ja": "{HappyA}{Body-B}やあ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308318340,
+      "src": "caa6bde94adb",
+      "ja": "{AngryA}{body-A}ったくよお……",
+      "status": "Machine"
+    },
+    {
+      "id": 308318341,
+      "src": "56c879088692",
+      "ja": "{DisgustA}ちょっと走るたびに、また事故だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308318342,
+      "src": "10a6ed3f8697",
+      "ja": "{HappyA}{body-HandsOpen}じゃあ、パパとママを探しに行けるかな？",
+      "status": "Machine"
+    },
+    {
+      "id": 308318343,
+      "src": "6088fded28c0",
+      "ja": "{ThinkingA}{body-HandOnWrist}わたし、ここにいたほうがいいのかな？",
+      "status": "Machine"
+    },
+    {
+      "id": 308318344,
+      "src": "49f1483bff99",
+      "ja": "{FearA}今夜はツリーハウスで寝たくない。でも、{FearA}ここを離れていいのかわからないの。{ThinkingA}パパとママが帰ってきたらどうしよう？",
+      "status": "Machine"
+    },
+    {
+      "id": 308318345,
+      "src": "24871de9d504",
+      "ja": "{SurpriseA}{body-B}どうした？",
+      "status": "Machine"
+    },
+    {
+      "id": 308318346,
+      "src": "8f242aea652c",
+      "ja": "{NormalC}{body-F}君を一人にはしないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308318347,
+      "src": "14adc4bd8b9a",
+      "ja": "{ThinkingB}ああ、そうだな。俺と一緒においで。{HappyA}{body-B}それまでは俺が面倒を見るよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308318348,
+      "src": "e6e0c493c4fd",
+      "ja": "{SadA}最悪だよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308318349,
+      "src": "6e89f09bad6e",
+      "ja": "{SadA}外に出たくない。",
+      "status": "Machine"
+    },
+    {
+      "id": 308318350,
+      "src": "d045f25669d2",
+      "ja": "{ThinkingA}どうしたんだい？",
+      "status": "Machine"
+    },
+    {
+      "id": 308318351,
+      "src": "45de82a269dd",
+      "ja": "なら、ここにいるといい。",
+      "status": "Machine"
+    },
+    {
+      "id": 308318352,
+      "src": "38f3c18b616d",
+      "ja": "おいで、大丈夫だよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308318353,
+      "src": "c83ad920ee1e",
+      "ja": "化け物がそこら中にいる。",
+      "status": "Machine"
+    },
+    {
+      "id": 308318355,
+      "src": "c6cf98c42c37",
+      "ja": "おいで、大丈夫だよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308318357,
+      "src": "f5da28c8dbce",
+      "ja": "{FearA}さあ、おいで。",
+      "status": "Machine"
+    },
+    {
+      "id": 308318358,
+      "src": "7f2f9505ef56",
+      "ja": "{ThinkingB}行こう、大丈夫だから。",
+      "status": "Machine"
+    },
+    {
+      "id": 308318359,
+      "src": "b054160501b4",
+      "ja": "{ThinkingB}俺はこの子の父親じゃない。俺は……",
+      "status": "Machine"
+    },
+    {
+      "id": 308318360,
+      "src": "919a2c9c38ee",
+      "ja": "……この子のベビーシッターだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308318362,
+      "src": "2363f04cf75f",
+      "ja": "……近所の者だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308318363,
+      "src": "5426cc255d8c",
+      "ja": "……ただの他人だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308318364,
+      "src": "ca2a736ea533",
+      "ja": "{HappyA}{Body-F}……この子のベビーシッターだ。{FearA}",
+      "status": "Machine"
+    },
+    {
+      "id": 308318365,
+      "src": "603fd4b650c4",
+      "ja": "{ThinkingA}この子の両親は、町を離れてるんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308318366,
+      "src": "3c2b2a7a5144",
+      "ja": "どこから来たってわけでもないんだが、途中でこの子が一人でいるのを見つけてね。",
+      "status": "Machine"
+    },
+    {
+      "id": 308318367,
+      "src": "52f541c538f6",
+      "ja": "……ただの通りすがりだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308318368,
+      "src": "d5f16dce0d57",
+      "ja": "{Body-F}{NormalC}……近所の者だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308318369,
+      "src": "9b23d443db0b",
+      "ja": "{NormalB}{Body-F}……ただの他人だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308318370,
+      "src": "f7f5a74106fa",
+      "ja": "{ThinkingA}この子、一人なのか？",
+      "status": "Machine"
+    },
+    {
+      "id": 308318371,
+      "src": "603fd4b650c4",
+      "ja": "{ThinkingA}この子の両親は、町を離れてるんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308318372,
+      "src": "ff018069835c",
+      "ja": "{ThinkingB}{Body-A}こんな開けたところにいちゃまずい。",
+      "status": "Machine"
+    },
+    {
+      "id": 308318373,
+      "src": "b6c77137aa33",
+      "ja": "{Body-A}{ThinkingA}さっぱりだよ。{FearA}じゃあ、あんたもあいつらを見たんだな？",
+      "status": "Machine"
+    },
+    {
+      "id": 308318374,
+      "src": "1ba79b62a823",
+      "ja": "{DisgustA}まあ、そうとも言えるな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308318375,
+      "src": "b21a16153189",
+      "ja": "{ThinkingA}{Body-F}リーだ。この子は{NormalC}クレメンタイン。",
+      "status": "Machine"
+    },
+    {
+      "id": 308318376,
+      "src": "1cb96b9fc9d7",
+      "ja": "{Body-A}{ThinkingA}……親切な通りすがり？",
+      "status": "Machine"
+    },
+    {
+      "id": 308318377,
+      "src": "3b863015e835",
+      "ja": "{Body-F}{FearB}一体何が起きてるのか、わかるか？",
+      "status": "Machine"
+    },
+    {
+      "id": 308318378,
+      "src": "fb67e9468276",
+      "ja": "{body-F}{NormalC}ああ、親切な通りすがりだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308318379,
+      "src": "4c7af29dd445",
+      "ja": "{ThinkingA}ああ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308318380,
+      "src": "72726f6a4fa5",
+      "ja": "{ThinkingB}{Body-A}ただの他人？",
+      "status": "Machine"
+    },
+    {
+      "id": 308318381,
+      "src": "2f7996eac53e",
+      "ja": "{SadA}わたし……",
+      "status": "Machine"
+    },
+    {
+      "id": 308318383,
+      "src": "08ccc239112e",
+      "ja": "{Body-F}{ThinkingA}君はどうしたい？",
+      "status": "Machine"
+    },
+    {
+      "id": 308318384,
+      "src": "e024cd027041",
+      "ja": "{Body-A}{ThinkingA}そろそろ行こう。{FearA}一か所に長居するのはまずい。",
+      "status": "Machine"
+    },
+    {
+      "id": 308318385,
+      "src": "4b050cd4c889",
+      "ja": "{SurprisedA}クソったれ！\u3000{FearD}ここから逃げないと！",
+      "status": "Machine"
+    },
+    {
+      "id": 308318386,
+      "src": "f8abbce7d5af",
+      "ja": "{AngryB}押せ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308318389,
+      "src": "39298866cedc",
+      "ja": "{Body-A}{FearA}気づかれた！\u3000{FearB}押し続けろ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308318393,
+      "src": "a9143b8e6be4",
+      "ja": "{Body-A}{FearC}乗れ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308318394,
+      "src": "163a546cb816",
+      "ja": "{SurprisedA}{Body-A}ベビーシッターとしちゃ、{HappyA}親からチップをもらってもいいくらいだね。",
+      "status": "Machine"
+    },
+    {
+      "id": 308318395,
+      "src": "d677fc45cda1",
+      "ja": "さっきの連中に、知り合いはいたかい？",
+      "status": "Machine"
+    },
+    {
+      "id": 308318396,
+      "src": "7597ce9e0763",
+      "ja": "なんで俺が？",
+      "status": "Machine"
+    },
+    {
+      "id": 308318397,
+      "src": "34aac140404e",
+      "ja": "{FearA}{Body-A}さっきの連中も、ご近所さんだったのかい？",
+      "status": "Machine"
+    },
+    {
+      "id": 308318398,
+      "src": "99852f5f280d",
+      "ja": "{SurprisedA}{Body-A}「ただの他人」にしちゃ、{HappyA}今日はずいぶん{HappyB}大勢の命を救ったじゃないか。",
+      "status": "Machine"
+    },
+    {
+      "id": 308318399,
+      "src": "a9863a5be0d4",
+      "ja": "{SurprisedA}{Body-A}あいつら？\u3000{ThinkingB}あれは親切な通りすがりじゃないね。",
+      "status": "Machine"
+    },
+    {
+      "id": 308318400,
+      "src": "4fca3ec479b7",
+      "ja": "化け物を見なかったか？\u3000ついさっき、そいつらの一匹に仲間のチェットがやられたんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308318401,
+      "src": "9ed272862369",
+      "ja": "ミッチェル巡査だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308318402,
+      "src": "fef3be4ff0c5",
+      "ja": "俺はショーン、ショーン・グリーンだ。こっちはアンドレ――",
+      "status": "Machine"
+    },
+    {
+      "id": 308318403,
+      "src": "38178a20b470",
+      "ja": "いや。",
+      "status": "Machine"
+    },
+    {
+      "id": 308318404,
+      "src": "b1825b6b794c",
+      "ja": "森でたくさん。",
+      "status": "Machine"
+    },
+    {
+      "id": 308318405,
+      "src": "3874c3ceb0ab",
+      "ja": "中に女の子が一人。",
+      "status": "Machine"
+    },
+    {
+      "id": 308318406,
+      "src": "20ace04fac63",
+      "ja": "［黙っている］",
+      "status": "Machine"
+    },
+    {
+      "id": 308318407,
+      "src": "4c704eab92e0",
+      "ja": "だが、噛まれちゃいないな？",
+      "status": "Machine"
+    },
+    {
+      "id": 308318408,
+      "src": "47d7fc62d56d",
+      "ja": "いや、しばらく見てない。",
+      "status": "Machine"
+    },
+    {
+      "id": 308318409,
+      "src": "f24cba4c20ad",
+      "ja": "ああ、脚をな。かなりひどく痛めてる。",
+      "status": "Machine"
+    },
+    {
+      "id": 308318410,
+      "src": "6b02a23732ab",
+      "ja": "ああ、それは絶対にない。",
+      "status": "Machine"
+    },
+    {
+      "id": 308318411,
+      "src": "b4920b8df9be",
+      "ja": "こりゃひでえ、ざっくりやっちまったな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308318412,
+      "src": "c16b5f94db05",
+      "ja": "森でたくさん見たが、それはしばらく前の話だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308318413,
+      "src": "30f1231cebb1",
+      "ja": "ああ、俺たちが探してる奴は、まだこの辺りにいる。",
+      "status": "Machine"
+    },
+    {
+      "id": 308318414,
+      "src": "b2ea3a3bec18",
+      "ja": "うわっ、クソッ！\u3000脚をずいぶんひどくケガしてるじゃないか。",
+      "status": "Machine"
+    },
+    {
+      "id": 308318415,
+      "src": "2e5ce68cea78",
+      "ja": "あの家の中で、女の子を一人見ただけだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308318416,
+      "src": "413094380ed6",
+      "ja": "いや、そいつじゃない。",
+      "status": "Machine"
+    },
+    {
+      "id": 308318417,
+      "src": "e816dbe610b0",
+      "ja": "なら、「見てない」ってことにしとくか……",
+      "status": "Machine"
+    },
+    {
+      "id": 308318418,
+      "src": "b2ea3a3bec18",
+      "ja": "うわっ、クソッ！\u3000脚をずいぶんひどくケガしてるじゃないか。",
+      "status": "Machine"
+    },
+    {
+      "id": 308318419,
+      "src": "b2ea3a3bec18",
+      "ja": "うわっ、クソッ！\u3000脚をずいぶんひどくケガしてるじゃないか。",
+      "status": "Machine"
+    },
+    {
+      "id": 308318420,
+      "src": "d6766c154bee",
+      "ja": "なあ、仲間をやった奴を探すのを手伝ってくれたら、あんたと娘さんを親父の農場まで送ってくよ。あそこなら安全だし、親父ならその脚も治せるはずさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308318421,
+      "src": "b054160501b4",
+      "ja": "{ThinkingB}俺はこの子の父親じゃない。俺は……",
+      "status": "Machine"
+    },
+    {
+      "id": 308318422,
+      "src": "919a2c9c38ee",
+      "ja": "……この子のベビーシッターだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308318423,
+      "src": "603fd4b650c4",
+      "ja": "{ThinkingA}この子の両親は、町を離れてるんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308318424,
+      "src": "ca2a736ea533",
+      "ja": "{HappyA}{Body-F}……この子のベビーシッターだ。{FearA}",
+      "status": "Machine"
+    },
+    {
+      "id": 308318425,
+      "src": "2363f04cf75f",
+      "ja": "……近所の者だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308318426,
+      "src": "d5f16dce0d57",
+      "ja": "{Body-F}{NormalC}……近所の者だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308318427,
+      "src": "603fd4b650c4",
+      "ja": "{ThinkingA}この子の両親は、町を離れてるんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308318428,
+      "src": "5426cc255d8c",
+      "ja": "……ただの他人だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308318429,
+      "src": "9b23d443db0b",
+      "ja": "{NormalB}{Body-F}……ただの他人だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308318430,
+      "src": "f7f5a74106fa",
+      "ja": "{ThinkingA}この子、一人なのか？",
+      "status": "Machine"
+    },
+    {
+      "id": 308318431,
+      "src": "72726f6a4fa5",
+      "ja": "{ThinkingB}{Body-A}ただの他人？",
+      "status": "Machine"
+    },
+    {
+      "id": 308318432,
+      "src": "4c7af29dd445",
+      "ja": "{ThinkingA}ああ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308318433,
+      "src": "fb67e9468276",
+      "ja": "{body-F}{NormalC}ああ、親切な通りすがりだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308318434,
+      "src": "1cb96b9fc9d7",
+      "ja": "{Body-A}{ThinkingA}……親切な通りすがり？",
+      "status": "Machine"
+    },
+    {
+      "id": 308318435,
+      "src": "20ace04fac63",
+      "ja": "［黙っている］",
+      "status": "Machine"
+    },
+    {
+      "id": 308318436,
+      "src": "e259e8cbb7ad",
+      "ja": "あれは……チェットだ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308318437,
+      "src": "120117ef683a",
+      "ja": "あんたが誰だか知らんが、さっさと行くぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308318438,
+      "src": "53752309d39d",
+      "ja": "うわっ、クソッ！！",
+      "status": "Machine"
+    },
+    {
+      "id": 308318439,
+      "src": "adcea9276d19",
+      "ja": "行くぞ！\u3000俺の車に乗れ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308318440,
+      "src": "e6ede75672e1",
+      "ja": "俺たちはただ――",
+      "status": "Machine"
+    },
+    {
+      "id": 308318441,
+      "src": "64db8c5cb274",
+      "ja": "行け！",
+      "status": "Machine"
+    },
+    {
+      "id": 308318442,
+      "src": "238195edcb8d",
+      "ja": "{Body-Handships}{SadA}この調子じゃ、いつまでたっても母ちゃんのとこに帰れねえよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308318443,
+      "src": "578f73cfb8ae",
+      "ja": "{AngryA}今夜はキャセロールの日なのにさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308318444,
+      "src": "20ace04fac63",
+      "ja": "［黙っている］",
+      "status": "Machine"
+    },
+    {
+      "id": 308318445,
+      "src": "6fed536b8829",
+      "ja": "わからない……",
+      "status": "Machine"
+    },
+    {
+      "id": 308318446,
+      "src": "aef738a16fcc",
+      "ja": "帰ってこないよ。行こう。",
+      "status": "Machine"
+    },
+    {
+      "id": 308318447,
+      "src": "f5580842ba07",
+      "ja": "君を一人にはしないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308318448,
+      "src": "0f169a3ed5c2",
+      "ja": "{body-F}{SadA}帰ってはこないよ。{NormalC}行ったほうがいい。",
+      "status": "Machine"
+    },
+    {
+      "id": 308318449,
+      "src": "5eed2ddbe50d",
+      "ja": "{SadA}君を一人にはしないよ、いいね？{Body-B}",
+      "status": "Machine"
+    },
+    {
+      "id": 308318450,
+      "src": "e455bc050c72",
+      "ja": "{body-handonwrist}{SadA}じゃあ、パパとママが見つけてくれるよね？",
+      "status": "Machine"
+    },
+    {
+      "id": 308318451,
+      "src": "785bd6cd5804",
+      "ja": "{sadA}{body-handonwrist}近くの安全なところに行こう。{ThinkingA}ね？",
+      "status": "Machine"
+    },
+    {
+      "id": 308318452,
+      "src": "b926ff8ccca0",
+      "ja": "{HappyA}{body-F}いい考えだ。{Body-B}",
+      "status": "Machine"
+    },
+    {
+      "id": 308318453,
+      "src": "756fb37c452d",
+      "ja": "{body-handonwrist}{SadA}わたしもわからない。",
+      "status": "Machine"
+    },
+    {
+      "id": 308318454,
+      "src": "76c2561819ec",
+      "ja": "{body-F}{ThinkingA}わからない……",
+      "status": "Machine"
+    },
+    {
+      "id": 308318455,
+      "src": "b926ff8ccca0",
+      "ja": "{HappyA}{body-F}いい考えだ。{Body-B}",
+      "status": "Machine"
+    },
+    {
+      "id": 308318456,
+      "src": "785bd6cd5804",
+      "ja": "{sadA}{body-handonwrist}近くの安全なところに行こう。{ThinkingA}ね？",
+      "status": "Machine"
+    },
+    {
+      "id": 308318457,
+      "src": "b926ff8ccca0",
+      "ja": "{HappyA}{body-F}いい考えだ。{Body-B}",
+      "status": "Machine"
+    },
+    {
+      "id": 308318458,
+      "src": "66a108f195b2",
+      "ja": "{body-handonwrist}{SadA}パパとママが見つけてくれるまで、リーと一緒にいればいいんだね。",
+      "status": "Machine"
+    },
+    {
+      "id": 308318459,
+      "src": "b926ff8ccca0",
+      "ja": "{HappyA}{body-F}いい考えだ。{Body-B}",
+      "status": "Machine"
+    },
+    {
+      "id": 308318460,
+      "src": "2600fd5363f6",
+      "ja": "{Body-A}{FearB}食わないでくれ！！！",
+      "status": "Machine"
+    },
+    {
+      "id": 308318461,
+      "src": "6dfa836af59e",
+      "ja": "{Body-A}{SadA}その、{ThinkingA}やらないでくれてありがとな。{HappyA}俺たちを食うのをさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308318462,
+      "src": "5abff00c28a3",
+      "ja": "何をしてるんだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 308318463,
+      "src": "dc9593f26a5f",
+      "ja": "何が起きてるんだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 308318464,
+      "src": "b34b4582a28b",
+      "ja": "助けを探してる。",
+      "status": "Machine"
+    },
+    {
+      "id": 308318465,
+      "src": "032c5a009ac6",
+      "ja": "{ThinkingA}{Body-A}家に帰ろうとしてるんだ。{fearA}この辺りはひどいことになってるからさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308318466,
+      "src": "6cf18cc48e83",
+      "ja": "{Body-F}何をしてるんだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 308318467,
+      "src": "f89a54b5b81b",
+      "ja": "{Body-F}助けが要るんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308318468,
+      "src": "71ce36c96c9a",
+      "ja": "{FearB}{Body-A}ここから逃げようとしてるのか？\u3000{NormalC}そうしたほうがいいよ。{FearA}化け物どもがそこら中にうじゃうじゃいやがる。{ThinkingA}こんなにヤバいところは、{NormalB}アトランタの中心街以来だよ。{AngryA}15マイルも手前のさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308318469,
+      "src": "1824999c6021",
+      "ja": "{HappyA}{Body-A}俺はチェット。",
+      "status": "Machine"
+    },
+    {
+      "id": 308318470,
+      "src": "a6595e2664c5",
+      "ja": "{Body-A}{SurprisedA}怪物どもが来る！\u3000{FearB}逃げなきゃ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308318471,
+      "src": "3580359ab522",
+      "ja": "{FearA}リー、早く！\u3000{FearB}行くぞ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308318472,
+      "src": "a5cdf07dbbc1",
+      "ja": "車",
+      "status": "Machine"
+    },
+    {
+      "id": 308318473,
+      "src": "731ce7ed8089",
+      "ja": "押す",
+      "status": "Machine"
+    },
+    {
+      "id": 308318474,
+      "src": "b926ff8ccca0",
+      "ja": "{HappyA}{body-F}いい考えだ。{Body-B}",
+      "status": "Machine"
+    },
+    {
+      "id": 308318475,
+      "src": "66a108f195b2",
+      "ja": "{body-handonwrist}{SadA}パパとママが見つけてくれるまで、リーと一緒にいればいいんだね。",
+      "status": "Machine"
+    },
+    {
+      "id": 308318476,
+      "src": "6dfa836af59e",
+      "ja": "{Body-A}{SadA}その、{ThinkingA}やらないでくれてありがとな。{HappyA}俺たちを食うのをさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308318477,
+      "src": "fb67e9468276",
+      "ja": "{body-F}{NormalC}ああ、親切な通りすがりだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308318478,
+      "src": "1cb96b9fc9d7",
+      "ja": "{Body-A}{ThinkingA}……親切な通りすがり？",
+      "status": "Machine"
+    },
+    {
+      "id": 308318479,
+      "src": "26b83994dca8",
+      "ja": "待つ",
+      "status": "Machine"
+    },
+    {
+      "id": 308318480,
+      "src": "b2ea3a3bec18",
+      "ja": "うわっ、クソッ！\u3000脚をずいぶんひどくケガしてるじゃないか。",
+      "status": "Machine"
+    },
+    {
+      "id": 308318481,
+      "src": "e816dbe610b0",
+      "ja": "なら、「見てない」ってことにしとくか……",
+      "status": "Machine"
+    },
+    {
+      "id": 308318482,
+      "src": "1cb96b9fc9d7",
+      "ja": "{Body-A}{ThinkingA}……親切な通りすがり？",
+      "status": "Machine"
+    },
+    {
+      "id": 308318483,
+      "src": "fb67e9468276",
+      "ja": "{body-F}{NormalC}ああ、親切な通りすがりだ。",
+      "status": "Machine"
+    }
+  ]
+}

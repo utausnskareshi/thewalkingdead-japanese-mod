@@ -1,0 +1,1951 @@
+{
+  "schema": 1,
+  "set": "WalkingDead402",
+  "landb": "env_dormroom_act1_english.landb",
+  "entries": [
+    {
+      "id": 396541955,
+      "src": "b18b728fd5b4",
+      "ja": "マーロンの自業自得だよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396541956,
+      "src": "125a7b12183a",
+      "ja": "あれは間違ってた。",
+      "status": "Machine"
+    },
+    {
+      "id": 396541957,
+      "src": "8779c3283fd5",
+      "ja": "ルイが言いすぎたんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396541958,
+      "src": "f780cf16b1af",
+      "ja": "あれは正当だった。",
+      "status": "Machine"
+    },
+    {
+      "id": 396541959,
+      "src": "e266777c293d",
+      "ja": "あれは人殺しだよ、AJ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396541962,
+      "src": "b79b1a5dc063",
+      "ja": "怪物なんかじゃないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396541963,
+      "src": "e8544628b173",
+      "ja": "わたしが守るから。",
+      "status": "Machine"
+    },
+    {
+      "id": 396541966,
+      "src": "553b982b9133",
+      "ja": "くたばれ、ルイ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396541970,
+      "src": "c5041e339645",
+      "ja": "AJはそんなことしない。",
+      "status": "Machine"
+    },
+    {
+      "id": 396541971,
+      "src": "c06c92348226",
+      "ja": "許されることもあるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396541972,
+      "src": "25d02aff231d",
+      "ja": "みんな甘すぎるんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396541973,
+      "src": "5ac6debfeef8",
+      "ja": "みんなに証明しよう。",
+      "status": "Machine"
+    },
+    {
+      "id": 396541974,
+      "src": "a298204163bb",
+      "ja": "怖がられるのも悪くない。",
+      "status": "Machine"
+    },
+    {
+      "id": 396541977,
+      "src": "908d12e4ca70",
+      "ja": "よくそんなこと聞けるね。",
+      "status": "Machine"
+    },
+    {
+      "id": 396541978,
+      "src": "593ce4fcbb94",
+      "ja": "苦しみを終わらせたの。",
+      "status": "Machine"
+    },
+    {
+      "id": 396541979,
+      "src": "712bc2b65cb4",
+      "ja": "わたし、間違えたんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396541980,
+      "src": "131d96e8cdd7",
+      "ja": "わたしには、できなかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 396541985,
+      "src": "36d562167da7",
+      "ja": "［ミッチの武器を取り上げる］",
+      "status": "Machine"
+    },
+    {
+      "id": 396541986,
+      "src": "f33eeb700135",
+      "ja": "でないと、この子が撃つよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396541987,
+      "src": "ddeb1f05c130",
+      "ja": "これ以上、殺し合っちゃだめ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396541997,
+      "src": "ecf31c31c583",
+      "ja": "新しい決まりを作らなきゃ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396541998,
+      "src": "0fe6eec53954",
+      "ja": "昔のことは関係ない。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542000,
+      "src": "defe273ac651",
+      "ja": "{body-StandA}{NormalA}コーヒー、いれてきたよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542005,
+      "src": "5bbb24607b30",
+      "ja": "{SadA}ルイの声、聞こえたんだ。それに……ぼくのこと、なんて呼んだかも。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542006,
+      "src": "c7e22b951c6a",
+      "ja": "{SternA}ぼくって、人殺しなの？",
+      "status": "Machine"
+    },
+    {
+      "id": 396542008,
+      "src": "3c30c910f373",
+      "ja": "ゆうべの、マーロンのことで？",
+      "status": "Machine"
+    },
+    {
+      "id": 396542009,
+      "src": "7b0fe4f31487",
+      "ja": "{body-Tense}{FearA}なんてこった！",
+      "status": "Machine"
+    },
+    {
+      "id": 396542011,
+      "src": "2bbee079f9b0",
+      "ja": "{Intensity-High}{FearA}{body-Tense}クソッ！",
+      "status": "Machine"
+    },
+    {
+      "id": 396542012,
+      "src": "32e47c7bcc39",
+      "ja": "{FearA}お前、撃ったのか。{AngryA}死んでる。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542013,
+      "src": "f7de614b8138",
+      "ja": "{body-Tense}{Intensity-Medium}{AngryA}マーロンは、あいつは――もう降参してた。{SadA}君の勝ちだったろ！",
+      "status": "Machine"
+    },
+    {
+      "id": 396542015,
+      "src": "21324ab2bb5e",
+      "ja": "{body-Tense}{AngryA}{Intensity-Medium}マーロンに約束したよな！\u3000{SadA}やり直すのを{FaceAccent}手伝うって言ったじゃないか！",
+      "status": "Machine"
+    },
+    {
+      "id": 396542019,
+      "src": "287f1e3f6c2c",
+      "ja": "{Intensity-High}{body-Tense}{SadA}クソッ、{FaceAccent}{FearA}この子に一体何を教えてきたんだ！？",
+      "status": "Machine"
+    },
+    {
+      "id": 396542020,
+      "src": "6b83bfd89379",
+      "ja": "{Intensity-Medium}{AngryA}{body-Tense}君は、マーロンを{SadA}降参させた。あいつがどれだけボロボロだったか、見ただろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542021,
+      "src": "9850426778d6",
+      "ja": "{Intensity-Medium}{body-Tense}{AngryA}君は、ただ――ただ{FaceAccent}{Intensity-High}{SadA}突っ立ってたんだ、AJが……",
+      "status": "Machine"
+    },
+    {
+      "id": 396542023,
+      "src": "b922fde1493f",
+      "ja": "{body-StandA}ルイが、ぼくのこと人殺しって言った。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542026,
+      "src": "fb85aad3e731",
+      "ja": "{Intensity-Low}{AngryA}{body-Sit}ルイは怖かったんだよ。{FearA}それに、すごく傷ついてた。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542027,
+      "src": "a902d28d7efb",
+      "ja": "{body-StandA}ぼく、ルイを傷つけてないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542028,
+      "src": "e0b4fcc66b87",
+      "ja": "{Intensity-Low}{WorryA}ううん、悲しかったってこと。{AngryA}でも、AJにあんなこと言うべきじゃなかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542030,
+      "src": "b2303b70ce3e",
+      "ja": "{Intensity-Low}{WorryA}{body-Sit}いい？\u3000AJは正しいことをした。{AngryA}そうするしか{FaceAccent}なかったんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542032,
+      "src": "4ce917f366e0",
+      "ja": "{Intensity-Low}{AngryA}マーロンは{FaceAccent}怪物だった。{ThinkA}ルイはまだわかってないけど、そのうちわかるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542034,
+      "src": "4330817170b3",
+      "ja": "{body-StandA}クレム？",
+      "status": "Machine"
+    },
+    {
+      "id": 396542036,
+      "src": "b7e1b5b239ba",
+      "ja": "マーロン、ずっと嘘ついてた。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542041,
+      "src": "d502c9b0d11e",
+      "ja": "でも……でも、悪いものは殺さなきゃいけないんでしょ。怪物とか？",
+      "status": "Machine"
+    },
+    {
+      "id": 396542042,
+      "src": "2da7b9bd492a",
+      "ja": "{Intensity-Medium}{AngryA}人は、ときどき{FearA}悪いことをする。マーロンみたいに。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542045,
+      "src": "fb34355dbc32",
+      "ja": "{Intensity-Low}{AngryA}もう{WorryA}危険じゃない相手を殺したら、{AngryA}それは{FaceAccent}人殺しなの。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542050,
+      "src": "5725416e14c3",
+      "ja": "{body-Sit}{Intensity-Low}{ThinkA}ルイが間違ってる。{FearA}あれは{FaceAccent}{AngryA}正当だった。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542052,
+      "src": "2bf32748b7e6",
+      "ja": "{body-StandA}{ConfusedA}正当？",
+      "status": "Machine"
+    },
+    {
+      "id": 396542053,
+      "src": "d0383549fc95",
+      "ja": "{AngryA}そうするだけの、ちゃんとした理由があったってこと。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542056,
+      "src": "885893122e33",
+      "ja": "{ConfusedA}{body-StandA}ぼくは、{FaceAccent}正当だった。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542062,
+      "src": "be58135e2cb2",
+      "ja": "{body-Sit}{ThinkA}聞くのは、つらいと思う。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542064,
+      "src": "a92e59187227",
+      "ja": "{body-StandA}{ConfusedA}相手が悪い人でも？",
+      "status": "Machine"
+    },
+    {
+      "id": 396542065,
+      "src": "8b63bf91aee8",
+      "ja": "{AngryA}それでも。あれは間違ってた。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542068,
+      "src": "199b18233c69",
+      "ja": "{Intensity-High}{body-Tense}{AngryA}下がって！\u3000全員！",
+      "status": "Machine"
+    },
+    {
+      "id": 396542071,
+      "src": "31cde9b66974",
+      "ja": "{Intensity-Medium}{body-Tense}{AngryA}その子を連れて、中に入って。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542081,
+      "src": "874c68c01733",
+      "ja": "{AngryA}{Intensity-Medium}{body-Tense}AJを連れて、中に入って。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542083,
+      "src": "298c06d56f2b",
+      "ja": "{AngryA}俺たちも、そのうち撃たれるのか？",
+      "status": "Machine"
+    },
+    {
+      "id": 396542084,
+      "src": "e3c83525a72f",
+      "ja": "{AngryA}次に誰かが、この坊主の気に入らないことをしたらどうなる？",
+      "status": "Machine"
+    },
+    {
+      "id": 396542085,
+      "src": "0bdd666a4da5",
+      "ja": "{body-Tense}{Intensity-Medium}{AngryA}へえ、このまま{FaceAccent}寮に帰すってのか！？{BodyAccent}",
+      "status": "Machine"
+    },
+    {
+      "id": 396542086,
+      "src": "e0f138373c40",
+      "ja": "{Intensity-Low}{body-Tense}{AngryA}ほら、行こう。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542087,
+      "src": "a5d4288fd56c",
+      "ja": "マーロンはわたしたちを殺そうとした！",
+      "status": "Machine"
+    },
+    {
+      "id": 396542088,
+      "src": "bc9b4ac75e19",
+      "ja": "{Intensity-High}{body-Tense}{ShoutAngryA}先に始めたのは{BodyAccent}マーロンだよ！\u3000{ShoutFearA}ブロディを{FaceAccent}殺して、{ShoutAngryA}わたしまで{FaceAccent}殺そうとした！",
+      "status": "Machine"
+    },
+    {
+      "id": 396542092,
+      "src": "26ec3060d640",
+      "ja": "{Intensity-Medium}{body-Tense}{FearA}やるべきこと、だって？",
+      "status": "Machine"
+    },
+    {
+      "id": 396542093,
+      "src": "7c54356cd1d4",
+      "ja": "{Intensity-High}{AngryA}クソッ、マーロンの{BodyAccent}{FearA}頭をぶち抜くことなんか、なかっただろ！\u3000{AngryA}もう{FaceAccent}終わってたんだ！",
+      "status": "Machine"
+    },
+    {
+      "id": 396542095,
+      "src": "784c158464b6",
+      "ja": "{body-Tense}{Intensity-High}{AngryA}ううん、AJはそんなことしない！\u3000{FearA}あんたたちを傷つけたりなんて、絶対しない！",
+      "status": "Machine"
+    },
+    {
+      "id": 396542098,
+      "src": "257e27cf9cc9",
+      "ja": "{Intensity-High}{body-Tense}{AngryA}くたばれ、ルイ！",
+      "status": "Machine"
+    },
+    {
+      "id": 396542105,
+      "src": "7c54356cd1d4",
+      "ja": "{Intensity-High}{AngryA}クソッ、マーロンの{BodyAccent}{FearA}頭をぶち抜くことなんか、なかっただろ！\u3000{AngryA}もう{FaceAccent}終わってたんだ！",
+      "status": "Machine"
+    },
+    {
+      "id": 396542106,
+      "src": "5c91d375ac65",
+      "ja": "{Intensity-Medium}{body-Tense}{AngryA}そんなふうじゃなかったでしょ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542107,
+      "src": "537f025b401b",
+      "ja": "{Intensity-Medium}{body-Tense}{FaceAccent}{AngryA}まさにそのとおりだったんだよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 396542108,
+      "src": "2fe0c861fbcd",
+      "ja": "{Intensity-High}{AngryA}もう{FaceAccent}終わってたんだ。この{BodyAccent}撃ちたがり坊主が{FaceAccent}ひっくり返すまではな！",
+      "status": "Machine"
+    },
+    {
+      "id": 396542109,
+      "src": "793dbcc79b0c",
+      "ja": "{Intensity-Low}{body-Tense}{WorryA}行こう。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542111,
+      "src": "9fbc905909d7",
+      "ja": "{body-StandA}{SadA}クレム？",
+      "status": "Machine"
+    },
+    {
+      "id": 396542112,
+      "src": "826f87b1c01f",
+      "ja": "{SadA}ぼくが人殺しなら、ぼくも死んじゃうの？",
+      "status": "Machine"
+    },
+    {
+      "id": 396542113,
+      "src": "118fe21e15a7",
+      "ja": "{body-Sit}{FearA}{FaceAccent}え？\u3000{WorryA}そんなことないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542114,
+      "src": "3b2b12d52598",
+      "ja": "{SadA}だって、人殺しって{AngryA}{FaceAccent}怪物みたいなものでしょ。だから……",
+      "status": "Machine"
+    },
+    {
+      "id": 396542115,
+      "src": "148ae1a573e1",
+      "ja": "{AngryA}怪物がどうなるか、{PoutA}ぼく知ってるもん。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542116,
+      "src": "d418fa807538",
+      "ja": "{FearA}{body-Sit}{Intensity-Low}AJ、怪物なんかじゃないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542118,
+      "src": "bfc5494042cc",
+      "ja": "{body-StandA}{PoutA}みんなは、そう思ってる。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542119,
+      "src": "cf29694d8982",
+      "ja": "{SadA}そう思われたくないのに。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542125,
+      "src": "3e89685e8a82",
+      "ja": "{body-StandA}{ConfusedA}怪物でも、中には？\u3000{SadA}全部じゃないの？",
+      "status": "Machine"
+    },
+    {
+      "id": 396542129,
+      "src": "361115fe5a17",
+      "ja": "{PoutA}難しそう。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542130,
+      "src": "25e9b85da607",
+      "ja": "{AngryA}難しいよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542133,
+      "src": "43b0f7adcecb",
+      "ja": "{body-Sit}{FearA}AJには、悪いことなんて何も起こさせない。{AngryA}絶対に。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542134,
+      "src": "00b3b0e31ab7",
+      "ja": "{body-StandA}{SadA}約束する？",
+      "status": "Machine"
+    },
+    {
+      "id": 396542135,
+      "src": "a00758948e87",
+      "ja": "{HappyA}指切りげんまん――",
+      "status": "Machine"
+    },
+    {
+      "id": 396542136,
+      "src": "eda2d84bfaf9",
+      "ja": "{HappyA}嘘ついたら針千本、飛ーばす？",
+      "status": "Machine"
+    },
+    {
+      "id": 396542137,
+      "src": "083a52b27509",
+      "ja": "{ThinkA}だいたい{FaceAccent}{HappyA}合ってる。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542139,
+      "src": "d4ea62caebf2",
+      "ja": "{body-StandA}{PoutA}いいよ。{AngryA}ぼく、死なないかも。{SadA}生きられるかも。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542142,
+      "src": "0b1ef1e6db36",
+      "ja": "{Intensity-Low}{body-Sit}{AngryA}わたしたちで何とかしよう。{NormalA}AJと、わたしで。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542143,
+      "src": "3a01657b6275",
+      "ja": "{HappyA}みんなとも、きっと仲直りできるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542144,
+      "src": "c39f72e72e0d",
+      "ja": "{AngryA}{Intensity-Medium}ぼくのこと、{FaceAccent}怪物なんて呼ばせない。{SadA}みんな、ぼくを{FaceAccent}怖がってた。{AngryA}悪いのはマーロンなのに。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542147,
+      "src": "6e3f1f31b391",
+      "ja": "{Intensity-High}{AngryC}ぼく、{FaceAccent}怖くなんかない！",
+      "status": "Machine"
+    },
+    {
+      "id": 396542148,
+      "src": "491249886a7a",
+      "ja": "{body-Sit}{Intensity-Low}{ThinkA}ここの子たちは、旅をしながら生きてきたわけじゃない。わたしたちみたいにはね。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542149,
+      "src": "a566d6c5a9e5",
+      "ja": "{AngryA}{FaceAccent}本当に生き延びるってことが、どういうものか知らないんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542150,
+      "src": "6374bce5d01e",
+      "ja": "{body-StandA}{AngryA}じゃあ、誰かが教えてあげなきゃ。{SadA}{ThinkA}みんなが知らないのは、{FaceAccent}ぼくのせいじゃないもん。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542157,
+      "src": "450ae99e4f32",
+      "ja": "{AngryA}わかってる。{FaceAccent}やってみよう。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542159,
+      "src": "8b89d98179f1",
+      "ja": "{Intensity-Medium}{AngryA}{body-StandA}ぼく、怪物……怪物みたいなことは、してない。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542160,
+      "src": "7f1df77858fc",
+      "ja": "{AngryC}ぼくは、{FaceAccent}怪物を止めたんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542173,
+      "src": "3c4a75fde09e",
+      "ja": "{body-StandA}{AngryA}みんなに、間違ってるって言うよ。{ThinkA}誰かが{NormalA}説明してあげれば、わかってくれる。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542175,
+      "src": "86c680215a76",
+      "ja": "{HappyA}クレムが、ぼくに説明してくれるみたいに。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542181,
+      "src": "9af911e382b9",
+      "ja": "{NormalA}わたしたちが謝ることなんて、{FaceAccent}何もない。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542182,
+      "src": "1c344a10ca74",
+      "ja": "{HappyA}わたしを、{FaceAccent}それにみんなを、{ThinkA}怪物から救ったんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542183,
+      "src": "38352976377a",
+      "ja": "{WorryA}みんなもわかってくれる。{ThinkA}{FaceAccent}わからせるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542185,
+      "src": "45c2dc8956ad",
+      "ja": "{SadA}{body-Underlying ADV}お願いだよ、{FaceAccent}誰か手を貸して！",
+      "status": "Machine"
+    },
+    {
+      "id": 396542188,
+      "src": "8a891f4219a4",
+      "ja": "{body-Underlying ADV}{AngryA}車の事故から助けてやったのに、{FaceAccent}お前ら、あいつを殺しやがったのか！？",
+      "status": "Machine"
+    },
+    {
+      "id": 396542190,
+      "src": "584e273e602c",
+      "ja": "{Intensity-Medium}{AngryA}{body-Tense}下がって、ミッチ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542192,
+      "src": "ffac1f1e8ae7",
+      "ja": "{body-Underlying ADV}{AngryA}下・が・{FaceAccent}っ・て。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542193,
+      "src": "e61ccf6ad8f5",
+      "ja": "{AngryA}でなきゃ、{FaceAccent}何だよ？",
+      "status": "Machine"
+    },
+    {
+      "id": 396542205,
+      "src": "4486f8805b4c",
+      "ja": "{Intensity-Medium}{body-Tense}{AngryA}今夜はもう、{FearA}十分{FaceAccent}人が死んだでしょ？",
+      "status": "Machine"
+    },
+    {
+      "id": 396542220,
+      "src": "857e6b8629d7",
+      "ja": "{NormalA}ねえ。どうしたの？",
+      "status": "Machine"
+    },
+    {
+      "id": 396542221,
+      "src": "8c979b825d5b",
+      "ja": "{SternA}クレムは、{FaceAccent}たくさん人を殺してきたよね。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542222,
+      "src": "d5b00dc5c200",
+      "ja": "{AngryA}リーを撃ったのは、{FaceAccent}人殺しだったの？",
+      "status": "Machine"
+    },
+    {
+      "id": 396542229,
+      "src": "0ad34de2c9e6",
+      "ja": "{ShockA}{body-Sit}{Intensity-Medium}えっ？{FearA}",
+      "status": "Machine"
+    },
+    {
+      "id": 396542230,
+      "src": "f4be1dd71007",
+      "ja": "{ConfusedA}手錠でつながれてたって言ってたよね。{AngryA}危険じゃなかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542231,
+      "src": "1389ebd7017b",
+      "ja": "{AngryA}じゃあ、人殺しをしたってことだよね。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542232,
+      "src": "402ee1909648",
+      "ja": "{body-Sit}{Intensity-Low}{FearA}リーを殺したのは、{SadA}{FaceAccent}大好きだったからだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542236,
+      "src": "85d2962583b0",
+      "ja": "{body-SitGround}{SadA}クレム、大好きだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542239,
+      "src": "330224490589",
+      "ja": "{body-Sit}{Intensity-Low}{FearA}わたしには、できなかった。{SadA}リーは、大切すぎたから。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542241,
+      "src": "eadc651c6c41",
+      "ja": "{body-Sit}{Intensity-Medium}{AngryA}よくそんなこと聞けるね。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542242,
+      "src": "470ac2cd8544",
+      "ja": "{Intensity-Medium}{AngryC}AJがしたこととは、{FaceAccent}全然{AngryA}話が違うの。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542244,
+      "src": "b072a57b1c8b",
+      "ja": "{body-SitGround}{SurpriseA}ごめんなさい。{SadA}怒らせるつもりなんて、全然なかったんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542246,
+      "src": "ada5d30be5ab",
+      "ja": "{body-Sit}{Intensity-Low}{AngryA}ああするしかなかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542247,
+      "src": "69e48fa6560b",
+      "ja": "{body-SitGround}{PoutA}ごめんって言ったじゃん。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542248,
+      "src": "4bb4649f5c3d",
+      "ja": "{SadA}仕方なかったの。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542249,
+      "src": "41ef7187ce91",
+      "ja": "{ConfusedA}う、うん。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542251,
+      "src": "a1ce11269836",
+      "ja": "{Intensity-Low}{body-Sit}{AngryA}わたし……今でも{FearA}リーの声が聞こえる。{FaceAccent}撃つなって{AngryA}言う声が。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542252,
+      "src": "69e48fa6560b",
+      "ja": "{body-SitGround}{PoutA}ごめんって言ったじゃん。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542253,
+      "src": "063d98950c13",
+      "ja": "{SadA}今でも、ときどき聞こえるの。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542260,
+      "src": "28124bf90596",
+      "ja": "{body-Sit}{Intensity-Low}{FearA}リーは、わたしに撃ってほしくなかった。{AngryA}撃ったら、わたしが一生{FaceAccent}変わってしまうって。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542262,
+      "src": "29204e07bd15",
+      "ja": "{body-SitGround}{ThinkA}リーは、怪物になったんだね。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542263,
+      "src": "7a084a462691",
+      "ja": "{ConfusedA}撃てばよかったって思う？",
+      "status": "Machine"
+    },
+    {
+      "id": 396542264,
+      "src": "349d3e8f5e39",
+      "ja": "{SadA}うん。毎日ね。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542265,
+      "src": "3b8ed795bcaf",
+      "ja": "{body-SitGround}{ConfusedA}クレム？",
+      "status": "Machine"
+    },
+    {
+      "id": 396542294,
+      "src": "73747a244f87",
+      "ja": "ヴァイオレットが、お葬式だから呼んできてって。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542298,
+      "src": "1902bf733b71",
+      "ja": "{NormalA}これ、持ってきたんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542307,
+      "src": "c82e3d9c0388",
+      "ja": "{body-SitGround}{ConfusedA}それ、何？",
+      "status": "Machine"
+    },
+    {
+      "id": 396542308,
+      "src": "6510c609f772",
+      "ja": "{body-StandA}{NormalA}マーロンとブロディにあげる絵だよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542310,
+      "src": "361c4237092d",
+      "ja": "{NormalA}二人が欲しがってた物を描いたんだ。{HappyA}お墓に置いてあげるの。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542311,
+      "src": "bcad1de37a6b",
+      "ja": "{SternA}そんなの要らないよ。{AngryA}死んでるんだから。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542312,
+      "src": "34bbdc13d01c",
+      "ja": "AJ、失礼でしょ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542313,
+      "src": "e8ad8a6b583a",
+      "ja": "すてきだね、テン。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542314,
+      "src": "6ce4e6254041",
+      "ja": "時間の無駄だよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542317,
+      "src": "fc11eedf609d",
+      "ja": "{body-Sit}{Intensity-Low}{AngryA}失礼でしょ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542319,
+      "src": "d792df586907",
+      "ja": "{SternA}ごめん。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542320,
+      "src": "4eab657b1bd5",
+      "ja": "{AngryA}{body-StandA}いいよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542324,
+      "src": "0168baf1dd15",
+      "ja": "{body-StandA}{ThinkA}{SadA}{FaceAccent}どこにいても、見てくれたらいいなって思ったんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542325,
+      "src": "e39e0aabad7c",
+      "ja": "{body-Sit}{HappyA}{Intensity-Low}すてきな考えだね、テン。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542326,
+      "src": "5b1ab0adb2e1",
+      "ja": "{HappyA}{Intensity-Low}お墓に置いたら、きっとすごくきれいだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542327,
+      "src": "05647fe42a8a",
+      "ja": "{HappyA}{body-StandA}ありがとう。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542330,
+      "src": "6fb133900382",
+      "ja": "{body-SitGround}{ConfusedA}でも、テンが描いたって、わかんないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542333,
+      "src": "8d52bf92893f",
+      "ja": "{body-SitGround}{AngryA}ううん、消防士はいい人だもん。ぼくは{FaceAccent}人殺し。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542340,
+      "src": "d1545493ccb1",
+      "ja": "{NormalA}そういう決まりなんだ。{ThinkA}え、えっと、決まりだった。前は。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542341,
+      "src": "0dec8a689e76",
+      "ja": "{body-Sit}{Intensity-Low}{ThinkA}じゃあ、裁判所を探してきてよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542342,
+      "src": "e54bafc3bdb0",
+      "ja": "{body-SitGround}{ConfusedA}それ、何？",
+      "status": "Machine"
+    },
+    {
+      "id": 396542345,
+      "src": "5f0544fe31b0",
+      "ja": "{body-StandA}{NormalA}裁判をするところだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542346,
+      "src": "b9f7fcffe5ad",
+      "ja": "{ThinkA}裁判官の前に出て――",
+      "status": "Machine"
+    },
+    {
+      "id": 396542347,
+      "src": "ea93f940f073",
+      "ja": "{AngryA}裁判官なんて、もういないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542348,
+      "src": "1b54ed87f431",
+      "ja": "{SadA}そうかもしれないね。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542350,
+      "src": "89e39385bfaa",
+      "ja": "{body-Sit}{Intensity-Low}{ThinkA}昔のことは、もう関係ない。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542351,
+      "src": "cf368130242f",
+      "ja": "{AngryA}あの世界は、{FaceAccent}もうなくなったの。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542352,
+      "src": "5aee24adba50",
+      "ja": "{body-StandA}{ThinkA}そういう考え方って、悲しいね。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542353,
+      "src": "008752843392",
+      "ja": "{body-SitGround}{AngryA}クレムは悲しくなんかないよ。賢いんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542358,
+      "src": "9f8214953d23",
+      "ja": "{body-StandA}{NormalA}昔は、いろんな決まりがあったんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542359,
+      "src": "fdcd716508ab",
+      "ja": "{AngryA}誰が無実で、誰が有罪かとか。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542360,
+      "src": "66a8151ad667",
+      "ja": "{ThinkA}複雑だったんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542361,
+      "src": "dda8305cd561",
+      "ja": "{body-SitGround}{ConfusedA}それ、違うと思う。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542362,
+      "src": "d4a08cd2caa4",
+      "ja": "{AngryA}作り話でしょ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542363,
+      "src": "d0549e6ece48",
+      "ja": "{body-StandA}{AngryA}作ってないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542365,
+      "src": "8b4b386b239f",
+      "ja": "{PoutA}ぼく、人殺しで間違いないと思う。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542372,
+      "src": "554f3c75aa84",
+      "ja": "{Intensity-Low}{body-Sit}{ThinkA}きっと{body-StandA}{FearA}つらいよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542373,
+      "src": "2886818fff65",
+      "ja": "{FearA}みんな、つらい気持ちでいると思う。{NormalA}わたしたちも気にかけてるって、ちゃんと見せなきゃ。いい？",
+      "status": "Machine"
+    },
+    {
+      "id": 396542374,
+      "src": "d3321285e570",
+      "ja": "{SadA}{body-SitGround}うん。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542378,
+      "src": "5c1332ae267e",
+      "ja": "{AngryA}あれは正当だった。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542382,
+      "src": "749d9ede1955",
+      "ja": "お願い、教えて。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542384,
+      "src": "205f71abdada",
+      "ja": "{body-StandA}ぼくが人殺しなら、ぼく……知っとかなきゃ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542385,
+      "src": "c78ee6e7d5e9",
+      "ja": "{body-StandA}でしょ？",
+      "status": "Machine"
+    },
+    {
+      "id": 396542387,
+      "src": "50aa9668a296",
+      "ja": "そしたら……そしたら、ならないようにできるし、それか……",
+      "status": "Machine"
+    },
+    {
+      "id": 396542388,
+      "src": "f1cf0451b785",
+      "ja": "わかんない。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542389,
+      "src": "f72fbc0fd32c",
+      "ja": "{body-StandA}{SadA}ぼく、人殺しなんだ。クレムは{AngryA}言いたくないだけでしょ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542392,
+      "src": "2ad6e4808609",
+      "ja": "{AngryA}人殺し。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542393,
+      "src": "88e93f5abf82",
+      "ja": "{body-Tense}{FearA}く、薬なら取ってこられるよ。保健室から。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542394,
+      "src": "787dd99cb8af",
+      "ja": "{body-Tense}{FearA}死んでんだよ！\u3000あのガキが頭を吹っ飛ばしたんだ！",
+      "status": "Machine"
+    },
+    {
+      "id": 396542395,
+      "src": "4c2343336510",
+      "ja": "{Intensity-Medium}{body-Tense}{FearA}そんな……！",
+      "status": "Machine"
+    },
+    {
+      "id": 396542396,
+      "src": "522dc82b4488",
+      "ja": "{body-StandA}{NormalA}準備はいい？",
+      "status": "Machine"
+    },
+    {
+      "id": 396542397,
+      "src": "634064487b30",
+      "ja": "{ThinkA}台所にあったんだ。{ConfusedA}テンが、使っていいって。{SternA}{FaceAccent}盗んでないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542401,
+      "src": "885893122e33",
+      "ja": "{ConfusedA}{body-StandA}ぼくは、{FaceAccent}正当だった。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542408,
+      "src": "abd7c2015d7c",
+      "ja": "{body-StandA}{SadA}これから、どうするの？",
+      "status": "Machine"
+    },
+    {
+      "id": 396542409,
+      "src": "4b7621880e90",
+      "ja": "{AngryA}こいつは{BodyAccent}俺の{FaceAccent}友達を殺したんだぞ、クソッ！",
+      "status": "Machine"
+    },
+    {
+      "id": 396542410,
+      "src": "82f1beda715d",
+      "ja": "{WorryA}あれは――{AngryA}マーロンが{FaceAccent}脅してきたんだよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 396542411,
+      "src": "f95c4529a26a",
+      "ja": "{body-Tense}{AngryA}{FaceAccent}{Intensity-High}{BodyAccent}先に銃を向けたのはAJだろ！",
+      "status": "Machine"
+    },
+    {
+      "id": 396542420,
+      "src": "d7cd2e2754c6",
+      "ja": "{ThinkA}{body-SitGround}もう行くの？",
+      "status": "Machine"
+    },
+    {
+      "id": 396542421,
+      "src": "c42e5768bec2",
+      "ja": "{body-StandA}{NormalA}もうすぐね。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542427,
+      "src": "e1a41433ea51",
+      "ja": "{body-Sit}{FearA}わかってる。{ThinkA}あとは、みんなに証明するだけ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542447,
+      "src": "5daf7762d7ef",
+      "ja": "{body-Tense}{Intensity-Medium}{AngryA}この前{BodyAccent}わたしに{ThinkA}武器を向けた奴は、{AngryA}{FaceAccent}死んだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542448,
+      "src": "be4dcfafa6f8",
+      "ja": "{AngryA}あいつと同じ目にあいたくなかったら、とっとと失せろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542449,
+      "src": "57bdc5ce8475",
+      "ja": "{AngryA}{FaceAccent}ブロディに、{FaceAccent}マーロン。{WorryA}これ以上、{AngryA}殺し合っちゃだめ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542452,
+      "src": "e70032ea59f7",
+      "ja": "{AngryA}お前ら二人とも、クソくらえだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542455,
+      "src": "1943fbc07f36",
+      "ja": "じゃあ、次は誰だ？\u3000アシムか？\u3000ウィリーか？",
+      "status": "Machine"
+    },
+    {
+      "id": 396542456,
+      "src": "f0c15e0bfc93",
+      "ja": "{AngryA}俺のことも、そいつに殺させる気か？",
+      "status": "Machine"
+    },
+    {
+      "id": 396542458,
+      "src": "18b3f00d4e4f",
+      "ja": "{ThinkA}{body-StandA}お湯に入れるだけだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542460,
+      "src": "0937eb6fd12f",
+      "ja": "{HappyA}そっか。ありがと。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542463,
+      "src": "20e76559a0b7",
+      "ja": "{body-SitGround}{ConfusedA}友達のリーを殺したのは、人殺しだったんだよね？",
+      "status": "Machine"
+    },
+    {
+      "id": 396542464,
+      "src": "e3dfa0b8ad3d",
+      "ja": "{body-SitGround}{ConfusedA}友達のリーを殺したのは、怪物だったから？",
+      "status": "Machine"
+    },
+    {
+      "id": 396542466,
+      "src": "ceb972464893",
+      "ja": "{body-SitGround}{ConfusedA}友達のリーは怪物になったって、言ってたよね。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542467,
+      "src": "01649c4f3617",
+      "ja": "{AngryA}なんで止めなかったの？",
+      "status": "Machine"
+    },
+    {
+      "id": 396542468,
+      "src": "ceb972464893",
+      "ja": "{body-SitGround}{ConfusedA}友達のリーは怪物になったって、言ってたよね。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542470,
+      "src": "cbe7401765a5",
+      "ja": "{AngryA}でも、殺さなかった。{PoutA}{FaceAccent}危険じゃなかったから。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542475,
+      "src": "a00b1c40b1e8",
+      "ja": "{WorryA}苦しませたくなかったの。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542476,
+      "src": "e8c11807e2af",
+      "ja": "{body-SitGround}{ConfusedA}なんで苦しむの？\u3000死んじゃうのに。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542477,
+      "src": "372022b53e03",
+      "ja": "{FearA}ウォーカーになるところだった。リーを、{FaceAccent}そんなふうにしたくなかったの。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542479,
+      "src": "84a233e9ae59",
+      "ja": "{AngryA}それをするのが、{SadA}わたしじゃなければ{FaceAccent}よかったのに。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542480,
+      "src": "cf8a4277c9ff",
+      "ja": "{SadA}{Intensity-Low}{body-Sit}わたしも、大好きだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542484,
+      "src": "668b1d00fe1e",
+      "ja": "{body-Sit}{FearA}{Intensity-Low}本当？",
+      "status": "Machine"
+    },
+    {
+      "id": 396542485,
+      "src": "ed779a2bc76c",
+      "ja": "{NormalA}前は、もっとやってたんだ。{SadA}そのうち、やらなくなった。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542486,
+      "src": "13006c23b82f",
+      "ja": "でも、やるのが正しい気がする。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542487,
+      "src": "bddb3fe15cba",
+      "ja": "{body-SitGround}{PoutA}……おはよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542488,
+      "src": "abff4790ed90",
+      "ja": "{ThinkA}ぼくに？",
+      "status": "Machine"
+    },
+    {
+      "id": 396542489,
+      "src": "35b6ecd5f494",
+      "ja": "{ThinkA}みんなピリピリしてるから、{NormalA}怖がってるんじゃないかと思って。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542490,
+      "src": "1212af87d530",
+      "ja": "{AngryA}でも、ゆうべの君は勇敢だった。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542491,
+      "src": "d65572ec32c5",
+      "ja": "{AngryA}消防士みたいに。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542493,
+      "src": "9d8a5a9273db",
+      "ja": "{body-Sit}{Intensity-Low}{FearA}AJの言うとおりだよ。マーロンとブロディは、{AngryA}もう絵を見られないんだから。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542498,
+      "src": "ef87659b75f6",
+      "ja": "{body-StandA}{AngryA}死んじゃったからって、忘れなくてもいいんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542499,
+      "src": "8da8ef8f5b2a",
+      "ja": "{ThinkA}お墓に何か置いてあげられる。{HappyA}いつも思ってるよって、伝えられるんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542500,
+      "src": "2ad9ba34d719",
+      "ja": "{body-StandA}{AngryA}ううん、違うよ。{NormalA}まずは裁判をしなきゃ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542501,
+      "src": "438d2905b5b5",
+      "ja": "{ThinkA}そういうのは、法廷で決めるんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542502,
+      "src": "ca337d5cc06b",
+      "ja": "{Intensity-Low}{ThinkA}{body-StandA}お葬式の間は、それ、ここに置いていったほうがいいよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542503,
+      "src": "8eeb662c4923",
+      "ja": "{body-StandA}{NormalA}消防士で遊んでね。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542504,
+      "src": "8eb7730a5693",
+      "ja": "{body-SitGround}{HappyA}あとで一緒に遊べる？",
+      "status": "Machine"
+    },
+    {
+      "id": 396542506,
+      "src": "936bff74f770",
+      "ja": "{body-StandA}{SadA}消防士、本当に要らないの？",
+      "status": "Machine"
+    },
+    {
+      "id": 396542507,
+      "src": "4ab921b84107",
+      "ja": "{body-SitGround}{PoutA}テンが持ってて。{FaceAccent}{SternA}テンは消防士みたいに、いい人だから。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542508,
+      "src": "0879a7b7d245",
+      "ja": "{PoutA}でも、あとで遊べるかな？\u3000一緒に？",
+      "status": "Machine"
+    },
+    {
+      "id": 396542514,
+      "src": "3de309222d80",
+      "ja": "{SadA}じゃあ、外でね。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542515,
+      "src": "e19b64d25000",
+      "ja": "{Intensity-Low}{body-Sit}{FearA}きっと{body-StandA}最悪だね。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542517,
+      "src": "78d4654a4471",
+      "ja": "{ThinkA}みんな、マーロンとブロディのことをいろいろ言うと思う。{AngryA}本当のことも、そうじゃないことも。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542518,
+      "src": "e66f4f09120b",
+      "ja": "{body-SitGround}{AngryA}わかった。{PoutA}がんばる。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542522,
+      "src": "0bc9cac04cb6",
+      "ja": "枯れかけてる。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542523,
+      "src": "5b67a036b217",
+      "ja": "水をあげたら、生き返るよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542524,
+      "src": "2758acb91d26",
+      "ja": "ううん、それでも枯れちゃうの。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542525,
+      "src": "b356a126e431",
+      "ja": "そっか。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542526,
+      "src": "cf1ba0021ee3",
+      "ja": "摘んで部屋に持ってきたら、何日かしかもたないんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542530,
+      "src": "11eb9a7ceea4",
+      "ja": "並べると、いい感じだね。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542531,
+      "src": "8b8f478b9f06",
+      "ja": "テンの絵のほうがいいと思う？",
+      "status": "Machine"
+    },
+    {
+      "id": 396542532,
+      "src": "8b9cbf41ecfc",
+      "ja": "ううん、どっちも好きだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542534,
+      "src": "39c096e509f7",
+      "ja": "{body-Tense}{Intensity-High}{AngryA}収まってたんだ！\u3000俺がマーロンを説得して、それで……",
+      "status": "Machine"
+    },
+    {
+      "id": 396542538,
+      "src": "80e748f14fce",
+      "ja": "{body-StandA}{SadA}ろくなことにならない。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542539,
+      "src": "06276664fc59",
+      "ja": "{SadA}いいことなんて、ちっともない。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542547,
+      "src": "6ae5975d97b8",
+      "ja": "ぼく、悪いことしちゃった？",
+      "status": "Machine"
+    },
+    {
+      "id": 396542548,
+      "src": "2c908f12a1be",
+      "ja": "{body-StandA}マーロンが悪い人だと思ったんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542549,
+      "src": "3790fb2f67df",
+      "ja": "ブロディを殺したし、それに……",
+      "status": "Machine"
+    },
+    {
+      "id": 396542550,
+      "src": "515871eb0a97",
+      "ja": "{Intensity-Low}{body-Sit}{AngryA}ルイの言うとおりだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542552,
+      "src": "3809c87cb1ee",
+      "ja": "{Intensity-Medium}{FearA}でも、撃ったとき、マーロンは{AngryA}もう危険じゃなかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542553,
+      "src": "fb34355dbc32",
+      "ja": "{Intensity-Low}{AngryA}もう{WorryA}危険じゃない相手を殺したら、{AngryA}それは{FaceAccent}人殺しなの。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542554,
+      "src": "3809c87cb1ee",
+      "ja": "{Intensity-Medium}{FearA}でも、撃ったとき、マーロンは{AngryA}もう危険じゃなかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542555,
+      "src": "2da7b9bd492a",
+      "ja": "{Intensity-Medium}{AngryA}人は、ときどき{FearA}悪いことをする。マーロンみたいに。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542556,
+      "src": "515871eb0a97",
+      "ja": "{Intensity-Low}{body-Sit}{AngryA}ルイの言うとおりだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542557,
+      "src": "5c7d526d39d8",
+      "ja": "{Intensity-High}{AngryA}{body-Tense}せっかくマーロンを説得したのに、こいつらが{FaceAccent}殺しやがったんだ！",
+      "status": "Machine"
+    },
+    {
+      "id": 396542558,
+      "src": "8567112380f7",
+      "ja": "{ShoutAngryC}AJは、{ShoutAngryA}やるべきことを{FaceAccent}やっただけ！",
+      "status": "Machine"
+    },
+    {
+      "id": 396542559,
+      "src": "07f37a83ea60",
+      "ja": "{Intensity-Medium}{body-Tense}{AngryA}わかったから、ルイ。もう引いて。いい？",
+      "status": "Machine"
+    },
+    {
+      "id": 396542560,
+      "src": "a890f4341063",
+      "ja": "{Intensity-High}{AngryA}{body-Tense}{FaceAccent}引け、だって？\u3000{BodyAccent}本気かよ！？",
+      "status": "Machine"
+    },
+    {
+      "id": 396542561,
+      "src": "73e55e1c46fe",
+      "ja": "{AngryC}この子はまだ小さいんだよ。{AngryA}その{FaceAccent}クソみたいな口を閉じて！",
+      "status": "Machine"
+    },
+    {
+      "id": 396542562,
+      "src": "d6ef925b81cc",
+      "ja": "{Intensity-Low}{body-Sit}{FearA}人は、許すことができるの。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542563,
+      "src": "4bee65fa1610",
+      "ja": "{FaceAccent}{FearA}人殺しだって、{FearA}やり直すチャンスはもらえるの。{AngryA}怪物でも、中にはね。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542564,
+      "src": "37c910f900ae",
+      "ja": "{ConfusedA}みんなに怖がられたくない。{ThinkA}それか……嫌われたくない。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542565,
+      "src": "d77e5934bf6f",
+      "ja": "{ThinkA}人殺しみたいな悪い人でも、埋め合わせをしようとすれば、{FaceAccent}{AngryA}ほかの人は許してくれるんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542566,
+      "src": "37c910f900ae",
+      "ja": "{ConfusedA}みんなに怖がられたくない。{ThinkA}それか……嫌われたくない。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542567,
+      "src": "fe9628131767",
+      "ja": "{Intensity-Low}{ThinkA}世の中は、{FaceAccent}ときどき{FearA}本当に怖い。{AngryA}だから、それよりもっと怖くならなきゃいけないの。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542569,
+      "src": "37c910f900ae",
+      "ja": "{ConfusedA}みんなに怖がられたくない。{ThinkA}それか……嫌われたくない。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542570,
+      "src": "2099e7a18484",
+      "ja": "{body-Sit}{Intensity-Low}{HappyA}AJ、こっちに来て座って。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542572,
+      "src": "ee5c4011ef19",
+      "ja": "{Intensity-Low}{body-Sit}{ShockA}な、なんで{FearA}急にそんなこと？",
+      "status": "Machine"
+    },
+    {
+      "id": 396542573,
+      "src": "f3e30a0ba0dc",
+      "ja": "{AngryA}だから、殺さなかったの？",
+      "status": "Machine"
+    },
+    {
+      "id": 396542574,
+      "src": "3413d326395e",
+      "ja": "{SadA}リーには、もっといい最期がふさわしかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542575,
+      "src": "f31693a609e2",
+      "ja": "{body-SitGround}{SadA}クレムがいなくなるのは、やだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542576,
+      "src": "bf6ce1574797",
+      "ja": "{WorryA}ちゃんと{HappyA}ここにいるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542577,
+      "src": "84624555858f",
+      "ja": "{SadA}でも、リーは……",
+      "status": "Machine"
+    },
+    {
+      "id": 396542578,
+      "src": "9bdac8670beb",
+      "ja": "{body-Sit}{Intensity-Low}{FearA}リーは、ウォーカーにならないように、殺してほしいって言った。{AngryA}でも今は、できることなら……",
+      "status": "Machine"
+    },
+    {
+      "id": 396542579,
+      "src": "fa3347c65022",
+      "ja": "{SadA}やっぱり、いいや。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542580,
+      "src": "0e280db06064",
+      "ja": "{body-SitGround}{AngryA}本当のことだもん。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542581,
+      "src": "a47a9aa0686b",
+      "ja": "{AngryA}{Intensity-Medium}AJ、{FaceAccent}謝って。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542582,
+      "src": "0debecf7895c",
+      "ja": "{body-SitGround}{SternA}二人とも、描いてある物はもらえないのに。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542583,
+      "src": "22019b6f7c6c",
+      "ja": "{AngryA}{body-StandA}そのためにやるんじゃないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542585,
+      "src": "fa3347c65022",
+      "ja": "{SadA}やっぱり、いいや。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542586,
+      "src": "2b0affc71dc8",
+      "ja": "{body-StandA}{HappyA}お葬式の後でね。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542587,
+      "src": "4829e7184031",
+      "ja": "{NormalA}もう二人を埋めたんだ。{FaceAccent}ヴァイが、もうすぐ始めるって。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542589,
+      "src": "eefce9c059e3",
+      "ja": "{ThinkA}とにかく、{FearA}みんなを刺激しないように乗り切ろう。いい？",
+      "status": "Machine"
+    },
+    {
+      "id": 396542592,
+      "src": "fbf247e43d37",
+      "ja": "ドア",
+      "status": "Machine"
+    },
+    {
+      "id": 396542593,
+      "src": "9fbc905909d7",
+      "ja": "{body-StandA}{SadA}クレム？",
+      "status": "Machine"
+    },
+    {
+      "id": 396542594,
+      "src": "9fbc905909d7",
+      "ja": "{body-StandA}{SadA}クレム？",
+      "status": "Machine"
+    },
+    {
+      "id": 396542595,
+      "src": "aab7a56b4a1e",
+      "ja": "鹿の頭蓋骨",
+      "status": "Machine"
+    },
+    {
+      "id": 396542596,
+      "src": "b8671164f6f5",
+      "ja": "猫の頭蓋骨",
+      "status": "Machine"
+    },
+    {
+      "id": 396542597,
+      "src": "a3b6cb52ce98",
+      "ja": "花",
+      "status": "Machine"
+    },
+    {
+      "id": 396542598,
+      "src": "9edebb0d9bbe",
+      "ja": "造花",
+      "status": "Machine"
+    },
+    {
+      "id": 396542599,
+      "src": "e24a18645120",
+      "ja": "AJの絵",
+      "status": "Machine"
+    },
+    {
+      "id": 396542600,
+      "src": "e286ed10b3da",
+      "ja": "テンの絵",
+      "status": "Machine"
+    },
+    {
+      "id": 396542601,
+      "src": "a976e628e98a",
+      "ja": "AJ",
+      "status": "Machine"
+    },
+    {
+      "id": 396542614,
+      "src": "8e4e061377e1",
+      "ja": "償えるように、わたしが手伝う。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542615,
+      "src": "134050041208",
+      "ja": "償う？",
+      "status": "Machine"
+    },
+    {
+      "id": 396542616,
+      "src": "88aee6bfc890",
+      "ja": "悪いことをしたら、その埋め合わせをするってこと。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542618,
+      "src": "129cd4019122",
+      "ja": "お前は、人殺しだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542622,
+      "src": "b385a85b488b",
+      "ja": "ふうん。やっぱりかっこいい。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542625,
+      "src": "eba5f9d09e95",
+      "ja": "はっ、くたばれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542626,
+      "src": "7327eeed230c",
+      "ja": "やめろ、ミッチ！\u3000そんなことしても何にもならない。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542627,
+      "src": "7327eeed230c",
+      "ja": "やめろ、ミッチ！\u3000そんなことしても何にもならない。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542628,
+      "src": "1d6935307cc2",
+      "ja": "あいつのしたことを見といて、一体どの口でそんなこと言ってやがる？",
+      "status": "Machine"
+    },
+    {
+      "id": 396542641,
+      "src": "977dae617e45",
+      "ja": "今は、自分たちで決めなきゃいけないの。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542642,
+      "src": "ccdad115fe03",
+      "ja": "決まりを作ってくれる人なんて、もう当てにできない。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542643,
+      "src": "774b3d29f74c",
+      "ja": "君が人殺しだって、誰が決めたの？",
+      "status": "Machine"
+    },
+    {
+      "id": 396542644,
+      "src": "fa0825626254",
+      "ja": "クレム。でも、クレムは正しいよ。ほかのみんなも。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542645,
+      "src": "0b625d707a7d",
+      "ja": "僕は、君は大丈夫だと思うよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542655,
+      "src": "a901ee67b207",
+      "ja": "うん。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542656,
+      "src": "a901ee67b207",
+      "ja": "うん。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542657,
+      "src": "eafa1583a7d9",
+      "ja": "ねえAJ、さっきテンにもらったおもちゃは？",
+      "status": "Machine"
+    },
+    {
+      "id": 396542658,
+      "src": "997829885bbf",
+      "ja": "ほかの物と一緒に飾ろうよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542659,
+      "src": "52a74e0fb69f",
+      "ja": "ぼくたちの物、全部好き。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542663,
+      "src": "5dc059a04510",
+      "ja": "いいね。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542667,
+      "src": "480ca3e8544f",
+      "ja": "消防士",
+      "status": "Machine"
+    },
+    {
+      "id": 396542669,
+      "src": "b0e1f06cf1e7",
+      "ja": "コーヒー",
+      "status": "Machine"
+    },
+    {
+      "id": 396542671,
+      "src": "94a2bf2ed225",
+      "ja": "テンは、ぼくのこと勇敢だと思ってる。ほかのみんなにも、そう思わせてみせる。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542672,
+      "src": "88881ccc7328",
+      "ja": "法廷なんてないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542682,
+      "src": "129cd4019122",
+      "ja": "お前は、人殺しだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542689,
+      "src": "5ed22e286284",
+      "ja": "{body-Sit}{Intensity-Low}{NormalA}いれ方、よく覚えてたね。{ThinkA}コーヒーなんて、ずっと飲んでなかったのに。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542694,
+      "src": "dc1df34cee45",
+      "ja": "{body-StandA}{SadA}おはよう。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542696,
+      "src": "5fc0b80512c5",
+      "ja": "葬式",
+      "status": "Machine"
+    },
+    {
+      "id": 396542698,
+      "src": "b08035da6cab",
+      "ja": "ふうん。少なくとも、これは枯れないね。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542699,
+      "src": "86c680215a76",
+      "ja": "{HappyA}クレムが、ぼくに説明してくれるみたいに。",
+      "status": "Machine"
+    },
+    {
+      "id": 396542700,
+      "src": "3c4a75fde09e",
+      "ja": "{body-StandA}{AngryA}みんなに、間違ってるって言うよ。{ThinkA}誰かが{NormalA}説明してあげれば、わかってくれる。",
+      "status": "Machine"
+    }
+  ]
+}

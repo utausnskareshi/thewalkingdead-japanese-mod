@@ -1,0 +1,319 @@
+{
+  "schema": 1,
+  "set": "WalkingDeadM103",
+  "landb": "env_johnshouseinteriorupstairs_daughters_english.landb",
+  "entries": [
+    {
+      "id": 374407169,
+      "src": "ad536faacb51",
+      "ja": "傷つけたりしない。",
+      "status": "Machine"
+    },
+    {
+      "id": 374407170,
+      "src": "6b4a685e845d",
+      "ja": "どうしてこんなことに？",
+      "status": "Machine"
+    },
+    {
+      "id": 374407171,
+      "src": "538bf9dcd8cb",
+      "ja": "ここから出ないと。",
+      "status": "Machine"
+    },
+    {
+      "id": 374407172,
+      "src": "d840fd95e5ff",
+      "ja": "{FearA}{SadA}傷つけたりしないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374407173,
+      "src": "30a54c41a5ad",
+      "ja": "{WorryA}どうして、こんなことばかり起きるの？",
+      "status": "Machine"
+    },
+    {
+      "id": 374407174,
+      "src": "0a484374b285",
+      "ja": "{FearA}ここから連れ出さないと。ここは危ない。",
+      "status": "Machine"
+    },
+    {
+      "id": 374407187,
+      "src": "fecd47ddddce",
+      "ja": "一緒にいるべきだった。",
+      "status": "Machine"
+    },
+    {
+      "id": 374407188,
+      "src": "84e14487563b",
+      "ja": "あなたたちを救えない。",
+      "status": "Machine"
+    },
+    {
+      "id": 374407189,
+      "src": "1e1a5d9d2683",
+      "ja": "{WorryC}ママに、どうしてほしいの？",
+      "status": "Machine"
+    },
+    {
+      "id": 374407190,
+      "src": "8a56417329d4",
+      "ja": "{SadC}もう戻れない。{FearB}あなたたちを救えない。{SadD}どうすることもできない。{SadC}あのとき、あなたたちを――",
+      "status": "Machine"
+    },
+    {
+      "id": 374407191,
+      "src": "d5229cf48401",
+      "ja": "{SadA}私――私は、一緒にいるべきだった……{SadB}あなたたちと。{FearA}でも、いなかった。私がいなくて、あなたたちは……{SadC}",
+      "status": "Machine"
+    },
+    {
+      "id": 374407194,
+      "src": "4aeccd0cc4f8",
+      "ja": "これは現実じゃない。",
+      "status": "Machine"
+    },
+    {
+      "id": 374407195,
+      "src": "c30d4ebbf57c",
+      "ja": "{SternB}でも、何度もあなたたちが見える……{SadC}どこへ行っても。どうすれば{FearB}止められるのか、わからない。",
+      "status": "Machine"
+    },
+    {
+      "id": 374407196,
+      "src": "23d76bd27bbd",
+      "ja": "{WorryB}あなたたちが本物じゃないのは、わかってる。{SadB}何もかも現実じゃない。",
+      "status": "Machine"
+    },
+    {
+      "id": 374407197,
+      "src": "fe60c21f5a1f",
+      "ja": "{SadB}毎日、戻ってやり直せたらと思う{SadD}……でも、できない。",
+      "status": "Machine"
+    },
+    {
+      "id": 374407199,
+      "src": "3d572adf70d9",
+      "ja": "{AngryB}私には{FearB}何もできない。",
+      "status": "Machine"
+    },
+    {
+      "id": 374407203,
+      "src": "10d07e05949b",
+      "ja": "荷物をまとめておいで、いいね？\u3000もう行かなきゃ！",
+      "status": "Machine"
+    },
+    {
+      "id": 374407204,
+      "src": "81a1c8bfba99",
+      "ja": "何が起きてるの！？",
+      "status": "Machine"
+    },
+    {
+      "id": 374407206,
+      "src": "d8bf7e0126ae",
+      "ja": "ママはどこ？",
+      "status": "Machine"
+    },
+    {
+      "id": 374407207,
+      "src": "5592cd72c944",
+      "ja": "ママは大丈夫だ！\u3000さあ、早く。",
+      "status": "Machine"
+    },
+    {
+      "id": 374407212,
+      "src": "3981c31762d4",
+      "ja": "ミショーン！\u3000一体どこにいるんだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 374407213,
+      "src": "7c6d078b957b",
+      "ja": "{SadC}どうしてほしいのか、言って。",
+      "status": "Machine"
+    },
+    {
+      "id": 374407216,
+      "src": "2bdf3e4fc53e",
+      "ja": "いや！\u3000ママが探しに来てくれるもん！\u3000ここにいなきゃ！",
+      "status": "Machine"
+    },
+    {
+      "id": 374407218,
+      "src": "1985bc41f0ca",
+      "ja": "ちゃんと探したんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374407221,
+      "src": "8efc3a6c30d6",
+      "ja": "逃げられたの？",
+      "status": "Machine"
+    },
+    {
+      "id": 374407222,
+      "src": "801112f7dd7d",
+      "ja": "本当にごめんね。",
+      "status": "Machine"
+    },
+    {
+      "id": 374407223,
+      "src": "57473a07902b",
+      "ja": "{SadC}ちゃんと探したんだよ。{WorryC}戻ったんだ……{SadB}本当だよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374407224,
+      "src": "78d3869e8725",
+      "ja": "{SadA}ただ、{SadB}間に合わなかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 374407225,
+      "src": "7f438261d19a",
+      "ja": "{DoubtA}あなたたち……{ShockB}逃げられたの？\u3000{WorryB}助かったの？",
+      "status": "Machine"
+    },
+    {
+      "id": 374407226,
+      "src": "b2cac1892b27",
+      "ja": "{SadC}本当にごめんね。",
+      "status": "Machine"
+    },
+    {
+      "id": 374407227,
+      "src": "684d668e66f8",
+      "ja": "ほかに{FearA}何て言えばいいのか、わからない。{SadC}ただ……ごめんね。",
+      "status": "Machine"
+    },
+    {
+      "id": 374407228,
+      "src": "82e1bc1f8f30",
+      "ja": "{SadC}どうしても知りたい。",
+      "status": "Machine"
+    },
+    {
+      "id": 374407233,
+      "src": "1471937f62ce",
+      "ja": "そばにいて。",
+      "status": "Machine"
+    },
+    {
+      "id": 374407234,
+      "src": "95a376ef5479",
+      "ja": "もう行って。",
+      "status": "Machine"
+    },
+    {
+      "id": 374407235,
+      "src": "0d448b996d27",
+      "ja": "今でも愛してる。",
+      "status": "Machine"
+    },
+    {
+      "id": 374407237,
+      "src": "844b454d0a8e",
+      "ja": "{SadC}今はここにいる。{AngryB}もう二度と置いていかない。{SternB}絶対に。",
+      "status": "Machine"
+    },
+    {
+      "id": 374407238,
+      "src": "48cbbf1bea80",
+      "ja": "{WorryB}ここにいちゃだめ。{WorryC}もう行って。",
+      "status": "Machine"
+    },
+    {
+      "id": 374407239,
+      "src": "eaa8b9230ae8",
+      "ja": "{AngryB}ママを待たないで。",
+      "status": "Machine"
+    },
+    {
+      "id": 374407240,
+      "src": "92cbbd230a83",
+      "ja": "愛してる。わかってるよね？",
+      "status": "Machine"
+    },
+    {
+      "id": 374407241,
+      "src": "94b7ca4ea55a",
+      "ja": "{FearC}だめ！",
+      "status": "Machine"
+    },
+    {
+      "id": 374407242,
+      "src": "94b7ca4ea55a",
+      "ja": "{FearC}だめ！",
+      "status": "Machine"
+    },
+    {
+      "id": 374407243,
+      "src": "94b7ca4ea55a",
+      "ja": "{FearC}だめ！",
+      "status": "Machine"
+    },
+    {
+      "id": 374407244,
+      "src": "94b7ca4ea55a",
+      "ja": "{FearC}だめ！",
+      "status": "Machine"
+    },
+    {
+      "id": 374407248,
+      "src": "4c74b32857fb",
+      "ja": "{SadA}どうなってるの？",
+      "status": "Machine"
+    },
+    {
+      "id": 374407250,
+      "src": "507d6a6ab0cd",
+      "ja": "{SadC}お願い、そばにいて。{FearB}もう二度と失いたくない。",
+      "status": "Machine"
+    },
+    {
+      "id": 374407254,
+      "src": "3b7f8e75cf9e",
+      "ja": "待とうとはしたんだ。ドナの家に向かう。とにかく……",
+      "status": "Machine"
+    },
+    {
+      "id": 374407255,
+      "src": "946c93377605",
+      "ja": "パパ！",
+      "status": "Machine"
+    },
+    {
+      "id": 374407258,
+      "src": "a32227cc0f60",
+      "ja": "ミショーン。もし君がまだ……とにかく無事でいてくれ、いいな。この子たちには君が必要なんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 374407259,
+      "src": "c6ba500b24e6",
+      "ja": "お願い――",
+      "status": "Machine"
+    },
+    {
+      "id": 374407260,
+      "src": "661c58924331",
+      "ja": "{FearB}ここにいちゃ――",
+      "status": "Machine"
+    },
+    {
+      "id": 374407261,
+      "src": "413aceec788a",
+      "ja": "今でも――",
+      "status": "Machine"
+    },
+    {
+      "id": 374407274,
+      "src": "f9a002ecde08",
+      "ja": "ミショーン！\u3000ドミニクだ。一体どこにいるんだ？",
+      "status": "Machine"
+    }
+  ]
+}

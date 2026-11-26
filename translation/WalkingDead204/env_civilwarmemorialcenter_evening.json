@@ -1,0 +1,289 @@
+{
+  "schema": 1,
+  "set": "WalkingDead204",
+  "landb": "env_civilwarmemorialcenter_evening_english.landb",
+  "entries": [
+    {
+      "id": 359002115,
+      "src": "a4fba2df252d",
+      "ja": "{DisgustB}クソッ、クソッ。{SadB}ああ、神様……",
+      "status": "Machine"
+    },
+    {
+      "id": 359002120,
+      "src": "2418a385c554",
+      "ja": "{FearB}{FearC}やだ……{FearCX}クレム……クレメンタイン……",
+      "status": "Machine"
+    },
+    {
+      "id": 359002130,
+      "src": "748494bc5302",
+      "ja": "{FearC}ああ、神様！\u3000こんなにたくさん。",
+      "status": "Machine"
+    },
+    {
+      "id": 359002137,
+      "src": "a1a59f055ce6",
+      "ja": "{ThinkingA}全然。{HappyA}一日中だってやってられるぜ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359002139,
+      "src": "2d2d16c70121",
+      "ja": "{DisgustA}腕が疲れてないなんて、本気で言ってんの？",
+      "status": "Machine"
+    },
+    {
+      "id": 359002154,
+      "src": "dfb7ab3325b0",
+      "ja": "{FearA}お願い、早く行こう！",
+      "status": "Machine"
+    },
+    {
+      "id": 359002158,
+      "src": "fa48baf373d5",
+      "ja": "{FearB}わたしたちを守るためにやってるんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359002197,
+      "src": "e56f2752e8f2",
+      "ja": "{FearB}来やがった……",
+      "status": "Machine"
+    },
+    {
+      "id": 359002198,
+      "src": "ed7cc99079e0",
+      "ja": "こんなところで、{DisgustB}死んでたまるか。",
+      "status": "Machine"
+    },
+    {
+      "id": 359002199,
+      "src": "39b833a52223",
+      "ja": "{SadA}早く{SadCX}{SadC}ここから逃げないと。",
+      "status": "Machine"
+    },
+    {
+      "id": 359002209,
+      "src": "12059b4fd46d",
+      "ja": "{ThinkingA}教えたとおりに呼吸しろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359002215,
+      "src": "be21d9450d4e",
+      "ja": "{SurpriseA}なんで誰も気づかないうちに、あんな近くまで来てんだ？\u3000{AngryC}ルークはどこ行きやがった？",
+      "status": "Machine"
+    },
+    {
+      "id": 359002216,
+      "src": "f4f5af7add37",
+      "ja": "{SurpriseA}クソッ！\u3000ウォーカーだよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 359002225,
+      "src": "069f0f6a9b28",
+      "ja": "{SadA}クレメンタイン！\u3000ジェーンと見つけた{SadCX}場所って、どこ？",
+      "status": "Machine"
+    },
+    {
+      "id": 359002226,
+      "src": "d22bb189d402",
+      "ja": "{FearA}博物館だ！\u3000あそこしかねえ！",
+      "status": "Machine"
+    },
+    {
+      "id": 359002227,
+      "src": "0453bed2aa3e",
+      "ja": "{FearB}だめ！\u3000ジェーンと見つけた場所があるの！",
+      "status": "Machine"
+    },
+    {
+      "id": 359002233,
+      "src": "a613bd39b3a3",
+      "ja": "{AngryB}ここにはいられないよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 359002234,
+      "src": "799ea4c13c5e",
+      "ja": "{FearC}ケニー？",
+      "status": "Machine"
+    },
+    {
+      "id": 359002235,
+      "src": "ebe245658f32",
+      "ja": "{FearA}案内する！",
+      "status": "Machine"
+    },
+    {
+      "id": 359002238,
+      "src": "7c5af5e911b8",
+      "ja": "{FearC}サラ！\u3000行くよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 359002239,
+      "src": "77591cd40211",
+      "ja": "{AngryCX}サラ！\u3000早く行け！",
+      "status": "Machine"
+    },
+    {
+      "id": 359002240,
+      "src": "e47d8df2baa9",
+      "ja": "{FearB}クレム、あ、あたし……{FearC}あの人、大丈夫じゃないと思う……",
+      "status": "Machine"
+    },
+    {
+      "id": 359002241,
+      "src": "4ea758649abb",
+      "ja": "{DisgustA}なんてこと……",
+      "status": "Machine"
+    },
+    {
+      "id": 359002242,
+      "src": "615158bac398",
+      "ja": "{SurpriseA}おかしくなってる。",
+      "status": "Machine"
+    },
+    {
+      "id": 359002244,
+      "src": "75a4a60b3cd9",
+      "ja": "まずいよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359002245,
+      "src": "4a0db5c70777",
+      "ja": "守ってくれてるだけだよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 359002247,
+      "src": "7349bbf72706",
+      "ja": "{FearB}だって、あんなの、あんなの……",
+      "status": "Machine"
+    },
+    {
+      "id": 359002253,
+      "src": "9a75c37e57e3",
+      "ja": "{FearB}そりゃそうだけど……",
+      "status": "Machine"
+    },
+    {
+      "id": 359002254,
+      "src": "6c8773c1748c",
+      "ja": "{SadA}ケニー。",
+      "status": "Machine"
+    },
+    {
+      "id": 359002255,
+      "src": "9367cbfbdd40",
+      "ja": "なあ、もう行こうぜ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359002256,
+      "src": "6d32912f92eb",
+      "ja": "{AngryB}ちくしょう。",
+      "status": "Machine"
+    },
+    {
+      "id": 359002257,
+      "src": "aa4d5033e372",
+      "ja": "{SadA}よかった。誰か、{SadCX}立たせて。",
+      "status": "Machine"
+    },
+    {
+      "id": 359002258,
+      "src": "ec7e3d1b4fc0",
+      "ja": "{SurpriseB}ケニー！\u3000{FearB}何とかしないと！",
+      "status": "Machine"
+    },
+    {
+      "id": 359002261,
+      "src": "1011586ab587",
+      "ja": "{FearB}マイク、ケニーを手伝って！",
+      "status": "Machine"
+    },
+    {
+      "id": 359002262,
+      "src": "86937bb870bf",
+      "ja": "{FearB}マイク！\u3000水を持って！",
+      "status": "Machine"
+    },
+    {
+      "id": 359002263,
+      "src": "f03a3151e68b",
+      "ja": "{FearA}任せろ！",
+      "status": "Machine"
+    },
+    {
+      "id": 359002271,
+      "src": "c7dae30ca2ea",
+      "ja": "{FearB}先を見てきて！\u3000道が大丈夫か確かめて！",
+      "status": "Machine"
+    },
+    {
+      "id": 359002272,
+      "src": "fc7896ad73dd",
+      "ja": "{FearB}マイク、サラをお願い！",
+      "status": "Machine"
+    },
+    {
+      "id": 359002279,
+      "src": "e7ec953f5475",
+      "ja": "ケニー！",
+      "status": "Machine"
+    },
+    {
+      "id": 359002282,
+      "src": "3bf18e22d1ee",
+      "ja": "マイク、先を見てきて！",
+      "status": "Machine"
+    },
+    {
+      "id": 359002283,
+      "src": "2c6ce24af1d1",
+      "ja": "その赤ん坊を守ることだけ考えてろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359002284,
+      "src": "a7328eb206c7",
+      "ja": "ケニーは大丈夫だよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 359002285,
+      "src": "1d9c1276e25f",
+      "ja": "とにかく、ここから逃げなきゃ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359002287,
+      "src": "0598115822c8",
+      "ja": "わたしも、大丈夫じゃないと思う。",
+      "status": "Machine"
+    },
+    {
+      "id": 359002288,
+      "src": "656b6a8866f5",
+      "ja": "まずいよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359002289,
+      "src": "6d32912f92eb",
+      "ja": "{AngryB}ちくしょう。",
+      "status": "Machine"
+    },
+    {
+      "id": 359002291,
+      "src": "7c5af5e911b8",
+      "ja": "{FearC}サラ！\u3000行くよ！",
+      "status": "Machine"
+    }
+  ]
+}

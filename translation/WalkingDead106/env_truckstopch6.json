@@ -1,0 +1,97 @@
+{
+  "schema": 1,
+  "set": "WalkingDead106",
+  "landb": "env_truckstopch6_english.landb",
+  "entries": [
+    {
+      "id": 354586625,
+      "src": "8069dfc423a6",
+      "ja": "{HappyB}{Body-A}思ったとおりよ！\u3000この辺りに生存者がいる。",
+      "status": "Machine"
+    },
+    {
+      "id": 354586626,
+      "src": "7ca4d41865c0",
+      "ja": "まだ生きてるのか！？\u3000ああ、助けが来たら大喜びだぞ！\u3000で、何人くらいなんだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 354586627,
+      "src": "d6d3cfba3786",
+      "ja": "{NormalA}{Body-A}メッセージを残してるから、少なくとも見つけてほしいとは思ってるみたい。{ThinkingA}それに、遠くに煙が見える……たぶん野営地ね。{AngryA}今夜、接触してみる。",
+      "status": "Machine"
+    },
+    {
+      "id": 354586628,
+      "src": "6219b947671b",
+      "ja": "いいぞ！\u3000とにかく気をつけて、しっかり見極めてくれ。ここでいい共同体を作ってるんだ。それを守りたい。",
+      "status": "Machine"
+    },
+    {
+      "id": 354586629,
+      "src": "231154dd6d16",
+      "ja": "{ThinkingB}もちろん。",
+      "status": "Machine"
+    },
+    {
+      "id": 354586630,
+      "src": "158084da493f",
+      "ja": "五人くらいだと思う。",
+      "status": "Machine"
+    },
+    {
+      "id": 354586631,
+      "src": "94b170bf8b9d",
+      "ja": "{HappyA}{Body-A}五人くらいだと思う。",
+      "status": "Machine"
+    },
+    {
+      "id": 354586632,
+      "src": "1438ebe71a34",
+      "ja": "わからない。",
+      "status": "Machine"
+    },
+    {
+      "id": 354586633,
+      "src": "c3ff72c7c50e",
+      "ja": "{NormalA}{Body-A}見つけてみないと、はっきりとはわからない。",
+      "status": "Machine"
+    },
+    {
+      "id": 354586634,
+      "src": "168924152907",
+      "ja": "そうか、そりゃそうだよな。",
+      "status": "Machine"
+    },
+    {
+      "id": 354586635,
+      "src": "2de1e0541e96",
+      "ja": "人数なんて関係ある？",
+      "status": "Machine"
+    },
+    {
+      "id": 354586636,
+      "src": "22bfa7d2f525",
+      "ja": "{DisgustB}{Body-A}人数なんて関係ある？",
+      "status": "Machine"
+    },
+    {
+      "id": 354586637,
+      "src": "933e1c899169",
+      "ja": "もちろん、関係ないさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354586638,
+      "src": "5c735306f1d5",
+      "ja": "もしもし？\u3000聞き取れなかった。無線が途切れたらしい。まだそこにいるか？",
+      "status": "Machine"
+    },
+    {
+      "id": 354586639,
+      "src": "69a4b1e17adf",
+      "ja": "{ThinkingA}{Body-A}ええ、ちゃんといるよ。",
+      "status": "Machine"
+    }
+  ]
+}

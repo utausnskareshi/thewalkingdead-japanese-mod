@@ -1,0 +1,325 @@
+{
+  "schema": 1,
+  "set": "WalkingDeadM102",
+  "landb": "env_johnshouseexterior_wall_english.landb",
+  "entries": [
+    {
+      "id": 373739538,
+      "src": "94eaceeb70a9",
+      "ja": "出血がひどい！",
+      "status": "Machine"
+    },
+    {
+      "id": 373739539,
+      "src": "649ceb4e40ed",
+      "ja": "とっとと動け！",
+      "status": "Machine"
+    },
+    {
+      "id": 373739572,
+      "src": "8ea47330d2d4",
+      "ja": "{AngryC}それ以上近づくな！",
+      "status": "Machine"
+    },
+    {
+      "id": 373739574,
+      "src": "9f12c6e28bc9",
+      "ja": "{FearB}サム……",
+      "status": "Machine"
+    },
+    {
+      "id": 373739575,
+      "src": "bf28a96978d3",
+      "ja": "{SadC}死んでるの……{AngryC}あんたが殺したの！？",
+      "status": "Machine"
+    },
+    {
+      "id": 373739578,
+      "src": "3c018db653a5",
+      "ja": "話してる間にも、どんどん血が流れてる！",
+      "status": "Machine"
+    },
+    {
+      "id": 373739702,
+      "src": "59ef91bbbbdb",
+      "ja": "{SadA}もうすぐだよ、サム。もうすぐ家だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373739729,
+      "src": "9388781b36d7",
+      "ja": "{ThinkingA}あんたが撃ったのかもしれないし。",
+      "status": "Machine"
+    },
+    {
+      "id": 373739730,
+      "src": "a90e512c3306",
+      "ja": "{AngryB}中に入って、{SadA}みんなを殺す気かもしれないし。",
+      "status": "Machine"
+    },
+    {
+      "id": 373739778,
+      "src": "9e44cc256e69",
+      "ja": "サムは、私なら家まで連れて帰れると信じてくれた。",
+      "status": "Machine"
+    },
+    {
+      "id": 373739780,
+      "src": "b738a07daf56",
+      "ja": "サムのためにやってんの。あんたのためじゃない。",
+      "status": "Machine"
+    },
+    {
+      "id": 373739793,
+      "src": "036ac5ecbbab",
+      "ja": "だからサムを下ろして、{AngryB}さっさと消えて！",
+      "status": "Machine"
+    },
+    {
+      "id": 373739794,
+      "src": "5c2038dfea43",
+      "ja": "{AngryA}そんな危ない橋は渡れない。",
+      "status": "Machine"
+    },
+    {
+      "id": 373739801,
+      "src": "f1ad49d96291",
+      "ja": "私がどうやってここを見つけたと思う？",
+      "status": "Machine"
+    },
+    {
+      "id": 373739825,
+      "src": "92f95ebdf7f2",
+      "ja": "{FearB}ジェームズ、そいつらを追い払って！\u3000急いで！",
+      "status": "Machine"
+    },
+    {
+      "id": 373739829,
+      "src": "11ce5d7d6bf5",
+      "ja": "{SadA}サム？\u3000{FearB}サム、大丈夫！？",
+      "status": "Machine"
+    },
+    {
+      "id": 373739836,
+      "src": "6be7f0956dff",
+      "ja": "クソッ、動くな！",
+      "status": "Machine"
+    },
+    {
+      "id": 373739837,
+      "src": "5fb162b5d3c6",
+      "ja": "サムは私を信じてくれた！",
+      "status": "Machine"
+    },
+    {
+      "id": 373739839,
+      "src": "e831d90cf49b",
+      "ja": "サムはまだ生きてる！",
+      "status": "Machine"
+    },
+    {
+      "id": 373739840,
+      "src": "f5aa7b1430fd",
+      "ja": "撃ったのは別の奴だ！",
+      "status": "Machine"
+    },
+    {
+      "id": 373739841,
+      "src": "1eee40d37125",
+      "ja": "銃を下ろせ！",
+      "status": "Machine"
+    },
+    {
+      "id": 373739843,
+      "src": "905bd12b5c83",
+      "ja": "サムはまだ生きてる。でも中に入れてくれないと、長くはもたない！",
+      "status": "Machine"
+    },
+    {
+      "id": 373739846,
+      "src": "40eff7d6c4dc",
+      "ja": "私じゃない――別の連中に追われてるんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373739847,
+      "src": "df02f41c578d",
+      "ja": "クソくらえ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373739848,
+      "src": "a33f86976138",
+      "ja": "銃を捨てろ！",
+      "status": "Machine"
+    },
+    {
+      "id": 373739849,
+      "src": "e1ba30871362",
+      "ja": "逆だっての――あんたが、あたしの言うとおりにすんの。",
+      "status": "Machine"
+    },
+    {
+      "id": 373739850,
+      "src": "e1676367845b",
+      "ja": "答えないと撃つよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373739851,
+      "src": "ec9d8ab598ea",
+      "ja": "ふざけてんじゃないんだよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 373739854,
+      "src": "1b9050b282e7",
+      "ja": "クソッ、とっとと動け。でないと全員死ぬ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373739855,
+      "src": "6dd98ea82b1b",
+      "ja": "早く中に運んで！",
+      "status": "Machine"
+    },
+    {
+      "id": 373739858,
+      "src": "c717f85cdd8e",
+      "ja": "早く中に運んで！",
+      "status": "Machine"
+    },
+    {
+      "id": 373739859,
+      "src": "67ba5eaaef8d",
+      "ja": "それか、あんたがね。",
+      "status": "Machine"
+    },
+    {
+      "id": 373739860,
+      "src": "3b92f5cd81d0",
+      "ja": "ちくしょう。",
+      "status": "Machine"
+    },
+    {
+      "id": 373739861,
+      "src": "e0afb2d338a1",
+      "ja": "ペイジ？\u3000ペイジ！\u3000どうしたの？",
+      "status": "Machine"
+    },
+    {
+      "id": 373739862,
+      "src": "a87c1513d387",
+      "ja": "うわっ、ヤバい！",
+      "status": "Machine"
+    },
+    {
+      "id": 373739864,
+      "src": "f3c00c3db7a2",
+      "ja": "ちくしょう。",
+      "status": "Machine"
+    },
+    {
+      "id": 373739866,
+      "src": "a80b7b662971",
+      "ja": "俺たちは何もしないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373739867,
+      "src": "8ea0f0a024b2",
+      "ja": "おっと！\u3000おいおい！",
+      "status": "Machine"
+    },
+    {
+      "id": 373739886,
+      "src": "a87c1513d387",
+      "ja": "うわっ、ヤバい！",
+      "status": "Machine"
+    },
+    {
+      "id": 373739888,
+      "src": "e0afb2d338a1",
+      "ja": "ペイジ？\u3000ペイジ！\u3000どうしたの？",
+      "status": "Machine"
+    },
+    {
+      "id": 373739894,
+      "src": "7da024526789",
+      "ja": "うわ、クソッ！",
+      "status": "Machine"
+    },
+    {
+      "id": 373739898,
+      "src": "7da024526789",
+      "ja": "うわ、クソッ！",
+      "status": "Machine"
+    },
+    {
+      "id": 373739901,
+      "src": "a7224bb9a4a6",
+      "ja": "あんたしか見えないけど。",
+      "status": "Machine"
+    },
+    {
+      "id": 373739902,
+      "src": "b7ca36b33c6e",
+      "ja": "本当に撃つよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373739903,
+      "src": "ae2f1b3dc8c5",
+      "ja": "クソッ、ぼさっと突っ立ってないで！",
+      "status": "Machine"
+    },
+    {
+      "id": 373739904,
+      "src": "9a0cecfd1ae6",
+      "ja": "俺たちはこの娘を助けたいだけだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373739907,
+      "src": "9c3d0f9a56aa",
+      "ja": "でたらめ言うな。",
+      "status": "Machine"
+    },
+    {
+      "id": 373739909,
+      "src": "585fa32c55ba",
+      "ja": "わかったよ！\u3000中に運んで！",
+      "status": "Machine"
+    },
+    {
+      "id": 373739914,
+      "src": "8cf50acf1149",
+      "ja": "ミショーン……",
+      "status": "Machine"
+    },
+    {
+      "id": 373739915,
+      "src": "0bba5290e773",
+      "ja": "サム？",
+      "status": "Machine"
+    },
+    {
+      "id": 373739919,
+      "src": "dc462c4b4ae8",
+      "ja": "もう時間がない！",
+      "status": "Machine"
+    },
+    {
+      "id": 373739920,
+      "src": "2bc5833f8910",
+      "ja": "急いで！",
+      "status": "Machine"
+    },
+    {
+      "id": 373739921,
+      "src": "585fa32c55ba",
+      "ja": "わかったよ！\u3000中に運んで！",
+      "status": "Machine"
+    }
+  ]
+}

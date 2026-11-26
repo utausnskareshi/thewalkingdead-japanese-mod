@@ -1,0 +1,931 @@
+{
+  "schema": 1,
+  "set": "WalkingDead301",
+  "landb": "env_virginiaroad_truck_english.landb",
+  "entries": [
+    {
+      "id": 371259112,
+      "src": "f9df60989f66",
+      "ja": "{NormalB}クレメンタイン。{HappyA}いい名前だな。",
+      "status": "Machine"
+    },
+    {
+      "id": 371259147,
+      "src": "a1b99c70d8e6",
+      "ja": "{ThinkA}ところで、{ThinkB}俺の名前はハビエルだ{SternB}。",
+      "status": "Machine"
+    },
+    {
+      "id": 371259153,
+      "src": "9aa480c1d419",
+      "ja": "{SadA}クレメンタイン。",
+      "status": "Machine"
+    },
+    {
+      "id": 371259211,
+      "src": "f744334ed7f8",
+      "ja": "{SternA}みんなは……ハビって呼ぶ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371259212,
+      "src": "1c46cc1b9615",
+      "ja": "{ThinkA}わかり合えて{SmugA}よかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 371259214,
+      "src": "606aaa50f31e",
+      "ja": "{SternA}「今のところは」{SmugA}でしょ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371259215,
+      "src": "a4ab809b1f4e",
+      "ja": "まあ……{ThinkA}殺さないでくれて{SternB}{ThinkA}ありがとな、{HappyA}クレメンタイン。",
+      "status": "Machine"
+    },
+    {
+      "id": 371259216,
+      "src": "83e986a5dde4",
+      "ja": "{ThinkA}なあ、わかるよ。{SternA}用心してるんだろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371259217,
+      "src": "5393a887ad1c",
+      "ja": "{NormalB}まあ、よろしくな、{HappyA}クレメンタイン。",
+      "status": "Machine"
+    },
+    {
+      "id": 371259223,
+      "src": "1c46cc1b9615",
+      "ja": "{ThinkA}わかり合えて{SmugA}よかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 371259241,
+      "src": "f7fc099451bc",
+      "ja": "撃たないでくれてありがとな。",
+      "status": "Machine"
+    },
+    {
+      "id": 371259242,
+      "src": "b1cfc0dd8ed6",
+      "ja": "いい名前だな。",
+      "status": "Machine"
+    },
+    {
+      "id": 371259243,
+      "src": "39954823f73a",
+      "ja": "よろしくな。",
+      "status": "Machine"
+    },
+    {
+      "id": 371259244,
+      "src": "8240411fe35d",
+      "ja": "お互いさまだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371259246,
+      "src": "633d022672c7",
+      "ja": "本気か？",
+      "status": "Machine"
+    },
+    {
+      "id": 371259247,
+      "src": "9a33d0af1792",
+      "ja": "無理もない。",
+      "status": "Machine"
+    },
+    {
+      "id": 371259283,
+      "src": "eafd02f6c279",
+      "ja": "おい！",
+      "status": "Machine"
+    },
+    {
+      "id": 371259315,
+      "src": "454db57fd636",
+      "ja": "取引成立だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371259316,
+      "src": "c27452cb907c",
+      "ja": "俺たちにはバンが要る。",
+      "status": "Machine"
+    },
+    {
+      "id": 371259319,
+      "src": "6d6f83efb632",
+      "ja": "行こう。",
+      "status": "Machine"
+    },
+    {
+      "id": 371259320,
+      "src": "bdd5508912db",
+      "ja": "普通の人みたいに、道を教えてくれるだけってのはどうだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 371259353,
+      "src": "6e3ca08a22bb",
+      "ja": "そこなら知ってる。",
+      "status": "Machine"
+    },
+    {
+      "id": 371259355,
+      "src": "abbc253382cc",
+      "ja": "車で移動してたって言ったよね？",
+      "status": "Machine"
+    },
+    {
+      "id": 371259356,
+      "src": "6f9c91d1b3de",
+      "ja": "ああ、俺たちのバンでな。",
+      "status": "Machine"
+    },
+    {
+      "id": 371259382,
+      "src": "a2fa267e3f6c",
+      "ja": "522号線を走ってて……それで廃品置き場を見つけたんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371259415,
+      "src": "e64c8bcc4cce",
+      "ja": "そう言うならね。",
+      "status": "Machine"
+    },
+    {
+      "id": 371259460,
+      "src": "9eba1aaef48f",
+      "ja": "どこに行きたいのか、言って。",
+      "status": "Machine"
+    },
+    {
+      "id": 371259466,
+      "src": "146bb7e22924",
+      "ja": "いい？\u3000悪くない話だって、わかってるでしょ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371259576,
+      "src": "8ac03baaf101",
+      "ja": "うわ、クソッ！",
+      "status": "Machine"
+    },
+    {
+      "id": 371259604,
+      "src": "ad7586d5e382",
+      "ja": "なあ。少しくらいは俺を信用してるだろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371259610,
+      "src": "125d1226c2ce",
+      "ja": "ああ、それで構わないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371259611,
+      "src": "490bfb87d4f5",
+      "ja": "俺もお前を信用してない。",
+      "status": "Machine"
+    },
+    {
+      "id": 371259623,
+      "src": "4d21b4da1463",
+      "ja": "俺のせいじゃない。",
+      "status": "Machine"
+    },
+    {
+      "id": 371259901,
+      "src": "e4d67fb26b7c",
+      "ja": "何とか話をつけよう。",
+      "status": "Machine"
+    },
+    {
+      "id": 371259902,
+      "src": "de69c4fde017",
+      "ja": "何とか話をつける方法があるはずだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371259990,
+      "src": "898bb21e515c",
+      "ja": "あんたを無事に送り届けたら、わたしはバンで出ていく。",
+      "status": "Machine"
+    },
+    {
+      "id": 371260003,
+      "src": "0254ad911fbd",
+      "ja": "引き返してくれ！",
+      "status": "Machine"
+    },
+    {
+      "id": 371260009,
+      "src": "102a7a6bf1cf",
+      "ja": "おい――俺の家族は？\u3000どこにいるんだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 371260099,
+      "src": "2e7bb225ef14",
+      "ja": "廃品置き場まで連れてってあげる。バンをくれるならね。",
+      "status": "Machine"
+    },
+    {
+      "id": 371260103,
+      "src": "babc62b37adb",
+      "ja": "まったく、わかったよ……取引成立だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371260104,
+      "src": "2c33dcef91e0",
+      "ja": "よし。",
+      "status": "Machine"
+    },
+    {
+      "id": 371260107,
+      "src": "6528a1aa2d95",
+      "ja": "あんたのことは知らないし、信用もしてない。危ない橋は渡らないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371260201,
+      "src": "a126d637d9a8",
+      "ja": "{WorryA}あいつのことは{FaceAccent}{SternA}事故だったんだ――",
+      "status": "Machine"
+    },
+    {
+      "id": 371260229,
+      "src": "b74c7e9fa7cc",
+      "ja": "運がよかったな。俺たちには決まったやり方ってもんがある。",
+      "status": "Machine"
+    },
+    {
+      "id": 371260230,
+      "src": "321f18545545",
+      "ja": "さっきロニーにしたことの礼に、今すぐお前の頭に一発ぶち込んでやりたいくらいだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371260231,
+      "src": "f772771af3a5",
+      "ja": "お互いのために、まだ寝てるふりでもしてな。",
+      "status": "Machine"
+    },
+    {
+      "id": 371260232,
+      "src": "3e117a48870c",
+      "ja": "ああ、そうかい。しゃべり続けてると、似たような事故が起きるかもしれねえぞ。言ってる意味、わかるか？",
+      "status": "Machine"
+    },
+    {
+      "id": 371260233,
+      "src": "41bc83a12595",
+      "ja": "頼む。信じてくれ。俺たちはただ――",
+      "status": "Machine"
+    },
+    {
+      "id": 371260235,
+      "src": "fd1ac60137c4",
+      "ja": "な？\u3000取引か何かしよう。",
+      "status": "Machine"
+    },
+    {
+      "id": 371260236,
+      "src": "7487aca44440",
+      "ja": "決めるのは俺じゃねえ、いいな？\u3000俺じゃなくてよかったと思え。",
+      "status": "Machine"
+    },
+    {
+      "id": 371260237,
+      "src": "92cb5a94061a",
+      "ja": "頼む、ただ――",
+      "status": "Machine"
+    },
+    {
+      "id": 371260238,
+      "src": "a8de9efd64b0",
+      "ja": "やめろ！\u3000いいな？\u3000俺を怒らせるなよ、小僧。",
+      "status": "Machine"
+    },
+    {
+      "id": 371260239,
+      "src": "0ba0b7b8eade",
+      "ja": "なあ、聞いてくれ。群れが来てるんだ。とんでもない大群が。それで俺たちは――",
+      "status": "Machine"
+    },
+    {
+      "id": 371260240,
+      "src": "e3c9c99e6114",
+      "ja": "ああ、だから群れから離れるように走ってんだろうが。",
+      "status": "Machine"
+    },
+    {
+      "id": 371260241,
+      "src": "92cb5a94061a",
+      "ja": "頼む、ただ――",
+      "status": "Machine"
+    },
+    {
+      "id": 371260242,
+      "src": "a8de9efd64b0",
+      "ja": "やめろ！\u3000いいな？\u3000俺を怒らせるなよ、小僧。",
+      "status": "Machine"
+    },
+    {
+      "id": 371260243,
+      "src": "5d7a537fbfb5",
+      "ja": "おしゃべりなんか始めたら、俺は頭にくるからな。",
+      "status": "Machine"
+    },
+    {
+      "id": 371260244,
+      "src": "304eb6de696d",
+      "ja": "もう一言でもしゃべってみろ、神に誓って、俺がこの手で眠らせてやる。",
+      "status": "Machine"
+    },
+    {
+      "id": 371260245,
+      "src": "ac7ff8905b86",
+      "ja": "一体何だ……",
+      "status": "Machine"
+    },
+    {
+      "id": 371260246,
+      "src": "003c5357a201",
+      "ja": "止まれ。止まれ！",
+      "status": "Machine"
+    },
+    {
+      "id": 371260247,
+      "src": "94fba5c3956c",
+      "ja": "クソッ！",
+      "status": "Machine"
+    },
+    {
+      "id": 371260248,
+      "src": "f4043b868f69",
+      "ja": "だめだ！\u3000だめだ！\u3000だめだ！",
+      "status": "Machine"
+    },
+    {
+      "id": 371260249,
+      "src": "f7657e303796",
+      "ja": "クソったれ！",
+      "status": "Machine"
+    },
+    {
+      "id": 371260250,
+      "src": "ab5d88d062de",
+      "ja": "［撃つ］",
+      "status": "Machine"
+    },
+    {
+      "id": 371260251,
+      "src": "04b2bb6e04b4",
+      "ja": "［見逃す］",
+      "status": "Machine"
+    },
+    {
+      "id": 371260252,
+      "src": "4cae3159993e",
+      "ja": "クソッ……",
+      "status": "Machine"
+    },
+    {
+      "id": 371260256,
+      "src": "0f9aa1e98dba",
+      "ja": "{SadC}ああ、{AngryB}わかったよ……",
+      "status": "Machine"
+    },
+    {
+      "id": 371260257,
+      "src": "4a66142698a2",
+      "ja": "今日はクソみたいな日なんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371260259,
+      "src": "837e5e8d06a8",
+      "ja": "{AngryB}どう見ても、{AngryA}丸腰の男を{AngryC}背中から撃ったようにしか{AngryB}見えないけど。",
+      "status": "Machine"
+    },
+    {
+      "id": 371260260,
+      "src": "3b6282608566",
+      "ja": "{AngryC}それとも、{SternC}わたしの見間違い{SternB}だった？",
+      "status": "Machine"
+    },
+    {
+      "id": 371260262,
+      "src": "ba8dd3e4e249",
+      "ja": "{AngryA}言っとくけど、{AngryB}あいつなら{SternA}あんたを見逃したりは{SternC}しなかったよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371260264,
+      "src": "2ba02253c138",
+      "ja": "{SternB}なあ、{AngryC}俺は危険じゃない、{ShockA}な？\u3000{SternB}降参する。",
+      "status": "Machine"
+    },
+    {
+      "id": 371260265,
+      "src": "645ad27b58ad",
+      "ja": "降参する。な？",
+      "status": "Machine"
+    },
+    {
+      "id": 371260266,
+      "src": "3f55682df0b3",
+      "ja": "{AngryB}危険じゃない、{SternC}ね。",
+      "status": "Machine"
+    },
+    {
+      "id": 371260267,
+      "src": "6226864021f7",
+      "ja": "{AngryB}それ、{AngryC}死んだ奴に言ってみれば。",
+      "status": "Machine"
+    },
+    {
+      "id": 371260268,
+      "src": "117e31dfae32",
+      "ja": "{ThinkA}まあ、{AngryA}見ればわかる。",
+      "status": "Machine"
+    },
+    {
+      "id": 371260269,
+      "src": "d886f98ef3dd",
+      "ja": "{SternB}あいつを撃つのに、{SternA}すっかり怖じ気づいてた{AngryB}んだから。",
+      "status": "Machine"
+    },
+    {
+      "id": 371260270,
+      "src": "5e4d711b6ca1",
+      "ja": "頼む、助けてくれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371260271,
+      "src": "c9064bb07704",
+      "ja": "{ShockA}頼む。{SadB}俺は、ただ……{AngryB}助けが要るんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371260272,
+      "src": "30b826dc5288",
+      "ja": "{AngryB}わたしには{SternC}そうは見えないけど。",
+      "status": "Machine"
+    },
+    {
+      "id": 371260274,
+      "src": "b8ee8959ea04",
+      "ja": "{ThinkA}まあ、{SmugB}見ればわかるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371260278,
+      "src": "c686afa57724",
+      "ja": "{AngryB}あいつは絶対に撃っとくべきだったよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371260279,
+      "src": "40d0ad904149",
+      "ja": "{AngryB}あんたが{AngryA}丸腰の男を撃つのを、{AngryC}今この目で{SternC}見たんだけど。",
+      "status": "Machine"
+    },
+    {
+      "id": 371260280,
+      "src": "8ef9e465b653",
+      "ja": "{AngryB}それで、{AngryA}あんたをどう思えって{SternB}いうの？",
+      "status": "Machine"
+    },
+    {
+      "id": 371260281,
+      "src": "b4752ba346fc",
+      "ja": "{SternB}ねえ、{SternC}そこから動かないで。",
+      "status": "Machine"
+    },
+    {
+      "id": 371260282,
+      "src": "6889afce0d38",
+      "ja": "{AngryB}わたしは、{AngryC}あんたよりずっと早く{SternC}撃つから。",
+      "status": "Machine"
+    },
+    {
+      "id": 371260283,
+      "src": "58e426fbd6c6",
+      "ja": "{AngryA}わたしは{AngryB}あんたほど甘くない。{SternC}ためらわずに{SternA}撃つよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371260284,
+      "src": "c546e078c78b",
+      "ja": "{SternC}一体何の{WorryA}つもりだ、{SternB}道に木を{AngryA}倒すなんて？",
+      "status": "Machine"
+    },
+    {
+      "id": 371260285,
+      "src": "69445922b82c",
+      "ja": "{SternA}トラックを{NormalA}止めようと{SternA}したんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371260286,
+      "src": "80521b3d6e99",
+      "ja": "{SternB}クソッ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371260287,
+      "src": "959fe3c02cc3",
+      "ja": "やりすぎだろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371260288,
+      "src": "5d8a995a6fa7",
+      "ja": "何のために？",
+      "status": "Machine"
+    },
+    {
+      "id": 371260289,
+      "src": "5aebc4989812",
+      "ja": "死ぬところだったぞ！",
+      "status": "Machine"
+    },
+    {
+      "id": 371260290,
+      "src": "8012804f2189",
+      "ja": "{WorryA}ああ、{AngryB}確かに{SternA}止めたな。",
+      "status": "Machine"
+    },
+    {
+      "id": 371260291,
+      "src": "1021f724fcc1",
+      "ja": "{WorryA}トラックが{ThinkA}何に要るんだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 371260292,
+      "src": "c1a95d12d0f9",
+      "ja": "{SmugB}運転するため。",
+      "status": "Machine"
+    },
+    {
+      "id": 371260293,
+      "src": "fff4f3dd83ee",
+      "ja": "{SmugB}移動手段。",
+      "status": "Machine"
+    },
+    {
+      "id": 371260294,
+      "src": "60f3bf7d56c4",
+      "ja": "{SternB}木が倒れるのが、{ThinkB}思ったより{SternA}遅かった。",
+      "status": "Machine"
+    },
+    {
+      "id": 371260297,
+      "src": "24b39207e435",
+      "ja": "{WorryA}おかげで、{SternA}危うく{AngryB}ぺしゃんこに{AngryA}なるところだった。",
+      "status": "Machine"
+    },
+    {
+      "id": 371260298,
+      "src": "14585bd2e9b4",
+      "ja": "{SternC}手を上げて、{SternA}目を{SternC}閉じて。",
+      "status": "Machine"
+    },
+    {
+      "id": 371260299,
+      "src": "c608b6d45bd9",
+      "ja": "{SternB}なあ、{WorryB}被害者は{WorryA}俺のほうだぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371260300,
+      "src": "fd1b9a9744d2",
+      "ja": "{SternB}みんな{AngryA}被害者だよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371260302,
+      "src": "ae7a958b2029",
+      "ja": "{ShockA}へえ、{SternC}だからお前は俺から盗んでもいいってわけか。",
+      "status": "Machine"
+    },
+    {
+      "id": 371260303,
+      "src": "a034d43a9868",
+      "ja": "これは報酬。助けてあげた分の。",
+      "status": "Machine"
+    },
+    {
+      "id": 371260305,
+      "src": "897e36a2586b",
+      "ja": "これは報酬。助けてあげた分の。",
+      "status": "Machine"
+    },
+    {
+      "id": 371260306,
+      "src": "f57246392387",
+      "ja": "{SternC}手を上げて、{SternB}目を{SternC}閉じて。",
+      "status": "Machine"
+    },
+    {
+      "id": 371260307,
+      "src": "ff5ae7b8b4da",
+      "ja": "{SternB}みんな{AngryA}被害者だよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371260310,
+      "src": "4ec86633891f",
+      "ja": "それは姪の分だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371260314,
+      "src": "eeba5fad75d1",
+      "ja": "あの子に約束したんだ。頼む。",
+      "status": "Machine"
+    },
+    {
+      "id": 371260317,
+      "src": "b1377c706928",
+      "ja": "半分で我慢してもらうしかないね。",
+      "status": "Machine"
+    },
+    {
+      "id": 371260320,
+      "src": "89b5ba14d518",
+      "ja": "目を閉じたまま、100数えてから行って。",
+      "status": "Machine"
+    },
+    {
+      "id": 371260321,
+      "src": "81f21fc19cf9",
+      "ja": "それと、早口で数えるのはなし。ちゃんと一秒ずつね。わかった？",
+      "status": "Machine"
+    },
+    {
+      "id": 371260322,
+      "src": "a8e488286cdd",
+      "ja": "待ってくれ、その――家族のところに戻らなきゃならないんだ。襲われて、俺は……なあ、ここがどこかだけでも知りたいんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371260323,
+      "src": "c7e32bfa657d",
+      "ja": "みんなまだあそこにいる。戻らないと。",
+      "status": "Machine"
+    },
+    {
+      "id": 371260324,
+      "src": "b0479d6f9741",
+      "ja": "じゃあ、あんたを撃って、どのみちバンをもらうってのはどう？",
+      "status": "Machine"
+    },
+    {
+      "id": 371260325,
+      "src": "f6ef9190bd4a",
+      "ja": "こっちのほうが、あんたにはいい取引でしょ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371260326,
+      "src": "8c1e18a474f9",
+      "ja": "ああ、もちろん。取引成立だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371260327,
+      "src": "2f6a05bd4f9a",
+      "ja": "これ、本当に必要か？",
+      "status": "Machine"
+    },
+    {
+      "id": 371260328,
+      "src": "fdf7230e88a8",
+      "ja": "だから、あんたが縛られてたほうが、お互い安全でしょ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371260329,
+      "src": "5120a324c5fb",
+      "ja": "お礼はまだ早いよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371260330,
+      "src": "13691d5eed41",
+      "ja": "こうして一緒にいるだろ？",
+      "status": "Machine"
+    },
+    {
+      "id": 371260331,
+      "src": "31a9d12c9c4e",
+      "ja": "信じてるよ。最後にバンがもらえなかったら、あんたが後悔するってことはね。",
+      "status": "Machine"
+    },
+    {
+      "id": 371260336,
+      "src": "36087a89724f",
+      "ja": "お前はただの泥棒だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371260337,
+      "src": "4e85b7c29315",
+      "ja": "まだ先は長えんだ。お前の話なんか聞く気は――",
+      "status": "Machine"
+    },
+    {
+      "id": 371260342,
+      "src": "125df5646697",
+      "ja": "俺の家族をどうした！？",
+      "status": "Machine"
+    },
+    {
+      "id": 371260344,
+      "src": "3853c1a56644",
+      "ja": "俺がお前なら、口は開かねえな。",
+      "status": "Machine"
+    },
+    {
+      "id": 371260345,
+      "src": "909aa26fb954",
+      "ja": "おい、答えろ！",
+      "status": "Machine"
+    },
+    {
+      "id": 371260346,
+      "src": "7b1ba1637ba5",
+      "ja": "頼む、何か言ってくれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371260347,
+      "src": "dcc75d57cdf1",
+      "ja": "クソ野郎。",
+      "status": "Machine"
+    },
+    {
+      "id": 371260348,
+      "src": "0512d6347315",
+      "ja": "答えろ！",
+      "status": "Machine"
+    },
+    {
+      "id": 371260349,
+      "src": "4f6d23a8c1f5",
+      "ja": "頼むよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 371260350,
+      "src": "976718c5e0f3",
+      "ja": "この、クソ野郎が。",
+      "status": "Machine"
+    },
+    {
+      "id": 371260353,
+      "src": "da2f9de8a1af",
+      "ja": "引き返してくれ！\u3000あそこに家族がいるんだ！",
+      "status": "Machine"
+    },
+    {
+      "id": 371260361,
+      "src": "a3b4a4fd0183",
+      "ja": "{SternA}あいつを{AngryB}撃たなかったん{SternA}だから。",
+      "status": "Machine"
+    },
+    {
+      "id": 371260362,
+      "src": "263c9631928f",
+      "ja": "{AngryB}あいつを{SternC}撃たなかったん{SternB}だから。",
+      "status": "Machine"
+    },
+    {
+      "id": 371260363,
+      "src": "0e6f821d30f1",
+      "ja": "{SmugB}あんたの{ThinkA}お友達も、{AngryA}逃げてっちゃったし。",
+      "status": "Machine"
+    },
+    {
+      "id": 371260364,
+      "src": "89e04c2daaa2",
+      "ja": "{SmugB}自分の身は{SternC}自分で守れる{SternB}みたいじゃない。",
+      "status": "Machine"
+    },
+    {
+      "id": 371260366,
+      "src": "f8ac43285a4a",
+      "ja": "{AngryB}あいつが{AngryA}戻ってきて助けてくれるとは{AngryB}思えないけど。",
+      "status": "Machine"
+    },
+    {
+      "id": 371260367,
+      "src": "1a7332f9e22f",
+      "ja": "{ThinkB}まあ、{SternB}少なくとも、{SternA}あのクソ野郎とは違うって{SternB}ことはわかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 371260368,
+      "src": "c0ecc0d759c1",
+      "ja": "言っとくけど、あいつならためらわずにあんたを撃ってたよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371260370,
+      "src": "fa3b7900dca3",
+      "ja": "{AngryA}それでいい。{AngryB}そのまま前を{AngryA}向いてて。",
+      "status": "Machine"
+    },
+    {
+      "id": 371260371,
+      "src": "d6a0c94d4f29",
+      "ja": "{AngryB}どうやら、{ThinkB}あいつを{AngryA}見逃したみたいだね。",
+      "status": "Machine"
+    },
+    {
+      "id": 371260372,
+      "src": "4e35648d215f",
+      "ja": "{SternB}なあ。{SternA}今日はもう、{AngryC}クソみたいな日なんだ{AngryB}よ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371260373,
+      "src": "5d9d80e73026",
+      "ja": "{SternC}これは、見たまんまの{SternB}ことじゃないんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371260374,
+      "src": "92312fb7f58c",
+      "ja": "{AngryB}あいつなら{AngryA}あんたを見逃したり{AngryB}しなかったと思うけど。",
+      "status": "Machine"
+    },
+    {
+      "id": 371260375,
+      "src": "a2f54fe73a28",
+      "ja": "{NormalB}よし。{SternB}じゃあ、ばかな真似はしないで。",
+      "status": "Machine"
+    },
+    {
+      "id": 371260376,
+      "src": "32b6cdf503a6",
+      "ja": "{AngryB}そういう意味じゃ{SternC}ない。",
+      "status": "Machine"
+    },
+    {
+      "id": 371260377,
+      "src": "caeb872fe815",
+      "ja": "好きに呼べよ。お前は泥棒だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371260378,
+      "src": "e85b1b7f0f9e",
+      "ja": "おい、それは姪の分なんだ。あの子はチョコが何より好きなんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371260379,
+      "src": "1682b55dd95d",
+      "ja": "戻せ。今すぐ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371260380,
+      "src": "3cb2e0a73dd4",
+      "ja": "あのバンは俺たちの家なんだ。あれしかないんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371260381,
+      "src": "a53593c333d2",
+      "ja": "つまり、断るってことね。",
+      "status": "Machine"
+    },
+    {
+      "id": 371260382,
+      "src": "816be6cef573",
+      "ja": "{ShockA}待て。{SternC}お前が{ShockA}やったのか？\u3000{WorryA}あの木を？",
+      "status": "Machine"
+    },
+    {
+      "id": 371260383,
+      "src": "619886199118",
+      "ja": "{ShockA}子どもじゃないか……",
+      "status": "Machine"
+    }
+  ]
+}

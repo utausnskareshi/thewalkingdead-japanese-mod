@@ -1,0 +1,1441 @@
+{
+  "schema": 1,
+  "set": "WalkingDead304",
+  "landb": "env_battingcages_english.landb",
+  "entries": [
+    {
+      "id": 371540027,
+      "src": "1e56433f3c80",
+      "ja": "ねえ、あんたハビエル・ガルシアだろ？\u3000野球選手の？",
+      "status": "Machine"
+    },
+    {
+      "id": 371540028,
+      "src": "cd991e071c97",
+      "ja": "ファンのためなら喜んで！",
+      "status": "Machine"
+    },
+    {
+      "id": 371540029,
+      "src": "95b6d761310b",
+      "ja": "今はだめだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540031,
+      "src": "6076f6c3c6c8",
+      "ja": "{SternA}今はだめだ、坊主！",
+      "status": "Machine"
+    },
+    {
+      "id": 371540032,
+      "src": "3f6b7acf5caa",
+      "ja": "{HappyA}いいとも、坊主！",
+      "status": "Machine"
+    },
+    {
+      "id": 371540033,
+      "src": "e722308b0600",
+      "ja": "マジで！\u3000ありがとう！",
+      "status": "Machine"
+    },
+    {
+      "id": 371540036,
+      "src": "a8f1edd9cff8",
+      "ja": "{SternA}ファンをがっかりさせるなよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540166,
+      "src": "7a73bbeb7fd2",
+      "ja": "{ThinkA}そういうしゃべり方をすると、気が晴れるのか？",
+      "status": "Machine"
+    },
+    {
+      "id": 371540168,
+      "src": "c54ef801a026",
+      "ja": "{AngryB}ああ、クソったれ！",
+      "status": "Machine"
+    },
+    {
+      "id": 371540169,
+      "src": "f829b08c7b6e",
+      "ja": "{HappyA}ツーストライク！",
+      "status": "Machine"
+    },
+    {
+      "id": 371540170,
+      "src": "3e79954664d2",
+      "ja": "{ThinkA}俺がお前の立場なら、{SternA}バッティングセンターなんか一生近寄らないね。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540182,
+      "src": "ac6da272a2ef",
+      "ja": "{DisgustA}振った、空振り！",
+      "status": "Machine"
+    },
+    {
+      "id": 371540184,
+      "src": "9edcc4c14db4",
+      "ja": "{HappyB}入った、ホームラン！\u3000{FaceAccent}こりゃ驚いた！",
+      "status": "Machine"
+    },
+    {
+      "id": 371540186,
+      "src": "c2864ddf4d74",
+      "ja": "{HappyA}次は射撃場にしよう。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540197,
+      "src": "3562b78c172b",
+      "ja": "{AngryA}ポンコツめ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540198,
+      "src": "60fcd2f3201d",
+      "ja": "{PainB}腕がズキズキする。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540200,
+      "src": "d70b7f4816d1",
+      "ja": "{ThinkA}俺のせいにするなよ。{SternA}ちゃんと集中しなきゃ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540207,
+      "src": "66fa479824eb",
+      "ja": "こいつは痛いぞ！",
+      "status": "Machine"
+    },
+    {
+      "id": 371540217,
+      "src": "401eae2d4edf",
+      "ja": "待てよ……話をしよう。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540218,
+      "src": "9fb454fd82ce",
+      "ja": "デヴィッド、大人になれ！",
+      "status": "Machine"
+    },
+    {
+      "id": 371540219,
+      "src": "10748d077994",
+      "ja": "どこへ行くんだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 371540220,
+      "src": "e01cabdc7b7c",
+      "ja": "{SternA}デヴィッド！\u3000駄々をこねるのはやめろ。{BodyAccent}大人になれよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 371540254,
+      "src": "9cf901f1b7a5",
+      "ja": "ねえ！",
+      "status": "Machine"
+    },
+    {
+      "id": 371540278,
+      "src": "4cb40b836daa",
+      "ja": "{AngryA}痛っ！\u3000クソッ！",
+      "status": "Machine"
+    },
+    {
+      "id": 371540280,
+      "src": "d4795977ec9d",
+      "ja": "{SternA}ったく。そろそろおさらばする頃合いかもな。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540293,
+      "src": "e8c4afdfbad4",
+      "ja": "{WorryA}デヴィッド、どうしたんだよ？\u3000{SternA}戻ってこいよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 371540346,
+      "src": "0198a3bcfa9b",
+      "ja": "{ThinkA}ああ。{HappyA}あんたもやってみなよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540370,
+      "src": "c47a3fa15dd5",
+      "ja": "{SternA}おい、そのクソ実況をやめろ。{AngryB}本気で言ってるんだぞ！",
+      "status": "Machine"
+    },
+    {
+      "id": 371540371,
+      "src": "7664cc8aa1ed",
+      "ja": "ごめん。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540372,
+      "src": "8be6eb196a9b",
+      "ja": "やめる気はないね。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540373,
+      "src": "8d14554f0acf",
+      "ja": "落ち着けよ、デヴィッド。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540374,
+      "src": "9b669555070f",
+      "ja": "{ThinkA}おっと！\u3000ごめん、デヴィッド。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540375,
+      "src": "e52e9bd80ee7",
+      "ja": "{SternA}なあ、俺を元気づけようとしてくれるのはうれしいよ。本当に。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540377,
+      "src": "367aaaf1b93f",
+      "ja": "{HappyA}やめる気はないね。{HappyB}楽しすぎるんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540380,
+      "src": "86eb303c1663",
+      "ja": "{AngryA}ぺちゃくちゃ、しゃべってばかりだな。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540381,
+      "src": "7f4dc436502e",
+      "ja": "{DisgustA}うっとうしいんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540382,
+      "src": "89f6effbbaa7",
+      "ja": "{ThinkA}おいおい！\u3000もっと気楽にいけよ、デヴィッド。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540388,
+      "src": "3aaac6f20b9d",
+      "ja": "サインもらえる？",
+      "status": "Machine"
+    },
+    {
+      "id": 371540390,
+      "src": "8fc280cdd23a",
+      "ja": "{SternA}ガルシア、チームのために体を張った！\u3000{SternB}こいつは痛いぞ！",
+      "status": "Machine"
+    },
+    {
+      "id": 371540391,
+      "src": "55c201b84681",
+      "ja": "{AngryA}ちくしょう、ハビ。{AngryB}クソッ、だから言っただろうが！",
+      "status": "Machine"
+    },
+    {
+      "id": 371540405,
+      "src": "6d8913d3533a",
+      "ja": "あんたが追放されて、せいせいしたよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 371540406,
+      "src": "de1a320cc1b2",
+      "ja": "俺のボールにサインしてくれたら、マジで最高なんだけど！",
+      "status": "Machine"
+    },
+    {
+      "id": 371540407,
+      "src": "a530a7b19e3f",
+      "ja": "あんたの試合、いつも見てたんだ！",
+      "status": "Machine"
+    },
+    {
+      "id": 371540415,
+      "src": "d98381cc28ec",
+      "ja": "{DisgustA}ああ、クソッ！",
+      "status": "Machine"
+    },
+    {
+      "id": 371540416,
+      "src": "5563d9da196a",
+      "ja": "{HappyB}ワンストライク！",
+      "status": "Machine"
+    },
+    {
+      "id": 371540417,
+      "src": "9400b529740b",
+      "ja": "{SternA}久しぶりだからな、{FaceAccent}それだけだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540418,
+      "src": "10b4a624710b",
+      "ja": "{ThinkA}俺もだよ。{DisgustA}リーグを追い出されてから、バットなんて握ってない。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540422,
+      "src": "fcb0e8a331fc",
+      "ja": "{HappyA}信じられません。スタンドは大熱狂です！",
+      "status": "Machine"
+    },
+    {
+      "id": 371540423,
+      "src": "e0c6db33b686",
+      "ja": "{SternA}見てな。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540424,
+      "src": "263df1c08d85",
+      "ja": "{ThinkA}あんたのせいで気が散るんだけど。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540425,
+      "src": "415f433d0aaa",
+      "ja": "{DisgustA}ガルシアの快進撃も、ここまでか……",
+      "status": "Machine"
+    },
+    {
+      "id": 371540426,
+      "src": "5a20f3d823b2",
+      "ja": "{HappyA}乗るか？",
+      "status": "Machine"
+    },
+    {
+      "id": 371540427,
+      "src": "9ddc543c5ca0",
+      "ja": "{WorryA}おい、デヴィッド！",
+      "status": "Machine"
+    },
+    {
+      "id": 371540428,
+      "src": "7c4ee5afe20e",
+      "ja": "{SternA}何をしようってんだ？\u3000{DisgustA}金でも賭けるか？",
+      "status": "Machine"
+    },
+    {
+      "id": 371540429,
+      "src": "7e0157b1d6ff",
+      "ja": "{SternA}もう賭けはやらないって、知ってるだろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540431,
+      "src": "c6cad41aae0d",
+      "ja": "{HappyA}まあ、とにかく連れてきてくれてありがとな。{SternA}気晴らしが欲しかったんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540432,
+      "src": "4c388d204117",
+      "ja": "{DisgustA}お前にだけは説教されたくないね、ハビ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540434,
+      "src": "e058b31e7d71",
+      "ja": "{SternB}おいおい、バッティングセンターは遊びじゃないんだぞ！",
+      "status": "Machine"
+    },
+    {
+      "id": 371540435,
+      "src": "1654e069cb16",
+      "ja": "{SmugA}まあ、まだ何回かは振れそうだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540436,
+      "src": "bd1c97976435",
+      "ja": "{SternA}お前に野球を教えてやったのは俺だったよな。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540437,
+      "src": "d2b789eb731d",
+      "ja": "{ThinkA}悪い。{SternA}平静を保とうとしてたんだが――",
+      "status": "Machine"
+    },
+    {
+      "id": 371540438,
+      "src": "b4c2afd429d3",
+      "ja": "{AngryA}嫌みを言わずにはいられないのか、{AngryB}お前は？",
+      "status": "Machine"
+    },
+    {
+      "id": 371540439,
+      "src": "d2456922f6db",
+      "ja": "{SternB}こういう話は{BodyAccent}苦手なんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540440,
+      "src": "fa48fc5b7966",
+      "ja": "{SternA}またか。「スターのハビ」は、{DisgustA}自分が俺より上だと思ってやがる。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540447,
+      "src": "7e2f3acead8a",
+      "ja": "わかるように話してくれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540448,
+      "src": "79ce64aa19e5",
+      "ja": "{ThinkA}どうしたんだよ？\u3000{SternA}デヴィッド、わけがわからないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540449,
+      "src": "248bc40c5705",
+      "ja": "{WorryA}あんたは俺を助けようとしてくれた。だろ？\u3000{SternA}今度は俺に助けさせてくれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540450,
+      "src": "5ec561a969c1",
+      "ja": "{AngryA}本当に助けたいのか？\u3000{SternA}いいだろう。来週、軍の募集事務所まで車で送ってくれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540451,
+      "src": "799b9b11bf9b",
+      "ja": "{ThinkA}軍だって？",
+      "status": "Machine"
+    },
+    {
+      "id": 371540453,
+      "src": "b4269e1ddef9",
+      "ja": "{SternA}俺は軍に戻るべきなんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540454,
+      "src": "9d5000a761b9",
+      "ja": "その態度はやめろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540455,
+      "src": "34750826a76c",
+      "ja": "{SternA}ただ……ただ、あんたのその態度にうんざりなんだよ、{SternB}デヴィッド。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540458,
+      "src": "83a845397f68",
+      "ja": "この話でけんかはよそう。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540459,
+      "src": "98e9fbca2db1",
+      "ja": "{SternA}あんたが心配なんだよ、兄貴。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540462,
+      "src": "2c062f8e4c9c",
+      "ja": "家族にはあんたが必要だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540463,
+      "src": "e2c80341291b",
+      "ja": "そんなことしても何も解決しない！",
+      "status": "Machine"
+    },
+    {
+      "id": 371540464,
+      "src": "f2b215a6da8c",
+      "ja": "やるべきことをやれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540466,
+      "src": "d9b77978b31d",
+      "ja": "{WorryA}仕事は最悪だし、ケイトとは{FaceAccent}{BodyAccent}顔を合わせりゃけんかだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540467,
+      "src": "ed812b6722ea",
+      "ja": "{HappyA}じゃあ、このスーパースターが恩返ししてやるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540475,
+      "src": "420020b034f2",
+      "ja": "{SternB}その、なんだ、もう少しよく考えたほうがいいんじゃないか。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540476,
+      "src": "20243a5a5871",
+      "ja": "{SternA}ちゃんと考えてきたさ。何か月もな。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540477,
+      "src": "ea6e2bc0db6d",
+      "ja": "{SternA}ああ、そうだな。うん。やるべきことをやれよ。{SternB}軍はあんたのためになるかもしれない。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540479,
+      "src": "d15177965022",
+      "ja": "{SternA}もっと反対されると思ってたよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540485,
+      "src": "dab0e8696f04",
+      "ja": "任せてくれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540497,
+      "src": "4d71e52840a3",
+      "ja": "{SternB}行きたいなら、行けばいい。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540499,
+      "src": "8ddc4f0e683a",
+      "ja": "{SternB}お前もやっと大人になったな。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540502,
+      "src": "4d71e52840a3",
+      "ja": "{SternB}行きたいなら、行けばいい。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540506,
+      "src": "57ab184eaca8",
+      "ja": "{SternA}お前は満足だって言うし、{AngryA}{BodyAccent}俺はもう帰る。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540507,
+      "src": "60777bb29649",
+      "ja": "{ThinkA}何だよ！\u3000{FaceAccent}{BodyAccent}一日中遊ぶつもりだったのに。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540509,
+      "src": "d1b2c1d33266",
+      "ja": "{AngryA}{BodyAccent}それも変わるさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540513,
+      "src": "7b4be945b6f5",
+      "ja": "{HappyA}誰宛てに書けばいい？",
+      "status": "Machine"
+    },
+    {
+      "id": 371540514,
+      "src": "53fd70295fc8",
+      "ja": "ああ、だめだめ、宛名はなし。追放された選手のサインは、宛名入りのガラクタより転売でずっと高く売れるんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540515,
+      "src": "634c432a652d",
+      "ja": "あんたの名前だけでいいよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540516,
+      "src": "530360266809",
+      "ja": "日付とかも書かないでよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540518,
+      "src": "ddb19c6950a0",
+      "ja": "遠慮しとく。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540519,
+      "src": "f41dc08d79c6",
+      "ja": "［価値をなくす］",
+      "status": "Machine"
+    },
+    {
+      "id": 371540520,
+      "src": "405bf59b40b0",
+      "ja": "{ThinkA}で、何か言いかけてたよな？",
+      "status": "Machine"
+    },
+    {
+      "id": 371540522,
+      "src": "d5cf299b2eb4",
+      "ja": "{SternA}気に入ってくれるといいな。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540523,
+      "src": "5c0acfc2bba1",
+      "ja": "うん、もちろん。これなら10ドルにはなるかも！",
+      "status": "Machine"
+    },
+    {
+      "id": 371540524,
+      "src": "9382dfe7806e",
+      "ja": "{SternA}遠慮しとく。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540525,
+      "src": "c325466e2f3a",
+      "ja": "あっそ。どうせ下手くそだったくせに。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540526,
+      "src": "ee79ef0f6112",
+      "ja": "何だよ、これ？",
+      "status": "Machine"
+    },
+    {
+      "id": 371540527,
+      "src": "ce0b247f6831",
+      "ja": "{SternA}金が欲しいのか？\u3000{HappyA}なら働きな。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540528,
+      "src": "08d018139a23",
+      "ja": "ちぇっ！\u3000もういいよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540544,
+      "src": "676acdd48596",
+      "ja": "{AngryA}一日中お前の{AngryB}応援団をやるつもりはないぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540545,
+      "src": "57539a672b00",
+      "ja": "{SternA}お前はもう大人なんだ。{SternB}俺はもう付き合いきれない。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540549,
+      "src": "7c5e899d328a",
+      "ja": "［かっ飛ばす］",
+      "status": "Machine"
+    },
+    {
+      "id": 371540554,
+      "src": "7c5e899d328a",
+      "ja": "［かっ飛ばす］",
+      "status": "Machine"
+    },
+    {
+      "id": 371540556,
+      "src": "3d58b762b86b",
+      "ja": "{HappyA}おおっ！\u3000ガルシア、絶好調！",
+      "status": "Machine"
+    },
+    {
+      "id": 371540559,
+      "src": "7c5e899d328a",
+      "ja": "［かっ飛ばす］",
+      "status": "Machine"
+    },
+    {
+      "id": 371540570,
+      "src": "2c3725288413",
+      "ja": "もう手遅れだって。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540571,
+      "src": "b19c46be474e",
+      "ja": "楽しもうぜ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540573,
+      "src": "5849230e2c3b",
+      "ja": "もうスターじゃない。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540575,
+      "src": "f64f6b1c90d5",
+      "ja": "［空振りする］",
+      "status": "Machine"
+    },
+    {
+      "id": 371540580,
+      "src": "91186653a623",
+      "ja": "子どもたちはまだ小さい。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540581,
+      "src": "4fc6bf5ee9c2",
+      "ja": "それはあんたの責任だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540582,
+      "src": "f64f6b1c90d5",
+      "ja": "［空振りする］",
+      "status": "Machine"
+    },
+    {
+      "id": 371540583,
+      "src": "b450af13f050",
+      "ja": "［空振りする］",
+      "status": "Machine"
+    },
+    {
+      "id": 371540585,
+      "src": "f2f3599ca8b2",
+      "ja": "{ThinkA}ああ、{HappyA}こいつを握ってるだけで気分がよくなるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540586,
+      "src": "f34b9b6b7964",
+      "ja": "{ThinkB}あー……ずっと悩んでることがあって――",
+      "status": "Machine"
+    },
+    {
+      "id": 371540587,
+      "src": "542e688df865",
+      "ja": "{WorryA}大丈夫か？",
+      "status": "Machine"
+    },
+    {
+      "id": 371540588,
+      "src": "005427563be6",
+      "ja": "{ThinkA}いや。今日は{SternA}家族水入らずの時間のはずだろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540589,
+      "src": "786fbd0507c9",
+      "ja": "{ThinkA}いや、あとでいい。{SternA}今は、野球の{HappyA}大スター様の前で恥をかかないことに集中しないとな。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540590,
+      "src": "55539ac628da",
+      "ja": "{SternA}今のところ、一球も打ててない。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540591,
+      "src": "b1fadc3d9b36",
+      "ja": "{SternB}もっとやれるはずなんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540592,
+      "src": "dce98a92bd63",
+      "ja": "{SternA}なあ、気にするなよ。{HappyA}{FaceAccent}楽しみに来てるんだろ？",
+      "status": "Machine"
+    },
+    {
+      "id": 371540594,
+      "src": "0e34aa52cd3a",
+      "ja": "{ThinkA}はいはい。{SternA}どうだかな。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540596,
+      "src": "63fe036fb4c2",
+      "ja": "{AngryA}これでも精一杯やってるんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540597,
+      "src": "cd15bb8dd72f",
+      "ja": "{ThinkA}「元」野球スター、だろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540598,
+      "src": "3f7e09422b81",
+      "ja": "{SternA}人前で付きまとわれるなら、スターだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540599,
+      "src": "8580cf5be4be",
+      "ja": "{HappyA}ああ、そこは悪くないね。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540602,
+      "src": "6c77fbd4ca90",
+      "ja": "あっそ。どうせ時間の無駄だったし。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540603,
+      "src": "1ab568a15207",
+      "ja": "{HappyA}いいご身分だな。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540605,
+      "src": "e8e5e51a5e9f",
+      "ja": "{SternA}何も言わなくていい。前途多難なのはわかってる。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540606,
+      "src": "df684b3e7426",
+      "ja": "{SternA}野球に戻ろう。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540607,
+      "src": "d2c980ae2a39",
+      "ja": "{AngryA}見せつけずにはいられなかったんだろ？",
+      "status": "Machine"
+    },
+    {
+      "id": 371540608,
+      "src": "80e11d1d2ca5",
+      "ja": "{SternA}俺に合わせて下手になることはないぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540609,
+      "src": "0b67463077d8",
+      "ja": "{AngryA}振りもしなかったじゃないか！",
+      "status": "Machine"
+    },
+    {
+      "id": 371540611,
+      "src": "f6dda622b420",
+      "ja": "{HappyA}ガルシア、ワンストライク。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540612,
+      "src": "8aa4dea2a555",
+      "ja": "{SternB}冗談で言ってるんじゃない。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540613,
+      "src": "d4f8d786fab1",
+      "ja": "{HappyB}ガルシア、{FaceAccent}手がつけられません！",
+      "status": "Machine"
+    },
+    {
+      "id": 371540615,
+      "src": "b1a2c0c19f58",
+      "ja": "{DisgustA}ファンは大事にしないとな、スター様。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540616,
+      "src": "2f76ff39f899",
+      "ja": "{SternA}お前の自尊心は、もう十分満たされただろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540617,
+      "src": "f47c984677a1",
+      "ja": "{HappyA}上向いてきたぞ！",
+      "status": "Machine"
+    },
+    {
+      "id": 371540618,
+      "src": "34305b88f927",
+      "ja": "{SternA}お前がふざけるのをやめたからだろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540619,
+      "src": "89d40283bb1c",
+      "ja": "{SternA}な？\u3000{HappyA}誰だって調子の悪い日はあるさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540620,
+      "src": "d8e50b7a5886",
+      "ja": "{ThinkA}おいおい。{SternA}俺のために下手になるなよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540621,
+      "src": "c6f9a1039ce6",
+      "ja": "{SternA}やれやれ、ツイてないな。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540622,
+      "src": "bdefc59f2dcf",
+      "ja": "{SternA}その気になりゃ打てるくせに。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540623,
+      "src": "147b15420711",
+      "ja": "{SternA}打つふりくらいはできただろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540624,
+      "src": "a4a06f1bbec4",
+      "ja": "{ThinkA}射撃はあんまりやらないんだよな。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540625,
+      "src": "b96dddb92f27",
+      "ja": "{SternA}俺はやる。{HappyA}しかも得意だ！",
+      "status": "Machine"
+    },
+    {
+      "id": 371540627,
+      "src": "f49610158fec",
+      "ja": "{AngryA}わかったよ。{SternA}いちいち見せつけるな。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540628,
+      "src": "8b5af4dcb31e",
+      "ja": "{HappyA}ふう、腕がなまったかと思ったよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 371540629,
+      "src": "604d6c444425",
+      "ja": "{AngryA}勘弁してくれ……",
+      "status": "Machine"
+    },
+    {
+      "id": 371540630,
+      "src": "0764d7161806",
+      "ja": "{SternA}わざとか……",
+      "status": "Machine"
+    },
+    {
+      "id": 371540633,
+      "src": "babea46b0448",
+      "ja": "{ThinkA}ああ、もういい。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540634,
+      "src": "5baf2233706c",
+      "ja": "{DisgustA}もうやめだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540635,
+      "src": "5342e9e7d2d0",
+      "ja": "{WorryA}デヴィッド――",
+      "status": "Machine"
+    },
+    {
+      "id": 371540638,
+      "src": "0aaf7bbc5f09",
+      "ja": "{SternA}お前とまた打ち解けたくて、ここに来たんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540639,
+      "src": "b3f5337a2bd6",
+      "ja": "{AngryA}なのにお前は、{BodyAccent}俺に恥をかかせることしか考えてない。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540640,
+      "src": "2ed7302a03a7",
+      "ja": "{DisgustA}{BodyAccent}ついてくるな！",
+      "status": "Machine"
+    },
+    {
+      "id": 371540642,
+      "src": "2efa3064fafc",
+      "ja": "{AngryA}もう何年も、ずっとそうだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540643,
+      "src": "2bd0c453ce54",
+      "ja": "{AngryB}お前はいつだって{FaceAccent}{BodyAccent}自分のことしか考えてない。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540644,
+      "src": "21a3f6226d45",
+      "ja": "{DisgustA}俺をからかうのが好きなんだろ。{SternA}でも、俺が何を抱えてるか、お前にはわかりっこない。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540646,
+      "src": "3e358dd31659",
+      "ja": "{SternA}もう「スターの兄貴」ではいられない。{SternB}自分が自分でいられる場所に行かなきゃならないんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540648,
+      "src": "47de81c6f55f",
+      "ja": "{DisgustA}言うことはないのか？\u3000{SternA}なら、たまには黙って聞け。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540650,
+      "src": "00f98548c341",
+      "ja": "{ThinkA}なあ、軍に戻ったって、{SternA}あんたの人生の問題は何も解決しないぞ！",
+      "status": "Machine"
+    },
+    {
+      "id": 371540651,
+      "src": "3a920251e7d6",
+      "ja": "{ThinkA}あそこには、生きる目的があった。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540652,
+      "src": "01c062626925",
+      "ja": "{SternA}一目置かれてた。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540653,
+      "src": "fe0705adbac3",
+      "ja": "{SternA}お前が納得してないのはわかる。でも、信じてくれ。{SternB}ずっと前から考えてたんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540654,
+      "src": "d0b82cd6928c",
+      "ja": "{SadA}ケイトとは、しばらく前からうまくいってない。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540658,
+      "src": "c9324ce9ba4d",
+      "ja": "{SternB}あんたを止めるつもりはないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540659,
+      "src": "6111224ac92d",
+      "ja": "{ThinkA}そうか……{HappyA}なら、いい。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540665,
+      "src": "0ffa162173bd",
+      "ja": "{ThinkA}これが望んだ人生だってふりは、もう続けられない。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540666,
+      "src": "25dbb60481bb",
+      "ja": "{SternA}もう無理だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540667,
+      "src": "2f621a65e64d",
+      "ja": "{SternA}だめだ、子どもたちはまだ小さい。置いていけるかよ。{SternB}そばにいて、その、いろいろコーチしてやらなきゃ！",
+      "status": "Machine"
+    },
+    {
+      "id": 371540668,
+      "src": "878c06030536",
+      "ja": "{AngryA}子育ての何がわかるってんだ、ハビ？",
+      "status": "Machine"
+    },
+    {
+      "id": 371540670,
+      "src": "4d0cc6e35471",
+      "ja": "{SternA}ああ、もう話すことはなさそうだな。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540674,
+      "src": "0da632e40c00",
+      "ja": "{SternA}そこは確かめておきたいんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540675,
+      "src": "e78774bb983f",
+      "ja": "{SternB}自分の中ではな。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540676,
+      "src": "f9aef7daa04d",
+      "ja": "{SternA}あんたの家族だろ、デヴィッド。俺のじゃない。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540682,
+      "src": "404325118939",
+      "ja": "{SternA}正直に言う。俺が行けば、みんなにつらい思いをさせる。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540684,
+      "src": "c75cb0972464",
+      "ja": "{SternA}お前も手を貸してくれるよな？\u3000{ThinkA}ケイトを放っておいたりしないよな？",
+      "status": "Machine"
+    },
+    {
+      "id": 371540685,
+      "src": "d4a49e5330da",
+      "ja": "{SternB}あんたがここにいて、支えてやらなきゃ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540686,
+      "src": "27c55526afb3",
+      "ja": "{DisgustA}いつもの自分勝手か……",
+      "status": "Machine"
+    },
+    {
+      "id": 371540687,
+      "src": "2e5114de86b4",
+      "ja": "{SternA}家族のことなんか、クソほどもわかっちゃいないくせに。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540688,
+      "src": "f9aef7daa04d",
+      "ja": "{SternA}あんたの家族だろ、デヴィッド。俺のじゃない。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540689,
+      "src": "d4a49e5330da",
+      "ja": "{SternB}あんたがここにいて、支えてやらなきゃ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540692,
+      "src": "3922388b531d",
+      "ja": "{SternA}あんたがやらないなら、俺がみんなを支えるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540693,
+      "src": "3922388b531d",
+      "ja": "{SternA}あんたがやらないなら、俺がみんなを支えるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540694,
+      "src": "fc273a070082",
+      "ja": "{HappyA}ありがとう。{SmugA}本当に感謝してる。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540695,
+      "src": "c9446526806e",
+      "ja": "{SternA}行くぞ。{DisgustA}もうここを出たい。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540696,
+      "src": "fb68b3d50b4c",
+      "ja": "{ThinkA}俺たち、大丈夫か？",
+      "status": "Machine"
+    },
+    {
+      "id": 371540697,
+      "src": "65ae8300411f",
+      "ja": "ああ……{HappyA}大丈夫だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540698,
+      "src": "49c3d3ed0622",
+      "ja": "{SternA}行こう。ここを出るぞ。{HappyB}ビールをおごってやる。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540711,
+      "src": "7c1a3c48b678",
+      "ja": "{SternA}あんたは家庭持ちだろ、デヴィッド。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540712,
+      "src": "1df097e9f683",
+      "ja": "{ThinkA}だろ？\u3000家族はあんたに家にいてほしいんだ。{SternB}家にあんたが必要なんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540713,
+      "src": "859931175317",
+      "ja": "{WorryA}それが父親の務めだろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540714,
+      "src": "d5172c17974b",
+      "ja": "{SternA}前に派遣されたときは、子どもはいなかった。だから今は、何をするにしても{SternB}子どもたちを第一に考えなきゃ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540715,
+      "src": "0c53ffa7cd0f",
+      "ja": "{SternA}自分の務めを果たそうとしてるんだ――{SternB}だから行かなきゃならない。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540716,
+      "src": "019252da782a",
+      "ja": "{AngryA}あいつらを第一に考えてるさ。{AngryB}だから出ていかなきゃならないんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540719,
+      "src": "6adf3778fcae",
+      "ja": "{SternA}お前にはわからないんだ。{DisgustA}自分のことしか考えてないからな。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540720,
+      "src": "9a75fca48aeb",
+      "ja": "{DisgustB}{BodyAccent}もううんざりなんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540727,
+      "src": "b57a4af0b23a",
+      "ja": "弱音を吐くな。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540728,
+      "src": "7795b8289a0f",
+      "ja": "もっと集中しろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540729,
+      "src": "df841b347e59",
+      "ja": "さっさと済ませよう。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540730,
+      "src": "bc8eabcb2617",
+      "ja": "{SternA}お前が本当にここに来たがるとはな。いまだに信じられないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540731,
+      "src": "3ed376d634cb",
+      "ja": "{ThinkA}まあ、{SternA}調子を取り戻す時間は、午後いっぱいあるさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540732,
+      "src": "8549ca726d35",
+      "ja": "{ThinkA}でも、俺がいなくなれば……{SternA}そのほうが、みんなのためになる気がするんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540733,
+      "src": "4ddcb7e43b71",
+      "ja": "{ThinkA}ケイトには、ときどき手助けが要るかもしれない。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540734,
+      "src": "c5d12ba3afad",
+      "ja": "{ThinkA}お前に期待しすぎたらしいな。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540735,
+      "src": "c03df1b098dd",
+      "ja": "{SternA}気にするな。何とかするさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540736,
+      "src": "8e062fde517d",
+      "ja": "{HappyA}いいよ。でも、さっさと済ませよう。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540737,
+      "src": "e336cde3d905",
+      "ja": "{ThinkA}ほら、行けよ。{SternA}ファンを待たせるな。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540738,
+      "src": "4c1991c95b86",
+      "ja": "{SternA}今ちょっと取り込み中なんだ、坊主。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540739,
+      "src": "26711ed6953a",
+      "ja": "あんた誰だよ？",
+      "status": "Machine"
+    },
+    {
+      "id": 371540740,
+      "src": "ce3c4278a17c",
+      "ja": "{SternA}おいおい。{DisgustA}弱音を吐くなよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 371540741,
+      "src": "fd811bbd9858",
+      "ja": "{HappyA}へっ。昔は{SternA}俺がお前にそう言ってたもんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540742,
+      "src": "dada258582e9",
+      "ja": "{SternA}そうだっけ？",
+      "status": "Machine"
+    },
+    {
+      "id": 371540743,
+      "src": "b9654c92e453",
+      "ja": "{SternA}ああ。もっと若かったころにな。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540744,
+      "src": "e94240fe9368",
+      "ja": "{AngryB}いいかげん黙れ！",
+      "status": "Machine"
+    },
+    {
+      "id": 371540745,
+      "src": "86ae0889a9be",
+      "ja": "{ThinkA}どうかな。{ThinkB}ずっと考えてたんだが――",
+      "status": "Machine"
+    },
+    {
+      "id": 371540746,
+      "src": "512c31374a06",
+      "ja": "親父もおふくろも心配する。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540747,
+      "src": "a6493934b59b",
+      "ja": "止めはしない。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540748,
+      "src": "be3e6c25443d",
+      "ja": "ったく。親父もおふくろも、心配で寝込んじまうぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540749,
+      "src": "27129505d570",
+      "ja": "前に派遣されたとき、二人がどんなに参ってたか、あんたは見てないだろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540750,
+      "src": "1b5dbf50b7d3",
+      "ja": "誰だって人生は楽じゃないんだ、ハビ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540751,
+      "src": "ac478f5c5589",
+      "ja": "お前以外はな。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540752,
+      "src": "668df73435e3",
+      "ja": "ふん。もう手遅れだよ、デヴィッド。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540753,
+      "src": "99ba76da4d1a",
+      "ja": "とっくに後の祭りだって。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540754,
+      "src": "0178aaf093de",
+      "ja": "もう帰るのか！？",
+      "status": "Machine"
+    },
+    {
+      "id": 371540755,
+      "src": "71c115fcf64c",
+      "ja": "おい、一息つけって。話は聞くよ。でも、言い争うことはないだろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540756,
+      "src": "d3dd052cd2cc",
+      "ja": "お前はいつだって自分のことしか考えてない。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540757,
+      "src": "9a296a7f2ea0",
+      "ja": "「遊びじゃない」なんて、お前にだけは言われたくないね、ハビ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540758,
+      "src": "2e06a5fabe84",
+      "ja": "うわー！\u3000今日は本当にだめだな。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540759,
+      "src": "6610f049f1f3",
+      "ja": "ああ、そうだろうとも。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540760,
+      "src": "afca25be7433",
+      "ja": "わかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 371540761,
+      "src": "dda74540ab95",
+      "ja": "もっと遊べると思ってた。",
+      "status": "Machine"
+    }
+  ]
+}

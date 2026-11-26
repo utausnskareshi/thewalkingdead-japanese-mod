@@ -1,0 +1,253 @@
+{
+  "schema": 1,
+  "set": "WalkingDead203",
+  "landb": "env_hardwarestoreexterior_english.landb",
+  "entries": [
+    {
+      "id": 358891608,
+      "src": "42b9ba1423b0",
+      "ja": "{AngryA}{Body-A}何やってやがった？",
+      "status": "Machine"
+    },
+    {
+      "id": 358891609,
+      "src": "44cab0722a6a",
+      "ja": "{AngryA}答えろ！",
+      "status": "Machine"
+    },
+    {
+      "id": 358891610,
+      "src": "7719db361a09",
+      "ja": "{ThinkingA}{Body-A}ああ？",
+      "status": "Machine"
+    },
+    {
+      "id": 358891611,
+      "src": "026587f95d83",
+      "ja": "コミックを見てた。",
+      "status": "Machine"
+    },
+    {
+      "id": 358891612,
+      "src": "74adc41eeb47",
+      "ja": "ウォーカーから隠れてた。",
+      "status": "Machine"
+    },
+    {
+      "id": 358891614,
+      "src": "79a14d96dd9e",
+      "ja": "{FearA}{Body-A}コミックを見てたの……{Normal}お店じゅう、コミックだらけなんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358891615,
+      "src": "8f774daa93a7",
+      "ja": "{NormalA}{Body-A}へえ？\u3000{ThinkingA}見りゃわかるっての。{AngryA}ぐずぐずすんじゃねえぞ、小娘。今度あんな真似しやがったら、張り倒すからな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358891620,
+      "src": "2754a9314b9d",
+      "ja": "{FearA}{Body-A}何も。",
+      "status": "Machine"
+    },
+    {
+      "id": 358891621,
+      "src": "f7aabe5e49d2",
+      "ja": "{ThinkingA}{Body-A}何だよ、{AngryA}「何も」ってのは？",
+      "status": "Machine"
+    },
+    {
+      "id": 358891622,
+      "src": "378608772adb",
+      "ja": "{FearA}何も。何もしてなかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 358891624,
+      "src": "ad58e2f18342",
+      "ja": "{ThinkingA}{Body-A}ったく、お前もサラ並みのバカだな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358891808,
+      "src": "2289d95b6c1e",
+      "ja": "ウォーカーから隠れてたの。",
+      "status": "Machine"
+    },
+    {
+      "id": 358891810,
+      "src": "7433b7a8191d",
+      "ja": "ビルから無線があった。お前に話があるそうだ。上の事務所まで行け。今すぐだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358891811,
+      "src": "032771f05380",
+      "ja": "あそこには入るんじゃねえ、わかったか？\u3000お前は絶対に立入禁止なんだよ、クソが。",
+      "status": "Machine"
+    },
+    {
+      "id": 358891812,
+      "src": "098b1f10af2d",
+      "ja": "{happyB}その上着、すごく似合ってるよ。{happyA}{body-x}テイヴィアは何言ってんだか……",
+      "status": "Machine"
+    },
+    {
+      "id": 358891813,
+      "src": "471e799335d1",
+      "ja": "{normalA}あ、来たね。{happyA}それでさ、{sadA}拡張工事で働いてる人たちに、物資を届けてほしいんだって。{happyA}簡単だよ。これを持ってってくれればいいから。",
+      "status": "Machine"
+    },
+    {
+      "id": 358891814,
+      "src": "716fa6f0f735",
+      "ja": "{thinkingB}{body-A}どうしたの？",
+      "status": "Machine"
+    },
+    {
+      "id": 358891815,
+      "src": "795af61f1910",
+      "ja": "{sadA}クレム？\u3000大丈夫？",
+      "status": "Machine"
+    },
+    {
+      "id": 358891816,
+      "src": "5b295a33a747",
+      "ja": "{thinkingB}{body-handOnhip}幽霊でも見たような顔してるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358891817,
+      "src": "ee29156b9eb6",
+      "ja": "カーヴァーがレジーを殺した。",
+      "status": "Machine"
+    },
+    {
+      "id": 358891818,
+      "src": "417abfe15a4f",
+      "ja": "レジーが落ちた。",
+      "status": "Machine"
+    },
+    {
+      "id": 358891819,
+      "src": "145f79b2c6ce",
+      "ja": "大丈夫……",
+      "status": "Machine"
+    },
+    {
+      "id": 358891820,
+      "src": "0f2eb2d16f7e",
+      "ja": "{sadA}{body-A}レジーが……{sadB}{body-holdArm}レジーが死んじゃった……",
+      "status": "Machine"
+    },
+    {
+      "id": 358891821,
+      "src": "7afe2b5118fb",
+      "ja": "{surpriseA}{body-handonhip}え？\u3000{body-A}{sadB}何言ってるの？",
+      "status": "Machine"
+    },
+    {
+      "id": 358891822,
+      "src": "0c18fbd0e0de",
+      "ja": "{sadB}カーヴァーが殺したの……屋上から突き落として。",
+      "status": "Machine"
+    },
+    {
+      "id": 358891823,
+      "src": "c17455a66c46",
+      "ja": "{disgustA}もしかしたら……{thinkingA}もしかしたら、ただの事故だったのかもしれないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358891824,
+      "src": "d8710f7c2357",
+      "ja": "{fearA}{body-B}いい、よく聞いて。これをあの人たちに届けたら、まっすぐ戻ってくるんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358891825,
+      "src": "8370ef047181",
+      "ja": "{thinkingB}とにかく……気をつけて。いい？\u3000{angryA}{body-a}今は目立っちゃいけないときなんだから。",
+      "status": "Machine"
+    },
+    {
+      "id": 358891826,
+      "src": "4d2a1079b41c",
+      "ja": "{angryA}何があったのか、確かめてこなきゃ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358891828,
+      "src": "e890167f4e26",
+      "ja": "レジーが……レジーが落ちたの……",
+      "status": "Machine"
+    },
+    {
+      "id": 358891830,
+      "src": "4cec04c85a46",
+      "ja": "無事なの？",
+      "status": "Machine"
+    },
+    {
+      "id": 358891833,
+      "src": "152d28f69310",
+      "ja": "大丈夫……",
+      "status": "Machine"
+    },
+    {
+      "id": 358891834,
+      "src": "d456884327a0",
+      "ja": "{sadA}ねえ、つらいのはわかるけど……{happyA}きっと何とかなるよ……思ってるほど悪いことなんて、そうそうないんだから。{body-x}とにかく、これを届けて戻っておいで。{happyA}あんたにもっと楽な仕事がないか、聞いてくるからさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358891835,
+      "src": "5b046c7b955d",
+      "ja": "{happyA}そうは見えないけど。",
+      "status": "Machine"
+    },
+    {
+      "id": 358891837,
+      "src": "74d4c47f0bf2",
+      "ja": "{angryB}お前の知ったこっちゃねえ。{angryA}そいつを、あっちの連中に届けろ。ケーブルをたどってきゃいい。",
+      "status": "Machine"
+    },
+    {
+      "id": 358891838,
+      "src": "e846916510f9",
+      "ja": "{angryB}おい！",
+      "status": "Machine"
+    },
+    {
+      "id": 358891865,
+      "src": "3882be09845c",
+      "ja": "{normalB}ねえ、トロイ！\u3000クレムは、あの人たちに釘を届けに行くだけだから。",
+      "status": "Machine"
+    },
+    {
+      "id": 358891866,
+      "src": "e1d3761b9c40",
+      "ja": "{sadA}行きな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358891867,
+      "src": "227c80fb8422",
+      "ja": "{angryA}わかったよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358891868,
+      "src": "e144be22903f",
+      "ja": "ホームセンター",
+      "status": "Machine"
+    },
+    {
+      "id": 358891869,
+      "src": "45b80ca26a08",
+      "ja": "戻る",
+      "status": "Machine"
+    }
+  ]
+}

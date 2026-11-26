@@ -1,0 +1,997 @@
+{
+  "schema": 1,
+  "set": "WalkingDead105",
+  "landb": "env_riverstreet_english.landb",
+  "entries": [
+    {
+      "id": 316772353,
+      "src": "d4000bf9b02b",
+      "ja": "{Body-A}{WorriedA}……大丈夫？\u3000{SadB}話したいこと、ある？",
+      "status": "Machine"
+    },
+    {
+      "id": 316772354,
+      "src": "c33417d5582b",
+      "ja": "{Body-B}{SadB}マーシュ・ハウスのホテルは、この先の角を曲がったところだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 316772359,
+      "src": "3014386220a6",
+      "ja": "何だ？",
+      "status": "Machine"
+    },
+    {
+      "id": 316772360,
+      "src": "f5c915903395",
+      "ja": "集中しよう。",
+      "status": "Machine"
+    },
+    {
+      "id": 316772361,
+      "src": "a6bc45f0ef99",
+      "ja": "{Body-A}{NormalB}立ち止まってる暇がないのはわかってる。{WorriedA}でも……{SadA}あんたは機械じゃないんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 316772362,
+      "src": "32499554e102",
+      "ja": "{Body-B}{SadA}話すことはない。{AngryA}今やるべきことに集中しないと。",
+      "status": "Machine"
+    },
+    {
+      "id": 316772363,
+      "src": "60b73062aa8f",
+      "ja": "ケニーは友達だった。",
+      "status": "Machine"
+    },
+    {
+      "id": 316772364,
+      "src": "4bdb69bff744",
+      "ja": "{Body-B}{SadA}ケニーは友達だった。",
+      "status": "Machine"
+    },
+    {
+      "id": 316772365,
+      "src": "7367c30a8016",
+      "ja": "{Body-B}{SadA}好かれにくい奴だったが、{NormalC}俺はたいていあいつと同じ考えだった。{HappyA}だから、二人そろってクソ野郎だったってわけだ、{NormalD}たぶんな。",
+      "status": "Machine"
+    },
+    {
+      "id": 316772366,
+      "src": "ae7f6ff6f7a0",
+      "ja": "{Body-A}{ThinkingA}死んだからって、{WorriedA}すぐにその罪を許さなきゃいけないわけじゃないけどね。",
+      "status": "Machine"
+    },
+    {
+      "id": 316772368,
+      "src": "f690ec802f65",
+      "ja": "{NormalB}わかるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 316772369,
+      "src": "84f2ce8ff139",
+      "ja": "クレムをさらったクソ野郎のせいだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 316772371,
+      "src": "6b05b58ee9f3",
+      "ja": "{Body-A}{WorriedA}冷静にね、リー。",
+      "status": "Machine"
+    },
+    {
+      "id": 316772372,
+      "src": "fa81296ad76e",
+      "ja": "あいつがいなけりゃ、俺たちはこんなところにいなかった。{AngryB}みんな一緒にヴァーノンから身を守れたし、{AngryC}今ごろは海の上だった。{SadB}みんな生きてたはずなんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 316772373,
+      "src": "81975ee9d3a5",
+      "ja": "{Body-A}{AngryA}話す気はないってことね。",
+      "status": "Machine"
+    },
+    {
+      "id": 316772375,
+      "src": "76bc3cd930e4",
+      "ja": "{Body-B}{SadA}まあ、{AngryA}せめて一時間くらいは{SadA}悪く言うのを控えてやれよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 316772376,
+      "src": "4cf1652d508d",
+      "ja": "{Body-B}{AngryC}クレムをさらったクソ野郎には、ケニーの分も償わせてやる。",
+      "status": "Machine"
+    },
+    {
+      "id": 316772377,
+      "src": "28e770928226",
+      "ja": "{Body-A}{SadA}仲間を亡くしたばかりなんだ。{SadB}そっとしといてやろうぜ。",
+      "status": "Machine"
+    },
+    {
+      "id": 316772378,
+      "src": "74b803780be6",
+      "ja": "{Body-A}{SadA}最悪のタイミングなのはわかってる。{ThinkingA}でも、先に進む前にはっきりさせておきたいの。",
+      "status": "Machine"
+    },
+    {
+      "id": 316772379,
+      "src": "48c06ec11330",
+      "ja": "{Body-B}{NormalB}ああ。",
+      "status": "Machine"
+    },
+    {
+      "id": 316772380,
+      "src": "72bd5f6b0403",
+      "ja": "{Body-A}{ThinkingA}クレメンタインのこと。{SadA}あんたがあの子をケニーに託したかったのは知ってる。",
+      "status": "Machine"
+    },
+    {
+      "id": 316772381,
+      "src": "2d53034925ab",
+      "ja": "{AngryA}で？",
+      "status": "Machine"
+    },
+    {
+      "id": 316772382,
+      "src": "335a6d77fed8",
+      "ja": "ほかに選びようがない。",
+      "status": "Machine"
+    },
+    {
+      "id": 316772383,
+      "src": "6e6206b686d9",
+      "ja": "{Body-B}{NormalC}ほかに選びようがない。",
+      "status": "Machine"
+    },
+    {
+      "id": 316772384,
+      "src": "5eb44c74c452",
+      "ja": "{NormalD}わかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 316772385,
+      "src": "a23bbaddd4b0",
+      "ja": "{Body-A}{SickA}落ち着けよ、クリスタ。",
+      "status": "Machine"
+    },
+    {
+      "id": 316772386,
+      "src": "63619ef2a02e",
+      "ja": "{Body-A}{AngryB}そう、ないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 316772387,
+      "src": "ac6de17d9496",
+      "ja": "{AngryA}あんたが望んでたのがケニーだってことはどうでもいい。{ThinkingA}でも、これだけはわかっておいて。{WorriedA}心配はいらないから。",
+      "status": "Machine"
+    },
+    {
+      "id": 316772388,
+      "src": "8434416e0821",
+      "ja": "あの子を……守れる家族を見つけてやってくれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 316772403,
+      "src": "e909376d20be",
+      "ja": "{ThinkingA}お前と彼女とじゃ、望んでるものが違うかもしれないぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 316772404,
+      "src": "dab4fa8fde68",
+      "ja": "{Body-A}{AngryA}もうやめて。",
+      "status": "Machine"
+    },
+    {
+      "id": 316772405,
+      "src": "014f0e044367",
+      "ja": "{Body-A}{AngryA}俺たちだって守れるさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 316772406,
+      "src": "398883b47cab",
+      "ja": "{Body-B}{DisgustA}できるだけあの子の面倒を見て、{AngryA}それから、あの子を守れる家族を見つけてやってくれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 316772407,
+      "src": "49139669099d",
+      "ja": "{AngryA}いいだろう。{NormalC}だが、俺の言ったことは忘れるな。",
+      "status": "Machine"
+    },
+    {
+      "id": 316772408,
+      "src": "517a7c443d51",
+      "ja": "あの子は大丈夫だよ、リー。",
+      "status": "Machine"
+    },
+    {
+      "id": 316772411,
+      "src": "e25f7c3f5c8a",
+      "ja": "あんたたちになら、あの子を任せられる。",
+      "status": "Machine"
+    },
+    {
+      "id": 316772412,
+      "src": "e8882a698930",
+      "ja": "{Body-B}{HappyA}あんたたちになら、あの子を任せられる。{ThinkingA}守ってやってくれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 316772413,
+      "src": "73d5b02ab5c2",
+      "ja": "{Body-A}{HappyA}できるだけのことはするよ。{ThinkingA}わかってるでしょ。",
+      "status": "Machine"
+    },
+    {
+      "id": 316772414,
+      "src": "404d8110459b",
+      "ja": "あんたは……大丈夫か？",
+      "status": "Machine"
+    },
+    {
+      "id": 316772415,
+      "src": "4bbc4b9f01fd",
+      "ja": "{Body-A}{SadA}それはこっちのセリフだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 316772416,
+      "src": "b64c51b8e0a9",
+      "ja": "{DisgustA}とにかく、先へ進もう。",
+      "status": "Machine"
+    },
+    {
+      "id": 316772418,
+      "src": "23c521713e83",
+      "ja": "{ThinkingA}何でもない。",
+      "status": "Machine"
+    },
+    {
+      "id": 316772420,
+      "src": "e2c535a0aa9e",
+      "ja": "{Body-B}{NormalD}あんたは……{SadA}大丈夫か？",
+      "status": "Machine"
+    },
+    {
+      "id": 316772421,
+      "src": "bdd6a1fb0a0a",
+      "ja": "どうかしたのか？",
+      "status": "Machine"
+    },
+    {
+      "id": 316772423,
+      "src": "381689367096",
+      "ja": "{Body-B}{ThinkingA}どうかしたのか？",
+      "status": "Machine"
+    },
+    {
+      "id": 316772428,
+      "src": "21969e56c4cd",
+      "ja": "よかった。ありがとう。",
+      "status": "Machine"
+    },
+    {
+      "id": 316772429,
+      "src": "5d53ece63936",
+      "ja": "{Body-A}{HappyA}それしかできないもんね。",
+      "status": "Machine"
+    },
+    {
+      "id": 316772430,
+      "src": "b1935953b841",
+      "ja": "{Body-B}{NormalB}よかった。{HappyA}ありがとう。あんたたちが精一杯やるなら、{ThinkingA}俺はそれを信じるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 316772431,
+      "src": "ddf4cf7321f9",
+      "ja": "{Body-A}{AngryA}もう……{AngryB}クソッ。何も心配しなくていいから、{AngryA}いい？\u3000{ThinkingA}まあ、心配してるようにも見えないけどね。",
+      "status": "Machine"
+    },
+    {
+      "id": 316772432,
+      "src": "94fbdae42ea6",
+      "ja": "{Body-A}{ThinkingA}オミッドと私は、自分たちの身を守らなきゃいけない。あの子のために。",
+      "status": "Machine"
+    },
+    {
+      "id": 316772433,
+      "src": "1e2400b0188e",
+      "ja": "ああ、そうしてくれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 316772434,
+      "src": "9b3f8c9c15a5",
+      "ja": "{AngryA}俺はそういう意味で言ってる。{ThinkingA}そうするしかないんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 316772435,
+      "src": "d5ab14f038fe",
+      "ja": "{Body-B}{ThinkingA}ああ、そうしてくれ。{NormalC}危ない役目は全部俺が引き受ける。",
+      "status": "Machine"
+    },
+    {
+      "id": 316772436,
+      "src": "1f81a70d141d",
+      "ja": "{Body-A}{WorriedA}必ずしもそういう意味じゃ{ThinkingA}ないんだけど。",
+      "status": "Machine"
+    },
+    {
+      "id": 316772437,
+      "src": "8434416e0821",
+      "ja": "あの子を……守れる家族を見つけてやってくれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 316772462,
+      "src": "e25f7c3f5c8a",
+      "ja": "あんたたちになら、あの子を任せられる。",
+      "status": "Machine"
+    },
+    {
+      "id": 316772463,
+      "src": "3349c443e6f7",
+      "ja": "{Body-A}{AngryA}じゃあ、話は決まりだね。",
+      "status": "Machine"
+    },
+    {
+      "id": 316772464,
+      "src": "cbd37f6a3699",
+      "ja": "{Body-A}{ThinkingA}ああ、決まりだな、ハニー。",
+      "status": "Machine"
+    },
+    {
+      "id": 316772465,
+      "src": "874840d6e2d8",
+      "ja": "{WorriedA}クレメンタインのことならね。",
+      "status": "Machine"
+    },
+    {
+      "id": 316772467,
+      "src": "3029bbefb37f",
+      "ja": "{DisgustA}ケニーは「何でもない」ことのために死んだわけじゃない。",
+      "status": "Machine"
+    },
+    {
+      "id": 316772468,
+      "src": "256ac28a5b2f",
+      "ja": "あんたは{ThinkingA}何の話か、わかってるはずだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 316772469,
+      "src": "4194a636f17b",
+      "ja": "{Body-A}{WorriedA}何のことだか、わからないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 316772470,
+      "src": "e4cf535fff03",
+      "ja": "つまり、{SadA}ケニーがなぜあんなことをしたのか、わかってるんだろ？",
+      "status": "Machine"
+    },
+    {
+      "id": 316772471,
+      "src": "8d84c4b1d250",
+      "ja": "{FearA}私が危なかったからでしょ。",
+      "status": "Machine"
+    },
+    {
+      "id": 316772472,
+      "src": "f752651a2761",
+      "ja": "{DisgustA}へえ、そうかい。",
+      "status": "Machine"
+    },
+    {
+      "id": 316772492,
+      "src": "8362758aa32b",
+      "ja": "{Body-B}{ThinkingA}疑っちゃいないさ。{HappyA}感謝してる。",
+      "status": "Machine"
+    },
+    {
+      "id": 316772493,
+      "src": "707da02e9e97",
+      "ja": "{SadA}それならいい。",
+      "status": "Machine"
+    },
+    {
+      "id": 316772494,
+      "src": "d65e59a9c7f5",
+      "ja": "{WorriedA}具合はどう？",
+      "status": "Machine"
+    },
+    {
+      "id": 316772495,
+      "src": "21518428eef3",
+      "ja": "{Body-A}{ThinkingA}クレムのことで言ったのは、本気だから。",
+      "status": "Machine"
+    },
+    {
+      "id": 316772496,
+      "src": "aa16aa5f1b65",
+      "ja": "{Body-B}{ThinkingA}俺が先に行く。{AngryA}向こうで何かあったときのためにな。",
+      "status": "Machine"
+    },
+    {
+      "id": 316772497,
+      "src": "59a04a2c68f1",
+      "ja": "{Body-A}{WorriedA}本当にいいの？",
+      "status": "Machine"
+    },
+    {
+      "id": 316772498,
+      "src": "b81eaac550b7",
+      "ja": "{HappyA}ああ。",
+      "status": "Machine"
+    },
+    {
+      "id": 316772499,
+      "src": "cb80ce143051",
+      "ja": "{Body-A}{ThinkingA}……やっぱり、オミッドと私が先に行く。{WorriedA}そうすれば、あんたが渡るのを手伝えるし。",
+      "status": "Machine"
+    },
+    {
+      "id": 316772529,
+      "src": "8ca887571c3f",
+      "ja": "{Body-A}{FearA}ゆっくり、慎重にな……",
+      "status": "Machine"
+    },
+    {
+      "id": 316772533,
+      "src": "a67674c87951",
+      "ja": "{Body-A}{SurpriseA}クリスタ、次だ！",
+      "status": "Machine"
+    },
+    {
+      "id": 316772535,
+      "src": "52cbefdabd4b",
+      "ja": "{Body-B}{HappyA}あと少しだ！\u3000{ThinkingA}簡単に渡れるぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 316772536,
+      "src": "2c33dcef91e0",
+      "ja": "よし。",
+      "status": "Machine"
+    },
+    {
+      "id": 316772539,
+      "src": "7112639fc26f",
+      "ja": "{Body-B}{SurpriseB}うわっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 316772540,
+      "src": "d30b29bb5215",
+      "ja": "{FearB}クソッ！",
+      "status": "Machine"
+    },
+    {
+      "id": 316772541,
+      "src": "106780ab6ed6",
+      "ja": "{FearD}ああ、クソッ！",
+      "status": "Machine"
+    },
+    {
+      "id": 316772544,
+      "src": "7843c1095614",
+      "ja": "{Body-B}{AngryD}ああっ！\u3000ぐっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 316772546,
+      "src": "c4d3d9a72164",
+      "ja": "{Body-B}{FearD}うわあああっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 316772548,
+      "src": "96edced1aa96",
+      "ja": "{Body-B}{FearC}クソッ！",
+      "status": "Machine"
+    },
+    {
+      "id": 316772549,
+      "src": "11d41911cc42",
+      "ja": "{Body-A}{FearC}大丈夫か！？",
+      "status": "Machine"
+    },
+    {
+      "id": 316772550,
+      "src": "6362b47c91ca",
+      "ja": "{SurpriseA}平気だ。でも、{FearC}ちょっとヤバいことになってる。",
+      "status": "Machine"
+    },
+    {
+      "id": 316772551,
+      "src": "f850c73a9510",
+      "ja": "{SurpriseA}どうするんだよ！？",
+      "status": "Machine"
+    },
+    {
+      "id": 316772552,
+      "src": "27157e263d04",
+      "ja": "クソッ。一か八かだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 316772553,
+      "src": "b1298abeb1a5",
+      "ja": "何とかする。",
+      "status": "Machine"
+    },
+    {
+      "id": 316772554,
+      "src": "f34917cdc984",
+      "ja": "助けてくれるか？",
+      "status": "Machine"
+    },
+    {
+      "id": 316772555,
+      "src": "e6977a33287d",
+      "ja": "{Body-A}{FearC}一か八かって！？",
+      "status": "Machine"
+    },
+    {
+      "id": 316772556,
+      "src": "1fc1b471c209",
+      "ja": "{AngryC}どうせもう噛まれてるってことだ！\u3000{AngryB}突っ切るしかない。",
+      "status": "Machine"
+    },
+    {
+      "id": 316772557,
+      "src": "ad3efacffaee",
+      "ja": "{Body-A}{FearB}どういう意味？",
+      "status": "Machine"
+    },
+    {
+      "id": 316772558,
+      "src": "5ffe4330b5be",
+      "ja": "{Body-B}{AngryB}クソッ。{AngryA}一か八かだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 316772559,
+      "src": "ab1c1474bbd3",
+      "ja": "{SurpriseA}ふざけんなよ！？",
+      "status": "Machine"
+    },
+    {
+      "id": 316772560,
+      "src": "dbe2ea493e03",
+      "ja": "{Body-B}{ThinkingB}何とかする！",
+      "status": "Machine"
+    },
+    {
+      "id": 316772561,
+      "src": "9b685b977981",
+      "ja": "{Body-A}{surpriseA}手なんてろくにないだろ！",
+      "status": "Machine"
+    },
+    {
+      "id": 316772562,
+      "src": "0397ae4824b5",
+      "ja": "{FearB}何かないか！？",
+      "status": "Machine"
+    },
+    {
+      "id": 316772563,
+      "src": "4a77370b6ce3",
+      "ja": "{Body-A}{AngryB}完全に詰んでるよ、リー！",
+      "status": "Machine"
+    },
+    {
+      "id": 316772564,
+      "src": "034725900776",
+      "ja": "{Body-B}{SurpriseA}助けてくれるか！？",
+      "status": "Machine"
+    },
+    {
+      "id": 316772565,
+      "src": "dc38dc078df7",
+      "ja": "{Body-A}{FearB}ここからじゃ、どうすりゃいいかわかんねえよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 316772566,
+      "src": "54a12d26e7c0",
+      "ja": "{Body-A}{FearB}何する気だよ！？",
+      "status": "Machine"
+    },
+    {
+      "id": 316772567,
+      "src": "0740164374f4",
+      "ja": "{Body-A}{FearB}リー！",
+      "status": "Machine"
+    },
+    {
+      "id": 316772568,
+      "src": "231bf6a51a98",
+      "ja": "下りたら俺を探してくれ！",
+      "status": "Machine"
+    },
+    {
+      "id": 316772569,
+      "src": "e7eeb2a0203f",
+      "ja": "町の外で落ち合おう！\u3000列車のところで！",
+      "status": "Machine"
+    },
+    {
+      "id": 316772570,
+      "src": "081d60ef561d",
+      "ja": "船を見つけろ！\u3000町の北で落ち合おう！",
+      "status": "Machine"
+    },
+    {
+      "id": 316772571,
+      "src": "8cdcda2da7fb",
+      "ja": "{AngryB}ほかに方法はない！",
+      "status": "Machine"
+    },
+    {
+      "id": 316772572,
+      "src": "7d6473ea8953",
+      "ja": "{Body-A}{FearB}クソッ、どういう意味だよ！？",
+      "status": "Machine"
+    },
+    {
+      "id": 316772573,
+      "src": "3adaea320e31",
+      "ja": "{ThinkingA}言葉どおりの意味だ！\u3000{SurpriseA}ホテルはその角の先だ――{FearB}できるだけ早く、クレメンタインと俺を見つけてくれ！",
+      "status": "Machine"
+    },
+    {
+      "id": 316772574,
+      "src": "92b77b51a384",
+      "ja": "{Body-B}{SurpriseA}下りたら俺を探してくれ！",
+      "status": "Machine"
+    },
+    {
+      "id": 316772575,
+      "src": "6b4d93b912f0",
+      "ja": "{Body-A}{FearB}どうかしてるよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 316772576,
+      "src": "d95e82bf6335",
+      "ja": "{Body-A}{WorriedA}なんてこと……{FearB}必ず行くから！",
+      "status": "Machine"
+    },
+    {
+      "id": 316772577,
+      "src": "dbaf3fc30287",
+      "ja": "{SurpriseA}これしか方法はない。{AngryB}聞こえてるか！？",
+      "status": "Machine"
+    },
+    {
+      "id": 316772578,
+      "src": "62d0d8df3141",
+      "ja": "{Body-B}{SurpriseA}町の外で落ち合おう！\u3000{FearB}列車のところで！",
+      "status": "Machine"
+    },
+    {
+      "id": 316772579,
+      "src": "08d1fcad9372",
+      "ja": "{Body-A}{SurpriseA}正気かよ！？",
+      "status": "Machine"
+    },
+    {
+      "id": 316772580,
+      "src": "12202980dc07",
+      "ja": "{FearB}ああ、列車のところでな！",
+      "status": "Machine"
+    },
+    {
+      "id": 316772581,
+      "src": "f42dd3100e92",
+      "ja": "{FearB}どのみち、この街から出なきゃならないんだ！\u3000{ThinkingA}クレメンタインを連れて合流する！",
+      "status": "Machine"
+    },
+    {
+      "id": 316772582,
+      "src": "4cd07c7696a5",
+      "ja": "{Body-A}{FearB}もし――",
+      "status": "Machine"
+    },
+    {
+      "id": 316772583,
+      "src": "2e9128de97ce",
+      "ja": "{AngryC}「もし」はなしだ――{AngryB}必ず合流する。",
+      "status": "Machine"
+    },
+    {
+      "id": 316772584,
+      "src": "409e48342816",
+      "ja": "{Body-B}{SurpriseA}船を見つけろ！\u3000{SurpriseB}町の北で落ち合おう！",
+      "status": "Machine"
+    },
+    {
+      "id": 316772585,
+      "src": "428a43fac8b2",
+      "ja": "{Body-A}{SurpriseA}船だって！？",
+      "status": "Machine"
+    },
+    {
+      "id": 316772586,
+      "src": "42f1972d46c2",
+      "ja": "{Body-A}{FearC}何なんだよ、クソッ！？",
+      "status": "Machine"
+    },
+    {
+      "id": 316772587,
+      "src": "71d682460782",
+      "ja": "{Body-A}{FearB}必ず見つけるから！\u3000{WorriedA}死ぬんじゃないよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 316772594,
+      "src": "231bf6a51a98",
+      "ja": "下りたら俺を探してくれ！",
+      "status": "Machine"
+    },
+    {
+      "id": 316772595,
+      "src": "92b77b51a384",
+      "ja": "{Body-B}{SurpriseA}下りたら俺を探してくれ！",
+      "status": "Machine"
+    },
+    {
+      "id": 316772596,
+      "src": "7d6473ea8953",
+      "ja": "{Body-A}{FearB}クソッ、どういう意味だよ！？",
+      "status": "Machine"
+    },
+    {
+      "id": 316772597,
+      "src": "3adaea320e31",
+      "ja": "{ThinkingA}言葉どおりの意味だ！\u3000{SurpriseA}ホテルはその角の先だ――{FearB}できるだけ早く、クレメンタインと俺を見つけてくれ！",
+      "status": "Machine"
+    },
+    {
+      "id": 316772598,
+      "src": "6b4d93b912f0",
+      "ja": "{Body-A}{FearB}どうかしてるよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 316772599,
+      "src": "8cdcda2da7fb",
+      "ja": "{AngryB}ほかに方法はない！",
+      "status": "Machine"
+    },
+    {
+      "id": 316772600,
+      "src": "e7eeb2a0203f",
+      "ja": "町の外で落ち合おう！\u3000列車のところで！",
+      "status": "Machine"
+    },
+    {
+      "id": 316772601,
+      "src": "d95e82bf6335",
+      "ja": "{Body-A}{WorriedA}なんてこと……{FearB}必ず行くから！",
+      "status": "Machine"
+    },
+    {
+      "id": 316772602,
+      "src": "62d0d8df3141",
+      "ja": "{Body-B}{SurpriseA}町の外で落ち合おう！\u3000{FearB}列車のところで！",
+      "status": "Machine"
+    },
+    {
+      "id": 316772603,
+      "src": "08d1fcad9372",
+      "ja": "{Body-A}{SurpriseA}正気かよ！？",
+      "status": "Machine"
+    },
+    {
+      "id": 316772604,
+      "src": "dbaf3fc30287",
+      "ja": "{SurpriseA}これしか方法はない。{AngryB}聞こえてるか！？",
+      "status": "Machine"
+    },
+    {
+      "id": 316772605,
+      "src": "12202980dc07",
+      "ja": "{FearB}ああ、列車のところでな！",
+      "status": "Machine"
+    },
+    {
+      "id": 316772606,
+      "src": "081d60ef561d",
+      "ja": "船を見つけろ！\u3000町の北で落ち合おう！",
+      "status": "Machine"
+    },
+    {
+      "id": 316772607,
+      "src": "4cd07c7696a5",
+      "ja": "{Body-A}{FearB}もし――",
+      "status": "Machine"
+    },
+    {
+      "id": 316772608,
+      "src": "428a43fac8b2",
+      "ja": "{Body-A}{SurpriseA}船だって！？",
+      "status": "Machine"
+    },
+    {
+      "id": 316772609,
+      "src": "f42dd3100e92",
+      "ja": "{FearB}どのみち、この街から出なきゃならないんだ！\u3000{ThinkingA}クレメンタインを連れて合流する！",
+      "status": "Machine"
+    },
+    {
+      "id": 316772610,
+      "src": "409e48342816",
+      "ja": "{Body-B}{SurpriseA}船を見つけろ！\u3000{SurpriseB}町の北で落ち合おう！",
+      "status": "Machine"
+    },
+    {
+      "id": 316772611,
+      "src": "2e9128de97ce",
+      "ja": "{AngryC}「もし」はなしだ――{AngryB}必ず合流する。",
+      "status": "Machine"
+    },
+    {
+      "id": 316772612,
+      "src": "42f1972d46c2",
+      "ja": "{Body-A}{FearC}何なんだよ、クソッ！？",
+      "status": "Machine"
+    },
+    {
+      "id": 316772613,
+      "src": "71d682460782",
+      "ja": "{Body-A}{FearB}必ず見つけるから！\u3000{WorriedA}死ぬんじゃないよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 316772614,
+      "src": "27157e263d04",
+      "ja": "クソッ。一か八かだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 316772620,
+      "src": "b1298abeb1a5",
+      "ja": "何とかする。",
+      "status": "Machine"
+    },
+    {
+      "id": 316772623,
+      "src": "f34917cdc984",
+      "ja": "助けてくれるか？",
+      "status": "Machine"
+    },
+    {
+      "id": 316772628,
+      "src": "0740164374f4",
+      "ja": "{Body-A}{FearB}リー！",
+      "status": "Machine"
+    },
+    {
+      "id": 316772629,
+      "src": "54a12d26e7c0",
+      "ja": "{Body-A}{FearB}何する気だよ！？",
+      "status": "Machine"
+    },
+    {
+      "id": 316772630,
+      "src": "db8184c87153",
+      "ja": "{Body-B}{ThinkingA}二人が先に渡ったほうがいい。",
+      "status": "Machine"
+    },
+    {
+      "id": 316772631,
+      "src": "29a9017388b2",
+      "ja": "{Body-A}{ThinkingA}オミッド、あんたが一番軽いでしょ。{HappyA}私もすぐ後に続くから。",
+      "status": "Machine"
+    },
+    {
+      "id": 316772642,
+      "src": "85a30694010f",
+      "ja": "二人が先に行け。",
+      "status": "Machine"
+    },
+    {
+      "id": 316772643,
+      "src": "25d98f266adc",
+      "ja": "俺が先に行く。",
+      "status": "Machine"
+    },
+    {
+      "id": 316772644,
+      "src": "67b59faf31c0",
+      "ja": "支柱",
+      "status": "Machine"
+    },
+    {
+      "id": 316772645,
+      "src": "0054ccedf050",
+      "ja": "誰が先に行く？",
+      "status": "Machine"
+    },
+    {
+      "id": 316772646,
+      "src": "93ffa02dff20",
+      "ja": "オミッドは脚をやられてるし、あんたは二人分の体だ。俺は見てのとおり、調子がいいとは言えない。誰かが決めなきゃならないんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 316772647,
+      "src": "edbaa021694b",
+      "ja": "ここを渡るしかない。",
+      "status": "Machine"
+    },
+    {
+      "id": 316772648,
+      "src": "a9d6d6edeb59",
+      "ja": "まあ、少なくとも死の罠には見えないよな。",
+      "status": "Machine"
+    },
+    {
+      "id": 316772649,
+      "src": "3a057ef0394c",
+      "ja": "あんたが一番軽いから……",
+      "status": "Machine"
+    },
+    {
+      "id": 316772650,
+      "src": "b4948f892aaa",
+      "ja": "{Body-B}{AngryA}望みの薄いことに賭けて、これ以上時間を無駄にはできない。",
+      "status": "Machine"
+    },
+    {
+      "id": 316772651,
+      "src": "819f6bfe30c8",
+      "ja": "{Body-A}{ThinkingA}でも、手当てが間に合ったのかもしれないだろ。{SurpriseA}平気かもしれないぜ。",
+      "status": "Machine"
+    },
+    {
+      "id": 316772652,
+      "src": "398883b47cab",
+      "ja": "{Body-B}{DisgustA}できるだけあの子の面倒を見て、{AngryA}それから、あの子を守れる家族を見つけてやってくれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 316772653,
+      "src": "014f0e044367",
+      "ja": "{Body-A}{AngryA}俺たちだって守れるさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 316772654,
+      "src": "e909376d20be",
+      "ja": "{ThinkingA}お前と彼女とじゃ、望んでるものが違うかもしれないぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 316772655,
+      "src": "dab4fa8fde68",
+      "ja": "{Body-A}{AngryA}もうやめて。",
+      "status": "Machine"
+    },
+    {
+      "id": 316772656,
+      "src": "49139669099d",
+      "ja": "{AngryA}いいだろう。{NormalC}だが、俺の言ったことは忘れるな。",
+      "status": "Machine"
+    },
+    {
+      "id": 316772657,
+      "src": "517a7c443d51",
+      "ja": "あの子は大丈夫だよ、リー。",
+      "status": "Machine"
+    }
+  ]
+}

@@ -1,0 +1,835 @@
+{
+  "schema": 1,
+  "set": "WalkingDeadM101",
+  "landb": "env_shorelineapproachferry_rowboat_english.landb",
+  "entries": [
+    {
+      "id": 373420182,
+      "src": "337155eec4e6",
+      "ja": "いい兆しだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373420189,
+      "src": "d11f901465fa",
+      "ja": "{Normal}ここは本当に静かだな。",
+      "status": "Machine"
+    },
+    {
+      "id": 373420190,
+      "src": "5079a31870c8",
+      "ja": "{ThinkingB}そう思わないか？",
+      "status": "Machine"
+    },
+    {
+      "id": 373420191,
+      "src": "0b335bff566b",
+      "ja": "{HappyA}ある意味、穏やかっていうか……",
+      "status": "Machine"
+    },
+    {
+      "id": 373420192,
+      "src": "99a882365ee4",
+      "ja": "{ThinkingA}物音一つしない。",
+      "status": "Machine"
+    },
+    {
+      "id": 373420193,
+      "src": "f9327ff7edc3",
+      "ja": "何かおかしい……",
+      "status": "Machine"
+    },
+    {
+      "id": 373420194,
+      "src": "b8630c40e085",
+      "ja": "{SternA}たぶん、いい兆しだよ。{SternB}厄介事は、たいてい騒がしいから。",
+      "status": "Machine"
+    },
+    {
+      "id": 373420195,
+      "src": "b8c50846552b",
+      "ja": "{SternA}静かだろうね。{SternB}あんたがそんなにべらべらしゃべってなければ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373420196,
+      "src": "7f70d2936566",
+      "ja": "{FearA}きついな。{SadA}冗談なのかどうか、わからないぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373420197,
+      "src": "d7d48ad1bf58",
+      "ja": "{HappyCX}となると、{HappyC}お前は例外ってわけだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373420198,
+      "src": "2ceb88714a9e",
+      "ja": "{FearA}どうかな……何かおかしい。",
+      "status": "Machine"
+    },
+    {
+      "id": 373420200,
+      "src": "8d6c95ead3c6",
+      "ja": "{ThinkingA}じゃあ、{HappyA}「そう思う」ってことにしておくよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373420202,
+      "src": "7ce3f54eea49",
+      "ja": "{HappyA}まったく、朝起きたらこの小舟が消えてて、{FearA}お前もいなくなってるんじゃないかって、いつも思うよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373420203,
+      "src": "44e0ad2191aa",
+      "ja": "ずっといる気はない。",
+      "status": "Machine"
+    },
+    {
+      "id": 373420204,
+      "src": "6af38d993fbc",
+      "ja": "出ていってほしいの？",
+      "status": "Machine"
+    },
+    {
+      "id": 373420210,
+      "src": "ae57159be8d6",
+      "ja": "{SurpriseA}なのに、こうしてここにいる。",
+      "status": "Machine"
+    },
+    {
+      "id": 373420212,
+      "src": "d2a7312679e0",
+      "ja": "{HappyA}俺にも、まだ愛想を尽かしてないしな。",
+      "status": "Machine"
+    },
+    {
+      "id": 373420213,
+      "src": "56ca92d05931",
+      "ja": "ずっとここにいる気はないよ、ピート。",
+      "status": "Machine"
+    },
+    {
+      "id": 373420217,
+      "src": "445c302014be",
+      "ja": "まさか。",
+      "status": "Machine"
+    },
+    {
+      "id": 373420218,
+      "src": "ad0e0e329130",
+      "ja": "遠回しに、出ていけって言ってるの？",
+      "status": "Machine"
+    },
+    {
+      "id": 373420229,
+      "src": "29b09baab8f0",
+      "ja": "ただ、うれしいってだけさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373420230,
+      "src": "72f9fbab9927",
+      "ja": "こんな世界じゃ、誰にだって誰かが要る。お前みたいに一人でやっていくなんて、俺には考えられないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373420232,
+      "src": "c3e86992ef30",
+      "ja": "{WorryA}何？",
+      "status": "Machine"
+    },
+    {
+      "id": 373420233,
+      "src": "d022bcb5dd6f",
+      "ja": "{FearA}実はな、{ThinkingA}ずっと気になってることがあって、どうしても聞きたいんだ……",
+      "status": "Machine"
+    },
+    {
+      "id": 373420235,
+      "src": "4928c83e262b",
+      "ja": "あんたたちのことは気に入ってる。",
+      "status": "Machine"
+    },
+    {
+      "id": 373420236,
+      "src": "02edb47ea44e",
+      "ja": "なんて言うかな。あんたたちといるのは、悪くない。",
+      "status": "Machine"
+    },
+    {
+      "id": 373420239,
+      "src": "39b20f84839d",
+      "ja": "まあ……とにかく、お前がいてくれてうれしいよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373420240,
+      "src": "1a5495e998e9",
+      "ja": "お前みたいに一人でやっていくなんて、考えられないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373420264,
+      "src": "c3df975e1b87",
+      "ja": "{ThinkingA}実はな、前は俺も……一人だったんだ。お前みたいに。{HappyA}そのほうが性に合ってるって、自分に言い聞かせてた。",
+      "status": "Machine"
+    },
+    {
+      "id": 373420300,
+      "src": "131dfb775669",
+      "ja": "いや、間に合う。",
+      "status": "Machine"
+    },
+    {
+      "id": 373420301,
+      "src": "dfe2a696487e",
+      "ja": "間に合わないぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373420302,
+      "src": "02bfa14dff5f",
+      "ja": "急いで！",
+      "status": "Machine"
+    },
+    {
+      "id": 373420303,
+      "src": "a4949e2c96de",
+      "ja": "何だって？",
+      "status": "Machine"
+    },
+    {
+      "id": 373420304,
+      "src": "de08ea0d5232",
+      "ja": "跳ぶしかない。",
+      "status": "Machine"
+    },
+    {
+      "id": 373420306,
+      "src": "9b6622e20707",
+      "ja": "クソッ！",
+      "status": "Machine"
+    },
+    {
+      "id": 373420307,
+      "src": "4907ee25d9f6",
+      "ja": "ほら、早く！",
+      "status": "Machine"
+    },
+    {
+      "id": 373420309,
+      "src": "bb4b8a020350",
+      "ja": "{FearB}今のは……",
+      "status": "Machine"
+    },
+    {
+      "id": 373420310,
+      "src": "8a1795680dda",
+      "ja": "{HappyC}危うく{FearB}俺たちがああなるところだった。",
+      "status": "Machine"
+    },
+    {
+      "id": 373420315,
+      "src": "d2c6f57e26a9",
+      "ja": "あんた……笑ってる？",
+      "status": "Machine"
+    },
+    {
+      "id": 373420316,
+      "src": "a2fed8d42e70",
+      "ja": "助けてくれてありがとう。",
+      "status": "Machine"
+    },
+    {
+      "id": 373420317,
+      "src": "36b5745a17ec",
+      "ja": "{SurpriseB}なんてこった。",
+      "status": "Machine"
+    },
+    {
+      "id": 373420318,
+      "src": "718992b68a8f",
+      "ja": "{SurpriseA}信じられない。",
+      "status": "Machine"
+    },
+    {
+      "id": 373420326,
+      "src": "dd87d0089d01",
+      "ja": "{DoubtA}一体なんで笑ってるの？",
+      "status": "Machine"
+    },
+    {
+      "id": 373420327,
+      "src": "5e0a474343ce",
+      "ja": "{SurpriseA}笑ってたか？",
+      "status": "Machine"
+    },
+    {
+      "id": 373420328,
+      "src": "cc6588b49760",
+      "ja": "{HappyA}どうも俺は、ちびるほどビビると笑っちまうらしい。",
+      "status": "Machine"
+    },
+    {
+      "id": 373420330,
+      "src": "54dc17098476",
+      "ja": "{SurpriseA}まいったな。お前に命を救われたのは、これで二度目だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373420331,
+      "src": "df675ea28f7a",
+      "ja": "{SurpriseC}俺が？\u3000{SurpriseA}いや、全部お前がやったんじゃないか。",
+      "status": "Machine"
+    },
+    {
+      "id": 373420332,
+      "src": "1cc4383d43a7",
+      "ja": "{HappyA}助けてくれてありがとう。",
+      "status": "Machine"
+    },
+    {
+      "id": 373420345,
+      "src": "b998b15b4581",
+      "ja": "{HappyB}黙ってりゃよかったかな？",
+      "status": "Machine"
+    },
+    {
+      "id": 373420346,
+      "src": "3d522a21c9ed",
+      "ja": "もっとひどいことになってたかも。",
+      "status": "Machine"
+    },
+    {
+      "id": 373420347,
+      "src": "6f18ed272d16",
+      "ja": "{SternA}もっとひどいことになってたかもしれないんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373420348,
+      "src": "a28069ac44af",
+      "ja": "{FearA}ああ。{SadA}わかってる。",
+      "status": "Machine"
+    },
+    {
+      "id": 373420355,
+      "src": "d8f3e4a2f4c9",
+      "ja": "{SurpriseA}ん？",
+      "status": "Machine"
+    },
+    {
+      "id": 373420356,
+      "src": "1615f6266f81",
+      "ja": "{SternC}何がおかしいの、ピート？",
+      "status": "Machine"
+    },
+    {
+      "id": 373420359,
+      "src": "a7876fceb47e",
+      "ja": "{DisgustA}これ、間抜けに見えるか？",
+      "status": "Machine"
+    },
+    {
+      "id": 373420361,
+      "src": "5b3859204ebc",
+      "ja": "{SternC}何が？",
+      "status": "Machine"
+    },
+    {
+      "id": 373420362,
+      "src": "78463bd939a7",
+      "ja": "{DisgustA}いや、その……{AngryA}オークの奴に、さんざんからかわれててな。",
+      "status": "Machine"
+    },
+    {
+      "id": 373420364,
+      "src": "58818afa4050",
+      "ja": "{AngryA}正直に言ってくれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373420365,
+      "src": "74b253f1235d",
+      "ja": "{ThinkingA}どう思う？",
+      "status": "Machine"
+    },
+    {
+      "id": 373420366,
+      "src": "36586a7fdb84",
+      "ja": "{HappyA}知りたいんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373420367,
+      "src": "3b964afe17d7",
+      "ja": "オークの言うとおりだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373420368,
+      "src": "18d5d6155f96",
+      "ja": "似合ってるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373420370,
+      "src": "d4e9fb36a0e6",
+      "ja": "それ、大事なこと？",
+      "status": "Machine"
+    },
+    {
+      "id": 373420371,
+      "src": "228a189a8cf0",
+      "ja": "{HappyCX}{HappyA}おいおい。",
+      "status": "Machine"
+    },
+    {
+      "id": 373420372,
+      "src": "93b0b4d7e50a",
+      "ja": "{DoubtA}まあ、{SchemeA}オークの言うとおりだね。{SmugA}",
+      "status": "Machine"
+    },
+    {
+      "id": 373420374,
+      "src": "816fa679bb3c",
+      "ja": "{AngryA}オークなんかクソくらえ。{AngryB}あいつに何がわかるの？",
+      "status": "Machine"
+    },
+    {
+      "id": 373420375,
+      "src": "5b05c4db0bbb",
+      "ja": "{HappyA}お前ならわかってくれると思ってたよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373420377,
+      "src": "bb002bc9c062",
+      "ja": "{AngryA}聞きたいことって、それ？\u3000{AngryB}たかが耳飾りのことで悩んでたの？",
+      "status": "Machine"
+    },
+    {
+      "id": 373420378,
+      "src": "2af3b4e1f348",
+      "ja": "{FearA}男だって見た目は大事だろ？",
+      "status": "Machine"
+    },
+    {
+      "id": 373420380,
+      "src": "5afd3c632f43",
+      "ja": "{HappyB}これがあると、見た目が締まると思うんだがな。",
+      "status": "Machine"
+    },
+    {
+      "id": 373420381,
+      "src": "8272229d4f26",
+      "ja": "{SurpriseA}なんてこった、{SurpriseB}そんなにひどいか？",
+      "status": "Machine"
+    },
+    {
+      "id": 373420385,
+      "src": "07dd719b8bb7",
+      "ja": "{HappyB}そのうち、お前の肩の力を抜いてやれると思ってたよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373420386,
+      "src": "c74d4553888b",
+      "ja": "調子に乗らないで。",
+      "status": "Machine"
+    },
+    {
+      "id": 373420388,
+      "src": "e700adbaa073",
+      "ja": "笑えることなんて、そうない。",
+      "status": "Machine"
+    },
+    {
+      "id": 373420389,
+      "src": "5aee724f375c",
+      "ja": "{ThinkingA}お前はいつも、難しい顔をしてるな。",
+      "status": "Machine"
+    },
+    {
+      "id": 373420391,
+      "src": "5b3e95aeb36b",
+      "ja": "{SternA}あんまり調子に乗らないで。",
+      "status": "Machine"
+    },
+    {
+      "id": 373420392,
+      "src": "b1d98d876c8e",
+      "ja": "{InquireA}どうせ、黙ってたためしなんてないくせに。",
+      "status": "Machine"
+    },
+    {
+      "id": 373420393,
+      "src": "a88194731f12",
+      "ja": "{SternC}今どき、笑えることなんて、そうない。",
+      "status": "Machine"
+    },
+    {
+      "id": 373420395,
+      "src": "69cd4beb629e",
+      "ja": "大げさだよ……",
+      "status": "Machine"
+    },
+    {
+      "id": 373420396,
+      "src": "b9b0acd6a8ef",
+      "ja": "{SternA}大げさだと思うけど。",
+      "status": "Machine"
+    },
+    {
+      "id": 373420397,
+      "src": "764ed7f99861",
+      "ja": "{SurpriseA}これが{ThinkingA}お前だ。{AngryA}",
+      "status": "Machine"
+    },
+    {
+      "id": 373420403,
+      "src": "cf595c3170d2",
+      "ja": "{SternA}わかった、{SternC}わかったよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373420422,
+      "src": "210bc321c2b1",
+      "ja": "{ThinkingB}海賊みたいだって言うんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373420423,
+      "src": "74d9097818c9",
+      "ja": "{DisgustA}じゃあ、こいつはお払い箱か。",
+      "status": "Machine"
+    },
+    {
+      "id": 373420430,
+      "src": "0f77678c16da",
+      "ja": "{HappyA}ちょっと笑わせようとしただけさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373420437,
+      "src": "f66bb7edd5c5",
+      "ja": "{SadA}暗い顔をしてたら……{ThinkingA}それで何もかも、よくなるのか？",
+      "status": "Machine"
+    },
+    {
+      "id": 373420442,
+      "src": "1f7c745b97a3",
+      "ja": "光栄だね。",
+      "status": "Machine"
+    },
+    {
+      "id": 373420456,
+      "src": "81b6b787e969",
+      "ja": "{HappyA}相変わらず、前向きだな。",
+      "status": "Machine"
+    },
+    {
+      "id": 373420457,
+      "src": "ee9deab9615a",
+      "ja": "いたくないなら、誰も無理に引き止めやしないさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373420461,
+      "src": "be5b6042d3f0",
+      "ja": "つかまって！",
+      "status": "Machine"
+    },
+    {
+      "id": 373420462,
+      "src": "e727942d796f",
+      "ja": "後ろだ！",
+      "status": "Machine"
+    },
+    {
+      "id": 373420463,
+      "src": "903f83ec223b",
+      "ja": "ミショーン！",
+      "status": "Machine"
+    },
+    {
+      "id": 373420464,
+      "src": "9b958d64cc75",
+      "ja": "ちくしょう、こいつらは大っ嫌いだ！",
+      "status": "Machine"
+    },
+    {
+      "id": 373420465,
+      "src": "9469d02a2a9a",
+      "ja": "危ない！",
+      "status": "Machine"
+    },
+    {
+      "id": 373420492,
+      "src": "5ad245fd51e9",
+      "ja": "舟が沈むぞ！",
+      "status": "Machine"
+    },
+    {
+      "id": 373420494,
+      "src": "5ad245fd51e9",
+      "ja": "舟が沈むぞ！",
+      "status": "Machine"
+    },
+    {
+      "id": 373420495,
+      "src": "7ac14fd9c5c6",
+      "ja": "助かるには、もう――",
+      "status": "Machine"
+    },
+    {
+      "id": 373420497,
+      "src": "149c6717f09a",
+      "ja": "手をつかめ！",
+      "status": "Machine"
+    },
+    {
+      "id": 373420498,
+      "src": "02bfa14dff5f",
+      "ja": "急げ！",
+      "status": "Machine"
+    },
+    {
+      "id": 373420509,
+      "src": "c34b22b57fee",
+      "ja": "でも、しばらくすると、どうも――",
+      "status": "Machine"
+    },
+    {
+      "id": 373420511,
+      "src": "a45f1da40d78",
+      "ja": "{AngryA}ちくしょう。",
+      "status": "Machine"
+    },
+    {
+      "id": 373420513,
+      "src": "53e878ef4cd6",
+      "ja": "{DisgustA}また水の下のがらくたか。",
+      "status": "Machine"
+    },
+    {
+      "id": 373420516,
+      "src": "6caedc438b46",
+      "ja": "なあ、最初にお前を船に乗せたときは、居着くとは思ってもみなかったよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373420517,
+      "src": "0d872c3e06de",
+      "ja": "誰とも口をきかなかったしな。体力が戻ったら、すぐ出ていくもんだと思ってた。",
+      "status": "Machine"
+    },
+    {
+      "id": 373420527,
+      "src": "2c9dd3dee309",
+      "ja": "{ThinkingA}さぞ疲れるだろうな。",
+      "status": "Machine"
+    },
+    {
+      "id": 373420528,
+      "src": "f57cdfad5def",
+      "ja": "{DisgustB}お前にはお前の理由があるんだろうが。",
+      "status": "Machine"
+    },
+    {
+      "id": 373420529,
+      "src": "282a454095b4",
+      "ja": "{ThinkingB}ただ、それじゃ{SadA}人と打ち解けにくいだろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373420534,
+      "src": "4beaeb974035",
+      "ja": "とにかく、お前がもう一人じゃなくてよかったよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373420535,
+      "src": "cebb5096c0c7",
+      "ja": "少なくとも、あんなに長くはな。",
+      "status": "Machine"
+    },
+    {
+      "id": 373420536,
+      "src": "cebb5096c0c7",
+      "ja": "少なくとも、あんなに長くはな。",
+      "status": "Machine"
+    },
+    {
+      "id": 373420553,
+      "src": "461360ebe0e9",
+      "ja": "一人は平気。",
+      "status": "Machine"
+    },
+    {
+      "id": 373420554,
+      "src": "9bf8d4174e83",
+      "ja": "船にいると気が紛れる。",
+      "status": "Machine"
+    },
+    {
+      "id": 373420556,
+      "src": "da9f9900bbb1",
+      "ja": "{FearB}出会ったとき、{SadC}お前は……",
+      "status": "Machine"
+    },
+    {
+      "id": 373420559,
+      "src": "78aaa0be5546",
+      "ja": "どうして止めたの？",
+      "status": "Machine"
+    },
+    {
+      "id": 373420560,
+      "src": "2e6ba83dffc3",
+      "ja": "やるつもりはなかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 373420561,
+      "src": "106917d2c89c",
+      "ja": "{ThinkingB}外じゃ、さんざんつらい思いをしてきたんだろう。",
+      "status": "Machine"
+    },
+    {
+      "id": 373420562,
+      "src": "134f7a3ad842",
+      "ja": "{ThinkingB}無理に{Default}話させるつもりはない。",
+      "status": "Machine"
+    },
+    {
+      "id": 373420563,
+      "src": "c762011daedb",
+      "ja": "{ThinkingA}お前が話したいなら別だが。",
+      "status": "Machine"
+    },
+    {
+      "id": 373420564,
+      "src": "edeff44c53e7",
+      "ja": "{ThinkingA}お前がたいてい{DisgustA}一人で抱え込むのは、わかってる。",
+      "status": "Machine"
+    },
+    {
+      "id": 373420565,
+      "src": "37c35f3561dd",
+      "ja": "{SternC}一人なのが{InquireA}問題なんじゃない。{SternB}問題は……{SadA}それ以外の全部。",
+      "status": "Machine"
+    },
+    {
+      "id": 373420566,
+      "src": "0997fae1835a",
+      "ja": "{InquireA}海に出て、忙しくしてると……{HappyA}気が紛れる。",
+      "status": "Machine"
+    },
+    {
+      "id": 373420567,
+      "src": "dd03d0ec7742",
+      "ja": "{SternB}どうして{InquireA}止めたの？",
+      "status": "Machine"
+    },
+    {
+      "id": 373420568,
+      "src": "5ef3c31d5c9a",
+      "ja": "{SternA}あんたは、私の手から銃をもぎ取った。{SadA}",
+      "status": "Machine"
+    },
+    {
+      "id": 373420572,
+      "src": "66ac318bd4f5",
+      "ja": "{FearA}止まってられないんだ。{SadB}ほんの{SadA}少しのあいだも。",
+      "status": "Machine"
+    },
+    {
+      "id": 373420573,
+      "src": "64ae668ac2dc",
+      "ja": "{ThinkingB}あの{SadA}悪夢のことか。",
+      "status": "Machine"
+    },
+    {
+      "id": 373420574,
+      "src": "c07adcb50cd7",
+      "ja": "{SadA}止まったら、{SternC}ほんの少しでも、{InquireA}また{SternA}追いつかれる。",
+      "status": "Machine"
+    },
+    {
+      "id": 373420575,
+      "src": "34c8f3efbe45",
+      "ja": "お前が死ぬのを、黙って見てられなかった。どうしても……できなかったんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373420576,
+      "src": "4b94c366b2dc",
+      "ja": "でも、そうしたかったんだろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373420577,
+      "src": "945d4ada3759",
+      "ja": "{NeutralA}やるつもりは{SternA}なかった。{InquireA}それはわかってほしい。",
+      "status": "Machine"
+    },
+    {
+      "id": 373420578,
+      "src": "5b5295046dea",
+      "ja": "{SadA}いいんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373420582,
+      "src": "1a4f308895b2",
+      "ja": "{FearA}{DisgustA}お前が現れなかったら……{SadA}",
+      "status": "Machine"
+    },
+    {
+      "id": 373420583,
+      "src": "797e11c96b68",
+      "ja": "{ThinkingB}借りがあると思ったんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373420584,
+      "src": "0acba9966225",
+      "ja": "過去は、いずれ追いついてくるものだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373420585,
+      "src": "96f488a1be69",
+      "ja": "静かだと、つい……考えすぎてしまう。",
+      "status": "Machine"
+    },
+    {
+      "id": 373420587,
+      "src": "96f488a1be69",
+      "ja": "静かだと、つい……考えすぎてしまう。",
+      "status": "Machine"
+    },
+    {
+      "id": 373420588,
+      "src": "73f3145a854e",
+      "ja": "{SadB}し――{SadA}知らなかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 373420589,
+      "src": "e16662641b7d",
+      "ja": "{AngryA}だって、お前が{SurpriseA}何をしようとしてたか、{SadA}この目で見たんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373420590,
+      "src": "a6e4db16d653",
+      "ja": "なら、黙ってたら……",
+      "status": "Machine"
+    }
+  ]
+}

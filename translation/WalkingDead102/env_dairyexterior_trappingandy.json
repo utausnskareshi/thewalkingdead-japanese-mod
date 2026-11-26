@@ -1,0 +1,1093 @@
+{
+  "schema": 1,
+  "set": "WalkingDead102",
+  "landb": "env_dairyexterior_trappingandy_english.landb",
+  "entries": [
+    {
+      "id": 310505623,
+      "src": "07eb339cc909",
+      "ja": "ケニー！",
+      "status": "Machine"
+    },
+    {
+      "id": 310505671,
+      "src": "e02f27da8252",
+      "ja": "{AngryC}アンディ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310505672,
+      "src": "25ef80076b48",
+      "ja": "{AngryB}てめえら、一体何様のつもりだ？\u3000{AngryC}自分たちが何をしたか見てみろ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310505673,
+      "src": "dacf5a304612",
+      "ja": "{NormalC}落ち着け。",
+      "status": "Machine"
+    },
+    {
+      "id": 310505674,
+      "src": "b37bfb5cf59b",
+      "ja": "{NormalC}自業自得だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310505675,
+      "src": "e2cf0a63ea24",
+      "ja": "{AngryA}うるせえ、黙れ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310505677,
+      "src": "f926ac192cd3",
+      "ja": "{AngryC}落ち着けだと？\u3000何のためにだよ、ああ？\u3000{DisgustA}こっちはクソったれのガソリンが欲しかっただけだ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310505678,
+      "src": "3c92ea0ac37b",
+      "ja": "{AngryA}違う！\u3000冗談じゃねえ！\u3000{AngryC}てめえらのせいだ！\u3000{DisgustA}こっちは身を守るために、ガソリンが少し欲しかっただけだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310505679,
+      "src": "b4f72a869e9b",
+      "ja": "{AngryB}遊びだと思ってんのか、坊や！？\u3000こっちはガソリンが欲しかっただけだ。{DisgustA}穏便に話を持ちかけたじゃねえか！",
+      "status": "Machine"
+    },
+    {
+      "id": 310505703,
+      "src": "c89e78b6216d",
+      "ja": "あいつらが入ってくる！",
+      "status": "Machine"
+    },
+    {
+      "id": 310505704,
+      "src": "1387ca6b0abe",
+      "ja": "さあ、行くわよ。急がないと。",
+      "status": "Machine"
+    },
+    {
+      "id": 310505705,
+      "src": "cf9b073e38e0",
+      "ja": "行くぞ、早く……",
+      "status": "Machine"
+    },
+    {
+      "id": 310505706,
+      "src": "ad9a6b424ec9",
+      "ja": "待って！\u3000メイベルは？",
+      "status": "Machine"
+    },
+    {
+      "id": 310505707,
+      "src": "1d138c9972fe",
+      "ja": "誰だって？",
+      "status": "Machine"
+    },
+    {
+      "id": 310505708,
+      "src": "76e4bc7668e5",
+      "ja": "牛だよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310505709,
+      "src": "43502a8ffccc",
+      "ja": "さあ、もう行かなきゃ……",
+      "status": "Machine"
+    },
+    {
+      "id": 310505767,
+      "src": "4c11895d0c30",
+      "ja": "{AngryB}この子を傷つけたくはねえが、本当にやるぞ！\u3000{DisgustA}それがお望みか？",
+      "status": "Machine"
+    },
+    {
+      "id": 310505772,
+      "src": "c395b629cdc4",
+      "ja": "おらっ！！",
+      "status": "Machine"
+    },
+    {
+      "id": 310505776,
+      "src": "3aa666d39104",
+      "ja": "ぐはっ！！",
+      "status": "Machine"
+    },
+    {
+      "id": 310505783,
+      "src": "b6ac39628466",
+      "ja": "ぐっ！！",
+      "status": "Machine"
+    },
+    {
+      "id": 310505784,
+      "src": "5fa545515410",
+      "ja": "ぐっ！！",
+      "status": "Machine"
+    },
+    {
+      "id": 310505792,
+      "src": "5be51ed52f43",
+      "ja": "ふんっ！！",
+      "status": "Machine"
+    },
+    {
+      "id": 310505795,
+      "src": "9aa96085d6f2",
+      "ja": "ぐあああああああっ！！！！",
+      "status": "Machine"
+    },
+    {
+      "id": 310505799,
+      "src": "93148a1f7731",
+      "ja": "助かった……",
+      "status": "Machine"
+    },
+    {
+      "id": 310505800,
+      "src": "25d925d1697b",
+      "ja": "父さんの分よ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310505802,
+      "src": "e3d03339e334",
+      "ja": "ケニー！",
+      "status": "Machine"
+    },
+    {
+      "id": 310505803,
+      "src": "948411c4b077",
+      "ja": "{FearB}リー、君なのかい？\u3000{ThinkingA}一体みんなに何があったんだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 310505804,
+      "src": "42841e51183d",
+      "ja": "{FearA}リー？",
+      "status": "Machine"
+    },
+    {
+      "id": 310505809,
+      "src": "830205458bcb",
+      "ja": "{AngryA}やっぱりだ！\u3000{FearA}あの人たちは信用できないって言ったじゃないか。",
+      "status": "Machine"
+    },
+    {
+      "id": 310505817,
+      "src": "934217f946a7",
+      "ja": "{NormalC}武器は持ってるか？",
+      "status": "Machine"
+    },
+    {
+      "id": 310505892,
+      "src": "4db1394a305a",
+      "ja": "それで終わりか、リー？\u3000……てめえなんか屁でもねえ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310505893,
+      "src": "f76b4ca73c25",
+      "ja": "ぐあああああっ！！！！！",
+      "status": "Machine"
+    },
+    {
+      "id": 310505901,
+      "src": "9a5c44aae3a2",
+      "ja": "いや、お願い、やめて！",
+      "status": "Machine"
+    },
+    {
+      "id": 310505902,
+      "src": "0b4987cd4b02",
+      "ja": "黙ってなさい、そうすればあの子は無事よ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310505908,
+      "src": "d53e8d75d796",
+      "ja": "{FearC}パパーーッ！！！",
+      "status": "Machine"
+    },
+    {
+      "id": 310505909,
+      "src": "35aebc6fa872",
+      "ja": "{AngryC}息子を放せ、ちくしょう！！",
+      "status": "Machine"
+    },
+    {
+      "id": 310505911,
+      "src": "db35b6baab00",
+      "ja": "{AngryB}そうはいかねえな！",
+      "status": "Machine"
+    },
+    {
+      "id": 310505913,
+      "src": "874f1c0d09e6",
+      "ja": "{AngryC}黙れ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310505914,
+      "src": "a113b51c9abd",
+      "ja": "{AngryC}アンディ、よせ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310505925,
+      "src": "a4b300302f14",
+      "ja": "立て。さっさと立ちやがれ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310505926,
+      "src": "b21b8453a43d",
+      "ja": "うぅっ……",
+      "status": "Machine"
+    },
+    {
+      "id": 310505927,
+      "src": "70f129cdaef5",
+      "ja": "リリー！",
+      "status": "Machine"
+    },
+    {
+      "id": 310505928,
+      "src": "017a9f34a8a3",
+      "ja": "リリー！\u3000助けてくれ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310505978,
+      "src": "8be55cc04646",
+      "ja": "もう終わりだ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310505979,
+      "src": "aa2910c85c8d",
+      "ja": "くたばれ。ダンと母さんが来たら、てめえら全員おしまいだ！！",
+      "status": "Machine"
+    },
+    {
+      "id": 310505981,
+      "src": "b40eb7095e0c",
+      "ja": "二人とも死んだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310505982,
+      "src": "0cdd21f24f5a",
+      "ja": "お前の母親は死んだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310505983,
+      "src": "4b86b39f91aa",
+      "ja": "二人とも来やしない。",
+      "status": "Machine"
+    },
+    {
+      "id": 310505984,
+      "src": "329f87b33d21",
+      "ja": "何だと？",
+      "status": "Machine"
+    },
+    {
+      "id": 310505985,
+      "src": "0167c6484301",
+      "ja": "お前の弟も、じきにそうなる。",
+      "status": "Machine"
+    },
+    {
+      "id": 310505986,
+      "src": "81bfad5c5582",
+      "ja": "どういう意味だ？",
+      "status": "Machine"
+    },
+    {
+      "id": 310505987,
+      "src": "665dd0c429d7",
+      "ja": "リー、どういう意味だっつってんだよ？",
+      "status": "Machine"
+    },
+    {
+      "id": 310505988,
+      "src": "84bea96b9205",
+      "ja": "……何をした？\u3000てめえ、一体何をしやがった！？",
+      "status": "Machine"
+    },
+    {
+      "id": 310505989,
+      "src": "aadafa9bada4",
+      "ja": "終わりだと言ったはずだ！\u3000もう行け！",
+      "status": "Machine"
+    },
+    {
+      "id": 310505990,
+      "src": "438f122b5141",
+      "ja": "そんな奴、相手にするだけ無駄だよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310505991,
+      "src": "acc64b7736db",
+      "ja": "なあ、行こう……さっさとここを出よう。",
+      "status": "Machine"
+    },
+    {
+      "id": 310505992,
+      "src": "07bff2edaa0b",
+      "ja": "逃げるんじゃねえぞ、リー！！",
+      "status": "Machine"
+    },
+    {
+      "id": 310505993,
+      "src": "72e4fb2583dd",
+      "ja": "戻ってきて、けりをつけやがれ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310505994,
+      "src": "410b76ab0252",
+      "ja": "リー、もうやめて。自分がどんな人間でいたいか考えて……",
+      "status": "Machine"
+    },
+    {
+      "id": 310505995,
+      "src": "fd88c2394910",
+      "ja": "行こうぜ、リー。",
+      "status": "Machine"
+    },
+    {
+      "id": 310505996,
+      "src": "065f625caf98",
+      "ja": "やめとけ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310505997,
+      "src": "665d6bc5ada6",
+      "ja": "クソ腰抜けが。",
+      "status": "Machine"
+    },
+    {
+      "id": 310505998,
+      "src": "8321f20a65f1",
+      "ja": "来いよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310505999,
+      "src": "46f02bf94968",
+      "ja": "リー、行くぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310506000,
+      "src": "5643f8dc541b",
+      "ja": "やれよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310506003,
+      "src": "d6211ce3f538",
+      "ja": "リー！",
+      "status": "Machine"
+    },
+    {
+      "id": 310506004,
+      "src": "651390639dcb",
+      "ja": "リーー！",
+      "status": "Machine"
+    },
+    {
+      "id": 310506005,
+      "src": "7591299a095f",
+      "ja": "リーーッ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310506006,
+      "src": "d882b9a878a8",
+      "ja": "戻ってきて、男らしく俺と勝負しろ、リー！",
+      "status": "Machine"
+    },
+    {
+      "id": 310506008,
+      "src": "82ee590ab30f",
+      "ja": "なんてこった、リー！！",
+      "status": "Machine"
+    },
+    {
+      "id": 310506009,
+      "src": "c854b5b89120",
+      "ja": "さあ……行こう。",
+      "status": "Machine"
+    },
+    {
+      "id": 310506010,
+      "src": "3b8857ed1e1b",
+      "ja": "リー、もう十分よ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310506011,
+      "src": "9967f86fb8ae",
+      "ja": "もう十分痛い目を見たでしょ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310506014,
+      "src": "8850414b2d8f",
+      "ja": "よせ、アンディ、待て！",
+      "status": "Machine"
+    },
+    {
+      "id": 310506016,
+      "src": "8788d2a7e325",
+      "ja": "終わりだと言ったはずだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310506017,
+      "src": "9fec5a7bf585",
+      "ja": "あなたは父さんを救えたはずよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310506018,
+      "src": "0b03e7692249",
+      "ja": "……君だって俺を救えたはずだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310506019,
+      "src": "f1bb5ec2a980",
+      "ja": "殴る",
+      "status": "Machine"
+    },
+    {
+      "id": 310506020,
+      "src": "211d0bb8cf4f",
+      "ja": "防ぐ",
+      "status": "Machine"
+    },
+    {
+      "id": 310506021,
+      "src": "370b1416608d",
+      "ja": "撃つ",
+      "status": "Machine"
+    },
+    {
+      "id": 310506023,
+      "src": "92e25fb9bad0",
+      "ja": "{NormalC}あの連中、完全にイカれてる！",
+      "status": "Machine"
+    },
+    {
+      "id": 310506024,
+      "src": "dbe281313f89",
+      "ja": "{AngryA}やっぱりだ！\u3000{FearA}あの人たちは信用できないって言ったじゃないか！",
+      "status": "Machine"
+    },
+    {
+      "id": 310506025,
+      "src": "223d705bfeef",
+      "ja": "{ThinkingA}みんなはどこだい？\u3000僕たちに何か手伝えることは？",
+      "status": "Machine"
+    },
+    {
+      "id": 310506026,
+      "src": "f418c9255bac",
+      "ja": "うわ、マジかよ！\u3000みんな無事なのかい？\u3000僕たちに何ができる？",
+      "status": "Machine"
+    },
+    {
+      "id": 310506027,
+      "src": "efcd4bcb1fb0",
+      "ja": "{SurpriseA}ここから逃げろ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310506028,
+      "src": "87559ca27f64",
+      "ja": "{ThinkingA}どうして？\u3000何があったの？",
+      "status": "Machine"
+    },
+    {
+      "id": 310506030,
+      "src": "7d9e33030e57",
+      "ja": "ああ、なんてことだ。何があったんだい？",
+      "status": "Machine"
+    },
+    {
+      "id": 310506031,
+      "src": "c4d93e442ebe",
+      "ja": "{FearA}手を貸してくれ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310506032,
+      "src": "fa18b3d7632b",
+      "ja": "{FearA}リー？\u3000大丈夫かい？",
+      "status": "Machine"
+    },
+    {
+      "id": 310506033,
+      "src": "585d42607615",
+      "ja": "ダックとカーチャはまだ家の中で捕まってる。ケニーは、クソッ、どこにいるのかもわからない！",
+      "status": "Machine"
+    },
+    {
+      "id": 310506034,
+      "src": "71be93c3ec2e",
+      "ja": "{NormalB}ああ、{SadA}カーリーのだけど……",
+      "status": "Machine"
+    },
+    {
+      "id": 310506035,
+      "src": "a3adcb5175f4",
+      "ja": "{NormalC}武器は持ってるか？",
+      "status": "Machine"
+    },
+    {
+      "id": 310506036,
+      "src": "aac0f31a7803",
+      "ja": "{NormalB}それでいい。ベン、ダグと一緒にいろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310506037,
+      "src": "d579223b036a",
+      "ja": "{HappyA}了解。",
+      "status": "Machine"
+    },
+    {
+      "id": 310506038,
+      "src": "f0ee965172cf",
+      "ja": "ここの連中は、クソったれの人食いだ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310506039,
+      "src": "8864eadcc60e",
+      "ja": "あの連中、完全にイカれてる！",
+      "status": "Machine"
+    },
+    {
+      "id": 310506040,
+      "src": "ffb7ba7e93b4",
+      "ja": "ここから逃げろ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310506041,
+      "src": "dc18788a04ca",
+      "ja": "手を貸してくれ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310506044,
+      "src": "b8ce6918cb54",
+      "ja": "ラリーが死んだ。マークもだ。あいつら、俺たちを全員殺して食うつもりだったんだ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310506045,
+      "src": "3cd943ca6503",
+      "ja": "ラリーが死んだ。あいつら、マークの脚を切り落として、俺たちに食わせようとしたんだ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310506046,
+      "src": "19d9890459a1",
+      "ja": "わかった、僕たちも中に入って手伝うよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310506047,
+      "src": "83a5a590cfd9",
+      "ja": "正門は危険すぎる。柵沿いに回って、裏から入れる道がないか探してくれ。俺はケニーを探し続ける。",
+      "status": "Machine"
+    },
+    {
+      "id": 310506064,
+      "src": "830205458bcb",
+      "ja": "{AngryA}やっぱりだ！\u3000{FearA}あの人たちは信用できないって言ったじゃないか。",
+      "status": "Machine"
+    },
+    {
+      "id": 310506065,
+      "src": "e27b14a89c99",
+      "ja": "{NormalB}残りは二人だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310506066,
+      "src": "d323459c2e5d",
+      "ja": "{NormalC}あいつらに襲われた。",
+      "status": "Machine"
+    },
+    {
+      "id": 310506067,
+      "src": "1230724f5b92",
+      "ja": "{ThinkingA}どこにいるの？",
+      "status": "Machine"
+    },
+    {
+      "id": 310506068,
+      "src": "14936b7b0b2a",
+      "ja": "{AngryB}クソッ。相手は何人？",
+      "status": "Machine"
+    },
+    {
+      "id": 310506069,
+      "src": "e210e34d357a",
+      "ja": "{AngryA}ベン、静かに。{ThinkingA}何があったのか話して、リー。力になるから。",
+      "status": "Machine"
+    },
+    {
+      "id": 310506070,
+      "src": "efcd4bcb1fb0",
+      "ja": "{SurpriseA}ここから逃げろ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310506071,
+      "src": "87559ca27f64",
+      "ja": "{ThinkingA}どうして？\u3000何があったの？",
+      "status": "Machine"
+    },
+    {
+      "id": 310506072,
+      "src": "f1a5de8c7560",
+      "ja": "{FearA}ええ、あなたたちが戻ってこないから、{ThinkingA}何かあったんだと思って。",
+      "status": "Machine"
+    },
+    {
+      "id": 310506073,
+      "src": "eb6ab4f4757e",
+      "ja": "{AngryA}私たちは何をすればいい？",
+      "status": "Machine"
+    },
+    {
+      "id": 310506074,
+      "src": "90e01d306e2e",
+      "ja": "{FearA}手を貸してくれ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310506075,
+      "src": "1f04426fdf80",
+      "ja": "{FearA}リー、大丈夫？",
+      "status": "Machine"
+    },
+    {
+      "id": 310506076,
+      "src": "f1fb2d2ba676",
+      "ja": "{AngryA}ベン、そばを離れないで。{ThinkingA}リー、あなたも気をつけて。",
+      "status": "Machine"
+    },
+    {
+      "id": 310506077,
+      "src": "c2f6b7a2a49c",
+      "ja": "{HappyC}これなしじゃ出かけないわよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310506078,
+      "src": "934217f946a7",
+      "ja": "{NormalC}武器は持ってるか？",
+      "status": "Machine"
+    },
+    {
+      "id": 310506080,
+      "src": "b8ce6918cb54",
+      "ja": "ラリーが死んだ。マークもだ。あいつら、俺たちを全員殺して食うつもりだったんだ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310506081,
+      "src": "3cd943ca6503",
+      "ja": "ラリーが死んだ。あいつら、マークの脚を切り落として、俺たちに食わせようとしたんだ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310506082,
+      "src": "83a5a590cfd9",
+      "ja": "正門は危険すぎる。柵沿いに回って、裏から入れる道がないか探してくれ。俺はケニーを探し続ける。",
+      "status": "Machine"
+    },
+    {
+      "id": 310506084,
+      "src": "585d42607615",
+      "ja": "ダックとカーチャはまだ家の中で捕まってる。ケニーは、クソッ、どこにいるのかもわからない！",
+      "status": "Machine"
+    },
+    {
+      "id": 310506086,
+      "src": "bf19a5dc13fd",
+      "ja": "リー、君なのかい？\u3000家に向かってたら悲鳴が聞こえたんだ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310506089,
+      "src": "f2af3d460878",
+      "ja": "リー、あなたなの？",
+      "status": "Machine"
+    },
+    {
+      "id": 310506108,
+      "src": "f1bb5ec2a980",
+      "ja": "殴る",
+      "status": "Machine"
+    },
+    {
+      "id": 310506109,
+      "src": "c37d7d4f621c",
+      "ja": "アンディ？\u3000ダニー、あなたなの？\u3000外で何があったの？",
+      "status": "Machine"
+    },
+    {
+      "id": 310506110,
+      "src": "52037069a822",
+      "ja": "ああ、俺だよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310506111,
+      "src": "ad7ad00ee94e",
+      "ja": "ダニーなら納屋に置いてきた……当然の報いを受けたよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310506112,
+      "src": "95d78efe1685",
+      "ja": "下がって、入ってこないで！",
+      "status": "Machine"
+    },
+    {
+      "id": 310506113,
+      "src": "53119888257c",
+      "ja": "ああ、俺だよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310506114,
+      "src": "445fb997229f",
+      "ja": "ダニーなら納屋に置いてきた……",
+      "status": "Machine"
+    },
+    {
+      "id": 310506115,
+      "src": "74b79a0ff8d6",
+      "ja": "カーチャと子どもはどこだ！？",
+      "status": "Machine"
+    },
+    {
+      "id": 310506116,
+      "src": "47d2aaa57581",
+      "ja": "カーチャと子どもはどこだ！？",
+      "status": "Machine"
+    },
+    {
+      "id": 310506117,
+      "src": "f777fa4b8722",
+      "ja": "ああ、神様……",
+      "status": "Machine"
+    },
+    {
+      "id": 310506118,
+      "src": "07eb339cc909",
+      "ja": "ケニー！",
+      "status": "Machine"
+    },
+    {
+      "id": 310506119,
+      "src": "8a31a1f1675a",
+      "ja": "何だ、ありゃ？\u3000どこから照らしてるんだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 310506123,
+      "src": "5f699798a2c6",
+      "ja": "危うく目が潰れるところだったぞ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310506124,
+      "src": "962871e847e3",
+      "ja": "ああ、ごめん。でも、ちゃんと気づいてもらえただろ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310506125,
+      "src": "38f428342dee",
+      "ja": "モールス信号さ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310506126,
+      "src": "e55eada6275d",
+      "ja": "ダグ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310506127,
+      "src": "be087bec4660",
+      "ja": "ダグ！？\u3000今のは一体何だ！？",
+      "status": "Machine"
+    },
+    {
+      "id": 310506128,
+      "src": "e6959af766a8",
+      "ja": "ダグ？",
+      "status": "Machine"
+    },
+    {
+      "id": 310506129,
+      "src": "df91e9dc69ae",
+      "ja": "うっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310506130,
+      "src": "ad3a12c2f87f",
+      "ja": "納屋から悲鳴が聞こえたんだ！\u3000何があったの？",
+      "status": "Machine"
+    },
+    {
+      "id": 310506131,
+      "src": "dcaa10a938a7",
+      "ja": "カーリー！",
+      "status": "Machine"
+    },
+    {
+      "id": 310506132,
+      "src": "2f41af043d60",
+      "ja": "うん！\u3000いや。……うん。",
+      "status": "Machine"
+    },
+    {
+      "id": 310506133,
+      "src": "a42786ac8d0f",
+      "ja": "ほら、こっちだ……",
+      "status": "Machine"
+    },
+    {
+      "id": 310506134,
+      "src": "5519bf42b212",
+      "ja": "ま、待って、本当にこっちで合ってる？",
+      "status": "Machine"
+    },
+    {
+      "id": 310506135,
+      "src": "e33cab166d8e",
+      "ja": "いや、家に押し入ったらパニックになる。二人は裏に回れる道を探してくれ。俺は正面に向かう。",
+      "status": "Machine"
+    },
+    {
+      "id": 310506138,
+      "src": "b6ac39628466",
+      "ja": "ぐっ！！",
+      "status": "Machine"
+    },
+    {
+      "id": 310506139,
+      "src": "8a9a0cc93f7d",
+      "ja": "いてっ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310506140,
+      "src": "94a5addd7972",
+      "ja": "しーっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310506141,
+      "src": "c4fe7adffc7e",
+      "ja": "みんな無事？\u3000{ThinkingA}いくらなんでも帰りが遅すぎるわよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310506142,
+      "src": "082d4c26a97a",
+      "ja": "家に向かってたら悲鳴が聞こえたの！",
+      "status": "Machine"
+    },
+    {
+      "id": 310506143,
+      "src": "94a5addd7972",
+      "ja": "しーっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310506145,
+      "src": "8a9a0cc93f7d",
+      "ja": "いてっ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310506146,
+      "src": "898f0365ae8f",
+      "ja": "わかった、私たちも中に入って手伝う。",
+      "status": "Machine"
+    },
+    {
+      "id": 310506151,
+      "src": "6fb03506df05",
+      "ja": "うわっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310506152,
+      "src": "1ea442a134b2",
+      "ja": "だめだ",
+      "status": "Machine"
+    },
+    {
+      "id": 310506153,
+      "src": "2e5b0ef5b121",
+      "ja": "光線",
+      "status": "Machine"
+    },
+    {
+      "id": 310506154,
+      "src": "3c5e4e3f0a03",
+      "ja": "網戸",
+      "status": "Machine"
+    },
+    {
+      "id": 310506155,
+      "src": "9f911e15bba3",
+      "ja": "なんてこった！\u3000狂ってるよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310506156,
+      "src": "576236ba4b54",
+      "ja": "クソッ！\u3000ほかのみんなは無事なの？",
+      "status": "Machine"
+    },
+    {
+      "id": 310506158,
+      "src": "3f8de1904f00",
+      "ja": "おとなしくしなさいな。あなたたちを傷つけたくはないのよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310506160,
+      "src": "81df5884f35a",
+      "ja": "こっちへ来なさい……",
+      "status": "Machine"
+    },
+    {
+      "id": 310506161,
+      "src": "76fdfdfe2f95",
+      "ja": "放して！",
+      "status": "Machine"
+    },
+    {
+      "id": 310506162,
+      "src": "07014f3dbb9b",
+      "ja": "下がって！\u3000入ってこないで！",
+      "status": "Machine"
+    },
+    {
+      "id": 310506163,
+      "src": "b06538857a0c",
+      "ja": "リー！",
+      "status": "Machine"
+    },
+    {
+      "id": 310506166,
+      "src": "31c5aa7c582a",
+      "ja": "何か様子が変だ。坊主を連れて、裏を見てくる。",
+      "status": "Machine"
+    },
+    {
+      "id": 310506167,
+      "src": "4323bce2c4ca",
+      "ja": "やめて、お願い、息子を連れていかないで！！",
+      "status": "Machine"
+    },
+    {
+      "id": 310506168,
+      "src": "5f351d710e60",
+      "ja": "放せ、この女！",
+      "status": "Machine"
+    },
+    {
+      "id": 310506169,
+      "src": "37ca3cfb5d85",
+      "ja": "蹴る",
+      "status": "Machine"
+    },
+    {
+      "id": 310506170,
+      "src": "211d0bb8cf4f",
+      "ja": "防ぐ",
+      "status": "Machine"
+    },
+    {
+      "id": 310506171,
+      "src": "f1bb5ec2a980",
+      "ja": "殴る",
+      "status": "Machine"
+    },
+    {
+      "id": 310506172,
+      "src": "f00bdc25e005",
+      "ja": "お前の母親は死んだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310506173,
+      "src": "004c64bf53c0",
+      "ja": "二人とも死んだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310506174,
+      "src": "2d0455ff2140",
+      "ja": "二人とも来やしない。",
+      "status": "Machine"
+    },
+    {
+      "id": 310506175,
+      "src": "896ebd2b8468",
+      "ja": "終わりだと言ったはずだ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310506176,
+      "src": "ee490cd17c3e",
+      "ja": "みんな無事？",
+      "status": "Machine"
+    },
+    {
+      "id": 310506177,
+      "src": "e3fe4de30bdc",
+      "ja": "立ち去る",
+      "status": "Machine"
+    },
+    {
+      "id": 310506180,
+      "src": "f1bb5ec2a980",
+      "ja": "殴る",
+      "status": "Machine"
+    },
+    {
+      "id": 310506181,
+      "src": "f1bb5ec2a980",
+      "ja": "殴る",
+      "status": "Machine"
+    }
+  ]
+}

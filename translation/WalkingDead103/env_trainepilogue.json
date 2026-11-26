@@ -1,0 +1,277 @@
+{
+  "schema": 1,
+  "set": "WalkingDead103",
+  "landb": "env_trainepilogue_english.landb",
+  "entries": [
+    {
+      "id": 312705025,
+      "src": "ff4ea061672a",
+      "ja": "{normalC}次の停車駅は、大西洋だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312705029,
+      "src": "aa53845a8916",
+      "ja": "{thinkingA}船を見つけなきゃな。{normalD}何としても。",
+      "status": "Machine"
+    },
+    {
+      "id": 312705030,
+      "src": "9f7e062ae06d",
+      "ja": "{sadA}見つけるさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312705031,
+      "src": "4a124b0c0a31",
+      "ja": "{thinkingA}そろそろ、あの子と俺はあんたと別れる頃合いだと思うんだ。{normalD}オミッドとクリスタは、自分たちで決めればいい。",
+      "status": "Machine"
+    },
+    {
+      "id": 312705032,
+      "src": "395194ccda80",
+      "ja": "{sadA}すまない、もう二人で決めたんだ。{thinkingA}ちゃんと話し合ってな。",
+      "status": "Machine"
+    },
+    {
+      "id": 312705033,
+      "src": "842f94579e69",
+      "ja": "{disgustA}俺たちは別の道を行く。{normalC}クレメンタインと俺はな。",
+      "status": "Machine"
+    },
+    {
+      "id": 312705034,
+      "src": "7c1e064e76e2",
+      "ja": "{disgustA}何なんだよ、そりゃ。どういう意味だ？",
+      "status": "Machine"
+    },
+    {
+      "id": 312705035,
+      "src": "b055db5b7375",
+      "ja": "{angryA}ふん。",
+      "status": "Machine"
+    },
+    {
+      "id": 312705036,
+      "src": "3351d4338521",
+      "ja": "そんな計画じゃなかっただろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312705037,
+      "src": "e9f79217498c",
+      "ja": "てっきり死んだもんだと思ってたぜ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312705038,
+      "src": "8fdeaf0a4948",
+      "ja": "{normalD}向こうに着いたら、クレメンタインの両親を探す。",
+      "status": "Machine"
+    },
+    {
+      "id": 312705039,
+      "src": "6e3300ca8d63",
+      "ja": "{disgustA}俺たちの計画はそうなんだ。{normalC}あの子と二人で話し合って決めた。",
+      "status": "Machine"
+    },
+    {
+      "id": 312705040,
+      "src": "e837957c389c",
+      "ja": "{thinkingA}だったら、探して確かめるまでだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312705041,
+      "src": "66b75e0cd12f",
+      "ja": "今日のことは一生乗り越えられないだろう。",
+      "status": "Machine"
+    },
+    {
+      "id": 312705042,
+      "src": "957cd67e581a",
+      "ja": "あんたなら大丈夫だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312705043,
+      "src": "0adeeffbf05b",
+      "ja": "何もかもひどくなりすぎた。",
+      "status": "Machine"
+    },
+    {
+      "id": 312705044,
+      "src": "08807fc5f4ec",
+      "ja": "{sadA}だから、ずっとそう考えちまうんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312705045,
+      "src": "5bf86de10975",
+      "ja": "{sadC}そればっかり考えちまう。",
+      "status": "Machine"
+    },
+    {
+      "id": 312705046,
+      "src": "fd8876280400",
+      "ja": "{thinkingA}これから先のことを考えるんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312705047,
+      "src": "f12837c271a4",
+      "ja": "{sadA}今日のことは一生乗り越えられないだろう。",
+      "status": "Machine"
+    },
+    {
+      "id": 312705048,
+      "src": "1bbed3958e99",
+      "ja": "{sadA}生きてはいるだろうさ。{sadC}少なくとも、心臓と頭に血は通ってる。",
+      "status": "Machine"
+    },
+    {
+      "id": 312705049,
+      "src": "d4d0ab88cd6c",
+      "ja": "{thinkingA}あんたなら大丈夫だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312705050,
+      "src": "36275b9626d0",
+      "ja": "{normalD}ひどくなりすぎたんだよ。{sadA}あんたも、俺も、{thinkingB}誰だってこんなのには耐えられない。",
+      "status": "Machine"
+    },
+    {
+      "id": 312705051,
+      "src": "c4dae8ea5e4b",
+      "ja": "{sadB}俺もだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312705052,
+      "src": "f6754304e9b7",
+      "ja": "{sadC}だが、俺たちは耐えてきたじゃねえか。",
+      "status": "Machine"
+    },
+    {
+      "id": 312705053,
+      "src": "9cb03bab0f3f",
+      "ja": "{sadA}もう、何をすべきなのかもわからない。{disgustA}モーテルのことで揉めてたころに戻れるなら、何だってくれてやるのに。",
+      "status": "Machine"
+    },
+    {
+      "id": 312705054,
+      "src": "d82fe1ee6ecc",
+      "ja": "{sadC}ああ。言うことなんて、大してねえな。",
+      "status": "Machine"
+    },
+    {
+      "id": 312705055,
+      "src": "1bbed3958e99",
+      "ja": "{sadA}生きてはいるだろうさ。{sadC}少なくとも、心臓と頭に血は通ってる。",
+      "status": "Machine"
+    },
+    {
+      "id": 312705056,
+      "src": "45e2d7389f78",
+      "ja": "{surpriseB}なんてこった……",
+      "status": "Machine"
+    },
+    {
+      "id": 312705057,
+      "src": "60abbd9cd99e",
+      "ja": "もし……もし……しー……誰か……いるか？……",
+      "status": "Machine"
+    },
+    {
+      "id": 312705058,
+      "src": "2ab3a5c02294",
+      "ja": "君がサバンナに着くのが待ち遠しいよ、クレメンタイン。君がどうしてるか、お父さんとお母さんに話したんだ。二人とも、君に会うのを楽しみにしてるよ。それで、頼みたいのは――",
+      "status": "Machine"
+    },
+    {
+      "id": 312705059,
+      "src": "3c06c549aa51",
+      "ja": "{thinkingA}あんなにぐっすり眠ってるのは初めて見た。",
+      "status": "Machine"
+    },
+    {
+      "id": 312705060,
+      "src": "ab041c84b63b",
+      "ja": "{disgustB}何だ……？",
+      "status": "Machine"
+    },
+    {
+      "id": 312705061,
+      "src": "f7d2278696b5",
+      "ja": "{normalD}一人にしておくよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312705062,
+      "src": "eb239c3873ad",
+      "ja": "{disgustA}お前ら、計画を考え直したほうがいいかもしれねえぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312705063,
+      "src": "95cb748a0862",
+      "ja": "{fearA}どこのどいつだ……",
+      "status": "Machine"
+    },
+    {
+      "id": 312705064,
+      "src": "628b70b962ba",
+      "ja": "{thinkingA}わからねえ。{angryA}だが、突き止めてやる。",
+      "status": "Machine"
+    },
+    {
+      "id": 312705065,
+      "src": "1f387d7829c5",
+      "ja": "{disgustA}誰かが、俺たちの行き先を知ってるみてえだな。",
+      "status": "Machine"
+    },
+    {
+      "id": 312705066,
+      "src": "fab187e09179",
+      "ja": "あのクソトランシーバー、壊れてたんじゃなかったのかよ……",
+      "status": "Machine"
+    },
+    {
+      "id": 312705067,
+      "src": "636e89f8c836",
+      "ja": "俺もそう思ってた。",
+      "status": "Machine"
+    },
+    {
+      "id": 312705068,
+      "src": "5599c0f2c8bc",
+      "ja": "まあ、誰かが俺たちの行き先を知ってるみてえだな。",
+      "status": "Machine"
+    },
+    {
+      "id": 312705069,
+      "src": "7df9758d1465",
+      "ja": "わからねえ。だが、正体がわかったところで、ありがたい話じゃねえだろうな。",
+      "status": "Machine"
+    },
+    {
+      "id": 312705070,
+      "src": "025664923468",
+      "ja": "君がサバンナに着くのが待ち遠しいよ、クレメンタイン。お父さんとお母さんはここにいる。リーがどう思おうと、必ず俺を見つけるんだよ。それで、頼みたいのは――",
+      "status": "Machine"
+    },
+    {
+      "id": 312705072,
+      "src": "be957099e19b",
+      "ja": "君がサバンナに着くのが待ち遠しいよ。リーが手を貸したがってるって言ってたね。でも、お父さんとお母さんは、君に一人で来てほしいそうなんだよ、クレメンタイン。君には――",
+      "status": "Machine"
+    },
+    {
+      "id": 312705073,
+      "src": "aefd0aa890c5",
+      "ja": "今のはどこのどいつだ……あの子の両親を預かってるなんて、クレメンタインに信じ込ませてたら……",
+      "status": "Machine"
+    }
+  ]
+}

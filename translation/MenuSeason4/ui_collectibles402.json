@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "set": "MenuSeason4",
+  "landb": "ui_collectibles402_english.landb",
+  "entries": [
+    {
+      "id": 396746753,
+      "src": "51c784cc6f7d",
+      "ja": "^font: MenuBody.font^^glyphScale:1^このエピソードで\n^font: GameplayDisplay.font^^glyphScale:1.5^^color:red^{TOTAL}個中{FOUND}個\n^font: MenuBody.font^^glyphScale:1^^color:white^の収集品を入手した。",
+      "status": "Machine"
+    }
+  ]
+}

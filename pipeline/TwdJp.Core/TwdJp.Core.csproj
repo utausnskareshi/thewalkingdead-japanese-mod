@@ -1,0 +1,23 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <ProjectReference Include="..\TwdJp.Formats\TwdJp.Formats.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="TelltaleToolKit" Version="0.2.1" />
+    <!--
+      System.Text.Json は TelltaleToolKit 0.2.1 が 10.0.0 を引き込んでいて、訳文ファイル・構成表・フォントの設定表・用語集の読み込みが
+      その 9 以降・10 の設定（AllowDuplicateProperties・RespectRequiredConstructorParameters など）を使っている。推移的な参照に頼らず、
+      依存を明示する（敵対的検証 translation_data-01・決めること A8。版は引き込まれていたものと同じなので、解決される版と配布物は変わらない）。
+    -->
+    <PackageReference Include="System.Text.Json" Version="10.0.0" />
+  </ItemGroup>
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+</Project>

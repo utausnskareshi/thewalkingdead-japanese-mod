@@ -1,0 +1,703 @@
+{
+  "schema": 1,
+  "set": "WalkingDead103",
+  "landb": "env_trainafterstop_english.landb",
+  "entries": [
+    {
+      "id": 312591582,
+      "src": "29a40861bafe",
+      "ja": "操作盤",
+      "status": "Machine"
+    },
+    {
+      "id": 312643650,
+      "src": "4a9122d231b8",
+      "ja": "{thinkingA}何を考えてるんだい？",
+      "status": "Machine"
+    },
+    {
+      "id": 312643652,
+      "src": "46e0c28079eb",
+      "ja": "{sadA}話でもするかい？",
+      "status": "Machine"
+    },
+    {
+      "id": 312643653,
+      "src": "5f9a2b795615",
+      "ja": "うん。",
+      "status": "Machine"
+    },
+    {
+      "id": 312643654,
+      "src": "f7d430bcf9ee",
+      "ja": "{sadB}何があったか、わかってるかい？",
+      "status": "Machine"
+    },
+    {
+      "id": 312643655,
+      "src": "329f04b0762c",
+      "ja": "{sadA}そうか。",
+      "status": "Machine"
+    },
+    {
+      "id": 312643656,
+      "src": "d4dc994184cc",
+      "ja": "{surpriseB}何だって？\u3000{angryC}あのクソ野郎、そんなことを言ったのか。",
+      "status": "Machine"
+    },
+    {
+      "id": 312643657,
+      "src": "6f2876636e50",
+      "ja": "{thinkingB}チャックが何て言ったんだい？",
+      "status": "Machine"
+    },
+    {
+      "id": 312643658,
+      "src": "cf8cce6047f9",
+      "ja": "チャックが言ったこと。",
+      "status": "Machine"
+    },
+    {
+      "id": 312643659,
+      "src": "be757c51ebbe",
+      "ja": "ダックに起きたことが、わたしにも起きるって。",
+      "status": "Machine"
+    },
+    {
+      "id": 312643661,
+      "src": "f9c6400da7fc",
+      "ja": "{sadA}ごめんよ。{angryB}あいつに、ちょっと言い聞かせてくる。",
+      "status": "Machine"
+    },
+    {
+      "id": 312643662,
+      "src": "f943adbd6e2e",
+      "ja": "悪い言葉だよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312643663,
+      "src": "125d0870c49d",
+      "ja": "怒らないで。",
+      "status": "Machine"
+    },
+    {
+      "id": 312643664,
+      "src": "0b9047c418a2",
+      "ja": "{surpriseB}ん？",
+      "status": "Machine"
+    },
+    {
+      "id": 312643665,
+      "src": "a6eec3d56f53",
+      "ja": "{sadB}僕だったんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312643666,
+      "src": "de899c69014b",
+      "ja": "{disgustA}全部、僕のせいなんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312643667,
+      "src": "ed66b39dc124",
+      "ja": "{sadC}略奪者に物資を渡してたのは、僕なんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312643668,
+      "src": "d3158ef3fd46",
+      "ja": "{angryC}何だと？",
+      "status": "Machine"
+    },
+    {
+      "id": 312643669,
+      "src": "04b901fc082a",
+      "ja": "殺すことだってできるんだぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312643670,
+      "src": "2590d931cd45",
+      "ja": "なんてこった、ベン……",
+      "status": "Machine"
+    },
+    {
+      "id": 312643671,
+      "src": "b2ffca0a9dae",
+      "ja": "どうしてそんなことを？",
+      "status": "Machine"
+    },
+    {
+      "id": 312643673,
+      "src": "5cc3723adf24",
+      "ja": "{fearB}ああ、クソッ……どうしたらいいんだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 312643674,
+      "src": "22385ae7cd47",
+      "ja": "{sadC}そんなの嘘だって気づいたときには、もう手遅れで……{fearB}僕を殺すって言われたんだ。僕たちみんなを殺すって。{sadC}ごめん、リー。",
+      "status": "Machine"
+    },
+    {
+      "id": 312643675,
+      "src": "d771528b5f8e",
+      "ja": "{thinkingA}何か言ってよ……{sadC}お願いだから。どんな目にあっても仕方ないんだ。全部、自業自得なんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312643676,
+      "src": "9b22f7957ed5",
+      "ja": "{sadC}ごめん。",
+      "status": "Machine"
+    },
+    {
+      "id": 312643677,
+      "src": "d5b9f78c8c3f",
+      "ja": "{fearA}あいつら、僕の友達が自分たちのところにいるって言ったんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312643678,
+      "src": "4823705371ff",
+      "ja": "{disgustA}何のために？\u3000{angryB}一体どうしてこんなことをしたんだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 312643679,
+      "src": "14429e1231d4",
+      "ja": "{sadB}その……ううん、ちゃんとした理由なんてなかった。{sadC}あると思ってたんだ。僕、最悪のヘマをやらかした。ごめん。",
+      "status": "Machine"
+    },
+    {
+      "id": 312643680,
+      "src": "22385ae7cd47",
+      "ja": "{sadC}そんなの嘘だって気づいたときには、もう手遅れで……{fearB}僕を殺すって言われたんだ。僕たちみんなを殺すって。{sadC}ごめん、リー。",
+      "status": "Machine"
+    },
+    {
+      "id": 312643681,
+      "src": "d5b9f78c8c3f",
+      "ja": "{fearA}あいつら、僕の友達が自分たちのところにいるって言ったんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312643682,
+      "src": "f7452578437a",
+      "ja": "{sadC}わかってる。",
+      "status": "Machine"
+    },
+    {
+      "id": 312643683,
+      "src": "b332dd711a40",
+      "ja": "{sadC}なんてこった、ベン……",
+      "status": "Machine"
+    },
+    {
+      "id": 312643684,
+      "src": "aab198fa95fb",
+      "ja": "{disgustA}もういい……やめろ。{sadC}クソッ。{angryB}君のこと、信用していいのか？",
+      "status": "Machine"
+    },
+    {
+      "id": 312643685,
+      "src": "8bfe065884d5",
+      "ja": "{sadC}わかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 312643686,
+      "src": "96e376098442",
+      "ja": "{angryB}いや。とにかく……誰にも言うな。{angryC}今さら取り消せることじゃないんだ。だから言うな、いいな？",
+      "status": "Machine"
+    },
+    {
+      "id": 312643687,
+      "src": "62cbc89abb51",
+      "ja": "{disgustA}うん。",
+      "status": "Machine"
+    },
+    {
+      "id": 312643688,
+      "src": "ba3f8697ec51",
+      "ja": "{sadB}僕はただ――",
+      "status": "Machine"
+    },
+    {
+      "id": 312643689,
+      "src": "dbdc893d001f",
+      "ja": "{disgustA}なんでわざわざ俺に話したんだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 312643690,
+      "src": "d5b9f78c8c3f",
+      "ja": "{fearA}あいつら、僕の友達が自分たちのところにいるって言ったんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312643703,
+      "src": "766d8e3b2f6d",
+      "ja": "{angryB}やめる理由がどこにある？",
+      "status": "Machine"
+    },
+    {
+      "id": 312643704,
+      "src": "5a96e42394ab",
+      "ja": "{fearC}ぼ、僕……僕は……",
+      "status": "Machine"
+    },
+    {
+      "id": 312643705,
+      "src": "1cfd6ed1243b",
+      "ja": "{angryD}殺すことだってできるんだぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312643706,
+      "src": "048ab3055951",
+      "ja": "{angryC}誰も見ちゃいない。今すぐ列車から放り出して、それで終わりにできるんだぞ！",
+      "status": "Machine"
+    },
+    {
+      "id": 312643708,
+      "src": "f00b8a666ba3",
+      "ja": "{disgustA}誰かに話さなきゃって思って……",
+      "status": "Machine"
+    },
+    {
+      "id": 312643709,
+      "src": "b2bdad94ffb1",
+      "ja": "{fearC}友達があいつらのところにいるって言われたんだ！\u3000どうしたらいいかわからなかったんだよ！\u3000{fearD}リー、お願いだ！",
+      "status": "Machine"
+    },
+    {
+      "id": 312643710,
+      "src": "c8f7f063fd42",
+      "ja": "{angryC}だろうな。",
+      "status": "Machine"
+    },
+    {
+      "id": 312643711,
+      "src": "dc5c605b90fe",
+      "ja": "{FearD}や、やめて――僕は――リー、お願いだ！",
+      "status": "Machine"
+    },
+    {
+      "id": 312643712,
+      "src": "3e81bac1cbf8",
+      "ja": "{angryB}あの流れ者に、ガツンと言ってやる。",
+      "status": "Machine"
+    },
+    {
+      "id": 312643713,
+      "src": "6a21efcbd79f",
+      "ja": "{angryA}今はいい。",
+      "status": "Machine"
+    },
+    {
+      "id": 312643714,
+      "src": "add9df96cf78",
+      "ja": "{sadA}空き瓶だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312643715,
+      "src": "83401d007f2a",
+      "ja": "{thinkingB}チャックはこういうのを何本も空けてきたんだな。",
+      "status": "Machine"
+    },
+    {
+      "id": 312643716,
+      "src": "1989cd688a58",
+      "ja": "{thinkingA}ここから運転室のほうへ行けるな。",
+      "status": "Machine"
+    },
+    {
+      "id": 312643719,
+      "src": "7f9413157862",
+      "ja": "{thinkingA}運転室へのドアだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312643720,
+      "src": "65697d415f4a",
+      "ja": "この列車に乗ってるのも、そう長くないといいんだが。",
+      "status": "Machine"
+    },
+    {
+      "id": 312643721,
+      "src": "b6dbfe5e028a",
+      "ja": "小さいね。",
+      "status": "Machine"
+    },
+    {
+      "id": 312643722,
+      "src": "a9be84dbab58",
+      "ja": "{normalA}それに、君を殺そうともしてこない。{sadA}本番はもっと難しいだろうけど、{thinkingB}まずは基本からだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312643723,
+      "src": "de1680c17678",
+      "ja": "{thinkingA}そこをいじる必要はないな。",
+      "status": "Machine"
+    },
+    {
+      "id": 312643725,
+      "src": "27f453159708",
+      "ja": "ううん。",
+      "status": "Machine"
+    },
+    {
+      "id": 312643726,
+      "src": "36861c0209cc",
+      "ja": "{thinkingA}空っぽみたいだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312643727,
+      "src": "dd2bce6b07f4",
+      "ja": "{surpriseA}ウイスキーの瓶だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312643728,
+      "src": "143872d60232",
+      "ja": "{surpriseA}チャックの酒がまだ残ってたみたいだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312643729,
+      "src": "aad6ae14ed32",
+      "ja": "{thinkingA}地図と書類でいっぱいだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312643731,
+      "src": "b8eee5abb9db",
+      "ja": "{thinkingB}ちょっと通してもらえるか、ケニー？",
+      "status": "Machine"
+    },
+    {
+      "id": 312643732,
+      "src": "832ccfc499bf",
+      "ja": "{angryA}放っといてくれねえか？",
+      "status": "Machine"
+    },
+    {
+      "id": 312643733,
+      "src": "a88f5ca40250",
+      "ja": "{angryA}出てってくれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312643734,
+      "src": "e8d359717c0d",
+      "ja": "{angryC}何なんだよ、あんた？",
+      "status": "Machine"
+    },
+    {
+      "id": 312643735,
+      "src": "7d12057f903f",
+      "ja": "{sadB}ちょっとそこを見てもいいか？",
+      "status": "Machine"
+    },
+    {
+      "id": 312643736,
+      "src": "e0f989b58149",
+      "ja": "{angryB}頼むから、放っといてくれよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312643737,
+      "src": "3e3058ecdb84",
+      "ja": "{thinkingB}チャックの荷物にハサミが入ってる。",
+      "status": "Machine"
+    },
+    {
+      "id": 312643738,
+      "src": "f53d06a29ee3",
+      "ja": "{disgustA}まあ、きれいなほうだな。",
+      "status": "Machine"
+    },
+    {
+      "id": 312643740,
+      "src": "7c46bbf7ab19",
+      "ja": "{thinkingA}あんたの荷物にこれがあった。よかったら。",
+      "status": "Machine"
+    },
+    {
+      "id": 312643741,
+      "src": "8eaced6d2584",
+      "ja": "{happyD}おっと、{happyB}まだ残ってたとはな。ありがとよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312643742,
+      "src": "04dc71c03473",
+      "ja": "{happyA}一口やるかい？",
+      "status": "Machine"
+    },
+    {
+      "id": 312643743,
+      "src": "c10c03715605",
+      "ja": "ああ、もらおう。",
+      "status": "Machine"
+    },
+    {
+      "id": 312643744,
+      "src": "7a08ec493705",
+      "ja": "いや、遠慮しとく。",
+      "status": "Machine"
+    },
+    {
+      "id": 312643745,
+      "src": "cdcec53e7749",
+      "ja": "{thinkingA}ああ、もらおう。",
+      "status": "Machine"
+    },
+    {
+      "id": 312643746,
+      "src": "dd2be2d0f165",
+      "ja": "{surpriseA}うっ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312643747,
+      "src": "ef2cfd4d82f5",
+      "ja": "{happyB}後味が売りの酒じゃないんでな。",
+      "status": "Machine"
+    },
+    {
+      "id": 312643748,
+      "src": "8b4d46737073",
+      "ja": "{disgustA}だろうな。",
+      "status": "Machine"
+    },
+    {
+      "id": 312643749,
+      "src": "8b786c9dc504",
+      "ja": "{thinkingB}いや、遠慮しとく。",
+      "status": "Machine"
+    },
+    {
+      "id": 312643750,
+      "src": "d5d754d72365",
+      "ja": "{thinkingA}好きにしな。",
+      "status": "Machine"
+    },
+    {
+      "id": 312643751,
+      "src": "b0a2421d5443",
+      "ja": "{thinkingA}中に一杯やりたい奴がいたら、言っといてくれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312643752,
+      "src": "3469f5386951",
+      "ja": "{sadA}伝えとくよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312643753,
+      "src": "d5d754d72365",
+      "ja": "{thinkingA}好きにしな。",
+      "status": "Machine"
+    },
+    {
+      "id": 312643754,
+      "src": "385d3427abad",
+      "ja": "話す",
+      "status": "Machine"
+    },
+    {
+      "id": 312643755,
+      "src": "6200c6b5a91a",
+      "ja": "瓶を渡す",
+      "status": "Machine"
+    },
+    {
+      "id": 312643756,
+      "src": "385d3427abad",
+      "ja": "話す",
+      "status": "Machine"
+    },
+    {
+      "id": 312643757,
+      "src": "a4b9ca4d1baa",
+      "ja": "銃を見せる",
+      "status": "Machine"
+    },
+    {
+      "id": 312643758,
+      "src": "f762294a7b7c",
+      "ja": "地図を見せる",
+      "status": "Machine"
+    },
+    {
+      "id": 312643761,
+      "src": "8b862ba45dce",
+      "ja": "取る",
+      "status": "Machine"
+    },
+    {
+      "id": 312643762,
+      "src": "0e71303b4bba",
+      "ja": "見る",
+      "status": "Machine"
+    },
+    {
+      "id": 312643766,
+      "src": "40c9d3edacd7",
+      "ja": "血の跡",
+      "status": "Machine"
+    },
+    {
+      "id": 312643767,
+      "src": "ed077f3d8125",
+      "ja": "開ける",
+      "status": "Machine"
+    },
+    {
+      "id": 312643768,
+      "src": "0e71303b4bba",
+      "ja": "見る",
+      "status": "Machine"
+    },
+    {
+      "id": 312643769,
+      "src": "0e71303b4bba",
+      "ja": "見る",
+      "status": "Machine"
+    },
+    {
+      "id": 312643770,
+      "src": "ed077f3d8125",
+      "ja": "開ける",
+      "status": "Machine"
+    },
+    {
+      "id": 312643773,
+      "src": "0e71303b4bba",
+      "ja": "見る",
+      "status": "Machine"
+    },
+    {
+      "id": 312643774,
+      "src": "49c266baaaa7",
+      "ja": "探る",
+      "status": "Machine"
+    },
+    {
+      "id": 312643775,
+      "src": "8b862ba45dce",
+      "ja": "取る",
+      "status": "Machine"
+    },
+    {
+      "id": 312643776,
+      "src": "0e71303b4bba",
+      "ja": "見る",
+      "status": "Machine"
+    },
+    {
+      "id": 312643777,
+      "src": "fc1b5ca24196",
+      "ja": "ありがとよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312643778,
+      "src": "56c32d5fb2af",
+      "ja": "貨車のドアだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312643780,
+      "src": "ed077f3d8125",
+      "ja": "開ける",
+      "status": "Machine"
+    },
+    {
+      "id": 312643781,
+      "src": "8da7dab0243b",
+      "ja": "運転室のドア",
+      "status": "Machine"
+    },
+    {
+      "id": 312643782,
+      "src": "ca95477f3018",
+      "ja": "貨車のドア",
+      "status": "Machine"
+    },
+    {
+      "id": 312643785,
+      "src": "be02c8a4d89a",
+      "ja": "地図入れ",
+      "status": "Machine"
+    },
+    {
+      "id": 312643786,
+      "src": "ed077f3d8125",
+      "ja": "開ける",
+      "status": "Machine"
+    },
+    {
+      "id": 312643787,
+      "src": "075fd3413fd4",
+      "ja": "ハサミを見せる",
+      "status": "Machine"
+    },
+    {
+      "id": 312643789,
+      "src": "2a0c4c5c19af",
+      "ja": "ウイスキーの瓶",
+      "status": "Machine"
+    },
+    {
+      "id": 312643790,
+      "src": "5118f76d9067",
+      "ja": "リュック",
+      "status": "Machine"
+    },
+    {
+      "id": 312643791,
+      "src": "f55e9fffaf79",
+      "ja": "一度動かせただけでも運がよかったんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312643792,
+      "src": "d0cc4dd6fe06",
+      "ja": "ここでしばらく暮らしてたんだな。",
+      "status": "Machine"
+    },
+    {
+      "id": 312643793,
+      "src": "1bb8511f42f4",
+      "ja": "チャックのねぐら",
+      "status": "Machine"
+    },
+    {
+      "id": 312643795,
+      "src": "09e26f55a2b2",
+      "ja": "ねえ、リー……",
+      "status": "Machine"
+    },
+    {
+      "id": 312643796,
+      "src": "419325064afa",
+      "ja": "モーテルで、リーは自分の過去のことを打ち明けてくれたよね……",
+      "status": "Machine"
+    },
+    {
+      "id": 312643797,
+      "src": "79741b05e66a",
+      "ja": "僕……僕、話さなきゃいけないことがあるんだ……",
+      "status": "Machine"
+    }
+  ]
+}

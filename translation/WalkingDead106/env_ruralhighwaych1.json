@@ -1,0 +1,3091 @@
+{
+  "schema": 1,
+  "set": "WalkingDead106",
+  "landb": "env_ruralhighwaych1_english.landb",
+  "entries": [
+    {
+      "id": 354496529,
+      "src": "1fc93407ce6c",
+      "ja": "放してやれ！",
+      "status": "Machine"
+    },
+    {
+      "id": 354496530,
+      "src": "90dbd675155e",
+      "ja": "あいつらでケリをつけりゃいい。",
+      "status": "Machine"
+    },
+    {
+      "id": 354496531,
+      "src": "0fe2e3a18674",
+      "ja": "誰かあいつを知ってるか？",
+      "status": "Machine"
+    },
+    {
+      "id": 354496539,
+      "src": "925cfe724bb0",
+      "ja": "まだ生きてるかもしれない。",
+      "status": "Machine"
+    },
+    {
+      "id": 354496540,
+      "src": "f88112404625",
+      "ja": "俺たちには関係ない。",
+      "status": "Machine"
+    },
+    {
+      "id": 354496541,
+      "src": "8a4454899b0d",
+      "ja": "人を殺したんだぞ！\u3000けじめをつけろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354496542,
+      "src": "08399faeef7a",
+      "ja": "そいつを振り回すな！",
+      "status": "Machine"
+    },
+    {
+      "id": 354496543,
+      "src": "9a687e2ecbbb",
+      "ja": "全員落ち着け！",
+      "status": "Machine"
+    },
+    {
+      "id": 354496544,
+      "src": "0234d09d8b17",
+      "ja": "誰か何とかしろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354496555,
+      "src": "c36d819e7bc6",
+      "ja": "使う",
+      "status": "Machine"
+    },
+    {
+      "id": 354496557,
+      "src": "0e71303b4bba",
+      "ja": "見る",
+      "status": "Machine"
+    },
+    {
+      "id": 354496558,
+      "src": "b66d044181a0",
+      "ja": "引く",
+      "status": "Machine"
+    },
+    {
+      "id": 354496571,
+      "src": "49c266baaaa7",
+      "ja": "探る",
+      "status": "Machine"
+    },
+    {
+      "id": 354496783,
+      "src": "433710ade794",
+      "ja": "ダニー、助けてやれ！",
+      "status": "Machine"
+    },
+    {
+      "id": 354496784,
+      "src": "22ac97940410",
+      "ja": "鎖があっちゃ何もできない。",
+      "status": "Machine"
+    },
+    {
+      "id": 354496785,
+      "src": "18a8dcfa2e8c",
+      "ja": "看守に任せとけ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354496802,
+      "src": "3ba1ca66a8e8",
+      "ja": "{body-sitcuffed}{AngryB}おい、放してやれ！",
+      "status": "Machine"
+    },
+    {
+      "id": 354496844,
+      "src": "fb277c93babb",
+      "ja": "まだ息はあるか？",
+      "status": "Machine"
+    },
+    {
+      "id": 354496845,
+      "src": "8a21061e4ca5",
+      "ja": "誰も死ぬ必要はなかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 354496846,
+      "src": "dec0284b25c8",
+      "ja": "クソ野郎の自業自得だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354496852,
+      "src": "776adf6f5add",
+      "ja": "{body-sitcuffed}{FearC}まだ息はあるか？",
+      "status": "Machine"
+    },
+    {
+      "id": 354496854,
+      "src": "d006c634c212",
+      "ja": "{body-sitcuffed}{FearC}どうかしてる。{FearD}誰も死ぬ必要はなかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 354496863,
+      "src": "8c33b6451ca9",
+      "ja": "{body-sitcuffed}{SeriousC}あのクソ野郎の自業自得だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354496872,
+      "src": "127881bc61c2",
+      "ja": "{body-sitcuffed}{FearC}まだ生きてるかもしれない。{FearD}さっさと救急車を呼べ！",
+      "status": "Machine"
+    },
+    {
+      "id": 354496875,
+      "src": "ddcbefcd7769",
+      "ja": "{body-sitcuffed}{SeriousC}人を殺したんだぞ。{AngryB}けじめをつけろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354496883,
+      "src": "44d4ff48b393",
+      "ja": "{Body-B}{FearC}よせ。{FearB}まだ連絡するな。",
+      "status": "Machine"
+    },
+    {
+      "id": 354496885,
+      "src": "bf1b686a1c30",
+      "ja": "{Body-D}{FearB}本部に連絡するぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354496886,
+      "src": "873fff1d9f7a",
+      "ja": "{FearB}待ってくれ、な！？\u3000{AngryB}ちょっとでいいから時間をくれ！",
+      "status": "Machine"
+    },
+    {
+      "id": 354496889,
+      "src": "fe4619ca7a6c",
+      "ja": "{AngryD}黙れ！\u3000{AngryC}聞こえたか？\u3000{AngryD}その口を閉じてろ！",
+      "status": "Machine"
+    },
+    {
+      "id": 354496890,
+      "src": "efbd53a55528",
+      "ja": "{Body-AimGun}{FearC}少し時間が要るんだ。{AngryC}考える時間をくれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354496893,
+      "src": "d4ee935a0194",
+      "ja": "{Body-AimGun}{AngryD}お前がそのクソうるさい口を閉じたら落ち着いてやるよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 354496895,
+      "src": "c0c3f497f735",
+      "ja": "{FearC}大丈夫だから。{SurprisedA}とにかく……{FearB}深呼吸してくれ、な？",
+      "status": "Machine"
+    },
+    {
+      "id": 354496896,
+      "src": "7210c0448c83",
+      "ja": "{body-sitcuffed}{FearB}ヴィンス……{SurprisedA}大丈夫だから、{FearA}下がってろ。{FearB}みんな少し頭を冷やそう。",
+      "status": "Machine"
+    },
+    {
+      "id": 354496897,
+      "src": "10cb5a2e6b8b",
+      "ja": "{Body-AimGun}{AngryC}ああ？\u3000今度は俺に生意気な口をきくのか？",
+      "status": "Machine"
+    },
+    {
+      "id": 354496898,
+      "src": "b4c9b1c9c05d",
+      "ja": "{body-sitcuffed}{ThinkingB}そいつを振り回すな。{AngryB}また誰か死なせる気か。",
+      "status": "Machine"
+    },
+    {
+      "id": 354496899,
+      "src": "b5662b4474bf",
+      "ja": "{body-sitcuffed}{FearC}全員、いいから落ち着け。{FearB}ただでさえ最悪の状況なんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354496901,
+      "src": "f84ad394d8d0",
+      "ja": "{body-sitcuffed}{FearC}こいつの言うとおりだ。{FearB}みんな少し落ち着こう、な？",
+      "status": "Machine"
+    },
+    {
+      "id": 354496913,
+      "src": "dcff979c463a",
+      "ja": "{body-sitcuffed}{FearC}ここはヴィンスを見習おう。{FearC}みんなで静かにしようぜ、な？",
+      "status": "Machine"
+    },
+    {
+      "id": 354496915,
+      "src": "b00d205ca58a",
+      "ja": "{body-sitcuffed}{FearB}クソッ、何なんだよ！？",
+      "status": "Machine"
+    },
+    {
+      "id": 354496934,
+      "src": "70f820a2684b",
+      "ja": "ここから動かないと言ってるだろ！\u3000{AngryC}バスの中にいれば安全だ！\u3000何も――{FearD}",
+      "status": "Machine"
+    },
+    {
+      "id": 354496936,
+      "src": "258a09b4d09f",
+      "ja": "{Body-aimgun}{FearD}誰も{AngryD}どこにも行かない。",
+      "status": "Machine"
+    },
+    {
+      "id": 354496937,
+      "src": "13eb067061ba",
+      "ja": "{body-sitcuffed}{FearD}おい、俺たちをとっととここから出せよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354496949,
+      "src": "c102210cb2ff",
+      "ja": "{FearC}おい……おい、誰か呼んでくれ！\u3000{AngryB}聞いてるのか！？\u3000俺たちは――",
+      "status": "Machine"
+    },
+    {
+      "id": 354496958,
+      "src": "c6371d2c6409",
+      "ja": "あいつ、俺たちを置いて逃げたのか！？",
+      "status": "Machine"
+    },
+    {
+      "id": 354496979,
+      "src": "34c4c97ad4a3",
+      "ja": "{FearD}クソッ、{SurpriseB}クソッ、{FearD}クソッ！",
+      "status": "Machine"
+    },
+    {
+      "id": 354496980,
+      "src": "8c3eb23b49f4",
+      "ja": "{body-sitcuffed}{FearD}一体何なんだよ！？",
+      "status": "Machine"
+    },
+    {
+      "id": 354496981,
+      "src": "03d85b25a671",
+      "ja": "{body-sitcuffed}{FearC}下がれ、下がれ！",
+      "status": "Machine"
+    },
+    {
+      "id": 354496982,
+      "src": "9804f9b04b50",
+      "ja": "{FearB}ここまでは届かない。",
+      "status": "Machine"
+    },
+    {
+      "id": 354496985,
+      "src": "463d7ac29818",
+      "ja": "{FearC}確かなのかよ！？",
+      "status": "Machine"
+    },
+    {
+      "id": 354496987,
+      "src": "6caefe07c321",
+      "ja": "{body-sitcuffed}{FearB}このバスから出ないと。",
+      "status": "Machine"
+    },
+    {
+      "id": 354496989,
+      "src": "4be30236e08a",
+      "ja": "{FearB}クソッ、どこにあんだよ？",
+      "status": "Machine"
+    },
+    {
+      "id": 354496990,
+      "src": "772177fb7929",
+      "ja": "{FearA}ああ、マジかよ……",
+      "status": "Machine"
+    },
+    {
+      "id": 354496991,
+      "src": "725bd94ccb4c",
+      "ja": "{body-sitcuffed}{FearD}あいつ、銃の上に倒れたんだ。{FearC}体の下敷きになってる。",
+      "status": "Machine"
+    },
+    {
+      "id": 354496992,
+      "src": "6c1ac1ac16b7",
+      "ja": "{body-sitcuffed}{SurpriseB}そうだ！\u3000そうだよ、{HappyB}銃だ、冴えてるな、ジャスティン！",
+      "status": "Machine"
+    },
+    {
+      "id": 354497000,
+      "src": "9ac4af0c3b77",
+      "ja": "{body-sitcuffed}{DisgustB}何してんだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 354497002,
+      "src": "b5ae334e7048",
+      "ja": "{body-sitcuffed}{ThinkingB}このクソ鎖を外さないと何もできない。{SeriousB}こいつが鍵を持ってるかもしれない。",
+      "status": "Machine"
+    },
+    {
+      "id": 354497004,
+      "src": "6acef007da9d",
+      "ja": "{body-sitcuffed}{SeriousB}ダニー、よせ――",
+      "status": "Machine"
+    },
+    {
+      "id": 354497005,
+      "src": "4ad1359877a2",
+      "ja": "{SurpriseA}おい！\u3000そこの！\u3000こっちを助けてくれねえか？",
+      "status": "Machine"
+    },
+    {
+      "id": 354497007,
+      "src": "5c0f1226f9ec",
+      "ja": "{body-sitcuffed}{HappyB}やっとツキが回ってきたかもな。{SurpriseB}おーい、あんた！",
+      "status": "Machine"
+    },
+    {
+      "id": 354497012,
+      "src": "d3763ab10948",
+      "ja": "{FearD}奴らがもっと来る前に、ここを出るぞ！",
+      "status": "Machine"
+    },
+    {
+      "id": 354497013,
+      "src": "46b6f42058a6",
+      "ja": "{FearC}あれじゃもたないぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354497016,
+      "src": "35a1e3e0e603",
+      "ja": "{body-sitcuffed}{SeriousC}びくともしない。",
+      "status": "Machine"
+    },
+    {
+      "id": 354497017,
+      "src": "ec663e3dbd38",
+      "ja": "{body-sitcuffed}{ThinkingA}鎖は床に溶接された金具を通ってる。{NormalA}あれを壊すのは無理だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354497018,
+      "src": "c74801b4ca51",
+      "ja": "{body-sitcuffed}{ThinkingA}鍵が要る。",
+      "status": "Machine"
+    },
+    {
+      "id": 354497019,
+      "src": "5373b90d0aa5",
+      "ja": "{body-sitcuffed}{FearA}無駄だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354497020,
+      "src": "e1f2bd4cc68d",
+      "ja": "{body-sitcuffed}{ThinkingA}バスの前のほうからなら出られるかもしれない。{SeriousA}あの檻の扉が開いてればな。{FearA}それに、この鎖が外せればだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354497022,
+      "src": "0e71303b4bba",
+      "ja": "見る",
+      "status": "Machine"
+    },
+    {
+      "id": 354497038,
+      "src": "8a2e499b7c27",
+      "ja": "{Body-sit}{NormalA}気にするなよ、あんたのせいじゃない。",
+      "status": "Machine"
+    },
+    {
+      "id": 354497039,
+      "src": "c0a3628caa67",
+      "ja": "{Body-D}{ThinkingA}一時間前には刑務所に着いてるはずだったんだ。{ThinkingB}こいつは始末書もんだな。",
+      "status": "Machine"
+    },
+    {
+      "id": 354497044,
+      "src": "8d0122170326",
+      "ja": "{Body-A}{NormalD}何だか知らんが、ただごとじゃねえ。{ThinkingA}救急車がもう五台も通ってった。",
+      "status": "Machine"
+    },
+    {
+      "id": 354497045,
+      "src": "6a7ef7c9c710",
+      "ja": "{Body-sit}{FearA}この先で何があったと思う？",
+      "status": "Machine"
+    },
+    {
+      "id": 354497046,
+      "src": "9fdfafa5e381",
+      "ja": "{NormalB}護送バスだぞ、クソ野郎。{Disgust}窓は開かねえんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354497047,
+      "src": "985cf9016c6b",
+      "ja": "{AngryB}おい、窓くらい開けろってんだよ、クソが！",
+      "status": "Machine"
+    },
+    {
+      "id": 354497048,
+      "src": "51763b5fbbe0",
+      "ja": "{AngryA}こんなのおかしいだろうが。{AngryB}おかしいだろうが！",
+      "status": "Machine"
+    },
+    {
+      "id": 354497049,
+      "src": "2a65451b7551",
+      "ja": "{AngryA}てめえの泣き言にはもううんざりだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354497050,
+      "src": "c3669d12629a",
+      "ja": "{NormalD}こんな暑さの中に閉じ込めとくなんて許されねえだろ。{AngryB}クソッ、二時間だぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354497053,
+      "src": "4ed1070069cd",
+      "ja": "{AngryA}ああ、そうかよ。黙りやがれ。{AngryB}でなきゃ俺が黙らせてやる！",
+      "status": "Machine"
+    },
+    {
+      "id": 354497054,
+      "src": "3e0104345c9e",
+      "ja": "{AngryB}後ろ、黙ってろ！\u3000二度は言わないぞ！",
+      "status": "Machine"
+    },
+    {
+      "id": 354497055,
+      "src": "a899f85cb71d",
+      "ja": "{FearB}ここは地獄より暑いぜ。{AngryA}脱水になっちまう。{NormalC}おい、こっちに水をくれよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 354497056,
+      "src": "243aa14a54a3",
+      "ja": "{NormalC}なあ、言ってるだけだろ。{AngryA}クソみてえに野蛮じゃねえか。{AngryC}こんな扱い、許されるわけねえだろ！",
+      "status": "Machine"
+    },
+    {
+      "id": 354497057,
+      "src": "ee2beabb94b1",
+      "ja": "{AngryB}言っとくがな、{Disgust}とっとと黙りやがれ！",
+      "status": "Machine"
+    },
+    {
+      "id": 354497058,
+      "src": "db299fff9a78",
+      "ja": "{NormalC}これが何かわかるか？\u3000{AngryB}残虐で異常な刑罰ってやつだ。{AngryC}俺の権利を踏みにじりやがって、クソが。",
+      "status": "Machine"
+    },
+    {
+      "id": 354497059,
+      "src": "4eea81c3aef5",
+      "ja": "{AngryB}弁護士に言いつけてやるからな。{AngryC}そしたらてめえらクソども、全員クビだぞ！",
+      "status": "Machine"
+    },
+    {
+      "id": 354497060,
+      "src": "374e928c5911",
+      "ja": "{AngryC}もう我慢の限界だぞ、クソが。{Disgust}そのうるせえ口を閉じねえと、マジで……",
+      "status": "Machine"
+    },
+    {
+      "id": 354497100,
+      "src": "51a8c25c1396",
+      "ja": "{Body-A}{FearD}やれ。早く！",
+      "status": "Machine"
+    },
+    {
+      "id": 354497101,
+      "src": "42d972e20210",
+      "ja": "{Body-A}{AngryD}くたばれ！",
+      "status": "Machine"
+    },
+    {
+      "id": 354497102,
+      "src": "7645700cd74f",
+      "ja": "{Body-A}{FearD}悪いな。",
+      "status": "Machine"
+    },
+    {
+      "id": 354497103,
+      "src": "a555909c4c4c",
+      "ja": "{PainA}ぐあああああっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 354497104,
+      "src": "46b54915486b",
+      "ja": "{FearC}もう一回だ……！",
+      "status": "Machine"
+    },
+    {
+      "id": 354497106,
+      "src": "b4cbf7620cdf",
+      "ja": "{PainA}やめろ、頼む、やめてくれ！",
+      "status": "Machine"
+    },
+    {
+      "id": 354497108,
+      "src": "2a00627ac42a",
+      "ja": "{Body-A}{FearD}すまん。",
+      "status": "Machine"
+    },
+    {
+      "id": 354497109,
+      "src": "b6099dfc96f6",
+      "ja": "{DisgustB}やれ！",
+      "status": "Machine"
+    },
+    {
+      "id": 354497110,
+      "src": "af221877a2b9",
+      "ja": "{Body-A}{FearC}やめろやめろやめろ！\u3000{AngryD}よせって！",
+      "status": "Machine"
+    },
+    {
+      "id": 354497111,
+      "src": "fe4b752589f5",
+      "ja": "{SeriousB}クソッ、{FearC}まだつながってる……",
+      "status": "Machine"
+    },
+    {
+      "id": 354497112,
+      "src": "1390b70f5d70",
+      "ja": "{PainA}ぐあああああっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 354497113,
+      "src": "88a534ae7ef9",
+      "ja": "{Body-A}{PainA}もう一回！",
+      "status": "Machine"
+    },
+    {
+      "id": 354497133,
+      "src": "8ddce353ba4f",
+      "ja": "{body-sitcuffed}{PainA}悪い。{SadB}悪い。",
+      "status": "Machine"
+    },
+    {
+      "id": 354497134,
+      "src": "a94d9cebec62",
+      "ja": "{body-sitcuffed}{FearC}おっと！\u3000{AngryC}気をつけろよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 354497135,
+      "src": "7e887adaab55",
+      "ja": "{body-sitcuffed}{FearB}ひどいな、あいつにずいぶんやられてる。{SeriousC}喉を食いちぎられてるぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354497141,
+      "src": "8699212abf60",
+      "ja": "このバスから出ないと。",
+      "status": "Machine"
+    },
+    {
+      "id": 354497142,
+      "src": "71c1690ee494",
+      "ja": "武器を探せ！",
+      "status": "Machine"
+    },
+    {
+      "id": 354497143,
+      "src": "7c4f4563bd83",
+      "ja": "何か考えはあるか？",
+      "status": "Machine"
+    },
+    {
+      "id": 354497302,
+      "src": "c58a43b61406",
+      "ja": "{body-sitcuffed}{AngryC}これだから、{AngryD}クソ野郎に銃なんか持たせちゃいけないんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354497306,
+      "src": "c1df5104d485",
+      "ja": "{body-A}{FearC}そいつは、その……",
+      "status": "Machine"
+    },
+    {
+      "id": 354497307,
+      "src": "45003da36a86",
+      "ja": "{body-sitcuffed}{fearC}クソったれが！\u3000{SurpriseB}誰か呼べよ、おい。",
+      "status": "Machine"
+    },
+    {
+      "id": 354497311,
+      "src": "482404144ba9",
+      "ja": "{body-sitcuffed}{AngryD}そんな時間はねえよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 354497312,
+      "src": "2f280599517b",
+      "ja": "{body-sitcuffed}{FearC}わかった、わかった。{FearB}落ち着け。冷静にな。",
+      "status": "Machine"
+    },
+    {
+      "id": 354497323,
+      "src": "9ae4555e7a3f",
+      "ja": "{body-sitcuffed}{FearD}うわ、マジかよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 354497324,
+      "src": "32fb3f1abbdc",
+      "ja": "{body-sitcuffed}{FearD}なんてこった！",
+      "status": "Machine"
+    },
+    {
+      "id": 354497325,
+      "src": "b6e9ccdc6aa1",
+      "ja": "{body-sitcuffed}{SurprisedA}嘘だろ……",
+      "status": "Machine"
+    },
+    {
+      "id": 354497332,
+      "src": "fb4c32de739d",
+      "ja": "{AngryD}冗談じゃねえ、{AngryC}バスを出せよ！\u3000{FearC}おい、運転手！\u3000{FearD}早く出してくれ！",
+      "status": "Machine"
+    },
+    {
+      "id": 354497366,
+      "src": "321c8ebca763",
+      "ja": "ぶちのめせ！",
+      "status": "Machine"
+    },
+    {
+      "id": 354497367,
+      "src": "77464b9be1c4",
+      "ja": "何とかしろ！",
+      "status": "Machine"
+    },
+    {
+      "id": 354497368,
+      "src": "1964b87f74e8",
+      "ja": "ぼさっと突っ立ってるな！",
+      "status": "Machine"
+    },
+    {
+      "id": 354497371,
+      "src": "137eb3169121",
+      "ja": "{body-sitcuffed}{FearC}これのどこが自業自得なんだよ？",
+      "status": "Machine"
+    },
+    {
+      "id": 354497373,
+      "src": "7cf0eeef0bb0",
+      "ja": "{body-sitcuffed}{FearB}クソッ、そいつまだ生きてるぞ！\u3000{AngryD}手錠を外してやれよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 354497385,
+      "src": "ac5480d7ad1c",
+      "ja": "{body-sitcuffed}{FearD}何とかし――",
+      "status": "Machine"
+    },
+    {
+      "id": 354497399,
+      "src": "626b16188a41",
+      "ja": "{body-sitcuffed}{FearC}看守の銃はどこだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 354497400,
+      "src": "a6d7cb302aa8",
+      "ja": "{body-sitcuffed}{AngryC}今考えてるんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354497401,
+      "src": "d551a2e8bc05",
+      "ja": "{AngryD}さっさと考えろよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 354497402,
+      "src": "bba183c8b605",
+      "ja": "{body-sitcuffed}{AngryC}おい、{FearB}何とかしねえと！",
+      "status": "Machine"
+    },
+    {
+      "id": 354497403,
+      "src": "3d1c769c6dfa",
+      "ja": "だったら少し黙ってろ！",
+      "status": "Machine"
+    },
+    {
+      "id": 354497414,
+      "src": "209cfe6a7edc",
+      "ja": "{body-sitcuffed}{FearC}何か考えはあるか？",
+      "status": "Machine"
+    },
+    {
+      "id": 354497418,
+      "src": "393b526d75b0",
+      "ja": "{body-sitcuffed}{SeriousC}武器を探せ！",
+      "status": "Machine"
+    },
+    {
+      "id": 354497475,
+      "src": "c7b88efd626c",
+      "ja": "{FearC}ヴィンス。{FearD}さっさとぶっ放せよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 354497523,
+      "src": "a60a12b717c5",
+      "ja": "{body-sitcuffed}{SurprisedA}助かったよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354497524,
+      "src": "f7cc42af9841",
+      "ja": "{body-sitcuffed}{FearA}本当にまた引き金を引く気か、坊や？",
+      "status": "Machine"
+    },
+    {
+      "id": 354497528,
+      "src": "26caeff8a036",
+      "ja": "{AngryC}鎖を撃て！",
+      "status": "Machine"
+    },
+    {
+      "id": 354497529,
+      "src": "7896264c2404",
+      "ja": "{AngryA}窓をぶち破れ！",
+      "status": "Machine"
+    },
+    {
+      "id": 354497530,
+      "src": "2f20e1809ebf",
+      "ja": "{AngryD}ヴィンス、あのイカれたクソどもを撃て！",
+      "status": "Machine"
+    },
+    {
+      "id": 354497531,
+      "src": "ad900cb948df",
+      "ja": "{FearC}ヴィンス、窓だ！",
+      "status": "Machine"
+    },
+    {
+      "id": 354497532,
+      "src": "c86615b21f3f",
+      "ja": "{AngryD}撃ち続けろ、ヴィンス！",
+      "status": "Machine"
+    },
+    {
+      "id": 354497533,
+      "src": "52dfc2ae2180",
+      "ja": "{AngryD}もう一発撃て！",
+      "status": "Machine"
+    },
+    {
+      "id": 354497534,
+      "src": "4c3ce5c5c339",
+      "ja": "{FearC}鎖を撃ってみろ！",
+      "status": "Machine"
+    },
+    {
+      "id": 354497535,
+      "src": "74f29b654343",
+      "ja": "{FearB}撃ち続けろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354497536,
+      "src": "ef2d03a0967b",
+      "ja": "{SurprisedA}よし！",
+      "status": "Machine"
+    },
+    {
+      "id": 354497537,
+      "src": "4475d570511b",
+      "ja": "{FearC}頼むぞ、ヴィンス！",
+      "status": "Machine"
+    },
+    {
+      "id": 354497540,
+      "src": "40be4cd0636c",
+      "ja": "{AngryC}もっとでかい声で言えよ、小僧……{AngryD}聞こえねえなあ！",
+      "status": "Machine"
+    },
+    {
+      "id": 354497541,
+      "src": "2228dab90476",
+      "ja": "{AngryD}何だって？",
+      "status": "Machine"
+    },
+    {
+      "id": 354497542,
+      "src": "7eab4a01ff76",
+      "ja": "{Disgust}胸が詰まって声も出ねえか、{AngryC}クソ野郎？",
+      "status": "Machine"
+    },
+    {
+      "id": 354497543,
+      "src": "b50f3721558e",
+      "ja": "{AngryB}後ろで一体何やってやがる？",
+      "status": "Machine"
+    },
+    {
+      "id": 354497544,
+      "src": "efca4bc438a9",
+      "ja": "{AngryB}ったく、なんてこった！",
+      "status": "Machine"
+    },
+    {
+      "id": 354497545,
+      "src": "68934d26331b",
+      "ja": "{AngryA}ベネット！\u3000{ThinkingB}あのどうしようもねえバカどもをおとなしくさせろ！",
+      "status": "Machine"
+    },
+    {
+      "id": 354497556,
+      "src": "8cef81130c1b",
+      "ja": "{Body-A}{FearC}きゃあああああっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 354497557,
+      "src": "8cef81130c1b",
+      "ja": "{Body-A}{FearC}きゃあああああっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 354497559,
+      "src": "23bbb8cdf049",
+      "ja": "{Body-A}{FearC}いやあああああっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 354497561,
+      "src": "d37dba1832e6",
+      "ja": "ぐっ、ごぼぉっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 354497566,
+      "src": "744ab3dc7fbb",
+      "ja": "{NormalC}ああ、そうだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354497567,
+      "src": "6ef48970e594",
+      "ja": "{ThinkingA}なあヴィンス、{HappyA}ジャスティンが力ずくでやめさせるんだってよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354497568,
+      "src": "65d5e369da2b",
+      "ja": "{body-sitcuffed}{AngryA}おい、何なんだよ？",
+      "status": "Machine"
+    },
+    {
+      "id": 354497569,
+      "src": "d1ef9cdb8c97",
+      "ja": "{body-sitcuffed}{NormalA}何が？",
+      "status": "Machine"
+    },
+    {
+      "id": 354497570,
+      "src": "d962c7b5a2af",
+      "ja": "わかってるだろ――",
+      "status": "Machine"
+    },
+    {
+      "id": 354497571,
+      "src": "feb6d35efd69",
+      "ja": "{NormalB}力ずくでやめさせるってか？",
+      "status": "Machine"
+    },
+    {
+      "id": 354497572,
+      "src": "6b335b1ef663",
+      "ja": "［鎖を引っぱる］",
+      "status": "Machine"
+    },
+    {
+      "id": 354497573,
+      "src": "85b183f621e9",
+      "ja": "おとなしくしろ、クソ野郎ども。",
+      "status": "Machine"
+    },
+    {
+      "id": 354497574,
+      "src": "6e7e0fe785ce",
+      "ja": "お前ら、いつまでやってんだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 354497575,
+      "src": "abee28acff6d",
+      "ja": "{body-sitcuffed}{FearA}暑くて、こんなことやってられるか。",
+      "status": "Machine"
+    },
+    {
+      "id": 354497576,
+      "src": "98d7a4c9de3a",
+      "ja": "{HappyA}ああ、ダニー。{ThinkingA}お前のせいで熱くなってきたよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354497577,
+      "src": "80f5fd978d37",
+      "ja": "{HappyA}やっぱりな。{HappyB}このラテンの熱さには逆らえねえだろ。{SurpriseA}こっち来いよ、ほら！",
+      "status": "Machine"
+    },
+    {
+      "id": 354497578,
+      "src": "a35a646f4719",
+      "ja": "{body-sitcuffed}{HappyA}ヴィンス、{HappyB}こいつ、俺のせいで熱くなってるってよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354497579,
+      "src": "c4a7442ccce8",
+      "ja": "{body-sitcuffed}{ThinkingA}頼むよ、ヴィンス！",
+      "status": "Machine"
+    },
+    {
+      "id": 354497580,
+      "src": "6375f5866c7a",
+      "ja": "{body-sitcuffed}{FearA}おおっと、{HappyA}やべえ！",
+      "status": "Machine"
+    },
+    {
+      "id": 354497581,
+      "src": "8b6434c501f4",
+      "ja": "{body-sitcuffed}{ThinkingB}こいつが先に始めたんだぜ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354497582,
+      "src": "df28ff39144a",
+      "ja": "{body-sitcuffed}{SeriousA}おとなしくしろ、{SeriousB}クソ野郎ども。",
+      "status": "Machine"
+    },
+    {
+      "id": 354497583,
+      "src": "838e5040f756",
+      "ja": "{body-sitcuffed}{NormalB}ほかにどうやって暇をつぶせってんだよ？",
+      "status": "Machine"
+    },
+    {
+      "id": 354497584,
+      "src": "be0eaabcee9c",
+      "ja": "{body-sitcuffed}{SeriousA}お前ら、いつまでやってんだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 354497585,
+      "src": "24a7ba9d3cf1",
+      "ja": "{body-Sit}{AngryB}後ろ、黙ってろ！",
+      "status": "Machine"
+    },
+    {
+      "id": 354497586,
+      "src": "ba5e2a6a3473",
+      "ja": "おい、何回言やわかるんだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 354497587,
+      "src": "5a09b0afc664",
+      "ja": "{body-sitcuffed}{NormalC}また始まった。",
+      "status": "Machine"
+    },
+    {
+      "id": 354497588,
+      "src": "c3ee86bdf211",
+      "ja": "ああいう奴らから盗んでたわけじゃない。それに、あいつの童貞を奪うよりはましだろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354497589,
+      "src": "66cb3a173211",
+      "ja": "マジだって！\u3000俺は冤罪なんだよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 354497590,
+      "src": "e2f4b961aaec",
+      "ja": "{body-sitcuffed}{HappyB}なあジャスティン、あのボロいトラックの奴、見えるか？\u3000{HappyA}きっと今はあのトラックに住んでるぜ。お前に家を丸ごと持ってかれたんだろうな。貯金も全部。{SurpriseA}なんなら、犬まで盗んだんじゃねえか？\u3000{HappyA}あいつの犬、盗んだのか？",
+      "status": "Machine"
+    },
+    {
+      "id": 354497592,
+      "src": "2efae33c04a8",
+      "ja": "{ThinkingA}{Body-SitCuffed}相手はいくつだったっけ、15か？",
+      "status": "Machine"
+    },
+    {
+      "id": 354497593,
+      "src": "275c93b9f3f6",
+      "ja": "{SurprisedA}お前の白いバンには、重要証人なんて乗ってなかったってのか？\u3000{HappyB}そりゃ驚いた。",
+      "status": "Machine"
+    },
+    {
+      "id": 354497594,
+      "src": "e5f6695cf9e3",
+      "ja": "{Body-SitCuffed}{AngryA}クソッ、そんなんじゃねえって。",
+      "status": "Machine"
+    },
+    {
+      "id": 354497596,
+      "src": "227122220eb8",
+      "ja": "誰もお前を責めちゃいない。",
+      "status": "Machine"
+    },
+    {
+      "id": 354497597,
+      "src": "f2f6321c4e72",
+      "ja": "でも有罪にはなったんだろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354497598,
+      "src": "f1ad247f16a5",
+      "ja": "みんな同じ立場だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354497652,
+      "src": "2f637f0f0f2a",
+      "ja": "{body-sitcuffed}{NormalA}そうしたいけどよ、{SadA}でもさ……{SadB}あいつに惚れてんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354497653,
+      "src": "116b688025e3",
+      "ja": "{body-sitcuffed}{ThinkingA}もう吹っ切れよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354497655,
+      "src": "53ef39489e40",
+      "ja": "着いたら電話してみろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354497656,
+      "src": "8df4d43db9af",
+      "ja": "その女のことは忘れろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354497657,
+      "src": "bcfe68c39377",
+      "ja": "どうせ刑務所行きだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354497658,
+      "src": "eb7a82dccf2e",
+      "ja": "{body-sitcuffed}{ThinkingA}お前の言うとおりだな。最初の電話はあいつにかけるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354497659,
+      "src": "bedaf5b519ff",
+      "ja": "{body-sitcuffed}{ThinkingA}着いたら電話してみろ。{SeriousA}逃げずに向き合え。",
+      "status": "Machine"
+    },
+    {
+      "id": 354497660,
+      "src": "50e500d81ef8",
+      "ja": "{body-sitcuffed}{SeriousA}その女のことは忘れろ。{ThinkingA}罪悪感を抱えてても仕方ない。",
+      "status": "Machine"
+    },
+    {
+      "id": 354497661,
+      "src": "497141e57809",
+      "ja": "{body-sitcuffed}{SadA}できりゃいいんだけどな、兄弟。",
+      "status": "Machine"
+    },
+    {
+      "id": 354497662,
+      "src": "d953822c7f0a",
+      "ja": "{body-sitcuffed}{HappyA}夫婦面会って知らねえのか？",
+      "status": "Machine"
+    },
+    {
+      "id": 354497663,
+      "src": "ee080c345398",
+      "ja": "{body-sitcuffed}{FearA}それがどうした？\u3000{NormalA}どうせ刑務所行きだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354497664,
+      "src": "1535211fe85f",
+      "ja": "{body-sitcuffed}{SurpriseA}後ろのホワイトカラー様が、でかい口を叩くじゃねえか。{ThinkingA}そう言うお前は、何人の人生をぶっ壊したんだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 354497665,
+      "src": "c6c70d40a76e",
+      "ja": "{body-sitcuffed}{HappyA}お前、証言台で大泣きしたんじゃなかったか？\u3000{ThinkingA}取り乱して、自分が何をしてるかわかってなかったって言ったんだろ？",
+      "status": "Machine"
+    },
+    {
+      "id": 354497666,
+      "src": "f134ef0f0ae2",
+      "ja": "{ThinkingA}証言台で嘘ついたのか？\u3000{AngryA}ほらな、{DisgustA}そういうのは俺には絶対できねえ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354497667,
+      "src": "b9fee50fb088",
+      "ja": "{NormalA}知ったことか。",
+      "status": "Machine"
+    },
+    {
+      "id": 354497668,
+      "src": "8105d969a5b0",
+      "ja": "{NormalA}嘘をついたのさ。{HappyA}どうやら得意らしい。",
+      "status": "Machine"
+    },
+    {
+      "id": 354497669,
+      "src": "6d02abd6910e",
+      "ja": "{body-sitcuffed}{NormalA}ダニー、お前のことだから気づいてないだろうけどな、{AngryA}たぶんあのかわいそうな子の人生をめちゃくちゃにしたんだぞ、{DisgustA}このクズが。",
+      "status": "Machine"
+    },
+    {
+      "id": 354497670,
+      "src": "513d20e89c97",
+      "ja": "刑が軽くなるなら何でも言う。",
+      "status": "Machine"
+    },
+    {
+      "id": 354497671,
+      "src": "abbbac9fb413",
+      "ja": "男らしく認めるべきだった。",
+      "status": "Machine"
+    },
+    {
+      "id": 354497672,
+      "src": "cb4861b9adae",
+      "ja": "難しいところだな。",
+      "status": "Machine"
+    },
+    {
+      "id": 354497673,
+      "src": "a6b73d104801",
+      "ja": "{body-sitcuffed}{DisgustA}お前ら、どうかしてるぜ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354497674,
+      "src": "c793c93ce87c",
+      "ja": "{body-sitcuffed}{NormalA}正直、{ThinkingA}刑が軽くなるなら俺だって何でも言う。",
+      "status": "Machine"
+    },
+    {
+      "id": 354497676,
+      "src": "e0de8560c502",
+      "ja": "{body-sitcuffed}{SeriousA}男らしく認めるべきだったな。",
+      "status": "Machine"
+    },
+    {
+      "id": 354497677,
+      "src": "74d06cc84b05",
+      "ja": "{body-sitcuffed}{AngryA}信じられないね。{AngryB}犯罪者二人に、お説教でボコボコにされるとは。",
+      "status": "Machine"
+    },
+    {
+      "id": 354497678,
+      "src": "dc75a94ca947",
+      "ja": "{body-sitcuffed}{ThinkingA}難しいところだな。",
+      "status": "Machine"
+    },
+    {
+      "id": 354497680,
+      "src": "c1b6eacb9622",
+      "ja": "{body-sitcuffed}{ThinkingA}身ぎれいにしとかなきゃな。",
+      "status": "Machine"
+    },
+    {
+      "id": 354497681,
+      "src": "4541bc5d1370",
+      "ja": "{body-sitcuffed}{SurprisedA}必要以上にムショにいてどうする？",
+      "status": "Machine"
+    },
+    {
+      "id": 354497682,
+      "src": "a67450fb25c5",
+      "ja": "{body-sitcuffed}{ThinkingA}犯罪者がよく言うよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354497687,
+      "src": "5bb6c28ba536",
+      "ja": "{DisgustA}おいおい、勘弁してくれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354497688,
+      "src": "7d03e108c849",
+      "ja": "{DisgustA}とにかく、よくねえことなんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354497689,
+      "src": "c32371ceb657",
+      "ja": "{body-sitcuffed}{NormalA}いや、違う。",
+      "status": "Machine"
+    },
+    {
+      "id": 354497690,
+      "src": "8e0a721cd34a",
+      "ja": "{ThinkingA}全然。",
+      "status": "Machine"
+    },
+    {
+      "id": 354497691,
+      "src": "bef2a47fb822",
+      "ja": "{ThinkingA}刑事ドラマの見すぎか？",
+      "status": "Machine"
+    },
+    {
+      "id": 354497692,
+      "src": "83daeee9680b",
+      "ja": "{body-sitcuffed}{SurprisedA}信心深いのか？",
+      "status": "Machine"
+    },
+    {
+      "id": 354497693,
+      "src": "94188d4b5c0c",
+      "ja": "{SurprisedA}じゃあ何なんだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 354497694,
+      "src": "960a380e4708",
+      "ja": "{body-sitcuffed}{HappyA}笑える話をしてやろうか？\u3000{ThinkingA}俺は何一つ後悔してない。{DisgustA}何年も「被害者」どもを食わせてやったんだ。{AngryA}奴らだって承知の上だった。{SurprisedA}なのに今じゃ、俺はここで、奴らはシャバだ。{AngryA}同じ手口で荒稼ぎしてるウォール街のクソ野郎どもは、テレビでニコニコしてやがる。{AngryB}ふざけんな。{AngryC}クソくらえだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354497695,
+      "src": "6ef4f15ede0e",
+      "ja": "{HappyA}すごく出来のいいねずみ講だったんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354497696,
+      "src": "d787fe4cc04a",
+      "ja": "{body-sitcuffed}{FearC}まあ、その……{ThinkingA}ねずみ講みたいなもんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354497697,
+      "src": "8bfa689ebb35",
+      "ja": "{HappyA}それって、なんか……{SurpriseA}クソじゃねえの？",
+      "status": "Machine"
+    },
+    {
+      "id": 354497698,
+      "src": "57cada92f706",
+      "ja": "{HappyB}こいつはかなり洗練されたクソだったんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354497699,
+      "src": "6d86699531a1",
+      "ja": "{body-sitcuffed}{ThinkingA}で、どういう仕組みだったんだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 354497700,
+      "src": "e24ac75ba0f3",
+      "ja": "{NormalA}いいクソでもクソはクソだろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354497701,
+      "src": "bed9798fc883",
+      "ja": "{HappyA}ああ、{ThinkingA}まあ、{HappyA}その「洗練された」独房を楽しめよな。",
+      "status": "Machine"
+    },
+    {
+      "id": 354497702,
+      "src": "422685e77d20",
+      "ja": "まあ、誰も傷ついてないなら……",
+      "status": "Machine"
+    },
+    {
+      "id": 354497703,
+      "src": "03ed64294e97",
+      "ja": "どうして平気でいられた？",
+      "status": "Machine"
+    },
+    {
+      "id": 354497704,
+      "src": "c3bf43c2f6fd",
+      "ja": "ウォール街なんかクソくらえ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354497705,
+      "src": "f592fb65e031",
+      "ja": "{body-sitcuffed}{ThinkingA}まあ、誰も傷ついてないなら……{FearA}問題ないだろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354497706,
+      "src": "ed9b88e25c7b",
+      "ja": "{body-sitcuffed}{AngryA}金は戻ってくるさ。{HappyB}ほとんどはな。",
+      "status": "Machine"
+    },
+    {
+      "id": 354497707,
+      "src": "eb55b3ce7f67",
+      "ja": "{body-sitcuffed}{ThinkingA}どうして平気でいられた？",
+      "status": "Machine"
+    },
+    {
+      "id": 354497708,
+      "src": "e375d8ddaa89",
+      "ja": "{body-sitcuffed}{HappyA}簡単さ。{HappyB}考えなかったんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354497709,
+      "src": "204c009457cf",
+      "ja": "{body-sitcuffed}{DisgustA}ウォール街なんかクソくらえ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354497710,
+      "src": "0ac6753ac6a5",
+      "ja": "{body-sitcuffed}{HappyA}ウォール街なんかクソくらえ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354497711,
+      "src": "0ac6753ac6a5",
+      "ja": "{body-sitcuffed}{HappyA}ウォール街なんかクソくらえ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354497712,
+      "src": "68908a6c97fc",
+      "ja": "ちょっと超えるくらいだ。……1億を。",
+      "status": "Machine"
+    },
+    {
+      "id": 354497713,
+      "src": "78a58fe1adc2",
+      "ja": "{body-sitcuffed}{ThinkingA}で、いくらせしめたんだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 354497715,
+      "src": "bc0dd480a2f3",
+      "ja": "{body-sitcuffed}{HappyA}たっぷりさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354497717,
+      "src": "f5c16e602d95",
+      "ja": "{body-sitcuffed}{ThinkingA}ってことは、{SurpriseA}20万ドルくらいか？",
+      "status": "Machine"
+    },
+    {
+      "id": 354497718,
+      "src": "5ff5fba5ecc2",
+      "ja": "たまげたな、おい！",
+      "status": "Machine"
+    },
+    {
+      "id": 354497719,
+      "src": "3e10ff5bc785",
+      "ja": "ここを出たら、お前と俺とヴィンスで商売やろうぜ、な？",
+      "status": "Machine"
+    },
+    {
+      "id": 354497720,
+      "src": "79a1924d5f80",
+      "ja": "{Body-Sit}{AngryB}クラブツリー、{AngryC}やめろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354497721,
+      "src": "658aa4b5ccc5",
+      "ja": "{body-sitcuffed}{SurpriseB}うわっ、やべえ！",
+      "status": "Machine"
+    },
+    {
+      "id": 354497722,
+      "src": "01e11004742d",
+      "ja": "{body-sitcuffed}{FearD}なんてこった。",
+      "status": "Machine"
+    },
+    {
+      "id": 354497723,
+      "src": "d1e087b9cb19",
+      "ja": "{body-sitcuffed}{Disgust}ほらほら、{AngryB}どうした？\u3000{AngryC}どうしたってんだ？\u3000{AngryB}そうだよな、{AngryD}何もできねえよな、クソ野郎。",
+      "status": "Machine"
+    },
+    {
+      "id": 354497724,
+      "src": "ced044113320",
+      "ja": "{body-sitcuffed}{SurpriseB}おい、{AngryD}止めに入れよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 354497725,
+      "src": "4fd8af6914ac",
+      "ja": "{body-sit}{AngryD}座ってろ、クソが！",
+      "status": "Machine"
+    },
+    {
+      "id": 354497726,
+      "src": "c8fb66743350",
+      "ja": "{body-sitcuffed}{FearC}知らないな。",
+      "status": "Machine"
+    },
+    {
+      "id": 354497727,
+      "src": "d0226f17ec40",
+      "ja": "{body-sitcuffed}{SurpriseB}いや、知らねえ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354497728,
+      "src": "cda10962c480",
+      "ja": "{body-sitcuffed}{FearB}誰かあいつを知ってるか？",
+      "status": "Machine"
+    },
+    {
+      "id": 354497729,
+      "src": "9ee7ae653535",
+      "ja": "{body-sitcuffed}{FearC}あれは「ケリをつける」どころじゃないぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354497730,
+      "src": "7acebb987e3f",
+      "ja": "{body-sitcuffed}{NormalA}あいつらでケリをつけりゃいい。",
+      "status": "Machine"
+    },
+    {
+      "id": 354497731,
+      "src": "14dbe0d098b8",
+      "ja": "{body-sitcuffed}{SurprisedA}看守に任せとけって。",
+      "status": "Machine"
+    },
+    {
+      "id": 354497732,
+      "src": "a3fefb71b1f1",
+      "ja": "{body-sitcuffed}{FearC}あいつ、殺されちまうぞ、ヴィンス！",
+      "status": "Machine"
+    },
+    {
+      "id": 354497733,
+      "src": "c29effb14233",
+      "ja": "{AngryA}あんなのに首を突っ込むのは{AngryC}やめとけ、ダニー。",
+      "status": "Machine"
+    },
+    {
+      "id": 354497734,
+      "src": "a6a41a9184de",
+      "ja": "{AngryD}冗談じゃねえ、{FearD}止めに入らねえと！",
+      "status": "Machine"
+    },
+    {
+      "id": 354497735,
+      "src": "3d32b61cd260",
+      "ja": "{Body-sit}{AngryC}クソッ、クラブツリー、{Body-holdgun}{AngryD}俺をそっちに行かせるなよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354497737,
+      "src": "b4b3ef3da75e",
+      "ja": "{AngryC}クソ、常識ってもんがないのか！？",
+      "status": "Machine"
+    },
+    {
+      "id": 354497738,
+      "src": "6c90888d8732",
+      "ja": "{body-sitcuffed}{DisgustA}どこぞのクソバカを助けて、刑期を延ばすなんてごめんだね。",
+      "status": "Machine"
+    },
+    {
+      "id": 354497739,
+      "src": "d2f71c54363f",
+      "ja": "{body-sitcuffed}{FearB}人の心ってもんがねえのかよ！？",
+      "status": "Machine"
+    },
+    {
+      "id": 354497740,
+      "src": "2fd3a415e30f",
+      "ja": "{body-sitcuffed}{AngryD}クソッ、鎖が短すぎる！",
+      "status": "Machine"
+    },
+    {
+      "id": 354497741,
+      "src": "a4c1fd646c3f",
+      "ja": "{body-sitcuffed}{FearD}ダニー、助けてやれ！",
+      "status": "Machine"
+    },
+    {
+      "id": 354497742,
+      "src": "1310d23ffd20",
+      "ja": "{body-sitcuffed}{ThinkingA}看守に任せとけ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354497743,
+      "src": "d58dac90bfb5",
+      "ja": "{body-sitcuffed}{FearB}頼むよ、おい！",
+      "status": "Machine"
+    },
+    {
+      "id": 354497744,
+      "src": "e7da9bed077a",
+      "ja": "{body-sitcuffed}{FearC}クソッ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354497745,
+      "src": "4eb08d4a9011",
+      "ja": "{body-sitcuffed}{SeriousC}このクソ鎖があっちゃ何もできない。",
+      "status": "Machine"
+    },
+    {
+      "id": 354497746,
+      "src": "17b650ea7542",
+      "ja": "{Body-holdgun}{AngryC}クラブツリー、{AngryD}これが最後の警告だぞ、クソッ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354497747,
+      "src": "362c0295e793",
+      "ja": "{body-sitcuffed}{FearC}聞いちゃいねえよ！\u3000{FearD}止めに入れって！",
+      "status": "Machine"
+    },
+    {
+      "id": 354497748,
+      "src": "c363dc77e1af",
+      "ja": "{Body-AimGun}{FearC}いいか、この野郎、{AngryC}そいつを放せ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354497750,
+      "src": "15d4142bb628",
+      "ja": "{Body-D}{AngryC}ちくしょう、若造、{AngryD}さっさと行って、あの騒ぎを止めてこい！",
+      "status": "Machine"
+    },
+    {
+      "id": 354497751,
+      "src": "bbdb2a8131b7",
+      "ja": "{body-sitcuffed}{FearD}ぶちのめ――",
+      "status": "Machine"
+    },
+    {
+      "id": 354497752,
+      "src": "f6233c2b4167",
+      "ja": "{body-sitcuffed}{AngryB}黙りやが――",
+      "status": "Machine"
+    },
+    {
+      "id": 354497753,
+      "src": "66b0fd7b7389",
+      "ja": "{Body-aimgun}{AngryC}クラブツリー、最後の警告だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354497754,
+      "src": "a03252feb1f5",
+      "ja": "{AngryD}放せと言ってるだろうが、クソッ！",
+      "status": "Machine"
+    },
+    {
+      "id": 354497755,
+      "src": "32b6d053bb64",
+      "ja": "{body-sitcuffed}{FearC}なんてこった……{SurprisedA}どうなったんだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 354497756,
+      "src": "8522a967cb20",
+      "ja": "{body-sitcuffed}{SurpriseB}クソッ……",
+      "status": "Machine"
+    },
+    {
+      "id": 354497757,
+      "src": "f91e31e901d2",
+      "ja": "{SurpriseB}何をしたんだ、若造？",
+      "status": "Machine"
+    },
+    {
+      "id": 354497758,
+      "src": "31a9d229faa4",
+      "ja": "{FearC}ちくしょう、若造、{FearD}返事をしやがれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354497759,
+      "src": "5eb68cb0f6cf",
+      "ja": "{Body-D}{CrazyA}今のは一体何なんだ、クソが？",
+      "status": "Machine"
+    },
+    {
+      "id": 354497764,
+      "src": "68cdeb262ff1",
+      "ja": "{AngryC}今のは一体何なんだよ？",
+      "status": "Machine"
+    },
+    {
+      "id": 354497765,
+      "src": "dee21c628d82",
+      "ja": "{FearD}わからねえよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 354497766,
+      "src": "2d8cbfb41ed4",
+      "ja": "{DisgustA}わからない、だと？\u3000なんてこった。",
+      "status": "Machine"
+    },
+    {
+      "id": 354497767,
+      "src": "ffd706dc3a75",
+      "ja": "{Body-aimgun}{FearC}あいつが向かってきたんだ！\u3000{SurpriseB}わからねえよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 354497768,
+      "src": "5fc71381a12c",
+      "ja": "{body-sitcuffed}{DisgustA}向かってきたのか、{AngryB}わからないのか、{AngryC}どっちなんだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 354497769,
+      "src": "1ddf8183e1a0",
+      "ja": "{SurpriseB}ああ、マジかよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354497789,
+      "src": "0c15aa09e43b",
+      "ja": "{body-sitcuffed}{ThinkingA}何か方法があるはずだ！\u3000{FearC}鎖を撃ち切れないのか！？",
+      "status": "Machine"
+    },
+    {
+      "id": 354497790,
+      "src": "c955db7c2163",
+      "ja": "{body-sitcuffed}{FearC}一体どうやってここから出りゃいいんだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 354497792,
+      "src": "36d79e241dc8",
+      "ja": "{body-sitcuffed}{SeriousB}無理だ。{ThinkingB}撃っても切れない。",
+      "status": "Machine"
+    },
+    {
+      "id": 354497808,
+      "src": "4861f66debce",
+      "ja": "{body-sitcuffed}{SadA}ここじゃみんな同じ立場だ。{FearA}言い争って何になる？",
+      "status": "Machine"
+    },
+    {
+      "id": 354497809,
+      "src": "0053095fdd9b",
+      "ja": "{body-sitcuffed}{AngryB}大事なのはな、{DisgustA}俺はそういう奴じゃねえってことだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354497813,
+      "src": "2526cb5df936",
+      "ja": "{PainA}ったく。{SadC}信じらんねえよ。{FearA}こんなの信じられるか？",
+      "status": "Machine"
+    },
+    {
+      "id": 354497815,
+      "src": "e3015c74f2f4",
+      "ja": "{FearB}何とかしてここから出る方法を見つけねえと。",
+      "status": "Machine"
+    },
+    {
+      "id": 354497817,
+      "src": "a8689881eb4d",
+      "ja": "{body-sitcuffed}{AngryC}クソッ、ダニー！\u3000{AngryD}お前はいつも余計なことしやがって！",
+      "status": "Machine"
+    },
+    {
+      "id": 354497821,
+      "src": "dc484f91d254",
+      "ja": "{DisgustA}やめろよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354497822,
+      "src": "1cc169a662ba",
+      "ja": "{body-sitcuffed}{FearB}誰か何とかしろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354497823,
+      "src": "5466340494f2",
+      "ja": "{body-sitcuffed}{SurpriseB}見たよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354497824,
+      "src": "feae970a0922",
+      "ja": "{body-sitcuffed}{SurprisedA}今の、見たか？",
+      "status": "Machine"
+    },
+    {
+      "id": 354497828,
+      "src": "f130063d6e8c",
+      "ja": "{FearC}何なんだよ、クソッ！",
+      "status": "Machine"
+    },
+    {
+      "id": 354497831,
+      "src": "1ff7e48acbb1",
+      "ja": "{body-sitcuffed}{SurprisedA}うわ、マジか！",
+      "status": "Machine"
+    },
+    {
+      "id": 354497832,
+      "src": "18d402d5ebd1",
+      "ja": "{body-sitcuffed}{FearB}いや。",
+      "status": "Machine"
+    },
+    {
+      "id": 354497834,
+      "src": "08f6ddbff3c5",
+      "ja": "{body-sitcuffed}{SeriousA}ったく、お前らは。",
+      "status": "Machine"
+    },
+    {
+      "id": 354497841,
+      "src": "179a91415af0",
+      "ja": "それどころじゃねえんだ。{SadA}口もきいてくれねえ。{SadB}もう何か月も声を聞いてねえ。{SadA}これがマジでこたえるんだよ、{SadB}本気でな。",
+      "status": "Machine"
+    },
+    {
+      "id": 354497842,
+      "src": "e8ee8db4f92c",
+      "ja": "{body-sitcuffed}{ThinkingA}なあ、お前ら、{SurpriseA}恥ずかしげもなく言わせてもらうぜ。{SadA}今、彼女に会いたくてたまらねえ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354497855,
+      "src": "6093dfd50737",
+      "ja": "{body-sitcuffed}{ThinkingA}皆まで言うな。",
+      "status": "Machine"
+    },
+    {
+      "id": 354497924,
+      "src": "555e000d277f",
+      "ja": "{body-sitcuffed}{SurprisedA}そういや、{ThinkingA}お前のこと何も知らないな、ヴィンス。",
+      "status": "Machine"
+    },
+    {
+      "id": 354497948,
+      "src": "7b7a833f7877",
+      "ja": "［自慢］クソ野郎を何人か殺した。",
+      "status": "Machine"
+    },
+    {
+      "id": 354497949,
+      "src": "96fa927f7fc4",
+      "ja": "［嘘］俺は無実だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354497950,
+      "src": "b3c369f5e9ba",
+      "ja": "弟を助けた。",
+      "status": "Machine"
+    },
+    {
+      "id": 354497951,
+      "src": "4761a7fedc00",
+      "ja": "{body-sitcuffed}{seriousC}クソ野郎を何人か殺した。",
+      "status": "Machine"
+    },
+    {
+      "id": 354497952,
+      "src": "600ba2b36096",
+      "ja": "{body-sitcuffed}{FearC}おいおい。",
+      "status": "Machine"
+    },
+    {
+      "id": 354497955,
+      "src": "6b03427e559c",
+      "ja": "{body-sitcuffed}{FearA}俺は無実だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354497961,
+      "src": "e8e6e8e0f1a4",
+      "ja": "{body-sitcuffed}{SeriousA}弟を助けたんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354497963,
+      "src": "962427be155d",
+      "ja": "{body-sitcuffed}{HappyA}どうせガキにでも手を出したんだろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354497964,
+      "src": "0a3f4d101c19",
+      "ja": "{body-sitcuffed}{HappyA}二人だな。{HappyB}ガキ二人に手を出したのか、ヴィンス？",
+      "status": "Machine"
+    },
+    {
+      "id": 354497965,
+      "src": "325a09b66663",
+      "ja": "{HappyB}神父なのかもな。",
+      "status": "Machine"
+    },
+    {
+      "id": 354497966,
+      "src": "804f948689f2",
+      "ja": "{SurpriseA}そうだ。{HappyA}「ヴィンセント神父」だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354497974,
+      "src": "9c2c3c90cd8e",
+      "ja": "{body-sitcuffed}{FearD}足首がもたないぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354497977,
+      "src": "4fb8d1e781da",
+      "ja": "{body-sitcuffed}{ThinkingA}今はそれで刑務所行きになるのか？",
+      "status": "Machine"
+    },
+    {
+      "id": 354497978,
+      "src": "0d5bd09f2858",
+      "ja": "{body-sitcuffed}{SurpriseB}マジかよ……",
+      "status": "Machine"
+    },
+    {
+      "id": 354497980,
+      "src": "c1dbef166a67",
+      "ja": "{SadA}あいつが困ってたんだ。だから……助けてやるしかなかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 354497987,
+      "src": "3748ceb3c9a5",
+      "ja": "{body-sitcuffed}{ThinkingA}ふざけたこと抜かすなよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354498000,
+      "src": "23bbb8cdf049",
+      "ja": "{Body-A}{FearC}いやあああああっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 354498004,
+      "src": "4dadc8930da5",
+      "ja": "{SurprisedA}待て待て待て！",
+      "status": "Machine"
+    },
+    {
+      "id": 354498007,
+      "src": "c1a0b5e64a57",
+      "ja": "{SadB}俺がこんな目にあう筋合いはないだろ！",
+      "status": "Machine"
+    },
+    {
+      "id": 354498008,
+      "src": "ab7404c8549c",
+      "ja": "{FearB}俺をクソ野郎だと思ってるのはわかる、でも……！",
+      "status": "Machine"
+    },
+    {
+      "id": 354498009,
+      "src": "1d2292ba508a",
+      "ja": "{FearB}俺をやるのか？\u3000{AngryC}このレイプ魔のクソ野郎じゃなくて？",
+      "status": "Machine"
+    },
+    {
+      "id": 354498010,
+      "src": "4adced62d824",
+      "ja": "{FearB}ヴィンス、俺には家族がいるんだ……頼む……",
+      "status": "Machine"
+    },
+    {
+      "id": 354498011,
+      "src": "4b364ea721c9",
+      "ja": "{FearB}ヴィンス、俺の家族のことを考えてくれ……",
+      "status": "Machine"
+    },
+    {
+      "id": 354498012,
+      "src": "aaca7b30f079",
+      "ja": "{FearC}ヴィンス、頼む……",
+      "status": "Machine"
+    },
+    {
+      "id": 354498013,
+      "src": "efd6d94e5ee0",
+      "ja": "{AngryB}このクソ野郎を撃てよ……",
+      "status": "Machine"
+    },
+    {
+      "id": 354498014,
+      "src": "d821010691a2",
+      "ja": "{FearC}嘘だろ……{SadB}嘘だろ、ヴィンス……",
+      "status": "Machine"
+    },
+    {
+      "id": 354498015,
+      "src": "d1434f54bdd3",
+      "ja": "{SurpriseA}ヴィンス、何のつもりだよ？",
+      "status": "Machine"
+    },
+    {
+      "id": 354498019,
+      "src": "1bfa9c00cb9d",
+      "ja": "{AngryC}この嘘つきのクソ野郎じゃなくて、俺を置いてくのかよ？",
+      "status": "Machine"
+    },
+    {
+      "id": 354498020,
+      "src": "c955fba592f0",
+      "ja": "{FearB}ああ、俺がろくでなしなのはわかってる、{FearC}でも、そりゃねえだろ！",
+      "status": "Machine"
+    },
+    {
+      "id": 354498021,
+      "src": "b185e072b868",
+      "ja": "{FearB}なあ、俺がいい奴だって知ってんだろ！",
+      "status": "Machine"
+    },
+    {
+      "id": 354498022,
+      "src": "8a86550a163e",
+      "ja": "{FearB}ジャスティンなんか足手まといになるだけだ！",
+      "status": "Machine"
+    },
+    {
+      "id": 354498023,
+      "src": "d9a4a1fb4493",
+      "ja": "{SadB}正しいことをしてくれよ……",
+      "status": "Machine"
+    },
+    {
+      "id": 354498024,
+      "src": "4bdfcfbf7df6",
+      "ja": "{FearB}俺はいつだってお前の味方だろ……",
+      "status": "Machine"
+    },
+    {
+      "id": 354498025,
+      "src": "e2d2c6ea4f7f",
+      "ja": "{FearC}クソったれ……{AngryD}クソったれが……",
+      "status": "Machine"
+    },
+    {
+      "id": 354498028,
+      "src": "22bf08ab7442",
+      "ja": "勘弁してくれよ。{body-SitCuffed} {DisgustA}",
+      "status": "Machine"
+    },
+    {
+      "id": 354498030,
+      "src": "61e3ad9bc880",
+      "ja": "{SurpriseB}えっ？",
+      "status": "Machine"
+    },
+    {
+      "id": 354498031,
+      "src": "5bf404ddaa16",
+      "ja": "{ThinkingA}本部、応答してくれ……",
+      "status": "Machine"
+    },
+    {
+      "id": 354498032,
+      "src": "05b9e2808f8e",
+      "ja": "{body-sitcuffed}{SeriousC}ダニー、俺たちには関係ない。",
+      "status": "Machine"
+    },
+    {
+      "id": 354498033,
+      "src": "226ea73de49d",
+      "ja": "{body-sitcuffed}{FearB}ああ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354498041,
+      "src": "601400e895d9",
+      "ja": "{AngryD}だったらどうするってんだ、ああ？",
+      "status": "Machine"
+    },
+    {
+      "id": 354498042,
+      "src": "16da08862508",
+      "ja": "{AngryC}くたばれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354498043,
+      "src": "2395896136c9",
+      "ja": "……各局へ、10-55、飲酒運転の通報あり――",
+      "status": "Machine"
+    },
+    {
+      "id": 354498044,
+      "src": "0fd058ac234c",
+      "ja": "{ThinkingA}俺は交通課じゃねえぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354498045,
+      "src": "0c359263a94e",
+      "ja": "{Body-D}{DisgustA}こんなもん、もう聞いてられるか。",
+      "status": "Machine"
+    },
+    {
+      "id": 354498046,
+      "src": "5ca3f2488686",
+      "ja": "{Body-sit}{NormalA}もう二時間だ。そろそろ流れると思うか？",
+      "status": "Machine"
+    },
+    {
+      "id": 354498048,
+      "src": "a1a5ac5423ee",
+      "ja": "{body-sitcuffed}{SeriousA}クソ野郎だらけのバスに縛りつけられてる。",
+      "status": "Machine"
+    },
+    {
+      "id": 354498049,
+      "src": "74ea345586de",
+      "ja": "{body-sitcuffed}{HappyA}またまた、{HappyB}俺たちのこと好きなくせに、ヴィンス。",
+      "status": "Machine"
+    },
+    {
+      "id": 354498052,
+      "src": "a98383daa1bb",
+      "ja": "{body-sitcuffed}{ThinkingB}こいつ、この先二時間もこんなにうるさいのか？",
+      "status": "Machine"
+    },
+    {
+      "id": 354498053,
+      "src": "5a3566a3d9b1",
+      "ja": "{body-sitcuffed}{NormalA}暑さでこいつら、参ってきてるな。",
+      "status": "Machine"
+    },
+    {
+      "id": 354498054,
+      "src": "addd857ce8d7",
+      "ja": "{body-sitcuffed}{NormalA}このクソ野郎ども、俺たちを蒸し焼きにする気か。",
+      "status": "Machine"
+    },
+    {
+      "id": 354498055,
+      "src": "07b46ac27030",
+      "ja": "{body-sitcuffed}{NormalA}渋滞はまだ何マイルも続いてる。{ThinkingA}刑務所に早く着きたいと思う日が来るとはな。",
+      "status": "Machine"
+    },
+    {
+      "id": 354498057,
+      "src": "f5a26a5d4bc3",
+      "ja": "{body-sitcuffed}{HappyA}ああ、{HappyB}その話なら判事が片をつけてくれたよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354498059,
+      "src": "465b653ae947",
+      "ja": "{Body-sitcuffed}{FearB}早くしろ……",
+      "status": "Machine"
+    },
+    {
+      "id": 354498060,
+      "src": "03d743a405b6",
+      "ja": "{Body-sitcuffed}{PainA}このデブ、もう長くは支えてられないぞ、ヴィンス……",
+      "status": "Machine"
+    },
+    {
+      "id": 354498061,
+      "src": "5495fde05ad3",
+      "ja": "{Body-sitcuffed}{PainA}さっさと銃を取れよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 354498064,
+      "src": "b636fd7315e0",
+      "ja": "{AngryC}くたばれだと？\u3000{AngryD}てめえがくたばれ、クソ野郎。",
+      "status": "Machine"
+    },
+    {
+      "id": 354498065,
+      "src": "114206d7cbea",
+      "ja": "{body-sitcuffed}{AngryB}クソッ。ちくしょう、{FearB}この鉄格子は越えられねえ！",
+      "status": "Machine"
+    },
+    {
+      "id": 354498066,
+      "src": "74780e20923c",
+      "ja": "{body-sitcuffed}{FearC}今ので奴らを怒らせたみたいだぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354498067,
+      "src": "03af7dd387b2",
+      "ja": "{body-sitcuffed}{FearB}ああ。そうだ、{ThinkingA}弾は取っとけ……",
+      "status": "Machine"
+    },
+    {
+      "id": 354498068,
+      "src": "786272682e48",
+      "ja": "{body-sitcuffed}{FearB}おい、おい、{AngryA}気をつけろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354498069,
+      "src": "dbc8f9862f2e",
+      "ja": "{body-sitcuffed}{FearA}そりゃ無理だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354498070,
+      "src": "e691a5170274",
+      "ja": "{body-sitcuffed}{FearB}銃を取れ！",
+      "status": "Machine"
+    },
+    {
+      "id": 354498071,
+      "src": "4ec41c18fcda",
+      "ja": "{body-sitcuffed}{FearD}このクソ野郎を撃て、ヴィンス！",
+      "status": "Machine"
+    },
+    {
+      "id": 354498073,
+      "src": "7fab8efb452d",
+      "ja": "{body-sitcuffed}{AngryC}やれ！",
+      "status": "Machine"
+    },
+    {
+      "id": 354498074,
+      "src": "6e4df0417ac4",
+      "ja": "{AngryC}ふざけんな！",
+      "status": "Machine"
+    },
+    {
+      "id": 354498075,
+      "src": "d9b1ce23ffbd",
+      "ja": "{body-sitcuffed}{AngryA}お前、何なんだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 354498076,
+      "src": "54aa81555f1b",
+      "ja": "{body-sitcuffed}{HappyA}慣れるんだな。",
+      "status": "Machine"
+    },
+    {
+      "id": 354498077,
+      "src": "849b9c2ba41e",
+      "ja": "{FearC}頼むよ！\u3000ひでえこともしたけど、{SurpriseA}俺はいい奴だろ、ヴィンス……",
+      "status": "Machine"
+    },
+    {
+      "id": 354498078,
+      "src": "0846ff55a8fa",
+      "ja": "{FearB}俺はこんなとこにいるはずじゃねえんだ……",
+      "status": "Machine"
+    },
+    {
+      "id": 354498079,
+      "src": "b24608ef73aa",
+      "ja": "{FearC}何でもやるよ、ヴィンス！",
+      "status": "Machine"
+    },
+    {
+      "id": 354498080,
+      "src": "2716d2a5690f",
+      "ja": "{SadB}お前には何もしてないだろ……",
+      "status": "Machine"
+    },
+    {
+      "id": 354498087,
+      "src": "10a397e5eebb",
+      "ja": "{body-sitcuffed}{AngryB}何もない。",
+      "status": "Machine"
+    },
+    {
+      "id": 354498088,
+      "src": "d2831a11beae",
+      "ja": "{AngryB}前のほうに置いてきたんだろう。",
+      "status": "Machine"
+    },
+    {
+      "id": 354498089,
+      "src": "e68234f85218",
+      "ja": "{DisgustA}クソッ、{ThinkingA}こいつが鍵を持ってねえなら、{AngryA}一体どこにあるってんだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 354498093,
+      "src": "1e973fc447cc",
+      "ja": "{body-sitcuffed}{AngryA}そいつは持ってなかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 354498094,
+      "src": "c6eff6b2c48b",
+      "ja": "{body-sitcuffed}{AngryB}鍵はどこにあんだよ、クソが？",
+      "status": "Machine"
+    },
+    {
+      "id": 354498095,
+      "src": "1451e5f5a5b6",
+      "ja": "{ThinkingA}これじゃうまくいかない。",
+      "status": "Machine"
+    },
+    {
+      "id": 354498096,
+      "src": "bdb183da3486",
+      "ja": "{FearC}助けを待ったほうがいい。",
+      "status": "Machine"
+    },
+    {
+      "id": 354498097,
+      "src": "db405f4bed2c",
+      "ja": "{FearB}ちくしょう。",
+      "status": "Machine"
+    },
+    {
+      "id": 354498098,
+      "src": "2e19ea6f06fc",
+      "ja": "{FearC}冗談じゃない。",
+      "status": "Machine"
+    },
+    {
+      "id": 354498099,
+      "src": "3a591bf5e239",
+      "ja": "{AngryB}ちくしょうめ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354498100,
+      "src": "781804347f8d",
+      "ja": "{FearB}どうやってここから出るんだよ？",
+      "status": "Machine"
+    },
+    {
+      "id": 354498101,
+      "src": "96d5cee71798",
+      "ja": "{AngryA}クソッ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354498102,
+      "src": "fa9c0d41abae",
+      "ja": "{AngryA}何もねえ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354498111,
+      "src": "370b1416608d",
+      "ja": "撃つ",
+      "status": "Machine"
+    },
+    {
+      "id": 354498116,
+      "src": "370b1416608d",
+      "ja": "撃つ",
+      "status": "Machine"
+    },
+    {
+      "id": 354498119,
+      "src": "e4ab5c41cf1e",
+      "ja": "{body-sitcuffed}{DisgustA}お前が言うかよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354498120,
+      "src": "f8a93a9399e9",
+      "ja": "ああ、{AngryA}でもヴィンスのはでたらめだ。何かやったに決まってる。{AngryB}情けねえ言い訳だぜ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354498121,
+      "src": "16ebb02dbeab",
+      "ja": "{NormalA}どうせマヌケな話だと思ったよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354498123,
+      "src": "b0cf970b2696",
+      "ja": "{body-sitcuffed}{thinkingA}後悔してるのか？",
+      "status": "Machine"
+    },
+    {
+      "id": 354498125,
+      "src": "f119ba44cd01",
+      "ja": "ヴィンス、ここじゃお前が一番タフだ。止めに入らなきゃ、だろ？",
+      "status": "Machine"
+    },
+    {
+      "id": 354498126,
+      "src": "0858e5249971",
+      "ja": "やっぱりお前、タマなしだな。",
+      "status": "Machine"
+    },
+    {
+      "id": 354498127,
+      "src": "df31d76a7fa5",
+      "ja": "{body-sitcuffed}{FearB}ヴィンス、何とかしねえと。{SurpriseB}こんなの間違ってるだろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354498137,
+      "src": "b20d4e4fa711",
+      "ja": "{body-sitcuffed}{FearC}そうだ。そうだよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 354498139,
+      "src": "cf0facbd7b4c",
+      "ja": "{body-sitcuffed}{AngryB}こんな後ろで{AngryC}どんな武器が見つかるってんだ、クソ野郎？",
+      "status": "Machine"
+    },
+    {
+      "id": 354498140,
+      "src": "d3646e9f4fdb",
+      "ja": "{body-sitcuffed}{FearA}武器って、どんな？",
+      "status": "Machine"
+    },
+    {
+      "id": 354498141,
+      "src": "aa62b14bc37e",
+      "ja": "{body-sitcuffed}{FearC}お前に任せるよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 354498146,
+      "src": "7dc92f21a9e8",
+      "ja": "{body-sitcuffed}{AngryB}へえ？\u3000{AngryD}で、どうやって出るってんだ、クソ野郎？",
+      "status": "Machine"
+    },
+    {
+      "id": 354498147,
+      "src": "7b4a996736fa",
+      "ja": "{body-sitcuffed}{FearB}わかった。わかったよ。{FearA}で、どうするんだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 354498148,
+      "src": "ba13ce6e2676",
+      "ja": "{body-sitcuffed}{FearB}ああ、{AngryB}いい考えがあるぜ、{AngryD}お前が何とかしたらどうだ、クソ野郎？",
+      "status": "Machine"
+    },
+    {
+      "id": 354498149,
+      "src": "57d7f5e8f658",
+      "ja": "{body-sitcuffed}{SurpriseB}ああ、あればいいんだけどな。",
+      "status": "Machine"
+    },
+    {
+      "id": 354498150,
+      "src": "3709bc7d3d21",
+      "ja": "{FearB}もう人を撃ちたくはないだろ……",
+      "status": "Machine"
+    },
+    {
+      "id": 354498151,
+      "src": "d2a6c62b0232",
+      "ja": "{FearB}お前が何をしたかなんてどうでもいい……",
+      "status": "Machine"
+    },
+    {
+      "id": 354498152,
+      "src": "d9af5fd0476c",
+      "ja": "{FearB}俺にも兄弟がいるんだ、ヴィンス……",
+      "status": "Machine"
+    },
+    {
+      "id": 354498153,
+      "src": "19abc6692654",
+      "ja": "{FearA}お前に度胸があるのはわかってる、な？\u3000わかってるよ……",
+      "status": "Machine"
+    },
+    {
+      "id": 354498154,
+      "src": "893d94643c90",
+      "ja": "{FearB}お前はやらねえ、やらねえよな……",
+      "status": "Machine"
+    },
+    {
+      "id": 354498155,
+      "src": "299e316778fc",
+      "ja": "{FearB}なあ、お前がいい奴なのは知ってる……",
+      "status": "Machine"
+    },
+    {
+      "id": 354498162,
+      "src": "7dd128d096ee",
+      "ja": "囚人",
+      "status": "Machine"
+    },
+    {
+      "id": 354498163,
+      "src": "3e2892cbb3ee",
+      "ja": "囚人たち",
+      "status": "Machine"
+    },
+    {
+      "id": 354498165,
+      "src": "a126b42b0625",
+      "ja": "檻",
+      "status": "Machine"
+    },
+    {
+      "id": 354498166,
+      "src": "19734a1b58ca",
+      "ja": "窓",
+      "status": "Machine"
+    },
+    {
+      "id": 354498167,
+      "src": "dae0896cbc2c",
+      "ja": "鎖",
+      "status": "Machine"
+    },
+    {
+      "id": 354498168,
+      "src": "c8d3fc567bbc",
+      "ja": "看守",
+      "status": "Machine"
+    },
+    {
+      "id": 354498169,
+      "src": "050991792ba0",
+      "ja": "ショットガン",
+      "status": "Machine"
+    },
+    {
+      "id": 354498170,
+      "src": "7dd128d096ee",
+      "ja": "囚人",
+      "status": "Machine"
+    },
+    {
+      "id": 354498171,
+      "src": "7dd128d096ee",
+      "ja": "囚人",
+      "status": "Machine"
+    },
+    {
+      "id": 354498173,
+      "src": "f790334e80c3",
+      "ja": "金具",
+      "status": "Machine"
+    },
+    {
+      "id": 354498174,
+      "src": "8e069d710b3c",
+      "ja": "{body-sitcuffed}{AngryC}クソッ。{FearC}どう思う、ヴィンス？",
+      "status": "Machine"
+    },
+    {
+      "id": 354498175,
+      "src": "dd6da41e62f1",
+      "ja": "{body-sitcuffed}{FearC}クソッ。{FearB}どうするんだ、お前ら？",
+      "status": "Machine"
+    },
+    {
+      "id": 354498176,
+      "src": "681cc08985db",
+      "ja": "{body-sitcuffed}{AngryC}クソッ。手を貸す気はあるのか、ヴィンス？",
+      "status": "Machine"
+    },
+    {
+      "id": 354498177,
+      "src": "5451c109ed78",
+      "ja": "{Body-A}{SurprisedA}急げ！\u3000{FearC}行くぞ！",
+      "status": "Machine"
+    },
+    {
+      "id": 354498178,
+      "src": "8b54b21def24",
+      "ja": "{Body-A}{AngryB}行くぞ！\u3000{AngryC}行くぞ！！",
+      "status": "Machine"
+    },
+    {
+      "id": 354498182,
+      "src": "c0fbe7f9fef2",
+      "ja": "ダニーの足",
+      "status": "Machine"
+    },
+    {
+      "id": 354498183,
+      "src": "35692d248dde",
+      "ja": "ジャスティンの足",
+      "status": "Machine"
+    },
+    {
+      "id": 354498184,
+      "src": "46df21c3bf89",
+      "ja": "ジャスティン",
+      "status": "Machine"
+    },
+    {
+      "id": 354498185,
+      "src": "662c67141c20",
+      "ja": "ダニー",
+      "status": "Machine"
+    },
+    {
+      "id": 354498186,
+      "src": "76e65851de38",
+      "ja": "略奪者",
+      "status": "Machine"
+    },
+    {
+      "id": 354498188,
+      "src": "2b852925eb63",
+      "ja": "じゃあ、とっととここから出なかったらどうなると思ってんだ！？\u3000ヴィンス、銃をよこせ、やるしかねえんだ！",
+      "status": "Machine"
+    },
+    {
+      "id": 354498189,
+      "src": "5d9047af4605",
+      "ja": "足かせはどうだ！？\u3000一つ撃ち飛ばせば、鎖がすっぽ抜けるぜ！",
+      "status": "Machine"
+    },
+    {
+      "id": 354498190,
+      "src": "39ec98fe2536",
+      "ja": "頭イカれてんのか！？\u3000人の足のすぐそばでショットガンなんか撃ったら、どうなると思ってる！？",
+      "status": "Machine"
+    },
+    {
+      "id": 354498191,
+      "src": "d46dbc865816",
+      "ja": "下がれ！",
+      "status": "Machine"
+    },
+    {
+      "id": 354498192,
+      "src": "1112be67d7f8",
+      "ja": "ぼさっと突っ立って――",
+      "status": "Machine"
+    },
+    {
+      "id": 354498193,
+      "src": "2e5083f026c9",
+      "ja": "拾え、ヴィンス！",
+      "status": "Machine"
+    },
+    {
+      "id": 354498195,
+      "src": "327aaf91a9dc",
+      "ja": "さっさと終わらせろ！\u3000早くしろ！",
+      "status": "Machine"
+    },
+    {
+      "id": 354498196,
+      "src": "44d2e4efe861",
+      "ja": "てめえら、よせ……よせよ、このクソ野郎ども……",
+      "status": "Machine"
+    },
+    {
+      "id": 354498197,
+      "src": "a737eac55952",
+      "ja": "なんで……こんなこと……",
+      "status": "Machine"
+    },
+    {
+      "id": 354498198,
+      "src": "ed5efb2f2bf0",
+      "ja": "ああ、痛い、クソッ、痛えよ……",
+      "status": "Machine"
+    },
+    {
+      "id": 354498199,
+      "src": "8886af2795f0",
+      "ja": "ああっ！\u3000ヴィンス、この野郎……",
+      "status": "Machine"
+    },
+    {
+      "id": 354498202,
+      "src": "bdb8ba58f61a",
+      "ja": "早くしろ！\u3000さっさと終わらせろ！\u3000とっととやれよ、クソッ！",
+      "status": "Machine"
+    },
+    {
+      "id": 354498203,
+      "src": "df907b5e3d32",
+      "ja": "やめろ！\u3000よせ！\u3000あんたのことなんか知らねえんだって！\u3000やめ――",
+      "status": "Machine"
+    },
+    {
+      "id": 354498204,
+      "src": "8c04387da1bc",
+      "ja": "クソッ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354498205,
+      "src": "5f34556ca383",
+      "ja": "クソッ、まずい！",
+      "status": "Machine"
+    },
+    {
+      "id": 354498230,
+      "src": "9c2c3c90cd8e",
+      "ja": "{body-sitcuffed}{FearD}足首がもたないぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354498236,
+      "src": "491c7bb61bf6",
+      "ja": "何してる若造、後ろへ行け！",
+      "status": "Machine"
+    },
+    {
+      "id": 354498237,
+      "src": "266131f8212e",
+      "ja": "行けよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 354498238,
+      "src": "90f76da52990",
+      "ja": "なあ、頼むよ、もう……もう二十回は言っただろ……俺は……あんたの弟なんか知らねえんだよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 354498239,
+      "src": "9dd7f1757e99",
+      "ja": "クソッ、言っただろ！\u3000俺じゃねえって、もう言ったじゃねえか！",
+      "status": "Machine"
+    },
+    {
+      "id": 354498298,
+      "src": "ce2b1bd4887f",
+      "ja": "{Body-SitCuffed}{NormalA}わかったよ、お前は冤罪だ。{NormalB}ここじゃ誰もお前を責めちゃいない。",
+      "status": "Machine"
+    },
+    {
+      "id": 354498300,
+      "src": "905d4716c7c8",
+      "ja": "{body-sitcuffed}{DisgustA}おいおい、勘弁しろよ、ヴィンス。{SadA}だからって俺がやったことにはならねえだろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354498301,
+      "src": "f83e52fa287e",
+      "ja": "{body-sitcuffed}{NormalB}でも{SeriousA}有罪にはなったんだろ、ダニー。そこは認めろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354498434,
+      "src": "c19901a581b9",
+      "ja": "何をぐずぐずしてる！？\u3000やれ！",
+      "status": "Machine"
+    },
+    {
+      "id": 354498435,
+      "src": "885a0c54aae7",
+      "ja": "割って入れ、ちくしょう！",
+      "status": "Machine"
+    },
+    {
+      "id": 354498436,
+      "src": "66d5c95f408b",
+      "ja": "屋根",
+      "status": "Machine"
+    },
+    {
+      "id": 354498437,
+      "src": "a9afcd7fd99e",
+      "ja": "排水溝",
+      "status": "Machine"
+    },
+    {
+      "id": 354498438,
+      "src": "092d3a3a4df7",
+      "ja": "ゴミ箱",
+      "status": "Machine"
+    },
+    {
+      "id": 354498439,
+      "src": "e4633585e7bb",
+      "ja": "ズボン",
+      "status": "Machine"
+    },
+    {
+      "id": 354498444,
+      "src": "aaa907fec71d",
+      "ja": "俺が思ってるとおりの意味なら、尊敬するぜ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354498445,
+      "src": "26c188e6bf46",
+      "ja": "でも、そいつは背負うには重いだろ？",
+      "status": "Machine"
+    },
+    {
+      "id": 354498446,
+      "src": "2faa5068c644",
+      "ja": "で、何をやったんだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 354498447,
+      "src": "f8a42f301a5e",
+      "ja": "よっぽどマヌケなことをしたんだろ？",
+      "status": "Machine"
+    },
+    {
+      "id": 354498454,
+      "src": "f6c2d85eb2ae",
+      "ja": "どう思う？\u3000俺が嘘をついてるように見えるか？",
+      "status": "Machine"
+    },
+    {
+      "id": 354498455,
+      "src": "c04f8acf983f",
+      "ja": "大真面目だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354498456,
+      "src": "e44a0ad364b1",
+      "ja": "マジかよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354498457,
+      "src": "9e03bce232fc",
+      "ja": "嘘かもな。違うかもな。",
+      "status": "Machine"
+    },
+    {
+      "id": 354498458,
+      "src": "149b8e8e6a55",
+      "ja": "とぼけるなよ。やったんだろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354498459,
+      "src": "6385506c6cd7",
+      "ja": "嘘をついてるように見えるか？",
+      "status": "Machine"
+    },
+    {
+      "id": 354498460,
+      "src": "a9202b88e12f",
+      "ja": "大真面目だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354498461,
+      "src": "48243e2af9bd",
+      "ja": "嘘かもな。違うかもな。",
+      "status": "Machine"
+    },
+    {
+      "id": 354498462,
+      "src": "61fb0cb6c918",
+      "ja": "言ったろ、俺は嘘が得意なんだ。こいつはそうじゃない。",
+      "status": "Machine"
+    },
+    {
+      "id": 354498463,
+      "src": "2204390044a4",
+      "ja": "嘘はついてないな。そうだろ？",
+      "status": "Machine"
+    },
+    {
+      "id": 354498464,
+      "src": "ce8cac500449",
+      "ja": "なんでわかるんだよ？",
+      "status": "Machine"
+    },
+    {
+      "id": 354498465,
+      "src": "8c076633348f",
+      "ja": "銃は排水溝に捨てた。",
+      "status": "Machine"
+    },
+    {
+      "id": 354498466,
+      "src": "8e05cf45a8d6",
+      "ja": "どうやって捕まったんだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 354498469,
+      "src": "7eadae58befc",
+      "ja": "銃は屋根の上に放り投げた。",
+      "status": "Machine"
+    },
+    {
+      "id": 354498473,
+      "src": "1e0756b98a13",
+      "ja": "銃はゴミ箱に捨てた。",
+      "status": "Machine"
+    },
+    {
+      "id": 354498477,
+      "src": "17147e1345b1",
+      "ja": "いい投げっぷりだったんだがな。次の日、屋根職人が見つけやがった。",
+      "status": "Machine"
+    },
+    {
+      "id": 354498478,
+      "src": "4bfaa789929f",
+      "ja": "冗談だろ。お前、ツイてねえなあ、ヴィンス。「ツイてないヴィンス」。はっ！\u3000悪くねえ。どう思う、ジャスティン？",
+      "status": "Machine"
+    },
+    {
+      "id": 354498479,
+      "src": "a6207cfc12b1",
+      "ja": "落ち葉で詰まってたらしい。次の日にはもう、道路清掃の奴が見つけやがった。",
+      "status": "Machine"
+    },
+    {
+      "id": 354498480,
+      "src": "3fe8b8c3de0d",
+      "ja": "それで？",
+      "status": "Machine"
+    },
+    {
+      "id": 354498482,
+      "src": "3fe8b8c3de0d",
+      "ja": "それで？",
+      "status": "Machine"
+    },
+    {
+      "id": 354498483,
+      "src": "14544cd1ce92",
+      "ja": "銃を捨てる前に警察に追いつかれた。",
+      "status": "Machine"
+    },
+    {
+      "id": 354498486,
+      "src": "39dfe942c42a",
+      "ja": "次の日、どこかのバカ犬がゴミ箱をひっくり返した。ガキがそれを見つけて警察に届けたんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354498489,
+      "src": "2095c206de55",
+      "ja": "忘れてくれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354498490,
+      "src": "615deccaf059",
+      "ja": "おい、何だよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354498509,
+      "src": "5c5d2d22d0b0",
+      "ja": "ああ。何かやったよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354498510,
+      "src": "c509d3401033",
+      "ja": "へえ、ずいぶん具体的だな。",
+      "status": "Machine"
+    },
+    {
+      "id": 354498511,
+      "src": "288e32998b6a",
+      "ja": "ほっとけ。クソが。",
+      "status": "Machine"
+    },
+    {
+      "id": 354498512,
+      "src": "2eca03943f69",
+      "ja": "話す気はねえってか。",
+      "status": "Machine"
+    },
+    {
+      "id": 354498513,
+      "src": "3df04227c718",
+      "ja": "おっと、ずいぶんピリピリしてるな？",
+      "status": "Machine"
+    },
+    {
+      "id": 354498514,
+      "src": "3356356425f1",
+      "ja": "忘れてくれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354498515,
+      "src": "c8133eeedb0f",
+      "ja": "ああ。何かやったよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354498516,
+      "src": "380329c01a0c",
+      "ja": "ほっとけ。クソが。",
+      "status": "Machine"
+    },
+    {
+      "id": 354498517,
+      "src": "51f494ff6a16",
+      "ja": "何一つ後悔してない。つらくてもやらなきゃならないときがある。",
+      "status": "Machine"
+    },
+    {
+      "id": 354498518,
+      "src": "0882885497ed",
+      "ja": "ああ、わかるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354498519,
+      "src": "139a32d45766",
+      "ja": "毎日だ。でも、どうしようもない。",
+      "status": "Machine"
+    },
+    {
+      "id": 354498520,
+      "src": "299d0f5c82ac",
+      "ja": "ああ。わかるぜ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354498521,
+      "src": "5e1fee7f9140",
+      "ja": "そうだろうな。",
+      "status": "Machine"
+    },
+    {
+      "id": 354498522,
+      "src": "847a84cabaa1",
+      "ja": "どうでもいい。済んだことだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354498523,
+      "src": "2c24d4cb7e9d",
+      "ja": "何一つ後悔してない。",
+      "status": "Machine"
+    },
+    {
+      "id": 354498524,
+      "src": "4d95e41f2953",
+      "ja": "毎日だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354498525,
+      "src": "a8a3b74912cd",
+      "ja": "どうでもいい。",
+      "status": "Machine"
+    },
+    {
+      "id": 354498526,
+      "src": "ca46373cd8fd",
+      "ja": "いや……いや、見えない。",
+      "status": "Machine"
+    },
+    {
+      "id": 354498527,
+      "src": "89ef0716d03c",
+      "ja": "銃を投げ込む",
+      "status": "Machine"
+    },
+    {
+      "id": 354498528,
+      "src": "e748ee14fae5",
+      "ja": "銃を隠す",
+      "status": "Machine"
+    },
+    {
+      "id": 354498529,
+      "src": "3a658feda20f",
+      "ja": "銃を投げ上げる",
+      "status": "Machine"
+    },
+    {
+      "id": 354498530,
+      "src": "de529cb87fb6",
+      "ja": "{body-sitcuffed}どうせ、お前にカンカンなんだろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354498531,
+      "src": "1390b70f5d70",
+      "ja": "{PainA}ぐあああああっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 354498532,
+      "src": "a555909c4c4c",
+      "ja": "{PainA}ぐあああああっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 354498538,
+      "src": "8160cdbbaa26",
+      "ja": "何をぐずぐずしてる！？",
+      "status": "Machine"
+    },
+    {
+      "id": 354498540,
+      "src": "7eaf22123a35",
+      "ja": "あのままじゃ殺されちまうぞ！",
+      "status": "Machine"
+    },
+    {
+      "id": 354498543,
+      "src": "6f7ee51bc37b",
+      "ja": "ダニーの足かせ",
+      "status": "Machine"
+    },
+    {
+      "id": 354498546,
+      "src": "546a692608f9",
+      "ja": "ジャスティンの足かせ",
+      "status": "Machine"
+    },
+    {
+      "id": 354498547,
+      "src": "d4dbae158aa7",
+      "ja": "銃を隠す",
+      "status": "Machine"
+    }
+  ]
+}

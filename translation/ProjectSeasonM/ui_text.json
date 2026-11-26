@@ -1,0 +1,517 @@
+{
+  "schema": 1,
+  "set": "ProjectSeasonM",
+  "landb": "ui_text_english.landb",
+  "entries": [
+    {
+      "id": 367009793,
+      "src": "e159b06187d3",
+      "ja": "一時停止中",
+      "status": "Machine"
+    },
+    {
+      "id": 367009794,
+      "src": "bcee0f38dfbd",
+      "ja": "\u003Cui_station_backOut_mouse.d3dtx:-20\u003E右クリックで戻る",
+      "status": "Machine"
+    },
+    {
+      "id": 367009795,
+      "src": "251d2889e410",
+      "ja": "ここをタップして戻る",
+      "status": "Machine"
+    },
+    {
+      "id": 367009796,
+      "src": "6aca464c65e5",
+      "ja": "\u003Cui_station_backOut.d3dtx:-20\u003Eで戻る",
+      "status": "Machine"
+    },
+    {
+      "id": 367009800,
+      "src": "5b34aaf8a54a",
+      "ja": "このゲームシリーズは、あなたの選択に応じて変化します。\n物語は、あなたのプレイに合わせて形づくられていきます。",
+      "status": "Machine"
+    },
+    {
+      "id": 367009801,
+      "src": "9d8e86577282",
+      "ja": "次回予告",
+      "status": "Machine"
+    },
+    {
+      "id": 367009802,
+      "src": "cb8d9a5dcdce",
+      "ja": "前回までのあらすじ",
+      "status": "Machine"
+    },
+    {
+      "id": 367009808,
+      "src": "531a4b6f9e86",
+      "ja": "メニューを表示中",
+      "status": "Machine"
+    },
+    {
+      "id": 367009809,
+      "src": "5afe2577b799",
+      "ja": "休憩中",
+      "status": "Machine"
+    },
+    {
+      "id": 367009810,
+      "src": "8b883783b882",
+      "ja": "クレジットを視聴中",
+      "status": "Machine"
+    },
+    {
+      "id": 367009811,
+      "src": "3299556e0c4d",
+      "ja": "選択を比較中",
+      "status": "Machine"
+    },
+    {
+      "id": 367009812,
+      "src": "16584052fd33",
+      "ja": "OK",
+      "status": "Machine"
+    },
+    {
+      "id": 367009813,
+      "src": "85a39ab345d6",
+      "ja": "はい",
+      "status": "Machine"
+    },
+    {
+      "id": 367009814,
+      "src": "1ea442a134b2",
+      "ja": "いいえ",
+      "status": "Machine"
+    },
+    {
+      "id": 367009815,
+      "src": "b6b243caef1e",
+      "ja": "近づく",
+      "status": "Machine"
+    },
+    {
+      "id": 367009816,
+      "src": "4cd548f3cc29",
+      "ja": "攻撃する",
+      "status": "Machine"
+    },
+    {
+      "id": 367009817,
+      "src": "f71081fb0af4",
+      "ja": "壊す",
+      "status": "Machine"
+    },
+    {
+      "id": 367009818,
+      "src": "5b4cd3a7f069",
+      "ja": "受け止める",
+      "status": "Machine"
+    },
+    {
+      "id": 367009819,
+      "src": "98ca5f27d964",
+      "ja": "登る",
+      "status": "Machine"
+    },
+    {
+      "id": 367009820,
+      "src": "ea10b5ff4d3e",
+      "ja": "降りる",
+      "status": "Machine"
+    },
+    {
+      "id": 367009821,
+      "src": "7d9eb7acb13e",
+      "ja": "閉じる",
+      "status": "Machine"
+    },
+    {
+      "id": 367009822,
+      "src": "fa8d84566676",
+      "ja": "隠れる",
+      "status": "Machine"
+    },
+    {
+      "id": 367009823,
+      "src": "c79e95506502",
+      "ja": "くぐり抜ける",
+      "status": "Machine"
+    },
+    {
+      "id": 367009824,
+      "src": "1f45f02561f4",
+      "ja": "切る",
+      "status": "Machine"
+    },
+    {
+      "id": 367009825,
+      "src": "dc8659db6d41",
+      "ja": "入る",
+      "status": "Machine"
+    },
+    {
+      "id": 367009826,
+      "src": "8898b9f2350b",
+      "ja": "調べる",
+      "status": "Machine"
+    },
+    {
+      "id": 367009827,
+      "src": "d17d84a60499",
+      "ja": "終了",
+      "status": "Machine"
+    },
+    {
+      "id": 367009828,
+      "src": "13a5669d833a",
+      "ja": "抜け出る",
+      "status": "Machine"
+    },
+    {
+      "id": 367009829,
+      "src": "641d1ef657bd",
+      "ja": "ついていく",
+      "status": "Machine"
+    },
+    {
+      "id": 367009830,
+      "src": "7d935f258918",
+      "ja": "つかむ",
+      "status": "Machine"
+    },
+    {
+      "id": 367009831,
+      "src": "ccc9303affa5",
+      "ja": "切り落とす",
+      "status": "Machine"
+    },
+    {
+      "id": 367009832,
+      "src": "b79cac926e0b",
+      "ja": "助ける",
+      "status": "Machine"
+    },
+    {
+      "id": 367009833,
+      "src": "8a043f55ef38",
+      "ja": "殴る",
+      "status": "Machine"
+    },
+    {
+      "id": 367009834,
+      "src": "db022d03dc59",
+      "ja": "飛び乗る",
+      "status": "Machine"
+    },
+    {
+      "id": 367009835,
+      "src": "5e8a37d53206",
+      "ja": "飛び移る",
+      "status": "Machine"
+    },
+    {
+      "id": 367009836,
+      "src": "37ca3cfb5d85",
+      "ja": "蹴る",
+      "status": "Machine"
+    },
+    {
+      "id": 367009837,
+      "src": "ee72959b9b18",
+      "ja": "殺す",
+      "status": "Machine"
+    },
+    {
+      "id": 367009838,
+      "src": "dfc61b2ed3ae",
+      "ja": "ノックする",
+      "status": "Machine"
+    },
+    {
+      "id": 367009839,
+      "src": "0e71303b4bba",
+      "ja": "見る",
+      "status": "Machine"
+    },
+    {
+      "id": 367009840,
+      "src": "3e0a5b82534a",
+      "ja": "中を見る",
+      "status": "Machine"
+    },
+    {
+      "id": 367009841,
+      "src": "f1d66c15b699",
+      "ja": "外を見る",
+      "status": "Machine"
+    },
+    {
+      "id": 367009842,
+      "src": "ed33a4b2cc4d",
+      "ja": "向こうを見る",
+      "status": "Machine"
+    },
+    {
+      "id": 367009843,
+      "src": "0e6f015f9847",
+      "ja": "のぞく",
+      "status": "Machine"
+    },
+    {
+      "id": 367009844,
+      "src": "841c9190792c",
+      "ja": "下を見る",
+      "status": "Machine"
+    },
+    {
+      "id": 367009845,
+      "src": "6ecc3df6bffd",
+      "ja": "動かす",
+      "status": "Machine"
+    },
+    {
+      "id": 367009846,
+      "src": "ed077f3d8125",
+      "ja": "開ける",
+      "status": "Machine"
+    },
+    {
+      "id": 367009847,
+      "src": "987da7150a9d",
+      "ja": "拾う",
+      "status": "Machine"
+    },
+    {
+      "id": 367009848,
+      "src": "b66d044181a0",
+      "ja": "引く",
+      "status": "Machine"
+    },
+    {
+      "id": 367009849,
+      "src": "f1bb5ec2a980",
+      "ja": "殴る",
+      "status": "Machine"
+    },
+    {
+      "id": 367009850,
+      "src": "731ce7ed8089",
+      "ja": "押す",
+      "status": "Machine"
+    },
+    {
+      "id": 367009851,
+      "src": "07442bf5d909",
+      "ja": "こじ開ける",
+      "status": "Machine"
+    },
+    {
+      "id": 367009852,
+      "src": "c3812fc4acb8",
+      "ja": "外す",
+      "status": "Machine"
+    },
+    {
+      "id": 367009853,
+      "src": "49134cae0f3c",
+      "ja": "走っていく",
+      "status": "Machine"
+    },
+    {
+      "id": 367009854,
+      "src": "49c266baaaa7",
+      "ja": "探る",
+      "status": "Machine"
+    },
+    {
+      "id": 367009855,
+      "src": "c2a6ed6cdb9b",
+      "ja": "揺する",
+      "status": "Machine"
+    },
+    {
+      "id": 367009856,
+      "src": "370b1416608d",
+      "ja": "撃つ",
+      "status": "Machine"
+    },
+    {
+      "id": 367009857,
+      "src": "289a9c9cffb7",
+      "ja": "刺す",
+      "status": "Machine"
+    },
+    {
+      "id": 367009858,
+      "src": "95f9e19b2bf6",
+      "ja": "踏みつける",
+      "status": "Machine"
+    },
+    {
+      "id": 367009859,
+      "src": "5ffab3969fe4",
+      "ja": "スイッチを入れる",
+      "status": "Machine"
+    },
+    {
+      "id": 367009860,
+      "src": "8b862ba45dce",
+      "ja": "取る",
+      "status": "Machine"
+    },
+    {
+      "id": 367009861,
+      "src": "385d3427abad",
+      "ja": "話す",
+      "status": "Machine"
+    },
+    {
+      "id": 367009862,
+      "src": "b823d5f9d1ce",
+      "ja": "回す",
+      "status": "Machine"
+    },
+    {
+      "id": 367009863,
+      "src": "c78054582e89",
+      "ja": "投げる",
+      "status": "Machine"
+    },
+    {
+      "id": 367009864,
+      "src": "4ac709aa58bc",
+      "ja": "鍵を開ける",
+      "status": "Machine"
+    },
+    {
+      "id": 367009865,
+      "src": "c36d819e7bc6",
+      "ja": "使う",
+      "status": "Machine"
+    },
+    {
+      "id": 367009866,
+      "src": "5d2cf954e7a0",
+      "ja": "歩いていく",
+      "status": "Machine"
+    },
+    {
+      "id": 367009872,
+      "src": "143b270a3260",
+      "ja": "クリア済み",
+      "status": "Machine"
+    },
+    {
+      "id": 367009873,
+      "src": "c7f937836f5d",
+      "ja": "選ぶ",
+      "status": "Machine"
+    },
+    {
+      "id": 367009874,
+      "src": "dc380888c4e2",
+      "ja": "読み込み中",
+      "status": "Machine"
+    },
+    {
+      "id": 367009876,
+      "src": "f6b37c1b13f5",
+      "ja": "^imageScale:0.9^\u003Cui_notification_facebuttonDown.d3dtx:-12\u003E 選択 \u003Cui_notification_facebuttonRight.d3dtx:-12\u003E キャンセル \u003Cui_notification_facebuttonUp.d3dtx:-12\u003E すべてクリア \u003Cui_notification_facebuttonLeft.d3dtx:-12\u003E アイテムを外す  ^imageScale:1^\u003Cui_notification_shoulderButtonLeft.d3dtx:-12\u003E \u003Cui_notification_shoulderButtonRight.d3dtx:-12\u003E レシピを表示",
+      "status": "Machine"
+    },
+    {
+      "id": 367009878,
+      "src": "91fa1c5bf519",
+      "ja": "ルームの人数：",
+      "status": "Machine"
+    },
+    {
+      "id": 374104065,
+      "src": "322a5b9cf67c",
+      "ja": "あなたは\n^glyphScale:1.75^死んだ",
+      "status": "Machine"
+    },
+    {
+      "id": 374104066,
+      "src": "77a852cfc873",
+      "ja": "クリックして続ける",
+      "status": "Machine"
+    },
+    {
+      "id": 374104067,
+      "src": "2ce4b891ef96",
+      "ja": "タップして続ける",
+      "status": "Machine"
+    },
+    {
+      "id": 374104070,
+      "src": "03c2d97e3299",
+      "ja": "^shadowHeight:0^\u003Cui_death_facebuttonDown.d3dtx:-15\u003E^^を押して続ける",
+      "status": "Machine"
+    },
+    {
+      "id": 374104071,
+      "src": "7a573e60c57c",
+      "ja": "^shadowHeight:0^\u003Cui_death_facebuttonRight.d3dtx:-8\u003E^^を押して続ける",
+      "status": "Machine"
+    },
+    {
+      "id": 374104072,
+      "src": "9f5b2cb1165f",
+      "ja": "エピソード1『深みにはまって』をプレイ中",
+      "status": "Machine"
+    },
+    {
+      "id": 374104073,
+      "src": "1d7474f47085",
+      "ja": "エピソード2『逃げ場はない』をプレイ中",
+      "status": "Machine"
+    },
+    {
+      "id": 374104074,
+      "src": "9ea8597bddba",
+      "ja": "エピソード3『受けるべき報い』をプレイ中",
+      "status": "Machine"
+    },
+    {
+      "id": 374104075,
+      "src": "82cc3c96cd97",
+      "ja": "OKを押して続ける",
+      "status": "Machine"
+    },
+    {
+      "id": 374104076,
+      "src": "ef23d96d4670",
+      "ja": "5を押して戻る",
+      "status": "Machine"
+    },
+    {
+      "id": 374104077,
+      "src": "140a20c3ed04",
+      "ja": "上を押し続けて移動",
+      "status": "Machine"
+    },
+    {
+      "id": 374104078,
+      "src": "c9e036f746a3",
+      "ja": "下を押し続けて移動",
+      "status": "Machine"
+    },
+    {
+      "id": 374104079,
+      "src": "a2082dee5178",
+      "ja": "右を押し続けて移動",
+      "status": "Machine"
+    },
+    {
+      "id": 374104080,
+      "src": "bf92cf26d92d",
+      "ja": "左を押し続けて移動",
+      "status": "Machine"
+    }
+  ]
+}

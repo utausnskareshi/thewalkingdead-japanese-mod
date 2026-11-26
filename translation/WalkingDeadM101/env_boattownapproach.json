@@ -1,0 +1,781 @@
+{
+  "schema": 1,
+  "set": "WalkingDeadM101",
+  "landb": "env_boattownapproach_english.landb",
+  "entries": [
+    {
+      "id": 373383574,
+      "src": "104344544cf5",
+      "ja": "{body-sit}{AngryA}何もしゃべらないで、グレッグ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373383580,
+      "src": "489fb53a4999",
+      "ja": "気をつけて。",
+      "status": "Machine"
+    },
+    {
+      "id": 373383591,
+      "src": "9291fd20314b",
+      "ja": "ミショーン。",
+      "status": "Machine"
+    },
+    {
+      "id": 373383592,
+      "src": "df02f41c578d",
+      "ja": "くたばれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373383593,
+      "src": "a005ac41bd90",
+      "ja": "そっちが先だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373383594,
+      "src": "d734ccc635ba",
+      "ja": "{body-SitBoatBound}{NeutralB}名前はミショーン。",
+      "status": "Machine"
+    },
+    {
+      "id": 373383596,
+      "src": "5a6cdf0e0f97",
+      "ja": "{body-SitBoatBound}{AngryB}くたばれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373383598,
+      "src": "807dce4e5bb4",
+      "ja": "{SternB}そっちが先だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373383599,
+      "src": "01a104fb4726",
+      "ja": "おっと、礼儀を忘れてたな。俺はランダルだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373383604,
+      "src": "4993165bb73e",
+      "ja": "腕は確かだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373383605,
+      "src": "bfd96710aeb3",
+      "ja": "マチェーテは使い慣れてない。",
+      "status": "Machine"
+    },
+    {
+      "id": 373383606,
+      "src": "c95e0c9442ef",
+      "ja": "見せてやる。",
+      "status": "Machine"
+    },
+    {
+      "id": 373383611,
+      "src": "7f4c8caf1400",
+      "ja": "{body-SitBoatBound}{LookAt-Randall}{SchemeB}ほどいてくれたら、{SternC}見せてやる。",
+      "status": "Machine"
+    },
+    {
+      "id": 373383663,
+      "src": "1e6cd96a759f",
+      "ja": "{body-sitBoatMachete}{SmugA}おっと！\u3000痛いところを突いちまったか。気にすんな。俺もお前とそっくりなんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373383705,
+      "src": "8b8dc4b1769f",
+      "ja": "{body-sitBoat}{HappyA}いいんだぜ、言ってみな。",
+      "status": "Machine"
+    },
+    {
+      "id": 373383706,
+      "src": "cfe2f03c3c28",
+      "ja": "{SternA}ただの世間話さ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373383709,
+      "src": "899f21e343f5",
+      "ja": "{body-SitBoatBound}{SternC}腕は確かだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373383719,
+      "src": "1a0cf48b5643",
+      "ja": "{HappyA}この刃、よく手入れしてあるじゃねえか。",
+      "status": "Machine"
+    },
+    {
+      "id": 373383720,
+      "src": "a07b043c78f8",
+      "ja": "{body-sitBoatMachete}{ThinkingB}切れ味も申し分ねえ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373383786,
+      "src": "31a97ed1aa5b",
+      "ja": "{SchemeA}ミショーン。",
+      "status": "Machine"
+    },
+    {
+      "id": 373383812,
+      "src": "df9885558848",
+      "ja": "話は私がする。",
+      "status": "Machine"
+    },
+    {
+      "id": 373383816,
+      "src": "45afc8ebc0d3",
+      "ja": "{body-sitBoat}{SmugA}ランダルだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373383819,
+      "src": "9713fef095c5",
+      "ja": "{body-sitBoat}{Intensity-Low}{SlyA}「くたばれ」ね。{SternA}ひらがなで書くのか？\u3000カタカナか？",
+      "status": "Machine"
+    },
+    {
+      "id": 373383820,
+      "src": "899557a30069",
+      "ja": "{ThinkingA}ああ、いいさ。言わなくていい。{AngryB}お前のことは「泥棒」って呼んでやるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373383826,
+      "src": "de4278cc05ef",
+      "ja": "{body-sitBoatMachete}{LookAt-Michonne}{SmugA}だろうな。",
+      "status": "Machine"
+    },
+    {
+      "id": 373383827,
+      "src": "bf290860e9cf",
+      "ja": "{SternB}こういう得物を使うなら、{AngryA}相手の懐に入るのも、{SlyA}血を浴びるのも平気じゃなきゃな。",
+      "status": "Machine"
+    },
+    {
+      "id": 373383833,
+      "src": "bf290860e9cf",
+      "ja": "{SternB}こういう得物を使うなら、{AngryA}相手の懐に入るのも、{SlyA}血を浴びるのも平気じゃなきゃな。",
+      "status": "Machine"
+    },
+    {
+      "id": 373383834,
+      "src": "de4278cc05ef",
+      "ja": "{body-sitBoatMachete}{LookAt-Michonne}{SmugA}だろうな。",
+      "status": "Machine"
+    },
+    {
+      "id": 373383835,
+      "src": "bf290860e9cf",
+      "ja": "{SternB}こういう得物を使うなら、{AngryA}相手の懐に入るのも、{SlyA}血を浴びるのも平気じゃなきゃな。",
+      "status": "Machine"
+    },
+    {
+      "id": 373383858,
+      "src": "bdce735bd5e2",
+      "ja": "{body-sitBoatMachete}{LookAt-Michonne}{HappyA}恥ずかしいことじゃねえさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373383880,
+      "src": "4ac96febcbeb",
+      "ja": "引っ込んでろ、クソ野郎。",
+      "status": "Machine"
+    },
+    {
+      "id": 373383896,
+      "src": "24485b3136c0",
+      "ja": "{body-SitBoatBound}{Intensity-High}{AngryC}くたばれ。{Intensity-Medium}",
+      "status": "Machine"
+    },
+    {
+      "id": 373383899,
+      "src": "1e6cd96a759f",
+      "ja": "{body-sitBoatMachete}{SmugA}おっと！\u3000痛いところを突いちまったか。気にすんな。俺もお前とそっくりなんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373383900,
+      "src": "54af24a230ff",
+      "ja": "{body-sitBoatMachete}{SmugA}ほらな、俺とお前は似た者同士なんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373383929,
+      "src": "16c555c4e051",
+      "ja": "いい場所だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373383930,
+      "src": "c9406632e5b2",
+      "ja": "クソみたいな場所だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373383931,
+      "src": "3137937b8dda",
+      "ja": "ここに来たことはない。",
+      "status": "Machine"
+    },
+    {
+      "id": 373383933,
+      "src": "16f682a252cd",
+      "ja": "{AngryA}そういうのはノーマに言いな。",
+      "status": "Machine"
+    },
+    {
+      "id": 373383939,
+      "src": "471407a1a1f2",
+      "ja": "{body-SitBoatBound}{AngryA}クソみたいな場所だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373383943,
+      "src": "b16ed49819b0",
+      "ja": "{body-sitBoatMachete}{ThinkingA}見ろよ。{body-A}{SmugA}着いたぜ。{HappyA}モンローだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373383953,
+      "src": "0805297055f8",
+      "ja": "{ShockA}お前らが盗んだ相手は、ここの連中だ。{SternA}見てのとおり、{WorryA}誰にも余裕なんかありゃしねえ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373383954,
+      "src": "a54ebb14090b",
+      "ja": "{SternA}ちょっとは{SternB}良心が痛むか？",
+      "status": "Machine"
+    },
+    {
+      "id": 373383980,
+      "src": "9c1c40e95d73",
+      "ja": "{AngryB}お前に話しかけたか？",
+      "status": "Machine"
+    },
+    {
+      "id": 373383981,
+      "src": "960f0ca5c94b",
+      "ja": "{body-sitDinghy}{FearA}まあ、話の通じる奴には見えないけどな……",
+      "status": "Machine"
+    },
+    {
+      "id": 373383982,
+      "src": "bf1ced8d52fa",
+      "ja": "{ThinkingA}でも、試してみる価値はあるかもしれない。",
+      "status": "Machine"
+    },
+    {
+      "id": 373383983,
+      "src": "a39d4662ce0b",
+      "ja": "{body-A}{SternA}よし。",
+      "status": "Machine"
+    },
+    {
+      "id": 373383991,
+      "src": "23f7479b1ea4",
+      "ja": "{SmugA}見りゃわかる。",
+      "status": "Machine"
+    },
+    {
+      "id": 373384008,
+      "src": "b13f8ce6b43f",
+      "ja": "{body-X}{SternB}俺の姉貴さ。ここを仕切ってる。",
+      "status": "Machine"
+    },
+    {
+      "id": 373384009,
+      "src": "fbcb7c883717",
+      "ja": "{SmugA}お前らに会えて、さぞ大喜びするだろうよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373384094,
+      "src": "4aeca744b3cf",
+      "ja": "{body-sit}{FearA}{LookAt-Michonne}あいつ、俺となら話すかもしれない。うまく説得できるかも。",
+      "status": "Machine"
+    },
+    {
+      "id": 373384095,
+      "src": "494d9a47ce21",
+      "ja": "このクソ野郎とは話にならない。",
+      "status": "Machine"
+    },
+    {
+      "id": 373384097,
+      "src": "4cba668a36ce",
+      "ja": "このクソ野郎とは話にならないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373384099,
+      "src": "0b711e6208ac",
+      "ja": "話は私に任せて。",
+      "status": "Machine"
+    },
+    {
+      "id": 373384144,
+      "src": "fe6ea7d4a699",
+      "ja": "ノーマの奴、お前らでさぞ楽しむだろうよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373384152,
+      "src": "d46729974938",
+      "ja": "{HappyA}全部ノーマの発案さ……物を組み上げる才能があるんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373384153,
+      "src": "628d2ad56cb6",
+      "ja": "{body-sit}{FearA}なあ、きっと話はつけられるよ。{FearB}ちょっとだけでも――",
+      "status": "Machine"
+    },
+    {
+      "id": 373384170,
+      "src": "da7c2f323c61",
+      "ja": "ノーマの機嫌がいいように祈っとけ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373384171,
+      "src": "5688afcc0757",
+      "ja": "{AngryB}そいつの言うとおりにしとけ、小僧。{SternB}泥棒には我慢ならねえんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373384172,
+      "src": "34c8eca8bdcb",
+      "ja": "口に気をつけな、小娘。もう十分、深みにはまってるんだからよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373384173,
+      "src": "98df44f79fe2",
+      "ja": "いや、どいつも問題ない。",
+      "status": "Machine"
+    },
+    {
+      "id": 373384174,
+      "src": "e49caa889818",
+      "ja": "その武器、あとで返してもらわないと困るんだがな。",
+      "status": "Machine"
+    },
+    {
+      "id": 373384175,
+      "src": "1cb27ab10d15",
+      "ja": "心配すんな、返してやるよ。この件が全部片づいたらな。",
+      "status": "Machine"
+    },
+    {
+      "id": 373384176,
+      "src": "b9104b41ee92",
+      "ja": "嘘つけ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373384177,
+      "src": "6acd3eebe032",
+      "ja": "どれどれ……水筒が二つ、ライター、ポケットナイフ……マチェーテ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373384179,
+      "src": "db79bf4d644e",
+      "ja": "噛み傷は？\u3000発疹は？\u3000咳は？",
+      "status": "Machine"
+    },
+    {
+      "id": 373384181,
+      "src": "398ef2f47624",
+      "ja": "{SternA}私たちはここに来たことがない。",
+      "status": "Machine"
+    },
+    {
+      "id": 373384190,
+      "src": "38e9cb62379a",
+      "ja": "仕切ってるのが姉貴でよかったな。",
+      "status": "Machine"
+    },
+    {
+      "id": 373384191,
+      "src": "024d8aea0dfa",
+      "ja": "俺の好きにしていいなら、お前らなんか船から放り出してるところだ。後ろ手に縛られたまま、どれだけ泳げるか見ものだぜ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373384192,
+      "src": "f9c8e4cd9a4d",
+      "ja": "だが、ノーマにはノーマのやり方があるんでな。",
+      "status": "Machine"
+    },
+    {
+      "id": 373384216,
+      "src": "3e209d0ea0e7",
+      "ja": "気をつけて。いい？",
+      "status": "Machine"
+    },
+    {
+      "id": 373384222,
+      "src": "d48960ac53c3",
+      "ja": "引っ込んでたほうが身のためだ、クソ野郎。",
+      "status": "Machine"
+    },
+    {
+      "id": 373384225,
+      "src": "b27ea56fc68a",
+      "ja": "［顔につばを吐く］",
+      "status": "Machine"
+    },
+    {
+      "id": 373384231,
+      "src": "fe43fa1e9747",
+      "ja": "{body-sitBoatMachete}{SmugA}おっと！\u3000痛いところを突いちまったな。気にすんな。俺もお前とそっくりなんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373384521,
+      "src": "908212c6d017",
+      "ja": "ああ、そのとおりだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373384613,
+      "src": "f905ac8a3a03",
+      "ja": "さてと……",
+      "status": "Machine"
+    },
+    {
+      "id": 373384614,
+      "src": "4c6567c67e08",
+      "ja": "{AngryA}そのとおり。私にはもう、失うものなんか何もない。",
+      "status": "Machine"
+    },
+    {
+      "id": 373384618,
+      "src": "760465e18e3c",
+      "ja": "{HappyA}誰にだって怖いものはある。{SternA}ないなんて言う奴は、自分に嘘をついてるだけさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373384619,
+      "src": "fd7c9812bda4",
+      "ja": "{SternA}つまり、怖いものなんか何もないってこと。",
+      "status": "Machine"
+    },
+    {
+      "id": 373384680,
+      "src": "1739c4309ca6",
+      "ja": "あんたの物は盗んでない。",
+      "status": "Machine"
+    },
+    {
+      "id": 373384683,
+      "src": "97196e19ae5e",
+      "ja": "この子に聞いて。",
+      "status": "Machine"
+    },
+    {
+      "id": 373384686,
+      "src": "071123e7f746",
+      "ja": "あんたの物なんか、何一つ盗んでない。",
+      "status": "Machine"
+    },
+    {
+      "id": 373384689,
+      "src": "3d63c7aaff62",
+      "ja": "話を聞くなら、この子のほうだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373384690,
+      "src": "ccdfb102620e",
+      "ja": "なら、何も心配いらねえな。",
+      "status": "Machine"
+    },
+    {
+      "id": 373384691,
+      "src": "6d45c3d2d2ef",
+      "ja": "だが、お前のほうがずっと面白えんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373384697,
+      "src": "b00db1929dcb",
+      "ja": "{SternA}盗んだ相手は、俺たちだけじゃねえだろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373384714,
+      "src": "972995b4ce5e",
+      "ja": "何だと？",
+      "status": "Machine"
+    },
+    {
+      "id": 373384715,
+      "src": "226b1d9c03fa",
+      "ja": "いいかげん黙りなよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373384717,
+      "src": "7bca4370d3e2",
+      "ja": "ああ、いいさ。言わなくていい。知りたいことは、もう全部わかってる。",
+      "status": "Machine"
+    },
+    {
+      "id": 373384720,
+      "src": "7bca4370d3e2",
+      "ja": "ああ、いいさ。言わなくていい。知りたいことは、もう全部わかってる。",
+      "status": "Machine"
+    },
+    {
+      "id": 373384721,
+      "src": "4e83cf4491a6",
+      "ja": "お前に話してたんじゃねえ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373384735,
+      "src": "7491bc73b7e8",
+      "ja": "さて、その、ごあいさつも済んだことだし……",
+      "status": "Machine"
+    },
+    {
+      "id": 373384738,
+      "src": "31b05b6eed71",
+      "ja": "{AngryA}マチェーテは、あまり得意じゃない。",
+      "status": "Machine"
+    },
+    {
+      "id": 373384739,
+      "src": "36bbc98a916e",
+      "ja": "……どいつも死人を連れてるもんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373384740,
+      "src": "9ae956f9098f",
+      "ja": "姉妹が二人、とか？",
+      "status": "Machine"
+    },
+    {
+      "id": 373384741,
+      "src": "affdbdbd1773",
+      "ja": "まさか、子どもじゃねえよな……お前に？",
+      "status": "Machine"
+    },
+    {
+      "id": 373384742,
+      "src": "03cc0064d054",
+      "ja": "おいおい、夢にも思わなかったぜ。じゃあお前……もう失うものなんか何もねえってわけだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373384743,
+      "src": "bd6be31e66b2",
+      "ja": "おふくろか？\u3000親父か？",
+      "status": "Machine"
+    },
+    {
+      "id": 373384744,
+      "src": "803e2ff7d34d",
+      "ja": "なあ、生きてる奴を見つけるとな……",
+      "status": "Machine"
+    },
+    {
+      "id": 373384745,
+      "src": "e51c3a3677b4",
+      "ja": "お前の場合は、誰なんだろうな？",
+      "status": "Machine"
+    },
+    {
+      "id": 373384747,
+      "src": "9aafc824d1db",
+      "ja": "道理で、すかした顔してやがるわけだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373384748,
+      "src": "bdd50af60127",
+      "ja": "落ち込んでたら、やってられねえもんな。",
+      "status": "Machine"
+    },
+    {
+      "id": 373384749,
+      "src": "c61e23721913",
+      "ja": "だがまあ、誰だって誰かを失うもんさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373384756,
+      "src": "35cb64fc9a29",
+      "ja": "お前が一言言えば、俺が――",
+      "status": "Machine"
+    },
+    {
+      "id": 373384757,
+      "src": "2c9a16a10e63",
+      "ja": "おい、おしゃべりはそこまでだ。口をきいていいのは、話しかけられたときだけだ。わかったか？",
+      "status": "Machine"
+    },
+    {
+      "id": 373384758,
+      "src": "320fe80ebe8d",
+      "ja": "さて、それが片づいたところで……",
+      "status": "Machine"
+    },
+    {
+      "id": 373384759,
+      "src": "8458dcfac567",
+      "ja": "お前らのやったことについて話そうか。",
+      "status": "Machine"
+    },
+    {
+      "id": 373384760,
+      "src": "8458dcfac567",
+      "ja": "お前らのやったことについて話そうか。",
+      "status": "Machine"
+    },
+    {
+      "id": 373384761,
+      "src": "bd4926f52da3",
+      "ja": "あんたたちからは何も盗ってない！",
+      "status": "Machine"
+    },
+    {
+      "id": 373384762,
+      "src": "f0c8f21a5efe",
+      "ja": "俺が話してんのは、お前のお仲間のほうだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373384763,
+      "src": "2a08d3b2f2ae",
+      "ja": "その口を、閉じてろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373384765,
+      "src": "18c932cb42cf",
+      "ja": "あのかばんは見つけただけだよ。盗ったのは、たぶんこの女――",
+      "status": "Machine"
+    },
+    {
+      "id": 373384775,
+      "src": "186258942f66",
+      "ja": "もう物は戻った。",
+      "status": "Machine"
+    },
+    {
+      "id": 373384776,
+      "src": "ea3f893fa0fb",
+      "ja": "そうはいかねえ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373384777,
+      "src": "08623772b3a1",
+      "ja": "いい？\u3000かばんは戻ったんだ。これで話は済んだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373384781,
+      "src": "2b9bc679eb9a",
+      "ja": "別に……",
+      "status": "Machine"
+    },
+    {
+      "id": 373384797,
+      "src": "a5e7fdb8f79b",
+      "ja": "私たちじゃない！",
+      "status": "Machine"
+    },
+    {
+      "id": 373384804,
+      "src": "1a7991770ed3",
+      "ja": "前に来たときは、ろくに見てねえだろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373384805,
+      "src": "eb06da34b53a",
+      "ja": "盗むのに忙しくて、俺たちのささやかな共同体を眺める暇もなかったろうからな。",
+      "status": "Machine"
+    },
+    {
+      "id": 373384807,
+      "src": "920c04c3954e",
+      "ja": "あいつらのことなんか、考えもしなかったんだろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373384808,
+      "src": "d171ab7a2aa8",
+      "ja": "お前らが食い物にした連中のことをよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373384810,
+      "src": "dbffc55fc1f0",
+      "ja": "いいマチェーテだな。さっきはウォーカーどもをうまく片づけてたが、ちゃんとやり返してくる相手にはどうかな？",
+      "status": "Machine"
+    },
+    {
+      "id": 373384811,
+      "src": "51bbc5f2c2b0",
+      "ja": "人がいる。明かりも。ちゃんとした共同体みたいだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373384813,
+      "src": "2ce454c54bfd",
+      "ja": "お前だ。お前から始めるとしよう。名前は？",
+      "status": "Machine"
+    },
+    {
+      "id": 373384814,
+      "src": "2c9a16a10e63",
+      "ja": "おい、おしゃべりはそこまでだ。口をきいていいのは、話しかけられたときだけだ。わかったか？",
+      "status": "Machine"
+    },
+    {
+      "id": 373384815,
+      "src": "2c9a16a10e63",
+      "ja": "おい、おしゃべりはそこまでだ。口をきいていいのは、話しかけられたときだけだ。わかったか？",
+      "status": "Machine"
+    },
+    {
+      "id": 373384817,
+      "src": "2c9a16a10e63",
+      "ja": "おい、おしゃべりはそこまでだ。口をきいていいのは、話しかけられたときだけだ。わかったか？",
+      "status": "Machine"
+    },
+    {
+      "id": 373384818,
+      "src": "de4278cc05ef",
+      "ja": "{body-sitBoatMachete}{LookAt-Michonne}{SmugA}だろうな。",
+      "status": "Machine"
+    },
+    {
+      "id": 373384819,
+      "src": "bdce735bd5e2",
+      "ja": "{body-sitBoatMachete}{LookAt-Michonne}{HappyA}恥ずかしいことじゃねえさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373384820,
+      "src": "bdce735bd5e2",
+      "ja": "{body-sitBoatMachete}{LookAt-Michonne}{HappyA}恥ずかしいことじゃねえさ。",
+      "status": "Machine"
+    }
+  ]
+}

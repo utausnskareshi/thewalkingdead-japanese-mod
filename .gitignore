@@ -1,0 +1,28 @@
+# ゲームから取り出したデータ・作業用のファイル（著作物のため、コミット・公開しない）
+work/
+
+# ゲーム由来のデータの形式は、work/ の外に書き出しても入らないよう拡張子でも除く
+# （landb（台詞）・アーカイブ・フォント・テクスチャ・resdesc（セットの定義））
+*.landb
+*.ttarch
+*.ttarch2
+*.font
+*.d3dtx
+_resdesc_50_*.lua
+
+# 配布物・ビルドの成果物
+dist/
+build/
+
+# .NET / Visual Studio
+bin/
+obj/
+.vs/
+*.user
+*.suo
+TestResults/
+*.binlog
+
+# ログ・一時ファイル
+*.log
+*.tmp

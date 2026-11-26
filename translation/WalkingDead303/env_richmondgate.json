@@ -1,0 +1,523 @@
+{
+  "schema": 1,
+  "set": "WalkingDead303",
+  "landb": "env_richmondgate_english.landb",
+  "entries": [
+    {
+      "id": 371396758,
+      "src": "fb2507b8fbad",
+      "ja": "すまない、デヴィッド……",
+      "status": "Machine"
+    },
+    {
+      "id": 371397335,
+      "src": "3def3d9c3e23",
+      "ja": "{ShockC}{FaceAccent}ハビ！\u3000本当にお前なのか？",
+      "status": "Machine"
+    },
+    {
+      "id": 371397337,
+      "src": "54f4b852e470",
+      "ja": "{HappyB}いつかお前を見つけられると、ずっと願ってた。{ShockA}",
+      "status": "Machine"
+    },
+    {
+      "id": 371397338,
+      "src": "43d32fd8d10b",
+      "ja": "{ShockB}お、俺は……{FaceAccent}死んだと思ってたよ、兄貴。{ThinkA}とっくに{ShockA}{FaceAccent}死んでるんだと――{FaceAccent}もうずっと前に。",
+      "status": "Machine"
+    },
+    {
+      "id": 371397340,
+      "src": "f399e765ca88",
+      "ja": "{HappyA}あいにくだったな。",
+      "status": "Machine"
+    },
+    {
+      "id": 371397341,
+      "src": "57fa37fa95f6",
+      "ja": "{HappyB}{FaceAccent}ああ、あんたの顔が見られて、どんなにうれしいか！",
+      "status": "Machine"
+    },
+    {
+      "id": 371397342,
+      "src": "d8d84741a86d",
+      "ja": "{HappyA}いや、俺にもかなりよくわかるさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371397344,
+      "src": "22a229a7aa5b",
+      "ja": "{ShockB}クソッ、信じられない……{ThinkA}ほ、本当に{FaceAccent}{ShockA}あんただ！",
+      "status": "Machine"
+    },
+    {
+      "id": 371397346,
+      "src": "8860d81d1fd6",
+      "ja": "本当に会えるとは思ってなかった。{ThinkA}これだけ時間がたったらな。",
+      "status": "Machine"
+    },
+    {
+      "id": 371397350,
+      "src": "33d2971c8613",
+      "ja": "{AngryA}おい、{SternA}武器を下ろせ！\u3000{AngryB}俺の家族だ！",
+      "status": "Machine"
+    },
+    {
+      "id": 371397353,
+      "src": "95c60041959d",
+      "ja": "{SadB}生きてるってわかってた。{HappyC}わかってたんだ！",
+      "status": "Machine"
+    },
+    {
+      "id": 371397354,
+      "src": "506a9d4a5c7c",
+      "ja": "{ShockB}{FaceAccent}なんてこった――{WorryB}ケイト！",
+      "status": "Machine"
+    },
+    {
+      "id": 371397355,
+      "src": "45139d76c3b1",
+      "ja": "{PainB}デヴィッド？",
+      "status": "Machine"
+    },
+    {
+      "id": 371397357,
+      "src": "c17973771839",
+      "ja": "{FearB}ここにいるぞ。{WorryB}すぐそばにいる。",
+      "status": "Machine"
+    },
+    {
+      "id": 371397358,
+      "src": "2f838e962434",
+      "ja": "{SternA}撃たれたんだ。{AngryA}弾は取り出したけど、{FaceAccent}まだ血が止まらない。",
+      "status": "Machine"
+    },
+    {
+      "id": 371397369,
+      "src": "92af12519252",
+      "ja": "{FearA}待って。俺も一緒に行く！",
+      "status": "Machine"
+    },
+    {
+      "id": 371397370,
+      "src": "7bb37b0d1a83",
+      "ja": "{SternA}悪いけど――ほかの者はまっすぐ隔離所に行ってもらうよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371397375,
+      "src": "d5d67ecb3acf",
+      "ja": "{SternA}ケイトが病院に行くなら、{AngryA}俺も{FaceAccent}行く。",
+      "status": "Machine"
+    },
+    {
+      "id": 371397376,
+      "src": "885b5352b1c6",
+      "ja": "{AngryA}{FaceAccent}わからないのか？\u3000俺は{FaceAccent}デヴィッドの弟だぞ！",
+      "status": "Machine"
+    },
+    {
+      "id": 371397377,
+      "src": "81a1da53c804",
+      "ja": "{AngryB}俺も{FaceAccent}一緒に病院へ行く。",
+      "status": "Machine"
+    },
+    {
+      "id": 371397378,
+      "src": "52581f56fc73",
+      "ja": "{AngryA}ここには手続きってもんがあるんだよ――守らなきゃならない手続きがね……",
+      "status": "Machine"
+    },
+    {
+      "id": 371397379,
+      "src": "c6bf25638578",
+      "ja": "{AngryA}まだだめだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371397380,
+      "src": "6dfd92e1a46f",
+      "ja": "{SternA}{FaceAccent}まずは隔離所だ――{ThinkA}話はそれからだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371397382,
+      "src": "e2d31a504015",
+      "ja": "新入りは全員、噛み傷がないか調べることになってる。",
+      "status": "Machine"
+    },
+    {
+      "id": 371397384,
+      "src": "6d3345c5727c",
+      "ja": "{SternA}その二人は、うちの医者が診るよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371397385,
+      "src": "1bccb7b5c531",
+      "ja": "{ThinkA}でも、ほかの者はあたしと一緒に隔離所に来てもらうよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371397386,
+      "src": "24f93f002392",
+      "ja": "{SternA}みんなの安全を守るためさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371397387,
+      "src": "5bdc525d4680",
+      "ja": "{DisgustA}{FaceAccent}わかったよ。{SadA}さっさと{FaceAccent}済ませよう。",
+      "status": "Machine"
+    },
+    {
+      "id": 371397388,
+      "src": "4e8dde703310",
+      "ja": "{DisgustA}あたしの仕事を{FaceAccent}増やさないでくれる？\u3000{AngryA}{FaceAccent}お友達の言うとおりにしな。",
+      "status": "Machine"
+    },
+    {
+      "id": 371397389,
+      "src": "8eeb3d852b1a",
+      "ja": "デヴィッド！",
+      "status": "Machine"
+    },
+    {
+      "id": 371397390,
+      "src": "69f3afa56abb",
+      "ja": "ゲイブ！",
+      "status": "Machine"
+    },
+    {
+      "id": 371397391,
+      "src": "be15cdd7c31c",
+      "ja": "すぐに行く。",
+      "status": "Machine"
+    },
+    {
+      "id": 371397392,
+      "src": "0fa09e636822",
+      "ja": "{ThinkA}{FaceAccent}たとえデヴィッドの身内でもね。",
+      "status": "Machine"
+    },
+    {
+      "id": 371397393,
+      "src": "024480ce804c",
+      "ja": "{DisgustA}{FaceAccent}ほら、来な。ほかのみんなもそうしてきたんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371397397,
+      "src": "6d6f83efb632",
+      "ja": "行くよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371397398,
+      "src": "1af05d1036fa",
+      "ja": "{DisgustA}ったく、ふざけやがって。",
+      "status": "Machine"
+    },
+    {
+      "id": 371397399,
+      "src": "548c64cdc49b",
+      "ja": "{FearA}{FaceAccent}おい！\u3000{FaceAccent}デヴィッド！",
+      "status": "Machine"
+    },
+    {
+      "id": 371397400,
+      "src": "0f0b4a9fd084",
+      "ja": "{FearA}す、すぐに{FaceAccent}行くからな！",
+      "status": "Machine"
+    },
+    {
+      "id": 371397401,
+      "src": "ab3f473e6a59",
+      "ja": "{FearA}ゲイブ！\u3000{FaceAccent}ちょっと待て！",
+      "status": "Machine"
+    },
+    {
+      "id": 371397402,
+      "src": "294cf153274d",
+      "ja": "{AngryB}さっさと来な！",
+      "status": "Machine"
+    },
+    {
+      "id": 371397404,
+      "src": "9a48f5ce335f",
+      "ja": "{SternA}{FaceAccent}早く来れば、それだけ{FaceAccent}早く済むんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371397405,
+      "src": "1281cd688e79",
+      "ja": "{ShockB}父さん？",
+      "status": "Machine"
+    },
+    {
+      "id": 371397410,
+      "src": "190b5e8a3f71",
+      "ja": "{DisgustA}何のためにだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 371397420,
+      "src": "e971215bb86e",
+      "ja": "{AngryC}クソッ、なんでケイトが{FaceAccent}地べたに転がってるんだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 371397421,
+      "src": "fd6c5448e0d7",
+      "ja": "{WorryA}うちの医者が助けてくれる。{SternA}俺が必ずそうさせる。",
+      "status": "Machine"
+    },
+    {
+      "id": 371397422,
+      "src": "c6095b65e244",
+      "ja": "中に入ろうとしてたんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371397423,
+      "src": "88e5d7c91db5",
+      "ja": "そんな言い方するな！",
+      "status": "Machine"
+    },
+    {
+      "id": 371397424,
+      "src": "20bf4ba86525",
+      "ja": "{AngryA}{FaceAccent}こいつにひざまずけって言われたんだ。{SadB}ケイトを抱えていられなかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 371397425,
+      "src": "e9ceafdf002c",
+      "ja": "{DisgustA}{FaceAccent}クソッ、何を見せつけたいんだ、{FaceAccent}マックス？",
+      "status": "Machine"
+    },
+    {
+      "id": 371397426,
+      "src": "4ea2360cf983",
+      "ja": "{ThinkA}こいつらはよそ者なんだぜ、デヴィッド！\u3000{WorryA}誰が来たって{FaceAccent}こうしてるだろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371397428,
+      "src": "2be4f9886134",
+      "ja": "{SternB}俺たちは{FaceAccent}信用できるってことを{FaceAccent}見せようとしたんだ。{AngryA}ちゃんと{FaceAccent}命令に従うってことをな。",
+      "status": "Machine"
+    },
+    {
+      "id": 371397429,
+      "src": "5925986c5317",
+      "ja": "{WorryB}{FaceAccent}ケイトを病院に連れていけるなら、何だってする。",
+      "status": "Machine"
+    },
+    {
+      "id": 371397430,
+      "src": "f905ebee7280",
+      "ja": "{DisgustA}{FaceAccent}ケガをした女が、そんなに怖いのか、マックス？",
+      "status": "Machine"
+    },
+    {
+      "id": 371397431,
+      "src": "fd07bb17126d",
+      "ja": "{WorryA}その女じゃねえ。{FaceAccent}{FearA}ほかの連中だ！",
+      "status": "Machine"
+    },
+    {
+      "id": 371397434,
+      "src": "edd244679eba",
+      "ja": "{WorryC}脈がほとんどない。氷みたいにクソ冷てえ！",
+      "status": "Machine"
+    },
+    {
+      "id": 371397436,
+      "src": "bff2e25e9b9b",
+      "ja": "ケイトにさんざん世話になっといて、{FaceAccent}こんな扱いをするのか？",
+      "status": "Machine"
+    },
+    {
+      "id": 371397448,
+      "src": "28917866a44c",
+      "ja": "{SternB}ケイトは中に入れる！",
+      "status": "Machine"
+    },
+    {
+      "id": 371397449,
+      "src": "59d5e81242f8",
+      "ja": "{SternB}だが、まだ{FaceAccent}調べてねえんだぞ！",
+      "status": "Machine"
+    },
+    {
+      "id": 371397451,
+      "src": "ea5136606fbc",
+      "ja": "{AngryB}こんな状態で、{FaceAccent}ここに放っておく気だったのか？",
+      "status": "Machine"
+    },
+    {
+      "id": 371397452,
+      "src": "fb2ab4e05be6",
+      "ja": "{SternB}病院へ連れていく。{AngryB}{FaceAccent}今すぐだ！",
+      "status": "Machine"
+    },
+    {
+      "id": 371397453,
+      "src": "8ddebc681355",
+      "ja": "{ThinkA}ここまでずっと運んできたのか。",
+      "status": "Machine"
+    },
+    {
+      "id": 371397459,
+      "src": "b1249cf9ecf7",
+      "ja": "{AngryB}俺の{FaceAccent}女房なんだぞ、マックス。{DisgustA}死なせたいのか？",
+      "status": "Machine"
+    },
+    {
+      "id": 371397487,
+      "src": "f4ddf9110e9a",
+      "ja": "{SmugA}まったく同感だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371397488,
+      "src": "d4637449e413",
+      "ja": "{SternB}中に入れてくれ。ケイトはもう長くもたない。",
+      "status": "Machine"
+    },
+    {
+      "id": 371397490,
+      "src": "45fd16f4518b",
+      "ja": "{AngryB}一体何があった？",
+      "status": "Machine"
+    },
+    {
+      "id": 371397491,
+      "src": "fcefa568c980",
+      "ja": "{SternB}医者が要るんだ。{FaceAccent}今すぐだ、デヴィッド！",
+      "status": "Machine"
+    },
+    {
+      "id": 371397493,
+      "src": "b12d23893082",
+      "ja": "{AngryB}ふざけるな！\u3000俺の{FaceAccent}女房だぞ！",
+      "status": "Machine"
+    },
+    {
+      "id": 371397494,
+      "src": "2d22e4e33ed1",
+      "ja": "{FearA}お、俺は……知らなかったんだ。{FaceAccent}本当だって！",
+      "status": "Machine"
+    },
+    {
+      "id": 371397495,
+      "src": "37e415ee3c9e",
+      "ja": "{DisgustA}{FaceAccent}お前、どうかしてんのか？",
+      "status": "Machine"
+    },
+    {
+      "id": 371397501,
+      "src": "2116afbee9f9",
+      "ja": "{FearB}違う。そんなこと言ってねえ！",
+      "status": "Machine"
+    },
+    {
+      "id": 371397504,
+      "src": "bc0b3927b542",
+      "ja": "{SadB}ありがとな、ハビ。ここまで連れてきてくれて。",
+      "status": "Machine"
+    },
+    {
+      "id": 371397505,
+      "src": "4eed031d34d2",
+      "ja": "借りができたな、ハビ。ここまで連れてきてくれて。",
+      "status": "Machine"
+    },
+    {
+      "id": 371397506,
+      "src": "a99b0edbb482",
+      "ja": "{AngryA}ハビ。",
+      "status": "Machine"
+    },
+    {
+      "id": 371397507,
+      "src": "f5c87035f3f9",
+      "ja": "{SadA}お前がそう言うならな。",
+      "status": "Machine"
+    },
+    {
+      "id": 371397511,
+      "src": "bc3df66499a9",
+      "ja": "マジかよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 371397512,
+      "src": "f17109d2ea0b",
+      "ja": "ああ、よかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 371397513,
+      "src": "fe839f17fa81",
+      "ja": "死んだと思ってた。",
+      "status": "Machine"
+    },
+    {
+      "id": 371397514,
+      "src": "27f7df19e39b",
+      "ja": "あのクソ野郎にやらされた。",
+      "status": "Machine"
+    },
+    {
+      "id": 371397515,
+      "src": "eb25ff720c8b",
+      "ja": "ケイトから離れない。",
+      "status": "Machine"
+    },
+    {
+      "id": 371397516,
+      "src": "e8a21549aab7",
+      "ja": "さっさと済ませよう。",
+      "status": "Machine"
+    },
+    {
+      "id": 371397517,
+      "src": "deb9667d70c3",
+      "ja": "デヴィッドは俺の兄貴だ！",
+      "status": "Machine"
+    },
+    {
+      "id": 371397518,
+      "src": "b53edf1bb0a7",
+      "ja": "{ThinkA}{FaceAccent}……それと、いくつか質問にも答えてもらうことになってる。",
+      "status": "Machine"
+    },
+    {
+      "id": 371397519,
+      "src": "aaf73061fbaf",
+      "ja": "{AngryB}{FaceAccent}あんたならどうしたってんだ、ええ？",
+      "status": "Machine"
+    },
+    {
+      "id": 371397520,
+      "src": "0eab09d80407",
+      "ja": "あんたの部下に「手を上げろ」って言われたんだ――どうしろってんだ、{FaceAccent}無視しろってのか？",
+      "status": "Machine"
+    },
+    {
+      "id": 371397521,
+      "src": "0c5b94fe7e85",
+      "ja": "{AngryB}あいつらに何をしろと言われたかなんて、{FaceAccent}知ったことか。",
+      "status": "Machine"
+    },
+    {
+      "id": 371397522,
+      "src": "ec556baf5d30",
+      "ja": "どうだか。",
+      "status": "Machine"
+    }
+  ]
+}

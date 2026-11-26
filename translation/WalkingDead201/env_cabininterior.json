@@ -1,0 +1,2713 @@
+{
+  "schema": 1,
+  "set": "WalkingDead201",
+  "landb": "env_cabininterior_english.landb",
+  "entries": [
+    {
+      "id": 358662440,
+      "src": "ee8ffb43f2a0",
+      "ja": "{BODY-HandOnHip}{ThinkingA}あたしたちの{Normal}足並みがそろってないと、{AngryA}自分がクソバカになった気分なんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358662441,
+      "src": "d0df2af33201",
+      "ja": "ちょっと頭を冷やしてくる。",
+      "status": "Machine"
+    },
+    {
+      "id": 358662443,
+      "src": "2462f4a7fa23",
+      "ja": "{SadA}{BODY-HandOnHip}あたしたち家族のことを、{AngryA}一番に考えてほしいんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358662444,
+      "src": "c7a5c453b49e",
+      "ja": "{AngryB}外じゃ、そろってなかったじゃないか！\u3000{AngryA}あの子のことでさ！\u3000{ThinkingA}{BODY-X}あんたが甘い顔をするのを見たんだからね！",
+      "status": "Machine"
+    },
+    {
+      "id": 358662445,
+      "src": "00cdcdb592eb",
+      "ja": "{BODY-sit}{SadA}足並みならそろってるだろ！",
+      "status": "Machine"
+    },
+    {
+      "id": 358662446,
+      "src": "782e19624bfc",
+      "ja": "{SadA}じゃあ、どうしろってんだ、ベック？\u3000{ThinkingA}あの子に鉛玉をぶち込めってか？",
+      "status": "Machine"
+    },
+    {
+      "id": 358662447,
+      "src": "94721501274a",
+      "ja": "{SadA}そればっかり考えてるさ。{ThinkingA}だから、ガタガタ言うんじゃねえよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358662462,
+      "src": "2f4a7b87194e",
+      "ja": "{FearA}どうか、何事もありませんように。{SadC}神様、{SadCX}お願い。{SadC}どうか無事で……",
+      "status": "Machine"
+    },
+    {
+      "id": 358662463,
+      "src": "90fbe2abd9cb",
+      "ja": "{FearB}ちくしょう……",
+      "status": "Machine"
+    },
+    {
+      "id": 358662465,
+      "src": "19195d38b1b9",
+      "ja": "{FearA}どうか無事で、それで……{SadB}それで……あの人の子でありますように。",
+      "status": "Machine"
+    },
+    {
+      "id": 358662466,
+      "src": "2d209e686299",
+      "ja": "{SadC}とにかく、この子を産まなきゃ。{SadCX}それで……ああ、神様。",
+      "status": "Machine"
+    },
+    {
+      "id": 358662468,
+      "src": "2d209e686299",
+      "ja": "{SadC}とにかく、この子を産まなきゃ。{SadCX}それで……ああ、神様。",
+      "status": "Machine"
+    },
+    {
+      "id": 358662469,
+      "src": "90fbe2abd9cb",
+      "ja": "{FearB}ちくしょう……",
+      "status": "Machine"
+    },
+    {
+      "id": 358662472,
+      "src": "19195d38b1b9",
+      "ja": "{FearA}どうか無事で、それで……{SadB}それで……あの人の子でありますように。",
+      "status": "Machine"
+    },
+    {
+      "id": 358662474,
+      "src": "2f4a7b87194e",
+      "ja": "{FearA}どうか、何事もありませんように。{SadC}神様、{SadCX}お願い。{SadC}どうか無事で……",
+      "status": "Machine"
+    },
+    {
+      "id": 358662733,
+      "src": "29af71274d30",
+      "ja": "{thinkinga}この子の具合はどうだ……？",
+      "status": "Machine"
+    },
+    {
+      "id": 358662734,
+      "src": "64ed720fafd2",
+      "ja": "{thinkingb}少し痛むかもしれない。",
+      "status": "Machine"
+    },
+    {
+      "id": 358662735,
+      "src": "65633fbdd10f",
+      "ja": "痛っ！",
+      "status": "Machine"
+    },
+    {
+      "id": 358662736,
+      "src": "78d27831beef",
+      "ja": "{thinkingb}縫合の腕はまだまだだが、それを除けば、問題はないだろう。",
+      "status": "Machine"
+    },
+    {
+      "id": 358662737,
+      "src": "69055dd3039c",
+      "ja": "{thinkingb}じゃあ、ラーカーに噛まれたんじゃなかったんだな？",
+      "status": "Machine"
+    },
+    {
+      "id": 358662738,
+      "src": "9248e6be8e01",
+      "ja": "{thinkinga}もしそうなら、とっくに熱が出て、体温が跳ね上がっているはずだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358662739,
+      "src": "bdf2fa0502cd",
+      "ja": "君には、あんな真似をしてほしくなかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 358662740,
+      "src": "1eca40bfe29b",
+      "ja": "{angrya}君は私の娘を丸め込んだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358662741,
+      "src": "a08a5bb84168",
+      "ja": "{angrya}あの子は、気軽に助けを頼んでいい相手ではないんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358662742,
+      "src": "f7f448675b37",
+      "ja": "{feara}どういう意味？",
+      "status": "Machine"
+    },
+    {
+      "id": 358662743,
+      "src": "d9982f20c07d",
+      "ja": "{angrya}手伝ってって、頼んだだけだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358662744,
+      "src": "c0e42e6e0fef",
+      "ja": "{angrya}我々が君を危険だとみなしたからだ。実際、そうだった。",
+      "status": "Machine"
+    },
+    {
+      "id": 358662745,
+      "src": "b79b90217292",
+      "ja": "{feara}ケガしてたのに、助けてくれなかったから。",
+      "status": "Machine"
+    },
+    {
+      "id": 358662746,
+      "src": "e72eac95b712",
+      "ja": "{fearb}そんなことない。",
+      "status": "Machine"
+    },
+    {
+      "id": 358662747,
+      "src": "9289a6a164dd",
+      "ja": "{thinkingb}君を物置に入れたのは、大切な者たちの安全を思ってのことだ。なのに君は抜け出して、私の娘をそそのかし、我々の物を盗ませた。",
+      "status": "Machine"
+    },
+    {
+      "id": 358662748,
+      "src": "5dda542f8d90",
+      "ja": "{angrya}今もそうなのかもしれない。",
+      "status": "Machine"
+    },
+    {
+      "id": 358662749,
+      "src": "078a9c44d04b",
+      "ja": "{feara}わたしは何もしてない。",
+      "status": "Machine"
+    },
+    {
+      "id": 358662750,
+      "src": "14570317c009",
+      "ja": "{angrya}サラも、嘘がばれるたびに、まったく同じことを言う。",
+      "status": "Machine"
+    },
+    {
+      "id": 358662751,
+      "src": "9289a6a164dd",
+      "ja": "{thinkingb}君を物置に入れたのは、大切な者たちの安全を思ってのことだ。なのに君は抜け出して、私の娘をそそのかし、我々の物を盗ませた。",
+      "status": "Machine"
+    },
+    {
+      "id": 358662752,
+      "src": "a720649ad563",
+      "ja": "{angrya}何も言うことはないのか？",
+      "status": "Machine"
+    },
+    {
+      "id": 358662753,
+      "src": "9289a6a164dd",
+      "ja": "{thinkingb}君を物置に入れたのは、大切な者たちの安全を思ってのことだ。なのに君は抜け出して、私の娘をそそのかし、我々の物を盗ませた。",
+      "status": "Machine"
+    },
+    {
+      "id": 358662754,
+      "src": "1a350a40a9b6",
+      "ja": "{fearb}うん……",
+      "status": "Machine"
+    },
+    {
+      "id": 358662755,
+      "src": "6eae91571bec",
+      "ja": "{angryb}あの子は君とは違う。最初はわからないかもしれないが、しばらく一緒にいれば、わかるだろう。",
+      "status": "Machine"
+    },
+    {
+      "id": 358662756,
+      "src": "666c11314733",
+      "ja": "{angryb}ひとまず君を信じることにしよう。だが、私の娘について、知っておいてもらいたいことがいくつかある。",
+      "status": "Machine"
+    },
+    {
+      "id": 358662758,
+      "src": "48909c7e679b",
+      "ja": "{angrya}あの子は私の大事な娘だ。私に残されたのは、あの子だけだ。だから、あの子には近づかないでもらいたい。",
+      "status": "Machine"
+    },
+    {
+      "id": 358662759,
+      "src": "ffd11a19beb1",
+      "ja": "{thinkinga}もしあの子が、世界がどれほどひどいかを……外が本当はどうなっているかを知ったら……あの子は……壊れてしまうだろう。",
+      "status": "Machine"
+    },
+    {
+      "id": 358662760,
+      "src": "431e35873134",
+      "ja": "{feara}ごめんなさい、知らなかったの。",
+      "status": "Machine"
+    },
+    {
+      "id": 358662761,
+      "src": "7e4568784ec3",
+      "ja": "{angrya}いいだろう。許そう。ただ、これ以上の過ちは犯さないでもらいたい。",
+      "status": "Machine"
+    },
+    {
+      "id": 358662762,
+      "src": "b8cfff6daa87",
+      "ja": "{angryb}脅さなくてもいいでしょ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358662763,
+      "src": "bfcf36813d97",
+      "ja": "{angryb}レベッカは、君が誰かと組んでいるのではないかと心配していた。君がここに来たのは偶然ではない、とね。いずれわかるだろうが、一つだけ確かなことがある――君は信用できない。",
+      "status": "Machine"
+    },
+    {
+      "id": 358662765,
+      "src": "cce72a326088",
+      "ja": "{angrya}私の娘に近づかないでくれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358662766,
+      "src": "2d80203f3921",
+      "ja": "{disgusta}いつかは大人にならなきゃいけないでしょ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358662767,
+      "src": "8534e10bc187",
+      "ja": "{angryc}あの子に何が必要かなど、君にわかるものか。",
+      "status": "Machine"
+    },
+    {
+      "id": 358662768,
+      "src": "bfcf36813d97",
+      "ja": "{angryb}レベッカは、君が誰かと組んでいるのではないかと心配していた。君がここに来たのは偶然ではない、とね。いずれわかるだろうが、一つだけ確かなことがある――君は信用できない。",
+      "status": "Machine"
+    },
+    {
+      "id": 358662770,
+      "src": "eaf3d05406f5",
+      "ja": "{angrya}君にはどうでもいいことかもしれない。だが、私にとっては、とても大事なことなんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358662772,
+      "src": "0842c3fb4435",
+      "ja": "{thinkinga}ありがとう。",
+      "status": "Machine"
+    },
+    {
+      "id": 358662773,
+      "src": "e5492fc4ac94",
+      "ja": "{happya}よう、えっと……腹が減ってるなら、食い物を持ってきたぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358662774,
+      "src": "912e11b1e63e",
+      "ja": "{happya}そいつは、ものすげえ傷跡が残るな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358662776,
+      "src": "75e84f71d853",
+      "ja": "{body-sitCabin}{sada}{body-SitTable}ひどい見た目だよね。",
+      "status": "Machine"
+    },
+    {
+      "id": 358662777,
+      "src": "6de2b1f32a6b",
+      "ja": "{body-sitcabintable}{happya}いや、そう悪くねえよ。腕を切り落とすよりはましだろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358662778,
+      "src": "3d3b1cdba62b",
+      "ja": "{body-sitcabintable}{thinkinga}どうした？",
+      "status": "Machine"
+    },
+    {
+      "id": 358662779,
+      "src": "e75d20da9549",
+      "ja": "{sada}{body-SitTable}何でもない。前に、腕をなくした友達がいたってだけ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358662780,
+      "src": "889e43039221",
+      "ja": "{sada}{body-SitTable}うん。切り落とすよりはまし。",
+      "status": "Machine"
+    },
+    {
+      "id": 358662782,
+      "src": "c49933a50894",
+      "ja": "{sada}{body-SitTable}腕をなくすよりはまし。",
+      "status": "Machine"
+    },
+    {
+      "id": 358662783,
+      "src": "cac512c2cbc6",
+      "ja": "{body-sitcabintable}{happya}まったくだ。傷跡ってのは……腕がねえより、ずっとかっこいいもんさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358662786,
+      "src": "4b5ec8c48583",
+      "ja": "{sada}{body-SitTable}ほんとにね。",
+      "status": "Machine"
+    },
+    {
+      "id": 358662787,
+      "src": "56e3d30e06a1",
+      "ja": "気にしてない。",
+      "status": "Machine"
+    },
+    {
+      "id": 358662791,
+      "src": "8ade8e5ab55e",
+      "ja": "{sada}{body-SitTable}気にしてない。このくらい、どうってことない。",
+      "status": "Machine"
+    },
+    {
+      "id": 358662792,
+      "src": "774b19f8ef65",
+      "ja": "［食べる］",
+      "status": "Machine"
+    },
+    {
+      "id": 358662793,
+      "src": "296728e433bf",
+      "ja": "{body-sitcabintable}{sada}ああ、わかるよ。閉じ込められて、頭にきてんだよな。悪かった。",
+      "status": "Machine"
+    },
+    {
+      "id": 358662797,
+      "src": "366f6fb350c5",
+      "ja": "{sada}なあ、えっと……謝っときたくてさ。その……外で、最低な真似しちまって悪かった。",
+      "status": "Machine"
+    },
+    {
+      "id": 358662798,
+      "src": "1b0c2ebc46c5",
+      "ja": "{sada}なんかキレちまってさ。あれはマジでねえよな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358662799,
+      "src": "def42c7a886e",
+      "ja": "{sada}あんなにきつく当たるつもりはなかったんだ。ただ……前に、ひでえ目にあったことがあってさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358662800,
+      "src": "adc0ae22f997",
+      "ja": "{body-sitcabin}{sada}仲間を守ろうとしてただけでしょ。わかるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358662806,
+      "src": "4b1fc3456ab2",
+      "ja": "{body-sitcabin}{sadb}何があったの……？",
+      "status": "Machine"
+    },
+    {
+      "id": 358662813,
+      "src": "99dfd5008b2e",
+      "ja": "{angrya}俺が言い出したことなんだよ、ルーク。全部、ちゃんと抑えられてると思ってたのに……",
+      "status": "Machine"
+    },
+    {
+      "id": 358662816,
+      "src": "d501b3ba23c7",
+      "ja": "つらいことは、誰にだって起きてるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358662817,
+      "src": "229d4cc77a07",
+      "ja": "ああ。でも、これは俺のせいなんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358662825,
+      "src": "d3b3ae56aa48",
+      "ja": "わかってる。お前の言うとおりだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358662826,
+      "src": "5bd472b76729",
+      "ja": "{body-sitcabin}それでも、やりすぎだよ。わたしに銃を向けるなんて。",
+      "status": "Machine"
+    },
+    {
+      "id": 358662827,
+      "src": "c6f9ffb786ec",
+      "ja": "{sada}ニックは、おふくろさんを亡くしてるんだ。噛まれた奴の面倒を見ててな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358662828,
+      "src": "0dfd83293cfe",
+      "ja": "{body-sitcabintable}{sada}どうしようもなかったんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358662829,
+      "src": "864f90c37818",
+      "ja": "{sada}俺のせいだ。俺が――",
+      "status": "Machine"
+    },
+    {
+      "id": 358662830,
+      "src": "d30041dcc4e6",
+      "ja": "{body-sitcabintable}{thinkingb}誰のせいでもねえよ。何とかなると思ってたけど……だめだった。そいつが奴らになって、すぐそばにニックのおふくろさんがいて、襲われちまって……",
+      "status": "Machine"
+    },
+    {
+      "id": 358662831,
+      "src": "d30041dcc4e6",
+      "ja": "{body-sitcabintable}{thinkingb}誰のせいでもねえよ。何とかなると思ってたけど……だめだった。そいつが奴らになって、すぐそばにニックのおふくろさんがいて、襲われちまって……",
+      "status": "Machine"
+    },
+    {
+      "id": 358662832,
+      "src": "864f90c37818",
+      "ja": "{sada}俺のせいだ。俺が――",
+      "status": "Machine"
+    },
+    {
+      "id": 358662833,
+      "src": "0dfd83293cfe",
+      "ja": "{body-sitcabintable}{sada}どうしようもなかったんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358662834,
+      "src": "c6f9ffb786ec",
+      "ja": "{sada}ニックは、おふくろさんを亡くしてるんだ。噛まれた奴の面倒を見ててな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358662835,
+      "src": "b80a5ecf0e44",
+      "ja": "{body-sitcabin}ニックは、たまにキレちまうことがあってな。根に持たないでやってくれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358662836,
+      "src": "0dfd83293cfe",
+      "ja": "{body-sitcabintable}{sada}どうしようもなかったんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358662837,
+      "src": "d30041dcc4e6",
+      "ja": "{body-sitcabintable}{thinkingb}誰のせいでもねえよ。何とかなると思ってたけど……だめだった。そいつが奴らになって、すぐそばにニックのおふくろさんがいて、襲われちまって……",
+      "status": "Machine"
+    },
+    {
+      "id": 358662838,
+      "src": "c6f9ffb786ec",
+      "ja": "{sada}ニックは、おふくろさんを亡くしてるんだ。噛まれた奴の面倒を見ててな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358662839,
+      "src": "864f90c37818",
+      "ja": "{sada}俺のせいだ。俺が――",
+      "status": "Machine"
+    },
+    {
+      "id": 358662840,
+      "src": "a3dd196e2c07",
+      "ja": "{surprisea}俺はただ――",
+      "status": "Machine"
+    },
+    {
+      "id": 358662841,
+      "src": "c735e661e549",
+      "ja": "{angryb}ああそうかよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358662842,
+      "src": "ecd90f5f71c2",
+      "ja": "{body-sitcabin}{angrya}完全にやりすぎだよ。わたしに銃を向けるなんて。",
+      "status": "Machine"
+    },
+    {
+      "id": 358662843,
+      "src": "39319ddcc4a0",
+      "ja": "{angrya}何をしようとしてたかはわかるけど、だからって許されることじゃない。あのせいで、わたし、死んでたかもしれないんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358662844,
+      "src": "de7da5d26419",
+      "ja": "{angrya}ケガして助けが必要だったのに、あんな扱いをするの？",
+      "status": "Machine"
+    },
+    {
+      "id": 358662849,
+      "src": "4992831d70e4",
+      "ja": "{body-sitcabin}{happya}わかるよ。うん。",
+      "status": "Machine"
+    },
+    {
+      "id": 358662850,
+      "src": "15b1915e9b51",
+      "ja": "{sadb}とにかく。わかってくれるといいんだけど。",
+      "status": "Machine"
+    },
+    {
+      "id": 358662855,
+      "src": "15b1915e9b51",
+      "ja": "{sadb}とにかく。わかってくれるといいんだけど。",
+      "status": "Machine"
+    },
+    {
+      "id": 358662859,
+      "src": "15b1915e9b51",
+      "ja": "{sadb}とにかく。わかってくれるといいんだけど。",
+      "status": "Machine"
+    },
+    {
+      "id": 358662861,
+      "src": "20428f810d61",
+      "ja": "{sada}{body-sitcabintable}なあ、あいつも悪気はねえんだ。ときどき、カッとなっちまうだけで。",
+      "status": "Machine"
+    },
+    {
+      "id": 358662862,
+      "src": "90a2314c35fc",
+      "ja": "{body-sitcabintable}わかってる、わかってるよ。けど、悪い奴じゃねえんだ、な。カッとなっただけだ。それだけさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358662863,
+      "src": "02b2f82b718d",
+      "ja": "{body-sitcabin}{angryb}わたしを撃つところだったんだよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 358662864,
+      "src": "2a12e91e5ee4",
+      "ja": "{body-sitcabin}{angryb}あの人、嫌い。",
+      "status": "Machine"
+    },
+    {
+      "id": 358662865,
+      "src": "343024682324",
+      "ja": "{body-sitcabin}{angryb}あの人、どうかしてる。前に友達が、ああいう人には近づくなって言ってた。",
+      "status": "Machine"
+    },
+    {
+      "id": 358662866,
+      "src": "d4c60048c9f8",
+      "ja": "{body-sitcabin}{angryb}どうかしてる人には、できるだけ近づかないようにしてるの。",
+      "status": "Machine"
+    },
+    {
+      "id": 358662867,
+      "src": "1f65d84b0bae",
+      "ja": "{sada}{body-sitcabintable}言い訳にならねえのはわかってる。けど、ニックは前に、噛まれた奴のことでひでえ目にあってるんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358662868,
+      "src": "8c9ae340d612",
+      "ja": "{sada}{body-sitcabin}みんなで何とかしようとしたんだけど、そいつが奴らになって、ニックはおふくろさんを亡くした。あいつは自分を責めてる。一応、知っといてくれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358662869,
+      "src": "193813628fa6",
+      "ja": "{body-sitcabin}{thinkinga}うん、まあね。",
+      "status": "Machine"
+    },
+    {
+      "id": 358662871,
+      "src": "ce4dbc50d82f",
+      "ja": "{body-sitcabin}少しの間、ここにいてもいいかな？\u3000もし、かまわなければだけど。",
+      "status": "Machine"
+    },
+    {
+      "id": 358662872,
+      "src": "6ed9c70d4ca6",
+      "ja": "{body-sitcabintable}俺はかまわねえよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358662873,
+      "src": "bc8f043e49b8",
+      "ja": "ほかのみんなも、いいって言うかな？",
+      "status": "Machine"
+    },
+    {
+      "id": 358662874,
+      "src": "168a2ca8b183",
+      "ja": "{body-sitcabintable}まあ、みんなには折り合いをつけてもらうさ。それに、傷を治して、いろいろ整理する時間をとったほうがいい。少なくとも、しばらくはな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358662875,
+      "src": "6d2e89fef331",
+      "ja": "{body-sitcabin}わからない。今は、一人みたいなものだし。",
+      "status": "Machine"
+    },
+    {
+      "id": 358662876,
+      "src": "54b70ffd19ca",
+      "ja": "{body-sitcabin}{happya}まあ、いたけりゃ、ここにいていいんだぞ。傷を治しながら、ゆっくり考えりゃいい。",
+      "status": "Machine"
+    },
+    {
+      "id": 358662877,
+      "src": "bc8f043e49b8",
+      "ja": "ほかのみんなも、いいって言うかな？",
+      "status": "Machine"
+    },
+    {
+      "id": 358662878,
+      "src": "e302ac2f4e9a",
+      "ja": "{body-sitcabintable}みんなには折り合いをつけてもらうさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358662879,
+      "src": "4fc4998a7e50",
+      "ja": "{body-sitcabin}ここを出ようと思ってる。",
+      "status": "Machine"
+    },
+    {
+      "id": 358662880,
+      "src": "54b70ffd19ca",
+      "ja": "{body-sitcabin}{happya}まあ、いたけりゃ、ここにいていいんだぞ。傷を治しながら、ゆっくり考えりゃいい。",
+      "status": "Machine"
+    },
+    {
+      "id": 358662881,
+      "src": "e302ac2f4e9a",
+      "ja": "{body-sitcabintable}みんなには折り合いをつけてもらうさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358662882,
+      "src": "bc8f043e49b8",
+      "ja": "ほかのみんなも、いいって言うかな？",
+      "status": "Machine"
+    },
+    {
+      "id": 358662883,
+      "src": "e302ac2f4e9a",
+      "ja": "{body-sitcabintable}みんなには折り合いをつけてもらうさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358662884,
+      "src": "54b70ffd19ca",
+      "ja": "{body-sitcabin}{happya}まあ、いたけりゃ、ここにいていいんだぞ。傷を治しながら、ゆっくり考えりゃいい。",
+      "status": "Machine"
+    },
+    {
+      "id": 358662885,
+      "src": "bc8f043e49b8",
+      "ja": "ほかのみんなも、いいって言うかな？",
+      "status": "Machine"
+    },
+    {
+      "id": 358662924,
+      "src": "6f5aa1fab1f9",
+      "ja": "聞いてもかまわなければ、だけど。",
+      "status": "Machine"
+    },
+    {
+      "id": 358662925,
+      "src": "099b41f15059",
+      "ja": "それで……お前の親は、どうなったんだ……？",
+      "status": "Machine"
+    },
+    {
+      "id": 358662928,
+      "src": "bd511ec1f0ab",
+      "ja": "{body-sitcabin}死んじゃった。",
+      "status": "Machine"
+    },
+    {
+      "id": 358662932,
+      "src": "b00cc188d2b2",
+      "ja": "ほかの人たちが面倒を見てくれた。",
+      "status": "Machine"
+    },
+    {
+      "id": 358662933,
+      "src": "7dac2fa0240f",
+      "ja": "{body-sitcabin}いい人たちと一緒にいて、ばかなことはしないようにしてただけ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358662935,
+      "src": "a20c2f0d58a2",
+      "ja": "{body-sitcabin}ほかの人たちが面倒を見てくれたの。聞きたいのが、そういうことならね。",
+      "status": "Machine"
+    },
+    {
+      "id": 358662936,
+      "src": "b7f1dd6e3f1f",
+      "ja": "{body-sitcabintable}どうやってここまで生き延びてきたのか、気になっただけさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358662941,
+      "src": "576b1c0a64f1",
+      "ja": "{body-sitcabin}それって関係ある？",
+      "status": "Machine"
+    },
+    {
+      "id": 358662942,
+      "src": "76ba2b382bb0",
+      "ja": "{body-sitcabintable}そうか……そりゃ、気の毒にな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358662943,
+      "src": "8eb04b106163",
+      "ja": "{body-sitcabin}その人はリーっていうの。生き延びる方法を教えてくれた。",
+      "status": "Machine"
+    },
+    {
+      "id": 358662944,
+      "src": "488a37ef373d",
+      "ja": "{body-sitcabin}ある男の人が、わたしを見つけて面倒を見てくれたの。ほかの生存者と合流して、みんなで生き延びようとしたけど……うまくいかなかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 358662945,
+      "src": "45a3366ff072",
+      "ja": "{body-sitcabin}パパとママは旅行に出かけて、わたしをベビーシッターに預けたまま、帰ってこなかった。二人を探しにサバンナへ行ったけど……もう死んでた。",
+      "status": "Machine"
+    },
+    {
+      "id": 358662946,
+      "src": "c88481242129",
+      "ja": "{body-sitcabintable}なあ、悪かった、その……聞くんじゃなかったな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358662948,
+      "src": "37294df8afb9",
+      "ja": "{body-sitcabintable}その人は、えっと……どうなったんだ……？",
+      "status": "Machine"
+    },
+    {
+      "id": 358662949,
+      "src": "0280dc76890e",
+      "ja": "{body-sitcabintable}つらいな。俺も、その……俺も親を亡くしてるんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358662950,
+      "src": "7dac2fa0240f",
+      "ja": "{body-sitcabin}いい人たちと一緒にいて、ばかなことはしないようにしてただけ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358662951,
+      "src": "b7f1dd6e3f1f",
+      "ja": "{body-sitcabintable}どうやってここまで生き延びてきたのか、気になっただけさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358662953,
+      "src": "27319c52aadf",
+      "ja": "{body-sitcabin}わたしが逃げ出したの……バカだった。パパとママを知ってるって言う男の人がいて。自分でわかってるつもりだったけど、わたしが逃げたせいで、リーは死んじゃった。",
+      "status": "Machine"
+    },
+    {
+      "id": 358662954,
+      "src": "54b1892b39d4",
+      "ja": "{body-sitcabin}わたしのせいなの。わたし……ときどき、わたしのせいで人が死ぬの。",
+      "status": "Machine"
+    },
+    {
+      "id": 358662955,
+      "src": "78dedc2537ab",
+      "ja": "{body-sitcabin}どのみち、死んでたのかもしれねえよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358662956,
+      "src": "eb465338e861",
+      "ja": "{body-sitcabin}本当にいい奴だったみてえだな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358662957,
+      "src": "a59b991958a9",
+      "ja": "{body-sitcabin}うん。いい人だった。",
+      "status": "Machine"
+    },
+    {
+      "id": 358662958,
+      "src": "28a74304bf0d",
+      "ja": "{body-sitcabin}みんなと同じだよ。でも、その前に、わたしを助けてくれた。何度も。",
+      "status": "Machine"
+    },
+    {
+      "id": 358662959,
+      "src": "014fe348b5fe",
+      "ja": "わたしが殺した。",
+      "status": "Machine"
+    },
+    {
+      "id": 358662960,
+      "src": "27affde2ae57",
+      "ja": "{body-sitcabin}そうするしかなかったの。",
+      "status": "Machine"
+    },
+    {
+      "id": 358662961,
+      "src": "d853f23fa58b",
+      "ja": "{body-sitcabin}そうだったのか……",
+      "status": "Machine"
+    },
+    {
+      "id": 358662962,
+      "src": "e337d38d548e",
+      "ja": "{body-sitcabin}わたしを守って……噛まれたの。だから、ウォーカーになる前に殺すしかなかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 358662963,
+      "src": "0790c77cb7a3",
+      "ja": "{body-sitcabin}わたしは小さすぎて、バカで、何一つちゃんとできなかった。わたしのせいで、リーは死んだの。",
+      "status": "Machine"
+    },
+    {
+      "id": 358662964,
+      "src": "c8528fcbbbc2",
+      "ja": "{body-sitcabin}つらかったな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358662965,
+      "src": "2fc74038f920",
+      "ja": "{body-sitcabin}うん。",
+      "status": "Machine"
+    },
+    {
+      "id": 358662966,
+      "src": "753ba8a25efa",
+      "ja": "{body-sitcabintable}いや、まあ、たぶん、ほとんどみんなの親と同じことになったんだろうけどさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358662967,
+      "src": "aa0ddb62cb7f",
+      "ja": "{body-sitcabintable}なあ、言いたくなきゃ、言わなくていいんだぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358662968,
+      "src": "5a04fabab8bf",
+      "ja": "{body-sitcabintable}お前、まだこんなに小さいだろ……そんなに長く一人でやってこられたとは思えなくてさ。でも、そうなのかもな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358662970,
+      "src": "1205afcc6c4c",
+      "ja": "話の腰を折って悪いがな。外で見張りをしてると、嫌でも目につくんだ。この小屋が、森のど真ん中で、クソったれの灯台みてえに光ってるのがな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358662972,
+      "src": "e53a913cd69b",
+      "ja": "{body-sitcabin}ああ、どのみち、もう寝る時間だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358662973,
+      "src": "140359e21a0c",
+      "ja": "寝られるうちに寝とけ。夜明けと同時に釣りに行くからな。晩飯に獲れたてのカワマスを二、三匹ってのは？\u3000うーん、たまらんな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358662989,
+      "src": "08f7918ee644",
+      "ja": "へえ。まだいたんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358662991,
+      "src": "3486d078608d",
+      "ja": "あたしなら、くつろいだりしないけどね。",
+      "status": "Machine"
+    },
+    {
+      "id": 358662992,
+      "src": "084086b662f3",
+      "ja": "欲しいものは手に入れたんだろ。さっさと出ていきな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358662993,
+      "src": "f1335e2a949c",
+      "ja": "ほかの連中はだませたかもしれないけど、あたしはそうはいかないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358662995,
+      "src": "419669d44603",
+      "ja": "自分が何やってるか、ちゃんとわかってるくせに。こっちは問題だらけなんだ。これ以上、クソみたいな厄介ごとはいらないんだよ。わかった？",
+      "status": "Machine"
+    },
+    {
+      "id": 358662996,
+      "src": "1a3c360fe0d5",
+      "ja": "{body-sitcabin}わたしはただの子どもだよ……",
+      "status": "Machine"
+    },
+    {
+      "id": 358662998,
+      "src": "be3e564c0213",
+      "ja": "{body-sitcabin}え……？\u3000ごめんなさい、よくわからない。",
+      "status": "Machine"
+    },
+    {
+      "id": 358662999,
+      "src": "934034a2095a",
+      "ja": "あたしにそんなクソみたいな手は通用しないよ。旦那とは違うんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663000,
+      "src": "0e7159457b72",
+      "ja": "{body-sitcabin}え……？\u3000誰のこと……？",
+      "status": "Machine"
+    },
+    {
+      "id": 358663001,
+      "src": "645aa65160c5",
+      "ja": "わかってるくせに。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663003,
+      "src": "a9a6b0910306",
+      "ja": "痛い目にあいたくなきゃ、せいぜいケツに気をつけな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663004,
+      "src": "48aecb0eb524",
+      "ja": "でなきゃ何だっての？\u3000あたしにクソみたいな手は通用しないよ。旦那とは違うんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663005,
+      "src": "bb7ff2838f82",
+      "ja": "{body-sitcabin}そんな言い方しないで。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663006,
+      "src": "74ee481608f9",
+      "ja": "{body-sitcabin}お母さんになるなら、言葉づかいに気をつけたほうがいいよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663007,
+      "src": "bce6377f96cc",
+      "ja": "何も言うことはないわけ？\u3000欲しいものは手に入ったんだろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663008,
+      "src": "c5ce9849b36f",
+      "ja": "なら、もう助けてもらったろ。さっさと出ていきな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663010,
+      "src": "9c989eb3f453",
+      "ja": "{body-sitcabin}ただ、助けてほしかっただけなのに。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663015,
+      "src": "1a7d308d8026",
+      "ja": "{body-sitcabin}長居はしないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663018,
+      "src": "cae6ad4aaf69",
+      "ja": "今さら遅いよ。あんたが現れた瞬間から、厄介の種になるってわかってたんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663019,
+      "src": "a38e128b8814",
+      "ja": "{body-sitcabin}ごめんって言ってるでしょ？",
+      "status": "Machine"
+    },
+    {
+      "id": 358663024,
+      "src": "813214880f79",
+      "ja": "そりゃよかったね。でも、ここじゃそうはいかないんだよ。物事はみんなで決めるんだ。それに、あんた、そろそろ長居しすぎなんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663026,
+      "src": "7f0e06767763",
+      "ja": "{body-sitcabin}ルークが、いていいって言ってくれた。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663030,
+      "src": "6cd260501254",
+      "ja": "{body-sitcabin}誰の赤ちゃんなの？",
+      "status": "Machine"
+    },
+    {
+      "id": 358663033,
+      "src": "a1373af310c8",
+      "ja": "あんたがクソみたいに厄介な子だってことは、わかってたよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663034,
+      "src": "c9e05728164b",
+      "ja": "{body-sitcabin}誰にも言わないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663036,
+      "src": "4818c74f9a7b",
+      "ja": "わたしには優しくしたほうがいいよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663038,
+      "src": "21b8d603044e",
+      "ja": "{body-sitcabin}わたしには、優しくしといたほうがいいと思うよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663041,
+      "src": "7df170a62cc9",
+      "ja": "ならいいよ。あんたのことは信用してないからね。それと、うちの旦那には二度と近づくんじゃないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663042,
+      "src": "1fb457168902",
+      "ja": "うちの旦那に二度と近づくんじゃないよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 358663043,
+      "src": "4e6254812bd7",
+      "ja": "{body-sitcabin}あっそ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663044,
+      "src": "e8c67d543e19",
+      "ja": "そのクソ生意気な口を閉じな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663045,
+      "src": "c442d2fa8759",
+      "ja": "何だって……？",
+      "status": "Machine"
+    },
+    {
+      "id": 358663046,
+      "src": "b7b6a200c13e",
+      "ja": "{body-sitcabin}アルヴィンの子じゃないなら、誰の子なの？",
+      "status": "Machine"
+    },
+    {
+      "id": 358663047,
+      "src": "2abb25964548",
+      "ja": "{body-sitcabin}忠告してあげてるだけ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663049,
+      "src": "329c58f5d097",
+      "ja": "{body-sitcabin}ひどい目には、みんなあってるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663050,
+      "src": "d582edec0db8",
+      "ja": "{body-sitcabintable}悪い奴じゃねえんだ。だから、その……もう一度だけ、チャンスをやってくれよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663060,
+      "src": "4c92464b95df",
+      "ja": "そりゃ……そりゃ結構なこった。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663065,
+      "src": "6297cda0c524",
+      "ja": "アルヴィン、もうやめて。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663066,
+      "src": "e033b983078a",
+      "ja": "お前がそうなると、たまんねえよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663087,
+      "src": "b015d1a3f5a2",
+      "ja": "わかったよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663090,
+      "src": "ec1815efebf9",
+      "ja": "{SadA}{BODY-hurtArm}包帯ってわけじゃないけど、血を止めるのには使えそう。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663091,
+      "src": "55bca991a2f1",
+      "ja": "もう寝たいだけ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663092,
+      "src": "63dae1f1c082",
+      "ja": "大丈夫か、レベッカ？",
+      "status": "Machine"
+    },
+    {
+      "id": 358663129,
+      "src": "282774cd189d",
+      "ja": "あの人ったら、ほんとにもう！",
+      "status": "Machine"
+    },
+    {
+      "id": 358663147,
+      "src": "403c3026e8ef",
+      "ja": "まあ、誰だってキレるときはあるよな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663148,
+      "src": "4cc56d3654e6",
+      "ja": "{body-sitcabin}お前は外で、思いっきりキレてたけどな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663154,
+      "src": "4992831d70e4",
+      "ja": "{body-sitcabin}{happya}わかるよ。うん。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663156,
+      "src": "7c107bf14e21",
+      "ja": "{body-sitcabintable}で、今はほとんど一人なわけだろ……これからどうするんだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 358663159,
+      "src": "f0b1d34c411f",
+      "ja": "{body-sitcabin}いや、いいんだ。話したくなきゃ、話さなくていい。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663162,
+      "src": "5e9d3eef7626",
+      "ja": "{body-sitcabintable}{happya}へえ。すげえな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663264,
+      "src": "e2c3d4134033",
+      "ja": "大丈夫だよ。きっと大丈夫。それと、神様お願い……アルヴィンに似てますように。ほんの少しでいいから。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663265,
+      "src": "296728e433bf",
+      "ja": "{body-sitcabintable}{sada}ああ、わかるよ。閉じ込められて、頭にきてんだよな。悪かった。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663268,
+      "src": "3d3b1cdba62b",
+      "ja": "{body-sitcabintable}{thinkinga}どうした？",
+      "status": "Machine"
+    },
+    {
+      "id": 358663269,
+      "src": "e75d20da9549",
+      "ja": "{sada}{body-SitTable}何でもない。前に、腕をなくした友達がいたってだけ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663270,
+      "src": "19b722df594c",
+      "ja": "{body-sitcabin}髪を短くしてるのも、リーに言われたから。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663271,
+      "src": "b62f07c75adb",
+      "ja": "{body-sitcabin}街には近づくなって言われた。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663272,
+      "src": "fc2fa6565de9",
+      "ja": "{body-sitcabin}仲間を見つけろって言われた。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663273,
+      "src": "6c9ed4da0a9c",
+      "ja": "{body-sitcabin}銃の撃ち方も教えてくれた。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663284,
+      "src": "c735e661e549",
+      "ja": "{angryb}ああそうかよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663291,
+      "src": "f341dada848b",
+      "ja": "聞き耳を立てる",
+      "status": "Machine"
+    },
+    {
+      "id": 358663294,
+      "src": "210ab53f45e5",
+      "ja": "ぼろ布",
+      "status": "Machine"
+    },
+    {
+      "id": 358663297,
+      "src": "a8c18428cb0d",
+      "ja": "寝室のドア",
+      "status": "Machine"
+    },
+    {
+      "id": 358663299,
+      "src": "0602253c955f",
+      "ja": "バスルームのドア",
+      "status": "Machine"
+    },
+    {
+      "id": 358663301,
+      "src": "8f344874f2b6",
+      "ja": "リネン棚",
+      "status": "Machine"
+    },
+    {
+      "id": 358663302,
+      "src": "eb5998bb291b",
+      "ja": "薬棚",
+      "status": "Machine"
+    },
+    {
+      "id": 358663304,
+      "src": "01db9e7c1967",
+      "ja": "シャワー",
+      "status": "Machine"
+    },
+    {
+      "id": 358663305,
+      "src": "fb46b4ba3716",
+      "ja": "それでも、やりすぎだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663306,
+      "src": "334cc95aecc3",
+      "ja": "ああいう人には近づかない。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663307,
+      "src": "015d2b15049e",
+      "ja": "わからない。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663308,
+      "src": "8c45d651db54",
+      "ja": "ここにいようかな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663312,
+      "src": "c0c7e291827f",
+      "ja": "みんなと同じだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663313,
+      "src": "2a710c378291",
+      "ja": "わたしが逃げて、リーは連れ戻そうとして死んだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663315,
+      "src": "84d84534c893",
+      "ja": "隠れる",
+      "status": "Machine"
+    },
+    {
+      "id": 358663316,
+      "src": "84d84534c893",
+      "ja": "隠れる",
+      "status": "Machine"
+    },
+    {
+      "id": 358663321,
+      "src": "5498a66ba8e0",
+      "ja": "でも、カルロスが言ってたろ。腕の手当てをしなきゃ、死ぬかもしれねえって。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663322,
+      "src": "d997492f38a4",
+      "ja": "感染が広がれば……何が起きてもおかしくない。あの子の容体がずっと悪くなることは、十分ありうる。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663323,
+      "src": "f9252870f593",
+      "ja": "どこからともなく現れて、ラーカーに囲まれて、生きたまま食われかけてたってのに、犬だったって言うのかよ……？",
+      "status": "Machine"
+    },
+    {
+      "id": 358663324,
+      "src": "1c47b4c1b85b",
+      "ja": "あの子が奴らにならなけりゃの話だけどね。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663325,
+      "src": "eff961dfd30f",
+      "ja": "いいか、今それを言い合っても仕方ない。あの子は物置の中だ、誰も傷つけやせん。どうなるかは朝になりゃわかる。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663326,
+      "src": "e08e6cafe671",
+      "ja": "本当か……？\u3000あの嬢ちゃん、本当に死んじまうかもしれねえのか……？",
+      "status": "Machine"
+    },
+    {
+      "id": 358663327,
+      "src": "36d361d5b5c7",
+      "ja": "ああ、ああ、ばかげて聞こえるのはわかってる。けど……なあ、なんでかわかんねえけど、あの子は本当のことを言ってると思うんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663328,
+      "src": "5d86f09ed900",
+      "ja": "あの子は、一人きりだと言ってたぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663329,
+      "src": "ae8ed5daed6e",
+      "ja": "よせよ。ありえねえって。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663330,
+      "src": "870bad759a3c",
+      "ja": "カーヴァーとつながってたって、おかしくないんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663331,
+      "src": "cb0cdf6cbc42",
+      "ja": "ありうるな。わかったもんじゃねえ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663332,
+      "src": "8e70db8b23a0",
+      "ja": "友達と一緒だったが、はぐれたと言ってた。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663333,
+      "src": "b84957a3bb8d",
+      "ja": "そりゃいい。連れが来てみりゃ、俺たちはあの子を物置に閉じ込めてるってわけだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663334,
+      "src": "114755086c30",
+      "ja": "あいつは誰かとつるんでる。こんなとこに一人でいるわけがねえ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663335,
+      "src": "f150a70d6cd5",
+      "ja": "連れが誰であれ、おそらくあの子を探しに来るだろう。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663336,
+      "src": "d3ce56b8b952",
+      "ja": "友達と一緒にいて、襲われたと言ってた。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663337,
+      "src": "7c1a0c784d68",
+      "ja": "じゃあ、あの子をここに入れろって言うの……？",
+      "status": "Machine"
+    },
+    {
+      "id": 358663338,
+      "src": "65707a1f5459",
+      "ja": "いや。ただ、あんまり印象がよくねえって言ってるだけだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663339,
+      "src": "bdcdf7f76c87",
+      "ja": "単なる予防措置だ。誰だって同じことをする。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663340,
+      "src": "7505fe279e6f",
+      "ja": "要するに、小さな女の子がここへたどり着けるのなら、ほとんど誰でもたどり着けるということだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663341,
+      "src": "0929cc87a641",
+      "ja": "ああ。前ほど安全じゃなくなったみたいだな。少なくとも、ここを見つけたころほどじゃない。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663342,
+      "src": "615649d677a1",
+      "ja": "そろそろ、ここを出る潮時かもな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663343,
+      "src": "73096c721f3d",
+      "ja": "ピート、あんたもあのラーカーどもを見たろ。あんな数、しばらく見てなかったぜ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663344,
+      "src": "00857887e6a6",
+      "ja": "外がどうなってるか、お前らも見てきただろう。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663345,
+      "src": "84826fd50cb9",
+      "ja": "ずっと逃げ続けるわけにはいかないよ。どこかで腰を落ち着けなきゃ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663346,
+      "src": "bd98e1a112c3",
+      "ja": "ここが気に入ってきたとこだったのによ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663347,
+      "src": "d167541df814",
+      "ja": "そうすべきだし、いずれそうする。だが、安全な場所が見つかるか？\u3000それはわからない。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663348,
+      "src": "09d5cb6720ba",
+      "ja": "じゃあ、どうすりゃよかったんだよ？\u3000あそこに置き去りにして、見殺しにしろってのか……？",
+      "status": "Machine"
+    },
+    {
+      "id": 358663349,
+      "src": "252e0c59e36c",
+      "ja": "おい。あいつを連れてきたのはお前だろ、俺じゃねえ。噛まれてるのも知ってたくせによ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663350,
+      "src": "25ed462e2758",
+      "ja": "賢いやり方とは言えなかったな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663351,
+      "src": "0aa3ac10c503",
+      "ja": "お前だって同じことをしたさ、ニック。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663352,
+      "src": "5aceefac61c0",
+      "ja": "俺たちが死ぬより、あいつが死ぬほうがましだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663353,
+      "src": "c21667aa227f",
+      "ja": "へえ、じゃあライフルをぶっ放したのは賢かったってのか……？\u3000次からは「ラーカー歓迎」ってネオンサインでも出しとくか。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663354,
+      "src": "666a45d0926d",
+      "ja": "何だよ、小さな女の子が怖いのか……？",
+      "status": "Machine"
+    },
+    {
+      "id": 358663355,
+      "src": "c3218217fc4d",
+      "ja": "あの子が奴らにならなけりゃね。どうせなるだろうけど。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663356,
+      "src": "6adc9d353ffe",
+      "ja": "あの子をここに置いとくわけにはいかないよ。自分たちの分の物資だって、ぎりぎりなんだから。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663357,
+      "src": "b9adaee60cb1",
+      "ja": "最低な真似をして悪かったって謝る。それから、腕の手当てを手伝うんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663358,
+      "src": "d2e0c1754d9e",
+      "ja": "あの子から目を離さねえようにしねえとな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663359,
+      "src": "8a429ab61191",
+      "ja": "ああ。けど、あいつは俺たちを見ちまった。俺たちがここにいるって知ってんだぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663360,
+      "src": "ae9977d1304d",
+      "ja": "仕掛けには、食いきれんほど魚がかかってる。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663361,
+      "src": "d1ee99ca65bc",
+      "ja": "問題はあの子ではない。あの子が誰に話すかだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663362,
+      "src": "015cdcfcc86c",
+      "ja": "仮にあの子が本当のことを言ってて、奴らにもならなかったとしよう。そしたら、どうなる……？",
+      "status": "Machine"
+    },
+    {
+      "id": 358663363,
+      "src": "d919f47e447e",
+      "ja": "見殺しにはできん。何かしてやれることがあるならな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663364,
+      "src": "ee346f8ac0ce",
+      "ja": "まずは自分たちのことを考えなきゃ。そういうもんなんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663365,
+      "src": "bcf5468f4b0f",
+      "ja": "なあ、俺はただ、あの子を助けてやれるって言ってるだけだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663366,
+      "src": "4bab76ba02f6",
+      "ja": "あいつに何一つ無駄遣いするもんか。俺たちの誰かが必要になったらどうすんだよ……？",
+      "status": "Machine"
+    },
+    {
+      "id": 358663367,
+      "src": "a8fc997c5b29",
+      "ja": "少しはある。だが、分けてやれるほどはない。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663368,
+      "src": "572c0fe23b00",
+      "ja": "ペニシリンとか、なかったっけ……？\u3000何かこう……感染が広がるのを止められるやつ……？",
+      "status": "Machine"
+    },
+    {
+      "id": 358663369,
+      "src": "6be67e48eb63",
+      "ja": "何だよ……？\u3000知ったこっちゃねえって。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663370,
+      "src": "d73da4b41aa4",
+      "ja": "アルヴィン……",
+      "status": "Machine"
+    },
+    {
+      "id": 358663371,
+      "src": "12a7c6c1674c",
+      "ja": "来させりゃいい。ほんとに知ったこっちゃねえよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663372,
+      "src": "a257517e7d25",
+      "ja": "あいつは、水に流すような奴じゃないからな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663373,
+      "src": "142fb81aba98",
+      "ja": "起きたことは起きたことだ。今さらどうにもならない。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663374,
+      "src": "916b31c833a9",
+      "ja": "来ねえとでも思ってんのか……！？",
+      "status": "Machine"
+    },
+    {
+      "id": 358663375,
+      "src": "e6ecff618d3b",
+      "ja": "カーヴァーが本当に追ってくると思うか……？",
+      "status": "Machine"
+    },
+    {
+      "id": 358663376,
+      "src": "3f5b122fbb4d",
+      "ja": "街はもうごめんだ。みんなでそう決めたよな……？\u3000クソったれなラーカーが多すぎる……",
+      "status": "Machine"
+    },
+    {
+      "id": 358663377,
+      "src": "2dd47eb4c2c1",
+      "ja": "来た道を戻るのだけは、絶対ごめんだぜ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663378,
+      "src": "6ca7fb5e9f7c",
+      "ja": "もっといい場所だって、たぶん見つかるよ。探しさえすればね。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663379,
+      "src": "9236f6cdf7db",
+      "ja": "どこへ行こうと、愛着を持ちすぎてはいけない。柔軟に動いていれば、大丈夫だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663380,
+      "src": "a18549dc722e",
+      "ja": "ああ、でも……じゃあ、ここからどこへ行くんだよ……？",
+      "status": "Machine"
+    },
+    {
+      "id": 358663381,
+      "src": "f3174eb5720f",
+      "ja": "いいか、ここではうまくやってこれた。だが、出ていく潮時だってんなら、俺に異存はない。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663382,
+      "src": "50d71150a670",
+      "ja": "明日は仕掛けを見に行かなきゃならんのを忘れるなよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663383,
+      "src": "8aace580582a",
+      "ja": "あの子はどうすんだよ……？",
+      "status": "Machine"
+    },
+    {
+      "id": 358663384,
+      "src": "5643484e0feb",
+      "ja": "あの子とあたしをここに残してくなんて、冗談じゃないよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 358663385,
+      "src": "a524d6782464",
+      "ja": "ずっと物置に閉じ込めとくわけにもいかねえだろ。俺たちは獣じゃねえんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663386,
+      "src": "e6a06c885237",
+      "ja": "では、一緒に連れていけばいい。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663387,
+      "src": "1f510f05aee3",
+      "ja": "は……？",
+      "status": "Machine"
+    },
+    {
+      "id": 358663388,
+      "src": "92504f4806c0",
+      "ja": "目を離したくないのなら、一緒に連れていけばいい。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663389,
+      "src": "43786d42a388",
+      "ja": "小便してくる。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663390,
+      "src": "1b035d40141a",
+      "ja": "待ちなさい。もうすぐ終わる。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663391,
+      "src": "26f43afe5aea",
+      "ja": "わかったよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663392,
+      "src": "49b1bd8ba499",
+      "ja": "お前、どこ行くんだ……？",
+      "status": "Machine"
+    },
+    {
+      "id": 358663393,
+      "src": "2eb1941a5a95",
+      "ja": "セーターを取ってくる。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663394,
+      "src": "b72417a6d038",
+      "ja": "すぐに終わる。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663395,
+      "src": "76f642ba6b69",
+      "ja": "そろそろ終わりにしないか……？\u3000サラが寝る支度をできているか、確かめたいんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663404,
+      "src": "133ea3238589",
+      "ja": "あっ。レベッカ、こんばんは。何してるの……？",
+      "status": "Machine"
+    },
+    {
+      "id": 358663405,
+      "src": "e75b1712da35",
+      "ja": "手を洗いたいから、タオルを取りに来たんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663406,
+      "src": "9ffca8fe7ddb",
+      "ja": "タオルなら台所だよ。たぶん。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663407,
+      "src": "a5d774642dc1",
+      "ja": "たぶん……？",
+      "status": "Machine"
+    },
+    {
+      "id": 358663408,
+      "src": "83c4cc4253d6",
+      "ja": "うん。あそこにあったはずだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663409,
+      "src": "9ef65204b1f8",
+      "ja": "そう。ありがと。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663411,
+      "src": "6a3efcc4fb8a",
+      "ja": "どうだかな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663412,
+      "src": "976545b8ae3a",
+      "ja": "台所のドア",
+      "status": "Machine"
+    },
+    {
+      "id": 358663413,
+      "src": "fbf247e43d37",
+      "ja": "ドア",
+      "status": "Machine"
+    },
+    {
+      "id": 358663414,
+      "src": "16d1c9050a0b",
+      "ja": "テーブル",
+      "status": "Machine"
+    },
+    {
+      "id": 358663417,
+      "src": "b102ed98c730",
+      "ja": "ボードゲーム",
+      "status": "Machine"
+    },
+    {
+      "id": 358663418,
+      "src": "1ba76ea7e3d9",
+      "ja": "ポスター",
+      "status": "Machine"
+    },
+    {
+      "id": 358663419,
+      "src": "8eb04b106163",
+      "ja": "{body-sitcabin}その人はリーっていうの。生き延びる方法を教えてくれた。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663420,
+      "src": "8eb04b106163",
+      "ja": "{body-sitcabin}その人はリーっていうの。生き延びる方法を教えてくれた。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663421,
+      "src": "8eb04b106163",
+      "ja": "{body-sitcabin}その人はリーっていうの。生き延びる方法を教えてくれた。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663510,
+      "src": "19a6bbde8fb9",
+      "ja": "魚がいっぱい。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663511,
+      "src": "19d778fc95ae",
+      "ja": "きれいみたい。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663512,
+      "src": "cae61faba41d",
+      "ja": "……あの釣り糸がある……あれで腕を縫える。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663513,
+      "src": "37c0f8a3f4b5",
+      "ja": "この辺のどこかに、医療品があるはず。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663518,
+      "src": "66484851688e",
+      "ja": "さて、ルークはまだ言い足りないようだな。サラはどこだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 358663519,
+      "src": "3df9bb0696b1",
+      "ja": "本を読んでいる。この話に加わる必要はない。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663520,
+      "src": "218d094abca0",
+      "ja": "……私はもう決めた。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663521,
+      "src": "9df75cfd6c81",
+      "ja": "誰にも言わないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663522,
+      "src": "c8ac7dce03b1",
+      "ja": "どういう意味？",
+      "status": "Machine"
+    },
+    {
+      "id": 358663523,
+      "src": "db88f4d954d1",
+      "ja": "ケガしてたのに、助けてくれなかったから。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663524,
+      "src": "b18de19ab306",
+      "ja": "わたしは何もしてない。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663525,
+      "src": "c7dd44c21632",
+      "ja": "ごめんなさい、知らなかったの。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663526,
+      "src": "2119afa6d293",
+      "ja": "脅さなくてもいいでしょ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663527,
+      "src": "5f31a63ba2c5",
+      "ja": "いつかは大人にならなきゃいけないでしょ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663528,
+      "src": "12cee60cb75c",
+      "ja": "ひどい見た目だよね。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663529,
+      "src": "176fd4aa16ee",
+      "ja": "腕をなくすよりはまし。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663530,
+      "src": "ccab09add58b",
+      "ja": "いいよ。わかるから。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663531,
+      "src": "cdac72a56387",
+      "ja": "完全にやりすぎだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663532,
+      "src": "c4dc542b511f",
+      "ja": "何があったの？",
+      "status": "Machine"
+    },
+    {
+      "id": 358663533,
+      "src": "d3a91c536066",
+      "ja": "ひどい目には、みんなあってるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663537,
+      "src": "f38597b39e11",
+      "ja": "わたしを撃つところだったんだよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 358663538,
+      "src": "67720c9c4ab0",
+      "ja": "あの人、嫌い。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663539,
+      "src": "014fe348b5fe",
+      "ja": "わたしが殺した。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663540,
+      "src": "69e16bfa4406",
+      "ja": "わたしはただの子どもだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663541,
+      "src": "1d17b9ac4ee4",
+      "ja": "え……？",
+      "status": "Machine"
+    },
+    {
+      "id": 358663542,
+      "src": "262c2dd95248",
+      "ja": "そんな言い方しないで。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663543,
+      "src": "ac32becb5dae",
+      "ja": "長居はしないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663544,
+      "src": "f83bc53f9f96",
+      "ja": "ごめんって言ってるでしょ？",
+      "status": "Machine"
+    },
+    {
+      "id": 358663545,
+      "src": "4b56a59ede5c",
+      "ja": "ルークが、いていいって言ってくれた。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663546,
+      "src": "cc6c5592c2c6",
+      "ja": "誰の赤ちゃんなの？",
+      "status": "Machine"
+    },
+    {
+      "id": 358663547,
+      "src": "2ed5943af703",
+      "ja": "机の引き出し",
+      "status": "Machine"
+    },
+    {
+      "id": 358663548,
+      "src": "d1561c6c7572",
+      "ja": "洋服だんすの引き出し",
+      "status": "Machine"
+    },
+    {
+      "id": 358663549,
+      "src": "c9ce92f011b1",
+      "ja": "洋服だんす",
+      "status": "Machine"
+    },
+    {
+      "id": 358663550,
+      "src": "210e51e01936",
+      "ja": "机",
+      "status": "Machine"
+    },
+    {
+      "id": 358663552,
+      "src": "a71e75732446",
+      "ja": "腕時計",
+      "status": "Machine"
+    },
+    {
+      "id": 358663554,
+      "src": "bcda0dc23a10",
+      "ja": "……でも、まだ包帯と、傷が感染しないようにするものが要る。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663555,
+      "src": "97461772c55f",
+      "ja": "でも、包帯はまだ要る。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663556,
+      "src": "f02b9508419d",
+      "ja": "……でも、傷が感染しないようにするものが、まだ要る。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663557,
+      "src": "dc667c742930",
+      "ja": "……必要なものは、これで全部かな。早くここを出なきゃ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663560,
+      "src": "bce6377f96cc",
+      "ja": "何も言うことはないわけ？\u3000欲しいものは手に入ったんだろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663561,
+      "src": "1a3c360fe0d5",
+      "ja": "{body-sitcabin}わたしはただの子どもだよ……",
+      "status": "Machine"
+    },
+    {
+      "id": 358663562,
+      "src": "419669d44603",
+      "ja": "自分が何やってるか、ちゃんとわかってるくせに。こっちは問題だらけなんだ。これ以上、クソみたいな厄介ごとはいらないんだよ。わかった？",
+      "status": "Machine"
+    },
+    {
+      "id": 358663563,
+      "src": "813214880f79",
+      "ja": "そりゃよかったね。でも、ここじゃそうはいかないんだよ。物事はみんなで決めるんだ。それに、あんた、そろそろ長居しすぎなんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663564,
+      "src": "7f0e06767763",
+      "ja": "{body-sitcabin}ルークが、いていいって言ってくれた。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663565,
+      "src": "1a7d308d8026",
+      "ja": "{body-sitcabin}長居はしないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663567,
+      "src": "cae6ad4aaf69",
+      "ja": "今さら遅いよ。あんたが現れた瞬間から、厄介の種になるってわかってたんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663568,
+      "src": "cc6c5592c2c6",
+      "ja": "誰の赤ちゃんなの？",
+      "status": "Machine"
+    },
+    {
+      "id": 358663569,
+      "src": "e8c67d543e19",
+      "ja": "そのクソ生意気な口を閉じな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663570,
+      "src": "6cd260501254",
+      "ja": "{body-sitcabin}誰の赤ちゃんなの？",
+      "status": "Machine"
+    },
+    {
+      "id": 358663571,
+      "src": "c442d2fa8759",
+      "ja": "何だって……？",
+      "status": "Machine"
+    },
+    {
+      "id": 358663572,
+      "src": "b7b6a200c13e",
+      "ja": "{body-sitcabin}アルヴィンの子じゃないなら、誰の子なの？",
+      "status": "Machine"
+    },
+    {
+      "id": 358663573,
+      "src": "9df75cfd6c81",
+      "ja": "誰にも言わないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663574,
+      "src": "c9e05728164b",
+      "ja": "{body-sitcabin}誰にも言わないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663575,
+      "src": "4818c74f9a7b",
+      "ja": "わたしには優しくしたほうがいいよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663576,
+      "src": "21b8d603044e",
+      "ja": "{body-sitcabin}わたしには、優しくしといたほうがいいと思うよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663577,
+      "src": "2abb25964548",
+      "ja": "{body-sitcabin}忠告してあげてるだけ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663578,
+      "src": "a1373af310c8",
+      "ja": "あんたがクソみたいに厄介な子だってことは、わかってたよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663579,
+      "src": "2ee24304c5dd",
+      "ja": "わたしはただの子どもだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663580,
+      "src": "4b56a59ede5c",
+      "ja": "ルークが、いていいって言ってくれた。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663581,
+      "src": "ac32becb5dae",
+      "ja": "長居はしないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663582,
+      "src": "262c2dd95248",
+      "ja": "そんな言い方しないで。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663583,
+      "src": "a9a6b0910306",
+      "ja": "痛い目にあいたくなきゃ、せいぜいケツに気をつけな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663584,
+      "src": "48aecb0eb524",
+      "ja": "でなきゃ何だっての？\u3000あたしにクソみたいな手は通用しないよ。旦那とは違うんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663585,
+      "src": "74ee481608f9",
+      "ja": "{body-sitcabin}お母さんになるなら、言葉づかいに気をつけたほうがいいよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663586,
+      "src": "bb7ff2838f82",
+      "ja": "{body-sitcabin}そんな言い方しないで。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663620,
+      "src": "7c1a0c784d68",
+      "ja": "じゃあ、あの子をここに入れろって言うの……？",
+      "status": "Machine"
+    },
+    {
+      "id": 358663621,
+      "src": "65707a1f5459",
+      "ja": "いや。ただ、あんまり印象がよくねえって言ってるだけだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663622,
+      "src": "bdcdf7f76c87",
+      "ja": "単なる予防措置だ。誰だって同じことをする。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663626,
+      "src": "6a3efcc4fb8a",
+      "ja": "どうだかな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663627,
+      "src": "f150a70d6cd5",
+      "ja": "連れが誰であれ、おそらくあの子を探しに来るだろう。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663628,
+      "src": "b84957a3bb8d",
+      "ja": "そりゃいい。連れが来てみりゃ、俺たちはあの子を物置に閉じ込めてるってわけだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663629,
+      "src": "cb0cdf6cbc42",
+      "ja": "ありうるな。わかったもんじゃねえ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663630,
+      "src": "114755086c30",
+      "ja": "あいつは誰かとつるんでる。こんなとこに一人でいるわけがねえ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663631,
+      "src": "870bad759a3c",
+      "ja": "カーヴァーとつながってたって、おかしくないんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663632,
+      "src": "ae8ed5daed6e",
+      "ja": "よせよ。ありえねえって。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663635,
+      "src": "bdcdf7f76c87",
+      "ja": "単なる予防措置だ。誰だって同じことをする。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663637,
+      "src": "114755086c30",
+      "ja": "あいつは誰かとつるんでる。こんなとこに一人でいるわけがねえ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663638,
+      "src": "cb0cdf6cbc42",
+      "ja": "ありうるな。わかったもんじゃねえ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663639,
+      "src": "ae8ed5daed6e",
+      "ja": "よせよ。ありえねえって。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663640,
+      "src": "65707a1f5459",
+      "ja": "いや。ただ、あんまり印象がよくねえって言ってるだけだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663641,
+      "src": "7c1a0c784d68",
+      "ja": "じゃあ、あの子をここに入れろって言うの……？",
+      "status": "Machine"
+    },
+    {
+      "id": 358663642,
+      "src": "b84957a3bb8d",
+      "ja": "そりゃいい。連れが来てみりゃ、俺たちはあの子を物置に閉じ込めてるってわけだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663643,
+      "src": "6a3efcc4fb8a",
+      "ja": "どうだかな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663644,
+      "src": "f150a70d6cd5",
+      "ja": "連れが誰であれ、おそらくあの子を探しに来るだろう。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663645,
+      "src": "870bad759a3c",
+      "ja": "カーヴァーとつながってたって、おかしくないんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663662,
+      "src": "b84957a3bb8d",
+      "ja": "そりゃいい。連れが来てみりゃ、俺たちはあの子を物置に閉じ込めてるってわけだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663664,
+      "src": "ae8ed5daed6e",
+      "ja": "よせよ。ありえねえって。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663666,
+      "src": "7c1a0c784d68",
+      "ja": "じゃあ、あの子をここに入れろって言うの……？",
+      "status": "Machine"
+    },
+    {
+      "id": 358663667,
+      "src": "cb0cdf6cbc42",
+      "ja": "ありうるな。わかったもんじゃねえ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663668,
+      "src": "f150a70d6cd5",
+      "ja": "連れが誰であれ、おそらくあの子を探しに来るだろう。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663669,
+      "src": "114755086c30",
+      "ja": "あいつは誰かとつるんでる。こんなとこに一人でいるわけがねえ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663670,
+      "src": "870bad759a3c",
+      "ja": "カーヴァーとつながってたって、おかしくないんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663671,
+      "src": "65707a1f5459",
+      "ja": "いや。ただ、あんまり印象がよくねえって言ってるだけだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663672,
+      "src": "bdcdf7f76c87",
+      "ja": "単なる予防措置だ。誰だって同じことをする。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663674,
+      "src": "0d98d05188b3",
+      "ja": "台所で話し合いだ……！",
+      "status": "Machine"
+    },
+    {
+      "id": 358663678,
+      "src": "49b1bd8ba499",
+      "ja": "お前、どこ行くんだ……？",
+      "status": "Machine"
+    },
+    {
+      "id": 358663679,
+      "src": "2eb1941a5a95",
+      "ja": "セーターを取ってくる。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663680,
+      "src": "b72417a6d038",
+      "ja": "すぐに終わる。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663684,
+      "src": "76f642ba6b69",
+      "ja": "そろそろ終わりにしないか……？\u3000サラが寝る支度をできているか、確かめたいんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663687,
+      "src": "08f7918ee644",
+      "ja": "へえ。まだいたんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663688,
+      "src": "d39ffb765f7c",
+      "ja": "{body-sitcabin}いたら、まずい？",
+      "status": "Machine"
+    },
+    {
+      "id": 358663689,
+      "src": "3486d078608d",
+      "ja": "あたしなら、くつろいだりしないけどね。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663690,
+      "src": "08f7918ee644",
+      "ja": "へえ。まだいたんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663691,
+      "src": "3486d078608d",
+      "ja": "あたしなら、くつろいだりしないけどね。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663694,
+      "src": "9ee28190e852",
+      "ja": "ダック……",
+      "status": "Machine"
+    },
+    {
+      "id": 358663699,
+      "src": "1b035d40141a",
+      "ja": "待ちなさい。もうすぐ終わる。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663700,
+      "src": "26f43afe5aea",
+      "ja": "わかったよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663701,
+      "src": "43786d42a388",
+      "ja": "小便してくる。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663702,
+      "src": "422d06f7284f",
+      "ja": "ここを出ようと思ってる。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663703,
+      "src": "5cbf47b90469",
+      "ja": "死んじゃった。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663704,
+      "src": "2de1e0541e96",
+      "ja": "それって関係ある？",
+      "status": "Machine"
+    },
+    {
+      "id": 358663705,
+      "src": "8e35cacfe836",
+      "ja": "ちょっと待て。もう一つ話しておきたいことがある。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663706,
+      "src": "fbf247e43d37",
+      "ja": "ドア",
+      "status": "Machine"
+    },
+    {
+      "id": 358663707,
+      "src": "d17d84a60499",
+      "ja": "終了",
+      "status": "Machine"
+    },
+    {
+      "id": 358663709,
+      "src": "913070d95e1d",
+      "ja": "指切りする",
+      "status": "Machine"
+    },
+    {
+      "id": 358663710,
+      "src": "be049bcf289a",
+      "ja": "うん、わかる。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663711,
+      "src": "2e80e3b90d7a",
+      "ja": "まあね。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663712,
+      "src": "612e31247a07",
+      "ja": "つらいことは誰にでも起きる。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663713,
+      "src": "193813628fa6",
+      "ja": "{body-sitcabin}{thinkinga}うん、まあね。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663714,
+      "src": "4992831d70e4",
+      "ja": "{body-sitcabin}{happya}わかるよ。うん。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663715,
+      "src": "d501b3ba23c7",
+      "ja": "つらいことは、誰にだって起きてるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663716,
+      "src": "a30d54324a9d",
+      "ja": "それから、リーに会った。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663717,
+      "src": "3aa8fc5e5d3a",
+      "ja": "しばらく、ほかの人たちと生き延びた。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663718,
+      "src": "a6049af1d0bc",
+      "ja": "そのうち、ある人が見つけてくれた。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663719,
+      "src": "12c24b9b5e02",
+      "ja": "パパとママを探そうとした。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663720,
+      "src": "432f5a4c6d8f",
+      "ja": "最初は、ベビーシッターと留守番してた。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663721,
+      "src": "6e19c9f9fc92",
+      "ja": "パパとママは出かけたきり、帰ってこなかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663722,
+      "src": "8e35cacfe836",
+      "ja": "ちょっと待て。もう一つ話しておきたいことがある。",
+      "status": "Machine"
+    },
+    {
+      "id": 358663723,
+      "src": "8f1913f50e8a",
+      "ja": "針",
+      "status": "Machine"
+    },
+    {
+      "id": 358663724,
+      "src": "35093974de3a",
+      "ja": "盗み聞きする",
+      "status": "Machine"
+    }
+  ]
+}

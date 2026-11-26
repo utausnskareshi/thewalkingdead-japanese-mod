@@ -1,0 +1,1351 @@
+{
+  "schema": 1,
+  "set": "WalkingDead106",
+  "landb": "env_roadtile106ch3_english.landb",
+  "entries": [
+    {
+      "id": 354500610,
+      "src": "5f9d2b409d65",
+      "ja": "{thinkinga}あと60マイルくらいか……たぶん。どうってことねえ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354500611,
+      "src": "fe76c778f10c",
+      "ja": "{normala}とにかく、たどり着かなきゃ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354500612,
+      "src": "07be420905c8",
+      "ja": "{feara}俺は別に――",
+      "status": "Machine"
+    },
+    {
+      "id": 354500613,
+      "src": "50797cf22e07",
+      "ja": "{thinkinga}いいって、お前が死体に何しようと、知ったこっちゃねえよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354500614,
+      "src": "f1388518b2ce",
+      "ja": "{angrya}しねえよ――",
+      "status": "Machine"
+    },
+    {
+      "id": 354500615,
+      "src": "17f47e68448d",
+      "ja": "{happya}へえ、そんなとこに突っ立ってるとは、いい度胸してんじゃねえか。そのうち死ぬだろうが、俺の知ったこっちゃねえ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354500616,
+      "src": "6a96c67965a7",
+      "ja": "{normalb}名前は？",
+      "status": "Machine"
+    },
+    {
+      "id": 354500617,
+      "src": "b86c08b9dbf1",
+      "ja": "ラッセル。",
+      "status": "Machine"
+    },
+    {
+      "id": 354500618,
+      "src": "d3241c9010fe",
+      "ja": "クソったれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354500619,
+      "src": "b87ff49e037e",
+      "ja": "関係ねえだろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354500620,
+      "src": "c79f51723dc7",
+      "ja": "{normalb}ラッセル。",
+      "status": "Machine"
+    },
+    {
+      "id": 354500621,
+      "src": "1b60f8eedbee",
+      "ja": "じゃあ、そのかばんは盗んだもんじゃねえんだな。",
+      "status": "Machine"
+    },
+    {
+      "id": 354500622,
+      "src": "3cc198fceeab",
+      "ja": "{angrya}クソったれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354500623,
+      "src": "87f44e7d9a0e",
+      "ja": "{angrya}ちょうど、クソったれみてえなツラしてると思ってたとこだ。クソったれには礼儀ってもんがねえ。{thinkinga}クソったれのおふくろは、礼儀を教えなかったらしい。{normalb}いや、おふくろさんはラッセルって名前をつけてくれて、礼儀をなくしたのは大きくなってからかもな。",
+      "status": "Machine"
+    },
+    {
+      "id": 354500624,
+      "src": "b3234fa1f702",
+      "ja": "{thinkinga}そのかばんを盗んだんでなけりゃな。",
+      "status": "Machine"
+    },
+    {
+      "id": 354500625,
+      "src": "f3d2e22e99c0",
+      "ja": "{normalb}関係ねえだろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354500626,
+      "src": "d67ddab649d5",
+      "ja": "{thinkinga}何だよ、ラッセルって名前が気に入らねえのか？",
+      "status": "Machine"
+    },
+    {
+      "id": 354500627,
+      "src": "d29c81398a26",
+      "ja": "{angrya}それとも、お前か、お前のダチが身ぐるみはいだ奴の名前ってだけか、ああ？",
+      "status": "Machine"
+    },
+    {
+      "id": 354500628,
+      "src": "f2a5a07f93bd",
+      "ja": "{normala}なあ、ラッセル、俺は名前を聞いただけだぜ。ノルウェーの国王が誰かなんて、クソ難しいこと聞いてねえだろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354500629,
+      "src": "62c7ebebee05",
+      "ja": "{thinkinga}けど、早合点かもな。ラッセルってのは、お前がそのかばんを奪った相手の名前かもしれねえ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354500630,
+      "src": "1955ab44ea4f",
+      "ja": "{thinkinga}盗んだんだとしても、誰から盗もうが俺はどうでもいい。人から奪うのが好きなギャングにでも入ってんのかもな。知らねえけど。",
+      "status": "Machine"
+    },
+    {
+      "id": 354500631,
+      "src": "3e647c8d3ca0",
+      "ja": "{happya}どっかのグループに入ってんのか？\u3000パーカー着たダチがいて、俺が用心しなきゃなんねえとか？",
+      "status": "Machine"
+    },
+    {
+      "id": 354500632,
+      "src": "b65e847b9496",
+      "ja": "{angrya}俺から盗んだら、喉をかっ切ってやるからな。誰とつるんでようが関係ねえ。わかったか？",
+      "status": "Machine"
+    },
+    {
+      "id": 354500633,
+      "src": "5c181b15c7d8",
+      "ja": "俺のだ。盗んでねえ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354500634,
+      "src": "a868f4e7bb83",
+      "ja": "ギャングじゃねえよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354500635,
+      "src": "f0981b7b5160",
+      "ja": "ほっといてくれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354500637,
+      "src": "b54cedded5e7",
+      "ja": "{angrya}ほっといてくれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354500638,
+      "src": "5b36fb043691",
+      "ja": "{happya}クソったれ。クーーーソったれーー。なあ、いいだろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354500639,
+      "src": "8db50f49424f",
+      "ja": "{happya}ラッセル。ラッセーール。なあ、いいだろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354500640,
+      "src": "a3c0e68afe2a",
+      "ja": "{normalb}いいから車に乗れよ。じゃねえと、ここで食われちまうぞ。それに俺は退屈してんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354500641,
+      "src": "b4cf0cce6e05",
+      "ja": "{normala}ほら、来いよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354500642,
+      "src": "70ef3db1ae0c",
+      "ja": "{happya}ほれ、急げ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354500643,
+      "src": "1204f6d2a381",
+      "ja": "{thinkinga}（舌打ち）いつまでも待っちゃいねえぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354500644,
+      "src": "178eddf063a3",
+      "ja": "{angrya}ああ、そうかよ。クソッ！\u3000勝手にしやがれ！",
+      "status": "Machine"
+    },
+    {
+      "id": 354500649,
+      "src": "11abec5089df",
+      "ja": "{normalb}んっ……",
+      "status": "Machine"
+    },
+    {
+      "id": 354500650,
+      "src": "7e19938a9b2a",
+      "ja": "{normala}缶詰、こんなに持ってくるんじゃなかったかもな。",
+      "status": "Machine"
+    },
+    {
+      "id": 354500651,
+      "src": "e902891fda44",
+      "ja": "{normala}遅くなってきたな。",
+      "status": "Machine"
+    },
+    {
+      "id": 354500652,
+      "src": "23ec1b69662b",
+      "ja": "{normala}暗くなる前に、どっか安全な場所を見つけねえと。",
+      "status": "Machine"
+    },
+    {
+      "id": 354500653,
+      "src": "982635c7e84b",
+      "ja": "{feara}急いだほうがいいかもな。",
+      "status": "Machine"
+    },
+    {
+      "id": 354500654,
+      "src": "0d8b552ac85b",
+      "ja": "{feara}クソッ、クソッ、クソッ……",
+      "status": "Machine"
+    },
+    {
+      "id": 354500658,
+      "src": "22ca8d763900",
+      "ja": "わかった。ああ、乗せてくれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354500659,
+      "src": "635d5acd2568",
+      "ja": "いや、いいよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354500660,
+      "src": "7f7ef6331fbf",
+      "ja": "ステーツボロまで乗せてってくれるか？",
+      "status": "Machine"
+    },
+    {
+      "id": 354500662,
+      "src": "23af31f5bbc5",
+      "ja": "{normala}俺のだ。盗んでねえ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354500663,
+      "src": "cfcdb207d13c",
+      "ja": "{normala}そうか、ならいい。{angrya}泥棒は嫌いなんでな。",
+      "status": "Machine"
+    },
+    {
+      "id": 354500664,
+      "src": "2ac48bd5af4f",
+      "ja": "{normala}おいおい、俺は人種差別なんかしてねえぞ。見たまんまを言ってるだけだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354500665,
+      "src": "5f754f915d43",
+      "ja": "{angrya}ギャングじゃねえよ。{disgusta}今の、クソみてえな人種差別だぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354500666,
+      "src": "ebe9924c75ef",
+      "ja": "{disgusta}うっ、おえっ。クソ気持ちわりい……",
+      "status": "Machine"
+    },
+    {
+      "id": 354500667,
+      "src": "c3c8a6d8a802",
+      "ja": "［その場にとどまる］",
+      "status": "Machine"
+    },
+    {
+      "id": 354500668,
+      "src": "3f655f9ea47e",
+      "ja": "［隠れる］",
+      "status": "Machine"
+    },
+    {
+      "id": 354500669,
+      "src": "0f4edbd59b56",
+      "ja": "何か変だったら逃げる。",
+      "status": "Machine"
+    },
+    {
+      "id": 354500670,
+      "src": "0ba10c0b22e5",
+      "ja": "乗せてもらえるかも。",
+      "status": "Machine"
+    },
+    {
+      "id": 354500671,
+      "src": "dbf61110bee7",
+      "ja": "ばかげてる。",
+      "status": "Machine"
+    },
+    {
+      "id": 354500672,
+      "src": "ff09bb680422",
+      "ja": "{normalb}何か変だったら、全力で逃げてやる。",
+      "status": "Machine"
+    },
+    {
+      "id": 354500673,
+      "src": "a4607a981203",
+      "ja": "{normala}こいつ、乗せてくれるかもな。{thinkinga}たぶん。",
+      "status": "Machine"
+    },
+    {
+      "id": 354500674,
+      "src": "9703f505e88e",
+      "ja": "{angrya}マジでばかげてる。クソッ。隠れときゃよかった。クソッ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354500709,
+      "src": "aed28f6c1f28",
+      "ja": "{body-driveright}{disgusta}そこで彼女といちゃついてんのが見えてるぜ。うわ、マジかよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354500710,
+      "src": "13de9e57481b",
+      "ja": "{disgusta}そこで彼氏と隠れてんのが見えてるぜ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354500711,
+      "src": "2842d66ade8c",
+      "ja": "やべえ……",
+      "status": "Machine"
+    },
+    {
+      "id": 354500712,
+      "src": "df02f41c578d",
+      "ja": "くたばれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354500713,
+      "src": "f7b4beaf245b",
+      "ja": "面倒はごめんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354500714,
+      "src": "9af85e0e5a2c",
+      "ja": "{disgusta}気持ちわりいな、坊主。{normala}まあ、お前が死体と何しようが、とやかく言う気はねえけどな。どう楽しもうがお前の勝手だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354500715,
+      "src": "031abde0adb9",
+      "ja": "やべえ……",
+      "status": "Machine"
+    },
+    {
+      "id": 354500716,
+      "src": "d1862c2ce9b3",
+      "ja": "{normalb}気をつけな。今は知らねえ奴を怒らせていい時代じゃねえぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354500717,
+      "src": "95e7a054f541",
+      "ja": "{angrya}そいつはクソ失礼じゃねえか、坊主。",
+      "status": "Machine"
+    },
+    {
+      "id": 354500718,
+      "src": "4acb3cf5a52b",
+      "ja": "{angrya}くたばれ。とっとと失せろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354500719,
+      "src": "dc66fa273fda",
+      "ja": "{angrya}坊主じゃねえ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354500720,
+      "src": "b6835bfb72e8",
+      "ja": "{feara}面倒はごめんだ、頼むよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354500721,
+      "src": "afd46361b424",
+      "ja": "{thinkinga}そこのお友達と二人きりにしてほしいってか？",
+      "status": "Machine"
+    },
+    {
+      "id": 354500722,
+      "src": "8a1e9330ada3",
+      "ja": "{feara}違う、ただ……ほっといてくれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354500723,
+      "src": "2f892b227a86",
+      "ja": "{thinkinga}おい、息してんのが見えてるぜ。森から出てくる死人どもにもな。",
+      "status": "Machine"
+    },
+    {
+      "id": 354500724,
+      "src": "74c6f19c424d",
+      "ja": "{happya}ハハッ、こりゃ傑作だ。あんなのに引っかかるなんて、一体どうやって今まで生きてこれたんだ！？\u3000{thinkinga}いや、マジでよ、なんでまだどっかの田舎者の冷凍庫に入ってねえんだ！？",
+      "status": "Machine"
+    },
+    {
+      "id": 354500726,
+      "src": "6a05a719a3a7",
+      "ja": "{crazya}バーン！",
+      "status": "Machine"
+    },
+    {
+      "id": 354500727,
+      "src": "a18b53e06f74",
+      "ja": "{happyA}今のでお前、死んでたぜ！",
+      "status": "Machine"
+    },
+    {
+      "id": 354500728,
+      "src": "2cf94e17033e",
+      "ja": "{thinkingA}お前はどうしようもねえバカか、自分を強えと思い込んでるか……まあ、両方だろうな。",
+      "status": "Machine"
+    },
+    {
+      "id": 354500733,
+      "src": "df02f41c578d",
+      "ja": "くたばれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354500734,
+      "src": "f7b4beaf245b",
+      "ja": "面倒はごめんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354500735,
+      "src": "987977424407",
+      "ja": "乗せてほしい。",
+      "status": "Machine"
+    },
+    {
+      "id": 354500739,
+      "src": "f260844c056e",
+      "ja": "{normalb}こんなとこに突っ立ってても、ろくなことにならねえぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354500740,
+      "src": "5a0c2440f803",
+      "ja": "{normala}頼むから、ほっといてくれよ……誰も傷つけちゃいねえだろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354500741,
+      "src": "156c177b1881",
+      "ja": "{thinkinga}なんでそう言える？\u3000{angrya}女あさりにこの道を歩いてて、そのうち誰かを傷つけるのかもしれねえ。今ここでお前を殺しときゃ、この荒れた国のためになるかもな。",
+      "status": "Machine"
+    },
+    {
+      "id": 354500742,
+      "src": "5f92d70cd870",
+      "ja": "{normalb}けど正直、俺は正義の味方じゃねえ。生かしといてやるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354500743,
+      "src": "bb587d5bfb63",
+      "ja": "{normalb}乗せてほしいんだ。あんたには車がある。{feara}",
+      "status": "Machine"
+    },
+    {
+      "id": 354500744,
+      "src": "18bf0cd7684b",
+      "ja": "{thinkinga}その分、働く気はあるか？\u3000俺にも欲求ってもんがあるんでな。言ってる意味、わかるよな。",
+      "status": "Machine"
+    },
+    {
+      "id": 354500745,
+      "src": "09b8ea886cfd",
+      "ja": "{normalb}冗談だよ、からかっただけだって。",
+      "status": "Machine"
+    },
+    {
+      "id": 354500746,
+      "src": "49a1344d2e98",
+      "ja": "{thinkinga}俺には両方に見えるがな。",
+      "status": "Machine"
+    },
+    {
+      "id": 354500747,
+      "src": "32e8d4a6189f",
+      "ja": "{normalb}わかった。ああ。{happya}乗せてくれ。助かるよ、ありがとう。",
+      "status": "Machine"
+    },
+    {
+      "id": 354500748,
+      "src": "050114b660e3",
+      "ja": "{happyb}そうこなくっちゃ！\u3000乗れよ、ぶっ飛ばそうぜ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354500749,
+      "src": "b1eda4a9a279",
+      "ja": "{feara}ばあちゃんの家に行こうとしてて……",
+      "status": "Machine"
+    },
+    {
+      "id": 354500750,
+      "src": "6b8ff384e9e8",
+      "ja": "{happya}マジか、ばあちゃんはパーティー好きか？\u3000{normala}いいから乗れ。そのうち着くさ、そこか、どっかにはな。",
+      "status": "Machine"
+    },
+    {
+      "id": 354500751,
+      "src": "8d5a6217c8a4",
+      "ja": "{normalb}いや、いいよ。ありがと。乗せてもらわなくていい。",
+      "status": "Machine"
+    },
+    {
+      "id": 354500752,
+      "src": "fb134b861645",
+      "ja": "{angrya}ったく、そうピリピリすんなって。",
+      "status": "Machine"
+    },
+    {
+      "id": 354500753,
+      "src": "6b036d89c4d2",
+      "ja": "{angrya}いいって言ってんだろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354500754,
+      "src": "2b8b4850728b",
+      "ja": "{angryb}ああ、そうかよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 354500755,
+      "src": "93fbfa6b4fa5",
+      "ja": "{feara}ステーツボロまで乗せてってくれるか？",
+      "status": "Machine"
+    },
+    {
+      "id": 354500756,
+      "src": "58cc7bf5a875",
+      "ja": "{thinkinga}あー、おう、いいぜ、かまわねえよ。遠回りになるかもしれねえけどな。",
+      "status": "Machine"
+    },
+    {
+      "id": 354500759,
+      "src": "a9bae68d349d",
+      "ja": "{feara}ちくしょう。クソッ。クソッ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354500767,
+      "src": "bd79c8a2289d",
+      "ja": "{happya}ほらよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354500768,
+      "src": "f36aa0f28410",
+      "ja": "遠慮しとくよ、ありがと。",
+      "status": "Machine"
+    },
+    {
+      "id": 354500769,
+      "src": "c10c03715605",
+      "ja": "ああ、もらうよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354500770,
+      "src": "c824e30e7b73",
+      "ja": "そんなクソみてえなもん、いらねえよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354500771,
+      "src": "07d2e2a98a6b",
+      "ja": "{thinkinga}お堅い奴じゃねえよな？\u3000世界はもう終わっちまってんだ。こんなの、屁でもねえよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354500772,
+      "src": "59d19970da00",
+      "ja": "{disgusta}違うよ、ただいらねえだけだ。いいだろ？",
+      "status": "Machine"
+    },
+    {
+      "id": 354500773,
+      "src": "6dac374dac6e",
+      "ja": "{normala}遠慮しとくよ、ありがと。",
+      "status": "Machine"
+    },
+    {
+      "id": 354500774,
+      "src": "de8fabfc877c",
+      "ja": "{normala}わかった、わかったよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354500777,
+      "src": "75a02e362d4c",
+      "ja": "{angryb}クソみてえなもんだと？\u3000何もわかっちゃいねえな。こいつを手に入れるのに、死にかけたんだぞ。{angrya}無理やり飲ませてやろうかって気分だぜ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354500778,
+      "src": "d64ec38132d4",
+      "ja": "{angrya}あんたの言いなりになんかならねえよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354500779,
+      "src": "28fe1787f62a",
+      "ja": "{angrya}そんなクソみてえなもん、いらねえよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354500780,
+      "src": "e7778ee192d7",
+      "ja": "{happya}ハハハ、わかったよ、タフガイ。そうじゃねえのはお互いわかってるがな、まあいい。飲めば、ちったあましになるのによ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354500781,
+      "src": "2569e483870d",
+      "ja": "{thinkinga}だんまり決め込まれると、俺が出したもんじゃ不足だって言われてる気がすんだよ。{angrya}気に入らねえな。これっぽっちもな。",
+      "status": "Machine"
+    },
+    {
+      "id": 354500782,
+      "src": "875a365a114b",
+      "ja": "{thinkinga}せめて、どこから来たかくらい話してくれよ。どっかのグループにいたんだろ？",
+      "status": "Machine"
+    },
+    {
+      "id": 354500783,
+      "src": "363d7fe8a8a8",
+      "ja": "{happya}お前がいたとこに、いい女はいたか？\u3000お前を降ろしたら、引き返して寄ってくかな。",
+      "status": "Machine"
+    },
+    {
+      "id": 354500784,
+      "src": "c10c03715605",
+      "ja": "ああ、いいよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354500785,
+      "src": "d6f11f4c7247",
+      "ja": "「いい女」はいねえよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354500786,
+      "src": "e09661f33678",
+      "ja": "黙って走ろうぜ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354500787,
+      "src": "697c2eee8c20",
+      "ja": "{normalb}ああ、いいよ。まあ、一緒にいた連中のことなら話す。",
+      "status": "Machine"
+    },
+    {
+      "id": 354500788,
+      "src": "07819f14ac8a",
+      "ja": "{normala}はは、えっと……{sada}わかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 354500789,
+      "src": "2978e356f836",
+      "ja": "{happya}おいしいとこは端折んなよ、いいな？",
+      "status": "Machine"
+    },
+    {
+      "id": 354500790,
+      "src": "c3f790dac5d8",
+      "ja": "{sada}わかったよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354500791,
+      "src": "c5357c20aec6",
+      "ja": "{thinkinga}ちぇっ、今の質問は取り消しだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354500792,
+      "src": "6c0fb753ef77",
+      "ja": "{normala}言葉尻にこだわってんじゃねえよ、ラス！\u3000{happya}ダチに詳しく教えろって。",
+      "status": "Machine"
+    },
+    {
+      "id": 354500793,
+      "src": "013fb4d9cee7",
+      "ja": "{normala}いや、その……「いい女」は、いねえよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354500794,
+      "src": "f90ddd8e3641",
+      "ja": "{normala}けっこう好きな子はいたけど。",
+      "status": "Machine"
+    },
+    {
+      "id": 354500795,
+      "src": "5b3442129786",
+      "ja": "{feara}黙って走ろうぜ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354500796,
+      "src": "08f1e96470d5",
+      "ja": "{thinkingb}一緒に運転しようってか？\u3000俺の膝にでも座りてえのか？",
+      "status": "Machine"
+    },
+    {
+      "id": 354500797,
+      "src": "1ece857b9c47",
+      "ja": "{normalb}ただ、話したくねえんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354500798,
+      "src": "7c903814216b",
+      "ja": "{thinkinga}手ごわい奴だな、ラス。",
+      "status": "Machine"
+    },
+    {
+      "id": 354500800,
+      "src": "635cda07a798",
+      "ja": "{thinkinga}ふん。",
+      "status": "Machine"
+    },
+    {
+      "id": 354500801,
+      "src": "de3fb6259e66",
+      "ja": "{angrya}スティーヴはヤバい奴だったけど、みんなあいつについてた。わかるだろ？\u3000{normalb}七人がちょうどいい数なんだって言ってさ。だから、誰も仲間に入れなかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 354500802,
+      "src": "a97c6ce37a5c",
+      "ja": "{angrya}ああ、誰もしてねえよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354500803,
+      "src": "5d79acc0bf44",
+      "ja": "{normalb}全部吐き出しちまえよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354500804,
+      "src": "93a4d6e90f0f",
+      "ja": "{fearb}ただ……「こいつらを殺して物を奪うか？」って言って、バン、そいつらは死んでるんだ。{sada}とにかく……俺には耐えられなかった。何週間もそんなのが続いて、荷物をまとめて、一人でばあちゃんの家に向かって、家族を探そうって決めたんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354500805,
+      "src": "a83b637929a0",
+      "ja": "{feara}生存者を見つけると、毎回同じだった。あいつは……あいつは……",
+      "status": "Machine"
+    },
+    {
+      "id": 354500806,
+      "src": "194b58a6bf08",
+      "ja": "{disgusta}リーダーはスティーヴって奴だった。",
+      "status": "Machine"
+    },
+    {
+      "id": 354500807,
+      "src": "91849af8fdb4",
+      "ja": "{normala}じゃあ、その娘とヤった奴はいねえってわけか。",
+      "status": "Machine"
+    },
+    {
+      "id": 354500808,
+      "src": "1ca86c313e09",
+      "ja": "{sada}俺たちは七人だった。そこに家族はいなかった。みんな、ステーツボロのばあちゃんの家にいたから。",
+      "status": "Machine"
+    },
+    {
+      "id": 354500809,
+      "src": "4c13f9b8d028",
+      "ja": "{normala}その娘の話に戻れよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354500810,
+      "src": "2c754a59dff0",
+      "ja": "{normalb}俺と同い年くらいの娘がいる父親がいた。元警官だって言う奴もいたけど、誰も本気にしてなかった。それと、教師とその奥さん。",
+      "status": "Machine"
+    },
+    {
+      "id": 354500811,
+      "src": "5fd949cb0f54",
+      "ja": "{thinkinga}その娘、何点だ？\u30006点強か？",
+      "status": "Machine"
+    },
+    {
+      "id": 354500812,
+      "src": "de57dfd31b4b",
+      "ja": "{sadb}だから、こっそり抜け出した。あんなふうには生きられねえ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354500813,
+      "src": "fafbd8ff6474",
+      "ja": "ああ、何でもいいよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354500814,
+      "src": "406e1f6d566a",
+      "ja": "{thinkinga}わかった、じゃあ、そこまで思い入れのねえ女の話でいいや。",
+      "status": "Machine"
+    },
+    {
+      "id": 354500815,
+      "src": "37c1aa5d0979",
+      "ja": "{happyc}ちょっとはおこぼれにあずからせろよ！\u3000ここにしまっとくからさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354500816,
+      "src": "4820bc0afcfa",
+      "ja": "{thinkinga}その娘のこと、何か教えろよ。{happya}おっぱいはどうだった？",
+      "status": "Machine"
+    },
+    {
+      "id": 354500817,
+      "src": "a732f186448f",
+      "ja": "{happya}ちょっとでいいから聞かせろよ。さわりだけでも。",
+      "status": "Machine"
+    },
+    {
+      "id": 354500818,
+      "src": "6ac01eed28f9",
+      "ja": "{happyb}ラス、これはお前のためでもあるんだぜ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354500819,
+      "src": "62e904eeb867",
+      "ja": "なんでそんなふうなんだよ？",
+      "status": "Machine"
+    },
+    {
+      "id": 354500820,
+      "src": "ea47fb7b8453",
+      "ja": "あんた、クソ失礼だな。",
+      "status": "Machine"
+    },
+    {
+      "id": 354500821,
+      "src": "c01d5012ba1b",
+      "ja": "{thinkinga}何でもいい、だと！？\u3000{sada}おいおい、頼むぜ！",
+      "status": "Machine"
+    },
+    {
+      "id": 354500822,
+      "src": "d1e55ccac1b8",
+      "ja": "{angrya}ああ、何でもいいよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354500823,
+      "src": "2ed5fb551ad9",
+      "ja": "{thinkinga}なんでそんなふうなんだよ？",
+      "status": "Machine"
+    },
+    {
+      "id": 354500824,
+      "src": "c282dde76d48",
+      "ja": "{disgusta}どうでもいいよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354500825,
+      "src": "cafbff9d3a25",
+      "ja": "{normala}もう一回やり直そう。",
+      "status": "Machine"
+    },
+    {
+      "id": 354500826,
+      "src": "657b96c0ee78",
+      "ja": "{happya}女？\u3000{happyb}ハッ、そうか。じゃあ、その質問に答えてやるよ。なんでかって……なんでかって、今の俺たちに残ってんのは、男が女に飢える気持ちだけだからだ。法律もねえ、仕事もねえ、俺たちを男でいさせてくれるもんは何もねえ。けど、女はまだ全部食われちゃいねえ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354500827,
+      "src": "6caceb0f4a0b",
+      "ja": "{surprisea}そんなふうって？",
+      "status": "Machine"
+    },
+    {
+      "id": 354500828,
+      "src": "e02bd9b0372f",
+      "ja": "{angrya}いつも女のことをあんなふうに言ってさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354500829,
+      "src": "eb89551818ac",
+      "ja": "{angrya}あんた、クソ失礼だな。",
+      "status": "Machine"
+    },
+    {
+      "id": 354500830,
+      "src": "2f63e34c7365",
+      "ja": "{normalb}もう一回だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354500831,
+      "src": "2cb711b7820c",
+      "ja": "{thinkingb}クソったれが、俺に礼儀の説教か！？",
+      "status": "Machine"
+    },
+    {
+      "id": 354500832,
+      "src": "b66937149b48",
+      "ja": "{normala}へえ、マナーの先生気取りか？",
+      "status": "Machine"
+    },
+    {
+      "id": 354500838,
+      "src": "272e0439b162",
+      "ja": "{feara}うわっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 354500839,
+      "src": "a71507b6d9c0",
+      "ja": "{normala}どう思う？",
+      "status": "Machine"
+    },
+    {
+      "id": 354500840,
+      "src": "3ab34a8dff0f",
+      "ja": "{fearb}一体何なんだよ！？",
+      "status": "Machine"
+    },
+    {
+      "id": 354500841,
+      "src": "13093b7aeda9",
+      "ja": "{happya}腐る前はイケてたんだろうな？\u3000どう思う？",
+      "status": "Machine"
+    },
+    {
+      "id": 354500842,
+      "src": "f998a56c34fb",
+      "ja": "{feara}ぐっ……！",
+      "status": "Machine"
+    },
+    {
+      "id": 354500843,
+      "src": "20feba41dd78",
+      "ja": "{happya}ほら、よく見ろよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354500844,
+      "src": "35092845b36c",
+      "ja": "{fearb}クソッ！？",
+      "status": "Machine"
+    },
+    {
+      "id": 354500845,
+      "src": "9faccb83d03a",
+      "ja": "10点だ、いいだろ！\u300010点！",
+      "status": "Machine"
+    },
+    {
+      "id": 354500846,
+      "src": "dc555e1794d2",
+      "ja": "殺してやる！",
+      "status": "Machine"
+    },
+    {
+      "id": 354500847,
+      "src": "861c656b7d91",
+      "ja": "5点！",
+      "status": "Machine"
+    },
+    {
+      "id": 354500848,
+      "src": "b84ce0c31085",
+      "ja": "{happya}5点なんて言ったら、ブチ切れるからな！",
+      "status": "Machine"
+    },
+    {
+      "id": 354500849,
+      "src": "521d2bbd71af",
+      "ja": "{crazya}理想が高えのかもな！",
+      "status": "Machine"
+    },
+    {
+      "id": 354500850,
+      "src": "1741e21424c6",
+      "ja": "{feara}やめ――助けて！",
+      "status": "Machine"
+    },
+    {
+      "id": 354500851,
+      "src": "adc4b1d0f0dc",
+      "ja": "{fearc}クッソォォ！",
+      "status": "Machine"
+    },
+    {
+      "id": 354500855,
+      "src": "68a63b03dee5",
+      "ja": "{crazya}言えよ、ラス！",
+      "status": "Machine"
+    },
+    {
+      "id": 354500856,
+      "src": "5040f8729168",
+      "ja": "{fearc}ああっ！\u3000うわあああっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 354500857,
+      "src": "476ab545f677",
+      "ja": "{fearb}離せよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 354500859,
+      "src": "38a50fb1039b",
+      "ja": "{crazyd}9点ってとこだろ！？",
+      "status": "Machine"
+    },
+    {
+      "id": 354500860,
+      "src": "072f8cefc317",
+      "ja": "{happyb}だよな！\u3000そうこなくっちゃ！",
+      "status": "Machine"
+    },
+    {
+      "id": 354500861,
+      "src": "6c9b33b16742",
+      "ja": "{fearb}10点！\u3000いいだろ！？\u300010点だよ、このイカれ野郎！",
+      "status": "Machine"
+    },
+    {
+      "id": 354500862,
+      "src": "5762a7007c5e",
+      "ja": "{angrya}ちぇっ、できやしねえくせに！\u3000{disgusta}ほんと、クソつまんねえ奴だな！",
+      "status": "Machine"
+    },
+    {
+      "id": 354500863,
+      "src": "5d3cc644ac30",
+      "ja": "{fearb}殺してやる！",
+      "status": "Machine"
+    },
+    {
+      "id": 354500864,
+      "src": "bfc3548791b6",
+      "ja": "{fearb}5点！\u30005点だよ、クソが！",
+      "status": "Machine"
+    },
+    {
+      "id": 354500868,
+      "src": "34a5796a225b",
+      "ja": "{fearc}うわあああっ、クッソォォ！",
+      "status": "Machine"
+    },
+    {
+      "id": 354500869,
+      "src": "703ddcb1cda2",
+      "ja": "{happya}おいおい、ラス、落ち着けって！",
+      "status": "Machine"
+    },
+    {
+      "id": 354500870,
+      "src": "3bb65b729f72",
+      "ja": "{normala}そいつに弾を込めてくれるか？\u3000弾はそこのグローブボックスだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354500871,
+      "src": "5bd9ebd4a070",
+      "ja": "{thinkingb}ちくしょう。",
+      "status": "Machine"
+    },
+    {
+      "id": 354500873,
+      "src": "db65f5f3be15",
+      "ja": "{disgusta}おいおい、勘弁してくれよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 354500875,
+      "src": "db18f17fe532",
+      "ja": "太陽",
+      "status": "Machine"
+    },
+    {
+      "id": 354500876,
+      "src": "5118f76d9067",
+      "ja": "リュック",
+      "status": "Machine"
+    },
+    {
+      "id": 354500877,
+      "src": "be176b0015c4",
+      "ja": "地図",
+      "status": "Machine"
+    },
+    {
+      "id": 354500878,
+      "src": "fbf247e43d37",
+      "ja": "ドア",
+      "status": "Machine"
+    },
+    {
+      "id": 354500879,
+      "src": "4c5dbbad4ada",
+      "ja": "{normalb}うえっ……あと63マイルもあんのかよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354500880,
+      "src": "10b5a0ed544c",
+      "ja": "{normala}ずっと歩きっぱなしだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354500881,
+      "src": "c839007f4513",
+      "ja": "{normala}近道できたころが懐かしいぜ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354500882,
+      "src": "25b3f59b039f",
+      "ja": "{normala}……よし。",
+      "status": "Machine"
+    },
+    {
+      "id": 354500883,
+      "src": "4813d5c9bdfc",
+      "ja": "{angrya}おい！",
+      "status": "Machine"
+    },
+    {
+      "id": 354500884,
+      "src": "90fba7031e58",
+      "ja": "{angrya}起き上がんのか？",
+      "status": "Machine"
+    },
+    {
+      "id": 354500885,
+      "src": "e4ac518844f1",
+      "ja": "{feara}ステーツボロまで連れてってくれるか？",
+      "status": "Machine"
+    },
+    {
+      "id": 354500886,
+      "src": "0608de67ccc7",
+      "ja": "{normala}行ってみりゃわかるさ！\u3000乗れ！",
+      "status": "Machine"
+    },
+    {
+      "id": 354500887,
+      "src": "4acb3cf5a52b",
+      "ja": "{angrya}くたばれ。とっとと失せろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354500888,
+      "src": "95e7a054f541",
+      "ja": "{angrya}そいつはクソ失礼じゃねえか、坊主。",
+      "status": "Machine"
+    },
+    {
+      "id": 354500889,
+      "src": "dc66fa273fda",
+      "ja": "{angrya}坊主じゃねえ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354500890,
+      "src": "d1862c2ce9b3",
+      "ja": "{normalb}気をつけな。今は知らねえ奴を怒らせていい時代じゃねえぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354500891,
+      "src": "2a56476c70b4",
+      "ja": "{normala}たぶんな。",
+      "status": "Machine"
+    },
+    {
+      "id": 354500892,
+      "src": "e840c80d2056",
+      "ja": "{happya}その調子だ。気楽にいこうぜ、楽しくやろう。ここに来る前はどこにいたのか、話してみろよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354500893,
+      "src": "eedd7c89473c",
+      "ja": "{sada}（ため息）わかったよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354500894,
+      "src": "1d83cb78e88b",
+      "ja": "{thinkinga}こいつはクソ気まずいな、なあ？",
+      "status": "Machine"
+    },
+    {
+      "id": 354500895,
+      "src": "ee97e1d6035c",
+      "ja": "{normalb}だな。",
+      "status": "Machine"
+    },
+    {
+      "id": 354500896,
+      "src": "7b9f36e60642",
+      "ja": "{sada}なあ、最初にビビらせちまったんなら「悪かった」よ。{thinkinga}誰だって、クソみてえな状況との向き合い方ってもんがあるだろ？\u3000俺はちょっと……{disgusta}まあ、なんだ、そう見えちまうかもな。",
+      "status": "Machine"
+    },
+    {
+      "id": 354500897,
+      "src": "728b5ada6f92",
+      "ja": "［助けを求めて叫ぶ］",
+      "status": "Machine"
+    },
+    {
+      "id": 354500898,
+      "src": "a1f46e5ff15e",
+      "ja": "{feard}助けてくれーっ！！！",
+      "status": "Machine"
+    },
+    {
+      "id": 354500899,
+      "src": "978ccea8f78e",
+      "ja": "{happya}気が変わったか？",
+      "status": "Machine"
+    },
+    {
+      "id": 354500900,
+      "src": "256114201913",
+      "ja": "{normala}今なら乗りてえだろ、な？",
+      "status": "Machine"
+    },
+    {
+      "id": 354500901,
+      "src": "9d03dfbed790",
+      "ja": "{normala}最後のチャンスだぞ……",
+      "status": "Machine"
+    },
+    {
+      "id": 354500902,
+      "src": "94868a1c10b4",
+      "ja": "マイル標識",
+      "status": "Machine"
+    },
+    {
+      "id": 354500903,
+      "src": "109d6f455ed8",
+      "ja": "木々",
+      "status": "Machine"
+    },
+    {
+      "id": 354500904,
+      "src": "f48889357806",
+      "ja": "死体",
+      "status": "Machine"
+    },
+    {
+      "id": 354500905,
+      "src": "bea54f7389bc",
+      "ja": "ほら、10点満点で……",
+      "status": "Machine"
+    },
+    {
+      "id": 354500907,
+      "src": "0f61d6b761b2",
+      "ja": "上物だろ？\u3000キツいが、気分が楽になる。そのうち慣れるさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354500908,
+      "src": "05313ba462cd",
+      "ja": "やっぱ、もういいや。十分だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354500909,
+      "src": "0f4cb320a410",
+      "ja": "わかったよ、もういい。",
+      "status": "Machine"
+    },
+    {
+      "id": 354500910,
+      "src": "e1263287b817",
+      "ja": "ところで、俺はネイトだ。聞いてくれてどうも。喉、渇いてねえか？",
+      "status": "Machine"
+    },
+    {
+      "id": 354500911,
+      "src": "a97d6726219a",
+      "ja": "えっと……",
+      "status": "Machine"
+    }
+  ]
+}

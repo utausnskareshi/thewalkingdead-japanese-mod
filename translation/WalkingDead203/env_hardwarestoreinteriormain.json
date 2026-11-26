@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "set": "WalkingDead203",
+  "landb": "env_hardwarestoreinteriormain_english.landb",
+  "entries": [
+    {
+      "id": 358879233,
+      "src": "8cd18a63e3dc",
+      "ja": "なんか、ぼろっちい。",
+      "status": "Machine"
+    },
+    {
+      "id": 358879274,
+      "src": "0f5011d39462",
+      "ja": "で……そろそろ行ったほうがいいんじゃねえか。",
+      "status": "Machine"
+    },
+    {
+      "id": 358879411,
+      "src": "b1135d003d67",
+      "ja": "{Body-A}{ThinkingA}もう行ったほうがいいよ。{AngryA}{Body-X}ビルは、{NormalA}手を休めてる奴が嫌いなんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358879429,
+      "src": "87491d1a0ace",
+      "ja": "おい、上に行ってビルに会ったほうがいいぜ。待たされるのが嫌いな人だからな。",
+      "status": "Machine"
+    }
+  ]
+}

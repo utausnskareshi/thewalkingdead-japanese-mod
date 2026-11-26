@@ -1,0 +1,571 @@
+{
+  "schema": 1,
+  "set": "WalkingDead103",
+  "landb": "motorinn_clementine_english.landb",
+  "entries": [
+    {
+      "id": 312508511,
+      "src": "5d0e01e126de",
+      "ja": "話しておきたいことがある。",
+      "status": "Machine"
+    },
+    {
+      "id": 312508512,
+      "src": "85b93281eecc",
+      "ja": "{normalC}クレム、{normalA}ちょっと話があるんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312508513,
+      "src": "8c0aaaff640e",
+      "ja": "{normalA}はーい。",
+      "status": "Machine"
+    },
+    {
+      "id": 312508514,
+      "src": "5f0c90f60646",
+      "ja": "君と会った日、俺は刑務所に向かってた。",
+      "status": "Machine"
+    },
+    {
+      "id": 312508515,
+      "src": "25f9850252a4",
+      "ja": "前に人を殺したことがあるんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312508516,
+      "src": "b81e318de3c8",
+      "ja": "何でもない。",
+      "status": "Machine"
+    },
+    {
+      "id": 312508517,
+      "src": "8b074988e7e1",
+      "ja": "{normalB}君と出会った日、俺は車の事故に遭ってた。",
+      "status": "Machine"
+    },
+    {
+      "id": 312508518,
+      "src": "29894471c51f",
+      "ja": "{normalA}覚えてる。{sadA}足から血が出てたよね。",
+      "status": "Machine"
+    },
+    {
+      "id": 312508519,
+      "src": "985005ff6bdd",
+      "ja": "{sadA}乗ってたのはパトカーで、俺は罪を犯して刑務所に送られる途中だったんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312508520,
+      "src": "c06435deade8",
+      "ja": "{normalB}今のうちに話しておきたかった。{sadA}ほかの形で君の耳に入るのは嫌だからな。",
+      "status": "Machine"
+    },
+    {
+      "id": 312508521,
+      "src": "329f04b0762c",
+      "ja": "{sadA}うん。",
+      "status": "Machine"
+    },
+    {
+      "id": 312508522,
+      "src": "4402dfb500b2",
+      "ja": "{normalA}何か言いたいことはあるかい？",
+      "status": "Machine"
+    },
+    {
+      "id": 312508523,
+      "src": "66027eff1702",
+      "ja": "{sada}ううん、ないと思う。",
+      "status": "Machine"
+    },
+    {
+      "id": 312508524,
+      "src": "705af99341a9",
+      "ja": "{normalB}さあ、続きをやっておいで。",
+      "status": "Machine"
+    },
+    {
+      "id": 312508525,
+      "src": "a08ae0bddedf",
+      "ja": "{sadA}君と会う前、この疫病が広まる前に、俺は人を殺したんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312508526,
+      "src": "0a43c26a8913",
+      "ja": "{surprisedA}そっか。{sadA}それで……",
+      "status": "Machine"
+    },
+    {
+      "id": 312508527,
+      "src": "ae22e4a46016",
+      "ja": "{normalD}ああ、そういうことだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312508528,
+      "src": "1418287d6402",
+      "ja": "{sadA}悪いことをした。言い訳のしようもない。",
+      "status": "Machine"
+    },
+    {
+      "id": 312508529,
+      "src": "30651ee8a326",
+      "ja": "{sadA}どうしてわたしに話すの？",
+      "status": "Machine"
+    },
+    {
+      "id": 312508530,
+      "src": "10fe32f61dd6",
+      "ja": "{normalb}もう、自分の胸にしまっておきたくなかったんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312508531,
+      "src": "e60b2fab2a09",
+      "ja": "{normalD}何か聞きたいことはあるかい？",
+      "status": "Machine"
+    },
+    {
+      "id": 312508532,
+      "src": "ed50167166fc",
+      "ja": "{normalD}さあ、続きをやっておいで。",
+      "status": "Machine"
+    },
+    {
+      "id": 312508533,
+      "src": "22e60405d0c7",
+      "ja": "{thinkingA}いや、やっぱり何でもない。",
+      "status": "Machine"
+    },
+    {
+      "id": 312508534,
+      "src": "db199f6523e1",
+      "ja": "{fearA}わたし、怒られるの？",
+      "status": "Machine"
+    },
+    {
+      "id": 312508535,
+      "src": "4df624043f71",
+      "ja": "{fearA}違うよ、おちびさん。",
+      "status": "Machine"
+    },
+    {
+      "id": 312508536,
+      "src": "6b729c91735a",
+      "ja": "{normalA}わかった。ダックがもっとチョークを折っちゃう前に戻るね。",
+      "status": "Machine"
+    },
+    {
+      "id": 312508537,
+      "src": "af30f2ea53a6",
+      "ja": "{fearA}リー？",
+      "status": "Machine"
+    },
+    {
+      "id": 312508538,
+      "src": "764aff29cb9f",
+      "ja": "{thinkingA}何か言いたいことがあるって言ってたけど……",
+      "status": "Machine"
+    },
+    {
+      "id": 312508539,
+      "src": "6b729c91735a",
+      "ja": "{normalA}わかった。ダックがもっとチョークを折っちゃう前に戻るね。",
+      "status": "Machine"
+    },
+    {
+      "id": 312508540,
+      "src": "5373b1086a62",
+      "ja": "{happyA}あ、リー。",
+      "status": "Machine"
+    },
+    {
+      "id": 312508541,
+      "src": "ee9259bfb13d",
+      "ja": "{normalA}やあ、クレメンタイン。",
+      "status": "Machine"
+    },
+    {
+      "id": 312508542,
+      "src": "16cda6af1f93",
+      "ja": "ダグのことをどう思う？",
+      "status": "Machine"
+    },
+    {
+      "id": 312508543,
+      "src": "639b67bf0029",
+      "ja": "{normalD}わたしは大丈夫。",
+      "status": "Machine"
+    },
+    {
+      "id": 312508544,
+      "src": "358b1abbdacd",
+      "ja": "{normalA}ダグのことをどう思う？",
+      "status": "Machine"
+    },
+    {
+      "id": 312508545,
+      "src": "571f93282795",
+      "ja": "{normalD}君は？",
+      "status": "Machine"
+    },
+    {
+      "id": 312508546,
+      "src": "04fe3c008ae6",
+      "ja": "{sadA}みんなそうだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312508547,
+      "src": "fa35ea65827a",
+      "ja": "{normalD}ああ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312508548,
+      "src": "e0d4f6857d67",
+      "ja": "{thinkingB}かっこいい？",
+      "status": "Machine"
+    },
+    {
+      "id": 312508549,
+      "src": "fe302696ce71",
+      "ja": "{thinkingA}元気がないように見えないか？",
+      "status": "Machine"
+    },
+    {
+      "id": 312508550,
+      "src": "d7b665f58fe7",
+      "ja": "{happya}物知りなんだもん。",
+      "status": "Machine"
+    },
+    {
+      "id": 312508551,
+      "src": "71591818fa86",
+      "ja": "{normalA}かっこいいよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312508552,
+      "src": "abfdc09e3ef1",
+      "ja": "{thinkingA}悲しそうってこと？",
+      "status": "Machine"
+    },
+    {
+      "id": 312508553,
+      "src": "60d419df399a",
+      "ja": "ピンクのチョークは持ってるかい？",
+      "status": "Machine"
+    },
+    {
+      "id": 312508554,
+      "src": "89e2975ccf36",
+      "ja": "{normalA}ピンクのチョークは持ってるかい？",
+      "status": "Machine"
+    },
+    {
+      "id": 312508555,
+      "src": "ca28f6b9d93e",
+      "ja": "{thinkingb}ないの。{thinkingA}どこかに行っちゃった。",
+      "status": "Machine"
+    },
+    {
+      "id": 312508556,
+      "src": "82b493e72d43",
+      "ja": "{thinkingA}うーん。",
+      "status": "Machine"
+    },
+    {
+      "id": 312508557,
+      "src": "5cc71f0b17bb",
+      "ja": "{normalB}青じゃだめ？",
+      "status": "Machine"
+    },
+    {
+      "id": 312508558,
+      "src": "527afb87e6bd",
+      "ja": "{normalA}いや、いいんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312508559,
+      "src": "54dc05a9e3aa",
+      "ja": "何か変なことはなかったかい？",
+      "status": "Machine"
+    },
+    {
+      "id": 312508560,
+      "src": "9371968379d0",
+      "ja": "{thinkingA}何かおかしなことはなかったかい？",
+      "status": "Machine"
+    },
+    {
+      "id": 312508561,
+      "src": "5bcc349e9e2f",
+      "ja": "{normalA}ううん、それなら何もないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312508562,
+      "src": "464a10306ec0",
+      "ja": "{normalA}わかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 312508563,
+      "src": "778dc65aa7ad",
+      "ja": "{normalB}外で起きてること以外で、って意味だよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312508564,
+      "src": "06805727b61f",
+      "ja": "うっかり懐中電灯を壊してないか？",
+      "status": "Machine"
+    },
+    {
+      "id": 312508565,
+      "src": "c475e4e9dffc",
+      "ja": "{normalB}たとえば？",
+      "status": "Machine"
+    },
+    {
+      "id": 312508566,
+      "src": "0d1ffea250d9",
+      "ja": "{sadA}あの子の枕に虫を置いたとか。",
+      "status": "Machine"
+    },
+    {
+      "id": 312508567,
+      "src": "3d3fa99bef5f",
+      "ja": "{sadA}ううん。{thinkingB}ダックがわたしだって言ったの？",
+      "status": "Machine"
+    },
+    {
+      "id": 312508568,
+      "src": "75baab2363fc",
+      "ja": "{thinkingA}それ、やったのかい？",
+      "status": "Machine"
+    },
+    {
+      "id": 312508569,
+      "src": "7355ef66c8cf",
+      "ja": "{normalA}いや。{thinkingA}ダックが懐中電灯を壊したのか？",
+      "status": "Machine"
+    },
+    {
+      "id": 312508570,
+      "src": "ac0943addfa8",
+      "ja": "{thinkingA}違うと思う。ダックって、いつも何でもわたしのせいにするの。",
+      "status": "Machine"
+    },
+    {
+      "id": 312508571,
+      "src": "c160d9327330",
+      "ja": "{normalC}うっかり懐中電灯を壊したりしてないよな？",
+      "status": "Machine"
+    },
+    {
+      "id": 312508572,
+      "src": "aeb04e17e076",
+      "ja": "{sadA}……うん。",
+      "status": "Machine"
+    },
+    {
+      "id": 312508574,
+      "src": "fd41b64d29ca",
+      "ja": "{thinkingA}好きってわけじゃないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312508575,
+      "src": "15500743f5f8",
+      "ja": "{fearA}わからない。{thinkingA}どこに行くのかわかれば、かな。",
+      "status": "Machine"
+    },
+    {
+      "id": 312508576,
+      "src": "2a402d2ebca6",
+      "ja": "{normalA}どこに行くの？",
+      "status": "Machine"
+    },
+    {
+      "id": 312508577,
+      "src": "098e6e3b36f4",
+      "ja": "{normalD}ここは好きかい？",
+      "status": "Machine"
+    },
+    {
+      "id": 312508578,
+      "src": "924770ef3528",
+      "ja": "{thinkingA}ここを出ていきたいかい？",
+      "status": "Machine"
+    },
+    {
+      "id": 312508579,
+      "src": "d19b466679b1",
+      "ja": "{normalA}どこか別の場所さ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312508580,
+      "src": "716858ec427a",
+      "ja": "{normalD}ああ、それがわかればいいんだけどな。",
+      "status": "Machine"
+    },
+    {
+      "id": 312508581,
+      "src": "01b3426c403f",
+      "ja": "{happyA}うん。",
+      "status": "Machine"
+    },
+    {
+      "id": 312508582,
+      "src": "f5535bb6e687",
+      "ja": "{normalA}またあとでな、クレム。",
+      "status": "Machine"
+    },
+    {
+      "id": 312508583,
+      "src": "c24341eb4857",
+      "ja": "{normalA}お絵かきはどうだい？",
+      "status": "Machine"
+    },
+    {
+      "id": 312508584,
+      "src": "13e9425616a1",
+      "ja": "{happyA}順調だよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312508585,
+      "src": "efabfd1d6009",
+      "ja": "ここは好きかい？",
+      "status": "Machine"
+    },
+    {
+      "id": 312508586,
+      "src": "8345c292ef7b",
+      "ja": "何してるんだい？",
+      "status": "Machine"
+    },
+    {
+      "id": 312508587,
+      "src": "02402831a8cf",
+      "ja": "何を作ってるんだい、クレム？",
+      "status": "Machine"
+    },
+    {
+      "id": 312508588,
+      "src": "bbb74b4319e1",
+      "ja": "これ、葉っぱのこすり出しっていうの。前に植物園に行ったとき、\nムーア先生がやり方を教えてくれたんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 312508589,
+      "src": "b64e55c51f8b",
+      "ja": "ほら、同じでしょ！\u3000えっと、だいたいね。",
+      "status": "Machine"
+    },
+    {
+      "id": 312508590,
+      "src": "461cf8c5a4e7",
+      "ja": "大したもんだな。",
+      "status": "Machine"
+    },
+    {
+      "id": 312508591,
+      "src": "1805995013ac",
+      "ja": "リーにも作ってあげるね！",
+      "status": "Machine"
+    },
+    {
+      "id": 312508592,
+      "src": "385d3427abad",
+      "ja": "話す",
+      "status": "Machine"
+    },
+    {
+      "id": 312508593,
+      "src": "e2e744617a06",
+      "ja": "袋を見せる",
+      "status": "Machine"
+    },
+    {
+      "id": 312508594,
+      "src": "05347d2de4c4",
+      "ja": "チョークのことを聞く",
+      "status": "Machine"
+    },
+    {
+      "id": 312508595,
+      "src": "0cd5c7598c9d",
+      "ja": "懐中電灯を見せる",
+      "status": "Machine"
+    },
+    {
+      "id": 312508596,
+      "src": "ee9259bfb13d",
+      "ja": "{normalA}やあ、クレメンタイン。",
+      "status": "Machine"
+    },
+    {
+      "id": 312508597,
+      "src": "5373b1086a62",
+      "ja": "{happyA}あ、リー。",
+      "status": "Machine"
+    },
+    {
+      "id": 312508598,
+      "src": "ee9259bfb13d",
+      "ja": "{normalA}やあ、クレメンタイン。",
+      "status": "Machine"
+    },
+    {
+      "id": 312508599,
+      "src": "5373b1086a62",
+      "ja": "{happyA}あ、リー。",
+      "status": "Machine"
+    },
+    {
+      "id": 312508600,
+      "src": "ee9259bfb13d",
+      "ja": "{normalA}やあ、クレメンタイン。",
+      "status": "Machine"
+    },
+    {
+      "id": 312508601,
+      "src": "5373b1086a62",
+      "ja": "{happyA}あ、リー。",
+      "status": "Machine"
+    },
+    {
+      "id": 312508602,
+      "src": "ee9259bfb13d",
+      "ja": "{normalA}やあ、クレメンタイン。",
+      "status": "Machine"
+    },
+    {
+      "id": 312508603,
+      "src": "5373b1086a62",
+      "ja": "{happyA}あ、リー。",
+      "status": "Machine"
+    },
+    {
+      "id": 312508604,
+      "src": "ee9259bfb13d",
+      "ja": "{normalA}やあ、クレメンタイン。",
+      "status": "Machine"
+    },
+    {
+      "id": 312508605,
+      "src": "5373b1086a62",
+      "ja": "{happyA}あ、リー。",
+      "status": "Machine"
+    }
+  ]
+}

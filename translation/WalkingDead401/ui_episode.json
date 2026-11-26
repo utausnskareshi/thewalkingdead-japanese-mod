@@ -1,0 +1,985 @@
+{
+  "schema": 1,
+  "set": "WalkingDead401",
+  "landb": "ui_episode_english.landb",
+  "entries": [
+    {
+      "id": 396427267,
+      "src": "ff13ae3dbdf8",
+      "ja": "彼はこのことを覚えているだろう。",
+      "status": "Machine"
+    },
+    {
+      "id": 396427268,
+      "src": "3c9c1537a211",
+      "ja": "クレメンタインはこのことを覚えているだろう。",
+      "status": "Machine"
+    },
+    {
+      "id": 396427287,
+      "src": "93901591f665",
+      "ja": "彼はそれに気づいた。",
+      "status": "Machine"
+    },
+    {
+      "id": 396427288,
+      "src": "f40921d5889b",
+      "ja": "彼はあなたが黙っていることに気づいた。",
+      "status": "Machine"
+    },
+    {
+      "id": 396427289,
+      "src": "2f9c4de73d64",
+      "ja": "彼女はそれに気づいた。",
+      "status": "Machine"
+    },
+    {
+      "id": 396427290,
+      "src": "001fc569ebea",
+      "ja": "彼女はこのことを覚えているだろう。",
+      "status": "Machine"
+    },
+    {
+      "id": 396427291,
+      "src": "05eec13dd040",
+      "ja": "彼女はあなたが黙っていることに気づいた。",
+      "status": "Machine"
+    },
+    {
+      "id": 396427292,
+      "src": "a3ab59f9f114",
+      "ja": "彼らはこのことを覚えているだろう。",
+      "status": "Machine"
+    },
+    {
+      "id": 396427293,
+      "src": "3cd90e6efca8",
+      "ja": "彼らはそれに気づいた。",
+      "status": "Machine"
+    },
+    {
+      "id": 396427294,
+      "src": "95fcf9d573d8",
+      "ja": "彼らはあなたが黙っていることに気づいた。",
+      "status": "Machine"
+    },
+    {
+      "id": 396427296,
+      "src": "9abd2179f5a2",
+      "ja": "^glyphScale:0.7^^font:menubody^Telltale ストーリー\n^glyphScale:1^^font:gameplaydisplay^Jessica Krause\nAdam Esquenazi Douglas\nJean Francois Guastalla\n",
+      "status": "Machine"
+    },
+    {
+      "id": 396427297,
+      "src": "380bb9f124e8",
+      "ja": "^glyphScale:0.7^^font:menubody^アニメーション\n^glyphScale:1^^font:gameplaydisplay^Ryan Rasmussen",
+      "status": "Machine"
+    },
+    {
+      "id": 396427298,
+      "src": "a94d54766c8a",
+      "ja": "^glyphScale:0.7^^font:menubody^プログラミング\n^glyphScale:1^^font:gameplaydisplay^Randy Tudor",
+      "status": "Machine"
+    },
+    {
+      "id": 396427299,
+      "src": "29c5f40e0ba0",
+      "ja": "^glyphScale:0.7^^font:menubody^監督\n^glyphScale:1^^font:gameplaydisplay^Chris Rebbert\nVahram Antonian",
+      "status": "Machine"
+    },
+    {
+      "id": 396427300,
+      "src": "03affb4d0bff",
+      "ja": "^glyphScale:0.7^^font:menubody^シネマティクス\n^glyphScale:1^^font:gameplaydisplay^Daniel Rosales",
+      "status": "Machine"
+    },
+    {
+      "id": 396427301,
+      "src": "1f7279a5b889",
+      "ja": "^glyphScale:0.7^^font:menubody^音楽\n^glyphScale:1^^font:gameplaydisplay^Jared Emerson-Johnson",
+      "status": "Machine"
+    },
+    {
+      "id": 396427302,
+      "src": "2cde44ec644a",
+      "ja": "もう逃げない",
+      "status": "Machine"
+    },
+    {
+      "id": 396427303,
+      "src": "bf72d2175297",
+      "ja": "エピソード1",
+      "status": "Machine"
+    },
+    {
+      "id": 396427304,
+      "src": "9f044f0a33c5",
+      "ja": "^glyphScale:0.7^^font:menubody^協力\n^glyphScale:1^^font:gameplaydisplay^Skybound Entertainment",
+      "status": "Machine"
+    },
+    {
+      "id": 396427305,
+      "src": "c9a770786851",
+      "ja": "^glyphScale:0.7^^font:menubody^アートディレクション\n^glyphScale:1^^font:gameplaydisplay^David Bogan",
+      "status": "Machine"
+    },
+    {
+      "id": 396427306,
+      "src": "dd7b1abb8b1a",
+      "ja": "^glyphScale:0.7^^font:menubody^キャラクター\n^glyphScale:1^^font:gameplaydisplay^Steve Moore",
+      "status": "Machine"
+    },
+    {
+      "id": 396427307,
+      "src": "8bf5d368ded4",
+      "ja": "^glyphScale:1^^font:gameplaydisplay^Telltale^glyphScale:0.7^^font:menubody^ プレゼンツ",
+      "status": "Machine"
+    },
+    {
+      "id": 396427308,
+      "src": "351e0dcb1212",
+      "ja": "^glyphScale:0.7^^font:menubody^背景\n^glyphScale:1^^font:gameplaydisplay^Aasim Zubair",
+      "status": "Machine"
+    },
+    {
+      "id": 396427340,
+      "src": "95b77a8f27c1",
+      "ja": "物語が変わりつつある。",
+      "status": "Machine"
+    },
+    {
+      "id": 396427341,
+      "src": "82ee5f4d38eb",
+      "ja": "ブロディ",
+      "status": "Machine"
+    },
+    {
+      "id": 396427342,
+      "src": "36d186688cb0",
+      "ja": "アシム",
+      "status": "Machine"
+    },
+    {
+      "id": 396427344,
+      "src": "bae051027d1e",
+      "ja": "マーロン",
+      "status": "Machine"
+    },
+    {
+      "id": 396427345,
+      "src": "9e3123b4c696",
+      "ja": "テン",
+      "status": "Machine"
+    },
+    {
+      "id": 396427346,
+      "src": "f4034e7eb42b",
+      "ja": "ウォーカー",
+      "status": "Machine"
+    },
+    {
+      "id": 396427347,
+      "src": "9293e16b8e01",
+      "ja": "ルイ",
+      "status": "Machine"
+    },
+    {
+      "id": 396427348,
+      "src": "2a36428839a3",
+      "ja": "ヴァイオレット",
+      "status": "Machine"
+    },
+    {
+      "id": 396427350,
+      "src": "d234d198b8f5",
+      "ja": "選択には制限時間がある。",
+      "status": "Machine"
+    },
+    {
+      "id": 396427351,
+      "src": "dbeeb694c8ef",
+      "ja": "黙っているのも一つの選択だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396427352,
+      "src": "958acf5a8af5",
+      "ja": "\u003Cui_notification_keyboardAndMouseWasd.d3dtx:-20\u003Eで移動しよう。",
+      "status": "Machine"
+    },
+    {
+      "id": 396427353,
+      "src": "0d8238916245",
+      "ja": "タッチしたままドラッグして移動しよう。",
+      "status": "Machine"
+    },
+    {
+      "id": 396427354,
+      "src": "fee712178836",
+      "ja": "\u003Cui_notification_controllerAnalogStickLeft.d3dtx:-20\u003Eで移動しよう。",
+      "status": "Machine"
+    },
+    {
+      "id": 396427355,
+      "src": "9341ccbb85b4",
+      "ja": "\u003Cui_notification_keyboardAndMouseShift.d3dtx:-20\u003Eを押し続けて走ろう。",
+      "status": "Machine"
+    },
+    {
+      "id": 396427356,
+      "src": "7435888539df",
+      "ja": "\u003Cui_notification_controllerShoulderButtonRight.d3dtx:-20\u003Eを押し続けて走ろう。",
+      "status": "Machine"
+    },
+    {
+      "id": 396427357,
+      "src": "f0aea463a600",
+      "ja": "指をクレメンタインからもっと遠くへドラッグして、走ろう。",
+      "status": "Machine"
+    },
+    {
+      "id": 396427358,
+      "src": "1019e3206fba",
+      "ja": "ルイはそれに気づいた。",
+      "status": "Machine"
+    },
+    {
+      "id": 396427359,
+      "src": "88f953af6379",
+      "ja": "ルイはこのことを覚えているだろう。",
+      "status": "Machine"
+    },
+    {
+      "id": 396427360,
+      "src": "c9ae22a7a48e",
+      "ja": "ルイはこのことを忘れないだろう。",
+      "status": "Machine"
+    },
+    {
+      "id": 396427361,
+      "src": "a08eb8c8e1c9",
+      "ja": "ルイとの関係が変わった。",
+      "status": "Machine"
+    },
+    {
+      "id": 396427362,
+      "src": "cbd2b3d1c720",
+      "ja": "ヴァイオレットはこのことを覚えているだろう。",
+      "status": "Machine"
+    },
+    {
+      "id": 396427363,
+      "src": "31672f2017f2",
+      "ja": "ヴァイオレットはこのことを忘れないだろう。",
+      "status": "Machine"
+    },
+    {
+      "id": 396427364,
+      "src": "8f9c50aaebb0",
+      "ja": "ヴァイオレットはそれに気づいた。",
+      "status": "Machine"
+    },
+    {
+      "id": 396427365,
+      "src": "0cb2d3a1e695",
+      "ja": "ヴァイオレットとの関係が変わった。",
+      "status": "Machine"
+    },
+    {
+      "id": 396427366,
+      "src": "a90faea65d5b",
+      "ja": "マーロンとの関係が変わった。",
+      "status": "Machine"
+    },
+    {
+      "id": 396427367,
+      "src": "832e17506887",
+      "ja": "マーロンはそれに気づいた。",
+      "status": "Machine"
+    },
+    {
+      "id": 396427368,
+      "src": "cdf2d81290bb",
+      "ja": "マーロンはこのことを覚えているだろう。",
+      "status": "Machine"
+    },
+    {
+      "id": 396427369,
+      "src": "6305351b6291",
+      "ja": "マーロンはこのことを忘れないだろう。",
+      "status": "Machine"
+    },
+    {
+      "id": 396427370,
+      "src": "c3dfc0520523",
+      "ja": "テンとの関係が変わった。",
+      "status": "Machine"
+    },
+    {
+      "id": 396427371,
+      "src": "59ec7d7007ed",
+      "ja": "テンはそれに気づいた。",
+      "status": "Machine"
+    },
+    {
+      "id": 396427372,
+      "src": "60ed1d896be1",
+      "ja": "テンはこのことを覚えているだろう。",
+      "status": "Machine"
+    },
+    {
+      "id": 396427373,
+      "src": "2e0484d639c2",
+      "ja": "テンはこのことを忘れないだろう。",
+      "status": "Machine"
+    },
+    {
+      "id": 396427374,
+      "src": "fed5dff1f36f",
+      "ja": "AJはこのことを忘れないだろう。",
+      "status": "Machine"
+    },
+    {
+      "id": 396427375,
+      "src": "942d4d09bc5c",
+      "ja": "AJとの関係が変わった。",
+      "status": "Machine"
+    },
+    {
+      "id": 396427376,
+      "src": "672f41b5c53c",
+      "ja": "AJはそれに気づいた。",
+      "status": "Machine"
+    },
+    {
+      "id": 396427377,
+      "src": "84eb6e459fca",
+      "ja": "AJはこのことを覚えているだろう。",
+      "status": "Machine"
+    },
+    {
+      "id": 396427378,
+      "src": "2f293a975109",
+      "ja": "ブロディとの関係が変わった。",
+      "status": "Machine"
+    },
+    {
+      "id": 396427379,
+      "src": "93edb9ff46f6",
+      "ja": "ブロディはこのことを覚えているだろう。",
+      "status": "Machine"
+    },
+    {
+      "id": 396427380,
+      "src": "21ae2009e841",
+      "ja": "ブロディはこのことを忘れないだろう。",
+      "status": "Machine"
+    },
+    {
+      "id": 396427381,
+      "src": "9f1090372be4",
+      "ja": "ブロディはそれに気づいた。",
+      "status": "Machine"
+    },
+    {
+      "id": 396427382,
+      "src": "a28cc19dd498",
+      "ja": "アシムはこのことを忘れないだろう。",
+      "status": "Machine"
+    },
+    {
+      "id": 396427383,
+      "src": "8a7ec1ea6bf5",
+      "ja": "アシムとの関係が変わった。",
+      "status": "Machine"
+    },
+    {
+      "id": 396427384,
+      "src": "c418a6ce09ce",
+      "ja": "アシムはそれに気づいた。",
+      "status": "Machine"
+    },
+    {
+      "id": 396427385,
+      "src": "fec22587d077",
+      "ja": "アシムはこのことを覚えているだろう。",
+      "status": "Machine"
+    },
+    {
+      "id": 396427386,
+      "src": "76e17951bcd9",
+      "ja": "ルビーはそれに気づいた。",
+      "status": "Machine"
+    },
+    {
+      "id": 396427387,
+      "src": "e0f4786774bb",
+      "ja": "ルビーはこのことを忘れないだろう。",
+      "status": "Machine"
+    },
+    {
+      "id": 396427388,
+      "src": "4da844c0945d",
+      "ja": "ルビーはこのことを覚えているだろう。",
+      "status": "Machine"
+    },
+    {
+      "id": 396427389,
+      "src": "b4eed73e881c",
+      "ja": "ルビーとの関係が変わった。",
+      "status": "Machine"
+    },
+    {
+      "id": 396427391,
+      "src": "108040ac289a",
+      "ja": "ルビー",
+      "status": "Machine"
+    },
+    {
+      "id": 396427392,
+      "src": "a976e628e98a",
+      "ja": "AJ",
+      "status": "Machine"
+    },
+    {
+      "id": 396427394,
+      "src": "a90a28764948",
+      "ja": "部屋に飾れる収集品が、あちこちで見つかる。",
+      "status": "Machine"
+    },
+    {
+      "id": 396427395,
+      "src": "1e451fb144b7",
+      "ja": "^^\n^color:#757567^収集品を入手：\n^^AJの絵\n^^\n^^\n一生懸命描いたんだね。",
+      "status": "Machine"
+    },
+    {
+      "id": 396427396,
+      "src": "31d63cfecc4e",
+      "ja": "\u003Cui_notification_controllerAnalogStickRight.d3dtx:-20\u003Eで周りを見回し、物を選ぼう。",
+      "status": "Machine"
+    },
+    {
+      "id": 396427397,
+      "src": "250ebe98e94a",
+      "ja": "タッチしたままドラッグして周りを見回し、物を選ぼう。",
+      "status": "Machine"
+    },
+    {
+      "id": 396427398,
+      "src": "270d902c67e3",
+      "ja": "マウスで周りを見回し、物を選ぼう。",
+      "status": "Machine"
+    },
+    {
+      "id": 396427402,
+      "src": "8ea88fdb21a1",
+      "ja": "\u003Cui_notification_iconUseable_updated.d3dtx:-20\u003Eが表示されたら、行動する前に結果をよく考えよう。",
+      "status": "Machine"
+    },
+    {
+      "id": 396427404,
+      "src": "c0386ecf156f",
+      "ja": "\u003Cui_notification_controllerFacebuttonRight.d3dtx:-20\u003Eを押してひるませるか、\u003Cui_notification_controllerFacebuttonUp.d3dtx:-20\u003Eを押して殺そう。",
+      "status": "Machine"
+    },
+    {
+      "id": 396427407,
+      "src": "09939f2fe0f3",
+      "ja": "ウォーカーは群れると危険だ。\u003Cui_notification_controllerFacebuttonRight.d3dtx:-20\u003Eで引き離そう。",
+      "status": "Machine"
+    },
+    {
+      "id": 396427408,
+      "src": "3dd7b2c6791f",
+      "ja": "AJはいつも聞いている。",
+      "status": "Machine"
+    },
+    {
+      "id": 396427410,
+      "src": "c675abf36844",
+      "ja": "AJがどんな人間に育つかは、あなたの選択次第だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396427411,
+      "src": "85ba984fa0dc",
+      "ja": "AJの友達作りを手伝う",
+      "status": "Machine"
+    },
+    {
+      "id": 396427412,
+      "src": "4f1dae0f61e2",
+      "ja": "ウォーカーを避ける",
+      "status": "Machine"
+    },
+    {
+      "id": 396427415,
+      "src": "fb9ed70eb5bf",
+      "ja": "食べ物を探す",
+      "status": "Machine"
+    },
+    {
+      "id": 396427416,
+      "src": "5eebbc89f8f8",
+      "ja": "切符売り場に入る",
+      "status": "Machine"
+    },
+    {
+      "id": 396427417,
+      "src": "3bf10a41c34d",
+      "ja": "懐中電灯を探す",
+      "status": "Machine"
+    },
+    {
+      "id": 396427419,
+      "src": "b64ebd350b3e",
+      "ja": "ルビーはAJの謝罪を受け入れた。",
+      "status": "Machine"
+    },
+    {
+      "id": 396427420,
+      "src": "1733e0674070",
+      "ja": "ルビーはAJを許した。",
+      "status": "Machine"
+    },
+    {
+      "id": 396427421,
+      "src": "a456b4ecc4e8",
+      "ja": "アシムは、AJにプライバシーを侵されたのを快く思わなかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 396427422,
+      "src": "b8e8bb8ebfd1",
+      "ja": "アシムは、AJがプライバシーを尊重してくれたことに感謝した。",
+      "status": "Machine"
+    },
+    {
+      "id": 396427423,
+      "src": "3c59bf3dda07",
+      "ja": "ヴァイオレットとテンは、AJが故人を悼んでくれたことに感謝している。",
+      "status": "Machine"
+    },
+    {
+      "id": 396427424,
+      "src": "3414384dc6e4",
+      "ja": "ヴァイオレットとテンは、訪ねてきてくれたことをうれしく思った。",
+      "status": "Machine"
+    },
+    {
+      "id": 396427426,
+      "src": "0236383387f2",
+      "ja": "ルイとオマーは、あなたとAJがいてくれることを喜んでいる。",
+      "status": "Machine"
+    },
+    {
+      "id": 396427427,
+      "src": "cf2f2a71ea5a",
+      "ja": "ミッチとウィリーは、AJが最高に面白いと思っている。",
+      "status": "Machine"
+    },
+    {
+      "id": 396427428,
+      "src": "1d8fc14d846f",
+      "ja": "AJはミッチとウィリーを笑わせた。",
+      "status": "Machine"
+    },
+    {
+      "id": 396427431,
+      "src": "42b4cd60e1d9",
+      "ja": "脱出する",
+      "status": "Machine"
+    },
+    {
+      "id": 396427434,
+      "src": "d502f688d3f9",
+      "ja": "AJを探す",
+      "status": "Machine"
+    },
+    {
+      "id": 396427435,
+      "src": "70450614b295",
+      "ja": "ウォーカーを一掃する",
+      "status": "Machine"
+    },
+    {
+      "id": 396427437,
+      "src": "821f58b8a25a",
+      "ja": "ロージー",
+      "status": "Machine"
+    },
+    {
+      "id": 396427438,
+      "src": "74cc4652d652",
+      "ja": "^^\n^color:#757567^収集品を入手：\n^^本物の花\n^^\n^^\n小さな命。",
+      "status": "Machine"
+    },
+    {
+      "id": 396427439,
+      "src": "d9fbd57bde2f",
+      "ja": "^^\n^color:#757567^収集品を入手：\n^^造花\n^^\n^^\n偽物だけど、長持ちする。",
+      "status": "Machine"
+    },
+    {
+      "id": 396427440,
+      "src": "db38dba4969e",
+      "ja": "^^\n^color:#757567^収集品を入手：\n^^猫の頭蓋骨\n^^\n^^\nちょっと不気味。でも、AJは気に入るかも。",
+      "status": "Machine"
+    },
+    {
+      "id": 396427441,
+      "src": "bb5c6c95bb66",
+      "ja": "^^\n^color:#757567^収集品を入手：\n^^鹿の頭蓋骨\n^^\n^^\nボンネットの飾りにいいかも。",
+      "status": "Machine"
+    },
+    {
+      "id": 396427442,
+      "src": "ecd7fb1c6712",
+      "ja": "^^\n^color:#757567^収集品を入手：\n^^テンの絵\n^^\n^^\nテンには本物の才能がある。",
+      "status": "Machine"
+    },
+    {
+      "id": 396427444,
+      "src": "c3049c4a2613",
+      "ja": "アシムかルイを手伝う",
+      "status": "Machine"
+    },
+    {
+      "id": 396427445,
+      "src": "61539ae4dd15",
+      "ja": "駅の中へ入ろう。",
+      "status": "Machine"
+    },
+    {
+      "id": 396427446,
+      "src": "d94f1170a9cd",
+      "ja": "銛を探す",
+      "status": "Machine"
+    },
+    {
+      "id": 396427448,
+      "src": "5d8e01c40d04",
+      "ja": "物音をたどる",
+      "status": "Machine"
+    },
+    {
+      "id": 396427449,
+      "src": "496584eec90c",
+      "ja": "地下室の扉を探す",
+      "status": "Machine"
+    },
+    {
+      "id": 396427450,
+      "src": "17d1857db920",
+      "ja": "錠を壊す",
+      "status": "Machine"
+    },
+    {
+      "id": 396427451,
+      "src": "fc118bce8c7b",
+      "ja": "\u003Cui_notification_keyboardAndMouseS.d3dtx:-20\u003Eでバックミラーを調整しよう。",
+      "status": "Machine"
+    },
+    {
+      "id": 396427452,
+      "src": "f7ab365450de",
+      "ja": "タッチしたままドラッグして周りを見回し、バックミラーを選ぼう。",
+      "status": "Machine"
+    },
+    {
+      "id": 396427453,
+      "src": "23f863d00984",
+      "ja": "\u003Cui_notification_controllerAnalogStickLeft.d3dtx:-20\u003Eでバックミラーを調整しよう。",
+      "status": "Machine"
+    },
+    {
+      "id": 396427454,
+      "src": "fb9ed70eb5bf",
+      "ja": "食べ物を探す",
+      "status": "Machine"
+    },
+    {
+      "id": 396427456,
+      "src": "8db6cc9adb34",
+      "ja": "ウォーカーを殺す",
+      "status": "Machine"
+    },
+    {
+      "id": 396427459,
+      "src": "a34f23f72a14",
+      "ja": "今のはよかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 396427460,
+      "src": "82fc5d4cbd2b",
+      "ja": "AJはこのことを覚えていた。",
+      "status": "Machine"
+    },
+    {
+      "id": 396427461,
+      "src": "2e2589bd1af3",
+      "ja": "\u003Cui_notification_controllerAnalogStickLeft.d3dtx:-20\u003Eと\u003Cui_notification_controllerFaceButtonLeft.d3dtx:-20\u003Eを同時に押そう。",
+      "status": "Machine"
+    },
+    {
+      "id": 396427462,
+      "src": "511eb7fbecf4",
+      "ja": "\u003Cui_notification_controllerAnalogStickRight.d3dtx:-20\u003Eで狙いを定めながら、\u003Cui_notification_controllerTriggerRight.d3dtx:-20\u003Eを押そう。",
+      "status": "Machine"
+    },
+    {
+      "id": 396427463,
+      "src": "4cf6bf0426bb",
+      "ja": "ボタンを連打しよう。",
+      "status": "Machine"
+    },
+    {
+      "id": 396427465,
+      "src": "441832f8882f",
+      "ja": "\u003Cui_notification_controllerAnalogStickLeft.d3dtx:-20\u003Eを矢印の方向に倒そう。",
+      "status": "Machine"
+    },
+    {
+      "id": 396427466,
+      "src": "898627c7f786",
+      "ja": "\u003Cui_notification_controllerAnalogStickRight.d3dtx:-20\u003Eで狙いを定め、\u003Cui_notification_controllerTriggerRight.d3dtx:-20\u003Eを押して矢を放とう。",
+      "status": "Machine"
+    },
+    {
+      "id": 396427467,
+      "src": "14408272c76c",
+      "ja": "\u003Cui_notification_controllerAnalogStickRight.d3dtx:-20\u003Eで狙いを定め、\u003Cui_notification_controllerTriggerRight.d3dtx:-20\u003Eを押して攻撃しよう。",
+      "status": "Machine"
+    },
+    {
+      "id": 396427468,
+      "src": "26f9fc87d1ff",
+      "ja": "\u003Cui_notification_controllerAnalogStickRight.d3dtx:-20\u003Eで狙いを定め、\u003Cui_notification_controllerTriggerRight.d3dtx:-20\u003Eを押して魚を突こう。",
+      "status": "Machine"
+    },
+    {
+      "id": 396427469,
+      "src": "882792089ecd",
+      "ja": "脚をタップしてひるませるか、頭をタップして殺そう。",
+      "status": "Machine"
+    },
+    {
+      "id": 396427470,
+      "src": "20a3eff81ba1",
+      "ja": "\u003Cui_notification_keyboardAndMouseE.d3dtx:-20\u003Eを押してひるませるか、\u003Cui_notification_keyboardAndMouseQ.d3dtx:-20\u003Eを押して殺そう。",
+      "status": "Machine"
+    },
+    {
+      "id": 396427471,
+      "src": "18964eeeb86d",
+      "ja": "\u003Cui_notification_keyboardAndMouseShift.d3dtx:-20\u003Eと\u003Cui_notification_keyboardAndMouseQ.d3dtx:-20\u003Eを同時に押そう。",
+      "status": "Machine"
+    },
+    {
+      "id": 396427472,
+      "src": "22a2d51bcb9e",
+      "ja": "画面を連打して、こじ開けよう。",
+      "status": "Machine"
+    },
+    {
+      "id": 396427477,
+      "src": "e0dc6bfd3517",
+      "ja": "矢印の方向にスワイプしよう。",
+      "status": "Machine"
+    },
+    {
+      "id": 396427478,
+      "src": "480c2aea42dd",
+      "ja": "\u003Cui_notification_keyboardAndMouseS.d3dtx:-20\u003Eを押して、床の扉を閉めよう。",
+      "status": "Machine"
+    },
+    {
+      "id": 396427479,
+      "src": "e192a47ed7ec",
+      "ja": "ウォーカーは群れると危険だ。タップして引き離そう。",
+      "status": "Machine"
+    },
+    {
+      "id": 396427480,
+      "src": "d438715ad932",
+      "ja": "ウォーカーは群れると危険だ。\u003Cui_notification_keyboardAndMouseE.d3dtx:-20\u003Eで引き離そう。",
+      "status": "Machine"
+    },
+    {
+      "id": 396427481,
+      "src": "cd3e2fd9c7b8",
+      "ja": "ドラッグして視点を動かし、タップして攻撃しよう。",
+      "status": "Machine"
+    },
+    {
+      "id": 396427482,
+      "src": "0a4d12bd47a9",
+      "ja": "マウスで狙いを定め、\u003Cui_notification_mouseLeftClick.d3dtx:-20\u003Eで攻撃しよう。",
+      "status": "Machine"
+    },
+    {
+      "id": 396427483,
+      "src": "24ef5c9be3db",
+      "ja": "画面をドラッグして狙いを定め、タップして矢を放とう。",
+      "status": "Machine"
+    },
+    {
+      "id": 396427484,
+      "src": "5aec0de6465d",
+      "ja": "マウスで狙いを定め、\u003Cui_notification_mouseLeftClick.d3dtx:-20\u003Eで矢を放とう。",
+      "status": "Machine"
+    },
+    {
+      "id": 396427485,
+      "src": "95b5678d0d1a",
+      "ja": "画面をドラッグして狙いを定め、タップして攻撃しよう。",
+      "status": "Machine"
+    },
+    {
+      "id": 396427486,
+      "src": "0a4d12bd47a9",
+      "ja": "マウスで狙いを定め、\u003Cui_notification_mouseLeftClick.d3dtx:-20\u003Eで攻撃しよう。",
+      "status": "Machine"
+    },
+    {
+      "id": 396427487,
+      "src": "d4e895c378fd",
+      "ja": "画面をドラッグして狙いを定め、タップして魚を突こう。",
+      "status": "Machine"
+    },
+    {
+      "id": 396427488,
+      "src": "c11c5c52502b",
+      "ja": "マウスで狙いを定め、\u003Cui_notification_mouseLeftClick.d3dtx:-20\u003Eで魚を突こう。",
+      "status": "Machine"
+    },
+    {
+      "id": 396427489,
+      "src": "8ed423e88669",
+      "ja": "収集品を部屋に飾れるようになった。",
+      "status": "Machine"
+    },
+    {
+      "id": 396427490,
+      "src": "544c9b6947ed",
+      "ja": "テンは喜ぶだろう。",
+      "status": "Machine"
+    },
+    {
+      "id": 396427491,
+      "src": "bee1c69332e4",
+      "ja": "テンはがっかりするだろう。",
+      "status": "Machine"
+    },
+    {
+      "id": 396427492,
+      "src": "69587391cc0e",
+      "ja": "^^\n^color:#757567^^font:menuBody^持ち物：\n^^^color:#c4952c^バール\n^^\n^^\n行く手をふさがれたときのために。",
+      "status": "Machine"
+    },
+    {
+      "id": 396427493,
+      "src": "f219cb6dd297",
+      "ja": "^^\n^color:#757567^持ち物：\n^^^color:#c4952c^パレットナイフ\n^^\n^^\n切れ味は十分。",
+      "status": "Machine"
+    },
+    {
+      "id": 396427494,
+      "src": "fda15554930f",
+      "ja": "^^\n^color:#757567^持ち物：\n^^^color:#c4952c^学校の地図\n^^\n^^\nかなり広い。",
+      "status": "Machine"
+    },
+    {
+      "id": 396427495,
+      "src": "2782ef69e377",
+      "ja": "^^\n^color:#757567^持ち物：\n^^^color:#c4952c^銛\n^^\n^^\n長さも十分。先も鋭い。",
+      "status": "Machine"
+    },
+    {
+      "id": 396427496,
+      "src": "f27b8f43a1cd",
+      "ja": "^^\n^color:#757567^持ち物：\n^^^color:#c4952c^魚\n^^\n^^\n一食分にはなりそう。",
+      "status": "Machine"
+    },
+    {
+      "id": 396427497,
+      "src": "9371654f2194",
+      "ja": "^^\n^color:#757567^持ち物：\n^^^color:#c4952c^ウサギ\n^^\n^^\n一食分にはなりそう。",
+      "status": "Machine"
+    },
+    {
+      "id": 396427498,
+      "src": "893064c55f28",
+      "ja": "^^\n^color:#757567^持ち物：\n^^^color:#c4952c^子ウサギ\n^^\n^^\nAJの分くらいにはなるかも。",
+      "status": "Machine"
+    },
+    {
+      "id": 396427499,
+      "src": "072d1e565a02",
+      "ja": "^^\n^color:#757567^持ち物：\n^^^color:#c4952c^食べ物の瓶詰め\n^^\n^^\nごちそうになりそう。",
+      "status": "Machine"
+    },
+    {
+      "id": 396427500,
+      "src": "f93bdcbe59f6",
+      "ja": "^^\n^color:#757567^持ち物：\n^^^color:#c4952c^レンガ\n^^\n^^\n重い。",
+      "status": "Machine"
+    },
+    {
+      "id": 396427501,
+      "src": "db42fa955fa2",
+      "ja": "^^\n^color:#757567^持ち物：\n^^^color:#c4952c^定規\n^^\n^^\n薄さは十分。",
+      "status": "Machine"
+    },
+    {
+      "id": 396427502,
+      "src": "67a131d139f8",
+      "ja": "^^\n^color:#757567^持ち物：\n^^^color:#c4952c^水筒\n^^\n^^\nきれいな水なんて、何日も飲んでない。",
+      "status": "Machine"
+    },
+    {
+      "id": 396427503,
+      "src": "786fc85eae08",
+      "ja": "^^\n^color:#757567^持ち物：\n^^^color:color:#c4952c^豆の瓶詰め\n^^\n^^\n期待できそう。",
+      "status": "Machine"
+    },
+    {
+      "id": 396427504,
+      "src": "e74d5a6b5fbe",
+      "ja": "^^\n^color:#757567^持ち物：\n^^^color:#c4952c^弾\n^^\n^^\nAJは射撃がうまい。",
+      "status": "Machine"
+    },
+    {
+      "id": 396427505,
+      "src": "f6eb977b0aea",
+      "ja": "^^\n^color:#757567^持ち物：\n^^^color:#c4952c^手巻きの煙草\n^^\n^^\n誰かがよく吸ってるみたい。",
+      "status": "Machine"
+    },
+    {
+      "id": 396427506,
+      "src": "e13e20f54e26",
+      "ja": "\u003Cui_notification_controllerAnalogStickRight.d3dtx:-20\u003Eで周りを見回そう。",
+      "status": "Machine"
+    },
+    {
+      "id": 396427507,
+      "src": "9664c936f704",
+      "ja": "タッチしたままドラッグして周りを見回そう。",
+      "status": "Machine"
+    },
+    {
+      "id": 396427508,
+      "src": "7ea294063f88",
+      "ja": "マウスで周りを見回そう。",
+      "status": "Machine"
+    },
+    {
+      "id": 396427521,
+      "src": "511eb7fbecf4",
+      "ja": "\u003Cui_notification_controllerAnalogStickRight.d3dtx:-20\u003Eで狙いを定めながら、\u003Cui_notification_controllerTriggerRight.d3dtx:-20\u003Eを押そう。",
+      "status": "Machine"
+    }
+  ]
+}

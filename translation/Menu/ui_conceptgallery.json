@@ -1,0 +1,1723 @@
+{
+  "schema": 1,
+  "set": "Menu",
+  "landb": "ui_conceptgallery_english.landb",
+  "entries": [
+    {
+      "id": 392679425,
+      "src": "33977d56e875",
+      "ja": "テキスト！",
+      "status": "Machine"
+    },
+    {
+      "id": 392679426,
+      "src": "8c9a48ea7529",
+      "ja": "これもテキスト！",
+      "status": "Machine"
+    },
+    {
+      "id": 392679427,
+      "src": "72139f2ee748",
+      "ja": "クレムの家：外観",
+      "status": "Machine"
+    },
+    {
+      "id": 392679428,
+      "src": "0ecdc36d94d4",
+      "ja": "クレムの家：内部",
+      "status": "Machine"
+    },
+    {
+      "id": 392679429,
+      "src": "f02dc783e715",
+      "ja": "ハーシェルの農場",
+      "status": "Machine"
+    },
+    {
+      "id": 392679430,
+      "src": "d3500a5ceefe",
+      "ja": "セント・ジョン酪農場",
+      "status": "Machine"
+    },
+    {
+      "id": 392679431,
+      "src": "7611412996d8",
+      "ja": "森／ジョリーンのキャンプ",
+      "status": "Machine"
+    },
+    {
+      "id": 392679432,
+      "src": "6c468079b21d",
+      "ja": "薬局",
+      "status": "Machine"
+    },
+    {
+      "id": 392679433,
+      "src": "c8037719f09a",
+      "ja": "モーテル",
+      "status": "Machine"
+    },
+    {
+      "id": 392679434,
+      "src": "9e85ff92b3dc",
+      "ja": "駅",
+      "status": "Machine"
+    },
+    {
+      "id": 392679435,
+      "src": "1a026af8e99f",
+      "ja": "脱線した列車",
+      "status": "Machine"
+    },
+    {
+      "id": 392679436,
+      "src": "4691581518cb",
+      "ja": "クロフォードの学校",
+      "status": "Machine"
+    },
+    {
+      "id": 392679437,
+      "src": "cc8b2c11d83d",
+      "ja": "屋敷：内部",
+      "status": "Machine"
+    },
+    {
+      "id": 392679438,
+      "src": "2bb6a852d829",
+      "ja": "リバー・ストリート",
+      "status": "Machine"
+    },
+    {
+      "id": 392679439,
+      "src": "e42f50aedfc3",
+      "ja": "エピローグ",
+      "status": "Machine"
+    },
+    {
+      "id": 392679440,
+      "src": "ffb4d1959c03",
+      "ja": "病院",
+      "status": "Machine"
+    },
+    {
+      "id": 392679441,
+      "src": "443518a96903",
+      "ja": "ダイナー：内部",
+      "status": "Machine"
+    },
+    {
+      "id": 392679442,
+      "src": "e0e6c443333c",
+      "ja": "森のキャンプ",
+      "status": "Machine"
+    },
+    {
+      "id": 392679443,
+      "src": "8a2a6437c841",
+      "ja": "船の町",
+      "status": "Machine"
+    },
+    {
+      "id": 392679444,
+      "src": "95c104e5c7e7",
+      "ja": "船の町：船舶",
+      "status": "Machine"
+    },
+    {
+      "id": 392679445,
+      "src": "8184b17d080d",
+      "ja": "フェリー：外観",
+      "status": "Machine"
+    },
+    {
+      "id": 392679446,
+      "src": "dd8246ddda53",
+      "ja": "フェリー：内部",
+      "status": "Machine"
+    },
+    {
+      "id": 392679447,
+      "src": "8d53c906ce77",
+      "ja": "旗艦",
+      "status": "Machine"
+    },
+    {
+      "id": 392679448,
+      "src": "7d713feb2b54",
+      "ja": "旗艦：内部",
+      "status": "Machine"
+    },
+    {
+      "id": 392679449,
+      "src": "d237fabecf89",
+      "ja": "ジョンの家：外観",
+      "status": "Machine"
+    },
+    {
+      "id": 392679450,
+      "src": "b49963ce4cff",
+      "ja": "ジョンの家：火災",
+      "status": "Machine"
+    },
+    {
+      "id": 392679451,
+      "src": "f1c420e64b67",
+      "ja": "ジョンの家：ガレージ",
+      "status": "Machine"
+    },
+    {
+      "id": 392679452,
+      "src": "713c50d95889",
+      "ja": "ジョンの家：内部",
+      "status": "Machine"
+    },
+    {
+      "id": 392679453,
+      "src": "be97d5883a57",
+      "ja": "海岸の入り江",
+      "status": "Machine"
+    },
+    {
+      "id": 392679454,
+      "src": "29403540a6e0",
+      "ja": "海岸の桟橋",
+      "status": "Machine"
+    },
+    {
+      "id": 392679455,
+      "src": "87526dc73d1d",
+      "ja": "海岸",
+      "status": "Machine"
+    },
+    {
+      "id": 392679456,
+      "src": "531bc04be40a",
+      "ja": "スキップジャック",
+      "status": "Machine"
+    },
+    {
+      "id": 392679457,
+      "src": "7ece76c6753c",
+      "ja": "森",
+      "status": "Machine"
+    },
+    {
+      "id": 392679458,
+      "src": "17717186f6b9",
+      "ja": "森の塔",
+      "status": "Machine"
+    },
+    {
+      "id": 392679459,
+      "src": "7fb8e8e559c9",
+      "ja": "リー・エヴェレット",
+      "status": "Machine"
+    },
+    {
+      "id": 392679460,
+      "src": "7fb8e8e559c9",
+      "ja": "リー・エヴェレット",
+      "status": "Machine"
+    },
+    {
+      "id": 392679461,
+      "src": "7fb8e8e559c9",
+      "ja": "リー・エヴェレット",
+      "status": "Machine"
+    },
+    {
+      "id": 392679462,
+      "src": "7fb8e8e559c9",
+      "ja": "リー・エヴェレット",
+      "status": "Machine"
+    },
+    {
+      "id": 392679463,
+      "src": "7fb8e8e559c9",
+      "ja": "リー・エヴェレット",
+      "status": "Machine"
+    },
+    {
+      "id": 392679464,
+      "src": "7fb8e8e559c9",
+      "ja": "リー・エヴェレット",
+      "status": "Machine"
+    },
+    {
+      "id": 392679465,
+      "src": "7fb8e8e559c9",
+      "ja": "リー・エヴェレット",
+      "status": "Machine"
+    },
+    {
+      "id": 392679466,
+      "src": "7fb8e8e559c9",
+      "ja": "リー・エヴェレット",
+      "status": "Machine"
+    },
+    {
+      "id": 392679467,
+      "src": "0b503de3f3c1",
+      "ja": "クレメンタイン",
+      "status": "Machine"
+    },
+    {
+      "id": 392679468,
+      "src": "35555b2dae74",
+      "ja": "ケニー、カーチャ、ダック（ケニー・ジュニア）",
+      "status": "Machine"
+    },
+    {
+      "id": 392679469,
+      "src": "b0153e8f43d6",
+      "ja": "リリー、ラリー",
+      "status": "Machine"
+    },
+    {
+      "id": 392679470,
+      "src": "5b294d7406aa",
+      "ja": "クレメンタインの衣装デザイン案",
+      "status": "Machine"
+    },
+    {
+      "id": 392679471,
+      "src": "0f8ca813d680",
+      "ja": "ハーシェル・グリーン、ショーン・グリーン",
+      "status": "Machine"
+    },
+    {
+      "id": 392679472,
+      "src": "48c19ceb5244",
+      "ja": "カーリー、ダグ、ベン・ポール",
+      "status": "Machine"
+    },
+    {
+      "id": 392679473,
+      "src": "eed7ecca8a57",
+      "ja": "シェーン・ウォルシュ、エイブラハム・フォード、リック・グライムズ",
+      "status": "Machine"
+    },
+    {
+      "id": 392679474,
+      "src": "63653a96a626",
+      "ja": "ダニー・セント・ジョン、ブレンダ・セント・ジョン、アンドリュー・セント・ジョン",
+      "status": "Machine"
+    },
+    {
+      "id": 392679475,
+      "src": "8b157289baf1",
+      "ja": "オミッド、クリスタ",
+      "status": "Machine"
+    },
+    {
+      "id": 392679476,
+      "src": "d40d5b3dbe7c",
+      "ja": "ウォーカー化したクレメンタイン、男性のウォーカー",
+      "status": "Machine"
+    },
+    {
+      "id": 392679477,
+      "src": "cd857d92caf8",
+      "ja": "ウォーカーのデザイン案",
+      "status": "Machine"
+    },
+    {
+      "id": 392679478,
+      "src": "8eae0f4b846c",
+      "ja": "ウォーカーのバリエーション",
+      "status": "Machine"
+    },
+    {
+      "id": 392679479,
+      "src": "0814f3f2544e",
+      "ja": "パトカー",
+      "status": "Machine"
+    },
+    {
+      "id": 392679480,
+      "src": "256d837e9b1c",
+      "ja": "パトカー：内部",
+      "status": "Machine"
+    },
+    {
+      "id": 392679481,
+      "src": "c89321ea66ba",
+      "ja": "薬局：内部",
+      "status": "Machine"
+    },
+    {
+      "id": 392679482,
+      "src": "69f0724e97d5",
+      "ja": "薬局：事務所",
+      "status": "Machine"
+    },
+    {
+      "id": 392679483,
+      "src": "297ce081d296",
+      "ja": "モーテル：内部",
+      "status": "Machine"
+    },
+    {
+      "id": 392679484,
+      "src": "2f677379b67c",
+      "ja": "セント・ジョン酪農場：納屋",
+      "status": "Machine"
+    },
+    {
+      "id": 392679485,
+      "src": "d00bd684dd4a",
+      "ja": "屋敷：2階の内部",
+      "status": "Machine"
+    },
+    {
+      "id": 392679486,
+      "src": "16e3f37a0784",
+      "ja": "エレベーターシャフト",
+      "status": "Machine"
+    },
+    {
+      "id": 392679487,
+      "src": "9da2fe6d5460",
+      "ja": "マーシュ・ハウス：内部",
+      "status": "Machine"
+    },
+    {
+      "id": 392679488,
+      "src": "9bdfeab894e9",
+      "ja": "屋敷：隣家の寝室",
+      "status": "Machine"
+    },
+    {
+      "id": 392679489,
+      "src": "3f4441bebf21",
+      "ja": "リバー・ストリート：屋根の上",
+      "status": "Machine"
+    },
+    {
+      "id": 392679490,
+      "src": "e631d389a05c",
+      "ja": "宝石店",
+      "status": "Machine"
+    },
+    {
+      "id": 392679491,
+      "src": "b11f75b3597c",
+      "ja": "ベッカ、シェル、アニー、テイヴィア",
+      "status": "Machine"
+    },
+    {
+      "id": 392679492,
+      "src": "b3d621e7dd42",
+      "ja": "クライヴ、ジョイス、ボイド、ヴァーノン",
+      "status": "Machine"
+    },
+    {
+      "id": 392679493,
+      "src": "710ca982dd93",
+      "ja": "モリー、リーランド、ボニー、チャック、謎の男",
+      "status": "Machine"
+    },
+    {
+      "id": 392679494,
+      "src": "23880d608d77",
+      "ja": "ヴィンス、ダニー、ジャスティン、マーカス",
+      "status": "Machine"
+    },
+    {
+      "id": 392679495,
+      "src": "3722301db8af",
+      "ja": "ワイアット、エディ、ラッセル、ネイト",
+      "status": "Machine"
+    },
+    {
+      "id": 392679496,
+      "src": "f7ca65c8b58f",
+      "ja": "護送バス",
+      "status": "Machine"
+    },
+    {
+      "id": 392679497,
+      "src": "11065816f1ce",
+      "ja": "トラックストップ",
+      "status": "Machine"
+    },
+    {
+      "id": 392679498,
+      "src": "0b503de3f3c1",
+      "ja": "クレメンタイン",
+      "status": "Machine"
+    },
+    {
+      "id": 392679499,
+      "src": "5eebc10bc7d0",
+      "ja": "クリスタ",
+      "status": "Machine"
+    },
+    {
+      "id": 392679500,
+      "src": "5aedb66fe2bf",
+      "ja": "ジェーン、アルヴォ、マシュー、ウォルター、レジー",
+      "status": "Machine"
+    },
+    {
+      "id": 392679501,
+      "src": "e1f8e7687799",
+      "ja": "ケニー、サリタ、ボニー、カーヴァー",
+      "status": "Machine"
+    },
+    {
+      "id": 392679502,
+      "src": "44b5aaffadf1",
+      "ja": "ピート、ルーク、ニック、カルロス、サラ、アルヴィン、レベッカ",
+      "status": "Machine"
+    },
+    {
+      "id": 392679503,
+      "src": "43183ec44fbb",
+      "ja": "ウォーカー",
+      "status": "Machine"
+    },
+    {
+      "id": 392679504,
+      "src": "8fe849244deb",
+      "ja": "森の奥",
+      "status": "Machine"
+    },
+    {
+      "id": 392679505,
+      "src": "aa938fb7e5d3",
+      "ja": "山小屋：外観",
+      "status": "Machine"
+    },
+    {
+      "id": 392679506,
+      "src": "422780f52d0b",
+      "ja": "山小屋：内部",
+      "status": "Machine"
+    },
+    {
+      "id": 392679507,
+      "src": "cd58ee75651f",
+      "ja": "山小屋：台所",
+      "status": "Machine"
+    },
+    {
+      "id": 392679508,
+      "src": "0429759b8a7f",
+      "ja": "山小屋：寝室",
+      "status": "Machine"
+    },
+    {
+      "id": 392679509,
+      "src": "5b58b4c09591",
+      "ja": "山小屋：書斎",
+      "status": "Machine"
+    },
+    {
+      "id": 392679510,
+      "src": "0816324a7c04",
+      "ja": "山小屋の物置",
+      "status": "Machine"
+    },
+    {
+      "id": 392679511,
+      "src": "da8fdafa1b0e",
+      "ja": "山小屋の物置：内部",
+      "status": "Machine"
+    },
+    {
+      "id": 392679512,
+      "src": "8926a49196b2",
+      "ja": "ジョニー、ウィンストン、ラルフ、ヴィクター、犬のサム",
+      "status": "Machine"
+    },
+    {
+      "id": 392679513,
+      "src": "72acec1db70b",
+      "ja": "川辺のキャンプ",
+      "status": "Machine"
+    },
+    {
+      "id": 392679514,
+      "src": "5ed184a63044",
+      "ja": "トラックストップのトイレ",
+      "status": "Machine"
+    },
+    {
+      "id": 392679515,
+      "src": "bde8d4f6c5f4",
+      "ja": "トラックストップのトイレ：内部",
+      "status": "Machine"
+    },
+    {
+      "id": 392679516,
+      "src": "ef304fbeab13",
+      "ja": "橋",
+      "status": "Machine"
+    },
+    {
+      "id": 392679517,
+      "src": "2b3cd984faf6",
+      "ja": "橋：見晴らし台",
+      "status": "Machine"
+    },
+    {
+      "id": 392679518,
+      "src": "54c53e7e4be6",
+      "ja": "橋：管理小屋",
+      "status": "Machine"
+    },
+    {
+      "id": 392679519,
+      "src": "86bac1e180e7",
+      "ja": "地下貯蔵庫",
+      "status": "Machine"
+    },
+    {
+      "id": 392679520,
+      "src": "05e03edf9e59",
+      "ja": "地下貯蔵庫：内部",
+      "status": "Machine"
+    },
+    {
+      "id": 392679521,
+      "src": "85baa70fdfed",
+      "ja": "配送トラック",
+      "status": "Machine"
+    },
+    {
+      "id": 392679522,
+      "src": "bb9ac8093d7a",
+      "ja": "ロッジ",
+      "status": "Machine"
+    },
+    {
+      "id": 392679523,
+      "src": "2f28b1148ee6",
+      "ja": "ロッジ：洗面所",
+      "status": "Machine"
+    },
+    {
+      "id": 392679524,
+      "src": "9e5b7f99bd3f",
+      "ja": "ロッジ：食堂",
+      "status": "Machine"
+    },
+    {
+      "id": 392679525,
+      "src": "e6ca0e1e76d0",
+      "ja": "ロッジ：メインホール",
+      "status": "Machine"
+    },
+    {
+      "id": 392679526,
+      "src": "d445527017ee",
+      "ja": "コミックショップ",
+      "status": "Machine"
+    },
+    {
+      "id": 392679527,
+      "src": "e27d0db80207",
+      "ja": "ホームセンター：外観",
+      "status": "Machine"
+    },
+    {
+      "id": 392679528,
+      "src": "ab1ba880da56",
+      "ja": "ホームセンター：内部",
+      "status": "Machine"
+    },
+    {
+      "id": 392679529,
+      "src": "2aa990af75f9",
+      "ja": "ホームセンター：屋上",
+      "status": "Machine"
+    },
+    {
+      "id": 392679530,
+      "src": "bfb03a4a98fe",
+      "ja": "ホームセンター：資材置き場",
+      "status": "Machine"
+    },
+    {
+      "id": 392679531,
+      "src": "f4efb18ee11f",
+      "ja": "靴屋",
+      "status": "Machine"
+    },
+    {
+      "id": 392679532,
+      "src": "6dd506d7ee6f",
+      "ja": "トレーラーパーク",
+      "status": "Machine"
+    },
+    {
+      "id": 392679533,
+      "src": "57ba1accba62",
+      "ja": "トレーラーパーク：外観",
+      "status": "Machine"
+    },
+    {
+      "id": 392679534,
+      "src": "5c0eb98677c9",
+      "ja": "トレーラーパーク：遊び場",
+      "status": "Machine"
+    },
+    {
+      "id": 392679535,
+      "src": "95e723212b8a",
+      "ja": "戦争記念公園",
+      "status": "Machine"
+    },
+    {
+      "id": 392679536,
+      "src": "5f6136c866c4",
+      "ja": "戦争記念公園：博物館",
+      "status": "Machine"
+    },
+    {
+      "id": 392679537,
+      "src": "e3640d2f4ed7",
+      "ja": "戦争記念公園：博物館の内部",
+      "status": "Machine"
+    },
+    {
+      "id": 392679538,
+      "src": "0cd5ad28d125",
+      "ja": "戦争記念公園：展望デッキ",
+      "status": "Machine"
+    },
+    {
+      "id": 392679539,
+      "src": "24cc0705cc29",
+      "ja": "凍った池",
+      "status": "Machine"
+    },
+    {
+      "id": 392679540,
+      "src": "19f3f86c4be1",
+      "ja": "野原",
+      "status": "Machine"
+    },
+    {
+      "id": 392679541,
+      "src": "e8ab068f8b43",
+      "ja": "変電所",
+      "status": "Machine"
+    },
+    {
+      "id": 392679542,
+      "src": "b99e701f5c6d",
+      "ja": "吹雪",
+      "status": "Machine"
+    },
+    {
+      "id": 392679543,
+      "src": "307fd0634384",
+      "ja": "物資の隠し場所",
+      "status": "Machine"
+    },
+    {
+      "id": 392679544,
+      "src": "c1c173008af6",
+      "ja": "物資の隠し場所：内部",
+      "status": "Machine"
+    },
+    {
+      "id": 392679545,
+      "src": "6ae8052955c3",
+      "ja": "物資の隠し場所：トラック",
+      "status": "Machine"
+    },
+    {
+      "id": 392679546,
+      "src": "c90fa21362ee",
+      "ja": "ケニー、サリタ、ボニー、カーヴァー",
+      "status": "Machine"
+    },
+    {
+      "id": 392679547,
+      "src": "3c067fd64d40",
+      "ja": "ジェーン、アルヴォ、マシュー、ウォルター",
+      "status": "Machine"
+    },
+    {
+      "id": 392679548,
+      "src": "5eebc10bc7d0",
+      "ja": "クリスタ",
+      "status": "Machine"
+    },
+    {
+      "id": 392679549,
+      "src": "0b503de3f3c1",
+      "ja": "クレメンタイン",
+      "status": "Machine"
+    },
+    {
+      "id": 392679550,
+      "src": "c90fa21362ee",
+      "ja": "ケニー、サリタ、ボニー、カーヴァー",
+      "status": "Machine"
+    },
+    {
+      "id": 392679551,
+      "src": "3c067fd64d40",
+      "ja": "ジェーン、アルヴォ、マシュー、ウォルター",
+      "status": "Machine"
+    },
+    {
+      "id": 392679552,
+      "src": "5eebc10bc7d0",
+      "ja": "クリスタ",
+      "status": "Machine"
+    },
+    {
+      "id": 392679553,
+      "src": "0b503de3f3c1",
+      "ja": "クレメンタイン",
+      "status": "Machine"
+    },
+    {
+      "id": 392679554,
+      "src": "7b7ca8a4392e",
+      "ja": "エイヴァ",
+      "status": "Machine"
+    },
+    {
+      "id": 392679555,
+      "src": "0b503de3f3c1",
+      "ja": "クレメンタイン",
+      "status": "Machine"
+    },
+    {
+      "id": 392679556,
+      "src": "4a67a0ff1de2",
+      "ja": "クレメンタインの変遷",
+      "status": "Machine"
+    },
+    {
+      "id": 392679557,
+      "src": "9f313ee72a29",
+      "ja": "コンラッド",
+      "status": "Machine"
+    },
+    {
+      "id": 392679558,
+      "src": "3e7e29c7ebf3",
+      "ja": "デヴィッド・ガルシア",
+      "status": "Machine"
+    },
+    {
+      "id": 392679559,
+      "src": "f8ac554c64cd",
+      "ja": "エレノア",
+      "status": "Machine"
+    },
+    {
+      "id": 392679560,
+      "src": "9b79163d0546",
+      "ja": "幼いゲイブ、幼いマリアナ、アルヴィン・ジュニア",
+      "status": "Machine"
+    },
+    {
+      "id": 392679561,
+      "src": "9b27b0ddeec2",
+      "ja": "フランシーン",
+      "status": "Machine"
+    },
+    {
+      "id": 392679562,
+      "src": "f47802c7944c",
+      "ja": "ガブリエル・ガルシア",
+      "status": "Machine"
+    },
+    {
+      "id": 392679563,
+      "src": "0e11c24eaaac",
+      "ja": "ハビエル・ガルシア",
+      "status": "Machine"
+    },
+    {
+      "id": 392679564,
+      "src": "9515698e14de",
+      "ja": "ポール・「ジーザス」・モンロー",
+      "status": "Machine"
+    },
+    {
+      "id": 392679565,
+      "src": "04c2e74aa515",
+      "ja": "ジョーン",
+      "status": "Machine"
+    },
+    {
+      "id": 392679566,
+      "src": "c06c5295b3e0",
+      "ja": "ケイト・ガルシア",
+      "status": "Machine"
+    },
+    {
+      "id": 392679567,
+      "src": "72ade6d23dc4",
+      "ja": "ポール・リンガード",
+      "status": "Machine"
+    },
+    {
+      "id": 392679568,
+      "src": "4e353143313c",
+      "ja": "マリアナ・ガルシア",
+      "status": "Machine"
+    },
+    {
+      "id": 392679569,
+      "src": "d517e13a7276",
+      "ja": "マックス、バジャー",
+      "status": "Machine"
+    },
+    {
+      "id": 392679570,
+      "src": "6322e848d84a",
+      "ja": "トリップ",
+      "status": "Machine"
+    },
+    {
+      "id": 392679571,
+      "src": "9709ce9d0d31",
+      "ja": "サンドラ",
+      "status": "Machine"
+    },
+    {
+      "id": 392679572,
+      "src": "25f3ee34ecc4",
+      "ja": "スペシャリスト",
+      "status": "Machine"
+    },
+    {
+      "id": 392679573,
+      "src": "a456ab19b130",
+      "ja": "焼け焦げたウォーカー",
+      "status": "Machine"
+    },
+    {
+      "id": 392679574,
+      "src": "43183ec44fbb",
+      "ja": "ウォーカー",
+      "status": "Machine"
+    },
+    {
+      "id": 392679575,
+      "src": "b5a21ee8b48e",
+      "ja": "プレスコット飛行場：全景",
+      "status": "Machine"
+    },
+    {
+      "id": 392679576,
+      "src": "53ef10ff14f4",
+      "ja": "飛行場：中心部",
+      "status": "Machine"
+    },
+    {
+      "id": 392679577,
+      "src": "e11155957c6b",
+      "ja": "飛行場：航空機",
+      "status": "Machine"
+    },
+    {
+      "id": 392679578,
+      "src": "c18034022600",
+      "ja": "飛行場：ゲート",
+      "status": "Machine"
+    },
+    {
+      "id": 392679579,
+      "src": "4097226a6327",
+      "ja": "飛行場：バー",
+      "status": "Machine"
+    },
+    {
+      "id": 392679580,
+      "src": "62cf582d3ded",
+      "ja": "路地",
+      "status": "Machine"
+    },
+    {
+      "id": 392679581,
+      "src": "62cf582d3ded",
+      "ja": "路地",
+      "status": "Machine"
+    },
+    {
+      "id": 392679582,
+      "src": "4a6227692053",
+      "ja": "路地の建物",
+      "status": "Machine"
+    },
+    {
+      "id": 392679583,
+      "src": "847ad1012f0f",
+      "ja": "路地の車両",
+      "status": "Machine"
+    },
+    {
+      "id": 392679584,
+      "src": "fcf836e01841",
+      "ja": "リッチモンド：屋上",
+      "status": "Machine"
+    },
+    {
+      "id": 392679585,
+      "src": "8349c462358f",
+      "ja": "ポスター",
+      "status": "Machine"
+    },
+    {
+      "id": 392679586,
+      "src": "994765be4304",
+      "ja": "工場：内部",
+      "status": "Machine"
+    },
+    {
+      "id": 392679587,
+      "src": "be1bdc446389",
+      "ja": "ガルシア家",
+      "status": "Machine"
+    },
+    {
+      "id": 392679588,
+      "src": "a65332d4fb69",
+      "ja": "ハウズの墓地",
+      "status": "Machine"
+    },
+    {
+      "id": 392679589,
+      "src": "724dc68fa28a",
+      "ja": "公共事業局：外観",
+      "status": "Machine"
+    },
+    {
+      "id": 392679590,
+      "src": "724dc68fa28a",
+      "ja": "公共事業局：外観",
+      "status": "Machine"
+    },
+    {
+      "id": 392679591,
+      "src": "2d5790e56532",
+      "ja": "リッチモンド：建物",
+      "status": "Machine"
+    },
+    {
+      "id": 392679592,
+      "src": "be3e5903acbc",
+      "ja": "リッチモンド：診療所",
+      "status": "Machine"
+    },
+    {
+      "id": 392679593,
+      "src": "7c35075df99b",
+      "ja": "リッチモンド：門",
+      "status": "Machine"
+    },
+    {
+      "id": 392679594,
+      "src": "f1ebe9b70cb2",
+      "ja": "リッチモンド：隠れ家",
+      "status": "Machine"
+    },
+    {
+      "id": 392679595,
+      "src": "0e013df0c807",
+      "ja": "リッチモンド：トンネル",
+      "status": "Machine"
+    },
+    {
+      "id": 392679596,
+      "src": "eab72194454c",
+      "ja": "ヴァージニアの湖",
+      "status": "Machine"
+    },
+    {
+      "id": 392679597,
+      "src": "f7f738e44aaa",
+      "ja": "リッチモンド：高架下",
+      "status": "Machine"
+    },
+    {
+      "id": 392679598,
+      "src": "5117c957aef4",
+      "ja": "公共事業局：給水塔",
+      "status": "Machine"
+    },
+    {
+      "id": 392679599,
+      "src": "2931086aebf5",
+      "ja": "ウェリントン",
+      "status": "Machine"
+    },
+    {
+      "id": 392679600,
+      "src": "724dc68fa28a",
+      "ja": "公共事業局：外観",
+      "status": "Machine"
+    },
+    {
+      "id": 392679601,
+      "src": "00bfb17c2def",
+      "ja": "クレムの家の内部",
+      "status": "Machine"
+    },
+    {
+      "id": 392679602,
+      "src": "e6ab752a92b5",
+      "ja": "アルヴィン・ジュニア",
+      "status": "Machine"
+    },
+    {
+      "id": 392679603,
+      "src": "af7fb64583cf",
+      "ja": "アシム、オマー、ブロディ、ミッチ、ウィリー",
+      "status": "Machine"
+    },
+    {
+      "id": 392679604,
+      "src": "0b503de3f3c1",
+      "ja": "クレメンタイン",
+      "status": "Machine"
+    },
+    {
+      "id": 392679605,
+      "src": "c738e26befe6",
+      "ja": "チャイブ・トーキン・フレンズ",
+      "status": "Machine"
+    },
+    {
+      "id": 392679606,
+      "src": "f17442344490",
+      "ja": "ジェームズ",
+      "status": "Machine"
+    },
+    {
+      "id": 392679607,
+      "src": "b9a7b5cf506e",
+      "ja": "リリー",
+      "status": "Machine"
+    },
+    {
+      "id": 392679608,
+      "src": "f83babb841a1",
+      "ja": "ルイ",
+      "status": "Machine"
+    },
+    {
+      "id": 392679609,
+      "src": "507e198a362b",
+      "ja": "マーロン",
+      "status": "Machine"
+    },
+    {
+      "id": 392679610,
+      "src": "fa1702ba5c24",
+      "ja": "ミネルヴァ",
+      "status": "Machine"
+    },
+    {
+      "id": 392679611,
+      "src": "989eb76d0e1e",
+      "ja": "マーティン先生",
+      "status": "Machine"
+    },
+    {
+      "id": 392679612,
+      "src": "4bd57daeffa9",
+      "ja": "ガド、ヨナタン、エイベル、サリーン、ドリアン",
+      "status": "Machine"
+    },
+    {
+      "id": 392679613,
+      "src": "03f8eba47a52",
+      "ja": "船長、一等航海士",
+      "status": "Machine"
+    },
+    {
+      "id": 392679614,
+      "src": "188530723cea",
+      "ja": "ロージー",
+      "status": "Machine"
+    },
+    {
+      "id": 392679615,
+      "src": "cf175eab2c67",
+      "ja": "ルビー",
+      "status": "Machine"
+    },
+    {
+      "id": 392679616,
+      "src": "7e7d1f81848b",
+      "ja": "テネシー",
+      "status": "Machine"
+    },
+    {
+      "id": 392679617,
+      "src": "177cc8f2275c",
+      "ja": "ヴァイオレット",
+      "status": "Machine"
+    },
+    {
+      "id": 392679618,
+      "src": "8eae0f4b846c",
+      "ja": "ウォーカーのバリエーション",
+      "status": "Machine"
+    },
+    {
+      "id": 392679619,
+      "src": "faaed8c6cc8c",
+      "ja": "廊下",
+      "status": "Machine"
+    },
+    {
+      "id": 392679620,
+      "src": "b43d9b5c5c09",
+      "ja": "地下室",
+      "status": "Machine"
+    },
+    {
+      "id": 392679621,
+      "src": "0b70b2cca82b",
+      "ja": "鐘楼",
+      "status": "Machine"
+    },
+    {
+      "id": 392679622,
+      "src": "01d3bc7ea150",
+      "ja": "談話室",
+      "status": "Machine"
+    },
+    {
+      "id": 392679623,
+      "src": "66c462fa75b1",
+      "ja": "裏の中庭",
+      "status": "Machine"
+    },
+    {
+      "id": 392679624,
+      "src": "35c5553bb7e1",
+      "ja": "洪水でできた洞窟",
+      "status": "Machine"
+    },
+    {
+      "id": 392679625,
+      "src": "bceb7db9cb8a",
+      "ja": "駅：内部",
+      "status": "Machine"
+    },
+    {
+      "id": 392679626,
+      "src": "b7e97c6c181f",
+      "ja": "食堂",
+      "status": "Machine"
+    },
+    {
+      "id": 392679627,
+      "src": "cab726083ee2",
+      "ja": "寮",
+      "status": "Machine"
+    },
+    {
+      "id": 392679628,
+      "src": "e1448a2d6a0d",
+      "ja": "中庭",
+      "status": "Machine"
+    },
+    {
+      "id": 392679629,
+      "src": "078e7b902b30",
+      "ja": "遊び場",
+      "status": "Machine"
+    },
+    {
+      "id": 392679630,
+      "src": "54edec58c1cc",
+      "ja": "温室：外観",
+      "status": "Machine"
+    },
+    {
+      "id": 392679631,
+      "src": "1ffc7d1b0dd8",
+      "ja": "温室：内部",
+      "status": "Machine"
+    },
+    {
+      "id": 392679632,
+      "src": "f848e86c8a8a",
+      "ja": "体育館",
+      "status": "Machine"
+    },
+    {
+      "id": 392679633,
+      "src": "9af0ff0f58a4",
+      "ja": "事務所",
+      "status": "Machine"
+    },
+    {
+      "id": 392679634,
+      "src": "288d768d7c3c",
+      "ja": "ロビー",
+      "status": "Machine"
+    },
+    {
+      "id": 392679635,
+      "src": "5d513761ebcc",
+      "ja": "寄宿学校",
+      "status": "Machine"
+    },
+    {
+      "id": 392679636,
+      "src": "62be61fc2dfe",
+      "ja": "クレメンタインの車",
+      "status": "Machine"
+    },
+    {
+      "id": 392679637,
+      "src": "667e42d77288",
+      "ja": "クレムの家",
+      "status": "Machine"
+    },
+    {
+      "id": 392679638,
+      "src": "a0b1d3a903b4",
+      "ja": "崖の橋：外観",
+      "status": "Machine"
+    },
+    {
+      "id": 392679639,
+      "src": "71d5342b7e94",
+      "ja": "崖の橋：内部",
+      "status": "Machine"
+    },
+    {
+      "id": 392679640,
+      "src": "d11a52f7bb41",
+      "ja": "森の納屋",
+      "status": "Machine"
+    },
+    {
+      "id": 392679641,
+      "src": "e0e6c443333c",
+      "ja": "森のキャンプ",
+      "status": "Machine"
+    },
+    {
+      "id": 392679642,
+      "src": "3a65876b3e19",
+      "ja": "森の小屋：外観",
+      "status": "Machine"
+    },
+    {
+      "id": 392679643,
+      "src": "8108031fe83a",
+      "ja": "森の小屋：内部",
+      "status": "Machine"
+    },
+    {
+      "id": 392679644,
+      "src": "a1a42278b7a6",
+      "ja": "霊安室",
+      "status": "Machine"
+    },
+    {
+      "id": 392679645,
+      "src": "1e43bd885421",
+      "ja": "マッキャロル牧場：外観",
+      "status": "Machine"
+    },
+    {
+      "id": 392679646,
+      "src": "9123babd7c3d",
+      "ja": "マッキャロル牧場：内部",
+      "status": "Machine"
+    },
+    {
+      "id": 392679647,
+      "src": "c5d5a8b955f0",
+      "ja": "船：外観",
+      "status": "Machine"
+    },
+    {
+      "id": 392679648,
+      "src": "d266a5a76be0",
+      "ja": "船：内部",
+      "status": "Machine"
+    },
+    {
+      "id": 392679649,
+      "src": "9adb05eb7194",
+      "ja": "駅：外観",
+      "status": "Machine"
+    },
+    {
+      "id": 392679650,
+      "src": "d019258403ed",
+      "ja": "アレックス・フェアバンクス",
+      "status": "Machine"
+    },
+    {
+      "id": 392679651,
+      "src": "40c07c69a7da",
+      "ja": "ベルト",
+      "status": "Machine"
+    },
+    {
+      "id": 392679652,
+      "src": "08b60cb3d865",
+      "ja": "グレッグ・フェアバンクス",
+      "status": "Machine"
+    },
+    {
+      "id": 392679653,
+      "src": "191dfd3b00d2",
+      "ja": "ジェームズ・フェアバンクス",
+      "status": "Machine"
+    },
+    {
+      "id": 392679654,
+      "src": "59d1703ad7e8",
+      "ja": "ジョン・フェアバンクス",
+      "status": "Machine"
+    },
+    {
+      "id": 392679655,
+      "src": "45293d3ef953",
+      "ja": "ミショーン",
+      "status": "Machine"
+    },
+    {
+      "id": 392679656,
+      "src": "02903988994c",
+      "ja": "オーク",
+      "status": "Machine"
+    },
+    {
+      "id": 392679657,
+      "src": "c216dfe181b8",
+      "ja": "ペイジ",
+      "status": "Machine"
+    },
+    {
+      "id": 392679658,
+      "src": "f3ffc3873b64",
+      "ja": "寄宿学校の絵画",
+      "status": "Machine"
+    },
+    {
+      "id": 392679659,
+      "src": "64ea972bef32",
+      "ja": "ピート",
+      "status": "Machine"
+    },
+    {
+      "id": 392679660,
+      "src": "f45b77a92919",
+      "ja": "ピート、シディーク、オーク、ベルト",
+      "status": "Machine"
+    },
+    {
+      "id": 392679661,
+      "src": "5769aa85fd42",
+      "ja": "サマンサ・フェアバンクス",
+      "status": "Machine"
+    },
+    {
+      "id": 392679662,
+      "src": "89ecb92e46f4",
+      "ja": "ザカリー、ジョナス、ギャビー、ノーマ、ランダル",
+      "status": "Machine"
+    },
+    {
+      "id": 392679663,
+      "src": "d019258403ed",
+      "ja": "アレックス・フェアバンクス",
+      "status": "Machine"
+    },
+    {
+      "id": 392679664,
+      "src": "43183ec44fbb",
+      "ja": "ウォーカー",
+      "status": "Machine"
+    },
+    {
+      "id": 392679665,
+      "src": "3580cfc3c27c",
+      "ja": "モンロー：全景",
+      "status": "Machine"
+    },
+    {
+      "id": 392679666,
+      "src": "629d51759912",
+      "ja": "モンロー：船",
+      "status": "Machine"
+    },
+    {
+      "id": 392679667,
+      "src": "8184b17d080d",
+      "ja": "フェリー：外観",
+      "status": "Machine"
+    },
+    {
+      "id": 392679668,
+      "src": "ad22a7aa115f",
+      "ja": "フェリー：夕暮れ",
+      "status": "Machine"
+    },
+    {
+      "id": 392679669,
+      "src": "97ede5c71460",
+      "ja": "焼けた家",
+      "status": "Machine"
+    },
+    {
+      "id": 392679670,
+      "src": "5fd547f27580",
+      "ja": "フェリー：船倉",
+      "status": "Machine"
+    },
+    {
+      "id": 392679671,
+      "src": "ccb5a1f63296",
+      "ja": "フェリー：上甲板",
+      "status": "Machine"
+    },
+    {
+      "id": 392679672,
+      "src": "869df822d31c",
+      "ja": "フェリー：軽食コーナー",
+      "status": "Machine"
+    },
+    {
+      "id": 392679673,
+      "src": "b2e61de33e1a",
+      "ja": "旗艦：外観",
+      "status": "Machine"
+    },
+    {
+      "id": 392679674,
+      "src": "7d713feb2b54",
+      "ja": "旗艦：内部",
+      "status": "Machine"
+    },
+    {
+      "id": 392679675,
+      "src": "53f9f1a741fe",
+      "ja": "家：庭",
+      "status": "Machine"
+    },
+    {
+      "id": 392679676,
+      "src": "021b12498198",
+      "ja": "家：炎上",
+      "status": "Machine"
+    },
+    {
+      "id": 392679677,
+      "src": "dcb9f17ebcf3",
+      "ja": "家：炎上する室内",
+      "status": "Machine"
+    },
+    {
+      "id": 392679678,
+      "src": "01edcbbbea04",
+      "ja": "家：ガレージ",
+      "status": "Machine"
+    },
+    {
+      "id": 392679679,
+      "src": "1691917725df",
+      "ja": "家：内部",
+      "status": "Machine"
+    },
+    {
+      "id": 392679680,
+      "src": "c03721c4cbf5",
+      "ja": "家：アレックスの部屋",
+      "status": "Machine"
+    },
+    {
+      "id": 392679681,
+      "src": "a7e86f4fa4b6",
+      "ja": "家：浴室",
+      "status": "Machine"
+    },
+    {
+      "id": 392679682,
+      "src": "fb341bd4a9a3",
+      "ja": "家：台所",
+      "status": "Machine"
+    },
+    {
+      "id": 392679683,
+      "src": "d52900d5500e",
+      "ja": "家：ペイジとサムの部屋",
+      "status": "Machine"
+    },
+    {
+      "id": 392679684,
+      "src": "ea5a0977e6d5",
+      "ja": "家：脇の庭",
+      "status": "Machine"
+    },
+    {
+      "id": 392679685,
+      "src": "5f1db696d19d",
+      "ja": "ミショーンとウォーカー",
+      "status": "Machine"
+    },
+    {
+      "id": 392679686,
+      "src": "87526dc73d1d",
+      "ja": "海岸",
+      "status": "Machine"
+    },
+    {
+      "id": 392679687,
+      "src": "42453e72c7f4",
+      "ja": "海岸：燃えるモンロー",
+      "status": "Machine"
+    },
+    {
+      "id": 392679688,
+      "src": "f0f293f48071",
+      "ja": "海岸：入り江",
+      "status": "Machine"
+    },
+    {
+      "id": 392679689,
+      "src": "06bb62dc08b1",
+      "ja": "海岸：桟橋",
+      "status": "Machine"
+    },
+    {
+      "id": 392679690,
+      "src": "09ebaeb8b981",
+      "ja": "海岸：信号弾",
+      "status": "Machine"
+    },
+    {
+      "id": 392679691,
+      "src": "06bb62dc08b1",
+      "ja": "海岸：桟橋",
+      "status": "Machine"
+    },
+    {
+      "id": 392679692,
+      "src": "f9434d18053e",
+      "ja": "スキップジャック",
+      "status": "Machine"
+    },
+    {
+      "id": 392679693,
+      "src": "9a2a8bd2a5f3",
+      "ja": "スキップジャック：内部",
+      "status": "Machine"
+    },
+    {
+      "id": 392679694,
+      "src": "878efa6f5105",
+      "ja": "スキップジャック：船室",
+      "status": "Machine"
+    },
+    {
+      "id": 392679695,
+      "src": "b2dd407a2d03",
+      "ja": "スキップジャック：調理室",
+      "status": "Machine"
+    },
+    {
+      "id": 392679696,
+      "src": "63b9b72b7fa8",
+      "ja": "水上",
+      "status": "Machine"
+    },
+    {
+      "id": 392679697,
+      "src": "87972a1f9d6b",
+      "ja": "ミショーンとピート",
+      "status": "Machine"
+    },
+    {
+      "id": 392679698,
+      "src": "7ece76c6753c",
+      "ja": "森",
+      "status": "Machine"
+    },
+    {
+      "id": 392679699,
+      "src": "da65676abbba",
+      "ja": "森：塔",
+      "status": "Machine"
+    },
+    {
+      "id": 392679700,
+      "src": "00dbc8bbc20c",
+      "ja": "歴代校長の肖像画",
+      "status": "Machine"
+    },
+    {
+      "id": 392679701,
+      "src": "2e9c6ee5a0fa",
+      "ja": "クレメンタインが描いたケニーの家族",
+      "status": "Machine"
+    },
+    {
+      "id": 392679702,
+      "src": "031e3fa59a0d",
+      "ja": "コンバット・クラム",
+      "status": "Machine"
+    },
+    {
+      "id": 392679703,
+      "src": "75add005917c",
+      "ja": "400 DAYS の行方不明者",
+      "status": "Machine"
+    },
+    {
+      "id": 392679704,
+      "src": "c6e3239f4c5d",
+      "ja": "段階的な残酷描写",
+      "status": "Machine"
+    },
+    {
+      "id": 392679705,
+      "src": "8a3cac94d84c",
+      "ja": "残酷描写のディテールテスト",
+      "status": "Machine"
+    },
+    {
+      "id": 392679706,
+      "src": "692ce90451fe",
+      "ja": "マーロンのシャツのデザイン",
+      "status": "Machine"
+    },
+    {
+      "id": 392679707,
+      "src": "347535281b98",
+      "ja": "アレックス・フェアバンクスの絵",
+      "status": "Machine"
+    },
+    {
+      "id": 392679708,
+      "src": "92f916681f1a",
+      "ja": "ジェームズとチャーリー、ルイとマーロン",
+      "status": "Machine"
+    },
+    {
+      "id": 392679709,
+      "src": "a542ff6a1cb6",
+      "ja": "テネシーが描いたヴァイオレット",
+      "status": "Machine"
+    },
+    {
+      "id": 392679710,
+      "src": "f8a4d4f2c851",
+      "ja": "ウォーカーのパーツ",
+      "status": "Machine"
+    }
+  ]
+}

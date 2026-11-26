@@ -1,0 +1,1777 @@
+{
+  "schema": 1,
+  "set": "WalkingDead104",
+  "landb": "env_manorexterior_act1arrival_english.landb",
+  "entries": [
+    {
+      "id": 314589185,
+      "src": "f60cc23831dc",
+      "ja": "{ThinkingA}今やってる、{AngryB}今やってるっつってんだろ！",
+      "status": "Machine"
+    },
+    {
+      "id": 314589187,
+      "src": "3dd62bb6f5fc",
+      "ja": "{Body-a}{AngryA}おい、あんた、{AngryB}血を流してんのは俺じゃねえんだぜ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314589188,
+      "src": "4f3644cf2c2d",
+      "ja": "{Body-B}{AngryA}とにかく中に入れてくれ、{AngryB}やり方は何でもいい！",
+      "status": "Machine"
+    },
+    {
+      "id": 314589189,
+      "src": "9259f039af8d",
+      "ja": "{Body-A}{AngryB}だったら、あんたも何か考えたらどうだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314589190,
+      "src": "b136758b89ef",
+      "ja": "{Body-A}{SadA}クソッ、このままじゃ化膿する。{SadB}中に運んで、傷をきれいにしないと。",
+      "status": "Machine"
+    },
+    {
+      "id": 314589191,
+      "src": "a0c5af92c3e1",
+      "ja": "{SadA}ケニー？\u3000{ThinkingA}ドアのほうはどうだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 314589192,
+      "src": "b653b1a88d35",
+      "ja": "{Body-B}{FearB}大丈夫か？",
+      "status": "Machine"
+    },
+    {
+      "id": 314589193,
+      "src": "9c3957be545b",
+      "ja": "{Body-A}{SadB}うっ……ああ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314589194,
+      "src": "54b38f222599",
+      "ja": "ぐうううっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 314589195,
+      "src": "2dc9890a3158",
+      "ja": "ぐああああっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 314589196,
+      "src": "10fa33ff0a69",
+      "ja": "{Body-A}{AngryC}があああああっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 314589197,
+      "src": "92f0cf121ecb",
+      "ja": "ほら、頑張って！",
+      "status": "Machine"
+    },
+    {
+      "id": 314589198,
+      "src": "dbedd0b2ead1",
+      "ja": "無理だ！\u3000脚に引っかかってやがる！\u3000ぐああああっ、クソッ！",
+      "status": "Machine"
+    },
+    {
+      "id": 314589199,
+      "src": "ab4635ece84a",
+      "ja": "{Body-A}{AngryA}大丈夫なわけないでしょ。{WorriedA}傷口がまた開いて、血が出てる。{AngryA}何が入り込んだか、わかったもんじゃないよ。{worriedA}化膿するかもしれないし、もしかしたら――",
+      "status": "Machine"
+    },
+    {
+      "id": 314589200,
+      "src": "aba26ea54c50",
+      "ja": "{Body-B}{ThinkingA}具合はどうだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 314589201,
+      "src": "29d264c434aa",
+      "ja": "{Body-A}{PainA}俺は大丈夫だって。",
+      "status": "Machine"
+    },
+    {
+      "id": 314589202,
+      "src": "9d895ed89438",
+      "ja": "{Body-A}{ThinkingA}悪気はないんだけどさ、{HappyA}お前、病人への接し方をもうちょっと勉強したほうがいいぜ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314589203,
+      "src": "c44b37267a27",
+      "ja": "見た目ほどひどくはないはずだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314589204,
+      "src": "5e17e7698e94",
+      "ja": "彼女の言うとおり、ひどそうだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314589205,
+      "src": "274a0fb6d83a",
+      "ja": "俺たちが何とかする。",
+      "status": "Machine"
+    },
+    {
+      "id": 314589206,
+      "src": "ca63acfbd646",
+      "ja": "{HappyA}ありがとう。",
+      "status": "Machine"
+    },
+    {
+      "id": 314589207,
+      "src": "262c43e94312",
+      "ja": "{Body-A}{AngryA}とにかく、家の中に入れてくれない？",
+      "status": "Machine"
+    },
+    {
+      "id": 314589208,
+      "src": "dced638f514e",
+      "ja": "{Body-A}{PainA}噛まれた傷なら話は別だけどな。",
+      "status": "Machine"
+    },
+    {
+      "id": 314589209,
+      "src": "25a70f08ae94",
+      "ja": "{Body-B}{ThinkingA}あまり心配するな。{HappyA}こういうのは、いつも見た目ほどひどくないもんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314589210,
+      "src": "2bb539f547e2",
+      "ja": "{sadA}ああ、{ThinkingA}でも噛まれたわけじゃない。{HappyA}ちゃんと手当てしてやるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314589211,
+      "src": "2218355808b6",
+      "ja": "{ThinkingA}リー。",
+      "status": "Machine"
+    },
+    {
+      "id": 314589212,
+      "src": "6327a4f0c4dd",
+      "ja": "{NormalC}任せてくれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314589213,
+      "src": "1032684d93c7",
+      "ja": "どうした？",
+      "status": "Machine"
+    },
+    {
+      "id": 314589214,
+      "src": "2297cb6da14f",
+      "ja": "{HappyA}いいってことさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314589215,
+      "src": "f47678918aab",
+      "ja": "{Body-A}{AngryA}お願い、{WorriedA}この人を中に入れなきゃ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314589216,
+      "src": "7ad499d9a10a",
+      "ja": "{Body-B}{NormalC}クリスタの言うとおりだ。{SadA}かなりひどそうだぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314589217,
+      "src": "a719721fdbc3",
+      "ja": "{AngryA}強がるのはよせ、オミッド。{FearA}俺なら赤ん坊みたいに泣きわめいてるぞ。{NormalD}脚がそんなことになってたらな。",
+      "status": "Machine"
+    },
+    {
+      "id": 314589218,
+      "src": "4f2dbf184699",
+      "ja": "{Body-A}{HappyA}あんたまで彼女みたいなこと言うのかよ！\u3000{ThinkingA}だから、ただの――{PainA}ぐああっ！\u3000痛ってえ！",
+      "status": "Machine"
+    },
+    {
+      "id": 314589220,
+      "src": "451929f30984",
+      "ja": "{NormalC}心配するな、{ThinkingA}任せてくれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314589221,
+      "src": "459f2571e50f",
+      "ja": "任せてくれ。じっとしてろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314589222,
+      "src": "ce324109907a",
+      "ja": "{Body-A}{PainA}ああ。{HappyA}ありがとな。",
+      "status": "Machine"
+    },
+    {
+      "id": 314589223,
+      "src": "77e7b9f89252",
+      "ja": "{Body-B}{NormalD}彼女はお前を心配してるだけだよ。{ThinkingA}大丈夫、すぐに手当てしてやる。{HappyA}中に入ったらすぐにな。いいな？",
+      "status": "Machine"
+    },
+    {
+      "id": 314589224,
+      "src": "a894b765e326",
+      "ja": "{Body-A}{WorriedA}お願い、ケニーを手伝ってきて。{AngryA}今すぐこの人を中に入れなきゃ！",
+      "status": "Machine"
+    },
+    {
+      "id": 314589225,
+      "src": "3f8f56d31b01",
+      "ja": "おいおい、俺はどこにも行きゃしないって。",
+      "status": "Machine"
+    },
+    {
+      "id": 314589226,
+      "src": "ff72aead5d5e",
+      "ja": "{Body-A}{ThinkingA}リー、中に入れそうか、様子を見てきてくれない？\u3000{AngryB}こんなふうに外にいるわけにはいかないんだから！",
+      "status": "Machine"
+    },
+    {
+      "id": 314589227,
+      "src": "8e173f48f95d",
+      "ja": "{Body-A}{ThinkingA}なあ、それじゃ{PainA}ちっとも安心できないぜ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314589238,
+      "src": "81f8d207d469",
+      "ja": "クレム、門から離れるんだ、いいね？\u3000危ないから。",
+      "status": "Machine"
+    },
+    {
+      "id": 314589239,
+      "src": "a1528027cf64",
+      "ja": "{Body-HandOnWrist}{FearA}死んだ人たち、わたしたちがここに来るのを見てたと思う？\u3000{FearB}見つかっちゃうかな？",
+      "status": "Machine"
+    },
+    {
+      "id": 314589240,
+      "src": "a0de4ccb413d",
+      "ja": "いや、見られてないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314589241,
+      "src": "2690416526b7",
+      "ja": "見られたと思う。",
+      "status": "Machine"
+    },
+    {
+      "id": 314589242,
+      "src": "f2a02e20720b",
+      "ja": "心配しなくていい。",
+      "status": "Machine"
+    },
+    {
+      "id": 314589243,
+      "src": "26b83994dca8",
+      "ja": "待つ",
+      "status": "Machine"
+    },
+    {
+      "id": 314589245,
+      "src": "579ccdf7f3de",
+      "ja": "{Body-F}{HappyA}いや、見られてないよ。{NormalB}俺たちのほうが速かったからな。",
+      "status": "Machine"
+    },
+    {
+      "id": 314589246,
+      "src": "ea70c53166bb",
+      "ja": "{Body-HandOnWrist}{FearB}まだ外から声が聞こえるよ。{Body-HandsOpen}{FearC}近づいてきてるみたい。",
+      "status": "Machine"
+    },
+    {
+      "id": 314589247,
+      "src": "fb29e85e991b",
+      "ja": "{ThinkingA}気のせいだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314589248,
+      "src": "92c6ad1d1fcb",
+      "ja": "{SadA}家の中に入ったら、もっと安心できると思う。",
+      "status": "Machine"
+    },
+    {
+      "id": 314589250,
+      "src": "6e15ec05ecee",
+      "ja": "{Body-F}{SadA}ああ、{FearA}たぶん見られたと思う。",
+      "status": "Machine"
+    },
+    {
+      "id": 314589251,
+      "src": "6c71878be7f3",
+      "ja": "{Body-HandOnWrist}{FearA}わたしもそう思う。{Body-HandsOpen}{ThinkingB}あいつらが来たときのために、見張ってるの。",
+      "status": "Machine"
+    },
+    {
+      "id": 314589252,
+      "src": "743a487a086c",
+      "ja": "{HappyA}そんなことしなくていいよ。{NormalC}もうすぐ中に入れて、安全になるから。{ThinkingA}それまでは、{HappyA}俺のそばにいるんだ、いいね？",
+      "status": "Machine"
+    },
+    {
+      "id": 314589253,
+      "src": "903d0ee0606c",
+      "ja": "{HappyA}うん。",
+      "status": "Machine"
+    },
+    {
+      "id": 314589254,
+      "src": "25edf09918c0",
+      "ja": "{Body-F}{ThinkingA}心配しなくていい。たとえ見られてたとしても、{NormalC}ここには入ってこられないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314589255,
+      "src": "21bfda29c59d",
+      "ja": "{Body-HandOnWrist}{ThinkingA}わたしたちは入れたよ。{ThinkingB}どうしてあいつらは入れないの？",
+      "status": "Machine"
+    },
+    {
+      "id": 314589256,
+      "src": "38fb91b2a3ed",
+      "ja": "{HappyA}俺たちのほうが、ずっと頭がいいからさ。{ThinkingA}あいつらは頭の悪い動物みたいなもので、{ThinkingB}ドアも開けられないんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314589257,
+      "src": "cfe77f1b69af",
+      "ja": "{Body-HandsOpen}{NormalC}前にハムスターを飼ってたの。{ThinkingB}ある晩、ケージの扉の開け方を覚えちゃって、{NormalB}朝起きたら、クッキーを箱半分も食べちゃってたんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314589258,
+      "src": "5b41fe18d2a8",
+      "ja": "{HappyA}それとはちょっと違うと思うよ、クレム。",
+      "status": "Machine"
+    },
+    {
+      "id": 314589259,
+      "src": "5ac02f39578e",
+      "ja": "{ThinkingA}うん、そうだね。{ThinkingB}今度は、{FearB}わたしたちがクッキーなんだもんね。",
+      "status": "Machine"
+    },
+    {
+      "id": 314589260,
+      "src": "2a09ef60efc2",
+      "ja": "とにかく門には{ThinkingA}近づかないでくれ。{NormalC}家に入れないか、俺が見てくるから。",
+      "status": "Machine"
+    },
+    {
+      "id": 314589261,
+      "src": "23c8d9d780ad",
+      "ja": "{Body-HandOnWrist}{FearB}それって、{Body-HandsOpen}「うん」ってことだよね。",
+      "status": "Machine"
+    },
+    {
+      "id": 314589277,
+      "src": "0ee35e989f82",
+      "ja": "{Body-B}{NormalC}どんな具合だ？\u3000{ThinkingA}入り口は見つかったか？",
+      "status": "Machine"
+    },
+    {
+      "id": 314589278,
+      "src": "3df6d065e5a8",
+      "ja": "{Body-A}{NormalC}いや、誰かいるなら、とっくに何か言ってきてるさ。{NormalB}これだけ騒いでりゃな。{DisgustA}だが、ここにいた奴は、かなりしっかり守りを固めてたみてえだ。{HappyA}立てこもるにはいい場所だぜ……{ThinkingA}入る方法さえわかりゃな。",
+      "status": "Machine"
+    },
+    {
+      "id": 314589279,
+      "src": "4b863c61c9d2",
+      "ja": "{Body-A}{ThinkingA}窓は全部がっちり板でふさがれてる。{AngryA}そっちからは入れねえな。",
+      "status": "Machine"
+    },
+    {
+      "id": 314589280,
+      "src": "0bcfe6815c53",
+      "ja": "{Body-A}{ThinkingB}ドアも鍵がかかってる。{AngryA}重すぎて、こじ開けるのは無理だよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314589281,
+      "src": "b34f12cf0bef",
+      "ja": "{Body-B}{ThinkingB}中にまだ誰かいると思うか？",
+      "status": "Machine"
+    },
+    {
+      "id": 314589282,
+      "src": "bae635b86d60",
+      "ja": "{Body-B}{ThinkingB}これは何だ？\u3000{ThinkingA}ペット用のドアがあるみたいだな。",
+      "status": "Machine"
+    },
+    {
+      "id": 314589283,
+      "src": "3570e4b49463",
+      "ja": "{Body-A}{DisgustA}なんでそいつを見落としてんだよ？",
+      "status": "Machine"
+    },
+    {
+      "id": 314589284,
+      "src": "b91c60e07ddc",
+      "ja": "{Body-A}{ThinkingA}もう試したよ。そこも鍵がかかってるんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314589285,
+      "src": "f918f9f1fe24",
+      "ja": "{AngryA}鍵のかかる犬用ドアなんて、聞いたこともねえぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314589286,
+      "src": "1530e282b7c6",
+      "ja": "{Body-A}{PainA}俺はあるぜ。{ThinkingA}隣の家にも、そっくりなのがあったんだ。無線で動くやつでさ、{NormalB}犬がチップ入りの首輪をつけてて、その犬が近づいたときだけドアが開くんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314589287,
+      "src": "842e148bceaa",
+      "ja": "{DisgustA}ちっ、そうかよ。{AngryA}毎日が勉強だな。",
+      "status": "Machine"
+    },
+    {
+      "id": 314589288,
+      "src": "79e244cc127a",
+      "ja": "{NormalB}じゃあ、{NormalC}その……{ThinkingA}犬はどこにいるの？",
+      "status": "Machine"
+    },
+    {
+      "id": 314589290,
+      "src": "5ce54198c145",
+      "ja": "首輪さえあればいいんだが……",
+      "status": "Machine"
+    },
+    {
+      "id": 314589291,
+      "src": "dcd9ae31d4e5",
+      "ja": "{Body-B}{NormalC}空っぽか。{ThinkingA}まあ、そんなに{HappyA}簡単にいくわけないか。",
+      "status": "Machine"
+    },
+    {
+      "id": 314589292,
+      "src": "1d07c7cdee68",
+      "ja": "{Body-B}{NormalC}空っぽだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314589293,
+      "src": "38a348b8947d",
+      "ja": "{Body-B}{ThinkingA}シャベルは、いつだって何かの役に立つ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314589294,
+      "src": "d4b684234669",
+      "ja": "{Body-B}{DisgustA}ここに何か埋められてるみたいだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314589295,
+      "src": "5f393b2da3b2",
+      "ja": "{Body-Stand}{FearB}大丈夫？",
+      "status": "Machine"
+    },
+    {
+      "id": 314589296,
+      "src": "df38d55af7fa",
+      "ja": "{Body-A}{WorriedA}平気だって言ってるでしょ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314589297,
+      "src": "2353c4ad8fa1",
+      "ja": "{DisgustB}うっ！\u3000なんてこった！",
+      "status": "Machine"
+    },
+    {
+      "id": 314589298,
+      "src": "9aaf881ffa75",
+      "ja": "{Body-A}{FearB}うっ、これはさすがにキツいよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314589299,
+      "src": "c80dc2778901",
+      "ja": "{Body-A}{SadB}大丈夫だよ。{DisgustA}においがきついだけだから。",
+      "status": "Machine"
+    },
+    {
+      "id": 314589300,
+      "src": "7d51bc486ce5",
+      "ja": "{Body-A}{FearB}本当に大丈夫――",
+      "status": "Machine"
+    },
+    {
+      "id": 314589301,
+      "src": "f8f2829524aa",
+      "ja": "{Body-A}{FearA}おい、気をつけろよ。{ThinkingA}死んだもんを掘り返すのも、昔とはわけが違うんだからさ。{FearA}わかるだろ？",
+      "status": "Machine"
+    },
+    {
+      "id": 314589302,
+      "src": "a64dbfe122bb",
+      "ja": "言うとおりにするんだ、{SadA}いいね？",
+      "status": "Machine"
+    },
+    {
+      "id": 314589303,
+      "src": "c9ce5cda7b06",
+      "ja": "{Body-A}{DisgustA}うえっ、ひどいにおいだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314589304,
+      "src": "640bcc3ef386",
+      "ja": "{Body-B}{FearA}ああ、わかってるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314589305,
+      "src": "bbea4aac2cf6",
+      "ja": "{Body-Stand}{FearA}そこに何が埋まってるの？",
+      "status": "Machine"
+    },
+    {
+      "id": 314589306,
+      "src": "662cb81c75e2",
+      "ja": "{Body-B}{NormalC}何でもないよ。クレム、{ThinkingA}クリスタとオミッドのところに行って座ってな、{HappyA}いいね？",
+      "status": "Machine"
+    },
+    {
+      "id": 314589307,
+      "src": "db554ce8aad1",
+      "ja": "{Body-Stand}{ThinkingA}でも、わたし――",
+      "status": "Machine"
+    },
+    {
+      "id": 314589308,
+      "src": "aff87ab290f5",
+      "ja": "{Body-B}{ThinkingA}首輪はまだついてるみたいだな。",
+      "status": "Machine"
+    },
+    {
+      "id": 314589309,
+      "src": "6de131bf6eb3",
+      "ja": "{DisgustA}うっ……外れない。",
+      "status": "Machine"
+    },
+    {
+      "id": 314589310,
+      "src": "7919b35336df",
+      "ja": "{Body-B}{ThinkingA}あれを壊して通るのは、どう考えても無理だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314589311,
+      "src": "ed08d7420335",
+      "ja": "{Body-Stand}{HappyC}じゃーん！",
+      "status": "Machine"
+    },
+    {
+      "id": 314589312,
+      "src": "fad50074e57f",
+      "ja": "{FearB}き、気をつけてよ……",
+      "status": "Machine"
+    },
+    {
+      "id": 314589313,
+      "src": "72ec9e2ec1bd",
+      "ja": "{Body-A}{WorriedA}何をする気か知らないけど、早くして……",
+      "status": "Machine"
+    },
+    {
+      "id": 314589314,
+      "src": "1b714a306c10",
+      "ja": "{AngryA}よし、中に手を突っ込んで届くか、試してみる……",
+      "status": "Machine"
+    },
+    {
+      "id": 314589315,
+      "src": "5dfa59a40bb2",
+      "ja": "{AngryC}ううっ……だめだ、{ThinkingA}届かない。",
+      "status": "Machine"
+    },
+    {
+      "id": 314589316,
+      "src": "4ace74ff44f3",
+      "ja": "{AngryA}ほら、僕にやらせて。{ThinkingA}僕なら、たぶん――",
+      "status": "Machine"
+    },
+    {
+      "id": 314589318,
+      "src": "91559e3efd03",
+      "ja": "{Body-B}{FearC}クレム！\u3000{AngryC}ちくしょう、戻ってこい！\u3000{FearD}クレメンタイン！",
+      "status": "Machine"
+    },
+    {
+      "id": 314589319,
+      "src": "9c7710c37e35",
+      "ja": "{Body-A}{ThinkingA}中に何か見える？",
+      "status": "Machine"
+    },
+    {
+      "id": 314589320,
+      "src": "a71fc9e97613",
+      "ja": "{Body-B}{normalB}いや。{ThinkingA}しばらく前から空っぽだったみたいだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314589321,
+      "src": "4ca95e9b66f5",
+      "ja": "{Body-B}{ThinkingA}一か八かだ……",
+      "status": "Machine"
+    },
+    {
+      "id": 314589322,
+      "src": "37d281f4f183",
+      "ja": "{Body-A}{HappyB}よっしゃ！\u3000{HappyC}やったぜ、こんちくしょう！",
+      "status": "Machine"
+    },
+    {
+      "id": 314589323,
+      "src": "2fe6792dbe10",
+      "ja": "二度とあんなことするな！",
+      "status": "Machine"
+    },
+    {
+      "id": 314589324,
+      "src": "5dbc70c44425",
+      "ja": "よくやった、クレム！",
+      "status": "Machine"
+    },
+    {
+      "id": 314589325,
+      "src": "63335d9b90d4",
+      "ja": "先に俺に聞くべきだったな。",
+      "status": "Machine"
+    },
+    {
+      "id": 314589326,
+      "src": "0bb397bb31e3",
+      "ja": "{AngryB}そういう問題じゃない。危ないし、無茶だ！\u3000{FearB}中に何がいるかわからないんだぞ！",
+      "status": "Machine"
+    },
+    {
+      "id": 314589327,
+      "src": "bb64ae81caed",
+      "ja": "{Body-B}{AngryC}二度と{FearB}あんなことするな！",
+      "status": "Machine"
+    },
+    {
+      "id": 314589328,
+      "src": "27575a5aa994",
+      "ja": "{Body-Stand}{SadC}手伝おうとしただけだもん！",
+      "status": "Machine"
+    },
+    {
+      "id": 314589330,
+      "src": "e620db4d9580",
+      "ja": "{body-A}{AngryB}ちょっと厳しすぎるんじゃない？",
+      "status": "Machine"
+    },
+    {
+      "id": 314589332,
+      "src": "eb9cbe6fa207",
+      "ja": "{Body-A}{FearB}その話、中でしないか？\u3000{PainA}脚がめちゃくちゃ痛くなってきたんだけど。",
+      "status": "Machine"
+    },
+    {
+      "id": 314589333,
+      "src": "bbb3e2cfb4c4",
+      "ja": "{Body-A}{ThinkingA}ここから見る限りは大丈夫そうだ。みんな、入れ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314589335,
+      "src": "d4702aaa9e24",
+      "ja": "{Body-A}{HappyB}うん、すごいよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314589336,
+      "src": "38435006fb79",
+      "ja": "{Body-B}{HappyC}よくやった、クレム！",
+      "status": "Machine"
+    },
+    {
+      "id": 314589338,
+      "src": "dab54ff87239",
+      "ja": "{Body-Stand}{HappyB}わたし、うまくやったよね？",
+      "status": "Machine"
+    },
+    {
+      "id": 314589339,
+      "src": "0da48dceca85",
+      "ja": "{HappyB}ああ、そうだとも。{HappyA}よくやったよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314589342,
+      "src": "cac73d7b5ac0",
+      "ja": "{Body-B}{HappyA}よくやったな、クレム。{ThinkingA}でも、俺に聞かずにあんなふうに飛び出していくのはやめてくれ、いいね？",
+      "status": "Machine"
+    },
+    {
+      "id": 314589343,
+      "src": "3e7fca9b3034",
+      "ja": "{Body-HandOnWrist}{SadB}手伝おうとしただけなのに。",
+      "status": "Machine"
+    },
+    {
+      "id": 314589344,
+      "src": "6fcef9babe92",
+      "ja": "{SadA}わかってる。{HappyA}よくやってくれたよ。{NormalD}ただ、一瞬ひやっとしたんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314589347,
+      "src": "2e8df7f49272",
+      "ja": "{Body-Stand}{SadA}何？\u3000{Body-HandOnWrist}{DisgustA}わたし、怒られるの？",
+      "status": "Machine"
+    },
+    {
+      "id": 314589355,
+      "src": "eb9cbe6fa207",
+      "ja": "{Body-A}{FearB}その話、中でしないか？\u3000{PainA}脚がめちゃくちゃ痛くなってきたんだけど。",
+      "status": "Machine"
+    },
+    {
+      "id": 314589356,
+      "src": "eb9cbe6fa207",
+      "ja": "{Body-A}{FearB}その話、中でしないか？\u3000{PainA}脚がめちゃくちゃ痛くなってきたんだけど。",
+      "status": "Machine"
+    },
+    {
+      "id": 314589357,
+      "src": "ed077f3d8125",
+      "ja": "開ける",
+      "status": "Machine"
+    },
+    {
+      "id": 314589359,
+      "src": "d1e9567da9a8",
+      "ja": "殴る",
+      "status": "Machine"
+    },
+    {
+      "id": 314589360,
+      "src": "ed077f3d8125",
+      "ja": "開ける",
+      "status": "Machine"
+    },
+    {
+      "id": 314589361,
+      "src": "d1e9567da9a8",
+      "ja": "殴る",
+      "status": "Machine"
+    },
+    {
+      "id": 314589362,
+      "src": "0e71303b4bba",
+      "ja": "見る",
+      "status": "Machine"
+    },
+    {
+      "id": 314589364,
+      "src": "d1e9567da9a8",
+      "ja": "殴る",
+      "status": "Machine"
+    },
+    {
+      "id": 314589365,
+      "src": "191f461790b0",
+      "ja": "{Body-B}{SadA}ここがこいつの家だったんだな。",
+      "status": "Machine"
+    },
+    {
+      "id": 314589366,
+      "src": "0e71303b4bba",
+      "ja": "見る",
+      "status": "Machine"
+    },
+    {
+      "id": 314589367,
+      "src": "987da7150a9d",
+      "ja": "拾う",
+      "status": "Machine"
+    },
+    {
+      "id": 314589368,
+      "src": "c7d7a95a4a6e",
+      "ja": "{Body-B}{SadA}誰かが飼ってたんだろうな。",
+      "status": "Machine"
+    },
+    {
+      "id": 314589369,
+      "src": "02f700ef4c22",
+      "ja": "掘る",
+      "status": "Machine"
+    },
+    {
+      "id": 314589371,
+      "src": "d644fd8d1f11",
+      "ja": "{Body-A}{PainA}うう……",
+      "status": "Machine"
+    },
+    {
+      "id": 314589372,
+      "src": "be821323c8f5",
+      "ja": "{Body-A}{SadB}ごめんね。{WorriedA}中に入ったら、傷をきれいにしてあげるから。",
+      "status": "Machine"
+    },
+    {
+      "id": 314589373,
+      "src": "cc55cd4db774",
+      "ja": "{Body-A}{AngryB}ちくしょう、{angryA}ここはがっちり閉ざされてやがる。",
+      "status": "Machine"
+    },
+    {
+      "id": 314589376,
+      "src": "ed077f3d8125",
+      "ja": "開ける",
+      "status": "Machine"
+    },
+    {
+      "id": 314589377,
+      "src": "4ac709aa58bc",
+      "ja": "鍵を開ける",
+      "status": "Machine"
+    },
+    {
+      "id": 314589378,
+      "src": "0e71303b4bba",
+      "ja": "見る",
+      "status": "Machine"
+    },
+    {
+      "id": 314589379,
+      "src": "4ac709aa58bc",
+      "ja": "鍵を開ける",
+      "status": "Machine"
+    },
+    {
+      "id": 314589380,
+      "src": "16bc2cbe008e",
+      "ja": "もう、リー、ちっとも役に立ってないじゃない！",
+      "status": "Machine"
+    },
+    {
+      "id": 314589381,
+      "src": "3b78013d4713",
+      "ja": "{Body-A}{AngryA}外の化け物どもが、私たちの居場所に気づくのも時間の問題だよ。{FearB}あいつら、血のにおいを嗅ぎつけるんだから！",
+      "status": "Machine"
+    },
+    {
+      "id": 314589382,
+      "src": "f432191fc5bf",
+      "ja": "とにかく中に入れてくれ！",
+      "status": "Machine"
+    },
+    {
+      "id": 314589383,
+      "src": "429221866fc6",
+      "ja": "俺が入り口を探す。",
+      "status": "Machine"
+    },
+    {
+      "id": 314589384,
+      "src": "469694135c97",
+      "ja": "やめろ！",
+      "status": "Machine"
+    },
+    {
+      "id": 314589386,
+      "src": "470b9d53fc66",
+      "ja": "離れてるんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314589387,
+      "src": "e022bc74c664",
+      "ja": "ずいぶん前からここにある。",
+      "status": "Machine"
+    },
+    {
+      "id": 314589388,
+      "src": "810d7c3ca6aa",
+      "ja": "わからない。",
+      "status": "Machine"
+    },
+    {
+      "id": 314589393,
+      "src": "c931b4c51278",
+      "ja": "ちくしょう、戻ってこい！",
+      "status": "Machine"
+    },
+    {
+      "id": 314589394,
+      "src": "c7e055a69560",
+      "ja": "大丈夫か？",
+      "status": "Machine"
+    },
+    {
+      "id": 314589395,
+      "src": "f03cc9e2826d",
+      "ja": "何が見える？",
+      "status": "Machine"
+    },
+    {
+      "id": 314589396,
+      "src": "e1435a595596",
+      "ja": "{Body-B}{FearC}クレム！\u3000{SadB}大丈夫か？\u3000{FearB}返事をしてくれ！",
+      "status": "Machine"
+    },
+    {
+      "id": 314589397,
+      "src": "cd99b3054dc4",
+      "ja": "{Body-B}{FearC}クレム！\u3000{FearB}中に何が見える？",
+      "status": "Machine"
+    },
+    {
+      "id": 314589398,
+      "src": "2fb4343cd073",
+      "ja": "{Body-A}{AngryB}ドアは俺がやる！",
+      "status": "Machine"
+    },
+    {
+      "id": 314589399,
+      "src": "c6ba19ce2967",
+      "ja": "{AngryA}だったら{AngryB}さっさとやってよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 314589400,
+      "src": "2ac9291ecf62",
+      "ja": "{Body-B}{AngryB}やめろ、二人とも！\u3000{DisgustB}あいつらをもっと呼び寄せることになるぞ！\u3000{AngryA}俺が入れる場所を探してみる。",
+      "status": "Machine"
+    },
+    {
+      "id": 314589401,
+      "src": "135404b96a7d",
+      "ja": "{Body-A}{AngryB}リー、クソみてえにだんまり決め込んで突っ立ってねえで、{AngryC}ちったあ手を貸したらどうだ！",
+      "status": "Machine"
+    },
+    {
+      "id": 314589402,
+      "src": "e7fd16869294",
+      "ja": "{Body-B}{NormalC}こいつをこじ開けるのは無理だ。{ThinkingA}少なくとも、大きな音を立てずにはな。",
+      "status": "Machine"
+    },
+    {
+      "id": 314589403,
+      "src": "369a6b441071",
+      "ja": "{Body-B}{ThinkingB}どこかに入る方法があるはずだ……",
+      "status": "Machine"
+    },
+    {
+      "id": 314589404,
+      "src": "8516d3aa62d0",
+      "ja": "{Body-B}{AngryA}内側から鍵がかかってるみたいだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314589405,
+      "src": "2a9c6bc3795a",
+      "ja": "{Body-B}{DisgustA}ああ、やっぱり鍵がかかってる。{NormalC}どのみち、泊まるにはいい場所じゃない。{ThinkingA}家のほうを当たったほうがよさそうだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314589406,
+      "src": "b5daf2c46e21",
+      "ja": "{Body-B}{ThinkingA}電源を切る方法が見つかれば、これも開くかもしれない。",
+      "status": "Machine"
+    },
+    {
+      "id": 314589407,
+      "src": "f69e67850029",
+      "ja": "{Body-A}{SickA}切る電源なんかないって。電池で動いてるんだ。{ThinkingA}電池が切れるまで待ってるわけにもいかないだろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314589408,
+      "src": "0c46344377bf",
+      "ja": "{Body-B}{ThinkingA}ここから入るしかなさそうだ……{ThinkingB}開け方さえわかればな。",
+      "status": "Machine"
+    },
+    {
+      "id": 314589409,
+      "src": "2b8c53a51135",
+      "ja": "{Body-A}{FearA}おいおい、そいつは壊せっこないって。{ThinkingA}余計な音を{AngryA}派手に立てるだけだぜ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314589410,
+      "src": "3fee1cb8e07e",
+      "ja": "おいおい、そいつは壊せっこないって。余計な音を派手に立てるだけだぜ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314589411,
+      "src": "3fee1cb8e07e",
+      "ja": "おいおい、そいつは壊せっこないって。余計な音を派手に立てるだけだぜ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314589412,
+      "src": "f17001e176bd",
+      "ja": "{Body-B}{ThinkingA}こいつをガンガン叩き続けるわけにはいかない。{FearA}音が大きすぎる。",
+      "status": "Machine"
+    },
+    {
+      "id": 314589413,
+      "src": "c20a574daf8a",
+      "ja": "{Body-B}{NormalB}ただの犬小屋だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314589414,
+      "src": "3e7a02122126",
+      "ja": "{Body-B}{ThinkingA}そいつはもう要らない。{DisgustA}犬の死骸を掘り返すのは、今日はもうたくさんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314589415,
+      "src": "b5761d8f8d2f",
+      "ja": "{Body-B}{DisgustB}うっ……うえっ。ひどいにおいだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314589416,
+      "src": "5bb1ccc21bbf",
+      "ja": "{Body-B}{ThinkingA}入れる場所がないか探してみる。",
+      "status": "Machine"
+    },
+    {
+      "id": 314589417,
+      "src": "2ee8db5be6aa",
+      "ja": "{Body-A}{ThinkingA}クレメンタイン、{FearA}こっちにおいで。{HappyA}私とオミッドと座ってよう。リーの邪魔になるから。",
+      "status": "Machine"
+    },
+    {
+      "id": 314589418,
+      "src": "735e082e3dc0",
+      "ja": "{Body-Stand}{DisgustA}うえー、ここまでにおってくる。気持ち悪い！",
+      "status": "Machine"
+    },
+    {
+      "id": 314589419,
+      "src": "a08fed72cc31",
+      "ja": "{Body-B}{ThinkingA}何にせよ、{DisgustA}ずいぶん前からここにあるな。",
+      "status": "Machine"
+    },
+    {
+      "id": 314589420,
+      "src": "551fe3ab0dfb",
+      "ja": "クレメンタイン、こっちにおいで。私とオミッドと座ってよう。リーの邪魔になるから。",
+      "status": "Machine"
+    },
+    {
+      "id": 314589421,
+      "src": "0df946f19ecb",
+      "ja": "{Body-B}{ThinkingA}まだわからない……",
+      "status": "Machine"
+    },
+    {
+      "id": 314589423,
+      "src": "551fe3ab0dfb",
+      "ja": "クレメンタイン、こっちにおいで。私とオミッドと座ってよう。リーの邪魔になるから。",
+      "status": "Machine"
+    },
+    {
+      "id": 314589424,
+      "src": "c096118ade7a",
+      "ja": "{Body-A}{AngryA}外で足止めされてる限り、いいわけないでしょ。{AngryB}お願いだから、中に入る方法を見つけてきてくれない？",
+      "status": "Machine"
+    },
+    {
+      "id": 314589425,
+      "src": "880f18c7648a",
+      "ja": "{Body-B}{ThinkingA}二人とも、具合はどうだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 314589426,
+      "src": "cb6c04642d19",
+      "ja": "{Body-B}{ThinkingA}ドアのほうは、何か進展はあったか？",
+      "status": "Machine"
+    },
+    {
+      "id": 314589427,
+      "src": "51ee639e764d",
+      "ja": "{Body-A}{DisgustA}ねえよ。聞いてばっかいねえで{AngryB}実際に手を貸してくれりゃ、ちっとは早く片づくかもしれねえぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314589428,
+      "src": "88a2b1eb24b5",
+      "ja": "{Body-Stand}{SadA}もうすぐ中に入れる？",
+      "status": "Machine"
+    },
+    {
+      "id": 314589429,
+      "src": "00505f0d1bf6",
+      "ja": "{ThinkingA}だと{Body-X}いいな。外、寒くなってきたし。{Body-Stand}",
+      "status": "Machine"
+    },
+    {
+      "id": 314589430,
+      "src": "8985a0e49378",
+      "ja": "{Body-B}{HappyA}ああ、もうちょっとの辛抱だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314589431,
+      "src": "2b8c53a51135",
+      "ja": "{Body-A}{FearA}おいおい、そいつは壊せっこないって。{ThinkingA}余計な音を{AngryA}派手に立てるだけだぜ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314589432,
+      "src": "2b8c53a51135",
+      "ja": "{Body-A}{FearA}おいおい、そいつは壊せっこないって。{ThinkingA}余計な音を{AngryA}派手に立てるだけだぜ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314589433,
+      "src": "2ee8db5be6aa",
+      "ja": "{Body-A}{ThinkingA}クレメンタイン、{FearA}こっちにおいで。{HappyA}私とオミッドと座ってよう。リーの邪魔になるから。",
+      "status": "Machine"
+    },
+    {
+      "id": 314589434,
+      "src": "2ee8db5be6aa",
+      "ja": "{Body-A}{ThinkingA}クレメンタイン、{FearA}こっちにおいで。{HappyA}私とオミッドと座ってよう。リーの邪魔になるから。",
+      "status": "Machine"
+    },
+    {
+      "id": 314589435,
+      "src": "1e4706405c5e",
+      "ja": "シャベル",
+      "status": "Machine"
+    },
+    {
+      "id": 314589436,
+      "src": "0e71303b4bba",
+      "ja": "見る",
+      "status": "Machine"
+    },
+    {
+      "id": 314589437,
+      "src": "0e71303b4bba",
+      "ja": "見る",
+      "status": "Machine"
+    },
+    {
+      "id": 314589438,
+      "src": "987da7150a9d",
+      "ja": "拾う",
+      "status": "Machine"
+    },
+    {
+      "id": 314589439,
+      "src": "c7d7a95a4a6e",
+      "ja": "{Body-B}{SadA}誰かが飼ってたんだろうな。",
+      "status": "Machine"
+    },
+    {
+      "id": 314589440,
+      "src": "fbf247e43d37",
+      "ja": "ドア",
+      "status": "Machine"
+    },
+    {
+      "id": 314589441,
+      "src": "a0b6c7ad0d9a",
+      "ja": "家の\u003C\u003Cid:314589440\u003E\u003Eドア",
+      "status": "Machine"
+    },
+    {
+      "id": 314589442,
+      "src": "cccca27e2ed4",
+      "ja": "家のドア",
+      "status": "Machine"
+    },
+    {
+      "id": 314589443,
+      "src": "2caafad5b42f",
+      "ja": "ペット用ドア",
+      "status": "Machine"
+    },
+    {
+      "id": 314589444,
+      "src": "c94c73dc31e9",
+      "ja": "犬小屋",
+      "status": "Machine"
+    },
+    {
+      "id": 314589445,
+      "src": "1e4706405c5e",
+      "ja": "シャベル",
+      "status": "Machine"
+    },
+    {
+      "id": 314589446,
+      "src": "f76b47e9465a",
+      "ja": "盛り土",
+      "status": "Machine"
+    },
+    {
+      "id": 314589447,
+      "src": "fa77a5252d38",
+      "ja": "門",
+      "status": "Machine"
+    },
+    {
+      "id": 314589448,
+      "src": "72fddc2b9230",
+      "ja": "墓",
+      "status": "Machine"
+    },
+    {
+      "id": 314589449,
+      "src": "6db93477c1f8",
+      "ja": "物置のドア",
+      "status": "Machine"
+    },
+    {
+      "id": 314589450,
+      "src": "202f790d43e8",
+      "ja": "{Body-B}{ThinkingA}外には戻れない。{FearB}通りはまだウォーカーだらけだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314589451,
+      "src": "0e71303b4bba",
+      "ja": "見る",
+      "status": "Machine"
+    },
+    {
+      "id": 314589452,
+      "src": "ed077f3d8125",
+      "ja": "開ける",
+      "status": "Machine"
+    },
+    {
+      "id": 314589453,
+      "src": "987da7150a9d",
+      "ja": "拾う",
+      "status": "Machine"
+    },
+    {
+      "id": 314589454,
+      "src": "0e71303b4bba",
+      "ja": "見る",
+      "status": "Machine"
+    },
+    {
+      "id": 314589455,
+      "src": "d1e9567da9a8",
+      "ja": "殴る",
+      "status": "Machine"
+    },
+    {
+      "id": 314589456,
+      "src": "d1e9567da9a8",
+      "ja": "殴る",
+      "status": "Machine"
+    },
+    {
+      "id": 314589457,
+      "src": "d1e9567da9a8",
+      "ja": "殴る",
+      "status": "Machine"
+    },
+    {
+      "id": 314589458,
+      "src": "b5761d8f8d2f",
+      "ja": "{Body-B}{DisgustB}うっ……うえっ。ひどいにおいだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314589459,
+      "src": "8e5982818ab1",
+      "ja": "{Body-A}{ThinkingA}ドアはがっちり鍵がかかってる。重すぎて、派手な音を立てずにこじ開けるのは無理だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314589460,
+      "src": "d34d6c966998",
+      "ja": "じゃあな。",
+      "status": "Machine"
+    },
+    {
+      "id": 314589461,
+      "src": "9fdea63cd7f9",
+      "ja": "参ってないか？",
+      "status": "Machine"
+    },
+    {
+      "id": 314589465,
+      "src": "05bb049cfa9e",
+      "ja": "{Body-A}{ThinkingA}リー、気にかけてくれるのはありがてえが、{AngryA}今ここで俺の気持ちを語り合ったって、この家に入れるわけじゃねえだろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314589466,
+      "src": "3fb5b58b88d2",
+      "ja": "{Body-B}{SadA}なあ。どうだ、参ってないか？",
+      "status": "Machine"
+    },
+    {
+      "id": 314589467,
+      "src": "72f9da86b396",
+      "ja": "{Body-B}{ThinkingA}ちょっと周りを見てくる。",
+      "status": "Machine"
+    },
+    {
+      "id": 314589468,
+      "src": "07c46ecfb5d6",
+      "ja": "{Body-A}{AngryA}ベンでも手伝ってやったらどうだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 314589469,
+      "src": "c1443004922d",
+      "ja": "{Body-A}{ThinkingA}あんた、ちょっと周りを見てきたらどうだ。{AngryA}何か見つかるかもしれねえ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314589470,
+      "src": "fa6d85399074",
+      "ja": "{AngryA}あったとしても、俺には見当たらねえな。",
+      "status": "Machine"
+    },
+    {
+      "id": 314589471,
+      "src": "883106db4d32",
+      "ja": "{ThinkingA}もっといい入り方があるかもしれない。",
+      "status": "Machine"
+    },
+    {
+      "id": 314589472,
+      "src": "7889bdea4c6b",
+      "ja": "ベン？",
+      "status": "Machine"
+    },
+    {
+      "id": 314589473,
+      "src": "ff7d3ff39445",
+      "ja": "窓は開けられそうか？",
+      "status": "Machine"
+    },
+    {
+      "id": 314589474,
+      "src": "0113dfad795b",
+      "ja": "{Body-B}{ThinkingA}どれかの窓から入れそうか？",
+      "status": "Machine"
+    },
+    {
+      "id": 314589475,
+      "src": "b0ad2772cd87",
+      "ja": "{NormalC}ああ……かなり頑丈そうだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314589476,
+      "src": "be505f28d29c",
+      "ja": "{Body-A}{ThinkingA}うーん、無理だと思う。{NormalB}ここの持ち主が、全部に鉄格子をはめてるから。",
+      "status": "Machine"
+    },
+    {
+      "id": 314589477,
+      "src": "fe153e77559a",
+      "ja": "大丈夫か？",
+      "status": "Machine"
+    },
+    {
+      "id": 314589478,
+      "src": "0b87722d9274",
+      "ja": "{Body-B}{ThinkingA}大丈夫か？",
+      "status": "Machine"
+    },
+    {
+      "id": 314589479,
+      "src": "63d366fa1ea5",
+      "ja": "{AngryA}ベン……{FearA}今はやめてくれ、いいな？",
+      "status": "Machine"
+    },
+    {
+      "id": 314589480,
+      "src": "dd956e83ef60",
+      "ja": "{Body-A}{ThinkingA}ずっと考えちゃうんだ……{SadA}その……{SadB}モーテルで僕がしたことを……",
+      "status": "Machine"
+    },
+    {
+      "id": 314589481,
+      "src": "e94a15060067",
+      "ja": "{FearB}{Body-A}わかってる、わかってるよ……ほんとに、{FearA}列車のときみたいに、また怒らせたくはないんだ。{SadB}ただ、悪いと思ってることだけはわかってほしいんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314589482,
+      "src": "56177f58bf05",
+      "ja": "{Body-A}{ThinkingA}わかってる、わかってるよ。{SadA}僕とその話はしたくないんだよね。もういい……{SadB}忘れて。",
+      "status": "Machine"
+    },
+    {
+      "id": 314589483,
+      "src": "7658d04536be",
+      "ja": "{Body-A}{ThinkingA}うん……{SadB}この話はまたあとでしよう。",
+      "status": "Machine"
+    },
+    {
+      "id": 314589484,
+      "src": "73ec362aece8",
+      "ja": "ケニーのことだが……",
+      "status": "Machine"
+    },
+    {
+      "id": 314589485,
+      "src": "1c49b5ebb115",
+      "ja": "{Body-B}{ThinkingA}ケニーの様子はどうだと思う？",
+      "status": "Machine"
+    },
+    {
+      "id": 314589486,
+      "src": "7e34bd23726d",
+      "ja": "{Body-A}{SadA}わからないよ。{FearA}なんていうか……{ThinkingA}船を見つけることしか頭にないみたいで。{NormalB}カーチャとダックの話は、絶対にしたくないみたいだし。{SadA}少なくとも、僕とはね。",
+      "status": "Machine"
+    },
+    {
+      "id": 314589487,
+      "src": "e94a15060067",
+      "ja": "{FearB}{Body-A}わかってる、わかってるよ……ほんとに、{FearA}列車のときみたいに、また怒らせたくはないんだ。{SadB}ただ、悪いと思ってることだけはわかってほしいんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314589488,
+      "src": "56177f58bf05",
+      "ja": "{Body-A}{ThinkingA}わかってる、わかってるよ。{SadA}僕とその話はしたくないんだよね。もういい……{SadB}忘れて。",
+      "status": "Machine"
+    },
+    {
+      "id": 314589489,
+      "src": "7658d04536be",
+      "ja": "{Body-A}{ThinkingA}うん……{SadB}この話はまたあとでしよう。",
+      "status": "Machine"
+    },
+    {
+      "id": 314589490,
+      "src": "d33d487ee69b",
+      "ja": "{Body-B}{AngryB}ああ、まあ、そのほうがいいだろうな。",
+      "status": "Machine"
+    },
+    {
+      "id": 314589491,
+      "src": "609cc1bc4a30",
+      "ja": "{Body-B}{SadB}あいつなりのやり方で向き合わせてやるのがいいのかもな。",
+      "status": "Machine"
+    },
+    {
+      "id": 314589492,
+      "src": "d34d6c966998",
+      "ja": "じゃあな。",
+      "status": "Machine"
+    },
+    {
+      "id": 314589493,
+      "src": "183985c79efb",
+      "ja": "{Body-B}{ThinkingA}ちょっと様子を見てくる。",
+      "status": "Machine"
+    },
+    {
+      "id": 314589494,
+      "src": "1ff6d0ae35db",
+      "ja": "{Body-A}{ThinkingA}わかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 314589495,
+      "src": "093a7d4b2110",
+      "ja": "{Body-A}{ThinkingA}じゃあ……{SadA}僕は入れる場所がないか、探し続けるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314589496,
+      "src": "c1f2d84d40ac",
+      "ja": "鉄格子の窓",
+      "status": "Machine"
+    },
+    {
+      "id": 314589497,
+      "src": "0e71303b4bba",
+      "ja": "見る",
+      "status": "Machine"
+    },
+    {
+      "id": 314589498,
+      "src": "8516d3aa62d0",
+      "ja": "{Body-B}{AngryA}内側から鍵がかかってるみたいだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314589499,
+      "src": "2a9c6bc3795a",
+      "ja": "{Body-B}{DisgustA}ああ、やっぱり鍵がかかってる。{NormalC}どのみち、泊まるにはいい場所じゃない。{ThinkingA}家のほうを当たったほうがよさそうだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314589500,
+      "src": "d1e9567da9a8",
+      "ja": "殴る",
+      "status": "Machine"
+    },
+    {
+      "id": 314589501,
+      "src": "d1e9567da9a8",
+      "ja": "殴る",
+      "status": "Machine"
+    },
+    {
+      "id": 314589502,
+      "src": "6fba5714facd",
+      "ja": "クソ……",
+      "status": "Machine"
+    },
+    {
+      "id": 314589503,
+      "src": "56420df8f996",
+      "ja": "噴水",
+      "status": "Machine"
+    },
+    {
+      "id": 314589504,
+      "src": "eba8d89708a9",
+      "ja": "まだ、これを飲むほど喉は渇いてない。",
+      "status": "Machine"
+    },
+    {
+      "id": 314589505,
+      "src": "cb5c756deb7f",
+      "ja": "ぐああああっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 314589506,
+      "src": "7133a9360d3a",
+      "ja": "オミッド！\u3000大丈夫だよ。ほら、もうすぐだから。",
+      "status": "Machine"
+    },
+    {
+      "id": 314589507,
+      "src": "c9a837dbf6e4",
+      "ja": "クソッ、このままじゃ化膿する。中に運んで、傷をきれいにしないと！",
+      "status": "Machine"
+    },
+    {
+      "id": 314589508,
+      "src": "91c3434b37e2",
+      "ja": "傷口が開いてる、血が出てるよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 314589510,
+      "src": "8cf8632c3a61",
+      "ja": "{Body-B}{ThinkingA}さっき通りで起きたことだが……",
+      "status": "Machine"
+    },
+    {
+      "id": 314589511,
+      "src": "ccf36a75ede9",
+      "ja": "{Body-A}{SadA}わかってる。{FearA}自分でもどうしちゃったのかわからないんだ。ただ……体が固まっちゃって。{ThinkingA}そういうこと、なかった？",
+      "status": "Machine"
+    },
+    {
+      "id": 314589512,
+      "src": "9b72612c2641",
+      "ja": "{FearB}わ、わかったよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314589513,
+      "src": "b69de8e60fb3",
+      "ja": "{AngryA}いいから、よく聞け。{AngryB}今度あの子を危険な目にあわせたら、ウォーカーどころの心配じゃ済まなくなるぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314589516,
+      "src": "8ab9840e4daf",
+      "ja": "{Body-B}{DisgustA}家に入る方法を見つけるまでは、何が埋まってるかわからないものを掘り返す気にはなれないな。",
+      "status": "Machine"
+    },
+    {
+      "id": 314589517,
+      "src": "c836733d1345",
+      "ja": "オミッドとクリスタ",
+      "status": "Machine"
+    },
+    {
+      "id": 314589518,
+      "src": "40076afe1254",
+      "ja": "土の山",
+      "status": "Machine"
+    },
+    {
+      "id": 314589519,
+      "src": "2b8c53a51135",
+      "ja": "{Body-A}{FearA}おいおい、そいつは壊せっこないって。{ThinkingA}余計な音を{AngryA}派手に立てるだけだぜ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314589520,
+      "src": "2b8c53a51135",
+      "ja": "{Body-A}{FearA}おいおい、そいつは壊せっこないって。{ThinkingA}余計な音を{AngryA}派手に立てるだけだぜ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314589521,
+      "src": "2b8c53a51135",
+      "ja": "{Body-A}{FearA}おいおい、そいつは壊せっこないって。{ThinkingA}余計な音を{AngryA}派手に立てるだけだぜ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314589522,
+      "src": "f17001e176bd",
+      "ja": "{Body-B}{ThinkingA}こいつをガンガン叩き続けるわけにはいかない。{FearA}音が大きすぎる。",
+      "status": "Machine"
+    },
+    {
+      "id": 314589523,
+      "src": "f17001e176bd",
+      "ja": "{Body-B}{ThinkingA}こいつをガンガン叩き続けるわけにはいかない。{FearA}音が大きすぎる。",
+      "status": "Machine"
+    },
+    {
+      "id": 314589524,
+      "src": "bbea4aac2cf6",
+      "ja": "{Body-Stand}{FearA}そこに何が埋まってるの？",
+      "status": "Machine"
+    },
+    {
+      "id": 314589525,
+      "src": "f8f2829524aa",
+      "ja": "{Body-A}{FearA}おい、気をつけろよ。{ThinkingA}死んだもんを掘り返すのも、昔とはわけが違うんだからさ。{FearA}わかるだろ？",
+      "status": "Machine"
+    },
+    {
+      "id": 314589526,
+      "src": "640bcc3ef386",
+      "ja": "{Body-B}{FearA}ああ、わかってるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314589527,
+      "src": "cb6c04642d19",
+      "ja": "{Body-B}{ThinkingA}ドアのほうは、何か進展はあったか？",
+      "status": "Machine"
+    },
+    {
+      "id": 314589528,
+      "src": "51ee639e764d",
+      "ja": "{Body-A}{DisgustA}ねえよ。聞いてばっかいねえで{AngryB}実際に手を貸してくれりゃ、ちっとは早く片づくかもしれねえぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314589529,
+      "src": "cb6c04642d19",
+      "ja": "{Body-B}{ThinkingA}ドアのほうは、何か進展はあったか？",
+      "status": "Machine"
+    },
+    {
+      "id": 314589530,
+      "src": "51ee639e764d",
+      "ja": "{Body-A}{DisgustA}ねえよ。聞いてばっかいねえで{AngryB}実際に手を貸してくれりゃ、ちっとは早く片づくかもしれねえぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314589531,
+      "src": "842e148bceaa",
+      "ja": "{DisgustA}ちっ、そうかよ。{AngryA}毎日が勉強だな。",
+      "status": "Machine"
+    },
+    {
+      "id": 314589532,
+      "src": "1530e282b7c6",
+      "ja": "{Body-A}{PainA}俺はあるぜ。{ThinkingA}隣の家にも、そっくりなのがあったんだ。無線で動くやつでさ、{NormalB}犬がチップ入りの首輪をつけてて、その犬が近づいたときだけドアが開くんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314589533,
+      "src": "3570e4b49463",
+      "ja": "{Body-A}{DisgustA}なんでそいつを見落としてんだよ？",
+      "status": "Machine"
+    },
+    {
+      "id": 314589534,
+      "src": "f918f9f1fe24",
+      "ja": "{AngryA}鍵のかかる犬用ドアなんて、聞いたこともねえぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314589535,
+      "src": "bae635b86d60",
+      "ja": "{Body-B}{ThinkingB}これは何だ？\u3000{ThinkingA}ペット用のドアがあるみたいだな。",
+      "status": "Machine"
+    },
+    {
+      "id": 314589536,
+      "src": "b91c60e07ddc",
+      "ja": "{Body-A}{ThinkingA}もう試したよ。そこも鍵がかかってるんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 314589537,
+      "src": "fc7314391baf",
+      "ja": "中に誰かいると思うか？",
+      "status": "Machine"
+    },
+    {
+      "id": 314589538,
+      "src": "717280b2edfe",
+      "ja": "ドアのほうはどうだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 314589539,
+      "src": "ff7d3ff39445",
+      "ja": "窓は開けられそうか？",
+      "status": "Machine"
+    },
+    {
+      "id": 314589540,
+      "src": "fe153e77559a",
+      "ja": "大丈夫か？",
+      "status": "Machine"
+    },
+    {
+      "id": 314589541,
+      "src": "1574c329d10e",
+      "ja": "クレメンタインのことだが……",
+      "status": "Machine"
+    },
+    {
+      "id": 314589542,
+      "src": "e5662c158747",
+      "ja": "死骸",
+      "status": "Machine"
+    }
+  ]
+}

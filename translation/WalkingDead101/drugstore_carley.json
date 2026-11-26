@@ -1,0 +1,787 @@
+{
+  "schema": 1,
+  "set": "WalkingDead101",
+  "landb": "drugstore_carley_english.landb",
+  "entries": [
+    {
+      "id": 308346881,
+      "src": "bd2a6938460e",
+      "ja": "{NormalB}{body-A}やあ、カーリー。",
+      "status": "Machine"
+    },
+    {
+      "id": 308346882,
+      "src": "7cc2cd2651b2",
+      "ja": "{NormalB}{body-A}やあ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308346883,
+      "src": "914fc259fe7b",
+      "ja": "{ThinkingA}{body-StandA}まあ、記者をナメんなってことよ。{HappyA}特に、三日もコーヒーを飲んでない記者はね。",
+      "status": "Machine"
+    },
+    {
+      "id": 308346884,
+      "src": "77f1dcc5b28a",
+      "ja": "{HappyA}{body-E}射撃の腕がいいんだな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308346886,
+      "src": "277ecb4aa1fe",
+      "ja": "{NormalB}{Body-StandA}ええ、そうよ。{ThinkingA}あなたは？",
+      "status": "Machine"
+    },
+    {
+      "id": 308346887,
+      "src": "b98414885839",
+      "ja": "{SadA}{body-C}そろそろ行けるか？",
+      "status": "Machine"
+    },
+    {
+      "id": 308346888,
+      "src": "889fc0d1b95d",
+      "ja": "{ThinkingA}{body-B}ああ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308346889,
+      "src": "09443ae48eec",
+      "ja": "{ThinkingB}{body-A}少し待ってくれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308346890,
+      "src": "229b537c453a",
+      "ja": "{NormalC}行きましょ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308346891,
+      "src": "ba2927a4c5b4",
+      "ja": "{HappyA}了解、声をかけて。",
+      "status": "Machine"
+    },
+    {
+      "id": 308346892,
+      "src": "d17d84a60499",
+      "ja": "終了",
+      "status": "Machine"
+    },
+    {
+      "id": 308346894,
+      "src": "d000b15ad86c",
+      "ja": "順番に話題を出す",
+      "status": "Machine"
+    },
+    {
+      "id": 308346895,
+      "src": "3d222ce26731",
+      "ja": "{HappyA}{body-E}ずいぶんしっかりしてるな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308346896,
+      "src": "45e8e78cbfc7",
+      "ja": "{ThinkingA}{body-A}どうしてここに？",
+      "status": "Machine"
+    },
+    {
+      "id": 308346897,
+      "src": "360e17f0494f",
+      "ja": "{SadA}最低な奴だったけど、{SadB}それでもね。",
+      "status": "Machine"
+    },
+    {
+      "id": 308346898,
+      "src": "1da098e94542",
+      "ja": "{HappyB}{body-E}そうは見えないな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308346899,
+      "src": "dc06e1f49fc4",
+      "ja": "{HappyA}{Body-StandA}はっ、ほんと？\u3000私なんてボロボロよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308346900,
+      "src": "b46252a95593",
+      "ja": "{SadA}{body-C}そうか……",
+      "status": "Machine"
+    },
+    {
+      "id": 308346901,
+      "src": "3d779e7b5c93",
+      "ja": "{SadB}{body-C}気の毒に。",
+      "status": "Machine"
+    },
+    {
+      "id": 308346902,
+      "src": "9e15e2271b7b",
+      "ja": "{SadA}うちの編集長が、私のすぐ目の前で食われたの。{FearA}あそこで見張りをしてる{SadA}さえない男がいなかったら、私も後を追ってたわ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308346903,
+      "src": "493fdae52279",
+      "ja": "しっかりしてるな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308346904,
+      "src": "1e77ed1b46a1",
+      "ja": "あいつが助けてくれたのか？",
+      "status": "Machine"
+    },
+    {
+      "id": 308346905,
+      "src": "4544ab5e7d0b",
+      "ja": "{DisgustB}{body-C}あいつが助けてくれたのか？",
+      "status": "Machine"
+    },
+    {
+      "id": 308346906,
+      "src": "d29c0bf296cb",
+      "ja": "{HappyA}{body-C}誰がヒーローになるかなんて、わからないもんだな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308346907,
+      "src": "8af744f7f30f",
+      "ja": "{SurpriseA}{body-B}ん？",
+      "status": "Machine"
+    },
+    {
+      "id": 308346908,
+      "src": "ee9024b0e149",
+      "ja": "{HappyA}ちょっとかわいいのよね。{ThinkingA}実家の地下室にこもってそうな感じが。",
+      "status": "Machine"
+    },
+    {
+      "id": 308346909,
+      "src": "378fe3e2d542",
+      "ja": "{HappyB}{body-B}そうなの、信じられる？\u3000{FearA}あの気持ち悪い連中――グ、グールだか{AngryB}何だか知らないけど、あいつらがうちのバンをバラバラにしようとしてたところに、あの人が――{FearA}ダグが、{HappyA}助けに来てくれたの。",
+      "status": "Machine"
+    },
+    {
+      "id": 308346910,
+      "src": "52cd5d7a1366",
+      "ja": "{FearA}え？\u3000{HappyA}あ……何でもない。",
+      "status": "Machine"
+    },
+    {
+      "id": 308346911,
+      "src": "3a9efb82e376",
+      "ja": "{ThinkingB}ほんとにね。",
+      "status": "Machine"
+    },
+    {
+      "id": 308346912,
+      "src": "b75cbbecfccd",
+      "ja": "{HappyA}地元の人？",
+      "status": "Machine"
+    },
+    {
+      "id": 308346913,
+      "src": "81d5bb2dbb5e",
+      "ja": "{NormalC}{Body-StandB}桜祭りの取材で来たの。{ThinkingA}硬派なネタでしょ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308346914,
+      "src": "d2d2a2949d46",
+      "ja": "{FearA}{body-C}いや、そういうわけじゃない。",
+      "status": "Machine"
+    },
+    {
+      "id": 308346915,
+      "src": "fcc7caf2cfe3",
+      "ja": "{ThinkingA}へえ、そうなの。",
+      "status": "Machine"
+    },
+    {
+      "id": 308346916,
+      "src": "e34d713ee7a1",
+      "ja": "{HappyA}{body-A}来た甲斐があったな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308346917,
+      "src": "0c47fd569e12",
+      "ja": "{NormalA}{body-E}アセンズだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308346918,
+      "src": "8f502f1075fe",
+      "ja": "{ThinkingB}{body-B}そろそろ戻るよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308346919,
+      "src": "a49620bb7c8a",
+      "ja": "{NormalB}ええ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308346920,
+      "src": "aa06ffbdc9c6",
+      "ja": "{HappyB}そうよ。{ThinkingB}まあ、どこかのクソ政治家が補助金を打ち切って、{ThinkingA}私がブロガーに転身するまではね。",
+      "status": "Machine"
+    },
+    {
+      "id": 308346921,
+      "src": "def9f70144bd",
+      "ja": "そういえば、ありがとう。",
+      "status": "Machine"
+    },
+    {
+      "id": 308346922,
+      "src": "09ac0aa7b1e4",
+      "ja": "{SadA}{Body-StandA}ええ。なのに録音機材はろくなのがないのよ。{HappyA}見たところ、生の証言には事欠かなそうなのにね。",
+      "status": "Machine"
+    },
+    {
+      "id": 308346923,
+      "src": "1030689b8948",
+      "ja": "{ThinkingA}{body-E}ラジオの仕事を？",
+      "status": "Machine"
+    },
+    {
+      "id": 308346924,
+      "src": "355cbe06322c",
+      "ja": "お礼なんていいわ。ただ、私が言ったことは忘れないで。",
+      "status": "Machine"
+    },
+    {
+      "id": 308346925,
+      "src": "b6ea0a72ceb1",
+      "ja": "ああ、忘れないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308346926,
+      "src": "e5b0530abf4b",
+      "ja": "{NormalD}{body-E}世紀のスクープだな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308346928,
+      "src": "b1838b2b5124",
+      "ja": "世紀のスクープだな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308346929,
+      "src": "d7ce42c20976",
+      "ja": "{NormalD}{body-A}そういえば、ありがとう。",
+      "status": "Machine"
+    },
+    {
+      "id": 308346930,
+      "src": "7572e62442e9",
+      "ja": "{NormalA}{body-StandA}お礼なんていいわ。{AngryA}ただ、私が言ったことは忘れないで。",
+      "status": "Machine"
+    },
+    {
+      "id": 308346931,
+      "src": "e38ffc69c1ef",
+      "ja": "{HappyA}{body-E}ああ、忘れないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308346932,
+      "src": "f451771688a7",
+      "ja": "{ThinkingA}あの子のほうが必要なんじゃない？",
+      "status": "Machine"
+    },
+    {
+      "id": 308346933,
+      "src": "6e131d3ea414",
+      "ja": "{HappyA}{body-A}どういたしまして。",
+      "status": "Machine"
+    },
+    {
+      "id": 308346934,
+      "src": "b3cc12f23fbf",
+      "ja": "{ThinkingB}{Body-StandA}あら、えっと、ありがとう。",
+      "status": "Machine"
+    },
+    {
+      "id": 308346935,
+      "src": "a37827f8b511",
+      "ja": "{NormalB}{body-A}ほら、食べ物をいくつか見つけたんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308346936,
+      "src": "327bd308727d",
+      "ja": "{NormalD}{body-B}ありがとう。",
+      "status": "Machine"
+    },
+    {
+      "id": 308346937,
+      "src": "a54ad3f7844f",
+      "ja": "{NormalD}{body-A}あの子は大丈夫だ。{SadA}食べ物と水は欠かさないようにしてる。",
+      "status": "Machine"
+    },
+    {
+      "id": 308346938,
+      "src": "979a7ee7a404",
+      "ja": "{HappyB}{Body-StandA}ちゃんと面倒を見てるのね。",
+      "status": "Machine"
+    },
+    {
+      "id": 308346939,
+      "src": "057452af9914",
+      "ja": "{HappyA}{Body-StandB}ええ、あの子にあげて。{ThinkingA}私は自分で何とかするから。",
+      "status": "Machine"
+    },
+    {
+      "id": 308346940,
+      "src": "857f61086945",
+      "ja": "{HappyA}{body-B}わかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 308346941,
+      "src": "f5a42168c5e4",
+      "ja": "{NormalA}{body-A}ああ、その、{ThinkingB}確かに要るかもしれないな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308346942,
+      "src": "91b6f916353b",
+      "ja": "何かできることはあるか、カーリー？",
+      "status": "Machine"
+    },
+    {
+      "id": 308346943,
+      "src": "eb8b51d3a2e2",
+      "ja": "大丈夫よ、どうも。",
+      "status": "Machine"
+    },
+    {
+      "id": 308346944,
+      "src": "85fec70372b0",
+      "ja": "ああ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308346945,
+      "src": "7248c0b528a6",
+      "ja": "少し待ってくれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308346946,
+      "src": "b1838b2b5124",
+      "ja": "世紀のスクープだな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308346947,
+      "src": "7713d3d9d4ed",
+      "ja": "そろそろ行けるか？",
+      "status": "Machine"
+    },
+    {
+      "id": 308346948,
+      "src": "b1838b2b5124",
+      "ja": "世紀のスクープだな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308346949,
+      "src": "69972e7229c1",
+      "ja": "話す",
+      "status": "Machine"
+    },
+    {
+      "id": 308346950,
+      "src": "4929af8c3018",
+      "ja": "食べ物を渡す",
+      "status": "Machine"
+    },
+    {
+      "id": 308346951,
+      "src": "720cd04ad339",
+      "ja": "どうしてここに？",
+      "status": "Machine"
+    },
+    {
+      "id": 308346952,
+      "src": "d06df7c13088",
+      "ja": "何をしてるんだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 308346954,
+      "src": "d62f0bab07ec",
+      "ja": "大丈夫か？",
+      "status": "Machine"
+    },
+    {
+      "id": 308346955,
+      "src": "57036ea904ef",
+      "ja": "だめだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308346956,
+      "src": "40b3cda0bb4e",
+      "ja": "お手上げってわけ？",
+      "status": "Machine"
+    },
+    {
+      "id": 308346957,
+      "src": "3c81bff0f27d",
+      "ja": "ああ。君がやってみてくれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308346958,
+      "src": "b54a143654ec",
+      "ja": "まあ、もう少し粘ってみるわ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308346959,
+      "src": "29b8ea1dac3a",
+      "ja": "そこで何をいじってるんだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 308346960,
+      "src": "e3f2673b59c2",
+      "ja": "ラジオよ。でも、どうしても動かないの。",
+      "status": "Machine"
+    },
+    {
+      "id": 308346961,
+      "src": "58d66f2d2644",
+      "ja": "どれ、ちょっと見せてくれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308346962,
+      "src": "cff36e147408",
+      "ja": "探してみるよ。二本要るな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308346963,
+      "src": "cbdd0ea72cc9",
+      "ja": "ええ、もちろん……っていうか、うん。……知らなかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 308346964,
+      "src": "daf4bc9ebfc5",
+      "ja": "それ、電池が入ってないのはわかってるよな？",
+      "status": "Machine"
+    },
+    {
+      "id": 308346965,
+      "src": "18058664a6f5",
+      "ja": "ありがとう。私じゃ、何を探せばいいかもわからないし。",
+      "status": "Machine"
+    },
+    {
+      "id": 308346966,
+      "src": "fc98c0e37c2b",
+      "ja": "ラジオの電池を探してる。",
+      "status": "Machine"
+    },
+    {
+      "id": 308346967,
+      "src": "a37ca8c50c69",
+      "ja": "そいつの電池はまだ探してるところだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308346968,
+      "src": "782cbe8e03f0",
+      "ja": "ありがとう、助かるわ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308346969,
+      "src": "5eca4c6ba47f",
+      "ja": "そいつをちょっと見せてくれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308346970,
+      "src": "f5f75a5807fa",
+      "ja": "ああ、これじゃだめだな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308346971,
+      "src": "e912a021d6ed",
+      "ja": "大きくてずんぐりしたやつじゃないと。",
+      "status": "Machine"
+    },
+    {
+      "id": 308346972,
+      "src": "df087b9880a7",
+      "ja": "事務所でこのリモコンを見つけたんだが、たぶん電池が合わないな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308346973,
+      "src": "e48d95bee507",
+      "ja": "どうぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308346975,
+      "src": "1a29cd51acae",
+      "ja": "大丈夫よ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308346976,
+      "src": "7044dd490d3a",
+      "ja": "ラジオの最後の放送、ただごとじゃなかったな。大丈夫か？",
+      "status": "Machine"
+    },
+    {
+      "id": 308346977,
+      "src": "20ace04fac63",
+      "ja": "［黙っている］",
+      "status": "Machine"
+    },
+    {
+      "id": 308346978,
+      "src": "1fd6a10e85ec",
+      "ja": "平気じゃなくてもいい……",
+      "status": "Machine"
+    },
+    {
+      "id": 308346979,
+      "src": "ee604e7b819f",
+      "ja": "本当に？\u3000みんな死んだのに！",
+      "status": "Machine"
+    },
+    {
+      "id": 308346980,
+      "src": "f7fc4e7d1320",
+      "ja": "そうか、わかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 308346981,
+      "src": "ced894f58e37",
+      "ja": "平気じゃなくてもいいんだ……ショックだったろう。",
+      "status": "Machine"
+    },
+    {
+      "id": 308346982,
+      "src": "ffb8f6bd9b36",
+      "ja": "何人かは逃げ出せたはずよ。みんな救助されてるのかもしれない。……そうじゃないかもしれないけど。",
+      "status": "Machine"
+    },
+    {
+      "id": 308346983,
+      "src": "f1d5eb4c4e99",
+      "ja": "本当に「大丈夫」なのか？\u3000同僚はたぶんみんな死んでるんだぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308346984,
+      "src": "af7e5636c10b",
+      "ja": "わかってないとでも思ってるの！？\u3000大丈夫なわけないでしょ、クソッ！\u3000まったく、リー。とにかく、ほっといて。",
+      "status": "Machine"
+    },
+    {
+      "id": 308346985,
+      "src": "ae965049684b",
+      "ja": "そうか、わかった。無理に話さなくていい。",
+      "status": "Machine"
+    },
+    {
+      "id": 308346986,
+      "src": "e0c01071fd1e",
+      "ja": "ありがとう。どうせ今の私には何もできないし。",
+      "status": "Machine"
+    },
+    {
+      "id": 308346987,
+      "src": "a980e593a5fc",
+      "ja": "……大丈夫……大丈夫になるから。",
+      "status": "Machine"
+    },
+    {
+      "id": 308346988,
+      "src": "01e481de8050",
+      "ja": "何の用？\u3000ほっといてって言ったでしょ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308346990,
+      "src": "8c6ca9f2dd4d",
+      "ja": "よかった、ありがとう。",
+      "status": "Machine"
+    },
+    {
+      "id": 308346991,
+      "src": "b46151ec99e1",
+      "ja": "この電池ならラジオに合うはずだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308346992,
+      "src": "705b05bb7b7f",
+      "ja": "もう一本探してくる。",
+      "status": "Machine"
+    },
+    {
+      "id": 308346993,
+      "src": "8fe326ea2664",
+      "ja": "これで動くはずね。",
+      "status": "Machine"
+    },
+    {
+      "id": 308346994,
+      "src": "cf9538db1b42",
+      "ja": "それと、もう一本だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308346995,
+      "src": "ed1c31a24751",
+      "ja": "まだだめか？",
+      "status": "Machine"
+    },
+    {
+      "id": 308346996,
+      "src": "9973525eeb14",
+      "ja": "ちょっと見せてくれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308346997,
+      "src": "bf4d4fde3398",
+      "ja": "ええ、さっぱりわからない。",
+      "status": "Machine"
+    },
+    {
+      "id": 308346998,
+      "src": "07226a51ccc1",
+      "ja": "まだ動かないのか？",
+      "status": "Machine"
+    },
+    {
+      "id": 308346999,
+      "src": "5eca4c6ba47f",
+      "ja": "そいつをちょっと見せてくれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308347000,
+      "src": "e48d95bee507",
+      "ja": "どうぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308347001,
+      "src": "04d80667ee38",
+      "ja": "リモコンを見せる",
+      "status": "Machine"
+    },
+    {
+      "id": 308347002,
+      "src": "5f12005ff84f",
+      "ja": "電池を渡す",
+      "status": "Machine"
+    },
+    {
+      "id": 308347004,
+      "src": "665bbf6734d2",
+      "ja": "電池を見つけた。",
+      "status": "Machine"
+    },
+    {
+      "id": 308347005,
+      "src": "f1774c0a0ee7",
+      "ja": "ほら、もう一本だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308347006,
+      "src": "665bbf6734d2",
+      "ja": "電池を見つけた。",
+      "status": "Machine"
+    },
+    {
+      "id": 308347007,
+      "src": "f1774c0a0ee7",
+      "ja": "ほら、もう一本だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308347008,
+      "src": "f451771688a7",
+      "ja": "{ThinkingA}あの子のほうが必要なんじゃない？",
+      "status": "Machine"
+    },
+    {
+      "id": 308347009,
+      "src": "a37827f8b511",
+      "ja": "{NormalB}{body-A}ほら、食べ物をいくつか見つけたんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308347010,
+      "src": "b3cc12f23fbf",
+      "ja": "{ThinkingB}{Body-StandA}あら、えっと、ありがとう。",
+      "status": "Machine"
+    },
+    {
+      "id": 308347011,
+      "src": "6e131d3ea414",
+      "ja": "{HappyA}{body-A}どういたしまして。",
+      "status": "Machine"
+    },
+    {
+      "id": 308347012,
+      "src": "327bd308727d",
+      "ja": "{NormalD}{body-B}ありがとう。",
+      "status": "Machine"
+    },
+    {
+      "id": 308347013,
+      "src": "a54ad3f7844f",
+      "ja": "{NormalD}{body-A}あの子は大丈夫だ。{SadA}食べ物と水は欠かさないようにしてる。",
+      "status": "Machine"
+    },
+    {
+      "id": 308347014,
+      "src": "979a7ee7a404",
+      "ja": "{HappyB}{Body-StandA}ちゃんと面倒を見てるのね。",
+      "status": "Machine"
+    },
+    {
+      "id": 308347015,
+      "src": "057452af9914",
+      "ja": "{HappyA}{Body-StandB}ええ、あの子にあげて。{ThinkingA}私は自分で何とかするから。",
+      "status": "Machine"
+    },
+    {
+      "id": 308347016,
+      "src": "857f61086945",
+      "ja": "{HappyA}{body-B}わかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 308347017,
+      "src": "f5a42168c5e4",
+      "ja": "{NormalA}{body-A}ああ、その、{ThinkingB}確かに要るかもしれないな。",
+      "status": "Machine"
+    }
+  ]
+}

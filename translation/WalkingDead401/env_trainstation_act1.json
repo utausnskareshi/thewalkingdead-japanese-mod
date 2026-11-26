@@ -1,0 +1,1633 @@
+{
+  "schema": 1,
+  "set": "WalkingDead401",
+  "landb": "env_trainstation_act1_english.landb",
+  "entries": [
+    {
+      "id": 396447987,
+      "src": "03a7544f8849",
+      "ja": "ああ、そんな……AJ！",
+      "status": "Machine"
+    },
+    {
+      "id": 396447988,
+      "src": "c5035285113a",
+      "ja": "AJ！\u3000AJ！\u3000どこにいるの？",
+      "status": "Machine"
+    },
+    {
+      "id": 396447989,
+      "src": "a518be3355e5",
+      "ja": "怪物だ！",
+      "status": "Machine"
+    },
+    {
+      "id": 396447995,
+      "src": "0fb718a81cff",
+      "ja": "うえっ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448013,
+      "src": "c0288400b9f6",
+      "ja": "何もいないみたい。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448023,
+      "src": "cd9b8e680471",
+      "ja": "助けて！",
+      "status": "Machine"
+    },
+    {
+      "id": 396448024,
+      "src": "e545cbe04f19",
+      "ja": "あの子を連れていかないで！",
+      "status": "Machine"
+    },
+    {
+      "id": 396448025,
+      "src": "80495816f7f2",
+      "ja": "あんた、誰？",
+      "status": "Machine"
+    },
+    {
+      "id": 396448026,
+      "src": "5adf24ff332a",
+      "ja": "助けて。お願い――",
+      "status": "Machine"
+    },
+    {
+      "id": 396448027,
+      "src": "349b22350a81",
+      "ja": "だめ。お願い――",
+      "status": "Machine"
+    },
+    {
+      "id": 396448028,
+      "src": "237783856281",
+      "ja": "待って。誰――",
+      "status": "Machine"
+    },
+    {
+      "id": 396448030,
+      "src": "49079d6a6b04",
+      "ja": "AJ、下がってて。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448031,
+      "src": "e2e046944cce",
+      "ja": "ごめん。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448032,
+      "src": "2f7eb4d23fc4",
+      "ja": "端っこにいて、わたしが道を開ける間、見張ってて。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448039,
+      "src": "e5ee473d4299",
+      "ja": "怪物だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448042,
+      "src": "06291b224a14",
+      "ja": "うっ……",
+      "status": "Machine"
+    },
+    {
+      "id": 396448043,
+      "src": "9c781f1fc629",
+      "ja": "こんなことになって、ごめん。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448045,
+      "src": "25a925ed0c33",
+      "ja": "これ、使えそう。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448053,
+      "src": "7438ea16cada",
+      "ja": "ほかにも、まだあるかも。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448055,
+      "src": "b8f0fe6574d9",
+      "ja": "行こう。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448063,
+      "src": "a9144421f5b0",
+      "ja": "腐ってる。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448064,
+      "src": "de5176e3d6e2",
+      "ja": "見て。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448066,
+      "src": "d1871d23022c",
+      "ja": "いっぱいある！",
+      "status": "Machine"
+    },
+    {
+      "id": 396448067,
+      "src": "40495c183062",
+      "ja": "うん。そうだね。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448080,
+      "src": "dc1e87a40e76",
+      "ja": "AJ？",
+      "status": "Machine"
+    },
+    {
+      "id": 396448104,
+      "src": "9641738f47e0",
+      "ja": "やったね。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448154,
+      "src": "9cef5641ca46",
+      "ja": "こっちだよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 396448160,
+      "src": "323fc70fa66a",
+      "ja": "車に戻ろう！",
+      "status": "Machine"
+    },
+    {
+      "id": 396448181,
+      "src": "3381b24aca63",
+      "ja": "うああああっ！！！",
+      "status": "Machine"
+    },
+    {
+      "id": 396448182,
+      "src": "a9baefe5f96a",
+      "ja": "クレム！",
+      "status": "Machine"
+    },
+    {
+      "id": 396448185,
+      "src": "5dcab231dd79",
+      "ja": "AJ、シートベルト！",
+      "status": "Machine"
+    },
+    {
+      "id": 396448186,
+      "src": "a4c55e6af81b",
+      "ja": "クレム！\u3000まだ危ないよ！\u3000怪物がもっと来る！",
+      "status": "Machine"
+    },
+    {
+      "id": 396448194,
+      "src": "7064638289e4",
+      "ja": "ここで何か育ててた人は、とっくにいなくなってる。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448195,
+      "src": "4a61315c0a9c",
+      "ja": "怪物の罠？",
+      "status": "Machine"
+    },
+    {
+      "id": 396448196,
+      "src": "56c1beab768b",
+      "ja": "罠じゃないよ。それに乗って揺れるの。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448199,
+      "src": "bb3cd9e1a70c",
+      "ja": "遊びでね。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448201,
+      "src": "86b3c4eee2b0",
+      "ja": "タイヤに入って、誰かに押してもらうと、すごく高くまで行けるんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448202,
+      "src": "c01efc9671db",
+      "ja": "ぼくも乗ってみたい。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448214,
+      "src": "6b3b6d4f5b3e",
+      "ja": "水も要るね。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448221,
+      "src": "341b975b3e70",
+      "ja": "やるの？",
+      "status": "Machine"
+    },
+    {
+      "id": 396448222,
+      "src": "982f28579ca1",
+      "ja": "たぶんね。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448223,
+      "src": "d68d50ab0dc8",
+      "ja": "うん、やろう。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448224,
+      "src": "5c9d5b3c83fc",
+      "ja": "何してんの？",
+      "status": "Machine"
+    },
+    {
+      "id": 396448230,
+      "src": "2e44a8d02d17",
+      "ja": "ぼくたちにも、家ができるかな？",
+      "status": "Machine"
+    },
+    {
+      "id": 396448231,
+      "src": "6591eafb7651",
+      "ja": "豆だ！",
+      "status": "Machine"
+    },
+    {
+      "id": 396448235,
+      "src": "50c4e7508be9",
+      "ja": "何か見つけた。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448236,
+      "src": "899d4c8b68d6",
+      "ja": "持ち上げて。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448237,
+      "src": "3a9918810813",
+      "ja": "向こうに入ったら、このドアの鍵を開けて。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448238,
+      "src": "5179dad09edb",
+      "ja": "わかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448240,
+      "src": "b6891ad1eb43",
+      "ja": "クレム、これ見てよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448241,
+      "src": "ba536447ee2a",
+      "ja": "ちくしょう。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448242,
+      "src": "bdaac4187c9a",
+      "ja": "こら、汚い言葉は使わないの。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448243,
+      "src": "c4d55195b8ae",
+      "ja": "ここにいてもいい？",
+      "status": "Machine"
+    },
+    {
+      "id": 396448244,
+      "src": "deafdba9c542",
+      "ja": "様子を見てからね。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448250,
+      "src": "998f8a2df630",
+      "ja": "いつも言ってること、覚えてるよね……",
+      "status": "Machine"
+    },
+    {
+      "id": 396448251,
+      "src": "3e7483c554c0",
+      "ja": "最後の一発は、自分のために取っておく。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448252,
+      "src": "258cf7ff8082",
+      "ja": "いつも頭を狙う。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448253,
+      "src": "17e58f76ccaf",
+      "ja": "絶対にためらわない。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448254,
+      "src": "a55396c7c9d2",
+      "ja": "最後の一発は、自分のために取っておく。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448255,
+      "src": "e75e93714579",
+      "ja": "そのとおり。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448256,
+      "src": "0cf3f0fbf2d0",
+      "ja": "いつも頭を狙う。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448257,
+      "src": "2a6c75956511",
+      "ja": "最後の一発は、自分のために取っておく。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448259,
+      "src": "e75e93714579",
+      "ja": "そのとおり。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448260,
+      "src": "e75e93714579",
+      "ja": "そのとおり。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448261,
+      "src": "7a41f40d338b",
+      "ja": "絶対にためらわない。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448262,
+      "src": "e75e93714579",
+      "ja": "そのとおり。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448263,
+      "src": "0cf3f0fbf2d0",
+      "ja": "いつも頭を狙う。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448264,
+      "src": "7a41f40d338b",
+      "ja": "絶対にためらわない。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448265,
+      "src": "579bd5668bce",
+      "ja": "最後の一発は、自分のために取っておく。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448272,
+      "src": "a6650350d8de",
+      "ja": "よし、車に戻らなきゃ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448278,
+      "src": "96d7740c7a01",
+      "ja": "ここの安全を確かめてからね。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448279,
+      "src": "7568bb4ea52a",
+      "ja": "なんで、自分たちであんなことしたの？",
+      "status": "Machine"
+    },
+    {
+      "id": 396448280,
+      "src": "d5a1940550e6",
+      "ja": "縛り合ってる。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448282,
+      "src": "125e43dee665",
+      "ja": "二人は……一緒にこの世を去りたかったんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448284,
+      "src": "7b54c54767bf",
+      "ja": "自分たちの家で、手をつないでね。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448285,
+      "src": "deafdba9c542",
+      "ja": "様子を見てからね。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448288,
+      "src": "3438bb99ed3a",
+      "ja": "どういう意味？",
+      "status": "Machine"
+    },
+    {
+      "id": 396448289,
+      "src": "a26676e9cc7a",
+      "ja": "ここの人たちは、いきなり撃ってくるってこと。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448297,
+      "src": "e5ee473d4299",
+      "ja": "怪物だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448302,
+      "src": "94f4e738ddd8",
+      "ja": "わかってるでしょ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448304,
+      "src": "3fa19eb01d5d",
+      "ja": "どうすればいいか、わかるよね。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448305,
+      "src": "dac13fbecd5a",
+      "ja": "倒したよ。ちゃんといる？",
+      "status": "Machine"
+    },
+    {
+      "id": 396448306,
+      "src": "c0a6d2b0ed5f",
+      "ja": "ちゃんといるよ。噛まれてない。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448307,
+      "src": "72c5d5a95cf7",
+      "ja": "楽勝。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448314,
+      "src": "72c5d5a95cf7",
+      "ja": "楽勝。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448338,
+      "src": "5bd7296f3a71",
+      "ja": "水筒",
+      "status": "Machine"
+    },
+    {
+      "id": 396448339,
+      "src": "7b66eb673804",
+      "ja": "バール",
+      "status": "Machine"
+    },
+    {
+      "id": 396448340,
+      "src": "276667b6ce26",
+      "ja": "おもちゃ",
+      "status": "Machine"
+    },
+    {
+      "id": 396448341,
+      "src": "7ca7dea90680",
+      "ja": "水",
+      "status": "Machine"
+    },
+    {
+      "id": 396448342,
+      "src": "ae8695893112",
+      "ja": "ドラム缶",
+      "status": "Machine"
+    },
+    {
+      "id": 396448343,
+      "src": "8e80b2b4b22a",
+      "ja": "鐘",
+      "status": "Machine"
+    },
+    {
+      "id": 396448345,
+      "src": "fbf247e43d37",
+      "ja": "ドア",
+      "status": "Machine"
+    },
+    {
+      "id": 396448346,
+      "src": "e462ccce4051",
+      "ja": "菜園",
+      "status": "Machine"
+    },
+    {
+      "id": 396448347,
+      "src": "0c9618e9849a",
+      "ja": "看板",
+      "status": "Machine"
+    },
+    {
+      "id": 396448348,
+      "src": "a5274ed5460b",
+      "ja": "タイヤのぶらんこ",
+      "status": "Machine"
+    },
+    {
+      "id": 396448349,
+      "src": "dc781e2b9234",
+      "ja": "ウォーカーの夫婦",
+      "status": "Machine"
+    },
+    {
+      "id": 396448350,
+      "src": "4d4734235e43",
+      "ja": "瓶",
+      "status": "Machine"
+    },
+    {
+      "id": 396448352,
+      "src": "142592007f4d",
+      "ja": "切符売り場の小窓",
+      "status": "Machine"
+    },
+    {
+      "id": 396448354,
+      "src": "5b049eed2d43",
+      "ja": "ベビーベッド",
+      "status": "Machine"
+    },
+    {
+      "id": 396448355,
+      "src": "96c8f9a65ed2",
+      "ja": "マットレス",
+      "status": "Machine"
+    },
+    {
+      "id": 396448358,
+      "src": "bd5de7f1b5a6",
+      "ja": "ブレーキ",
+      "status": "Machine"
+    },
+    {
+      "id": 396448359,
+      "src": "f9ee3947c845",
+      "ja": "ギア",
+      "status": "Machine"
+    },
+    {
+      "id": 396448362,
+      "src": "b01ed46166fe",
+      "ja": "ここ、誰もいないね。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448363,
+      "src": "e4ee694e4682",
+      "ja": "どこにも、誰もいない。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448365,
+      "src": "4e3955d95f60",
+      "ja": "願いがかなうのも、考えものだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448368,
+      "src": "3810c754984a",
+      "ja": "ぼく、誰とも会えない。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448369,
+      "src": "488653dbc838",
+      "ja": "もう、あまり人は残ってない。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448370,
+      "src": "3072438e4482",
+      "ja": "いつも怪物ばっかり。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448371,
+      "src": "14fd159e1964",
+      "ja": "わたしがいるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448380,
+      "src": "99a7e03a70bf",
+      "ja": "クソったれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448381,
+      "src": "0a50e9dff2e5",
+      "ja": "ほんと、クソったれだね。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448382,
+      "src": "ed3c9a2961d8",
+      "ja": "汚い言葉は使わないの。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448385,
+      "src": "8bcaeb0801e3",
+      "ja": "「クッキー」って言ったの。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448386,
+      "src": "c95d8a2be8de",
+      "ja": "まったくだね。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448387,
+      "src": "4d4d38360280",
+      "ja": "こら、もういいでしょ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448388,
+      "src": "f33130c84dc7",
+      "ja": "クソッ、クソったれ！",
+      "status": "Machine"
+    },
+    {
+      "id": 396448389,
+      "src": "8bcaeb0801e3",
+      "ja": "「クッキー」って言ったの。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448392,
+      "src": "4b65b769a0fa",
+      "ja": "ちょっとだけ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448395,
+      "src": "1077de489c25",
+      "ja": "わたしがいるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448396,
+      "src": "fdc1affbb5a0",
+      "ja": "そういう意味じゃないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448398,
+      "src": "530b1a22444a",
+      "ja": "願いがかなうのも、考えものだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448399,
+      "src": "7d0cdca2ffd0",
+      "ja": "いい人だって、いるはずだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448401,
+      "src": "9fcaadc89662",
+      "ja": "わかってるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448402,
+      "src": "6683073af2c4",
+      "ja": "ぼくたち、平気だよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448403,
+      "src": "0a65fc0a3a4f",
+      "ja": "もう、そんなに人は残ってないんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448404,
+      "src": "e313969ef83f",
+      "ja": "悲しいね。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448405,
+      "src": "93315fcd4a43",
+      "ja": "前は、どれくらいいたの？",
+      "status": "Machine"
+    },
+    {
+      "id": 396448406,
+      "src": "0bbd2cea10a3",
+      "ja": "すごくたくさん。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448408,
+      "src": "dfc1ecefa389",
+      "ja": "悪い人がたくさんいるんだよ、AJ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448409,
+      "src": "7e4f65cf8c0c",
+      "ja": "わたしは数に入らないってこと？",
+      "status": "Machine"
+    },
+    {
+      "id": 396448411,
+      "src": "b451d974068c",
+      "ja": "クレムだって、前にクソ鳥って言ったじゃん！",
+      "status": "Machine"
+    },
+    {
+      "id": 396448412,
+      "src": "a21f97cb3a0f",
+      "ja": "わたしのまねはしないで、言うとおりにするの。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448416,
+      "src": "fdd525012b10",
+      "ja": "次は、あそこに入ろう。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448417,
+      "src": "61b28a3dc0a1",
+      "ja": "新しい場所に入ったら、何をする？",
+      "status": "Machine"
+    },
+    {
+      "id": 396448418,
+      "src": "3d6a10fb9c85",
+      "ja": "えっと。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448419,
+      "src": "087ebca9d850",
+      "ja": "ほら。覚えてるでしょ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448420,
+      "src": "2fb185809d04",
+      "ja": "うーん。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448421,
+      "src": "df10b5a720c5",
+      "ja": "窓を確かめる？",
+      "status": "Machine"
+    },
+    {
+      "id": 396448422,
+      "src": "e75e93714579",
+      "ja": "そのとおり。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448423,
+      "src": "34b0915b44e3",
+      "ja": "まずは……",
+      "status": "Machine"
+    },
+    {
+      "id": 396448424,
+      "src": "3303b92f3478",
+      "ja": "出口を探す。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448425,
+      "src": "3303b92f3478",
+      "ja": "出口を探す。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448426,
+      "src": "e41ff41ab6ca",
+      "ja": "窓を確かめる。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448427,
+      "src": "e41ff41ab6ca",
+      "ja": "窓を確かめる。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448428,
+      "src": "b25709b2029f",
+      "ja": "隠れる場所を探す。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448429,
+      "src": "b25709b2029f",
+      "ja": "隠れる場所を探す。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448435,
+      "src": "7a870b47f4cc",
+      "ja": "板でふさがってる。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448436,
+      "src": "416657f1bd06",
+      "ja": "ここ、鍵がかかってる。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448443,
+      "src": "4c8c6b5f2cf8",
+      "ja": "よし。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448447,
+      "src": "5931e701309e",
+      "ja": "食べ物を探そう。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448448,
+      "src": "99a7e03a70bf",
+      "ja": "クソったれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448449,
+      "src": "4e7c3ca6e3a0",
+      "ja": "あっ、クッ……クッキー。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448450,
+      "src": "9fd1007ba7ea",
+      "ja": "クソッ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448451,
+      "src": "1819d00aab58",
+      "ja": "その次は？",
+      "status": "Machine"
+    },
+    {
+      "id": 396448452,
+      "src": "f50079708c98",
+      "ja": "怪物の音に耳をすます。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448454,
+      "src": "5a129889103a",
+      "ja": "新しい場所に入ったら。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448455,
+      "src": "cc370d55ddb0",
+      "ja": "いつも……",
+      "status": "Machine"
+    },
+    {
+      "id": 396448457,
+      "src": "e3a944bb5d2d",
+      "ja": "出口を確かめる。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448471,
+      "src": "4c08efb8273d",
+      "ja": "敵意がないなら、鐘を鳴らせ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448472,
+      "src": "8ad632c07f4b",
+      "ja": "人間なら、鐘を鳴らせ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448499,
+      "src": "728dec1465d8",
+      "ja": "もっと探そう。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448500,
+      "src": "23b5a2c4c558",
+      "ja": "何か食べられる物があるはず。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448501,
+      "src": "ddec55d4bc49",
+      "ja": "だといいね。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448503,
+      "src": "f2f97b1a97df",
+      "ja": "ねえ、ちゃんと備えておこう。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448505,
+      "src": "76a4ec587862",
+      "ja": "子どもはいなかったね。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448506,
+      "src": "1e2d1980cf2e",
+      "ja": "うん。いなかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448507,
+      "src": "0e7a0725d566",
+      "ja": "それで……諦めちゃったのかもね。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448512,
+      "src": "69bdcf701daf",
+      "ja": "残念。これは、とっくにだめになってる。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448513,
+      "src": "dd570a1a7605",
+      "ja": "缶詰は、もうずいぶん前から食べられなくなってる。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448515,
+      "src": "154d7734ec3b",
+      "ja": "期限切れ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448518,
+      "src": "d7710b19a6a3",
+      "ja": "そう簡単にはいかないか。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448519,
+      "src": "b497e74959d8",
+      "ja": "寝る場所としては、悪くないね。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448520,
+      "src": "4d4dbdc4367b",
+      "ja": "この下に何かある……",
+      "status": "Machine"
+    },
+    {
+      "id": 396448521,
+      "src": "330f62b120b7",
+      "ja": "ふうん。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448522,
+      "src": "70685332c76f",
+      "ja": "床にドア？",
+      "status": "Machine"
+    },
+    {
+      "id": 396448523,
+      "src": "85fec70372b0",
+      "ja": "うん。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448524,
+      "src": "c02c977d29cd",
+      "ja": "何か隠したかったんだね。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448525,
+      "src": "4a09c5c80da8",
+      "ja": "地図だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448526,
+      "src": "bd5c47939c8e",
+      "ja": "よくわからない。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448527,
+      "src": "d55229d2a253",
+      "ja": "外は、どこも同じに見えるから。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448528,
+      "src": "575d7a518148",
+      "ja": "今いるとこ、どこ？",
+      "status": "Machine"
+    },
+    {
+      "id": 396448530,
+      "src": "6c4619a65808",
+      "ja": "安全な場所が見つかればいいのに。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448531,
+      "src": "5a8b1b4beb78",
+      "ja": "うん。わたしもそう思う。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448532,
+      "src": "7b80fbf583f9",
+      "ja": "ほんとに安全なとこ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448537,
+      "src": "414bea2f4591",
+      "ja": "大丈夫？",
+      "status": "Machine"
+    },
+    {
+      "id": 396448538,
+      "src": "a3ec42d6e176",
+      "ja": "うん。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448539,
+      "src": "5f2bc4401634",
+      "ja": "おなかすいてるだけ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448540,
+      "src": "5feb6aee9494",
+      "ja": "おなか、グーグー言ってる？",
+      "status": "Machine"
+    },
+    {
+      "id": 396448541,
+      "src": "861164d4ccb4",
+      "ja": "違うよ。ふつうにおなかすいてるだけ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448542,
+      "src": "cf8e2114b0c2",
+      "ja": "狭すぎて、くぐれない。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448543,
+      "src": "32cb1487d62a",
+      "ja": "まあ、わたしにはね。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448565,
+      "src": "a26676e9cc7a",
+      "ja": "ここの人たちは、いきなり撃ってくるってこと。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448566,
+      "src": "3438bb99ed3a",
+      "ja": "どういう意味？",
+      "status": "Machine"
+    },
+    {
+      "id": 396448567,
+      "src": "8ad632c07f4b",
+      "ja": "人間なら、鐘を鳴らせ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448568,
+      "src": "4c08efb8273d",
+      "ja": "敵意がないなら、鐘を鳴らせ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448569,
+      "src": "5c9d5b3c83fc",
+      "ja": "何してんの？",
+      "status": "Machine"
+    },
+    {
+      "id": 396448619,
+      "src": "c0a6d2b0ed5f",
+      "ja": "ちゃんといるよ。噛まれてない。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448620,
+      "src": "dac13fbecd5a",
+      "ja": "倒したよ。ちゃんといる？",
+      "status": "Machine"
+    },
+    {
+      "id": 396448623,
+      "src": "d5a78b996fe6",
+      "ja": "毒",
+      "status": "Machine"
+    },
+    {
+      "id": 396448624,
+      "src": "b7ac4fb87ce1",
+      "ja": "水飲み器",
+      "status": "Machine"
+    },
+    {
+      "id": 396448625,
+      "src": "be176b0015c4",
+      "ja": "地図",
+      "status": "Machine"
+    },
+    {
+      "id": 396448629,
+      "src": "4a61315c0a9c",
+      "ja": "怪物の罠？",
+      "status": "Machine"
+    },
+    {
+      "id": 396448630,
+      "src": "2dba9a8763b1",
+      "ja": "缶詰",
+      "status": "Machine"
+    },
+    {
+      "id": 396448642,
+      "src": "330f62b120b7",
+      "ja": "ふうん。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448645,
+      "src": "f58eb69c4a45",
+      "ja": "あいつら、入ってこられないの？",
+      "status": "Machine"
+    },
+    {
+      "id": 396448646,
+      "src": "8108549c3a84",
+      "ja": "うん、入ってこられない。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448649,
+      "src": "8197b772ef9b",
+      "ja": "うーん、こじ開けられないか。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448652,
+      "src": "adb4594b7e14",
+      "ja": "出口は正面のドアだけ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448653,
+      "src": "7f2302c86d00",
+      "ja": "うーん。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448654,
+      "src": "7f2302c86d00",
+      "ja": "うーん。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448655,
+      "src": "cea6e64f126b",
+      "ja": "窓は全部、板でふさがってる。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448656,
+      "src": "7f2302c86d00",
+      "ja": "うーん。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448657,
+      "src": "427e402cdefe",
+      "ja": "あいつらがいたら、隠れられない。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448662,
+      "src": "6886f93e8db4",
+      "ja": "［夫婦を殺す］",
+      "status": "Machine"
+    },
+    {
+      "id": 396448663,
+      "src": "b954e8d07cbf",
+      "ja": "［AJを中に入れる］",
+      "status": "Machine"
+    },
+    {
+      "id": 396448666,
+      "src": "6400290e901b",
+      "ja": "怪物を殺そうよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448668,
+      "src": "e2e8c7ec95b0",
+      "ja": "もう人間じゃないんだから。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448669,
+      "src": "a0bc14651399",
+      "ja": "鍵を取ってくる。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448671,
+      "src": "b356a126e431",
+      "ja": "あっ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448674,
+      "src": "971ada323770",
+      "ja": "中、暗いよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448677,
+      "src": "1fe45daca238",
+      "ja": "AJ、ここは手を貸してほしい。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448682,
+      "src": "ba42553e3a21",
+      "ja": "中に食べ物があるか、確かめなきゃ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448683,
+      "src": "61fcdb8810ac",
+      "ja": "わかった。ぼく、勇気出せるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448691,
+      "src": "3e411b2fcfbf",
+      "ja": "あのドアを通る方法が、ほかにあるかも。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448692,
+      "src": "a58ddb2c76c3",
+      "ja": "頭を使おう。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448693,
+      "src": "e75e93714579",
+      "ja": "そのとおり。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448712,
+      "src": "d331f74c7e18",
+      "ja": "どうか、そっとしておいてください。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448715,
+      "src": "d0f773da0689",
+      "ja": "そうはいかないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448717,
+      "src": "dbc1c340350a",
+      "ja": "防犯ドアか。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448723,
+      "src": "7cde18ae32d9",
+      "ja": "毒か。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448724,
+      "src": "9a4988a7388e",
+      "ja": "あの人たち、諦めちゃったの？",
+      "status": "Machine"
+    },
+    {
+      "id": 396448725,
+      "src": "f96a23006ead",
+      "ja": "鍵、取る？",
+      "status": "Machine"
+    },
+    {
+      "id": 396448726,
+      "src": "5de3abd61d2a",
+      "ja": "周りを見てみよう。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448727,
+      "src": "e75e93714579",
+      "ja": "そのとおり。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448728,
+      "src": "a58ddb2c76c3",
+      "ja": "頭を使おう。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448729,
+      "src": "5de3abd61d2a",
+      "ja": "周りを見てみよう。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448731,
+      "src": "21b559c25951",
+      "ja": "何か見える？",
+      "status": "Machine"
+    },
+    {
+      "id": 396448732,
+      "src": "9409cc972ff9",
+      "ja": "どっちかなら、あそこを通れるかも……",
+      "status": "Machine"
+    },
+    {
+      "id": 396448733,
+      "src": "673960a73b11",
+      "ja": "入れるのは……あそこだけ？",
+      "status": "Machine"
+    },
+    {
+      "id": 396448734,
+      "src": "4691d757094e",
+      "ja": "でもね、前は人間だったんだよ。人間だったときに、そっとしておいてって頼んでたの。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448735,
+      "src": "2b717fce174d",
+      "ja": "鍵か、窓か。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448736,
+      "src": "4a242eefb64c",
+      "ja": "選べるのは、その二つ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448738,
+      "src": "48c8cd4ef420",
+      "ja": "じゃあ、どっちがいいの？",
+      "status": "Machine"
+    },
+    {
+      "id": 396448740,
+      "src": "9430bcd974a6",
+      "ja": "これは、わたしたちが望んだことです。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448744,
+      "src": "fd03661c9a17",
+      "ja": "最後の食事か。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448745,
+      "src": "2ca01fc2f1b9",
+      "ja": "いいもの食べたんだね。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448746,
+      "src": "197a9775ae0d",
+      "ja": "薬か。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448748,
+      "src": "2d91969f3b73",
+      "ja": "おなかすいてるよね。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448749,
+      "src": "55396bb2d733",
+      "ja": "わたしもだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448750,
+      "src": "53cc72bd22b1",
+      "ja": "何か見つけるから。約束する。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448782,
+      "src": "153186c788a2",
+      "ja": "それと、勇気を出してほしいの。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448783,
+      "src": "1cc54b42838c",
+      "ja": "あそこに？",
+      "status": "Machine"
+    },
+    {
+      "id": 396448784,
+      "src": "76982493a70b",
+      "ja": "罠が仕掛けてある！",
+      "status": "Machine"
+    },
+    {
+      "id": 396448785,
+      "src": "d6a6bda8ecf8",
+      "ja": "罠だ！",
+      "status": "Machine"
+    },
+    {
+      "id": 396448786,
+      "src": "47faffc7cb37",
+      "ja": "あっちには、ろくなものがない。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448787,
+      "src": "81f6e921756e",
+      "ja": "ここをもっと探さなきゃ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448788,
+      "src": "a9652ebbdec6",
+      "ja": "缶詰みたい。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448789,
+      "src": "4509c2a8edf1",
+      "ja": "まだ食べられるかも。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448790,
+      "src": "d8088e2fcd8c",
+      "ja": "これで、鍵のかかったドアが開きそう……",
+      "status": "Machine"
+    },
+    {
+      "id": 396448791,
+      "src": "debcdf38fe92",
+      "ja": "ここで、うまくやってたんだね。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448792,
+      "src": "579984755377",
+      "ja": "これだけあれば、何週間も食べていける。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448793,
+      "src": "813208a2a786",
+      "ja": "手作りだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448794,
+      "src": "85579d330ec4",
+      "ja": "でも、育てた物をいくらか蓄えてたかも。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448796,
+      "src": "d90a2d04be9f",
+      "ja": "外には、食べ物は見当たらなかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448797,
+      "src": "750066df0dd9",
+      "ja": "うーん、危険だね。",
+      "status": "Machine"
+    },
+    {
+      "id": 396448803,
+      "src": "16d1c9050a0b",
+      "ja": "テーブル",
+      "status": "Machine"
+    },
+    {
+      "id": 396448804,
+      "src": "d8da2c49df39",
+      "ja": "メモ",
+      "status": "Machine"
+    },
+    {
+      "id": 396448805,
+      "src": "99a52df3ff3d",
+      "ja": "鍵",
+      "status": "Machine"
+    },
+    {
+      "id": 396448807,
+      "src": "75e083e09ad8",
+      "ja": "クレム、見て！\u3000鍵だ！",
+      "status": "Machine"
+    },
+    {
+      "id": 396448808,
+      "src": "aab7a56b4a1e",
+      "ja": "鹿の頭蓋骨",
+      "status": "Machine"
+    },
+    {
+      "id": 396448809,
+      "src": "b034bbec53fc",
+      "ja": "ふうん。面白いね。",
+      "status": "Machine"
+    }
+  ]
+}

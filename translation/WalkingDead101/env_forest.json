@@ -1,0 +1,721 @@
+{
+  "schema": 1,
+  "set": "WalkingDead101",
+  "landb": "env_forest_english.landb",
+  "entries": [
+    {
+      "id": 308338693,
+      "src": "f72d04f671ae",
+      "ja": "うわっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308338694,
+      "src": "0644b3fad1ab",
+      "ja": "ぐっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308338695,
+      "src": "14722dcde58f",
+      "ja": "クソッ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308338697,
+      "src": "7f8d59257df4",
+      "ja": "おい！\u3000おい、お巡りさん！\u3000大丈夫か！？\u3000こっちは後ろで手錠をかけられたままなんだ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308338698,
+      "src": "cc8ea59eb394",
+      "ja": "お巡りさん！\u3000まずいな。車から投げ出されてはいないが……",
+      "status": "Machine"
+    },
+    {
+      "id": 308338699,
+      "src": "0e069ff0586d",
+      "ja": "動かないな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308338700,
+      "src": "242106bc29f0",
+      "ja": "お巡りさん？",
+      "status": "Machine"
+    },
+    {
+      "id": 308338701,
+      "src": "b5c8a3198e15",
+      "ja": "ちくしょう……",
+      "status": "Machine"
+    },
+    {
+      "id": 308338702,
+      "src": "543dad51f319",
+      "ja": "クソッ、脚が……",
+      "status": "Machine"
+    },
+    {
+      "id": 308338703,
+      "src": "e055c1024dfc",
+      "ja": "ぐあっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308338704,
+      "src": "8486418fa81d",
+      "ja": "うう……痛っ……クソ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308338705,
+      "src": "21b225529ca0",
+      "ja": "……喉が渇いた。",
+      "status": "Machine"
+    },
+    {
+      "id": 308338706,
+      "src": "273d8cc7dec2",
+      "ja": "何なんだ、一体！？",
+      "status": "Machine"
+    },
+    {
+      "id": 308338707,
+      "src": "4de20f0ad8aa",
+      "ja": "クソッ、お前は何なんだ！？",
+      "status": "Machine"
+    },
+    {
+      "id": 308338708,
+      "src": "49e6b96a38c9",
+      "ja": "どうしたんだ！？\u3000何があったんだ！？",
+      "status": "Machine"
+    },
+    {
+      "id": 308338709,
+      "src": "a6826f2ef480",
+      "ja": "{FearB}死んでるのか……？\u3000{angryC}おい！\u3000死んでるのか？",
+      "status": "Machine"
+    },
+    {
+      "id": 308338710,
+      "src": "75e0c22d1ebc",
+      "ja": "{fearB}肌がすっかり腐ってる……{SadC}それにクソみたいな臭いだ。{fearB}一体何なんだ、これは？",
+      "status": "Machine"
+    },
+    {
+      "id": 308338711,
+      "src": "c56569641be3",
+      "ja": "こいつが手錠の鍵を持ってるはずだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308338712,
+      "src": "b5efb5fcd2cc",
+      "ja": "あの鍵が要る。",
+      "status": "Machine"
+    },
+    {
+      "id": 308338713,
+      "src": "57e48acbefe8",
+      "ja": "あれが必要になるな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308338714,
+      "src": "813722e2045e",
+      "ja": "お巡りさん！\u3000その鍵が要るんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308338715,
+      "src": "7775eb66c605",
+      "ja": "手錠の鍵はあそこか。まったく、最高だな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308338716,
+      "src": "a9af63ed6db0",
+      "ja": "お巡りさん……俺たち、事故に遭ったんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308338717,
+      "src": "c2853889372d",
+      "ja": "グウウ……",
+      "status": "Machine"
+    },
+    {
+      "id": 308338718,
+      "src": "bbec61c3c24b",
+      "ja": "助けを呼んでくる。とにかく――",
+      "status": "Machine"
+    },
+    {
+      "id": 308338719,
+      "src": "7ff3336c631e",
+      "ja": "うわっ、クソッ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308338720,
+      "src": "c798ec2009e8",
+      "ja": "うっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308338721,
+      "src": "86c1cfe695c4",
+      "ja": "うわあっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308338722,
+      "src": "5cf1bde03611",
+      "ja": "{fearC}近寄るな！",
+      "status": "Machine"
+    },
+    {
+      "id": 308338723,
+      "src": "d1d43f88c024",
+      "ja": "{fearB}お前、一体何なんだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 308338724,
+      "src": "3f89d74486fd",
+      "ja": "{fearB}止まれ！\u3000{angryB}下がれ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308338725,
+      "src": "3feb30875508",
+      "ja": "ぐっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308338726,
+      "src": "4ebf6a7559b8",
+      "ja": "ふんっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308338727,
+      "src": "eb0296f42fde",
+      "ja": "うわっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308338728,
+      "src": "67585d9782ab",
+      "ja": "くっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308338729,
+      "src": "d6e5a02c28cb",
+      "ja": "うっ――ぐああああっ！！！",
+      "status": "Machine"
+    },
+    {
+      "id": 308338730,
+      "src": "deb625a88d7d",
+      "ja": "弾が入ってないみたいだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308338731,
+      "src": "cdaa0e17ad10",
+      "ja": "手錠を外せば、もっと楽に持てるんだが。",
+      "status": "Machine"
+    },
+    {
+      "id": 308338732,
+      "src": "dbb9fb4709bf",
+      "ja": "{normalD}警官のショットガンがあそこにある。",
+      "status": "Machine"
+    },
+    {
+      "id": 308338733,
+      "src": "a4068a7dd804",
+      "ja": "{sadA}なんで{angryA}あんなものが必要だったんだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 308338734,
+      "src": "1a41764d76e2",
+      "ja": "こんなこと、させないでくれ……",
+      "status": "Machine"
+    },
+    {
+      "id": 308338735,
+      "src": "df073707dcfb",
+      "ja": "……まいったな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308338737,
+      "src": "84a2bb8e1d7d",
+      "ja": "よせ、よせ……クソッ、離れろ……",
+      "status": "Machine"
+    },
+    {
+      "id": 308338738,
+      "src": "8ea977429456",
+      "ja": "ぐああああああっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308338739,
+      "src": "7100b758567c",
+      "ja": "ちくしょう！",
+      "status": "Machine"
+    },
+    {
+      "id": 308338740,
+      "src": "97e5827899b2",
+      "ja": "ああ、なんてこった……",
+      "status": "Machine"
+    },
+    {
+      "id": 308338741,
+      "src": "0b4c5c9a06ab",
+      "ja": "助けてくれ！\u3000誰か呼んできてくれ！\u3000じゅ、銃撃があったんだ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308338742,
+      "src": "fa4ee6693d26",
+      "ja": "{angryA}何だって銃なんか出してたんだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 308338743,
+      "src": "d7670ed1c352",
+      "ja": "{thinkingB}事故のときに{fearA}車から放り出されたのか？",
+      "status": "Machine"
+    },
+    {
+      "id": 308338744,
+      "src": "12bea8ef7627",
+      "ja": "あのフェンスを越えないと！",
+      "status": "Machine"
+    },
+    {
+      "id": 308338745,
+      "src": "88c0ba299113",
+      "ja": "こいつら、登ってこられないといいんだが……",
+      "status": "Machine"
+    },
+    {
+      "id": 308338746,
+      "src": "e6960d62abaa",
+      "ja": "{thinkingA}助けを呼びに行く前に、{sadA}この手錠を外したほうがいいな。",
+      "status": "Machine"
+    },
+    {
+      "id": 308338747,
+      "src": "25de973e328c",
+      "ja": "{angryA}鍵はたぶん、あの警官が持ったままだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308338748,
+      "src": "7da8cbfb0a3d",
+      "ja": "くっ……ちくしょう。",
+      "status": "Machine"
+    },
+    {
+      "id": 308338749,
+      "src": "120797537f48",
+      "ja": "この忌々しい手錠を外さないと。",
+      "status": "Machine"
+    },
+    {
+      "id": 308338750,
+      "src": "900ac1561cf3",
+      "ja": "あんなもの、二度と見たくない。",
+      "status": "Machine"
+    },
+    {
+      "id": 308338751,
+      "src": "85a17ed81655",
+      "ja": "急がないと。",
+      "status": "Machine"
+    },
+    {
+      "id": 308338752,
+      "src": "7f24d1bc493f",
+      "ja": "ぐあっ！\u3000ちくしょう！",
+      "status": "Machine"
+    },
+    {
+      "id": 308338753,
+      "src": "778cef5a8590",
+      "ja": "立て。立つんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308338754,
+      "src": "ea682588f8e1",
+      "ja": "クソッ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308338757,
+      "src": "4ebf6a7559b8",
+      "ja": "ふんっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308338758,
+      "src": "4ebf6a7559b8",
+      "ja": "ふんっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308338759,
+      "src": "4ebf6a7559b8",
+      "ja": "ふんっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308338760,
+      "src": "db8c3878cae7",
+      "ja": "あそこに車の破片が……俺の破片じゃなくてよかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 308338762,
+      "src": "a4321ab19d40",
+      "ja": "クソ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308338763,
+      "src": "5ddc7f05c4ce",
+      "ja": "お、お巡りさん……？",
+      "status": "Machine"
+    },
+    {
+      "id": 308338765,
+      "src": "3feb30875508",
+      "ja": "ぐっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308338766,
+      "src": "88ef6ce3cfaa",
+      "ja": "はあっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308338767,
+      "src": "3feb30875508",
+      "ja": "ぐっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308338768,
+      "src": "f2dbab19adef",
+      "ja": "まいったな、そこら中めちゃくちゃだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308338769,
+      "src": "bb85d77c1bbd",
+      "ja": "うっ、急だな。これじゃ道路まで登って助けを呼ぶのは無理だ。クソ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308338770,
+      "src": "19734a1b58ca",
+      "ja": "窓",
+      "status": "Machine"
+    },
+    {
+      "id": 308338771,
+      "src": "fb8f3c31ab70",
+      "ja": "警官",
+      "status": "Machine"
+    },
+    {
+      "id": 308338772,
+      "src": "f0d66a79c138",
+      "ja": "鍵",
+      "status": "Machine"
+    },
+    {
+      "id": 308338773,
+      "src": "050991792ba0",
+      "ja": "ショットガン",
+      "status": "Machine"
+    },
+    {
+      "id": 308338774,
+      "src": "2cdb02a26cfc",
+      "ja": "ショットガンの弾",
+      "status": "Machine"
+    },
+    {
+      "id": 308338775,
+      "src": "96c0727e4b12",
+      "ja": "フェンス",
+      "status": "Machine"
+    },
+    {
+      "id": 308338776,
+      "src": "6b8babfd4ed3",
+      "ja": "手錠",
+      "status": "Machine"
+    },
+    {
+      "id": 308338777,
+      "src": "c08dba183bda",
+      "ja": "残骸",
+      "status": "Machine"
+    },
+    {
+      "id": 308338778,
+      "src": "ba3f7a9c79a7",
+      "ja": "ガードレール",
+      "status": "Machine"
+    },
+    {
+      "id": 308338779,
+      "src": "370b1416608d",
+      "ja": "撃つ",
+      "status": "Machine"
+    },
+    {
+      "id": 308338780,
+      "src": "0e71303b4bba",
+      "ja": "見る",
+      "status": "Machine"
+    },
+    {
+      "id": 308338781,
+      "src": "f849c7e8387e",
+      "ja": "鍵を取る",
+      "status": "Machine"
+    },
+    {
+      "id": 308338782,
+      "src": "0e71303b4bba",
+      "ja": "見る",
+      "status": "Machine"
+    },
+    {
+      "id": 308338783,
+      "src": "f849c7e8387e",
+      "ja": "鍵を取る",
+      "status": "Machine"
+    },
+    {
+      "id": 308338784,
+      "src": "f849c7e8387e",
+      "ja": "鍵を取る",
+      "status": "Machine"
+    },
+    {
+      "id": 308338785,
+      "src": "370b1416608d",
+      "ja": "撃つ",
+      "status": "Machine"
+    },
+    {
+      "id": 308338786,
+      "src": "0e71303b4bba",
+      "ja": "見る",
+      "status": "Machine"
+    },
+    {
+      "id": 308338787,
+      "src": "8b862ba45dce",
+      "ja": "取る",
+      "status": "Machine"
+    },
+    {
+      "id": 308338788,
+      "src": "0e71303b4bba",
+      "ja": "見る",
+      "status": "Machine"
+    },
+    {
+      "id": 308338789,
+      "src": "98ca5f27d964",
+      "ja": "登る",
+      "status": "Machine"
+    },
+    {
+      "id": 308338790,
+      "src": "98ca5f27d964",
+      "ja": "登る",
+      "status": "Machine"
+    },
+    {
+      "id": 308338791,
+      "src": "37ca3cfb5d85",
+      "ja": "蹴る",
+      "status": "Machine"
+    },
+    {
+      "id": 308338792,
+      "src": "636c1b7c8341",
+      "ja": "這い出る",
+      "status": "Machine"
+    },
+    {
+      "id": 308338793,
+      "src": "0e71303b4bba",
+      "ja": "見る",
+      "status": "Machine"
+    },
+    {
+      "id": 308338794,
+      "src": "0e71303b4bba",
+      "ja": "見る",
+      "status": "Machine"
+    },
+    {
+      "id": 308338795,
+      "src": "4ac709aa58bc",
+      "ja": "鍵を開ける",
+      "status": "Machine"
+    },
+    {
+      "id": 308338796,
+      "src": "0e71303b4bba",
+      "ja": "見る",
+      "status": "Machine"
+    },
+    {
+      "id": 308338797,
+      "src": "0e71303b4bba",
+      "ja": "見る",
+      "status": "Machine"
+    },
+    {
+      "id": 308338798,
+      "src": "987da7150a9d",
+      "ja": "拾う",
+      "status": "Machine"
+    },
+    {
+      "id": 308338799,
+      "src": "0e71303b4bba",
+      "ja": "見る",
+      "status": "Machine"
+    },
+    {
+      "id": 308338800,
+      "src": "987da7150a9d",
+      "ja": "拾う",
+      "status": "Machine"
+    },
+    {
+      "id": 308338801,
+      "src": "0e71303b4bba",
+      "ja": "見る",
+      "status": "Machine"
+    },
+    {
+      "id": 308338802,
+      "src": "85a17ed81655",
+      "ja": "急がないと。",
+      "status": "Machine"
+    },
+    {
+      "id": 308338803,
+      "src": "7f24d1bc493f",
+      "ja": "ぐあっ！\u3000ちくしょう！",
+      "status": "Machine"
+    },
+    {
+      "id": 308338804,
+      "src": "778cef5a8590",
+      "ja": "立て。立つんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 308338805,
+      "src": "ea682588f8e1",
+      "ja": "クソッ！",
+      "status": "Machine"
+    },
+    {
+      "id": 308338806,
+      "src": "21f5358c1fd3",
+      "ja": "斜面",
+      "status": "Machine"
+    },
+    {
+      "id": 308338807,
+      "src": "6d11a9c22368",
+      "ja": "{sadB}あの窓から……這い出ないと……",
+      "status": "Machine"
+    },
+    {
+      "id": 308338808,
+      "src": "a0de5719f595",
+      "ja": "見る",
+      "status": "Machine"
+    },
+    {
+      "id": 308338809,
+      "src": "636c1b7c8341",
+      "ja": "這い出る",
+      "status": "Machine"
+    },
+    {
+      "id": 308338810,
+      "src": "a4faf37c1fc1",
+      "ja": "女の子",
+      "status": "Machine"
+    },
+    {
+      "id": 308338811,
+      "src": "0634bdd34f1b",
+      "ja": "呼びかける",
+      "status": "Machine"
+    },
+    {
+      "id": 308338812,
+      "src": "e6ea6bbb40dc",
+      "ja": "謎の人影",
+      "status": "Machine"
+    },
+    {
+      "id": 308338813,
+      "src": "0e71303b4bba",
+      "ja": "見る",
+      "status": "Machine"
+    },
+    {
+      "id": 308338814,
+      "src": "8b862ba45dce",
+      "ja": "取る",
+      "status": "Machine"
+    },
+    {
+      "id": 308338815,
+      "src": "8b862ba45dce",
+      "ja": "取る",
+      "status": "Machine"
+    },
+    {
+      "id": 308338816,
+      "src": "6d11a9c22368",
+      "ja": "{sadB}あの窓から……這い出ないと……",
+      "status": "Machine"
+    },
+    {
+      "id": 308338817,
+      "src": "49c266baaaa7",
+      "ja": "探る",
+      "status": "Machine"
+    }
+  ]
+}

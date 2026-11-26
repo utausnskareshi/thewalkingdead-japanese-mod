@@ -1,0 +1,613 @@
+{
+  "schema": 1,
+  "set": "WalkingDeadM102",
+  "landb": "env_shorelineapproachwoods_english.landb",
+  "entries": [
+    {
+      "id": 373731617,
+      "src": "4c847564e1de",
+      "ja": "伏せて！",
+      "status": "Machine"
+    },
+    {
+      "id": 373731622,
+      "src": "283ca4d2d27e",
+      "ja": "隠れて！",
+      "status": "Machine"
+    },
+    {
+      "id": 373731663,
+      "src": "74d46b52b3c4",
+      "ja": "首に回して。急いで！",
+      "status": "Machine"
+    },
+    {
+      "id": 373731774,
+      "src": "4c847564e1de",
+      "ja": "伏せろ！",
+      "status": "Machine"
+    },
+    {
+      "id": 373731944,
+      "src": "a8014f1b3930",
+      "ja": "押さえつけて。",
+      "status": "Machine"
+    },
+    {
+      "id": 373731955,
+      "src": "f651c025ea20",
+      "ja": "あとは歩くだけ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373731996,
+      "src": "858abb5ecb61",
+      "ja": "奴らにぶつからない限り、大丈夫。",
+      "status": "Machine"
+    },
+    {
+      "id": 373732002,
+      "src": "e4b188146266",
+      "ja": "誰かいる。",
+      "status": "Machine"
+    },
+    {
+      "id": 373732047,
+      "src": "e3da28993270",
+      "ja": "正気なの？",
+      "status": "Machine"
+    },
+    {
+      "id": 373732058,
+      "src": "12079d978310",
+      "ja": "だよね、あの化け物の中を歩いて抜けるわけにもいかないし。",
+      "status": "Machine"
+    },
+    {
+      "id": 373732059,
+      "src": "a71ce5611014",
+      "ja": "どうやってやるんだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 373732060,
+      "src": "739f65282af7",
+      "ja": "森に入ればまける。",
+      "status": "Machine"
+    },
+    {
+      "id": 373732077,
+      "src": "9698d7ad2385",
+      "ja": "ミショーン！",
+      "status": "Machine"
+    },
+    {
+      "id": 373732106,
+      "src": "47f84156ebd6",
+      "ja": "こんなことしてるなんて信じられない。",
+      "status": "Machine"
+    },
+    {
+      "id": 373732107,
+      "src": "185bb1a7df96",
+      "ja": "うまくいきっこない……",
+      "status": "Machine"
+    },
+    {
+      "id": 373732108,
+      "src": "cc4d60050d0c",
+      "ja": "すごい数……",
+      "status": "Machine"
+    },
+    {
+      "id": 373732109,
+      "src": "b3c5ad444b2e",
+      "ja": "うっ、この臭い……",
+      "status": "Machine"
+    },
+    {
+      "id": 373732111,
+      "src": "82506cf17ced",
+      "ja": "もうだめだ……",
+      "status": "Machine"
+    },
+    {
+      "id": 373732112,
+      "src": "ebaab34ee2f1",
+      "ja": "しーっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 373732113,
+      "src": "85f11885d1b0",
+      "ja": "静かに！",
+      "status": "Machine"
+    },
+    {
+      "id": 373732114,
+      "src": "7dd2139048c2",
+      "ja": "すごい。",
+      "status": "Machine"
+    },
+    {
+      "id": 373732116,
+      "src": "3654d3ed9cb7",
+      "ja": "こんなにたくさん……",
+      "status": "Machine"
+    },
+    {
+      "id": 373732118,
+      "src": "7c63071cdc74",
+      "ja": "この化け物のすぐそばを歩けるなんて、思ってもみなかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 373732120,
+      "src": "ebaab34ee2f1",
+      "ja": "しーっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 373732121,
+      "src": "85f11885d1b0",
+      "ja": "静かに！",
+      "status": "Machine"
+    },
+    {
+      "id": 373732123,
+      "src": "29f8ec4b6734",
+      "ja": "こんなことしてるなんて信じられない。",
+      "status": "Machine"
+    },
+    {
+      "id": 373732125,
+      "src": "db8e57a9a664",
+      "ja": "ノーマたちと距離を取って、ウォーカーが向こうを襲ってくれるのを祈るしかない。",
+      "status": "Machine"
+    },
+    {
+      "id": 373732128,
+      "src": "a71ce5611014",
+      "ja": "どうやるの？",
+      "status": "Machine"
+    },
+    {
+      "id": 373732134,
+      "src": "f8a7cd69be54",
+      "ja": "ちくしょう！",
+      "status": "Machine"
+    },
+    {
+      "id": 373732135,
+      "src": "a2b2af887e56",
+      "ja": "げっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 373732136,
+      "src": "3e104857d2d6",
+      "ja": "うえっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 373732137,
+      "src": "6950c871b901",
+      "ja": "うぐっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 373732138,
+      "src": "4c00aaf275e0",
+      "ja": "キモッ！",
+      "status": "Machine"
+    },
+    {
+      "id": 373732139,
+      "src": "17ced7f9f8c4",
+      "ja": "なんてこった！",
+      "status": "Machine"
+    },
+    {
+      "id": 373732168,
+      "src": "8b926704163b",
+      "ja": "奴らはどこだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 373732169,
+      "src": "07eb0db32c13",
+      "ja": "見えるか？",
+      "status": "Machine"
+    },
+    {
+      "id": 373732170,
+      "src": "0f51468a8d1c",
+      "ja": "クソッ、何も見えねえ！",
+      "status": "Machine"
+    },
+    {
+      "id": 373732171,
+      "src": "9bf9fcfa64bc",
+      "ja": "ウォーカーしか見えない！",
+      "status": "Machine"
+    },
+    {
+      "id": 373732172,
+      "src": "dcbb5e63c748",
+      "ja": "もう一発、信号弾を上げて！",
+      "status": "Machine"
+    },
+    {
+      "id": 373732173,
+      "src": "18b262353595",
+      "ja": "あそこ！\u3000違う……あっち！",
+      "status": "Machine"
+    },
+    {
+      "id": 373732174,
+      "src": "3fe2c32477a3",
+      "ja": "ちくしょう！",
+      "status": "Machine"
+    },
+    {
+      "id": 373732175,
+      "src": "06bfa6dde76e",
+      "ja": "なぎ倒せ！",
+      "status": "Machine"
+    },
+    {
+      "id": 373732176,
+      "src": "74b7075c3c58",
+      "ja": "クソったれのウォーカーども！",
+      "status": "Machine"
+    },
+    {
+      "id": 373732177,
+      "src": "6f8c03643685",
+      "ja": "こいつらを突っ切れ！",
+      "status": "Machine"
+    },
+    {
+      "id": 373732179,
+      "src": "bc2ad9eba446",
+      "ja": "止まるな！\u3000進め！",
+      "status": "Machine"
+    },
+    {
+      "id": 373732180,
+      "src": "b665123d17fc",
+      "ja": "あそこにいる！",
+      "status": "Machine"
+    },
+    {
+      "id": 373732181,
+      "src": "a6e9aea56cc6",
+      "ja": "捕まえて！",
+      "status": "Machine"
+    },
+    {
+      "id": 373732182,
+      "src": "b6bce62009f8",
+      "ja": "追って！",
+      "status": "Machine"
+    },
+    {
+      "id": 373732184,
+      "src": "e95c396138aa",
+      "ja": "行って！",
+      "status": "Machine"
+    },
+    {
+      "id": 373732185,
+      "src": "a5c8b9a4ac7e",
+      "ja": "離れないで。静かに。",
+      "status": "Machine"
+    },
+    {
+      "id": 373732213,
+      "src": "c77c444821c6",
+      "ja": "どうしよう、どうしよう、どうしよう……",
+      "status": "Machine"
+    },
+    {
+      "id": 373732231,
+      "src": "4a41df8e4aee",
+      "ja": "クソッ！",
+      "status": "Machine"
+    },
+    {
+      "id": 373732232,
+      "src": "f6c4861a086f",
+      "ja": "近すぎるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373732233,
+      "src": "1ef88da40c14",
+      "ja": "ゆっくり！",
+      "status": "Machine"
+    },
+    {
+      "id": 373732234,
+      "src": "9e5080899046",
+      "ja": "気をつけて！",
+      "status": "Machine"
+    },
+    {
+      "id": 373732272,
+      "src": "8d5cb5f2528e",
+      "ja": "おいおい、ミショーン。",
+      "status": "Machine"
+    },
+    {
+      "id": 373732273,
+      "src": "8955f53b9a35",
+      "ja": "あの化け物の中を歩いて抜けるわけにもいかないし。",
+      "status": "Machine"
+    },
+    {
+      "id": 373732304,
+      "src": "4c7b652bfdd5",
+      "ja": "{AngryC}あそこだ！\u3000{SternC}仕留めろ！",
+      "status": "Machine"
+    },
+    {
+      "id": 373732310,
+      "src": "9c8665eabd89",
+      "ja": "{FearB}ミショーン？",
+      "status": "Machine"
+    },
+    {
+      "id": 373732311,
+      "src": "270a15709ce3",
+      "ja": "{FearA}どうしたの？",
+      "status": "Machine"
+    },
+    {
+      "id": 373732312,
+      "src": "d57df1120fc5",
+      "ja": "{SurpriseC}何が{FearA}見えるの？",
+      "status": "Machine"
+    },
+    {
+      "id": 373732313,
+      "src": "f43203f65cbe",
+      "ja": "何か見えた気がした。",
+      "status": "Machine"
+    },
+    {
+      "id": 373732314,
+      "src": "c816728e887e",
+      "ja": "私の娘たちが。",
+      "status": "Machine"
+    },
+    {
+      "id": 373732315,
+      "src": "6442f1e78c85",
+      "ja": "何でもない。",
+      "status": "Machine"
+    },
+    {
+      "id": 373732316,
+      "src": "89232bbebd39",
+      "ja": "{ShockB}む、娘たちが……{FearA}い、今、{SadB}見えたんだ――",
+      "status": "Machine"
+    },
+    {
+      "id": 373732317,
+      "src": "0eb191c46b8f",
+      "ja": "{DisgustA}幻を{FearA}見てるんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373732319,
+      "src": "3ded984edd13",
+      "ja": "{ShockB}群れの中に{SternB}何か見えた{NeutralB}気がした。",
+      "status": "Machine"
+    },
+    {
+      "id": 373732320,
+      "src": "51fd807437de",
+      "ja": "{DisgustA}私には{FearA}ウォーカーしか見えないけど。",
+      "status": "Machine"
+    },
+    {
+      "id": 373732321,
+      "src": "52b5dc33e4b3",
+      "ja": "{AngryA}これより{FearB}ひどいものなんて{SadA}ないと思うけど。",
+      "status": "Machine"
+    },
+    {
+      "id": 373732322,
+      "src": "e6f8e21cc214",
+      "ja": "{WorryB}何でもない。",
+      "status": "Machine"
+    },
+    {
+      "id": 373732323,
+      "src": "ee59b0d0f70d",
+      "ja": "{SternC}このまま{SternA}進もう。",
+      "status": "Machine"
+    },
+    {
+      "id": 373732324,
+      "src": "99182dd5278a",
+      "ja": "{SurpriseC}ミショーン！",
+      "status": "Machine"
+    },
+    {
+      "id": 373732325,
+      "src": "79100f072770",
+      "ja": "{AngryB}進み続けなきゃ{FearA}だめだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373732326,
+      "src": "4206c7be5bc9",
+      "ja": "{SadA}忘れて。",
+      "status": "Machine"
+    },
+    {
+      "id": 373732327,
+      "src": "79650883d9bc",
+      "ja": "見てよ、この化け物の数。",
+      "status": "Machine"
+    },
+    {
+      "id": 373732328,
+      "src": "d8e06bd93fd2",
+      "ja": "何か月も前から、ウォーカーがどんどん増えてるんだ……",
+      "status": "Machine"
+    },
+    {
+      "id": 373732329,
+      "src": "28bad2e5b2d9",
+      "ja": "もうろくに狩りにも出られない……",
+      "status": "Machine"
+    },
+    {
+      "id": 373732330,
+      "src": "dcb7d9d8f2c6",
+      "ja": "このウォーカーの群れ、最近になってからなんだ。半年前はいなかった。もう塀の外にもろくに出られない。数が多すぎて。",
+      "status": "Machine"
+    },
+    {
+      "id": 373732331,
+      "src": "fa3b1fc71a68",
+      "ja": "なんてこった……",
+      "status": "Machine"
+    },
+    {
+      "id": 373732333,
+      "src": "9e8520bafa14",
+      "ja": "海の上じゃ、こんなにたくさんのウォーカーは見かけないな……",
+      "status": "Machine"
+    },
+    {
+      "id": 373732334,
+      "src": "6a193d5259e5",
+      "ja": "ミショーン。",
+      "status": "Machine"
+    },
+    {
+      "id": 373732335,
+      "src": "8a5f0040a41c",
+      "ja": "早く、ミショーン。",
+      "status": "Machine"
+    },
+    {
+      "id": 373732336,
+      "src": "b2c99c4ddad5",
+      "ja": "行ってってば。",
+      "status": "Machine"
+    },
+    {
+      "id": 373732337,
+      "src": "8fc6411ffc04",
+      "ja": "進んで。",
+      "status": "Machine"
+    },
+    {
+      "id": 373732339,
+      "src": "95ab65ddb94a",
+      "ja": "今がチャンスだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373732340,
+      "src": "3e619c36b172",
+      "ja": "おい、ミショーン。",
+      "status": "Machine"
+    },
+    {
+      "id": 373732341,
+      "src": "994819a2e63d",
+      "ja": "ほら、急げ。",
+      "status": "Machine"
+    },
+    {
+      "id": 373732342,
+      "src": "c27e6057fe4a",
+      "ja": "行こう。",
+      "status": "Machine"
+    },
+    {
+      "id": 373732343,
+      "src": "a8978605e116",
+      "ja": "道が開いた。",
+      "status": "Machine"
+    },
+    {
+      "id": 373732345,
+      "src": "554b835a7c1d",
+      "ja": "{AngryD}行って！",
+      "status": "Machine"
+    },
+    {
+      "id": 373732346,
+      "src": "dce032161084",
+      "ja": "{FearA}森の{AngryB}中へ！",
+      "status": "Machine"
+    },
+    {
+      "id": 373732352,
+      "src": "26c45d303a9f",
+      "ja": "いいから見てて。",
+      "status": "Machine"
+    },
+    {
+      "id": 373732353,
+      "src": "e307fb32db9d",
+      "ja": "う、うまくいくなんて信じられない！",
+      "status": "Machine"
+    },
+    {
+      "id": 373732354,
+      "src": "6b71462fdcc8",
+      "ja": "止まらないで！",
+      "status": "Machine"
+    },
+    {
+      "id": 373732355,
+      "src": "2bc5833f8910",
+      "ja": "急いで！",
+      "status": "Machine"
+    },
+    {
+      "id": 373732356,
+      "src": "c4f8f257afa7",
+      "ja": "何ぐずぐずしてんの？",
+      "status": "Machine"
+    },
+    {
+      "id": 373732357,
+      "src": "155f1336f0fe",
+      "ja": "もう少し……",
+      "status": "Machine"
+    },
+    {
+      "id": 373732358,
+      "src": "2e2469a6217a",
+      "ja": "とにかく進んで。",
+      "status": "Machine"
+    },
+    {
+      "id": 373732360,
+      "src": "b83dc77683fc",
+      "ja": "嘘……",
+      "status": "Machine"
+    },
+    {
+      "id": 373732362,
+      "src": "dd19ec70ed91",
+      "ja": "どうかしてる。",
+      "status": "Machine"
+    },
+    {
+      "id": 373732363,
+      "src": "0ec1f86a49ad",
+      "ja": "うまくいったんだから、それでいいでしょ。",
+      "status": "Machine"
+    }
+  ]
+}

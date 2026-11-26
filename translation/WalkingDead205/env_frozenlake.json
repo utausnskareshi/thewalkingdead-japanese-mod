@@ -1,0 +1,979 @@
+{
+  "schema": 1,
+  "set": "WalkingDead205",
+  "landb": "env_frozenlake_english.landb",
+  "entries": [
+    {
+      "id": 359055361,
+      "src": "a68d94a79baf",
+      "ja": "{AngryB}あとどれくらいだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 359055362,
+      "src": "aeb0b2ed276e",
+      "ja": "{SadA}近い。{AngryA}すごく近い。",
+      "status": "Machine"
+    },
+    {
+      "id": 359055363,
+      "src": "1d1bcf49ba09",
+      "ja": "{DisgustA}聞くたびに、そればっかりじゃねえか。",
+      "status": "Machine"
+    },
+    {
+      "id": 359055364,
+      "src": "92e71f7c8744",
+      "ja": "{AngryA}いいかげん、こう思えてきたぜ……",
+      "status": "Machine"
+    },
+    {
+      "id": 359055365,
+      "src": "5e1870507c1a",
+      "ja": "{AngryB}てめえの話は、でたらめだってな。",
+      "status": "Machine"
+    },
+    {
+      "id": 359055367,
+      "src": "7a88d92f4a6e",
+      "ja": "ケニー！",
+      "status": "Machine"
+    },
+    {
+      "id": 359055368,
+      "src": "f90a6b895874",
+      "ja": "ウォーカー！",
+      "status": "Machine"
+    },
+    {
+      "id": 359055372,
+      "src": "ac593dccee7e",
+      "ja": "{FearC}クソッ、何だ！？",
+      "status": "Machine"
+    },
+    {
+      "id": 359055373,
+      "src": "e8a53f6e0152",
+      "ja": "{FearC}ケニー！",
+      "status": "Machine"
+    },
+    {
+      "id": 359055374,
+      "src": "dbebd11be519",
+      "ja": "{FearC}うおおおっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 359055375,
+      "src": "8beba2386f39",
+      "ja": "{FearA}どっから湧いて出やがった、クソが。",
+      "status": "Machine"
+    },
+    {
+      "id": 359055376,
+      "src": "b24b22adf178",
+      "ja": "{FearA}危なかったな。",
+      "status": "Machine"
+    },
+    {
+      "id": 359055377,
+      "src": "786532238e15",
+      "ja": "{FearA}なんてこった。",
+      "status": "Machine"
+    },
+    {
+      "id": 359055378,
+      "src": "14657e7c0906",
+      "ja": "{AngryA}そうだね、さっさと行こう。いるかどうか、ここで確かめる気はないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359055379,
+      "src": "2a0711510ee2",
+      "ja": "{SadA}すごく近い。来て。",
+      "status": "Machine"
+    },
+    {
+      "id": 359055380,
+      "src": "5547c2cf7240",
+      "ja": "{FearA}すごい音だったね。{SadA}ほかにいなきゃいいけど。",
+      "status": "Machine"
+    },
+    {
+      "id": 359055381,
+      "src": "bfc59aa49d60",
+      "ja": "{AngryA}あのボロ家か？\u3000{AngryB}建てかけじゃねえか。",
+      "status": "Machine"
+    },
+    {
+      "id": 359055382,
+      "src": "585f014e06aa",
+      "ja": "{AngryA}目当ては物資だよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359055383,
+      "src": "bcfbbb689742",
+      "ja": "{FearA}お願い。来て。",
+      "status": "Machine"
+    },
+    {
+      "id": 359055384,
+      "src": "d5162dab013b",
+      "ja": "{SadA}あそこ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359055389,
+      "src": "e219bf6c1e28",
+      "ja": "{ThinkingA}ほんの何体かだ。大丈夫だろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359055390,
+      "src": "da80dead51bf",
+      "ja": "{FearA}とにかく、家まで行こう。",
+      "status": "Machine"
+    },
+    {
+      "id": 359055391,
+      "src": "830b29bb60a0",
+      "ja": "{AngryA}おい！\u3000{AngryB}離れるんじゃねえ！",
+      "status": "Machine"
+    },
+    {
+      "id": 359055392,
+      "src": "090adbbe9b2a",
+      "ja": "{AngryC}おい！",
+      "status": "Machine"
+    },
+    {
+      "id": 359055399,
+      "src": "0902768ff71e",
+      "ja": "{AngryB}ゆっくり行けっつってんだろ！",
+      "status": "Machine"
+    },
+    {
+      "id": 359055419,
+      "src": "e50557a0e39c",
+      "ja": "{AngryA}クレム、{FearA}戻ってルークを助けてあげて。あんたは軽いから。あんたならできる。",
+      "status": "Machine"
+    },
+    {
+      "id": 359055420,
+      "src": "dacc69028d44",
+      "ja": "{FearC}後ろ！",
+      "status": "Machine"
+    },
+    {
+      "id": 359055421,
+      "src": "7c3723eb0db1",
+      "ja": "{FearC}ケニー！\u3000危ない！",
+      "status": "Machine"
+    },
+    {
+      "id": 359055422,
+      "src": "25d027d7628c",
+      "ja": "{FearC}危ない！\u3000ウォーカーがいる！",
+      "status": "Machine"
+    },
+    {
+      "id": 359055423,
+      "src": "12eaf9503ae8",
+      "ja": "{SadA}もう、そんなに遠くないはずだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359055428,
+      "src": "04983a2d0452",
+      "ja": "{ThinkingA}後ろにウォーカーが何体かいる。",
+      "status": "Machine"
+    },
+    {
+      "id": 359055429,
+      "src": "faf15b7f8bba",
+      "ja": "{ThinkingA}私もそう思ってた……けど、こいつにそう言われると、{ThinkingB}自信がなくなってきた。",
+      "status": "Machine"
+    },
+    {
+      "id": 359055430,
+      "src": "4b0e811e1100",
+      "ja": "{ThinkingA}誰もいないみたい。",
+      "status": "Machine"
+    },
+    {
+      "id": 359055431,
+      "src": "93877a6f4ef2",
+      "ja": "{SadA}うん。",
+      "status": "Machine"
+    },
+    {
+      "id": 359055432,
+      "src": "e8b3da414a64",
+      "ja": "{ThinkingA}もし誰かいやがったら、{AngryB}この小僧が後悔することになるぜ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359055434,
+      "src": "e67938abe637",
+      "ja": "{ThinkingA}誰もいない。",
+      "status": "Machine"
+    },
+    {
+      "id": 359055439,
+      "src": "de207f907f91",
+      "ja": "{ThinkingA}ほかに道はないの？\u3000{SadA}湖を渡らなきゃだめ？",
+      "status": "Machine"
+    },
+    {
+      "id": 359055440,
+      "src": "0a17bcd1778b",
+      "ja": "{AngryA}木立に沿っていけばよかったんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359055441,
+      "src": "f8c3ec7ce0b1",
+      "ja": "{AngryA}二つの{ThinkingA}……何とかの間の{AngryA}最短距離は、直線なんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359055442,
+      "src": "d8d7cba77c92",
+      "ja": "{ThinkingA}遠くないよ。周りに気をつけてればいい。",
+      "status": "Machine"
+    },
+    {
+      "id": 359055443,
+      "src": "651db3adc0d3",
+      "ja": "{ThinkingA}固まらないほうがいいかも。重さがかかりすぎるとまずいから。",
+      "status": "Machine"
+    },
+    {
+      "id": 359055444,
+      "src": "59701cffbd45",
+      "ja": "{ThinkingA}この子の言うとおりだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359055463,
+      "src": "252f75e4facd",
+      "ja": "{AngryC}戻ってこい、このクソ野郎！",
+      "status": "Machine"
+    },
+    {
+      "id": 359055464,
+      "src": "911b96592c6c",
+      "ja": "{AngryB}ちょっと、ケニー！",
+      "status": "Machine"
+    },
+    {
+      "id": 359055468,
+      "src": "c5db98d0a2ed",
+      "ja": "{AngryC}てめえなんか溺れちまえばいいんだ、クソ野郎が。",
+      "status": "Machine"
+    },
+    {
+      "id": 359055472,
+      "src": "5b6ba12318c3",
+      "ja": "{AngryB}だめだ！\u3000{FearB}お前まで落ちるぞ！",
+      "status": "Machine"
+    },
+    {
+      "id": 359055473,
+      "src": "0d455de7da92",
+      "ja": "{FearB}あんたが助けなきゃ！",
+      "status": "Machine"
+    },
+    {
+      "id": 359055474,
+      "src": "8e0abeec517b",
+      "ja": "{FearB}クレム、{AngryA}行って！\u3000{FearA}助けてあげて！",
+      "status": "Machine"
+    },
+    {
+      "id": 359055475,
+      "src": "7b9ed947f9ed",
+      "ja": "{FearB}クレム、あんたならたどり着ける。{FearC}でも、行かなきゃ！\u3000{AngryA}今すぐ！",
+      "status": "Machine"
+    },
+    {
+      "id": 359055476,
+      "src": "fc6d56a62242",
+      "ja": "{FearC}あの子まで落ちちまう！\u3000{AngryB}やめろ、クレム！\u3000{AngryC}どうかしてんのか！？",
+      "status": "Machine"
+    },
+    {
+      "id": 359055477,
+      "src": "a7fe4b336784",
+      "ja": "{FearB}だめだ、クレム！\u3000{FearC}危なすぎる。もう少し時間があれば、何とかなるんだ！",
+      "status": "Machine"
+    },
+    {
+      "id": 359055478,
+      "src": "58becbe2a7be",
+      "ja": "{AngryB}みんな、早く動け！",
+      "status": "Machine"
+    },
+    {
+      "id": 359055479,
+      "src": "afc6632e1e41",
+      "ja": "クレム……",
+      "status": "Machine"
+    },
+    {
+      "id": 359055483,
+      "src": "31cbd9802cbc",
+      "ja": "{AngryC}クレメンタイン、やめろ！",
+      "status": "Machine"
+    },
+    {
+      "id": 359055484,
+      "src": "6c2801e93db4",
+      "ja": "だめだ！\u3000だめだ、重すぎる……重すぎるんだ。戻れ！\u3000二人とも死んじまうぞ。止まれ！",
+      "status": "Machine"
+    },
+    {
+      "id": 359055489,
+      "src": "643618ef927d",
+      "ja": "{FearC}クソッ。クソッ。クソッ。クソッ。クソッ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359055495,
+      "src": "679c103c19a9",
+      "ja": "{PainA}ううう……ルー……",
+      "status": "Machine"
+    },
+    {
+      "id": 359055507,
+      "src": "365d8ea64101",
+      "ja": "{FearB}しっかり！\u3000つかまえたよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 359055512,
+      "src": "91a54c09a2d4",
+      "ja": "うるさい！\u3000黙れってんだよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 359055517,
+      "src": "db3638d5ff76",
+      "ja": "あたしが助けるから！",
+      "status": "Machine"
+    },
+    {
+      "id": 359055545,
+      "src": "01bee36be060",
+      "ja": "{FearB}こっちに来るな。",
+      "status": "Machine"
+    },
+    {
+      "id": 359055546,
+      "src": "dafaac9284f9",
+      "ja": "{AngryB}止まれ。{FearB}止まれ！",
+      "status": "Machine"
+    },
+    {
+      "id": 359055547,
+      "src": "3ffe5ff3cbc3",
+      "ja": "{FearB}ほら、しっかり……しっかりして、大丈夫だから。",
+      "status": "Machine"
+    },
+    {
+      "id": 359055548,
+      "src": "6107d47ea5c7",
+      "ja": "{FearB}大丈夫、つかまえた。{FearC}つかまえたよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 359055549,
+      "src": "3a5597a386a0",
+      "ja": "{FearC}ああ、クソッ、この子、凍え死んじまう！",
+      "status": "Machine"
+    },
+    {
+      "id": 359055550,
+      "src": "ab033c465489",
+      "ja": "{AngryD}急いで！\u3000家へ運ぶんだ、{AngryB}火を起こさないと！",
+      "status": "Machine"
+    },
+    {
+      "id": 359055551,
+      "src": "69ca1465da6d",
+      "ja": "{ThinkingA}これで面倒が二つ減った。",
+      "status": "Machine"
+    },
+    {
+      "id": 359055552,
+      "src": "518bfb3bc0b7",
+      "ja": "{FearA}間を空けて歩けば、大丈夫だよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359055553,
+      "src": "1bcade54063e",
+      "ja": "{SurpriseA}クソッ。{FearB}あいつ、殺しちまうぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359055554,
+      "src": "abd55a00dee0",
+      "ja": "{AngryC}クソったれが。",
+      "status": "Machine"
+    },
+    {
+      "id": 359055555,
+      "src": "39aa974cad8f",
+      "ja": "{SurpriseA}ちくしょう。",
+      "status": "Machine"
+    },
+    {
+      "id": 359055556,
+      "src": "4553b141df2a",
+      "ja": "{FearA}本当に大丈夫か？",
+      "status": "Machine"
+    },
+    {
+      "id": 359055557,
+      "src": "9ef2c76e1b3d",
+      "ja": "{ThinkingA}ああ、ああ、平気だ。へばってきたら言うよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359055558,
+      "src": "3721854321d3",
+      "ja": "わかった、そうしてくれ。遠慮すんなよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359055559,
+      "src": "edc702ee28ac",
+      "ja": "{SadA}食べ物があるなら、見た目なんてどうでもいいでしょ？",
+      "status": "Machine"
+    },
+    {
+      "id": 359055560,
+      "src": "d0bb0b6857a4",
+      "ja": "{AngryA}起きたら雪に数センチ埋もれてた、なんてことになりゃ、そうも言ってられねえぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359055561,
+      "src": "a3721ba79b26",
+      "ja": "{SadA}正直、座れる場所がありゃそれでいい。",
+      "status": "Machine"
+    },
+    {
+      "id": 359055562,
+      "src": "dead318fc2b4",
+      "ja": "{AngryB}家じゃなくてね。",
+      "status": "Machine"
+    },
+    {
+      "id": 359055563,
+      "src": "727aab391623",
+      "ja": "{SadA}暖かい。暖炉、ある。すごく暖かい。",
+      "status": "Machine"
+    },
+    {
+      "id": 359055564,
+      "src": "20813dd926f7",
+      "ja": "{ThinkingA}このまま歩いて渡るのか？",
+      "status": "Machine"
+    },
+    {
+      "id": 359055567,
+      "src": "463e217d5b9d",
+      "ja": "{ThinkingA}回り道があるかもしれないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359055568,
+      "src": "3c1ef04a40a1",
+      "ja": "{ThinkingA}僕、先に行く。{HappyA}僕、前、歩ける。",
+      "status": "Machine"
+    },
+    {
+      "id": 359055569,
+      "src": "5d8878026f4c",
+      "ja": "{AngryA}アメリカ語でしゃべれ、クソ野郎。",
+      "status": "Machine"
+    },
+    {
+      "id": 359055570,
+      "src": "f658ef371621",
+      "ja": "{ThinkingA}\\\u003Cロシア語\\\u003E",
+      "status": "Machine"
+    },
+    {
+      "id": 359055571,
+      "src": "281cd581c15a",
+      "ja": "{AngryA}氷なのは見りゃわかる。それが問題なんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359055572,
+      "src": "f1be86faf04e",
+      "ja": "{ThinkingA}大丈夫。{HappyA}歩ける。{ThinkingA}氷。",
+      "status": "Machine"
+    },
+    {
+      "id": 359055573,
+      "src": "3a7326c8d8d7",
+      "ja": "{ThinkingA}大丈夫だって言ってるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359055574,
+      "src": "f6d75e836fde",
+      "ja": "{AngryA}だめだ、クレム。{SadA}そいつはまずい。",
+      "status": "Machine"
+    },
+    {
+      "id": 359055575,
+      "src": "4c1d6266b479",
+      "ja": "{ThinkingA}走って渡っちゃったほうがいいかも。",
+      "status": "Machine"
+    },
+    {
+      "id": 359055576,
+      "src": "d672ade18a63",
+      "ja": "{ThinkingA}間隔を空けよう。念のためにね。",
+      "status": "Machine"
+    },
+    {
+      "id": 359055577,
+      "src": "9974f9e6d870",
+      "ja": "{ThinkingA}ああ、そうだな。それに今の俺じゃ、{SadA}あんまり速く走れそうにねえ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359055578,
+      "src": "4b0da3b605bd",
+      "ja": "{ThinkingA}うん。急ぐことないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359055579,
+      "src": "7d0b5ebf1014",
+      "ja": "{ThinkingA}すごくゆっくり行けば、たぶん大丈夫だよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359055582,
+      "src": "97b98ddc257e",
+      "ja": "{AngryA}かかる重さは軽いほどいい。",
+      "status": "Machine"
+    },
+    {
+      "id": 359055586,
+      "src": "0c6e5fa2c16f",
+      "ja": "{HappyA}大丈夫。",
+      "status": "Machine"
+    },
+    {
+      "id": 359055587,
+      "src": "d976d467633a",
+      "ja": "{AngryA}ロシア野郎を先に行かせろよ……{AngryB}そんなに自信があるんならな。",
+      "status": "Machine"
+    },
+    {
+      "id": 359055588,
+      "src": "e4a311f56bb7",
+      "ja": "走らないで！",
+      "status": "Machine"
+    },
+    {
+      "id": 359055589,
+      "src": "6eff39edaf4c",
+      "ja": "{FearB}だめ！\u3000{AngryB}ケニー！\u3000{FearB}走らないで！",
+      "status": "Machine"
+    },
+    {
+      "id": 359055590,
+      "src": "a05232c7e57e",
+      "ja": "{AngryB}アルヴォを止めて、ケニー！",
+      "status": "Machine"
+    },
+    {
+      "id": 359055591,
+      "src": "fcb990137435",
+      "ja": "{FearB}だめ！\u3000{AngryB}ケニー！\u3000{FearB}ひどいことしないで！",
+      "status": "Machine"
+    },
+    {
+      "id": 359055592,
+      "src": "d47b9abdc612",
+      "ja": "{HappyA}俺たちは大丈夫だ。{ThinkingA}心配すんな。",
+      "status": "Machine"
+    },
+    {
+      "id": 359055593,
+      "src": "2ff087eba47c",
+      "ja": "{ThinkingA}まあ、あの二人は渡りきったね。",
+      "status": "Machine"
+    },
+    {
+      "id": 359055595,
+      "src": "ef22d5affccb",
+      "ja": "聞いてくれ……",
+      "status": "Machine"
+    },
+    {
+      "id": 359055596,
+      "src": "05fd5a636b6a",
+      "ja": "頼む、止まってくれ……",
+      "status": "Machine"
+    },
+    {
+      "id": 359055598,
+      "src": "5634e48c7cbb",
+      "ja": "自分で何とかする……",
+      "status": "Machine"
+    },
+    {
+      "id": 359055605,
+      "src": "9f0fd000c59a",
+      "ja": "戻るんだ。頼む……頼むから、戻ってくれ……",
+      "status": "Machine"
+    },
+    {
+      "id": 359055606,
+      "src": "dc84b87760f5",
+      "ja": "つかまえた。",
+      "status": "Machine"
+    },
+    {
+      "id": 359055607,
+      "src": "b8f0fe6574d9",
+      "ja": "ほら。",
+      "status": "Machine"
+    },
+    {
+      "id": 359055608,
+      "src": "88568786ab56",
+      "ja": "{FearB}つかまえた。",
+      "status": "Machine"
+    },
+    {
+      "id": 359055609,
+      "src": "f2fbe100cf86",
+      "ja": "{FearA}きっと大丈夫だよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359055610,
+      "src": "872e67ebb2ae",
+      "ja": "つかまえた！",
+      "status": "Machine"
+    },
+    {
+      "id": 359055611,
+      "src": "3e853f2113ae",
+      "ja": "もう、あんたにできることはない。",
+      "status": "Machine"
+    },
+    {
+      "id": 359055612,
+      "src": "be5b6042d3f0",
+      "ja": "しっかりつかまって！",
+      "status": "Machine"
+    },
+    {
+      "id": 359055613,
+      "src": "50f3b86027be",
+      "ja": "誰か、手を貸して！\u3000この子を！",
+      "status": "Machine"
+    },
+    {
+      "id": 359055614,
+      "src": "1c1863f82fb5",
+      "ja": "だめ！\u3000だめ！\u3000だめ！\u3000だめ！\u3000だめ！\u3000だめ！\u3000だめ！",
+      "status": "Machine"
+    },
+    {
+      "id": 359055615,
+      "src": "4e94caefc97b",
+      "ja": "もう手遅れだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359055616,
+      "src": "f065f285fbdb",
+      "ja": "この子を温めないと！",
+      "status": "Machine"
+    },
+    {
+      "id": 359055617,
+      "src": "8f182b4d98a7",
+      "ja": "［ルークを助けに行く］",
+      "status": "Machine"
+    },
+    {
+      "id": 359055618,
+      "src": "bf2a4f1722c2",
+      "ja": "［ルークを援護する］",
+      "status": "Machine"
+    },
+    {
+      "id": 359055619,
+      "src": "b866ab3c8884",
+      "ja": "{FearA}本当に大丈夫？",
+      "status": "Machine"
+    },
+    {
+      "id": 359055620,
+      "src": "1044424f500d",
+      "ja": "{FearB}よし、何とかなる。{ThinkingA}大丈夫だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359055621,
+      "src": "190d6fe9f0d8",
+      "ja": "{FearA}二人じゃ氷がもたねえ。{ThinkingA}俺は……俺は、気をつけりゃいいだけだ。{SurpriseC}",
+      "status": "Machine"
+    },
+    {
+      "id": 359055622,
+      "src": "d88c6fd6a347",
+      "ja": "{FearB}ウォーカーが来てるんだよ。{FearA}手伝わせて。",
+      "status": "Machine"
+    },
+    {
+      "id": 359055623,
+      "src": "5d23888152bf",
+      "ja": "{FearA}ああ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359055624,
+      "src": "54f05e61d37a",
+      "ja": "そこから出て！",
+      "status": "Machine"
+    },
+    {
+      "id": 359055625,
+      "src": "3188537b440c",
+      "ja": "ウォーカーがすぐそこまで来てる！",
+      "status": "Machine"
+    },
+    {
+      "id": 359055626,
+      "src": "61f7d5410c3c",
+      "ja": "{FearC}ルーク、だめ！",
+      "status": "Machine"
+    },
+    {
+      "id": 359055627,
+      "src": "1003817cf6c1",
+      "ja": "{FearB}自分で這い上がりゃいいだけだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359055628,
+      "src": "f0ac56a3b84d",
+      "ja": "{FearA}大丈夫だ。{ThinkingA}大丈夫。",
+      "status": "Machine"
+    },
+    {
+      "id": 359055629,
+      "src": "cc471706cdcf",
+      "ja": "{FearC}大丈夫じゃないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359055630,
+      "src": "5ad23893ae72",
+      "ja": "助けが要るよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 359055631,
+      "src": "bfa2f57503bc",
+      "ja": "{FearC}早くそこから出て、ルーク！",
+      "status": "Machine"
+    },
+    {
+      "id": 359055632,
+      "src": "1f06894c2cf2",
+      "ja": "{FearB}ああ、クレム。{AngryB}今やってる。",
+      "status": "Machine"
+    },
+    {
+      "id": 359055633,
+      "src": "7f699c82b7f8",
+      "ja": "{FearB}ウォーカーがすぐそこまで来てる！\u3000{FearC}急いで！",
+      "status": "Machine"
+    },
+    {
+      "id": 359055634,
+      "src": "7ab3afeaefce",
+      "ja": "{FearB}ああ、わかってる。{FearC}焦らせんなよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359055635,
+      "src": "ef6d7db12aa2",
+      "ja": "{fearC}助けが要るよ、ルーク！",
+      "status": "Machine"
+    },
+    {
+      "id": 359055636,
+      "src": "5abf861612bf",
+      "ja": "{FearB}氷が薄すぎる。{ThinkingA}自分で何とかする。",
+      "status": "Machine"
+    },
+    {
+      "id": 359055637,
+      "src": "7eb440b48c49",
+      "ja": "{AngryC}この子にそんなこと言うな！\u3000{FearA}クレム！\u3000俺を見ろ。{ThinkingA}銃を抜いて、ウォーカーどもを撃つんだ、いいな？\u3000{FearB}少しだけ時間をくれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359055638,
+      "src": "04d9aa0921ce",
+      "ja": "{AngryB}だめだ、クレム、よせ！",
+      "status": "Machine"
+    },
+    {
+      "id": 359055639,
+      "src": "eeb74d42abdf",
+      "ja": "{FearA}助かる。ありがとな。{ThinkingA}すぐ出る、だから……{FearA}そのまま撃ち続けてくれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359055640,
+      "src": "77c1154f9ad1",
+      "ja": "{FearB}俺……脚が。脚が……{SadB}ちょっとだけ、休ませてくれ……",
+      "status": "Machine"
+    },
+    {
+      "id": 359055641,
+      "src": "a2ac37f7a6fe",
+      "ja": "{FearC}このままじゃ無理だよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 359055642,
+      "src": "eadd5ffdab4e",
+      "ja": "{AngryC}ちくしょう。",
+      "status": "Machine"
+    },
+    {
+      "id": 359055646,
+      "src": "5da28805646c",
+      "ja": "援護して、クレム！",
+      "status": "Machine"
+    },
+    {
+      "id": 359055647,
+      "src": "c0128467172b",
+      "ja": "奴らを近づけないで、クレム！",
+      "status": "Machine"
+    },
+    {
+      "id": 359055660,
+      "src": "0ac63fc89cb3",
+      "ja": "みんな、急げ！",
+      "status": "Machine"
+    },
+    {
+      "id": 359055661,
+      "src": "3bc951166564",
+      "ja": "気をつけろ！",
+      "status": "Machine"
+    },
+    {
+      "id": 359055662,
+      "src": "9428cd6977f8",
+      "ja": "いけるぞ！",
+      "status": "Machine"
+    },
+    {
+      "id": 359055663,
+      "src": "e19d78a00e9f",
+      "ja": "ルーク！",
+      "status": "Machine"
+    },
+    {
+      "id": 359055664,
+      "src": "b898fa4e605c",
+      "ja": "クレメンタイン！",
+      "status": "Machine"
+    },
+    {
+      "id": 359055665,
+      "src": "1cb04836c807",
+      "ja": "ボニー！",
+      "status": "Machine"
+    },
+    {
+      "id": 359055666,
+      "src": "d562ea2508ec",
+      "ja": "だめだ！",
+      "status": "Machine"
+    },
+    {
+      "id": 359055667,
+      "src": "e33c14b26dcd",
+      "ja": "だめだ！\u3000だめだ！\u3000だめだ！",
+      "status": "Machine"
+    },
+    {
+      "id": 359055668,
+      "src": "fe699c1892b7",
+      "ja": "食べ物があるなら……",
+      "status": "Machine"
+    },
+    {
+      "id": 359055669,
+      "src": "09e0d43db467",
+      "ja": "ほかに道はないの？",
+      "status": "Machine"
+    },
+    {
+      "id": 359055670,
+      "src": "9ef66e5c20fc",
+      "ja": "{ThinkingA}見当たらねえな。",
+      "status": "Machine"
+    },
+    {
+      "id": 359055671,
+      "src": "89095198d59d",
+      "ja": "ゆっくり行こう。",
+      "status": "Machine"
+    },
+    {
+      "id": 359055672,
+      "src": "d74eec907bf7",
+      "ja": "固まらないで。",
+      "status": "Machine"
+    },
+    {
+      "id": 359055673,
+      "src": "7ddda5589c0e",
+      "ja": "ひどいことしないで！",
+      "status": "Machine"
+    },
+    {
+      "id": 359055674,
+      "src": "2a1a6355ed7e",
+      "ja": "氷",
+      "status": "Machine"
+    },
+    {
+      "id": 359055679,
+      "src": "9a18ffa420cc",
+      "ja": "このままじゃ死んじゃうよ、クレム！",
+      "status": "Machine"
+    },
+    {
+      "id": 359055686,
+      "src": "8192315f27a4",
+      "ja": "ルーク！",
+      "status": "Machine"
+    }
+  ]
+}

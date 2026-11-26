@@ -1,0 +1,751 @@
+{
+  "schema": 1,
+  "set": "WalkingDead106",
+  "landb": "env_truckstopch5_english.landb",
+  "entries": [
+    {
+      "id": 354471962,
+      "src": "e1772a8b3092",
+      "ja": "{AngryC}クソッ！\u3000{AngryB}行こう、ローマンを探さなきゃ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354471963,
+      "src": "60f3034b6118",
+      "ja": "{FearB}なんてこと！",
+      "status": "Machine"
+    },
+    {
+      "id": 354471964,
+      "src": "b76884b15b7c",
+      "ja": "{AngryB}こっちに来い！\u3000{AngryC}みんなだ！",
+      "status": "Machine"
+    },
+    {
+      "id": 354471965,
+      "src": "c0e42c0d2207",
+      "ja": "{FearB}ひどい。{AngryB}何をしたの？",
+      "status": "Machine"
+    },
+    {
+      "id": 354471966,
+      "src": "7e6d5d16e586",
+      "ja": "{AngryA}俺は目隠しをして、手首を縛っただけだ。{AngryB}殴ったのは別の奴だ。{AngryA}切り傷もあざも、最初からあった。",
+      "status": "Machine"
+    },
+    {
+      "id": 354471967,
+      "src": "f068470adc9f",
+      "ja": "{AngryA}物資を盗もうとして、番犬に捕まったんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354471968,
+      "src": "3c282d42a8d4",
+      "ja": "{ThinkingA}この人、誰なの？",
+      "status": "Machine"
+    },
+    {
+      "id": 354471969,
+      "src": "1ef321c5af68",
+      "ja": "{NormalC}さっぱり{NormalB}わからん。{AngryA}英語は話せないらしい。",
+      "status": "Machine"
+    },
+    {
+      "id": 354471970,
+      "src": "6538e16ca225",
+      "ja": "{FearA}何を盗ったの？",
+      "status": "Machine"
+    },
+    {
+      "id": 354471971,
+      "src": "b407a1239e0c",
+      "ja": "{FearA}食料。{FearB}薬。{NormalA}手当たり次第だ……",
+      "status": "Machine"
+    },
+    {
+      "id": 354471972,
+      "src": "118ceddaad9e",
+      "ja": "{NormalB}いつものものだ。{AngryA}それ以上は何も聞き出せなかった。{NormalC}英語は話せないらしい。",
+      "status": "Machine"
+    },
+    {
+      "id": 354471973,
+      "src": "892619383ce9",
+      "ja": "{FearA}誰か襲われた？",
+      "status": "Machine"
+    },
+    {
+      "id": 354471974,
+      "src": "bd30d7ec4c90",
+      "ja": "{NormalA}いや、{NormalB}ありがたいことにな。",
+      "status": "Machine"
+    },
+    {
+      "id": 354471975,
+      "src": "623ef01fba00",
+      "ja": "{FearA}こいつ、誰？",
+      "status": "Machine"
+    },
+    {
+      "id": 354471976,
+      "src": "4063fd0ffda6",
+      "ja": "{NormalB}わからん。{AngryB}それに、英語は話せないらしい。",
+      "status": "Machine"
+    },
+    {
+      "id": 354471977,
+      "src": "0cf83bbc6017",
+      "ja": "{AngryC}こうもあっさり忍び込まれるとはな。",
+      "status": "Machine"
+    },
+    {
+      "id": 354471978,
+      "src": "1816304a3623",
+      "ja": "{AngryC}ここ二、三週間で、侵入されたのはこれで二度目だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354471979,
+      "src": "1a153a85a143",
+      "ja": "{FearA}でも、仲間がいたらどうするの？\u3000{AngryA}偵察に来てたのかもしれないのよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 354471980,
+      "src": "5fb2a99a340a",
+      "ja": "{SadA}なあ、外で{SadB}生き延びるのがどれだけ大変か、みんな知ってるだろう。{FearB}こいつは食べ物を探しに来ただけだ。{NormalA}少し分けてやって、{NormalB}送り出してやろう。",
+      "status": "Machine"
+    },
+    {
+      "id": 354471981,
+      "src": "7479d9f14eb8",
+      "ja": "{SurpriseB}そうだよ。{FearB}もっと大きなグループの一人かもしれないじゃん！",
+      "status": "Machine"
+    },
+    {
+      "id": 354471982,
+      "src": "46ec996f5c2a",
+      "ja": "{FearB}仲間がいるなら、とっくに姿を見せてると思うがな。",
+      "status": "Machine"
+    },
+    {
+      "id": 354471983,
+      "src": "ec64f0bbf9be",
+      "ja": "{FearA}このまま逃がすなんてできない。{FearB}危険すぎる！",
+      "status": "Machine"
+    },
+    {
+      "id": 354471984,
+      "src": "617cb40f8657",
+      "ja": "{FearA}仲間が襲おうと待ち構えてるかもしれないじゃん！？",
+      "status": "Machine"
+    },
+    {
+      "id": 354471985,
+      "src": "b3aedc790f02",
+      "ja": "{FearB}それなら、もう誰か来てるはずだろう？\u3000{NormalB}せめて、こいつを取り返す交渉くらいしにな。",
+      "status": "Machine"
+    },
+    {
+      "id": 354471986,
+      "src": "1fd645c8a992",
+      "ja": "{ThinkingA}逃がす危険は冒せない。でも、{HappyA}ここに置いてあげたらどう？",
+      "status": "Machine"
+    },
+    {
+      "id": 354471987,
+      "src": "1455a01e0448",
+      "ja": "{DisgustB}まあ、それならいいかもね。",
+      "status": "Machine"
+    },
+    {
+      "id": 354471988,
+      "src": "4edfa70a2821",
+      "ja": "{NormalB}ここを守る人手は、多いに越したことはない。",
+      "status": "Machine"
+    },
+    {
+      "id": 354471989,
+      "src": "35fe3dc95109",
+      "ja": "{ThinkingA}ボイド、これ以上人はいらないよ。{FearA}それにこの人を見て。{ThinkingB}何の役に立つっていうの？",
+      "status": "Machine"
+    },
+    {
+      "id": 354471990,
+      "src": "b657de6b8fcf",
+      "ja": "{AngryB}英語も話せないのよ！\u3000{AngryA}このグループがうまくいってるのは、{FearA}私たちが話し合えるからでしょう。",
+      "status": "Machine"
+    },
+    {
+      "id": 354471991,
+      "src": "930efaf84e5a",
+      "ja": "{SadA}ボイドの言うとおりよ。{NormalA}逃がしてあげればいい。",
+      "status": "Machine"
+    },
+    {
+      "id": 354471992,
+      "src": "ae3cbd65bc6b",
+      "ja": "{ThinkingB}なんで？",
+      "status": "Machine"
+    },
+    {
+      "id": 354471993,
+      "src": "fa699c2910ec",
+      "ja": "{AngryA}哀れな野郎を見てみろよ。{FearB}生き延びるためなら、俺たちだって同じことをしてきた。{AngryA}面倒を見てやる義理はないが、{NormalA}食べ物を少し渡して、{FearB}あとは自分の運に任せればいい。",
+      "status": "Machine"
+    },
+    {
+      "id": 354471995,
+      "src": "21742b093402",
+      "ja": "{FearA}そんなのわからないでしょ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354471996,
+      "src": "709ba964e424",
+      "ja": "{SadB}確かに変ね。",
+      "status": "Machine"
+    },
+    {
+      "id": 354471997,
+      "src": "b1670ff327c3",
+      "ja": "{SadA}一理ある。",
+      "status": "Machine"
+    },
+    {
+      "id": 354471999,
+      "src": "8d7425b0ff70",
+      "ja": "{FearA}でも、筋は通ってるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354472000,
+      "src": "896a136899a3",
+      "ja": "{AngryA}そんなの何の証拠にもならん。",
+      "status": "Machine"
+    },
+    {
+      "id": 354472001,
+      "src": "25eb426e6e87",
+      "ja": "{FearA}どうかしら。",
+      "status": "Machine"
+    },
+    {
+      "id": 354472002,
+      "src": "d3cf360c6a88",
+      "ja": "{ThinkingA}人種で判断してるの！？",
+      "status": "Machine"
+    },
+    {
+      "id": 354472003,
+      "src": "ca526806ffdb",
+      "ja": "{FearA}そんなわけないでしょう。{AngryA}でも、考えてもみてよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 354472004,
+      "src": "88c119436f03",
+      "ja": "{HappyA}役に立ってもらう方法はあるはずよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354472005,
+      "src": "451206aebc31",
+      "ja": "{DisgustB}そうかもしれない……",
+      "status": "Machine"
+    },
+    {
+      "id": 354472006,
+      "src": "6be31ac1ac41",
+      "ja": "{FearA}私だって、その……{SadA}嫌な女になりたいわけじゃない……{AngryA}でも、賢く立ち回らなきゃ！",
+      "status": "Machine"
+    },
+    {
+      "id": 354472007,
+      "src": "732dc7e73773",
+      "ja": "{FearA}ここにいれば、少なくとも見張っておけるじゃん。",
+      "status": "Machine"
+    },
+    {
+      "id": 354472009,
+      "src": "f95ab6e5cd95",
+      "ja": "{FearC}ここに置くなんて冗談じゃない！\u3000{AngryA}よそ者を入れたら、{AngryC}何もかも崩れ始めるんだ！",
+      "status": "Machine"
+    },
+    {
+      "id": 354472010,
+      "src": "70fee2763edd",
+      "ja": "{FearA}前にそうしたときは……{SadA}ブリーを失って……{SadB}それからヴァーノンも、{AngryB}あのクソったれな船のせいで！",
+      "status": "Machine"
+    },
+    {
+      "id": 354472011,
+      "src": "e24cabeed269",
+      "ja": "{AngryB}同感だ。ここに置くのは{AngryC}論外だ。{DisgustA}この状態じゃ、{AngryB}物資を食いつぶすだけだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354472019,
+      "src": "5c38468d5053",
+      "ja": "{NormalA}なあ、何の話をしてるかは、みんなわかってるはずだ。{NormalB}だから、遠回しに言うのはやめよう。",
+      "status": "Machine"
+    },
+    {
+      "id": 354472020,
+      "src": "a1d76fb543d2",
+      "ja": "{SadA}こいつを逃がして{SadB}運に任せるか……{AngryB}殺すかだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354472021,
+      "src": "7b6cbdf48e5e",
+      "ja": "{FearA}嘘でしょ、{FearB}本気で言ってるの？",
+      "status": "Machine"
+    },
+    {
+      "id": 354472023,
+      "src": "40bfd56f29d8",
+      "ja": "{ThinkingA}くたばれ、ローマン！",
+      "status": "Machine"
+    },
+    {
+      "id": 354472024,
+      "src": "4d4f0e369672",
+      "ja": "{SadB}シェル、落ち着いて。{SadA}ローマンの言うとおりよ。{FearA}まずは自分たちの身を守らないと。",
+      "status": "Machine"
+    },
+    {
+      "id": 354472025,
+      "src": "135e368500eb",
+      "ja": "{ThinkingB}そのとおりね。{DisgustB}どっちかに決めるしかない。",
+      "status": "Machine"
+    },
+    {
+      "id": 354472027,
+      "src": "af6529b162c7",
+      "ja": "{DisgustB}ローマンの言うとおりよ。{ThinkingB}どっちかに決めるしかない。",
+      "status": "Machine"
+    },
+    {
+      "id": 354472031,
+      "src": "268527d60a3f",
+      "ja": "{FearB}だめよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354472033,
+      "src": "e4a9548ade95",
+      "ja": "{FearA}武器も持ってないのよ！\u3000殺すなんてできない！\u3000{ThinkingA}正当防衛じゃないんだから。",
+      "status": "Machine"
+    },
+    {
+      "id": 354472036,
+      "src": "1f8f3e3dbc4a",
+      "ja": "{SurpriseB}そうかな？\u3000{FearA}戻ってきてあたしたちを襲えなくなるなら、正当防衛じゃん？",
+      "status": "Machine"
+    },
+    {
+      "id": 354472037,
+      "src": "4d43785d7130",
+      "ja": "{AngryA}それとこれとは違う……",
+      "status": "Machine"
+    },
+    {
+      "id": 354472040,
+      "src": "890e5c21174b",
+      "ja": "{FearA}ジョイス、それはずっと前のことよ。{ThinkingA}この人を殺したら、{FearB}私たちは自分の一部を捨てることになる。{AngryA}二度と取り戻せないものを！",
+      "status": "Machine"
+    },
+    {
+      "id": 354472041,
+      "src": "c818adb32fc2",
+      "ja": "{ThinkingA}私はまだ、それを手放す気はない。",
+      "status": "Machine"
+    },
+    {
+      "id": 354472042,
+      "src": "2effdcec9199",
+      "ja": "{FearB}でも、前のときは……",
+      "status": "Machine"
+    },
+    {
+      "id": 354472043,
+      "src": "2464e4630ddc",
+      "ja": "{SadB}自分たちが何をしてるか、わかってるといいがな。",
+      "status": "Machine"
+    },
+    {
+      "id": 354472044,
+      "src": "05fc40f8b486",
+      "ja": "{NormalA}こいつは逃がす。正しいのはそれだけだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354472045,
+      "src": "d61613a36c93",
+      "ja": "{FearB}言っとくが、{AngryA}そんなことはできない！",
+      "status": "Machine"
+    },
+    {
+      "id": 354472046,
+      "src": "52c65557a56c",
+      "ja": "{AngryA}でも、殺すの？\u3000{AngryB}本当にそれが答えなの？",
+      "status": "Machine"
+    },
+    {
+      "id": 354472049,
+      "src": "8f379b581fa5",
+      "ja": "{FearA}じゃあ教えて。この男が戻ってきたらどうするの？\u3000{FearB}武器を持って、それとも……仲間を連れて？\u3000{ThinkingA}誰か一人でも失っていいの？",
+      "status": "Machine"
+    },
+    {
+      "id": 354472052,
+      "src": "11383404034b",
+      "ja": "{DisgustB}なんてこと。{SadB}本当にほかに道はないのね。",
+      "status": "Machine"
+    },
+    {
+      "id": 354472056,
+      "src": "6d776a36cb32",
+      "ja": "{FearA}ほかに方法があるはずよ……",
+      "status": "Machine"
+    },
+    {
+      "id": 354472060,
+      "src": "6fb6143ac061",
+      "ja": "{FearA}やっぱり、いい考えだとは思えん。",
+      "status": "Machine"
+    },
+    {
+      "id": 354472061,
+      "src": "12799f0f888d",
+      "ja": "{AngryB}縄をほどいてやれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354472062,
+      "src": "ed897156a0ff",
+      "ja": "{AngryB}食い物を持たせてやれ。缶詰を三つか四つ。{AngryC}誠意の証としてな。{DisgustA}それから、ここから追い出せ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354472063,
+      "src": "25bd257ab365",
+      "ja": "{AngryB}俺の言ってることが少しでもわかるか知らんが、{AngryC}これだけはわかっとけ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354472064,
+      "src": "d9d54b4b9a64",
+      "ja": "{AngryB}お前は今日、{AngryC}死ぬ寸前だったんだ。{AngryB}もしまた……{AngryD}もし一度でも……{DisgustA}ここに近づいたり、ここの場所を{AngryD}誰かにしゃべったりしたら、{AngryB}今日死んでおけばよかったと思うことになるぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354472065,
+      "src": "b81fcaf0bea5",
+      "ja": "{AngryA}大きな危険を冒すことになるのよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354472070,
+      "src": "57a21b9b3ad6",
+      "ja": "{SadA}見ていろとは言わない。{FearB}だが、これをやるなら、{SadA}全員で背負うことになる。",
+      "status": "Machine"
+    },
+    {
+      "id": 354472071,
+      "src": "15e079ca35ad",
+      "ja": "{SadA}今度こういうことがあったら、{DisgustA}引き金を引くのはお前たちの誰かだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354472072,
+      "src": "a8edbee6d104",
+      "ja": "こいつが戻ってきたり、俺たちを襲いかねない連中にしゃべったりする{DisgustA}可能性が{NormalC}少しでもあるなら、{FearA}その危険は冒せない。",
+      "status": "Machine"
+    },
+    {
+      "id": 354472073,
+      "src": "7104f1124124",
+      "ja": "{FearA}ここには置いておけないし、{FearB}逃がすこともできない。",
+      "status": "Machine"
+    },
+    {
+      "id": 354472076,
+      "src": "52934e058495",
+      "ja": "{NormalB}いや。{NormalC}番犬はそこまで近づいてない。",
+      "status": "Machine"
+    },
+    {
+      "id": 354472077,
+      "src": "24e477081857",
+      "ja": "{AngryC}噛まれてるのか？",
+      "status": "Machine"
+    },
+    {
+      "id": 354472078,
+      "src": "89bacc664a96",
+      "ja": "{DisgustB}ローマンの言うとおりよ。{ThinkingB}どっちかに決めるしかない。",
+      "status": "Machine"
+    },
+    {
+      "id": 354472080,
+      "src": "7bc91bb9a456",
+      "ja": "{AngryA}ベッカにはさせない。",
+      "status": "Machine"
+    },
+    {
+      "id": 354472093,
+      "src": "7607f4a19b59",
+      "ja": "この人、誰なの？",
+      "status": "Machine"
+    },
+    {
+      "id": 354472095,
+      "src": "5b2e1d805176",
+      "ja": "何を盗ったの？",
+      "status": "Machine"
+    },
+    {
+      "id": 354472096,
+      "src": "36a35328b95b",
+      "ja": "誰か襲われた？",
+      "status": "Machine"
+    },
+    {
+      "id": 354472098,
+      "src": "37afa3ff7928",
+      "ja": "逃がすのは危険すぎる。",
+      "status": "Machine"
+    },
+    {
+      "id": 354472099,
+      "src": "03b6c3cd9049",
+      "ja": "ここに置いてあげたら？",
+      "status": "Machine"
+    },
+    {
+      "id": 354472100,
+      "src": "8c8ac29c6766",
+      "ja": "逃がしてあげればいい。",
+      "status": "Machine"
+    },
+    {
+      "id": 354472101,
+      "src": "de3372609fd5",
+      "ja": "そんなのわからないでしょ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354472102,
+      "src": "8d9d7b5d4f9a",
+      "ja": "確かに変ね。",
+      "status": "Machine"
+    },
+    {
+      "id": 354472103,
+      "src": "d5eae3534111",
+      "ja": "一理ある。",
+      "status": "Machine"
+    },
+    {
+      "id": 354472105,
+      "src": "09f19be450dc",
+      "ja": "人種差別よ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354472106,
+      "src": "94247fe67e5f",
+      "ja": "役に立ってもらう方法はあるはずよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354472107,
+      "src": "65336192ced0",
+      "ja": "そうかもしれない。",
+      "status": "Machine"
+    },
+    {
+      "id": 354472111,
+      "src": "633d022672c7",
+      "ja": "本気で言ってるの？",
+      "status": "Machine"
+    },
+    {
+      "id": 354472112,
+      "src": "ef69fd8eea41",
+      "ja": "くたばれ、ローマン。",
+      "status": "Machine"
+    },
+    {
+      "id": 354472113,
+      "src": "cb1dfda675a9",
+      "ja": "そのとおりね。どっちかに決めるしかない。",
+      "status": "Machine"
+    },
+    {
+      "id": 354472128,
+      "src": "ee4440ad2218",
+      "ja": "{AngryB}前は捕まえられなくて、{AngryC}痛手になるほどの薬を持っていかれた。",
+      "status": "Machine"
+    },
+    {
+      "id": 354472129,
+      "src": "fbd14be6fd0d",
+      "ja": "{AngryB}前は捕まえられなくて、{AngryC}痛手になるほどの物資を持っていかれた。",
+      "status": "Machine"
+    },
+    {
+      "id": 354472130,
+      "src": "881de566fbb4",
+      "ja": "{AngryB}前は何とか物資を取り返せたが、{AngryC}俺たちの手柄じゃない。{NormalC}運がよかっただけだ。{NormalB}何があったにせよ、奴ら同士の問題だった。",
+      "status": "Machine"
+    },
+    {
+      "id": 354472133,
+      "src": "aef4e9e9f0ac",
+      "ja": "{DisgustA}あの男にあんなふうに脅されて黙ってたなんて、今でも信じられん！",
+      "status": "Machine"
+    },
+    {
+      "id": 354472134,
+      "src": "d3fab006a45a",
+      "ja": "{NormalA}誰も信用できん。",
+      "status": "Machine"
+    },
+    {
+      "id": 354472135,
+      "src": "be6f00d2c1d8",
+      "ja": "{AngryA}それもこれも、どこかのよそ者が、薬を持ってるなんて嘘をついたせいだ！",
+      "status": "Machine"
+    },
+    {
+      "id": 354472136,
+      "src": "96bb9f77e2fc",
+      "ja": "{AngryC}こいつをここに置くわけにはいかない！",
+      "status": "Machine"
+    },
+    {
+      "id": 354472137,
+      "src": "a21c34fe7323",
+      "ja": "{SadB}グループがばらばらになったのは、ヴァーノンと船のせいだ。{FearB}よそ者を信じたせいじゃない！",
+      "status": "Machine"
+    },
+    {
+      "id": 354472138,
+      "src": "9dcb557f6d60",
+      "ja": "{SadB}俺たちは、あの十代の坊主に銃を突きつけて、あいつらの船を奪ったんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354472139,
+      "src": "16e6628d466c",
+      "ja": "{FearC}ヴァーノンは俺たちに、あの口ひげの男を殴らせて、船を奪わせたんだ！\u3000{DisgustA}俺たちがやったんだ！\u3000{NormalA}あれからずっと後悔してる。",
+      "status": "Machine"
+    },
+    {
+      "id": 354472140,
+      "src": "ff87a33da711",
+      "ja": "{DisgustA}あの女とその恋人を襲って船を奪ったとき、{AngryA}俺もお前と一緒にいた。{NormalA}あれは間違いだった。",
+      "status": "Machine"
+    },
+    {
+      "id": 354472141,
+      "src": "56f0ee243426",
+      "ja": "{SadA}あの船を盗むのは間違いだとわかってた。{FearB}なのに、みんなで従ったんだ。{SadB}あの十代の坊主と男を殴って、物置に閉じ込めて！\u3000{AngryB}ばかなことをした！",
+      "status": "Machine"
+    },
+    {
+      "id": 354472143,
+      "src": "1309166963ed",
+      "ja": "{FearB}ヴァーノンは最初から{DisgustA}ずっと、よそ者の船を狙ってたんだ！\u3000{NormalB}それで、チャンスが来た途端、{AngryA}俺たちを使って、あいつらから銃で脅し取ったんだ！",
+      "status": "Machine"
+    },
+    {
+      "id": 354472144,
+      "src": "042bba8a12a7",
+      "ja": "{AngryA}俺たちのグループが崩れたのは、そのときだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354472147,
+      "src": "6677c173d356",
+      "ja": "{AngryB}あのリーって奴が、{AngryC}もし俺に「度胸がない」なんて言ってたら、{DisgustA}その場で撃ち殺してたさ！",
+      "status": "Machine"
+    },
+    {
+      "id": 354472156,
+      "src": "1e269adf996e",
+      "ja": "{FearA}つまりさ、今どき好きで一人旅をする奴なんていないだろう？",
+      "status": "Machine"
+    },
+    {
+      "id": 354472158,
+      "src": "bd101f42e075",
+      "ja": "{FearB}ヴァーノンは最初から船を狙ってたんだ！\u3000{DisgustA}それで、あいつらが{AngryA}船から目を離したその瞬間に、{FearC}盗んだんだ！",
+      "status": "Machine"
+    },
+    {
+      "id": 354472159,
+      "src": "e47b686345f1",
+      "ja": "{NormalA}問題はこいつの運じゃない、{FearB}俺たちの運だ！\u3000戻ってこない保証がどこにある？\u3000{FearC}しかも次は武装してきたら！？",
+      "status": "Machine"
+    },
+    {
+      "id": 354472183,
+      "src": "262e2e13916c",
+      "ja": "お前の一票で決まるんだ、シェル。どうする？",
+      "status": "Machine"
+    },
+    {
+      "id": 354472184,
+      "src": "83952acf594d",
+      "ja": "殺す。",
+      "status": "Machine"
+    },
+    {
+      "id": 354472185,
+      "src": "292fffc6ed3c",
+      "ja": "逃がす。",
+      "status": "Machine"
+    },
+    {
+      "id": 354472186,
+      "src": "a55a189e10f8",
+      "ja": "危険は冒せない。殺しましょう。",
+      "status": "Machine"
+    },
+    {
+      "id": 354472188,
+      "src": "ba7a3bd9ef1d",
+      "ja": "{FearA}逃がしてあげなきゃ！",
+      "status": "Machine"
+    },
+    {
+      "id": 354472189,
+      "src": "1825bb570e00",
+      "ja": "わかった。そうするしかないのね。",
+      "status": "Machine"
+    },
+    {
+      "id": 354472192,
+      "src": "5892872ca3c2",
+      "ja": "{SadA}逃がしてあげなきゃ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354472193,
+      "src": "92fe7dae93f2",
+      "ja": "わかった。俺が決める。",
+      "status": "Machine"
+    },
+    {
+      "id": 354472194,
+      "src": "41d6720384d1",
+      "ja": "ステファニー、ボイド……お前たち二人は、殺すべきじゃないと考えてる。ジョイスとクライヴの考えも、もうわかってる。",
+      "status": "Machine"
+    }
+  ]
+}

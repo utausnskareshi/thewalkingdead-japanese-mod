@@ -1,0 +1,403 @@
+{
+  "schema": 1,
+  "set": "WalkingDead102",
+  "landb": "dairyexterior_lee_clementine_english.landb",
+  "entries": [
+    {
+      "id": 310652929,
+      "src": "d6642555792d",
+      "ja": "やあ、クレム。ブランコは気に入ったかい？",
+      "status": "Machine"
+    },
+    {
+      "id": 310652930,
+      "src": "cb9d078708dc",
+      "ja": "うん！\u3000楽しいよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310652931,
+      "src": "5246b4a82b53",
+      "ja": "直してくれてありがとう！",
+      "status": "Machine"
+    },
+    {
+      "id": 310652932,
+      "src": "1c692534ff7e",
+      "ja": "どういたしまして。",
+      "status": "Machine"
+    },
+    {
+      "id": 310652933,
+      "src": "8dad2e1f6cbe",
+      "ja": "うん、言うね！",
+      "status": "Machine"
+    },
+    {
+      "id": 310652934,
+      "src": "e4ce1457957e",
+      "ja": "アンディに「ありがとう」って、ちゃんと言うんだよ。いいね？",
+      "status": "Machine"
+    },
+    {
+      "id": 310652935,
+      "src": "90239cc40848",
+      "ja": "押してくれる？",
+      "status": "Machine"
+    },
+    {
+      "id": 310652936,
+      "src": "90239cc40848",
+      "ja": "押してくれる？",
+      "status": "Machine"
+    },
+    {
+      "id": 310652937,
+      "src": "c10c03715605",
+      "ja": "いいよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310652938,
+      "src": "bfdbb4febbaa",
+      "ja": "またあとで。",
+      "status": "Machine"
+    },
+    {
+      "id": 310652939,
+      "src": "bced533707db",
+      "ja": "リー！\u3000また押してくれる？",
+      "status": "Machine"
+    },
+    {
+      "id": 310652940,
+      "src": "0208c5b9630e",
+      "ja": "いいとも、喜んで押してあげるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310652941,
+      "src": "3a31e58f465e",
+      "ja": "またあとでな、いいかい？",
+      "status": "Machine"
+    },
+    {
+      "id": 310652942,
+      "src": "89717db53cb7",
+      "ja": "そっか。わかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 310652943,
+      "src": "0c08b05b3db1",
+      "ja": "……わかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 310652944,
+      "src": "05366568e920",
+      "ja": "クレメンタインに代わってもらってもいいか？",
+      "status": "Machine"
+    },
+    {
+      "id": 310652945,
+      "src": "ffc128dea3ab",
+      "ja": "よし、ダック、ちょっとクレメンタインにも乗せてやろうぜ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310652946,
+      "src": "57f7c55db4ca",
+      "ja": "また代わってもらってもいいか？",
+      "status": "Machine"
+    },
+    {
+      "id": 310652947,
+      "src": "a1173ac71e79",
+      "ja": "よし、ダック、そろそろひと休みだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310652948,
+      "src": "ec3db42c7f1e",
+      "ja": "平気かい？",
+      "status": "Machine"
+    },
+    {
+      "id": 310652949,
+      "src": "2c2df88b1404",
+      "ja": "この酪農場、どう思う？",
+      "status": "Machine"
+    },
+    {
+      "id": 310652950,
+      "src": "1ba634cbae2c",
+      "ja": "ここは安全だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310652951,
+      "src": "21671d9c2f04",
+      "ja": "{HappyA}うん。",
+      "status": "Machine"
+    },
+    {
+      "id": 310652952,
+      "src": "1f977ca7f364",
+      "ja": "{ThinkingA}たぶん大丈夫だと思う。リーは大丈夫？",
+      "status": "Machine"
+    },
+    {
+      "id": 310652953,
+      "src": "af406adef4e3",
+      "ja": "{HappyA}マークは運がよかったんだ。もっとひどいことになっててもおかしくなかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 310652954,
+      "src": "27aa968ccd89",
+      "ja": "{SadA}気をつけてね。リーにも、ずっと運がいいままでいてほしいの。",
+      "status": "Machine"
+    },
+    {
+      "id": 310652955,
+      "src": "8ec986f26bf2",
+      "ja": "{ThinkingA}あいつらが、もう誰も傷つけないようにしなきゃな。",
+      "status": "Machine"
+    },
+    {
+      "id": 310652956,
+      "src": "f128238af202",
+      "ja": "{SadA}マークは大丈夫なの？",
+      "status": "Machine"
+    },
+    {
+      "id": 310652957,
+      "src": "e4d722fb7b77",
+      "ja": "{Body-CrouchAxe}{ThinkingA}平気かい、クレメンタイン？",
+      "status": "Machine"
+    },
+    {
+      "id": 310652958,
+      "src": "b7adcfa075e2",
+      "ja": "{HappyB}君に会ってから、ずっと運がいいんだ。だから心配いらないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310652959,
+      "src": "3a38e1c16e7d",
+      "ja": "{ThinkingA}マークにひどいことをした人たちを探しに行くの？",
+      "status": "Machine"
+    },
+    {
+      "id": 310652960,
+      "src": "76c3ff7dd36a",
+      "ja": "ああ。ただ、マークのことが少し心配なんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310652961,
+      "src": "062529187d9c",
+      "ja": "{HappyA}きれいなところ。前はこんなふうだったなって、思い出すの。",
+      "status": "Machine"
+    },
+    {
+      "id": 310652962,
+      "src": "bae1648b8ef4",
+      "ja": "{ThinkingA}いつか、前みたいに戻ると思う？",
+      "status": "Machine"
+    },
+    {
+      "id": 310652963,
+      "src": "4506c673f235",
+      "ja": "{HappyB}ああ、本当だな。",
+      "status": "Machine"
+    },
+    {
+      "id": 310652964,
+      "src": "73e74213785f",
+      "ja": "{Body-CrouchAxe}{ThinkingA}この酪農場、どう思う？",
+      "status": "Machine"
+    },
+    {
+      "id": 310652965,
+      "src": "5f9a2b795615",
+      "ja": "ああ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310652966,
+      "src": "1438ebe71a34",
+      "ja": "わからない。",
+      "status": "Machine"
+    },
+    {
+      "id": 310652967,
+      "src": "99b73aefbb38",
+      "ja": "戻らないと思う。",
+      "status": "Machine"
+    },
+    {
+      "id": 310652968,
+      "src": "bcdadb06cedf",
+      "ja": "{Body-CrouchAxe}{HappyA}ああ。いつになるかはわからないけど、きっと元どおりになる日が来るよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310652969,
+      "src": "9da3538c243c",
+      "ja": "{HappyA}よかった。早くそうなるといいな。",
+      "status": "Machine"
+    },
+    {
+      "id": 310652970,
+      "src": "f96f36b1df47",
+      "ja": "{HappyB}俺もだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310652971,
+      "src": "bb016d12dbe3",
+      "ja": "{Body-CrouchAxe}{ThinkingA}どうかな、クレム。そうなるといいけどな。",
+      "status": "Machine"
+    },
+    {
+      "id": 310652972,
+      "src": "e70cca4d57df",
+      "ja": "{SadA}わたしも、そうなってほしい。",
+      "status": "Machine"
+    },
+    {
+      "id": 310652973,
+      "src": "fad56387faba",
+      "ja": "{SadA}わかるよ、クレム。俺も家族に会いたい。",
+      "status": "Machine"
+    },
+    {
+      "id": 310652974,
+      "src": "6b17d916b7ae",
+      "ja": "{Body-CrouchAxe}{SadA}戻らないと思う。",
+      "status": "Machine"
+    },
+    {
+      "id": 310652975,
+      "src": "900ec4cbd54d",
+      "ja": "{SadB}そっか。",
+      "status": "Machine"
+    },
+    {
+      "id": 310652976,
+      "src": "90dfa9273f39",
+      "ja": "{NormalA}リー？",
+      "status": "Machine"
+    },
+    {
+      "id": 310652977,
+      "src": "e73ef553d804",
+      "ja": "{SadA}家族に会いたい。",
+      "status": "Machine"
+    },
+    {
+      "id": 310652978,
+      "src": "dd7be2f3cfeb",
+      "ja": "{ThinkingA}どうした？",
+      "status": "Machine"
+    },
+    {
+      "id": 310652979,
+      "src": "bf1df6143884",
+      "ja": "{SadA}前のころに戻りたいな。",
+      "status": "Machine"
+    },
+    {
+      "id": 310652980,
+      "src": "b58ac74212cb",
+      "ja": "約束する。",
+      "status": "Machine"
+    },
+    {
+      "id": 310652981,
+      "src": "58d13359eada",
+      "ja": "悪い人たちに、わたしまでやられなければ、だよね？",
+      "status": "Machine"
+    },
+    {
+      "id": 310652982,
+      "src": "9e496cd909c5",
+      "ja": "マークみたいな目には、君を絶対にあわせない。",
+      "status": "Machine"
+    },
+    {
+      "id": 310652983,
+      "src": "ee32c866d21f",
+      "ja": "約束してくれる？",
+      "status": "Machine"
+    },
+    {
+      "id": 310652984,
+      "src": "e26d631ed6fa",
+      "ja": "{Body-CrouchAxe}{HappyB}心配いらない。ここならもう安全だよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310652993,
+      "src": "3b56dc766ae3",
+      "ja": "{NormalA}ああ。ただ、マークのことが少し心配なんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310653022,
+      "src": "f83588c3e825",
+      "ja": "うん。",
+      "status": "Machine"
+    },
+    {
+      "id": 310653023,
+      "src": "ec7cbd5d72c0",
+      "ja": "{Body-CrouchAxe}{ThinkingA}ちょっと用事があるんだ。すぐ戻るよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 310653025,
+      "src": "b7f19b15d93c",
+      "ja": "うん。押してくれてありがとう。",
+      "status": "Machine"
+    },
+    {
+      "id": 310653026,
+      "src": "92bd179869a9",
+      "ja": "よし、クレム、今はこのくらいにしておこう。",
+      "status": "Machine"
+    },
+    {
+      "id": 310653027,
+      "src": "2c70111e67d6",
+      "ja": "もちろん。さあ、どうぞ！",
+      "status": "Machine"
+    },
+    {
+      "id": 310653029,
+      "src": "71437791e7e0",
+      "ja": "やったー！！",
+      "status": "Machine"
+    },
+    {
+      "id": 310653030,
+      "src": "41d592795e42",
+      "ja": "わかったから、ダック、そんなにはしゃぐなって。",
+      "status": "Machine"
+    },
+    {
+      "id": 310653031,
+      "src": "92bd179869a9",
+      "ja": "よし、クレム、今はこのくらいにしておこう。",
+      "status": "Machine"
+    },
+    {
+      "id": 310653032,
+      "src": "38c1d9df9b48",
+      "ja": "リー！\u3000押してくれる？",
+      "status": "Machine"
+    }
+  ]
+}

@@ -1,0 +1,1009 @@
+{
+  "schema": 1,
+  "set": "WalkingDead201",
+  "landb": "env_cabinexterior_alvin_english.landb",
+  "entries": [
+    {
+      "id": 358649860,
+      "src": "d01c85438a87",
+      "ja": "{ThinkingA}物置に戻ってな。朝になりゃ、カルロスが診てくれる。",
+      "status": "Machine"
+    },
+    {
+      "id": 358649861,
+      "src": "57d83c44394e",
+      "ja": "{AngryB}ちくしょう、嬢ちゃん。{FearB}早く行け。",
+      "status": "Machine"
+    },
+    {
+      "id": 358649862,
+      "src": "e211323128c9",
+      "ja": "{BODY-HandsOnDesk}{ThinkingA}ここから離れるんだ、{FearA}わかったか？",
+      "status": "Machine"
+    },
+    {
+      "id": 358649863,
+      "src": "60d007e6e6a4",
+      "ja": "ごめんなさい。助けてくれる人がいないの。",
+      "status": "Machine"
+    },
+    {
+      "id": 358649864,
+      "src": "112ff4fda04a",
+      "ja": "優しい人なのはわかるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358649865,
+      "src": "2099abdaa516",
+      "ja": "わたしを見殺しにするの？",
+      "status": "Machine"
+    },
+    {
+      "id": 358649866,
+      "src": "75d0535b08f5",
+      "ja": "{SadA}おいおい、よせって。そう落ち込むなよ。そんな顔すんなって。{Normal}頼むよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358649867,
+      "src": "fb2ee5823109",
+      "ja": "{SadA}助けてくれる人が、{SadCX}誰も{SadC}いないの……",
+      "status": "Machine"
+    },
+    {
+      "id": 358649868,
+      "src": "86796d5425db",
+      "ja": "{FearA}{BODY-hurtArm}迷惑かけてごめんなさい。",
+      "status": "Machine"
+    },
+    {
+      "id": 358649869,
+      "src": "240630152510",
+      "ja": "{BODY-HandsOnDesk}{AngryB}ああ、まったくだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358649870,
+      "src": "af76299f60b0",
+      "ja": "{AngryA}{BODY-HandsOnDesk}俺は優しくなんかねえ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358649871,
+      "src": "982b37b5570a",
+      "ja": "{AngryB}そういうのはやめな。{ThinkingA}何のつもりか、お見通しだぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358649872,
+      "src": "8549df6005ee",
+      "ja": "{HappyA}ううん、優しいよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358649873,
+      "src": "cf05cdf677e4",
+      "ja": "{SadA}{BODY-hurtArm}優しい人なのはわかるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358649874,
+      "src": "b30ae0fcc3b2",
+      "ja": "{AngryB}{BODY-HandsOnDesk}俺がどうこうするわけじゃねえ。{SadA}俺が決めることじゃねえんだ。{FearA}みんなで決めてんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358649875,
+      "src": "8f37172eca45",
+      "ja": "{SadA}でも、助けることはできるでしょ。{ThinkingA}助けてくれないなら、{FearA}それって同じことじゃない？",
+      "status": "Machine"
+    },
+    {
+      "id": 358649876,
+      "src": "182d759f4744",
+      "ja": "{SadB}{BODY-hurtArm}わたしを見殺しにするの？",
+      "status": "Machine"
+    },
+    {
+      "id": 358649877,
+      "src": "8c5f3dfba7fa",
+      "ja": "{ThinkingB}わかんねえって、{FearA}言ってるだろ？",
+      "status": "Machine"
+    },
+    {
+      "id": 358649878,
+      "src": "ff8916462b2e",
+      "ja": "{AngryA}お前は何も見てねえからな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358649883,
+      "src": "4b20c88d23a0",
+      "ja": "{BODY-HandsOnDesk}{ThinkingA}本気で言ってんだ、{FearA}ここから離れろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358649887,
+      "src": "fd198e3b05d9",
+      "ja": "{ThinkingA}もうすぐ子どもが生まれるってのに、{DisgustB}レベッカはピリピリしてるし、{SadA}ホルモンがぐちゃぐちゃで、{SurpriseA}あれやこれやと{SadA}厄介ごとだらけなんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358649888,
+      "src": "3e9d323b89d2",
+      "ja": "{SadB}これ以上はごめんなんだよ、わかるか？\u3000{AngryA}さあ、とっとと行け。",
+      "status": "Machine"
+    },
+    {
+      "id": 358649889,
+      "src": "b6de7dc3119a",
+      "ja": "{BODY-HandsOnDesk}{SadB}本気だぞ、{AngryA}もう行け。",
+      "status": "Machine"
+    },
+    {
+      "id": 358649890,
+      "src": "4d7836a1c578",
+      "ja": "{SadA}厄介ごとは、もう十分抱えてんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358649891,
+      "src": "2fc80e6980b3",
+      "ja": "話してるのが奥さんにばれたら、まずいよね。",
+      "status": "Machine"
+    },
+    {
+      "id": 358649892,
+      "src": "c7fb8493f4a5",
+      "ja": "お願い、助けて。",
+      "status": "Machine"
+    },
+    {
+      "id": 358649893,
+      "src": "836ea58427de",
+      "ja": "迷惑をかけたくないの。",
+      "status": "Machine"
+    },
+    {
+      "id": 358649894,
+      "src": "1c29a517a47c",
+      "ja": "{BODY-HandsOnDesk}{ThinkingA}そうか。{Normal}わかってくれて助かるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358649895,
+      "src": "506897fcfd85",
+      "ja": "{AngryB}ちょっと、言葉づかい。",
+      "status": "Machine"
+    },
+    {
+      "id": 358649896,
+      "src": "eb9a34bbbf60",
+      "ja": "{DisgustB}このチビ……{AngryB}人のことに首突っ込みやがって。",
+      "status": "Machine"
+    },
+    {
+      "id": 358649897,
+      "src": "53f5d7ea683b",
+      "ja": "{BODY-HandsOnDesk}{ThinkingB}ああ、まずいに決まってんだろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358649898,
+      "src": "23898df6a428",
+      "ja": "{ThinkingA}{BODY-hurtArm}わたしと話してるのが奥さんにばれたら、まずいよね。",
+      "status": "Machine"
+    },
+    {
+      "id": 358649899,
+      "src": "8b4e38d77bb5",
+      "ja": "{Normal}奥さんに言いつけたりは、したくないんだけど。",
+      "status": "Machine"
+    },
+    {
+      "id": 358649900,
+      "src": "06970a2b598b",
+      "ja": "{FearA}わたしは助けてほしいだけ。{Normal}面倒なことには、なりたくないでしょ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358649901,
+      "src": "f82a0d5bf8fb",
+      "ja": "{AngryB}クソったれが……",
+      "status": "Machine"
+    },
+    {
+      "id": 358649902,
+      "src": "42673a150843",
+      "ja": "助けてくれないと、奥さんに言いつけるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358649903,
+      "src": "06d97ade7ef1",
+      "ja": "本当に言いつけたりはしないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358649904,
+      "src": "fbef158879a9",
+      "ja": "もういい。頼んだりしてごめんなさい。",
+      "status": "Machine"
+    },
+    {
+      "id": 358649905,
+      "src": "81896683943e",
+      "ja": "{Normal}ほかにどうしようもないの。",
+      "status": "Machine"
+    },
+    {
+      "id": 358649906,
+      "src": "cad1f88272d0",
+      "ja": "{ThinkingB}何が要るんだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 358649907,
+      "src": "e6c869f67244",
+      "ja": "{BODY-HandsOnDesk}{FearA}お前って奴は、{DisgustB}まったく大したタマだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358649908,
+      "src": "bd19d0872633",
+      "ja": "{AngryA}{BODY-HandsOnDesk}礼なんか言うんじゃねえ。{Normal}奴らになるときは、ここからクソ遠く離れたとこにいろよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358649909,
+      "src": "0f129c9daafa",
+      "ja": "{AngryB}わかったよ。{DisgustB}そんなふうに人を扱ってたら、{FearA}誰もいなくなっちまうぞ。{ThinkingA}生き延びられたらの話だがな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358649910,
+      "src": "e5a588983880",
+      "ja": "{FearA}ありがとう。",
+      "status": "Machine"
+    },
+    {
+      "id": 358649911,
+      "src": "64b7a5a29564",
+      "ja": "{ThinkingA}{BODY-hurtArm}助けてくれないと、奥さんに言いつけるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358649912,
+      "src": "808160cc333c",
+      "ja": "{FearA}でも、ほかに手がないの。{SadA}手当ての道具が欲しいだけ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358649913,
+      "src": "8cd1d4125727",
+      "ja": "{Normal}{BODY-hurtArm}本当に言いつけたりはしないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358649914,
+      "src": "8501c00e2b66",
+      "ja": "{BODY-HandsOnDesk}{DisgustB}当ったりめえだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358649915,
+      "src": "f961e7b9c628",
+      "ja": "{Normal}手当ての道具だけでいいの。",
+      "status": "Machine"
+    },
+    {
+      "id": 358649916,
+      "src": "622f5dee8277",
+      "ja": "{AngryA}クソッ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358649917,
+      "src": "7a6f951958d4",
+      "ja": "{DisgustA}わかった、わかったよ。{Normal}何だ、包帯とかか……？",
+      "status": "Machine"
+    },
+    {
+      "id": 358649918,
+      "src": "8bb6f9531f68",
+      "ja": "{ThinkingB}{BODY-hurtArm}もういい。{ThinkingA}頼んだりしてごめんなさい。{SadA}本当に。",
+      "status": "Machine"
+    },
+    {
+      "id": 358649919,
+      "src": "98341e27d62e",
+      "ja": "{BODY-HandsOnDesk}{ThinkingB}よし。{SurpriseA}なら、さっさと行け。{ThinkingA}その腕は、まったく気の毒だがな。{SadA}せいぜい死なねえようにな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358649920,
+      "src": "4ed1ba088397",
+      "ja": "{BODY-HandsOnDesk}{AngryB}ふざけんじゃねえ。{DisgustB}こんなチビに脅されてたまるかよ。{AngryA}自分で何とかしな。{SadA}せいぜい死なねえようにな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358649921,
+      "src": "68f308444369",
+      "ja": "{SadB}{BODY-hurtArm}お願い、助けて。{SadCX}お願い……",
+      "status": "Machine"
+    },
+    {
+      "id": 358649922,
+      "src": "b091e717924e",
+      "ja": "{BODY-HandsOnDesk}泣くなよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358649923,
+      "src": "a1abb3f88bb9",
+      "ja": "{ThinkingB}泣かないよ。{SadB}疲れてるだけ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358649924,
+      "src": "bc192a00bb2d",
+      "ja": "{ThinkingA}カーヴァーの仲間じゃねえんだな……？",
+      "status": "Machine"
+    },
+    {
+      "id": 358649925,
+      "src": "534c2d3a926b",
+      "ja": "{Normal}仲間じゃない。",
+      "status": "Machine"
+    },
+    {
+      "id": 358649926,
+      "src": "aa7eb4adb37b",
+      "ja": "{FearA}死人に噛まれたわけでもねえんだな？",
+      "status": "Machine"
+    },
+    {
+      "id": 358649927,
+      "src": "5cee34c34381",
+      "ja": "{SadA}噛まれてない。",
+      "status": "Machine"
+    },
+    {
+      "id": 358649928,
+      "src": "5de66c3c7490",
+      "ja": "助けてくれたこと、忘れないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358649929,
+      "src": "c6a236b81d8c",
+      "ja": "できることなら何でもする。",
+      "status": "Machine"
+    },
+    {
+      "id": 358649930,
+      "src": "bb229cd30916",
+      "ja": "もういい。",
+      "status": "Machine"
+    },
+    {
+      "id": 358649931,
+      "src": "96f28de4f32a",
+      "ja": "{BODY-HandsOnDesk}{FearA}誰かにばれたら、俺は吊るし上げだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358649932,
+      "src": "0315d8518335",
+      "ja": "{BODY-HandsOnDesk}{DisgustA}そうだろうよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358649933,
+      "src": "ad6789ef0d3d",
+      "ja": "{SadA}{BODY-hurtArm}助けてくれたこと、忘れないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358649934,
+      "src": "86c6ecdf457d",
+      "ja": "{Normal}約束する。",
+      "status": "Machine"
+    },
+    {
+      "id": 358649935,
+      "src": "3d479aa22651",
+      "ja": "{BODY-HandsOnDesk}{AngryA}俺を放っといてくれること以外はな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358649936,
+      "src": "7d814277c982",
+      "ja": "{ThinkingA}{BODY-hurtArm}できることなら何でもする。力になるから。{SadA}何でも。",
+      "status": "Machine"
+    },
+    {
+      "id": 358649937,
+      "src": "0e8425b79e0b",
+      "ja": "{Normal}何が要るんだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 358649938,
+      "src": "2f2e7ed14652",
+      "ja": "{ThinkingA}俺がこんなことしたってばれたら、おしまいだ。{FearA}わかってるな？",
+      "status": "Machine"
+    },
+    {
+      "id": 358649939,
+      "src": "8864aa103a61",
+      "ja": "{SadB}うん、まあね。",
+      "status": "Machine"
+    },
+    {
+      "id": 358649940,
+      "src": "dd0d69f05fd8",
+      "ja": "{HappyA}うん。",
+      "status": "Machine"
+    },
+    {
+      "id": 358649941,
+      "src": "98341e27d62e",
+      "ja": "{BODY-HandsOnDesk}{ThinkingB}よし。{SurpriseA}なら、さっさと行け。{ThinkingA}その腕は、まったく気の毒だがな。{SadA}せいぜい死なねえようにな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358649942,
+      "src": "8bb6f9531f68",
+      "ja": "{ThinkingB}{BODY-hurtArm}もういい。{ThinkingA}頼んだりしてごめんなさい。{SadA}本当に。",
+      "status": "Machine"
+    },
+    {
+      "id": 358649943,
+      "src": "1336c6e0d6ef",
+      "ja": "{HappyA}{BODY-hurtArm}本当？",
+      "status": "Machine"
+    },
+    {
+      "id": 358649944,
+      "src": "9a158c73dd54",
+      "ja": "{BODY-HandsOnDesk}{SadA}わかったよ、{Normal}やってやる。",
+      "status": "Machine"
+    },
+    {
+      "id": 358649945,
+      "src": "9465762ef263",
+      "ja": "{Normal}ありがとう。",
+      "status": "Machine"
+    },
+    {
+      "id": 358649946,
+      "src": "70e6b6e8458c",
+      "ja": "{SadB}そんなとこに突っ立って、{SadA}ボロボロじゃねえか。{Normal}ああ、やってやるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358649947,
+      "src": "0e8425b79e0b",
+      "ja": "{Normal}何が要るんだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 358649948,
+      "src": "05929b227f99",
+      "ja": "{BODY-HandsOnDesk}{ThinkingA}縫う？\u3000{AngryA}そいつはごめんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358649949,
+      "src": "5d6c9eac1ae8",
+      "ja": "{SurpriseA}{BODY-hurtArm}噛み……{ThinkingA}腕の傷を、{SadA}消毒して縫わなきゃいけないの。",
+      "status": "Machine"
+    },
+    {
+      "id": 358649960,
+      "src": "a931ef1199e6",
+      "ja": "{ThinkingA}わかった、いいか……{SadA}何が見つかるかはわからねえ。{AngryA}包帯は足りてねえが、{SadA}代わりになるきれいなもんなら、{Normal}見つけられるかもしれねえ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358649962,
+      "src": "99c3c366ac8b",
+      "ja": "{BODY-HandsOnDesk}{FearA}どこを探せばいいかもわからねえ。{Normal}医療品はカルロスががっちり管理してるし、{SadA}近ごろは物も少ねえんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358649963,
+      "src": "57b49bfdf937",
+      "ja": "{SadA}じゃあ、手に入るものだけでいい。{Normal}残りは自分で探すから。",
+      "status": "Machine"
+    },
+    {
+      "id": 358649968,
+      "src": "b0cf51cc2df7",
+      "ja": "{ThinkingA}{BODY-hurtArm}傷を消毒するものが要るの。{Normal}それと、針と糸もあると助かる。",
+      "status": "Machine"
+    },
+    {
+      "id": 358649969,
+      "src": "99c3c366ac8b",
+      "ja": "{BODY-HandsOnDesk}{FearA}どこを探せばいいかもわからねえ。{Normal}医療品はカルロスががっちり管理してるし、{SadA}近ごろは物も少ねえんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358649970,
+      "src": "57b49bfdf937",
+      "ja": "{SadA}じゃあ、手に入るものだけでいい。{Normal}残りは自分で探すから。",
+      "status": "Machine"
+    },
+    {
+      "id": 358649973,
+      "src": "2091dca7340f",
+      "ja": "{SurpriseA}一体、{ThinkingB}何やってんだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 358649975,
+      "src": "df4f584b7230",
+      "ja": "{SurpriseA}お前、{ThinkingA}正気か？\u3000{AngryB}たとえラーカーに噛まれてなくても――{SurpriseA}どうせ噛まれてんだろうが――{AngryB}ここにいちゃだめなんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358649976,
+      "src": "23912ca005ec",
+      "ja": "{AngryA}{BODY-HandsOnDesk}ちくしょう、嬢ちゃん。{ThinkingA}俺まで面倒なことになっちまう。",
+      "status": "Machine"
+    },
+    {
+      "id": 358649977,
+      "src": "517ff3d7d7fd",
+      "ja": "{ThinkingA}{BODY-hurtArm}迷惑をかけたくないの。",
+      "status": "Machine"
+    },
+    {
+      "id": 358649978,
+      "src": "0c9a025b58dc",
+      "ja": "{BODY-HandsOnDesk}{SadA}お前と話してるだけで、もう面倒なことになってんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358649980,
+      "src": "010994a01dbb",
+      "ja": "どうしても助けてほしいの。",
+      "status": "Machine"
+    },
+    {
+      "id": 358649983,
+      "src": "ee2a42077df6",
+      "ja": "{SadA}{BODY-hurtArm}どうしても助けてほしいの。",
+      "status": "Machine"
+    },
+    {
+      "id": 358649984,
+      "src": "96f28de4f32a",
+      "ja": "{BODY-HandsOnDesk}{FearA}誰かにばれたら、俺は吊るし上げだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358649985,
+      "src": "19934b836836",
+      "ja": "ほかに助けてくれる人がいないの。",
+      "status": "Machine"
+    },
+    {
+      "id": 358649986,
+      "src": "e297e30067ea",
+      "ja": "{SadA}{BODY-hurtArm}ほかに助けてくれる人がいないの。",
+      "status": "Machine"
+    },
+    {
+      "id": 358649987,
+      "src": "4f935fc74b82",
+      "ja": "{BODY-HandsOnDesk}{DisgustA}そりゃ、それなりのわけがあるんだろうよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358649988,
+      "src": "4f074afcf47c",
+      "ja": "{SadC}わたしはただの子どもだよ……",
+      "status": "Machine"
+    },
+    {
+      "id": 358649989,
+      "src": "2f2e7ed14652",
+      "ja": "{ThinkingA}俺がこんなことしたってばれたら、おしまいだ。{FearA}わかってるな？",
+      "status": "Machine"
+    },
+    {
+      "id": 358649990,
+      "src": "dd0d69f05fd8",
+      "ja": "{HappyA}うん。",
+      "status": "Machine"
+    },
+    {
+      "id": 358649991,
+      "src": "0e8425b79e0b",
+      "ja": "{Normal}何が要るんだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 358649992,
+      "src": "ceb5ec716590",
+      "ja": "もういい。迷惑かけてごめんなさい。",
+      "status": "Machine"
+    },
+    {
+      "id": 358649993,
+      "src": "32958e09fd60",
+      "ja": "{SadB}{BODY-hurtArm}迷惑かけてごめんなさい。",
+      "status": "Machine"
+    },
+    {
+      "id": 358649994,
+      "src": "92a7e257333f",
+      "ja": "{BODY-HandsOnDesk}{ThinkingA}ああ、まあ、その{DisgustB}腕は、まったく気の毒だがな。{FearA}助けてやれりゃいいんだが……{SadB}せいぜい死なねえようにな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358649995,
+      "src": "9a158c73dd54",
+      "ja": "{BODY-HandsOnDesk}{SadA}わかったよ、{Normal}やってやる。",
+      "status": "Machine"
+    },
+    {
+      "id": 358649996,
+      "src": "9465762ef263",
+      "ja": "{Normal}ありがとう。",
+      "status": "Machine"
+    },
+    {
+      "id": 358649997,
+      "src": "0e8425b79e0b",
+      "ja": "{Normal}何が要るんだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 358649998,
+      "src": "1336c6e0d6ef",
+      "ja": "{HappyA}{BODY-hurtArm}本当？",
+      "status": "Machine"
+    },
+    {
+      "id": 358649999,
+      "src": "70e6b6e8458c",
+      "ja": "{SadB}そんなとこに突っ立って、{SadA}ボロボロじゃねえか。{Normal}ああ、やってやるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358650000,
+      "src": "0e8425b79e0b",
+      "ja": "{Normal}何が要るんだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 358650004,
+      "src": "bd125b388659",
+      "ja": "{ThinkingA}やれるだけやってみるが、約束はできねえぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358650005,
+      "src": "447a3420b1bb",
+      "ja": "{AngryC}{BODY-HandsOnDesk}やるって言っただろ……？\u3000{DisgustA}せかすんじゃねえよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358650006,
+      "src": "c5a41339dfe9",
+      "ja": "{SadA}それと、その……{ThinkingB}パックのジュースも持ってきてやった。喉が渇いたら飲みな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358650007,
+      "src": "48ef4937e386",
+      "ja": "{AngryB}お願い、助けてくれない……？\u3000{SadA}腕の手当てがしたいの。",
+      "status": "Machine"
+    },
+    {
+      "id": 358650008,
+      "src": "52d8b2bc35e7",
+      "ja": "{AngryA}{BODY-hurtArm}わたしを物置に放っておいたくせに。",
+      "status": "Machine"
+    },
+    {
+      "id": 358650009,
+      "src": "728a0fbe5c7b",
+      "ja": "{BODY-HandsOnDesk}{SurpriseA}お前が噛まれたからだろ！",
+      "status": "Machine"
+    },
+    {
+      "id": 358650010,
+      "src": "8a712010e399",
+      "ja": "{SadC}お願い。腕の手当てがしたいの。",
+      "status": "Machine"
+    },
+    {
+      "id": 358650011,
+      "src": "c5229be1abd9",
+      "ja": "{BODY-HandsOnDesk}{SurpriseA}俺が……？\u3000{ThinkingB}だめだ。悪いが、{SadA}俺には何もしてやれねえ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358650012,
+      "src": "154659d66047",
+      "ja": "{BODY-hurtArm}{SadA}た、助けてほしいの。",
+      "status": "Machine"
+    },
+    {
+      "id": 358650013,
+      "src": "81eb86133410",
+      "ja": "{FearA}お願い。腕の手当てがしたいの。",
+      "status": "Machine"
+    },
+    {
+      "id": 358650014,
+      "src": "ee97b73fd5d8",
+      "ja": "{BODY-hurtArm}{SadA}誰も傷つけたりしない。",
+      "status": "Machine"
+    },
+    {
+      "id": 358650015,
+      "src": "1bdd3c79d52c",
+      "ja": "{BODY-HandsOnDesk}{AngryA}ああ、けど、俺が面倒なことになる。",
+      "status": "Machine"
+    },
+    {
+      "id": 358650016,
+      "src": "8f33e127e9cb",
+      "ja": "{SadA}{BODY-HandsOnDesk}お前と話してるとこを見られちゃまずいんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358650018,
+      "src": "197606fd506d",
+      "ja": "いいか――女房に見つかる前に、ここから離れろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358650019,
+      "src": "814de3474e50",
+      "ja": "みんなが言い争ってたとき、見てたよ――助けたがってたでしょ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358650020,
+      "src": "306b99196800",
+      "ja": "{DisgustA}{BODY-HandsOnDesk}いいかげん、ほっといてくれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358650021,
+      "src": "9185476e3302",
+      "ja": "{BODY-hurtArm}{FearA}ほかにどうすればよかったの……？",
+      "status": "Machine"
+    },
+    {
+      "id": 358650022,
+      "src": "c1452e620ec8",
+      "ja": "{BODY-hurtArm}{FearA}急いでほしいの。{SadC}ひどいケガなの。",
+      "status": "Machine"
+    },
+    {
+      "id": 358650023,
+      "src": "ffeed51d86e7",
+      "ja": "{BODY-HandsOnDesk}{DisgustB}奴らになるときは、ここからクソ遠く離れたとこにいろよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358650024,
+      "src": "188427c38dab",
+      "ja": "自分で何とかする。",
+      "status": "Machine"
+    },
+    {
+      "id": 358650025,
+      "src": "b2e756962633",
+      "ja": "包帯を見つけてきてやったぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358650026,
+      "src": "481a8972b955",
+      "ja": "よし。ここで待ってな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358650027,
+      "src": "b40ce1518118",
+      "ja": "さあ、もう行け。",
+      "status": "Machine"
+    },
+    {
+      "id": 358650028,
+      "src": "1ffc6c867238",
+      "ja": "ありがとう。",
+      "status": "Machine"
+    },
+    {
+      "id": 358650029,
+      "src": "17cc00295ddc",
+      "ja": "急いでほしいの。",
+      "status": "Machine"
+    },
+    {
+      "id": 358650030,
+      "src": "b0dc694ba351",
+      "ja": "ほかにどうすればよかったの？",
+      "status": "Machine"
+    },
+    {
+      "id": 358650031,
+      "src": "0d8227088c7d",
+      "ja": "{FearB}{BODY-HandsOnDesk}わ、わかった。どうも。",
+      "status": "Machine"
+    },
+    {
+      "id": 358650032,
+      "src": "433db3f3913c",
+      "ja": "アルヴィン、五分後に話し合いだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358650034,
+      "src": "2a457c49592a",
+      "ja": "わたしを物置に放っておいたくせに。",
+      "status": "Machine"
+    },
+    {
+      "id": 358650035,
+      "src": "1b833c92f2c2",
+      "ja": "助けてほしいの。",
+      "status": "Machine"
+    },
+    {
+      "id": 358650036,
+      "src": "09136f59a80c",
+      "ja": "誰も傷つけたりしない。",
+      "status": "Machine"
+    },
+    {
+      "id": 358650037,
+      "src": "8569efc4ed5a",
+      "ja": "ありがとう。",
+      "status": "Machine"
+    },
+    {
+      "id": 358650038,
+      "src": "2f2e7ed14652",
+      "ja": "{ThinkingA}俺がこんなことしたってばれたら、おしまいだ。{FearA}わかってるな？",
+      "status": "Machine"
+    },
+    {
+      "id": 358699150,
+      "src": "52d8b2bc35e7",
+      "ja": "{AngryA}{BODY-hurtArm}わたしを物置に放っておいたくせに。",
+      "status": "Machine"
+    },
+    {
+      "id": 358699151,
+      "src": "48ef4937e386",
+      "ja": "{AngryB}お願い、助けてくれない……？\u3000{SadA}腕の手当てがしたいの。",
+      "status": "Machine"
+    },
+    {
+      "id": 358699152,
+      "src": "728a0fbe5c7b",
+      "ja": "{BODY-HandsOnDesk}{SurpriseA}お前が噛まれたからだろ！",
+      "status": "Machine"
+    },
+    {
+      "id": 358699153,
+      "src": "8a712010e399",
+      "ja": "{SadC}お願い。腕の手当てがしたいの。",
+      "status": "Machine"
+    },
+    {
+      "id": 358699154,
+      "src": "154659d66047",
+      "ja": "{BODY-hurtArm}{SadA}た、助けてほしいの。",
+      "status": "Machine"
+    },
+    {
+      "id": 358699155,
+      "src": "c5229be1abd9",
+      "ja": "{BODY-HandsOnDesk}{SurpriseA}俺が……？\u3000{ThinkingB}だめだ。悪いが、{SadA}俺には何もしてやれねえ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358699156,
+      "src": "ee97b73fd5d8",
+      "ja": "{BODY-hurtArm}{SadA}誰も傷つけたりしない。",
+      "status": "Machine"
+    },
+    {
+      "id": 358699157,
+      "src": "1bdd3c79d52c",
+      "ja": "{BODY-HandsOnDesk}{AngryA}ああ、けど、俺が面倒なことになる。",
+      "status": "Machine"
+    },
+    {
+      "id": 358699158,
+      "src": "81eb86133410",
+      "ja": "{FearA}お願い。腕の手当てがしたいの。",
+      "status": "Machine"
+    },
+    {
+      "id": 358699159,
+      "src": "8f33e127e9cb",
+      "ja": "{SadA}{BODY-HandsOnDesk}お前と話してるとこを見られちゃまずいんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358699169,
+      "src": "814de3474e50",
+      "ja": "みんなが言い争ってたとき、見てたよ――助けたがってたでしょ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358699170,
+      "src": "197606fd506d",
+      "ja": "いいか――女房に見つかる前に、ここから離れろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358699174,
+      "src": "9185476e3302",
+      "ja": "{BODY-hurtArm}{FearA}ほかにどうすればよかったの……？",
+      "status": "Machine"
+    },
+    {
+      "id": 358699175,
+      "src": "306b99196800",
+      "ja": "{DisgustA}{BODY-HandsOnDesk}いいかげん、ほっといてくれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358699178,
+      "src": "c1452e620ec8",
+      "ja": "{BODY-hurtArm}{FearA}急いでほしいの。{SadC}ひどいケガなの。",
+      "status": "Machine"
+    },
+    {
+      "id": 358699181,
+      "src": "ffeed51d86e7",
+      "ja": "{BODY-HandsOnDesk}{DisgustB}奴らになるときは、ここからクソ遠く離れたとこにいろよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358699185,
+      "src": "188427c38dab",
+      "ja": "自分で何とかする。",
+      "status": "Machine"
+    },
+    {
+      "id": 358699187,
+      "src": "481a8972b955",
+      "ja": "よし。ここで待ってな。",
+      "status": "Machine"
+    },
+    {
+      "id": 358699188,
+      "src": "b2e756962633",
+      "ja": "包帯を見つけてきてやったぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 358699190,
+      "src": "1ffc6c867238",
+      "ja": "ありがとう。",
+      "status": "Machine"
+    },
+    {
+      "id": 358699191,
+      "src": "b40ce1518118",
+      "ja": "さあ、もう行け。",
+      "status": "Machine"
+    }
+  ]
+}

@@ -1,0 +1,853 @@
+{
+  "schema": 1,
+  "set": "WalkingDead106",
+  "landb": "env_groupcampch6_english.landb",
+  "entries": [
+    {
+      "id": 354578433,
+      "src": "572d4aea1904",
+      "ja": "メッセージを見つけたの。",
+      "status": "Machine"
+    },
+    {
+      "id": 354578434,
+      "src": "0d1ca64eb442",
+      "ja": "煙をたどってきたの。",
+      "status": "Machine"
+    },
+    {
+      "id": 354578435,
+      "src": "b8e623d54c20",
+      "ja": "それが私の仕事よ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354578436,
+      "src": "d8a07d4da82a",
+      "ja": "{ThinkingA}{Body-A}シェル、なんでこの人の話なんか聞いてんの？\u3000{DisgustB}どう見たって嘘じゃん。",
+      "status": "Machine"
+    },
+    {
+      "id": 354578437,
+      "src": "76b89f350f66",
+      "ja": "{ThinkingA}一か所にとどまってたら、狙われやすくなるだけ。{SadA}あなたがどんなに安全だと思っててもね。",
+      "status": "Machine"
+    },
+    {
+      "id": 354578438,
+      "src": "e27b02a97de8",
+      "ja": "{FearA}{Body-A}危険なのはわかってる。でも{FearB}ほかに道なんてある？\u3000{FearA}みんなが行くなら、私たちも行く。",
+      "status": "Machine"
+    },
+    {
+      "id": 354578439,
+      "src": "183cd704a3aa",
+      "ja": "{FearA}{Body-A}嘘じゃないとしても、移動し続けたほうがいいと思う。",
+      "status": "Machine"
+    },
+    {
+      "id": 354578446,
+      "src": "b6beee7be091",
+      "ja": "{AngryA}{Body-A}妹が安全だって、約束できる？",
+      "status": "Machine"
+    },
+    {
+      "id": 354578447,
+      "src": "ef7445466206",
+      "ja": "{SadA}……わかった。あんたがそんなに行きたいなら。",
+      "status": "Machine"
+    },
+    {
+      "id": 354578450,
+      "src": "6b7f1616db5c",
+      "ja": "{FearB}私はテイヴィア。",
+      "status": "Machine"
+    },
+    {
+      "id": 354578451,
+      "src": "f7fc41806fc2",
+      "ja": "{FearA}待って、撃たないで……",
+      "status": "Machine"
+    },
+    {
+      "id": 354578452,
+      "src": "2b49461bb7db",
+      "ja": "{SeriousB}お前、一体何者だ！？",
+      "status": "Machine"
+    },
+    {
+      "id": 354578461,
+      "src": "b47cac2548c5",
+      "ja": "{ThinkingA}{Body-A}北にある、大きくなりつつある共同体の偵察係よ。{NormalA}外を回って生存者を探して、助けてるの。",
+      "status": "Machine"
+    },
+    {
+      "id": 354578473,
+      "src": "5dba10d287c6",
+      "ja": "{FearA}{Body-A}メッセージを見つけたの。",
+      "status": "Machine"
+    },
+    {
+      "id": 354578474,
+      "src": "fb4cd55ffa78",
+      "ja": "{AngryA}{Body-A}どうやって俺たちを見つけた？",
+      "status": "Machine"
+    },
+    {
+      "id": 354578475,
+      "src": "c97d666b1cbf",
+      "ja": "{ThinkingA}{Body-A}煙をたどってきたの。",
+      "status": "Machine"
+    },
+    {
+      "id": 354578476,
+      "src": "294b4ad55328",
+      "ja": "{AngryA}{Body-A}それが私の仕事よ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354578477,
+      "src": "d7eaebab18b4",
+      "ja": "{HappyB}みんなの分の食べ物も、きれいな水も、寝る場所もある。{HappyA}私たちに手を貸して、一からやり直せるチャンスよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354578478,
+      "src": "252e9d73e83a",
+      "ja": "{SeriousA}{Body-A}みんな、いいか……ダニーから学んだことが一つあるとすれば、{SeriousB}俺たちは固まって、自分の身は自分で守るしかないってことだ！",
+      "status": "Machine"
+    },
+    {
+      "id": 354578479,
+      "src": "804aaf64c65b",
+      "ja": "{SeriousA}{Body-A}こういう場所の噂は聞いたことがある。俺と……{SeriousC}「一緒に旅してた」奴は、一人でそういう場所を探しに行って、俺を置き去りにした。あいつは、こう思ってた……",
+      "status": "Machine"
+    },
+    {
+      "id": 354578480,
+      "src": "1379e4d76b30",
+      "ja": "{AngryA}{Body-A}ああ、冗談じゃねえ。相手がどんな連中かもわからねえんだぞ。{NormalB}俺がみんなといるのだって、ヴィンスに命を救われたからってだけだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354578481,
+      "src": "f2087ff6795c",
+      "ja": "{FearB}{Body-A}待てよ、生存者を見つけてるのか！？\u3000たくさん見つかるのか？",
+      "status": "Machine"
+    },
+    {
+      "id": 354578482,
+      "src": "498add00d6a6",
+      "ja": "{HappyA}{Body-A}じゃあ、行かなきゃな。エディがいるかもしれねえ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354578483,
+      "src": "4992133f7bb2",
+      "ja": "{SadA}{Body-A}最近はそう多くないけど……",
+      "status": "Machine"
+    },
+    {
+      "id": 354578486,
+      "src": "b475c1c108cd",
+      "ja": "{HappyC}なあ、行こうぜ。見ろよ、たらふく食ってそうだろ？\u3000それに身ぎれいだ。{HappyA}みんな、飯と熱いシャワーにありつきてえだろ！",
+      "status": "Machine"
+    },
+    {
+      "id": 354578500,
+      "src": "27a9b4b55dd4",
+      "ja": "ああ、話がうますぎる気がする。でも……本当なんだと思う。",
+      "status": "Machine"
+    },
+    {
+      "id": 354578502,
+      "src": "01a4ce11a8b2",
+      "ja": "{ThinkingA}{Body-A}待てよ。相手がどんな連中かもわからねえんだぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354578506,
+      "src": "adffb24f035a",
+      "ja": "{AngryB}{Body-A}その話はしたくねえよ、ワイアット。",
+      "status": "Machine"
+    },
+    {
+      "id": 354578507,
+      "src": "376e6eca786a",
+      "ja": "{AngryA}ラッセルみてえに、イカれたクソ野郎とつるむ羽目になるのはごめんだ！",
+      "status": "Machine"
+    },
+    {
+      "id": 354578508,
+      "src": "51996d640277",
+      "ja": "{SadA}{Body-A}あんなクソからは抜け出したんだよ、ワイアット。{ThinkingA}それに、あいつは最初っからイカれてたんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354578510,
+      "src": "41d1e4bdac40",
+      "ja": "ワイアット……",
+      "status": "Machine"
+    },
+    {
+      "id": 354578511,
+      "src": "4ef35472d815",
+      "ja": "{NormalC}{Body-A}だから、こいつもそういう奴かもしれねえって話だよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354578518,
+      "src": "6c8e45b5c4b2",
+      "ja": "{ThinkingB}{Body-A}あたしたちも行ったほうがいいかもよ、お姉ちゃん。{FearA}ローマンがまだあたしたちを探してても、そこなら手出しできないでしょ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354578519,
+      "src": "b8c9403c5092",
+      "ja": "{FearA}{Body-A}ねえ、あなたたちが警戒するのはわかるし、それも当然よ。{DisgustB}私なんてどこの馬の骨かもわからないし、確かに{FearC}外にはイカれたクソ野郎どももいる。",
+      "status": "Machine"
+    },
+    {
+      "id": 354578520,
+      "src": "b1700fe9a1a5",
+      "ja": "{SeriousC}{Body-A}ああ、{SeriousA}俺は行く。",
+      "status": "Machine"
+    },
+    {
+      "id": 354578522,
+      "src": "0acc7310f6e3",
+      "ja": "{SadA}{Body-A}ああ、行かなきゃならねえ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354578525,
+      "src": "aa621e605d69",
+      "ja": "{SadA}{Body-A}俺は……俺はよくわかんねえ。{FearA}外でこんなに長いこと過ごして、クソみてえなことをさんざん見てきたんだぞ。{SadA}期待なんかして、ほんとに意味あんのかよ？",
+      "status": "Machine"
+    },
+    {
+      "id": 354578526,
+      "src": "8d5e5b3e81be",
+      "ja": "知り合いに会えるかもしれない。",
+      "status": "Machine"
+    },
+    {
+      "id": 354578527,
+      "src": "35ddc8bfc022",
+      "ja": "安全な場所よ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354578528,
+      "src": "ce7b98d90bee",
+      "ja": "決めるのはあなたたちよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354578529,
+      "src": "40ce4f1ee373",
+      "ja": "{NormalA}{Body-A}決めるのはあなたたちよ。{SadA}もう一度言うけど、無理強いも説得もする気はない。{NormalA}ルールに従って、自分の役目を果たす気があるなら、歓迎する。",
+      "status": "Machine"
+    },
+    {
+      "id": 354578530,
+      "src": "fd605b492280",
+      "ja": "{ThinkingA}でも、今決めて。この辺りに来ることは、当分ないから。",
+      "status": "Machine"
+    },
+    {
+      "id": 354578531,
+      "src": "f3109a203bc5",
+      "ja": "{FearA}{Body-A}友達や家族とはぐれた人もいるでしょ……{FearB}望みは薄いけど、向こうで会えるかもしれない。",
+      "status": "Machine"
+    },
+    {
+      "id": 354578532,
+      "src": "548ee99a274b",
+      "ja": "{DisgustA}{Body-A}誰にとっても安全な場所よ。{FearA}壁の中での犯罪は許さない。例外はなし。{HappyB}略奪者もウォーカーも、ほかの誰のことも心配しなくていい。{HappyA}みんなで助け合ってるの。",
+      "status": "Machine"
+    },
+    {
+      "id": 354578533,
+      "src": "ab3446c92d7d",
+      "ja": "{HappyB}{Body-A}共同体には、あらゆる年代の人がいる。十代の子も、家族そろって暮らしてる人たちも。また人とつながれるチャンスよ。{FearA}昔みたいにね。",
+      "status": "Machine"
+    },
+    {
+      "id": 354578534,
+      "src": "b22ed1f6e934",
+      "ja": "あらゆる年代の人がいる。",
+      "status": "Machine"
+    },
+    {
+      "id": 354578535,
+      "src": "f4e0d176e569",
+      "ja": "{SadA}{Body-A}あんたの仲間、ステーツボロは通ったか？",
+      "status": "Machine"
+    },
+    {
+      "id": 354578536,
+      "src": "f4b03f1a6471",
+      "ja": "{HappyB}ええ、通ったはずよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354578537,
+      "src": "1038e19bc0cc",
+      "ja": "{NormalA}……わかった。{AngryA}でも、少しでも妙な真似したら、{AngryB}絶対に後悔させてやるからな！",
+      "status": "Machine"
+    },
+    {
+      "id": 354578538,
+      "src": "dbaedf1d11d8",
+      "ja": "{NormalB}{Body-A}ああ……{SadA}それに、嘘じゃないなら、もしかしたら……{NormalC}エディもいるかもしれねえ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354578539,
+      "src": "c1adadd50d97",
+      "ja": "{HappyB}{Body-A}あたしは信じるよ、ベッカ。この人を見てごらんよ。{HappyC}あたしたちみたいに苦労してきた人じゃない。筋は通ってるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354578540,
+      "src": "781890db3c75",
+      "ja": "{ThinkingB}{Body-A}……そんなわけないじゃん。",
+      "status": "Machine"
+    },
+    {
+      "id": 354578542,
+      "src": "93a1e61b4524",
+      "ja": "{SadA}シェル……バカみたいって思うかもしれないけど、{SurpriseB}あたし、ほんとは行きたいかも。",
+      "status": "Machine"
+    },
+    {
+      "id": 354578543,
+      "src": "36b51d515404",
+      "ja": "{NormalA}{Body-A}こんなことになる前と同じくらい、安全よ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354578545,
+      "src": "3944b37e3039",
+      "ja": "{ThinkingB}{Body-A}わかった？",
+      "status": "Machine"
+    },
+    {
+      "id": 354578546,
+      "src": "86fdb1d967c1",
+      "ja": "{SadA}{Body-A}ああ。わかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 354578547,
+      "src": "b15a0f8485a4",
+      "ja": "{HappyC}{Body-A}さて、一緒に行く顔ぶれは決まったみたいね。",
+      "status": "Machine"
+    },
+    {
+      "id": 354578554,
+      "src": "841770e9a86e",
+      "ja": "{NormalB}{Body-A}どうかな。安全な場所なんて、あんまり信じてねえんだ。{SadA}今はもう。",
+      "status": "Machine"
+    },
+    {
+      "id": 354578555,
+      "src": "8d94dce2d670",
+      "ja": "{NormalA}{Body-A}わかってる。{SadA}俺たちはもう、全員腹を決めたと思う。",
+      "status": "Machine"
+    },
+    {
+      "id": 354578560,
+      "src": "55bc82910782",
+      "ja": "{SadA}難しいのはわかるけど、これが最後のチャンスよ。この辺りに来ることは、当分ないから。",
+      "status": "Machine"
+    },
+    {
+      "id": 354578561,
+      "src": "57c65367a1df",
+      "ja": "{NormalA}そう思ってくれてうれしい。この辺りに来ることは、当分ないから。",
+      "status": "Machine"
+    },
+    {
+      "id": 354578562,
+      "src": "143e87042f81",
+      "ja": "{ThinkingA}{Body-A}友達や家族を見つけられるよう、できることは全部する。{SadA}でも、何も約束はできない。それはわかって。",
+      "status": "Machine"
+    },
+    {
+      "id": 354578564,
+      "src": "8f55d3d86e40",
+      "ja": "{NormalA}これ、どうする？",
+      "status": "Machine"
+    },
+    {
+      "id": 354578566,
+      "src": "8cd60ec854ca",
+      "ja": "{ThinkingA}{Body-A}そりゃ信じないよね、ラッセル。{AngryA}あんたは誰も信じないんだから！",
+      "status": "Machine"
+    },
+    {
+      "id": 354578567,
+      "src": "a7471a27cab3",
+      "ja": "{FearB}{Body-A}ねえ、なんでだめなの、ラッセル？\u3000食べ物も、薬もあって……それに――",
+      "status": "Machine"
+    },
+    {
+      "id": 354578568,
+      "src": "6320befb7f46",
+      "ja": "なら、残りたければここに残って。",
+      "status": "Machine"
+    },
+    {
+      "id": 354578569,
+      "src": "dc52b14e22ec",
+      "ja": "嘘なんかついてない。",
+      "status": "Machine"
+    },
+    {
+      "id": 354578570,
+      "src": "f1b9fae82333",
+      "ja": "どうすれば信じてくれる？",
+      "status": "Machine"
+    },
+    {
+      "id": 354578571,
+      "src": "340d229a586e",
+      "ja": "殺す気なら、とっくに殺してる。",
+      "status": "Machine"
+    },
+    {
+      "id": 354578572,
+      "src": "e014c309d42d",
+      "ja": "どう見ても、数はそっちが上でしょ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354578573,
+      "src": "bd310552c590",
+      "ja": "私たちが何するっていうの？\u3000食べるとか？",
+      "status": "Machine"
+    },
+    {
+      "id": 354578574,
+      "src": "d5c6eedc13a4",
+      "ja": "{ThinkingA}{Body-A}見つけた。",
+      "status": "Machine"
+    },
+    {
+      "id": 354578575,
+      "src": "58b4bb9de7eb",
+      "ja": "{HappyA}今のところ順調。話しかけてみる。幸運を祈ってて。",
+      "status": "Machine"
+    },
+    {
+      "id": 354578576,
+      "src": "bb55b74fc725",
+      "ja": "マジかよ！\u3000でかした！\u3000そっちは大丈夫か？",
+      "status": "Machine"
+    },
+    {
+      "id": 354578577,
+      "src": "6f8b01d51ec8",
+      "ja": "{NormalA}任せて。",
+      "status": "Machine"
+    },
+    {
+      "id": 354578578,
+      "src": "a348a4217ebf",
+      "ja": "ああ、幸運を祈る。気をつけろよ。無理強いはしないで、できるだけ多く連れてきてくれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354578579,
+      "src": "5d357c6ead50",
+      "ja": "{NormalA}{Body-A}明日は引き返して、物資集めの新しい作戦を考えよう。{ThinkingA}二手に分かれたほうがいいだろうな。片方は偵察して、ラーカーがいないか確かめる。",
+      "status": "Machine"
+    },
+    {
+      "id": 354578580,
+      "src": "ca68e688c07e",
+      "ja": "{AngryA}{Body-A}ああ。「薬」ね。",
+      "status": "Machine"
+    },
+    {
+      "id": 354578581,
+      "src": "c209de7c7059",
+      "ja": "{AngryB}ちょっと――",
+      "status": "Machine"
+    },
+    {
+      "id": 354578582,
+      "src": "23200e348c74",
+      "ja": "{AngryB}この女は信用できねえんだよ、ボニー！",
+      "status": "Machine"
+    },
+    {
+      "id": 354578587,
+      "src": "64f9db7e912b",
+      "ja": "{DisgustA}{Body-A}嘘なんかついてない。",
+      "status": "Machine"
+    },
+    {
+      "id": 354578588,
+      "src": "e10964cb86b0",
+      "ja": "{DisgustB}{Body-A}どうすれば信じてくれる？",
+      "status": "Machine"
+    },
+    {
+      "id": 354578589,
+      "src": "f3a1166e036a",
+      "ja": "{FearA}{Body-A}なら、残りたければここに残って。誰も無理やり連れていく気はない。{NormalA}来たいと思う人にだけ、来てほしいの。",
+      "status": "Machine"
+    },
+    {
+      "id": 354578590,
+      "src": "113068b65e68",
+      "ja": "{AngryB}{Body-A}いや、ふざけんな。この女、イカれてる！\u3000信用できねえ！",
+      "status": "Machine"
+    },
+    {
+      "id": 354578591,
+      "src": "4bc9f66781dc",
+      "ja": "{AngryA}{Body-A}気に入らねえよ、みんな。このまま立ち去ろうぜ。{SadA}この女は信用できねえ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354578592,
+      "src": "baf7d3ad34dc",
+      "ja": "{ThinkingB}{Body-A}そんなの、どうしてわかるの？",
+      "status": "Machine"
+    },
+    {
+      "id": 354578593,
+      "src": "87870231e962",
+      "ja": "{NormalA}保証はない。{FearA}無理に来なくてもいいけど、来てくれたらうれしい。",
+      "status": "Machine"
+    },
+    {
+      "id": 354578594,
+      "src": "aba56db2498a",
+      "ja": "{SadB}{Body-A}ラッセル、ねえ……",
+      "status": "Machine"
+    },
+    {
+      "id": 354578595,
+      "src": "f3d3b9842ec8",
+      "ja": "{SadA}{Body-A}わかんねえよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354578596,
+      "src": "c813b7c396a9",
+      "ja": "{SeriousB}動くんじゃねえ、クソが！",
+      "status": "Machine"
+    },
+    {
+      "id": 354578597,
+      "src": "fbc84dc3ba68",
+      "ja": "ヴィンス！",
+      "status": "Machine"
+    },
+    {
+      "id": 354578598,
+      "src": "7906ca83a2af",
+      "ja": "{ThinkingA}{Body-A}いい？\u3000単純な話、私たちには人手が要るの。{NormalA}みんなで来るか、分かれるか、どうするかはあなたたちが決めればいい。{FearA}でも、暗くなってからこんな開けた場所にいたくないの。",
+      "status": "Machine"
+    },
+    {
+      "id": 354578599,
+      "src": "d6b6dd0d33dc",
+      "ja": "{NormalA}だから、あと数分したら車に戻って出発する。{ThinkingA}せめて何人かはついてきてくれるといいんだけど。",
+      "status": "Machine"
+    },
+    {
+      "id": 354578600,
+      "src": "1fa154add798",
+      "ja": "{NormalC}{Body-A}まあ、あたしは行くよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354578601,
+      "src": "3264580a3db2",
+      "ja": "{ThinkingA}{Body-A}何が問題なのか、わかんねえんだけど？\u3000{ThinkingB}本気でここに残る気か？\u3000{AngryB}クソアライグマみてえに、食い物をあさって暮らすのかよ！？",
+      "status": "Machine"
+    },
+    {
+      "id": 354578602,
+      "src": "4c6620411e97",
+      "ja": "{SeriousC}{Body-A}みんな、俺を信じろ。{ThinkingA}そこには絶対行くべきだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354578603,
+      "src": "2ad1d6513644",
+      "ja": "{ThinkingA}{Body-A}ねえ、みんな。{FearC}だって、誰かに見つけてもらうために、あの写真を残してきたんじゃない？",
+      "status": "Machine"
+    },
+    {
+      "id": 354578604,
+      "src": "89dccc87f5e6",
+      "ja": "だってよ、{SadA}じゃあ何のためにあそこに写真を残してきたんだよ？",
+      "status": "Machine"
+    },
+    {
+      "id": 354578605,
+      "src": "6d675e67e353",
+      "ja": "{ThinkingA}{Body-A}でも、罠かもしれないじゃん！\u3000{FearA}あたしたちを殺す気だったらどうすんの？",
+      "status": "Machine"
+    },
+    {
+      "id": 354578606,
+      "src": "5f4645435909",
+      "ja": "{HappyA}{Body-A}そうだよ！\u3000{NormalB}外の連中はみんな、完全にイカれてる！\u3000俺たちみんな見てきただろ！",
+      "status": "Machine"
+    },
+    {
+      "id": 354578607,
+      "src": "a92fa79398e6",
+      "ja": "{DisgustB}{Body-A}でも、あたしたちはまともなままじゃない？",
+      "status": "Machine"
+    },
+    {
+      "id": 354578608,
+      "src": "244310e9e30f",
+      "ja": "{SadA}{Body-A}ほかと比べりゃな。",
+      "status": "Machine"
+    },
+    {
+      "id": 354578609,
+      "src": "72dc8e323f0d",
+      "ja": "{AngryA}{Body-A}殺す気なら、あなたたちはもう死んでる。{DisgustA}銃を持って、すぐそばまで忍び寄ってたんだから。",
+      "status": "Machine"
+    },
+    {
+      "id": 354578610,
+      "src": "575ef7e9cdd7",
+      "ja": "{AngryB}{Body-A}どう見ても、数はそっちが上でしょ。その気になれば、私を取り押さえられる。{AngryC}なんなら、安心できるまであなたたちの人質になってもいい。{DisgustA}誰もあなたたちを傷つけたりしない。",
+      "status": "Machine"
+    },
+    {
+      "id": 354578611,
+      "src": "b9b75f848b55",
+      "ja": "{ThinkingB}{Body-A}私たちが何するっていうの？\u3000食べるとか？",
+      "status": "Machine"
+    },
+    {
+      "id": 354578612,
+      "src": "316a2f323281",
+      "ja": "{FearE}{Body-A}……俺たちを食う気か？",
+      "status": "Machine"
+    },
+    {
+      "id": 354578613,
+      "src": "198de39b5de3",
+      "ja": "{HappyB}違う！\u3000冗談よ！\u3000ごめんなさい。",
+      "status": "Machine"
+    },
+    {
+      "id": 354578614,
+      "src": "4d40dffbd3a8",
+      "ja": "{AngryA}{Body-A}じゃあ、何が邪魔してんだよ？",
+      "status": "Machine"
+    },
+    {
+      "id": 354578615,
+      "src": "3dcc7105ae91",
+      "ja": "{HappyA}そこよ！\u3000何も邪魔してない！",
+      "status": "Machine"
+    },
+    {
+      "id": 354578616,
+      "src": "034c98d26b01",
+      "ja": "{ThinkingA}{Body-A}案外、悪くない考えだな。",
+      "status": "Machine"
+    },
+    {
+      "id": 354578617,
+      "src": "8001e8bb7b14",
+      "ja": "{HappyA}本気でそうする。あの場所を見たら、{HappyC}あなたたちの考えも変わるってわかってるから。",
+      "status": "Machine"
+    },
+    {
+      "id": 354578618,
+      "src": "034944cc5124",
+      "ja": "{NormalA}それで……一緒に来たい人は？",
+      "status": "Machine"
+    },
+    {
+      "id": 354578619,
+      "src": "1a47b820aade",
+      "ja": "{ThinkingA}私は誘いに来ただけ。一緒に来てもいいし、ここに残ってもいい。決めるのはあなたたちよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354578620,
+      "src": "04fb7a429c03",
+      "ja": "{AngryB}{Body-A}ボニー、現実見なよ！\u3000この人が本当だって言ったって、本当とは限らないじゃん。",
+      "status": "Machine"
+    },
+    {
+      "id": 354578621,
+      "src": "b33cf1f94962",
+      "ja": "{AngryD}{Body-A}ちょっと！\u3000あたしがリーランドに言ったのは――",
+      "status": "Machine"
+    },
+    {
+      "id": 354578622,
+      "src": "8ade15a9ac4d",
+      "ja": "{AngryA}{Body-A}落ち着け！",
+      "status": "Machine"
+    },
+    {
+      "id": 354578624,
+      "src": "93c58aff46b2",
+      "ja": "{AngryD}{Body-A}少なくとも、あたしのは事故だったよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 354578625,
+      "src": "ad4a45a177be",
+      "ja": "{AngryB}{Body-A}おい！\u3000いいかげんにしろ！",
+      "status": "Machine"
+    },
+    {
+      "id": 354578626,
+      "src": "bd7da72349e2",
+      "ja": "{AngryA}あんたなら、よくわかってるでしょ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354578627,
+      "src": "5eb0b6e9a4c7",
+      "ja": "{FearC}{Body-A}人を信じてなかったら、あたしはとっくに死んでた。それだけは確かだよ。{FearA}こっちが心を開けば、人は大事にしてくれるもんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354578628,
+      "src": "3aacb1da9b9b",
+      "ja": "{AngryB}{Body-A}ボニー、現実見なよ。あんたがバカ正直だからって、みんなもそうだとは限らないじゃん！",
+      "status": "Machine"
+    },
+    {
+      "id": 354578629,
+      "src": "335ae4ff59a6",
+      "ja": "{AngryA}{Body-A}いいかげんにしろ、ベッカ！",
+      "status": "Machine"
+    },
+    {
+      "id": 354578630,
+      "src": "5c8d9e143f45",
+      "ja": "{AngryA}リーランドもあんたを大事にしてた？\u3000一人で逃げるのを放っといたくせに？",
+      "status": "Machine"
+    },
+    {
+      "id": 354578631,
+      "src": "4890a8f70ebc",
+      "ja": "{DisgustA}気にすんな。",
+      "status": "Machine"
+    },
+    {
+      "id": 354578632,
+      "src": "568cc12e599b",
+      "ja": "{ThinkingA}{Body-A}何だよ！？\u3000あいつは{AngryA}クソ野郎だったろ！\u3000{NormalB}シェルとベッカが仲間になる前に死んでくれて、よかったと思えよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354578633,
+      "src": "a9b1bccc568d",
+      "ja": "{ThinkingB}{Body-A}なんで？",
+      "status": "Machine"
+    },
+    {
+      "id": 354578634,
+      "src": "6ffdb92067d0",
+      "ja": "{AngryA}{Body-A}あのトラックストップは、いつ死んでもおかしくねえ場所だったんだぞ！\u3000ハイウェイのすぐ脇だぜ、まったく！\u3000{DisgustA}あんたらと病気の年寄り連中で守れるわけなかった！",
+      "status": "Machine"
+    },
+    {
+      "id": 354578635,
+      "src": "28fa61bf6bef",
+      "ja": "{DisgustA}{Body-A}あいつがまだあんたらを探してるわけねえよ。{NormalB}あのトラックストップには行ってみたけど……もう誰も残ってなかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 354578636,
+      "src": "a24cdba81471",
+      "ja": "{NormalB}{Body-A}ローマンは問題じゃねえ。{AngryA}この女についていくほうが、よっぽど命取りだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 354578639,
+      "src": "79df85b2e2f9",
+      "ja": "{HappyB}{Body-A}これはいい話だよ。{HappyA}絶対そう。",
+      "status": "Machine"
+    },
+    {
+      "id": 354578640,
+      "src": "e7ab6dafa044",
+      "ja": "{SeriousC}うまくいくって、どうしてわかる？",
+      "status": "Machine"
+    },
+    {
+      "id": 354578641,
+      "src": "6a8ff6cdf2af",
+      "ja": "{SadA}{Body-A}保証はない。",
+      "status": "Machine"
+    },
+    {
+      "id": 354578642,
+      "src": "3da9e68f29f1",
+      "ja": "保証はない。",
+      "status": "Machine"
+    },
+    {
+      "id": 354578643,
+      "src": "2357768ea54f",
+      "ja": "約束する。",
+      "status": "Machine"
+    },
+    {
+      "id": 354578644,
+      "src": "be15c8dd0f8b",
+      "ja": "{ThinkingA}{Body-A}約束する。",
+      "status": "Machine"
+    },
+    {
+      "id": 354578645,
+      "src": "91ee83c37ed9",
+      "ja": "ほかに道がある？",
+      "status": "Machine"
+    },
+    {
+      "id": 354578646,
+      "src": "794cd9212dad",
+      "ja": "{FearA}{Body-A}ほかに道がある？\u3000ここに残るの？",
+      "status": "Machine"
+    },
+    {
+      "id": 354578647,
+      "src": "af8588e3b56c",
+      "ja": "{NormalB}{Body-A}でも、頭を使うこと……それがあるから、俺たちは生きてられるんだろ！",
+      "status": "Machine"
+    },
+    {
+      "id": 354578648,
+      "src": "29ce1d99fb2f",
+      "ja": "{SadA}{Body-A}意味あるに決まってるでしょ、ラッセル。{ThinkingA}あたしたちに残ってるのは、希望だけなんだから！",
+      "status": "Machine"
+    },
+    {
+      "id": 354578649,
+      "src": "26dc219b92fc",
+      "ja": "{NormalA}{Body-A}ただ、覚えておいて。ここに残ったら、ほかに誰も見つけに来てはくれない。{ThinkingA}当分はね。",
+      "status": "Machine"
+    },
+    {
+      "id": 354578650,
+      "src": "ad71e6f55c76",
+      "ja": "{ThinkingA}{Body-A}で、どうするんだ、みんな？",
+      "status": "Machine"
+    }
+  ]
+}

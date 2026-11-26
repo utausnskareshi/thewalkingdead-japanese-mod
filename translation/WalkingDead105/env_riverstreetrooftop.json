@@ -1,0 +1,1453 @@
+{
+  "schema": 1,
+  "set": "WalkingDead105",
+  "landb": "env_riverstreetrooftop_english.landb",
+  "entries": [
+    {
+      "id": 316764161,
+      "src": "3e1b440afb45",
+      "ja": "話したいこと、ある？",
+      "status": "Machine"
+    },
+    {
+      "id": 316764162,
+      "src": "f5c915903395",
+      "ja": "集中しよう。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764163,
+      "src": "60b73062aa8f",
+      "ja": "ケニーは友達だった。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764164,
+      "src": "84f2ce8ff139",
+      "ja": "クレムをさらったクソ野郎のせいだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764165,
+      "src": "81975ee9d3a5",
+      "ja": "{Body-A}{AngryA}話す気はないってことね。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764166,
+      "src": "bca9225c5512",
+      "ja": "友達を二人亡くしたばかりなんだ。無理もないだろ？",
+      "status": "Machine"
+    },
+    {
+      "id": 316764167,
+      "src": "32499554e102",
+      "ja": "{Body-B}{SadA}話すことはない。{AngryA}今やるべきことに集中しないと。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764168,
+      "src": "a6bc45f0ef99",
+      "ja": "{Body-A}{NormalB}立ち止まってる暇がないのはわかってる。{WorriedA}でも……{SadA}あんたは機械じゃないんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764169,
+      "src": "4bdb69bff744",
+      "ja": "{Body-B}{SadA}ケニーは友達だった。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764170,
+      "src": "ae7f6ff6f7a0",
+      "ja": "{Body-A}{ThinkingA}死んだからって、{WorriedA}すぐにその罪を許さなきゃいけないわけじゃないけどね。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764171,
+      "src": "b5690c6a613b",
+      "ja": "今どきじゃ、あれでも友達と呼べる相手だった。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764172,
+      "src": "f690ec802f65",
+      "ja": "{NormalB}わかるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764173,
+      "src": "7367c30a8016",
+      "ja": "{Body-B}{SadA}好かれにくい奴だったが、{NormalC}俺はたいていあいつと同じ考えだった。{HappyA}だから、二人そろってクソ野郎だったってわけだ、{NormalD}たぶんな。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764175,
+      "src": "4918001693f8",
+      "ja": "これで二人だ。クレメンタインをさらったクソ野郎には、ベンとケニーの分まで償わせてやる。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764176,
+      "src": "6b05b58ee9f3",
+      "ja": "{Body-A}{WorriedA}冷静にね、リー。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764177,
+      "src": "fa81296ad76e",
+      "ja": "あいつがいなけりゃ、俺たちはこんなところにいなかった。{AngryB}みんな一緒にヴァーノンから身を守れたし、{AngryC}今ごろは海の上だった。{SadB}みんな生きてたはずなんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764178,
+      "src": "c55f3383a35a",
+      "ja": "ねえリー、最悪のタイミングなのはわかってるけど、はっきりさせておきたいことがあるの。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764179,
+      "src": "3014386220a6",
+      "ja": "何だ？",
+      "status": "Machine"
+    },
+    {
+      "id": 316764180,
+      "src": "72bd5f6b0403",
+      "ja": "{Body-A}{ThinkingA}クレメンタインのこと。{SadA}あんたがあの子をケニーに託したかったのは知ってる。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764181,
+      "src": "48c06ec11330",
+      "ja": "{Body-B}{NormalB}ああ。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764182,
+      "src": "2d53034925ab",
+      "ja": "{AngryA}で？",
+      "status": "Machine"
+    },
+    {
+      "id": 316764183,
+      "src": "335a6d77fed8",
+      "ja": "ほかに選びようがない。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764184,
+      "src": "8434416e0821",
+      "ja": "あの子を……守れる家族を見つけてやってくれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764185,
+      "src": "e25f7c3f5c8a",
+      "ja": "あんたたちになら、あの子を任せられる。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764186,
+      "src": "6e6206b686d9",
+      "ja": "{Body-B}{NormalC}ほかに選びようがない。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764187,
+      "src": "63619ef2a02e",
+      "ja": "{Body-A}{AngryB}そう、ないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764188,
+      "src": "a23bbaddd4b0",
+      "ja": "{Body-A}{SickA}落ち着けよ、クリスタ。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764189,
+      "src": "ac6de17d9496",
+      "ja": "{AngryA}あんたが望んでたのがケニーだってことはどうでもいい。{ThinkingA}でも、これだけはわかっておいて。{WorriedA}心配はいらないから。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764190,
+      "src": "5eb44c74c452",
+      "ja": "{NormalD}わかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764205,
+      "src": "398883b47cab",
+      "ja": "{Body-B}{DisgustA}できるだけあの子の面倒を見て、{AngryA}それから、あの子を守れる家族を見つけてやってくれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764206,
+      "src": "014f0e044367",
+      "ja": "{Body-A}{AngryA}俺たちだって守れるさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764207,
+      "src": "e909376d20be",
+      "ja": "{ThinkingA}お前と彼女とじゃ、望んでるものが違うかもしれないぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764208,
+      "src": "dab4fa8fde68",
+      "ja": "{Body-A}{AngryA}もうやめて。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764209,
+      "src": "49139669099d",
+      "ja": "{AngryA}いいだろう。{NormalC}だが、俺の言ったことは忘れるな。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764210,
+      "src": "517a7c443d51",
+      "ja": "あの子は大丈夫だよ、リー。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764213,
+      "src": "e8882a698930",
+      "ja": "{Body-B}{HappyA}あんたたちになら、あの子を任せられる。{ThinkingA}守ってやってくれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764214,
+      "src": "73d5b02ab5c2",
+      "ja": "{Body-A}{HappyA}できるだけのことはするよ。{ThinkingA}わかってるでしょ。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764215,
+      "src": "404d8110459b",
+      "ja": "あんたは……大丈夫か？",
+      "status": "Machine"
+    },
+    {
+      "id": 316764216,
+      "src": "bdd6a1fb0a0a",
+      "ja": "どうかしたのか？",
+      "status": "Machine"
+    },
+    {
+      "id": 316764217,
+      "src": "21969e56c4cd",
+      "ja": "よかった。ありがとう。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764218,
+      "src": "e2c535a0aa9e",
+      "ja": "{Body-B}{NormalD}あんたは……{SadA}大丈夫か？",
+      "status": "Machine"
+    },
+    {
+      "id": 316764219,
+      "src": "4bbc4b9f01fd",
+      "ja": "{Body-A}{SadA}それはこっちのセリフだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764220,
+      "src": "276c090e6228",
+      "ja": "さっき、屋根裏でのことだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764221,
+      "src": "23c521713e83",
+      "ja": "{ThinkingA}何でもない。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764222,
+      "src": "12ac01fd2267",
+      "ja": "何でもないって、何が？",
+      "status": "Machine"
+    },
+    {
+      "id": 316764223,
+      "src": "b64c51b8e0a9",
+      "ja": "{DisgustA}とにかく、先へ進もう。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764224,
+      "src": "381689367096",
+      "ja": "{Body-B}{ThinkingA}どうかしたのか？",
+      "status": "Machine"
+    },
+    {
+      "id": 316764225,
+      "src": "7cfdcd3feedf",
+      "ja": "あんたの仲間が死ぬところを見たばっかりなんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764226,
+      "src": "ef3252eb6709",
+      "ja": "そうじゃない、その前の、屋根裏でのことだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764227,
+      "src": "23c521713e83",
+      "ja": "{ThinkingA}何でもない。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764228,
+      "src": "12ac01fd2267",
+      "ja": "何でもないって、何が？",
+      "status": "Machine"
+    },
+    {
+      "id": 316764229,
+      "src": "b64c51b8e0a9",
+      "ja": "{DisgustA}とにかく、先へ進もう。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764230,
+      "src": "b1935953b841",
+      "ja": "{Body-B}{NormalB}よかった。{HappyA}ありがとう。あんたたちが精一杯やるなら、{ThinkingA}俺はそれを信じるよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764231,
+      "src": "5d53ece63936",
+      "ja": "{Body-A}{HappyA}それしかできないもんね。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764232,
+      "src": "94fbdae42ea6",
+      "ja": "{Body-A}{ThinkingA}オミッドと私は、自分たちの身を守らなきゃいけない。あの子のために。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764233,
+      "src": "1e2400b0188e",
+      "ja": "ああ、そうしてくれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764234,
+      "src": "d5ab14f038fe",
+      "ja": "{Body-B}{ThinkingA}ああ、そうしてくれ。{NormalC}危ない役目は全部俺が引き受ける。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764235,
+      "src": "1f81a70d141d",
+      "ja": "{Body-A}{WorriedA}必ずしもそういう意味じゃ{ThinkingA}ないんだけど。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764236,
+      "src": "9b3f8c9c15a5",
+      "ja": "{AngryA}俺はそういう意味で言ってる。{ThinkingA}そうするしかないんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764237,
+      "src": "51112a9e9bb4",
+      "ja": "あの子を守れる家族を見つけてやってくれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764262,
+      "src": "e25f7c3f5c8a",
+      "ja": "あんたたちになら、あの子を任せられる。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764263,
+      "src": "ddf4cf7321f9",
+      "ja": "{Body-A}{AngryA}もう……{AngryB}クソッ。何も心配しなくていいから、{AngryA}いい？\u3000{ThinkingA}まあ、心配してるようにも見えないけどね。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764264,
+      "src": "3349c443e6f7",
+      "ja": "{Body-A}{AngryA}じゃあ、話は決まりだね。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764265,
+      "src": "cbd37f6a3699",
+      "ja": "{Body-A}{ThinkingA}ああ、決まりだな、ハニー。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764266,
+      "src": "2e37ae4f70a4",
+      "ja": "クソッ、ここを渡るときは気をつけて。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764267,
+      "src": "cea62e9b0cbe",
+      "ja": "リバー・ストリートはすぐそこだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764268,
+      "src": "8c684de399aa",
+      "ja": "おっと、気をつけろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764269,
+      "src": "b3b9422ee7f8",
+      "ja": "建物の中までいっぱい……",
+      "status": "Machine"
+    },
+    {
+      "id": 316764270,
+      "src": "a3e60f19c36f",
+      "ja": "あいつら、次の飯がどこにあるかわかんないもんな。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764271,
+      "src": "da7b568e9848",
+      "ja": "ああ。わからないんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764272,
+      "src": "1d9919178589",
+      "ja": "ずいぶんなことを言うな。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764273,
+      "src": "39848fe7d663",
+      "ja": "ここは気をつけろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764274,
+      "src": "54c92b4cb288",
+      "ja": "ああ。わからないんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764275,
+      "src": "9f68d819a30a",
+      "ja": "お、俺はそういうつもりじゃ――",
+      "status": "Machine"
+    },
+    {
+      "id": 316764276,
+      "src": "16f379c659d9",
+      "ja": "いいんだ。行こう。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764277,
+      "src": "add5c14742e5",
+      "ja": "ずいぶんなことを言うな。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764278,
+      "src": "9f68d819a30a",
+      "ja": "お、俺はそういうつもりじゃ――",
+      "status": "Machine"
+    },
+    {
+      "id": 316764279,
+      "src": "16f379c659d9",
+      "ja": "いいんだ。行こう。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764280,
+      "src": "39848fe7d663",
+      "ja": "ここは気をつけろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764281,
+      "src": "f78b6ae6c216",
+      "ja": "ああ、これ以上の事故はごめんだからな。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764282,
+      "src": "eb86bd79d9a9",
+      "ja": "悪い。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764283,
+      "src": "44fa135c2ae4",
+      "ja": "大丈夫だよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764284,
+      "src": "909cead75098",
+      "ja": "この人も、悪気があったわけじゃ……",
+      "status": "Machine"
+    },
+    {
+      "id": 316764285,
+      "src": "0c5cbdada37f",
+      "ja": "動いてるほうが気が楽だぜ。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764286,
+      "src": "01fe8059b396",
+      "ja": "しっかりやってるな。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764287,
+      "src": "b6957a2471bc",
+      "ja": "止まってられない。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764288,
+      "src": "1338d0111304",
+      "ja": "覚悟はいいか？",
+      "status": "Machine"
+    },
+    {
+      "id": 316764289,
+      "src": "cc0414eee3f4",
+      "ja": "全部だよ。毎晩毎晩な。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764290,
+      "src": "01fe8059b396",
+      "ja": "しっかりやってるな。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764291,
+      "src": "3172ca6b6129",
+      "ja": "やれちゃいねえよ。でも、何とかやろうとはしてるんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764292,
+      "src": "c4dc542b511f",
+      "ja": "何があったんだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 316764293,
+      "src": "2decad401bfe",
+      "ja": "正直に言うとな……",
+      "status": "Machine"
+    },
+    {
+      "id": 316764294,
+      "src": "f6aa05a16d74",
+      "ja": "あのぶっ壊れたキャンピングカーで、カーチャと横になってた夜、あんたたちのことをちっとも考えてねえって、あいつに何度どやされたと思う？",
+      "status": "Machine"
+    },
+    {
+      "id": 316764295,
+      "src": "d733130b529e",
+      "ja": "俺たちは止まってられない。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764296,
+      "src": "019d7a0e5aee",
+      "ja": "で、その野郎をどうやって見つける？",
+      "status": "Machine"
+    },
+    {
+      "id": 316764297,
+      "src": "c171426b4e60",
+      "ja": "そのとおりだ。止まってられるかよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764298,
+      "src": "4cfad5f91011",
+      "ja": "とにかくホテルまで行って、固まって動いて、頭を使う。それだけだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764299,
+      "src": "69fd833808ed",
+      "ja": "もうそんなに遠くないぜ。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764300,
+      "src": "bba6045ad867",
+      "ja": "俺の中には、痛みがたっぷり溜まってんだ、リー。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764301,
+      "src": "7b98bc2b3438",
+      "ja": "何が来ても、覚悟はいいか？",
+      "status": "Machine"
+    },
+    {
+      "id": 316764302,
+      "src": "aa0a9617e349",
+      "ja": "ほんの少しでも、そいつを吐き出してえんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764303,
+      "src": "e8c9a9193ccd",
+      "ja": "あのクソ野郎に……迫ってるってのが、悪くねえ気分なんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764304,
+      "src": "d968c7d40e11",
+      "ja": "ここを渡るときは気をつけろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764305,
+      "src": "f4100dad6197",
+      "ja": "あの野郎に連絡して、今から行くぞって教えてやったらどうだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764306,
+      "src": "90d286a4a39f",
+      "ja": "ああ、もちろん持ってる。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764307,
+      "src": "5ded6208017a",
+      "ja": "冗談はよせ。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764308,
+      "src": "e24a13d35e3e",
+      "ja": "あのトランシーバー、持ってるか？",
+      "status": "Machine"
+    },
+    {
+      "id": 316764309,
+      "src": "2d731979b0f7",
+      "ja": "お断り。ウォーカーだらけの暗闇の大口だぞ？\u3000クソ食らえだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764310,
+      "src": "6b59cdae8cdb",
+      "ja": "一体も見えない。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764311,
+      "src": "662505ef294b",
+      "ja": "この屋根、崩れるかもしれない。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764312,
+      "src": "50f02a03b1c5",
+      "ja": "ここを離れよう。今すぐだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764313,
+      "src": "6ad8faa3d297",
+      "ja": "あいつらの音、聞こえるでしょ？",
+      "status": "Machine"
+    },
+    {
+      "id": 316764314,
+      "src": "a957815204d8",
+      "ja": "みんなもう慣れっこになってるけど、俺にはまだあいつらのにおいがわかるぜ。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764315,
+      "src": "61a742f38c58",
+      "ja": "下には一体も見えないぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764316,
+      "src": "5ed94defda6b",
+      "ja": "言われるまでもないって。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764317,
+      "src": "662505ef294b",
+      "ja": "この屋根、崩れるかもしれない。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764318,
+      "src": "ffc738ae36bd",
+      "ja": "ここを離れよう。今すぐだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764319,
+      "src": "328d1bfba271",
+      "ja": "そう。それだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764320,
+      "src": "3f66cef3a712",
+      "ja": "におわないか？\u3000俺にはにおう。何年か先、こんなのが全部終わっても、このにおいはきっとクソったれな夢に出てくるぜ。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764322,
+      "src": "dce8a60ac816",
+      "ja": "うっ。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764323,
+      "src": "bbfc7b662e22",
+      "ja": "あっ、クソッ。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764324,
+      "src": "fd38ff11bddf",
+      "ja": "本当にすまねえ。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764325,
+      "src": "360b4225f02b",
+      "ja": "はあ……まったく。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764326,
+      "src": "6b127cd43834",
+      "ja": "取り戻さないと。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764327,
+      "src": "986a906e9149",
+      "ja": "リーの言うとおりだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764329,
+      "src": "6bbe6d3899e7",
+      "ja": "あれがなくても、その野郎は見つけられる。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764330,
+      "src": "44d1c164760d",
+      "ja": "いいんだ。誰が下りるか決めればいいだけだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764331,
+      "src": "25f60aabf85d",
+      "ja": "取り戻さないと。あれはあの子とつながる命綱なんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764332,
+      "src": "9b7d5d32e1e4",
+      "ja": "見つけられなかったらどうする？\u3000あれから得られる手がかりは、全部必要なんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764333,
+      "src": "48f78bdbee17",
+      "ja": "わかってないでしょ。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764334,
+      "src": "948bcba91df4",
+      "ja": "もう考えた。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764335,
+      "src": "abed2f350c2b",
+      "ja": "放っておけ。あれは要らない。あの男の居場所はつかんでる。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764336,
+      "src": "e919ed41c500",
+      "ja": "ああ、俺も同感だ。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764337,
+      "src": "8c8931b58336",
+      "ja": "じゃあ、見失ったら？\u3000どこから探せばいいかもわからなくなったら？\u3000どんなに小さな手がかりだって、すごく貴重なんだよ。あれは必要なの。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764338,
+      "src": "b7a2464eebc1",
+      "ja": "クソッ、すまねえ。ちゃんと考えようぜ。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764339,
+      "src": "10af45d1f58c",
+      "ja": "放っておけ。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764340,
+      "src": "a33ce5770bff",
+      "ja": "やってくれたな。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764341,
+      "src": "0f4aba408668",
+      "ja": "やってくれたな。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764342,
+      "src": "bfddf163886b",
+      "ja": "あれがあの子を見つけるのにどれだけ大事か、わかってるのか？",
+      "status": "Machine"
+    },
+    {
+      "id": 316764343,
+      "src": "1a8da20a5cd0",
+      "ja": "先生、だから悪かったって。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764344,
+      "src": "0a017520a7fc",
+      "ja": "あの子の居場所はわかってる。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764345,
+      "src": "79abca8891d7",
+      "ja": "ちょっと。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764346,
+      "src": "755444ada0e2",
+      "ja": "ああもう、知るか。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764347,
+      "src": "541bb93e30a0",
+      "ja": "クソッ、本当にすまねえ。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764348,
+      "src": "32126e51e0ab",
+      "ja": "今のところはな。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764349,
+      "src": "6acd7346b688",
+      "ja": "もういい。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764350,
+      "src": "0e36cb11c10b",
+      "ja": "マジで、本当にすまねえ。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764351,
+      "src": "31337320b06b",
+      "ja": "あれは取り戻さないと。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764352,
+      "src": "966d1d7c8503",
+      "ja": "相棒、本当にすまねえ。ちょっと……クソッ、つま先を引っかけちまって。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764353,
+      "src": "f4747c253826",
+      "ja": "本当に要るか？",
+      "status": "Machine"
+    },
+    {
+      "id": 316764354,
+      "src": "5f9a2b795615",
+      "ja": "要る。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764355,
+      "src": "9aa67f221ff7",
+      "ja": "その野郎の居場所はわかってんだぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764356,
+      "src": "8c8931b58336",
+      "ja": "じゃあ、見失ったら？\u3000どこから探せばいいかもわからなくなったら？\u3000どんなに小さな手がかりだって、すごく貴重なんだよ。あれは必要なの。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764357,
+      "src": "b7a2464eebc1",
+      "ja": "クソッ、すまねえ。ちゃんと考えようぜ。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764358,
+      "src": "948bcba91df4",
+      "ja": "もう考えた。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764359,
+      "src": "429db5f4795c",
+      "ja": "クリスタ！\u3000なんてこった、クソッ！",
+      "status": "Machine"
+    },
+    {
+      "id": 316764360,
+      "src": "bad654b2b8e3",
+      "ja": "取ったよ、引き上げて。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764361,
+      "src": "9f8928b95482",
+      "ja": "クソッ、届かねえ。急いで何か探してくれるか？",
+      "status": "Machine"
+    },
+    {
+      "id": 316764362,
+      "src": "951c18239140",
+      "ja": "急いでくれると助かるんだけど。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764363,
+      "src": "0c24129a5af0",
+      "ja": "クソッ、クリスタから目を離すなよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764364,
+      "src": "c1306eccc658",
+      "ja": "何か見えるか？",
+      "status": "Machine"
+    },
+    {
+      "id": 316764365,
+      "src": "c11384235ccd",
+      "ja": "何も。だから困ってるの。ここから出して。今すぐ。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764366,
+      "src": "ac4aa0df1403",
+      "ja": "何か探してくれよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 316764367,
+      "src": "5fce291f1fbb",
+      "ja": "届かねえ！",
+      "status": "Machine"
+    },
+    {
+      "id": 316764368,
+      "src": "51a718b55f68",
+      "ja": "飛び上がってるってば！",
+      "status": "Machine"
+    },
+    {
+      "id": 316764369,
+      "src": "17abfcb3c69f",
+      "ja": "んぐっ……飛び上がれるか？",
+      "status": "Machine"
+    },
+    {
+      "id": 316764370,
+      "src": "a1a0cccd2ef1",
+      "ja": "ここ、真っ暗なんだけど！",
+      "status": "Machine"
+    },
+    {
+      "id": 316764371,
+      "src": "a8de61eea27b",
+      "ja": "椅子か何か探せよ！",
+      "status": "Machine"
+    },
+    {
+      "id": 316764372,
+      "src": "3dcca2490fa3",
+      "ja": "んんっ……",
+      "status": "Machine"
+    },
+    {
+      "id": 316764373,
+      "src": "a0a879a0451d",
+      "ja": "クソッ、何か聞こえる。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764374,
+      "src": "ce7a9a38d83b",
+      "ja": "ほら……",
+      "status": "Machine"
+    },
+    {
+      "id": 316764375,
+      "src": "c4b5ffb6998a",
+      "ja": "もう、早くここから出たいんだけど。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764377,
+      "src": "ccb4f158834b",
+      "ja": "これにつかまれ。引き上げる。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764378,
+      "src": "a7457877b4f7",
+      "ja": "これじゃ役に立たない。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764379,
+      "src": "a1845e5fe062",
+      "ja": "何か頑丈なものが要る。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764380,
+      "src": "ffec8481edc4",
+      "ja": "よし。ありがと。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764382,
+      "src": "7f863a9ce0a8",
+      "ja": "ああっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 316764383,
+      "src": "cae7b395a1e6",
+      "ja": "うっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 316764384,
+      "src": "d1ac7a6dbab1",
+      "ja": "クソッ！\u3000ここまで飛び上がれ、ハニー！",
+      "status": "Machine"
+    },
+    {
+      "id": 316764385,
+      "src": "57e5b8ae8177",
+      "ja": "急げ！\u3000飛べ！",
+      "status": "Machine"
+    },
+    {
+      "id": 316764388,
+      "src": "5c2acab596ee",
+      "ja": "クリスタを頼む、ケン！",
+      "status": "Machine"
+    },
+    {
+      "id": 316764394,
+      "src": "470b2cada62a",
+      "ja": "クリスタを助けろ。クソッ、聞こえてんのか！？",
+      "status": "Machine"
+    },
+    {
+      "id": 316764395,
+      "src": "ca549bf10e15",
+      "ja": "時間がねえんだよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764396,
+      "src": "d9fa8e26868b",
+      "ja": "急げ急げ！",
+      "status": "Machine"
+    },
+    {
+      "id": 316764397,
+      "src": "156eb43f24f0",
+      "ja": "クソッ！\u3000中にいやがる！",
+      "status": "Machine"
+    },
+    {
+      "id": 316764400,
+      "src": "6b424bbb867d",
+      "ja": "ケニーを引き上げろ！",
+      "status": "Machine"
+    },
+    {
+      "id": 316764401,
+      "src": "89a982cea718",
+      "ja": "うわっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 316764402,
+      "src": "3bc0d095c8f9",
+      "ja": "つかまえたぞ、ハニー！",
+      "status": "Machine"
+    },
+    {
+      "id": 316764404,
+      "src": "ba84268a6cf1",
+      "ja": "どこだ！？",
+      "status": "Machine"
+    },
+    {
+      "id": 316764405,
+      "src": "99b907076243",
+      "ja": "飛べ！",
+      "status": "Machine"
+    },
+    {
+      "id": 316764406,
+      "src": "0ec5f104fc0a",
+      "ja": "逃げるんだ！",
+      "status": "Machine"
+    },
+    {
+      "id": 316764407,
+      "src": "8c6af58acca1",
+      "ja": "どこだ！？",
+      "status": "Machine"
+    },
+    {
+      "id": 316764408,
+      "src": "58bbc598e006",
+      "ja": "ここまで飛べ、ケン！\u3000つかまえてやる！",
+      "status": "Machine"
+    },
+    {
+      "id": 316764409,
+      "src": "c6dda5d97ee3",
+      "ja": "逃げるんだ！\u3000行け！\u3000何とかして助けに行く！",
+      "status": "Machine"
+    },
+    {
+      "id": 316764410,
+      "src": "a17374d11fa5",
+      "ja": "あいつ、どこ行ったんだよ、クソッ！？",
+      "status": "Machine"
+    },
+    {
+      "id": 316764411,
+      "src": "6923c9fa7e65",
+      "ja": "離れやがれ、クソが！",
+      "status": "Machine"
+    },
+    {
+      "id": 316764412,
+      "src": "ab16eba8a065",
+      "ja": "ぐああっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 316764413,
+      "src": "0fb35d825211",
+      "ja": "やめろ！！！",
+      "status": "Machine"
+    },
+    {
+      "id": 316764414,
+      "src": "4e7f93215d75",
+      "ja": "助けに行くぞ！",
+      "status": "Machine"
+    },
+    {
+      "id": 316764415,
+      "src": "939d43de3891",
+      "ja": "なんてこった……",
+      "status": "Machine"
+    },
+    {
+      "id": 316764417,
+      "src": "0fb35d825211",
+      "ja": "やめろ！！！",
+      "status": "Machine"
+    },
+    {
+      "id": 316764418,
+      "src": "1119208679e1",
+      "ja": "中に入って助けに行くぞ！",
+      "status": "Machine"
+    },
+    {
+      "id": 316764419,
+      "src": "b70fbd34250f",
+      "ja": "無理だ！",
+      "status": "Machine"
+    },
+    {
+      "id": 316764420,
+      "src": "fa088833c844",
+      "ja": "行くしかないんだ！",
+      "status": "Machine"
+    },
+    {
+      "id": 316764421,
+      "src": "a8e23c80fe97",
+      "ja": "リー――",
+      "status": "Machine"
+    },
+    {
+      "id": 316764422,
+      "src": "946dfe335177",
+      "ja": "なんてこった……",
+      "status": "Machine"
+    },
+    {
+      "id": 316764432,
+      "src": "593fab4e3859",
+      "ja": "棒",
+      "status": "Machine"
+    },
+    {
+      "id": 316764433,
+      "src": "7aaa37a14e76",
+      "ja": "ベニヤ板",
+      "status": "Machine"
+    },
+    {
+      "id": 316764434,
+      "src": "c83b65791b5b",
+      "ja": "バケツ",
+      "status": "Machine"
+    },
+    {
+      "id": 316764436,
+      "src": "e85ad086812d",
+      "ja": "先に進むぞ、このノロマどもが。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764437,
+      "src": "6a3925fd850c",
+      "ja": "ど……どこ行ったんだ？",
+      "status": "Machine"
+    },
+    {
+      "id": 316764438,
+      "src": "fec67af8444b",
+      "ja": "死んだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764439,
+      "src": "810d7c3ca6aa",
+      "ja": "わからない。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764440,
+      "src": "9be80e43de6c",
+      "ja": "逃げたのかもしれない。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764441,
+      "src": "7066bf02597d",
+      "ja": "行け！\u3000俺も……俺も、すぐ……",
+      "status": "Machine"
+    },
+    {
+      "id": 316764442,
+      "src": "d139d18f0d04",
+      "ja": "あいつは、あんたのために下りたんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764443,
+      "src": "743c5fa5bb3a",
+      "ja": "わかってる。あの人は……",
+      "status": "Machine"
+    },
+    {
+      "id": 316764444,
+      "src": "afe8906f29cd",
+      "ja": "死んだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764445,
+      "src": "ab6839f8a79c",
+      "ja": "死んでないかもしれない。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764446,
+      "src": "8a73df6b8120",
+      "ja": "わからない。まだ下にいるのかもしれない。あいつは……逃げてる最中かもしれないし、あいつは……もう死んでるのかもしれない。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764447,
+      "src": "d139d18f0d04",
+      "ja": "あいつは、あんたのために下りたんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764448,
+      "src": "743c5fa5bb3a",
+      "ja": "わかってる。あの人は……",
+      "status": "Machine"
+    },
+    {
+      "id": 316764449,
+      "src": "face78b8ba2c",
+      "ja": "無事かもしれないよ。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764450,
+      "src": "ec5ae822d29b",
+      "ja": "た、たぶん……逃げたんだ。た……たぶん無事でいる。たぶん俺たちを見つけてくれる。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764451,
+      "src": "8abd8dbc5f4a",
+      "ja": "見つけてくれなかったら？",
+      "status": "Machine"
+    },
+    {
+      "id": 316764452,
+      "src": "d139d18f0d04",
+      "ja": "あいつは、あんたのために下りたんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764453,
+      "src": "743c5fa5bb3a",
+      "ja": "わかってる。あの人は……",
+      "status": "Machine"
+    },
+    {
+      "id": 316764454,
+      "src": "8db1edbde53a",
+      "ja": "ケニーはタフだからさ、あいつは、あいつは……無事だよな、な？",
+      "status": "Machine"
+    },
+    {
+      "id": 316764455,
+      "src": "d139d18f0d04",
+      "ja": "あいつは、あんたのために下りたんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764456,
+      "src": "743c5fa5bb3a",
+      "ja": "わかってる。あの人は……",
+      "status": "Machine"
+    },
+    {
+      "id": 316764457,
+      "src": "ab6839f8a79c",
+      "ja": "死んでないかもしれない。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764458,
+      "src": "affcb34790fe",
+      "ja": "ったく、俺のこのクソ口ときたら……",
+      "status": "Machine"
+    },
+    {
+      "id": 316764459,
+      "src": "2b71b7542b4c",
+      "ja": "ケニー、何する気だ！？",
+      "status": "Machine"
+    },
+    {
+      "id": 316764460,
+      "src": "8709aea33da2",
+      "ja": "あんだけ偉そうなこと言っといて、今さら何もしねえってわけにはいかねえだろ。ほら、手を伸ばせ！",
+      "status": "Machine"
+    },
+    {
+      "id": 316764461,
+      "src": "812a4200ca57",
+      "ja": "ここにはいない。少なくとも、いないと思う。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764462,
+      "src": "517a7c443d51",
+      "ja": "あの子は大丈夫だよ、リー。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764463,
+      "src": "398883b47cab",
+      "ja": "{Body-B}{DisgustA}できるだけあの子の面倒を見て、{AngryA}それから、あの子を守れる家族を見つけてやってくれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764464,
+      "src": "49139669099d",
+      "ja": "{AngryA}いいだろう。{NormalC}だが、俺の言ったことは忘れるな。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764465,
+      "src": "e909376d20be",
+      "ja": "{ThinkingA}お前と彼女とじゃ、望んでるものが違うかもしれないぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764466,
+      "src": "014f0e044367",
+      "ja": "{Body-A}{AngryA}俺たちだって守れるさ。",
+      "status": "Machine"
+    },
+    {
+      "id": 316764467,
+      "src": "dab4fa8fde68",
+      "ja": "{Body-A}{AngryA}もうやめて。",
+      "status": "Machine"
+    }
+  ]
+}

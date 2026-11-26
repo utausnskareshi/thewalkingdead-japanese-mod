@@ -1,0 +1,787 @@
+{
+  "schema": 1,
+  "set": "WalkingDead105",
+  "landb": "env_manorinterior_english.landb",
+  "entries": [
+    {
+      "id": 316751873,
+      "src": "b69ee0bb22c9",
+      "ja": "裏庭には入ってこられないはずだよな？",
+      "status": "Machine"
+    },
+    {
+      "id": 316751874,
+      "src": "84b36f8df0e3",
+      "ja": "……そうでもねえか。",
+      "status": "Machine"
+    },
+    {
+      "id": 316751875,
+      "src": "e2c5ee249e83",
+      "ja": "この家なら守りを固められる！",
+      "status": "Machine"
+    },
+    {
+      "id": 316751876,
+      "src": "c32c6e1c3e81",
+      "ja": "正面の部屋の窓！",
+      "status": "Machine"
+    },
+    {
+      "id": 316751877,
+      "src": "e4edd0f7d97c",
+      "ja": "2階！",
+      "status": "Machine"
+    },
+    {
+      "id": 316751878,
+      "src": "15de1dce49d8",
+      "ja": "武器！",
+      "status": "Machine"
+    },
+    {
+      "id": 316751879,
+      "src": "6368d614b4ed",
+      "ja": "正面の部屋の窓を頼む。板がしっかりしてるか確かめてくれ。",
+      "status": "Machine"
+    },
+    {
+      "id": 316751880,
+      "src": "14106868178e",
+      "ja": "わかった。",
+      "status": "Machine"
+    },
+    {
+      "id": 316751881,
+      "src": "f7d869308528",
+      "ja": "2階へ行ってくれ。誰もいないか確かめるんだ！",
+      "status": "Machine"
+    },
+    {
+      "id": 316751882,
+      "src": "18bb4e24a488",
+      "ja": "任せて。",
+      "status": "Machine"
+    },
+    {
+      "id": 316751883,
+      "src": "3830dc546f3e",
+      "ja": "家じゅうを探して武器を集めろ！",
+      "status": "Machine"
+    },
+    {
+      "id": 316751884,
+      "src": "18bb4e24a488",
+      "ja": "任せて。",
+      "status": "Machine"
+    },
+    {
+      "id": 316751885,
+      "src": "45b7ed285b9c",
+      "ja": "ああもう、私は居間を見る。ほかのみんなは武器を探して！",
+      "status": "Machine"
+    },
+    {
+      "id": 316751886,
+      "src": "863cedb302fc",
+      "ja": "クリスタ！",
+      "status": "Machine"
+    },
+    {
+      "id": 316751887,
+      "src": "657ec86160bf",
+      "ja": "ケニー！",
+      "status": "Machine"
+    },
+    {
+      "id": 316751888,
+      "src": "e4edd0f7d97c",
+      "ja": "2階！",
+      "status": "Machine"
+    },
+    {
+      "id": 316751889,
+      "src": "25758791ec94",
+      "ja": "2階へ行け！\u3000固められるところは固めて、ほかに誰もいないか確かめろ！",
+      "status": "Machine"
+    },
+    {
+      "id": 316751890,
+      "src": "b4e19ee2ae63",
+      "ja": "任せとけ！",
+      "status": "Machine"
+    },
+    {
+      "id": 316751891,
+      "src": "15de1dce49d8",
+      "ja": "武器！",
+      "status": "Machine"
+    },
+    {
+      "id": 316751892,
+      "src": "e21b60de5960",
+      "ja": "武器を探せ！\u3000使えそうなものは何でも集めるんだ！",
+      "status": "Machine"
+    },
+    {
+      "id": 316751893,
+      "src": "2d28b405bd9f",
+      "ja": "家具を動かせ！",
+      "status": "Machine"
+    },
+    {
+      "id": 316751894,
+      "src": "bb1aad74b8d1",
+      "ja": "クリスタを手伝え！",
+      "status": "Machine"
+    },
+    {
+      "id": 316751895,
+      "src": "1527b4257797",
+      "ja": "おう、わかった！",
+      "status": "Machine"
+    },
+    {
+      "id": 316751896,
+      "src": "be67660988a5",
+      "ja": "動かせるものは全部、ドアと窓の前に寄せるんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 316751897,
+      "src": "86ae61fd87ee",
+      "ja": "俺もそう思ってたところだ！",
+      "status": "Machine"
+    },
+    {
+      "id": 316751898,
+      "src": "bb1aad74b8d1",
+      "ja": "クリスタを手伝え！",
+      "status": "Machine"
+    },
+    {
+      "id": 316751899,
+      "src": "1527b4257797",
+      "ja": "おう、わかった！",
+      "status": "Machine"
+    },
+    {
+      "id": 316751900,
+      "src": "d2b80e142812",
+      "ja": "俺は正面の部屋をがっちり固めとく！",
+      "status": "Machine"
+    },
+    {
+      "id": 316751901,
+      "src": "2d28b405bd9f",
+      "ja": "家具を動かせ！",
+      "status": "Machine"
+    },
+    {
+      "id": 316751902,
+      "src": "bb1aad74b8d1",
+      "ja": "クリスタを手伝え！",
+      "status": "Machine"
+    },
+    {
+      "id": 316751903,
+      "src": "be67660988a5",
+      "ja": "動かせるものは全部、ドアと窓の前に寄せるんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 316751907,
+      "src": "bb1aad74b8d1",
+      "ja": "クリスタを手伝え！",
+      "status": "Machine"
+    },
+    {
+      "id": 316751908,
+      "src": "f8667018eaaf",
+      "ja": "2階へ行け！",
+      "status": "Machine"
+    },
+    {
+      "id": 316751909,
+      "src": "f8667018eaaf",
+      "ja": "2階へ行け！",
+      "status": "Machine"
+    },
+    {
+      "id": 316751910,
+      "src": "5a78ae2a36cf",
+      "ja": "行って何するの！？",
+      "status": "Machine"
+    },
+    {
+      "id": 316751911,
+      "src": "9db7df09ec38",
+      "ja": "いいから行け！",
+      "status": "Machine"
+    },
+    {
+      "id": 316751912,
+      "src": "ccbcc1cac098",
+      "ja": "入ってきたものは全部殺せ！",
+      "status": "Machine"
+    },
+    {
+      "id": 316751913,
+      "src": "ccbcc1cac098",
+      "ja": "入ってきたものは全部殺せ！",
+      "status": "Machine"
+    },
+    {
+      "id": 316751914,
+      "src": "f8fba7a55653",
+      "ja": "それ、僕に言ってるってわかってる？",
+      "status": "Machine"
+    },
+    {
+      "id": 316751915,
+      "src": "ced484a326f2",
+      "ja": "ベン、いいからやるんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 316751916,
+      "src": "e1e9e1a0876e",
+      "ja": "と、とにかく……何かやってくる！",
+      "status": "Machine"
+    },
+    {
+      "id": 316751917,
+      "src": "f391029e050f",
+      "ja": "ベン！",
+      "status": "Machine"
+    },
+    {
+      "id": 316751919,
+      "src": "a28d40271651",
+      "ja": "どうした？",
+      "status": "Machine"
+    },
+    {
+      "id": 316751920,
+      "src": "27a830c2a617",
+      "ja": "オミッド！",
+      "status": "Machine"
+    },
+    {
+      "id": 316751921,
+      "src": "045c3c52691e",
+      "ja": "玄関だ！",
+      "status": "Machine"
+    },
+    {
+      "id": 316751922,
+      "src": "4400ee56beb5",
+      "ja": "みんな、オミッドを手伝え！",
+      "status": "Machine"
+    },
+    {
+      "id": 316751923,
+      "src": "b1f31f7c58ea",
+      "ja": "行け！！！",
+      "status": "Machine"
+    },
+    {
+      "id": 316751924,
+      "src": "ad22e2d6a426",
+      "ja": "みんな、手を貸してくれ！",
+      "status": "Machine"
+    },
+    {
+      "id": 316751925,
+      "src": "7b9a0264892c",
+      "ja": "玄関だ！",
+      "status": "Machine"
+    },
+    {
+      "id": 316751926,
+      "src": "b13a7d4cb03e",
+      "ja": "みんな、オミッドを手伝え！\u3000今すぐ！",
+      "status": "Machine"
+    },
+    {
+      "id": 316751927,
+      "src": "8e44c12d84b7",
+      "ja": "行け！\u3000今すぐ！\u3000玄関ホールだ！",
+      "status": "Machine"
+    },
+    {
+      "id": 316751928,
+      "src": "4018756ff925",
+      "ja": "うぐっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 316751929,
+      "src": "e51f2ce9a3e9",
+      "ja": "うわっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 316751935,
+      "src": "86e473bb3125",
+      "ja": "リー、手を貸せ！",
+      "status": "Machine"
+    },
+    {
+      "id": 316751936,
+      "src": "dd47a8476b68",
+      "ja": "あいつらの腕をぶった切って！",
+      "status": "Machine"
+    },
+    {
+      "id": 316751938,
+      "src": "ae09ce8b04d4",
+      "ja": "急いで！",
+      "status": "Machine"
+    },
+    {
+      "id": 316751942,
+      "src": "90ed99a9e948",
+      "ja": "クソったれな腕を切り落とせ！",
+      "status": "Machine"
+    },
+    {
+      "id": 316751953,
+      "src": "64232049d329",
+      "ja": "何してるの！？\u3000切り落として！",
+      "status": "Machine"
+    },
+    {
+      "id": 316751954,
+      "src": "5115591a7767",
+      "ja": "ふんっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 316751957,
+      "src": "b82c295b9c6d",
+      "ja": "で、どうする？",
+      "status": "Machine"
+    },
+    {
+      "id": 316751959,
+      "src": "039f679fe782",
+      "ja": "戦う準備をしろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 316751960,
+      "src": "9d912bc441a9",
+      "ja": "この家は持ちこたえる。",
+      "status": "Machine"
+    },
+    {
+      "id": 316751961,
+      "src": "51c2c2d72ec9",
+      "ja": "しっ。隠れるんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 316751962,
+      "src": "039f679fe782",
+      "ja": "戦う準備をしろ。",
+      "status": "Machine"
+    },
+    {
+      "id": 316751963,
+      "src": "706943f515a1",
+      "ja": "この家は頑丈そうだし、大丈夫だと思う。",
+      "status": "Machine"
+    },
+    {
+      "id": 316751964,
+      "src": "f2b33f1f3c5f",
+      "ja": "でかくて頑丈な家だ。持ちこたえる。",
+      "status": "Machine"
+    },
+    {
+      "id": 316751965,
+      "src": "ec0cb219040d",
+      "ja": "うん、私もそう思う。",
+      "status": "Machine"
+    },
+    {
+      "id": 316751966,
+      "src": "464e33dc10db",
+      "ja": "しーっ。みんな、隠れて、それから逃げ道を探すんだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 316751967,
+      "src": "b12ed2821368",
+      "ja": "リーの言うとおり、ここは安全だよ。じっと待って、それから出よう。",
+      "status": "Machine"
+    },
+    {
+      "id": 316751968,
+      "src": "f607e97adbbd",
+      "ja": "クソッ！",
+      "status": "Machine"
+    },
+    {
+      "id": 316751969,
+      "src": "71a03de5fd85",
+      "ja": "何が頑丈だ！",
+      "status": "Machine"
+    },
+    {
+      "id": 316751970,
+      "src": "f0a92fd3cb31",
+      "ja": "クソッ！\u3000作戦変更だ！",
+      "status": "Machine"
+    },
+    {
+      "id": 316751971,
+      "src": "563b1138c7a4",
+      "ja": "うおっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 316751972,
+      "src": "d11c2cc2a2f0",
+      "ja": "ぐあっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 316751973,
+      "src": "8a0b69930135",
+      "ja": "うっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 316751985,
+      "src": "169d44904030",
+      "ja": "2階へ上がれ！",
+      "status": "Machine"
+    },
+    {
+      "id": 316751986,
+      "src": "64db8c5cb274",
+      "ja": "行け！",
+      "status": "Machine"
+    },
+    {
+      "id": 316751987,
+      "src": "53a6bbe40c04",
+      "ja": "みんな、廊下の突き当たりまで行って！",
+      "status": "Machine"
+    },
+    {
+      "id": 316751988,
+      "src": "d85367e93abd",
+      "ja": "おい、これを手伝え！",
+      "status": "Machine"
+    },
+    {
+      "id": 316751989,
+      "src": "24dff1531a9a",
+      "ja": "これからどうするの！？",
+      "status": "Machine"
+    },
+    {
+      "id": 316751990,
+      "src": "2fc4c779d0af",
+      "ja": "ほら、手を貸せ！",
+      "status": "Machine"
+    },
+    {
+      "id": 316751991,
+      "src": "ff823852fa8c",
+      "ja": "やっつけて、リー！",
+      "status": "Machine"
+    },
+    {
+      "id": 316751992,
+      "src": "595cf2d3369e",
+      "ja": "あいつらの腕を叩き切って！",
+      "status": "Machine"
+    },
+    {
+      "id": 316751993,
+      "src": "a21fd7eca746",
+      "ja": "こいつら、とんでもねえバカ力だぞ！",
+      "status": "Machine"
+    },
+    {
+      "id": 316751995,
+      "src": "1dccf08b78e0",
+      "ja": "ぐうう……",
+      "status": "Machine"
+    },
+    {
+      "id": 316751996,
+      "src": "338e3d526dd7",
+      "ja": "これで時間が稼げる。廊下の突き当たりまで行って……そこで腹くくって迎え撃つぞ、クソッ。",
+      "status": "Machine"
+    },
+    {
+      "id": 316751997,
+      "src": "fe13b7cc9da3",
+      "ja": "ぐぬうううっ……",
+      "status": "Machine"
+    },
+    {
+      "id": 316751998,
+      "src": "1098f7866584",
+      "ja": "ちくしょう、リー！",
+      "status": "Machine"
+    },
+    {
+      "id": 316751999,
+      "src": "28ec4c63fbca",
+      "ja": "リーは片腕しかないんだって、クソッ！",
+      "status": "Machine"
+    },
+    {
+      "id": 316752000,
+      "src": "0883db7dfa84",
+      "ja": "そんなこと、もう関係ねえ！",
+      "status": "Machine"
+    },
+    {
+      "id": 316752001,
+      "src": "338e3d526dd7",
+      "ja": "これで時間が稼げる。廊下の突き当たりまで行って……そこで腹くくって迎え撃つぞ、クソッ。",
+      "status": "Machine"
+    },
+    {
+      "id": 316752002,
+      "src": "ef44724e3b4c",
+      "ja": "みんな、弾は何発ある？",
+      "status": "Machine"
+    },
+    {
+      "id": 316752003,
+      "src": "22f8e79a30a8",
+      "ja": "できるだけ多く仕留めるぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 316752004,
+      "src": "442d0da60368",
+      "ja": "で、隙ができたら一気に突破する。",
+      "status": "Machine"
+    },
+    {
+      "id": 316752005,
+      "src": "ef1fc97b3963",
+      "ja": "八発。",
+      "status": "Machine"
+    },
+    {
+      "id": 316752006,
+      "src": "272528d33e99",
+      "ja": "袋のネズミになるわけにはいかない。",
+      "status": "Machine"
+    },
+    {
+      "id": 316752007,
+      "src": "19c0fa3ff09a",
+      "ja": "14発。",
+      "status": "Machine"
+    },
+    {
+      "id": 316752008,
+      "src": "5309f17b0209",
+      "ja": "20発。",
+      "status": "Machine"
+    },
+    {
+      "id": 316752009,
+      "src": "1cc7065b8fe1",
+      "ja": "11発。",
+      "status": "Machine"
+    },
+    {
+      "id": 316752010,
+      "src": "d5d258d5bb5b",
+      "ja": "構えて。",
+      "status": "Machine"
+    },
+    {
+      "id": 316752011,
+      "src": "d42efada3e82",
+      "ja": "どこを狙えばいいかは、わかってるな。",
+      "status": "Machine"
+    },
+    {
+      "id": 316752012,
+      "src": "25e2e1068c02",
+      "ja": "上！",
+      "status": "Machine"
+    },
+    {
+      "id": 316752013,
+      "src": "6e95b4ea62d4",
+      "ja": "クソッ、隙なんかありゃしねえ！",
+      "status": "Machine"
+    },
+    {
+      "id": 316752014,
+      "src": "936c642f235f",
+      "ja": "弾切れだ。",
+      "status": "Machine"
+    },
+    {
+      "id": 316752015,
+      "src": "f84e76b2179f",
+      "ja": "クソッ、どこへ逃げりゃいいんだ！？",
+      "status": "Machine"
+    },
+    {
+      "id": 316752016,
+      "src": "25e2e1068c02",
+      "ja": "上！",
+      "status": "Machine"
+    },
+    {
+      "id": 316752017,
+      "src": "6e95b4ea62d4",
+      "ja": "クソッ、隙なんかありゃしねえ！",
+      "status": "Machine"
+    },
+    {
+      "id": 316752018,
+      "src": "c4955bb7d845",
+      "ja": "俺もだ！",
+      "status": "Machine"
+    },
+    {
+      "id": 316752019,
+      "src": "f84e76b2179f",
+      "ja": "クソッ、どこへ逃げりゃいいんだ！？",
+      "status": "Machine"
+    },
+    {
+      "id": 316752020,
+      "src": "3d19a62226e5",
+      "ja": "弾切れ！",
+      "status": "Machine"
+    },
+    {
+      "id": 316752021,
+      "src": "64db8c5cb274",
+      "ja": "行け！",
+      "status": "Machine"
+    },
+    {
+      "id": 316752022,
+      "src": "72894fa3d7ff",
+      "ja": "んっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 316752023,
+      "src": "72894fa3d7ff",
+      "ja": "ふんっ！",
+      "status": "Machine"
+    },
+    {
+      "id": 316752024,
+      "src": "b31e6e7e6165",
+      "ja": "そこにナイフか何かあるはずだ！！",
+      "status": "Machine"
+    },
+    {
+      "id": 316752025,
+      "src": "aca2a322337d",
+      "ja": "取れた！",
+      "status": "Machine"
+    },
+    {
+      "id": 316752026,
+      "src": "16c579cc4947",
+      "ja": "犬用ドア",
+      "status": "Machine"
+    },
+    {
+      "id": 316752027,
+      "src": "b6337bdcf05e",
+      "ja": "ロープ",
+      "status": "Machine"
+    },
+    {
+      "id": 316752028,
+      "src": "177bc61105f1",
+      "ja": "指",
+      "status": "Machine"
+    },
+    {
+      "id": 316752029,
+      "src": "0df198f4a8c1",
+      "ja": "手首",
+      "status": "Machine"
+    },
+    {
+      "id": 316752030,
+      "src": "210e51e01936",
+      "ja": "机",
+      "status": "Machine"
+    },
+    {
+      "id": 316752031,
+      "src": "4295f6e42f3f",
+      "ja": "戸棚",
+      "status": "Machine"
+    },
+    {
+      "id": 316752032,
+      "src": "b36548cadb57",
+      "ja": "引き出し",
+      "status": "Machine"
+    },
+    {
+      "id": 316752033,
+      "src": "d5cb968264a5",
+      "ja": "腕",
+      "status": "Machine"
+    },
+    {
+      "id": 316752037,
+      "src": "76ad74f875d4",
+      "ja": "三発。",
+      "status": "Machine"
+    },
+    {
+      "id": 316752039,
+      "src": "d504cc428498",
+      "ja": "五発。",
+      "status": "Machine"
+    },
+    {
+      "id": 316752040,
+      "src": "72e9970812f0",
+      "ja": "四発。",
+      "status": "Machine"
+    },
+    {
+      "id": 316752041,
+      "src": "72e9970812f0",
+      "ja": "四発。",
+      "status": "Machine"
+    },
+    {
+      "id": 316752045,
+      "src": "af99a800bb67",
+      "ja": "二発。",
+      "status": "Machine"
+    },
+    {
+      "id": 316752048,
+      "src": "6739ccf26daf",
+      "ja": "で、隙ができたら一気に突っ切るぞ。",
+      "status": "Machine"
+    },
+    {
+      "id": 316752050,
+      "src": "09cb24198853",
+      "ja": "ブリー",
+      "status": "Machine"
+    }
+  ]
+}

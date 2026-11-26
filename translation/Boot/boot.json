@@ -1,0 +1,169 @@
+{
+  "schema": 1,
+  "set": "Boot",
+  "landb": "boot_english.landb",
+  "entries": [
+    {
+      "id": 396378113,
+      "src": "41b7d74cf4c2",
+      "ja": "注意",
+      "status": "Machine"
+    },
+    {
+      "id": 396378114,
+      "src": "da9d286360fb",
+      "ja": "『ウォーキング・デッド』シーズン3はヘッドホンでのプレイをおすすめします。",
+      "status": "Machine"
+    },
+    {
+      "id": 396378115,
+      "src": "a27f818440b1",
+      "ja": "より良い体験のために、ヘッドホンまたはイヤホンでのプレイをおすすめします。",
+      "status": "Machine"
+    },
+    {
+      "id": 396378116,
+      "src": "1c5f4222cf1e",
+      "ja": "クリックしてスタート",
+      "status": "Machine"
+    },
+    {
+      "id": 396378117,
+      "src": "a589874d558a",
+      "ja": "タップしてスタート",
+      "status": "Machine"
+    },
+    {
+      "id": 396378118,
+      "src": "ccd7881affe5",
+      "ja": "^imageScale:0.8^\u003Cui_boot_facebuttonDown.d3dtx:-20\u003Eを押してスタート",
+      "status": "Machine"
+    },
+    {
+      "id": 396378120,
+      "src": "4ea492cc18a2",
+      "ja": "^imageScale:0.8^\u003Cui_boot_facebuttonDown.d3dtx:-15\u003Eを押してスタート",
+      "status": "Machine"
+    },
+    {
+      "id": 396378121,
+      "src": "4ea492cc18a2",
+      "ja": "^imageScale:0.8^\u003Cui_boot_facebuttonDown.d3dtx:-15\u003Eを押してスタート",
+      "status": "Machine"
+    },
+    {
+      "id": 396378122,
+      "src": "a0e1a519f04a",
+      "ja": "接続中",
+      "status": "Machine"
+    },
+    {
+      "id": 396378123,
+      "src": "e2c370929072",
+      "ja": "サーバーに接続しています……",
+      "status": "Machine"
+    },
+    {
+      "id": 396378124,
+      "src": "2e48be37e876",
+      "ja": "DLC を確認しています……",
+      "status": "Machine"
+    },
+    {
+      "id": 396378125,
+      "src": "4e65907f3ffe",
+      "ja": "ログインしています……",
+      "status": "Machine"
+    },
+    {
+      "id": 396378126,
+      "src": "cd328c965f2d",
+      "ja": "イベントログを更新しています……",
+      "status": "Machine"
+    },
+    {
+      "id": 396378127,
+      "src": "4fc3d894c34f",
+      "ja": "選択の記録を更新しています……",
+      "status": "Machine"
+    },
+    {
+      "id": 396378128,
+      "src": "38983ad3c242",
+      "ja": "DLC を準備しています……",
+      "status": "Machine"
+    },
+    {
+      "id": 396378129,
+      "src": "2009b6bbadd8",
+      "ja": "アンロック状況を更新しています……",
+      "status": "Machine"
+    },
+    {
+      "id": 396378130,
+      "src": "c28956de7211",
+      "ja": "このアイコンの表示中は進行状況を保存しています。\n表示中は電源を切らないでください。",
+      "status": "Machine"
+    },
+    {
+      "id": 396378131,
+      "src": "4ea492cc18a2",
+      "ja": "^imageScale:0.8^\u003Cui_boot_facebuttonDown.d3dtx:-15\u003Eを押してスタート",
+      "status": "Machine"
+    },
+    {
+      "id": 396378132,
+      "src": "3b2ac4c13672",
+      "ja": "エピソードを取得しています……",
+      "status": "Machine"
+    },
+    {
+      "id": 396378133,
+      "src": "b5d23c05086f",
+      "ja": "ダウンロードエラー",
+      "status": "Machine"
+    },
+    {
+      "id": 396378134,
+      "src": "207dd35a60df",
+      "ja": "ダウンロードに失敗しました。ストレージの空き容量を確認して、もう一度お試しください。",
+      "status": "Machine"
+    },
+    {
+      "id": 396378135,
+      "src": "eff4f8c33660",
+      "ja": "無視",
+      "status": "Machine"
+    },
+    {
+      "id": 396378136,
+      "src": "3a0931580d18",
+      "ja": "終了",
+      "status": "Machine"
+    },
+    {
+      "id": 396378141,
+      "src": "86f56fe8221f",
+      "ja": "警告",
+      "status": "Machine"
+    },
+    {
+      "id": 396378142,
+      "src": "86bae173a3a6",
+      "ja": "^font:MenuDisplayLarge.font^^glyphScale:1.3^タップしてスタート",
+      "status": "Machine"
+    },
+    {
+      "id": 396378143,
+      "src": "4ac3cc25a06c",
+      "ja": "^font:MenuDisplayLarge.font^^glyphScale:1.3^^imageScale:1.5^\u003Cui_boot_facebuttonDown.d3dtx:-15\u003Eを押してスタート",
+      "status": "Machine"
+    },
+    {
+      "id": 396378144,
+      "src": "4ac3cc25a06c",
+      "ja": "^font:MenuDisplayLarge.font^^glyphScale:1.3^^imageScale:1.5^\u003Cui_boot_facebuttonDown.d3dtx:-15\u003Eを押してスタート",
+      "status": "Machine"
+    }
+  ]
+}
